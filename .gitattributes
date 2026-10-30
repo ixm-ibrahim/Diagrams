@@ -1,0 +1,19 @@
+# Normalise line endings to LF in the repository and on checkout.
+# Windows editors and PowerShell redirection default to CRLF; the Arabic Map
+# build and its golden-file tests assume LF. core.autocrlf is set to "input".
+* text=auto eol=lf
+
+# Binary assets: never normalise.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.exe binary
+*.epub binary
+*.sqlite binary

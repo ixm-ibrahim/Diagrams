@@ -1,0 +1,885 @@
+{
+  "$defs": {
+    "Example": {
+      "additionalProperties": false,
+      "properties": {
+        "ar": {
+          "title": "Ar",
+          "type": "string"
+        },
+        "en": {
+          "title": "En",
+          "type": "string"
+        },
+        "ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "q=S:A | h=sunnah.com/<book>:<n> | p=<poet>|<shahid> | c",
+          "title": "Ref"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "ar",
+        "en"
+      ],
+      "title": "Example",
+      "type": "object"
+    },
+    "IrabEntry": {
+      "additionalProperties": false,
+      "description": "One parsed word. The analysed word is its own field so copy-paste\nresidue (the wrong word carried into a new sentence) cannot recur.",
+      "properties": {
+        "sentence": {
+          "title": "Sentence",
+          "type": "string"
+        },
+        "word": {
+          "title": "Word",
+          "type": "string"
+        },
+        "role": {
+          "description": "glossary key, e.g. فَاعِل",
+          "title": "Role",
+          "type": "string"
+        },
+        "case_or_mood": {
+          "title": "Case Or Mood",
+          "type": "string"
+        },
+        "sign": {
+          "description": "e.g. الضَّمَّةُ الظَّاهِرَة",
+          "title": "Sign",
+          "type": "string"
+        },
+        "sign_type": {
+          "title": "Sign Type",
+          "type": "string"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason"
+        },
+        "reason_en": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason En"
+        }
+      },
+      "required": [
+        "sentence",
+        "word",
+        "role",
+        "case_or_mood",
+        "sign",
+        "sign_type"
+      ],
+      "title": "IrabEntry",
+      "type": "object"
+    },
+    "Khilaf": {
+      "additionalProperties": false,
+      "properties": {
+        "claim": {
+          "title": "Claim",
+          "type": "string"
+        },
+        "positions": {
+          "items": {
+            "$ref": "#/$defs/KhilafPosition"
+          },
+          "minItems": 2,
+          "title": "Positions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "claim",
+        "positions"
+      ],
+      "title": "Khilaf",
+      "type": "object"
+    },
+    "KhilafPosition": {
+      "additionalProperties": false,
+      "properties": {
+        "holder": {
+          "description": "school or scholar, e.g. البَصْرِيُّون or سِيبَوَيْه",
+          "title": "Holder",
+          "type": "string"
+        },
+        "view": {
+          "title": "View",
+          "type": "string"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TurathSource"
+            },
+            {
+              "$ref": "#/$defs/RefSource"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source"
+        }
+      },
+      "required": [
+        "holder",
+        "view"
+      ],
+      "title": "KhilafPosition",
+      "type": "object"
+    },
+    "Kind": {
+      "enum": [
+        "domain",
+        "axis",
+        "category",
+        "concept",
+        "particle",
+        "pattern",
+        "table",
+        "list",
+        "note",
+        "procedure",
+        "pattern-table",
+        "mnemonic",
+        "minimal-pair"
+      ],
+      "title": "Kind",
+      "type": "string"
+    },
+    "MinimalPair": {
+      "additionalProperties": false,
+      "properties": {
+        "a": {
+          "$ref": "#/$defs/PairSide"
+        },
+        "b": {
+          "$ref": "#/$defs/PairSide"
+        },
+        "point": {
+          "description": "what the contrast teaches, in English",
+          "title": "Point",
+          "type": "string"
+        }
+      },
+      "required": [
+        "a",
+        "b",
+        "point"
+      ],
+      "title": "MinimalPair",
+      "type": "object"
+    },
+    "Mnemonic": {
+      "additionalProperties": false,
+      "properties": {
+        "text_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Text Ar"
+        },
+        "text_en": {
+          "title": "Text En",
+          "type": "string"
+        },
+        "explains": {
+          "title": "Explains",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text_en",
+        "explains"
+      ],
+      "title": "Mnemonic",
+      "type": "object"
+    },
+    "PairSide": {
+      "additionalProperties": false,
+      "properties": {
+        "ar": {
+          "title": "Ar",
+          "type": "string"
+        },
+        "en": {
+          "title": "En",
+          "type": "string"
+        },
+        "analysis": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Analysis"
+        }
+      },
+      "required": [
+        "ar",
+        "en"
+      ],
+      "title": "PairSide",
+      "type": "object"
+    },
+    "ParticleMeaning": {
+      "additionalProperties": false,
+      "properties": {
+        "n": {
+          "minimum": 1,
+          "title": "N",
+          "type": "integer"
+        },
+        "label_ar": {
+          "title": "Label Ar",
+          "type": "string"
+        },
+        "label_en": {
+          "title": "Label En",
+          "type": "string"
+        },
+        "conditions": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Conditions",
+          "type": "array"
+        },
+        "test": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SubstitutionTest"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "examples": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Example"
+          },
+          "title": "Examples",
+          "type": "array"
+        },
+        "overlaps": {
+          "default": [],
+          "items": {
+            "type": "integer"
+          },
+          "title": "Overlaps",
+          "type": "array"
+        },
+        "frequency_note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Frequency Note"
+        },
+        "khilaf": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Khilaf"
+        }
+      },
+      "required": [
+        "n",
+        "label_ar",
+        "label_en"
+      ],
+      "title": "ParticleMeaning",
+      "type": "object"
+    },
+    "RefSource": {
+      "additionalProperties": false,
+      "description": "A citation into data/sources.yaml (web page, handout, book without Turath id).",
+      "properties": {
+        "ref": {
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "title": "Ref",
+          "type": "string"
+        },
+        "locator": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Locator"
+        },
+        "kind": {
+          "default": "paraphrased",
+          "enum": [
+            "quoted",
+            "paraphrased",
+            "author-synthesis"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "ref"
+      ],
+      "title": "RefSource",
+      "type": "object"
+    },
+    "Status": {
+      "enum": [
+        "stub",
+        "imported",
+        "draft",
+        "reviewed",
+        "verified"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "Step": {
+      "additionalProperties": false,
+      "properties": {
+        "n": {
+          "minimum": 1,
+          "title": "N",
+          "type": "integer"
+        },
+        "text_en": {
+          "title": "Text En",
+          "type": "string"
+        },
+        "text_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Text Ar"
+        },
+        "example_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Example Ar"
+        },
+        "example_en": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Example En"
+        }
+      },
+      "required": [
+        "n",
+        "text_en"
+      ],
+      "title": "Step",
+      "type": "object"
+    },
+    "SubstitutionTest": {
+      "additionalProperties": false,
+      "properties": {
+        "substitute": {
+          "title": "Substitute",
+          "type": "string"
+        },
+        "gloss": {
+          "title": "Gloss",
+          "type": "string"
+        }
+      },
+      "required": [
+        "substitute",
+        "gloss"
+      ],
+      "title": "SubstitutionTest",
+      "type": "object"
+    },
+    "TurathSource": {
+      "additionalProperties": false,
+      "description": "A citation into the Turath library, in TurathKit's identity scheme.",
+      "properties": {
+        "book_id": {
+          "minimum": 1,
+          "title": "Book Id",
+          "type": "integer"
+        },
+        "record_id": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Record Id"
+        },
+        "text_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Text Sha256"
+        },
+        "heading_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Heading Id"
+        },
+        "volume": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Volume"
+        },
+        "printed_page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Printed Page"
+        },
+        "kind": {
+          "default": "paraphrased",
+          "enum": [
+            "quoted",
+            "paraphrased",
+            "author-synthesis"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "book_id"
+      ],
+      "title": "TurathSource",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "title": "Id",
+      "type": "string"
+    },
+    "term_ar": {
+      "title": "Term Ar",
+      "type": "string"
+    },
+    "term_en": {
+      "title": "Term En",
+      "type": "string"
+    },
+    "alt_en": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Alt En",
+      "type": "array"
+    },
+    "translit": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Translit"
+    },
+    "kind": {
+      "$ref": "#/$defs/Kind"
+    },
+    "parents": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Parents",
+      "type": "array"
+    },
+    "children_order": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Children Order",
+      "type": "array"
+    },
+    "related": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Related",
+      "type": "array"
+    },
+    "facets": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "default": {},
+      "title": "Facets",
+      "type": "object"
+    },
+    "level": {
+      "default": 1,
+      "maximum": 3,
+      "minimum": 1,
+      "title": "Level",
+      "type": "integer"
+    },
+    "status": {
+      "$ref": "#/$defs/Status",
+      "default": "stub"
+    },
+    "sources": {
+      "default": [],
+      "items": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/TurathSource"
+          },
+          {
+            "$ref": "#/$defs/RefSource"
+          }
+        ]
+      },
+      "title": "Sources",
+      "type": "array"
+    },
+    "quran": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Quran",
+      "type": "array"
+    },
+    "alfiyya": {
+      "default": [],
+      "items": {
+        "type": "integer"
+      },
+      "title": "Alfiyya",
+      "type": "array"
+    },
+    "irab": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/IrabEntry"
+      },
+      "title": "Irab",
+      "type": "array"
+    },
+    "meanings": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/ParticleMeaning"
+      },
+      "title": "Meanings",
+      "type": "array"
+    },
+    "khilaf": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Khilaf"
+      },
+      "title": "Khilaf",
+      "type": "array"
+    },
+    "minimal_pairs": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/MinimalPair"
+      },
+      "title": "Minimal Pairs",
+      "type": "array"
+    },
+    "mnemonics": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Mnemonic"
+      },
+      "title": "Mnemonics",
+      "type": "array"
+    },
+    "steps": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Step"
+      },
+      "title": "Steps",
+      "type": "array"
+    },
+    "table": {
+      "anyOf": [
+        {
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Table"
+    },
+    "list": {
+      "anyOf": [
+        {
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "List"
+    },
+    "summary_en": {
+      "anyOf": [
+        {
+          "maxLength": 160,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Summary En"
+    },
+    "summary_ar": {
+      "anyOf": [
+        {
+          "maxLength": 160,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Summary Ar"
+    },
+    "todo": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Todo",
+      "type": "array"
+    },
+    "legacy_ids": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Legacy Ids",
+      "type": "array"
+    },
+    "aliases": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Aliases",
+      "type": "array"
+    },
+    "legacy_text": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Legacy Text"
+    },
+    "reviewed_by": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reviewed By"
+    },
+    "verified_on": {
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Verified On"
+    }
+  },
+  "required": [
+    "id",
+    "term_ar",
+    "term_en",
+    "kind"
+  ],
+  "title": "Arabic Map concept",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

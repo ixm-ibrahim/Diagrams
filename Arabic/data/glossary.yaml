@@ -1,0 +1,307 @@
+# Controlled vocabulary: one English gloss per Arabic term. `forbidden_en` lists
+# variants that lint rejects in term_en, alt_en, summaries and example glosses.
+# `western_en` and `indo_pak_en` feed the reader's terminology switch.
+terms:
+  # ---- the three parts of speech -----------------------------------------
+  - ar: اِسْم
+    en: noun
+    translit: ism
+    forbidden_en: [nominal, name-word]
+    western_en: nominal
+    concept: ism
+  - ar: فِعْل
+    en: verb
+    translit: fiʿl
+    concept: fil
+  - ar: حَرْف
+    en: particle
+    translit: ḥarf
+    forbidden_en: [letter (when meaning the part of speech), preposition (for حرف in general)]
+    concept: harf
+  - ar: كَلِمَة
+    en: word
+    translit: kalima
+    concept: kalima
+  - ar: كَلَام
+    en: speech (a complete utterance)
+    translit: kalām
+  - ar: جُمْلَة
+    en: sentence
+    translit: jumla
+  # ---- iʿrāb --------------------------------------------------------------
+  - ar: إِعْرَاب
+    en: declension
+    translit: iʿrāb
+    forbidden_en: [inflection (use declension), parsing (use grammatical analysis)]
+    western_en: inflection
+    concept: irab
+  - ar: بِنَاء
+    en: indeclinability
+    translit: bināʾ
+  - ar: مُعْرَب
+    en: declinable
+    translit: muʿrab
+    forbidden_en: [inflected, flexible]
+  - ar: مَبْنِيّ
+    en: indeclinable
+    translit: mabnī
+    forbidden_en: [fixed, built, uninflected]
+  - ar: رَفْع
+    en: nominative (nouns) / indicative (verbs)
+    translit: rafʿ
+    western_en: nominative
+  - ar: نَصْب
+    en: accusative (nouns) / subjunctive (verbs)
+    translit: naṣb
+    western_en: accusative
+  - ar: جَرّ
+    en: genitive
+    translit: jarr
+    forbidden_en: [khafd (use genitive)]
+    western_en: genitive
+  - ar: جَزْم
+    en: jussive
+    translit: jazm
+    western_en: jussive
+  - ar: مَرْفُوع
+    en: in the nominative (nouns) / indicative (verbs)
+    translit: marfūʿ
+  - ar: مَنْصُوب
+    en: in the accusative (nouns) / subjunctive (verbs)
+    translit: manṣūb
+  - ar: مَجْرُور
+    en: in the genitive
+    translit: majrūr
+  - ar: مَجْزُوم
+    en: in the jussive
+    translit: majzūm
+  - ar: عَلَامَةُ الإِعْرَاب
+    en: sign of declension
+    translit: ʿalāmat al-iʿrāb
+    forbidden_en: [case marker, case ending]
+  - ar: لَفْظِيّ
+    en: explicit (sign)
+    translit: lafẓī
+    forbidden_en: [verbal, phonetic]
+  - ar: تَقْدِيرِيّ
+    en: implied (sign)
+    translit: taqdīrī
+    forbidden_en: [assumed, virtual, estimated]
+  - ar: مَحَلِّيّ
+    en: positional (declension)
+    translit: maḥallī
+  - ar: ضَمَّة
+    en: ḍamma
+    translit: ḍamma
+    forbidden_en: [dammah, dhamma]
+  - ar: فَتْحَة
+    en: fatḥa
+    translit: fatḥa
+    forbidden_en: [fathah]
+  - ar: كَسْرَة
+    en: kasra
+    translit: kasra
+    forbidden_en: [kasrah]
+  - ar: سُكُون
+    en: sukūn
+    translit: sukūn
+    forbidden_en: [sukoon, jazm (as the vowel mark)]
+  - ar: تَنْوِين
+    en: tanwīn
+    translit: tanwīn
+    forbidden_en: [nunation]
+  - ar: شَدَّة
+    en: shadda
+    translit: shadda
+  # ---- sentence roles ------------------------------------------------------
+  - ar: فَاعِل
+    en: subject (agent)
+    translit: fāʿil
+    forbidden_en: [doer, active participle (that is اسم الفاعل)]
+    western_en: agent
+  - ar: نَائِبُ الفَاعِل
+    en: subject of a passive verb
+    translit: nāʾib al-fāʿil
+    forbidden_en: [deputy agent, pro-agent]
+  - ar: مَفْعُولٌ بِه
+    en: direct object
+    translit: mafʿūl bihi
+  - ar: مُبْتَدَأ
+    en: subject of a nominal sentence
+    translit: mubtadaʾ
+    forbidden_en: [inchoative, topic]
+  - ar: خَبَر
+    en: predicate
+    translit: khabar
+    forbidden_en: [enunciative, comment]
+  - ar: مُضَاف
+    en: annexed noun (first term of an iḍāfa)
+    translit: muḍāf
+  - ar: مُضَافٌ إِلَيْه
+    en: genitive annex (second term of an iḍāfa)
+    translit: muḍāf ilayhi
+    forbidden_en: [possessor]
+  - ar: إِضَافَة
+    en: annexation (iḍāfa)
+    translit: iḍāfa
+    forbidden_en: [possessive construction, genitive construction]
+  - ar: نَعْت
+    en: adjective (attribute)
+    translit: naʿt
+    forbidden_en: [epithet]
+  - ar: صِفَة
+    en: adjective
+    translit: ṣifa
+  - ar: مَوْصُوف
+    en: qualified noun
+    translit: mawṣūf
+  - ar: حَال
+    en: circumstantial accusative
+    translit: ḥāl
+  - ar: تَمْيِيز
+    en: specifying accusative
+    translit: tamyīz
+  - ar: ظَرْف
+    en: adverbial noun (of time or place)
+    translit: ẓarf
+    forbidden_en: [preposition of place, locative noun]
+  - ar: جَارّ وَمَجْرُور
+    en: preposition and its genitive
+    translit: jārr wa-majrūr
+  - ar: مُتَعَلِّق
+    en: governing word (of a prepositional phrase)
+    translit: mutaʿalliq
+  # ---- noun classes ---------------------------------------------------------
+  - ar: مَعْرِفَة
+    en: definite
+    translit: maʿrifa
+  - ar: نَكِرَة
+    en: indefinite
+    translit: nakira
+  - ar: مُذَكَّر
+    en: masculine
+    translit: mudhakkar
+  - ar: مُؤَنَّث
+    en: feminine
+    translit: muʾannath
+  - ar: مُفْرَد
+    en: singular
+    translit: mufrad
+  - ar: مُثَنًّى
+    en: dual
+    translit: muthannā
+  - ar: جَمْع
+    en: plural
+    translit: jamʿ
+  - ar: الاِسْمُ الصَّحِيح
+    en: sound noun
+    translit: al-ism al-ṣaḥīḥ
+    concept: ism-sahih
+  - ar: الاِسْمُ المَقْصُور
+    en: shortened noun
+    translit: al-ism al-maqṣūr
+    forbidden_en: [defective-alif noun, broken noun]
+    note_en: ends in a fixed alif (الفَتَى، العَصَا)
+    concept: ism-maqsur
+  - ar: الاِسْمُ المَنْقُوص
+    en: deficient noun
+    translit: al-ism al-manqūṣ
+    forbidden_en: [broken noun, defective noun]
+    note_en: ends in a fixed yāʾ after a kasra (القَاضِي)
+    concept: ism-manqus
+  - ar: الاِسْمُ المَمْدُود
+    en: extended noun
+    translit: al-ism al-mamdūd
+    forbidden_en: [lengthened noun, elongated noun]
+    note_en: ends in hamza after an added alif (صَحْرَاء)
+    concept: ism-mamdud
+  - ar: جَامِد
+    en: primitive (underived) noun
+    translit: jāmid
+    forbidden_en: [frozen, solid, primary noun]
+  - ar: مُشْتَقّ
+    en: derived noun
+    translit: mushtaqq
+  - ar: مَصْدَر
+    en: verbal noun
+    translit: maṣdar
+    forbidden_en: [gerund, root noun, infinitive]
+    concept: masdar
+  - ar: اِسْمُ الفَاعِل
+    en: active participle
+    translit: ism al-fāʿil
+  - ar: اِسْمُ المَفْعُول
+    en: passive participle
+    translit: ism al-mafʿūl
+  - ar: الصِّفَةُ المُشَبَّهَة
+    en: assimilated adjective
+    translit: al-ṣifa al-mushabbaha
+  - ar: اِسْمُ التَّفْضِيل
+    en: elative (comparative and superlative)
+    translit: ism al-tafḍīl
+  - ar: اِسْمُ المَكَان
+    en: noun of place
+    translit: ism al-makān
+    forbidden_en: [preposition of place]
+  - ar: اِسْمُ الزَّمَان
+    en: noun of time
+    translit: ism al-zamān
+  - ar: اِسْمُ الآلَة
+    en: noun of instrument
+    translit: ism al-āla
+  - ar: المَمْنُوعُ مِنَ الصَّرْف
+    en: diptote
+    translit: al-mamnūʿ min al-ṣarf
+    forbidden_en: [non-declinable, triptote-less]
+  - ar: المُنْصَرِف
+    en: triptote (fully declinable noun)
+    translit: al-munṣarif
+  # ---- verbs ---------------------------------------------------------------
+  - ar: المَاضِي
+    en: perfect (past) verb
+    translit: al-māḍī
+    forbidden_en: [past tense (alone), preterite]
+  - ar: المُضَارِع
+    en: imperfect (present-future) verb
+    translit: al-muḍāriʿ
+    forbidden_en: [present tense (alone), aorist]
+  - ar: الأَمْر
+    en: imperative
+    translit: al-amr
+    forbidden_en: [command (as the verb form)]
+  - ar: حُرُوفُ المُضَارَعَة
+    en: imperfect prefixes
+    translit: ḥurūf al-muḍāraʿa
+  - ar: النَّوَاصِب
+    en: subjunctive particles
+    translit: al-nawāṣib
+  - ar: الجَوَازِم
+    en: jussive particles
+    translit: al-jawāzim
+  - ar: الأَفْعَالُ الخَمْسَة
+    en: the five verb forms
+    translit: al-afʿāl al-khamsa
+  # ---- particles -------------------------------------------------------------
+  - ar: حَرْفُ جَرّ
+    en: preposition
+    translit: ḥarf jarr
+    forbidden_en: [genitive particle, particle of attraction]
+  - ar: حَرْفُ عَطْف
+    en: conjunction
+    translit: ḥarf ʿaṭf
+  - ar: حَرْفُ نِدَاء
+    en: vocative particle
+    translit: ḥarf nidāʾ
+  - ar: عَامِل
+    en: governing word
+    translit: ʿāmil
+    forbidden_en: [operator, regent]
+  - ar: مَعْمُول
+    en: governed word
+    translit: maʿmūl
+  - ar: البَصْرِيُّون
+    en: the Basrans
+    translit: al-Baṣriyyūn
+  - ar: الكُوفِيُّون
+    en: the Kufans
+    translit: al-Kūfiyyūn

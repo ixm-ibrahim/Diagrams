@@ -1,0 +1,150 @@
+# Bibliography. Keys are referenced from concept front matter as {ref: <key>}.
+# Turath books are cited by turath_id; see DECISIONS.md §10 for excerpt policy.
+sources:
+  ajurrumiyya:
+    title_ar: مَتْنُ الآجُرُّومِيَّة
+    title_en: al-Ajurrumiyya (the matn)
+    author_ar: ابْنُ آجُرُّوم
+    author_en: Ibn Ajurrum
+    died_ah: 723
+    turath_id: 11371
+    kind: matn
+    tier: A
+    licence: public domain (matn text; edition apparatus excluded)
+    excerpt_policy: full
+  alfiyya:
+    title_ar: أَلْفِيَّةُ ابْنِ مَالِك
+    title_en: Alfiyyat Ibn Malik
+    author_ar: ابْنُ مَالِك
+    author_en: Ibn Malik
+    died_ah: 672
+    turath_id: 356
+    kind: matn
+    tier: A
+    licence: public domain (matn text; al-Qasim edition apparatus excluded)
+    excerpt_policy: full
+    note_en: Book 356 carries a bayt-number map (1..1002) to records.
+  qatr-al-nada:
+    title_ar: مَتْنُ قَطْرِ النَّدَى وَبَلِّ الصَّدَى
+    title_en: Qatr al-Nada (the matn)
+    author_ar: ابْنُ هِشَام
+    author_en: Ibn Hisham
+    died_ah: 761
+    turath_id: 11376
+    kind: matn
+    tier: A
+    licence: public domain
+    excerpt_policy: full
+  sharh-qatr:
+    title_ar: شَرْحُ قَطْرِ النَّدَى
+    title_en: Sharh Qatr al-Nada
+    author_ar: ابْنُ هِشَام
+    author_en: Ibn Hisham
+    died_ah: 761
+    turath_id: 6970
+    kind: sharh
+    tier: A
+    licence: public domain (edition apparatus excluded)
+    excerpt_policy: short
+  ibn-aqil:
+    title_ar: شَرْحُ ابْنِ عَقِيل عَلَى الأَلْفِيَّة
+    title_en: Sharh Ibn Aqil on the Alfiyya
+    author_ar: ابْنُ عَقِيل
+    author_en: Ibn Aqil
+    died_ah: 769
+    turath_id: 9904
+    kind: sharh
+    tier: A
+    licence: public domain (edition apparatus excluded)
+    excerpt_policy: short
+  mughni:
+    title_ar: مُغْنِي اللَّبِيب
+    title_en: Mughni al-Labib
+    author_ar: ابْنُ هِشَام
+    author_en: Ibn Hisham
+    died_ah: 761
+    turath_id: 6972
+    kind: classical
+    tier: A
+    licence: public domain (edition apparatus excluded)
+    excerpt_policy: short
+  jami-al-durus:
+    title_ar: جَامِعُ الدُّرُوسِ العَرَبِيَّة
+    title_en: Jami al-Durus al-Arabiyya
+    author_ar: مُصْطَفَى الغَلَايِينِي
+    author_en: Mustafa al-Ghalayini
+    died_ah: 1364
+    turath_id: 3284
+    kind: modern
+    tier: B
+    licence: copyrighted edition; paraphrase and cite the page
+    excerpt_policy: paraphrase
+  nahw-wafi:
+    title_ar: النَّحْوُ الوَافِي
+    title_en: al-Nahw al-Wafi
+    author_ar: عَبَّاس حَسَن
+    author_en: Abbas Hasan
+    died_ah: 1398
+    turath_id: 10641
+    kind: modern
+    tier: B
+    licence: copyrighted; paraphrase and cite the page
+    excerpt_policy: paraphrase
+  hidayat-al-nahw:
+    title_ar: هِدَايَةُ النَّحْو
+    title_en: Hidayat al-Nahw (English outline, ejtaal.net FreeMind export)
+    kind: web
+    tier: A
+    licence: outline of a classical text; the English wording is the site's, paraphrase only
+    excerpt_policy: paraphrase
+    url: https://ejtaal.net/hidayatun-nahw/hidayatu-nahw.mm.html
+    retrieved: 2026-10-27
+    note_en: Evident backbone of the old map's i'rab regions; about 35 TODO placeholders of its own.
+  lao-grammar-intro:
+    title_en: learnarabiconline.com, Arabic Grammar Introduction
+    kind: web
+    tier: C
+    licence: copyrighted tutorial; paraphrase only
+    excerpt_policy: paraphrase
+    url: https://www.learnarabiconline.com/arabic-grammar-introduction/
+    retrieved: 2026-10-27
+  lao-plurals:
+    title_en: learnarabiconline.com, Arabic Plurals
+    kind: web
+    tier: C
+    licence: copyrighted tutorial; paraphrase only
+    excerpt_policy: paraphrase
+    url: https://www.learnarabiconline.com/arabic-plurals/
+    retrieved: 2026-10-27
+  lao-patterns:
+    title_en: learnarabiconline.com, Patterns in Arabic (reference list)
+    kind: web
+    tier: C
+    licence: copyrighted tutorial; paraphrase only
+    excerpt_policy: paraphrase
+    url: https://www.learnarabiconline.com/patterns-reference/
+    retrieved: 2026-10-27
+  wikipedia-harf-mana:
+    title_ar: حَرْفُ مَعْنًى (ويكيبيديا العربية)
+    title_en: Arabic Wikipedia, Harf ma'na (navbox taxonomy used as a checklist)
+    kind: encyclopedia
+    tier: D
+    licence: CC BY-SA 4.0
+    excerpt_policy: paraphrase
+    url: https://ar.wikipedia.org/wiki/حرف_معنى
+    retrieved: 2026-10-27
+  sarf-families-handout:
+    title_en: Sarf Families (2018 teaching handout, Forms II–X by weak-letter type)
+    kind: handout
+    tier: B
+    licence: unknown author; paraphrase only, do not embed
+    excerpt_policy: paraphrase
+    note_en: Arabic/Sources/sarf-families.pdf; text not extractable, re-type.
+  dar-ul-huda-sarf-summary:
+    title_en: Arabic Morphology Summary (Dar-ul-Huda handout, 2018)
+    author_en: Mohammed Ougradar
+    kind: handout
+    tier: B
+    licence: institutional handout; paraphrase only, do not embed
+    excerpt_policy: paraphrase
+    note_en: Arabic/Sources/sarf-summary-table.pdf; Indo-Pak terminology (gardaan, pesh/zabar/zer).
