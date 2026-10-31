@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% block main %}
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ href('') }}">Map</a></li><li aria-current="page">Outline</li></ol></nav>
+<header class="title-block"><h1>Outline</h1>
+<p class="summary">The whole map along its spine, open through the chapters. Every item is a link; the tree works without JavaScript, and with it remembers what you opened.</p></header>
+<nav class="full-outline" aria-label="Full outline">{{ m.tree(full_outline) }}</nav>
+{% endblock %}

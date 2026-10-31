@@ -1,0 +1,145 @@
+# Signs of declension by word type. Rendered as the table page for the concept
+# alamat-al-irab; the rows follow the Ajurrumiyya's fasl al-murabat and the
+# three exceptions it lists, with the implied signs kept in rows of their own.
+id: alamat-al-irab
+title_ar: عَلَامَاتُ الإِعْرَاب
+title_en: Signs of declension
+legend_en: "Explicit signs are heard on the last letter. Implied signs (marked muqaddara) are understood but cannot appear: an alif carries no vowel, a wāw or yāʾ carries ḍamma and kasra only with difficulty, and a noun annexed to the first-person yāʾ already carries the kasra that the yāʾ demands. For nouns the third column is the genitive (jarr); for verbs it is the jussive (jazm), since nouns never take jazm and verbs never take jarr."
+provenance_en: "Author synthesis from the Ājurrūmiyya (باب معرفة علامات الإعراب) and Hidāyat al-Naḥw §إعراب الاسم"
+columns:
+  - {key: n, label_ar: الرَّقْم, label_en: "No."}
+  - {key: category_ar, label_ar: النَّوْع, label_en: Word type (Arabic), rtl: true}
+  - {key: category_en, label_en: Word type}
+  - {key: raf, label_ar: الرَّفْع, label_en: "Rafʿ (nominative or indicative)", rtl: true}
+  - {key: nasb, label_ar: النَّصْب, label_en: "Naṣb (accusative or subjunctive)", rtl: true}
+  - {key: jarr_or_jazm, label_ar: الجَرُّ أَوِ الجَزْم, label_en: "Jarr (genitive) for nouns, jazm (jussive) for verbs", rtl: true}
+  - {key: example_raf, label_ar: مِثَالُ الرَّفْع, label_en: Example in rafʿ, rtl: true}
+  - {key: example_nasb, label_ar: مِثَالُ النَّصْب, label_en: Example in naṣb, rtl: true}
+  - {key: example_jarr, label_ar: مِثَالُ الجَرِّ أَوِ الجَزْم, label_en: Example in jarr or jazm, rtl: true}
+  - {key: concept, label_en: Concept}
+  - {key: note_en, label_en: Note}
+rows:
+  - n: "1"
+    category_ar: المُفْرَدُ المُنْصَرِف
+    category_en: Triptote singular noun
+    raf: الضَّمَّة
+    nasb: الفَتْحَة
+    jarr_or_jazm: الكَسْرَة
+    example_raf: جَاءَ الطَّالِبُ
+    example_nasb: رَأَيْتُ الطَّالِبَ
+    example_jarr: مَرَرْتُ بِالطَّالِبِ
+    note_en: "The three primary vowels; every other sign in the table substitutes for one of them (or for the sukūn of jazm). Qurʾān: 1:2 (rafʿ), 108:1 (naṣb), 96:1 (jarr)."
+  - n: "2"
+    category_ar: جَمْعُ التَّكْسِيرِ المُنْصَرِف
+    category_en: Triptote broken plural
+    raf: الضَّمَّة
+    nasb: الفَتْحَة
+    jarr_or_jazm: الكَسْرَة
+    example_raf: جَاءَ الرِّجَالُ
+    example_nasb: رَأَيْتُ الرِّجَالَ
+    example_jarr: مَرَرْتُ بِالرِّجَالِ
+    note_en: "Declined exactly like the singular. Qurʾān: 24:37 (rafʿ, rijālun with tanwīn), 49:13 (naṣb, shuʿūban), 2:10 (jarr, qulūbihim)."
+  - n: "3"
+    category_ar: جَمْعُ المُؤَنَّثِ السَّالِم
+    category_en: Sound feminine plural
+    raf: الضَّمَّة
+    nasb: الكَسْرَةُ نِيَابَةً عَنِ الفَتْحَة
+    jarr_or_jazm: الكَسْرَة
+    example_raf: جَاءَتِ المُسْلِمَاتُ
+    example_nasb: رَأَيْتُ المُسْلِمَاتِ
+    example_jarr: مَرَرْتُ بِالمُسْلِمَاتِ
+    note_en: "The kasra stands in for the fatḥa in naṣb, so naṣb and jarr look alike; the first of the Ājurrūmiyya's three exceptions. Qurʾān: 4:34 (rafʿ), 3:190 (naṣb and jarr in one verse)."
+  - n: "4"
+    category_ar: المَمْنُوعُ مِنَ الصَّرْف
+    category_en: Diptote
+    raf: الضَّمَّةُ مِنْ غَيْرِ تَنْوِين
+    nasb: الفَتْحَة
+    jarr_or_jazm: الفَتْحَةُ نِيَابَةً عَنِ الكَسْرَة
+    example_raf: جَاءَ أَحْمَدُ
+    example_nasb: رَأَيْتُ أَحْمَدَ
+    example_jarr: مَرَرْتُ بِأَحْمَدَ
+    concept: mamnu-min-al-sarf
+    note_en: "No tanwīn; the fatḥa stands in for the kasra in jarr unless the noun takes the article or is annexed, when the kasra returns; the second exception. Qurʾān: 12:4 (rafʿ), 9:18 (naṣb), 16:123 (jarr)."
+  - n: "5"
+    category_ar: الأَسْمَاءُ الخَمْسَة
+    category_en: The five nouns
+    raf: الوَاوُ نِيَابَةً عَنِ الضَّمَّة
+    nasb: الأَلِفُ نِيَابَةً عَنِ الفَتْحَة
+    jarr_or_jazm: اليَاءُ نِيَابَةً عَنِ الكَسْرَة
+    example_raf: جَاءَ أَبُوكَ
+    example_nasb: رَأَيْتُ أَبَاكَ
+    example_jarr: مَرَرْتُ بِأَبِيكَ
+    note_en: "ab, akh, ḥam, fū and dhū (Ibn Mālik adds han, making six). Declined by letters only when singular, not diminutive, and annexed to something other than the first-person yāʾ. Qurʾān: 12:8 (rafʿ), 12:63 (naṣb), 12:4 (jarr)."
+  - n: "6"
+    category_ar: المُثَنَّى
+    category_en: Dual
+    raf: الأَلِفُ نِيَابَةً عَنِ الضَّمَّة
+    nasb: اليَاءُ نِيَابَةً عَنِ الفَتْحَة
+    jarr_or_jazm: اليَاءُ نِيَابَةً عَنِ الكَسْرَة
+    example_raf: جَاءَ الطَّالِبَانِ
+    example_nasb: رَأَيْتُ الطَّالِبَيْنِ
+    example_jarr: مَرَرْتُ بِالطَّالِبَيْنِ
+    note_en: "The yāʾ of the dual follows a fatḥa and its nūn carries a kasra; kilā, kiltā, ithnāni and ithnatāni follow it. Qurʾān: 55:50 (rafʿ), 18:32 (naṣb), 9:40 (jarr)."
+  - n: "7"
+    category_ar: جَمْعُ المُذَكَّرِ السَّالِم
+    category_en: Sound masculine plural
+    raf: الوَاوُ نِيَابَةً عَنِ الضَّمَّة
+    nasb: اليَاءُ نِيَابَةً عَنِ الفَتْحَة
+    jarr_or_jazm: اليَاءُ نِيَابَةً عَنِ الكَسْرَة
+    example_raf: جَاءَ المُسْلِمُونَ
+    example_nasb: رَأَيْتُ المُسْلِمِينَ
+    example_jarr: مَرَرْتُ بِالمُسْلِمِينَ
+    note_en: "The yāʾ of the plural follows a kasra and its nūn carries a fatḥa; the tens (ʿishrūna) and words such as ahlūna and sinūna are attached to it. Qurʾān: 2:5 (rafʿ), 2:195 (naṣb), 1:2 (jarr)."
+  - n: "8"
+    category_ar: المُضَارِعُ الصَّحِيحُ الآخِر
+    category_en: Sound-final imperfect verb
+    raf: الضَّمَّة
+    nasb: الفَتْحَة
+    jarr_or_jazm: السُّكُون
+    example_raf: يَكْتُبُ
+    example_nasb: لَنْ يَكْتُبَ
+    example_jarr: لَمْ يَكْتُبْ
+    note_en: "Verbs take jazm, never jarr, so the third column shows the jussive. Declined only when no nūn of emphasis is attached directly and no feminine plural nūn is attached. Qurʾān: 1:5 (rafʿ), 2:61 (naṣb), 112:3 (jazm)."
+  - n: "9"
+    category_ar: المُضَارِعُ المُعْتَلُّ الآخِر
+    category_en: Weak-final imperfect verb
+    raf: الضَّمَّةُ المُقَدَّرَة
+    nasb: الفَتْحَةُ الظَّاهِرَةُ عَلَى الوَاوِ وَاليَاءِ، وَالمُقَدَّرَةُ عَلَى الأَلِف
+    jarr_or_jazm: حَذْفُ حَرْفِ العِلَّة
+    example_raf: يَدْعُو، يَرْمِي، يَخْشَى
+    example_nasb: لَنْ يَدْعُوَ، لَنْ يَرْمِيَ، لَنْ يَخْشَى
+    example_jarr: لَمْ يَدْعُ، لَمْ يَرْمِ، لَمْ يَخْشَ
+    concept: irab-taqdiri
+    note_en: "The ḍamma is implied on all three weak letters (heaviness on wāw and yāʾ, impossibility on alif); the fatḥa appears on wāw and yāʾ and is implied on alif; the jussive drops the weak letter, the third exception. Qurʾān: 40:20 (rafʿ), 18:14 (naṣb), 9:18 (jazm)."
+  - n: "10"
+    category_ar: الأَفْعَالُ الخَمْسَة
+    category_en: The five verb forms
+    raf: ثُبُوتُ النُّون
+    nasb: حَذْفُ النُّون
+    jarr_or_jazm: حَذْفُ النُّون
+    example_raf: يَكْتُبُونَ
+    example_nasb: لَنْ يَكْتُبُوا
+    example_jarr: لَمْ يَكْتُبُوا
+    note_en: "The imperfect with the dual alif, the plural wāw or the second-person feminine yāʾ attached; naṣb and jazm look alike. Qurʾān: 3:92 (rafʿ and naṣb in one verse), 3:139 (jazm)."
+  - n: "11"
+    category_ar: المَقْصُورُ وَالمَنْقُوص
+    category_en: Shortened and deficient nouns (implied signs)
+    raf: الضَّمَّةُ المُقَدَّرَة
+    nasb: الفَتْحَةُ المُقَدَّرَةُ فِي المَقْصُورِ، وَالظَّاهِرَةُ فِي المَنْقُوص
+    jarr_or_jazm: الكَسْرَةُ المُقَدَّرَة
+    example_raf: جَاءَ الفَتَى وَالقَاضِي
+    example_nasb: رَأَيْتُ الفَتَى وَالقَاضِيَ
+    example_jarr: مَرَرْتُ بِالفَتَى وَالقَاضِي
+    concept: irab-taqdiri
+    note_en: "All three vowels are implied on the alif of the shortened noun (impossibility); on the yāʾ of the deficient noun the ḍamma and kasra are implied (heaviness) while the fatḥa appears; the indefinite deficient noun drops its yāʾ in rafʿ and jarr (qāḍin). Qurʾān: 2:2 and 13:7 (rafʿ), 91:8 (naṣb), 87:1 and 14:37 (jarr)."
+sources:
+  - {book_id: 11371, record_id: 3, volume: 1, printed_page: 6, kind: quoted, note: "the four signs of raf"}
+  - {book_id: 11371, record_id: 4, volume: 1, printed_page: 7, kind: quoted, note: "the five signs of nasb and the three of jarr"}
+  - {book_id: 11371, record_id: 5, volume: 1, printed_page: 8, kind: quoted, note: "the two signs of jazm; the two classes of declinable words"}
+  - {book_id: 11371, record_id: 6, volume: 1, printed_page: 9, kind: quoted, note: "the summary by word type and the three exceptions"}
+  - {book_id: 356, record_id: 106, volume: 1, printed_page: 108, kind: quoted, note: "Alfiyya 25-31"}
+  - {book_id: 356, record_id: 107, volume: 1, printed_page: 109, kind: quoted, note: "Alfiyya 32-37"}
+  - {book_id: 356, record_id: 108, volume: 1, printed_page: 110, kind: quoted, note: "Alfiyya 38-41"}
+  - {book_id: 356, record_id: 109, volume: 1, printed_page: 111, kind: quoted, note: "Alfiyya 42-46"}
+  - {book_id: 356, record_id: 110, volume: 1, printed_page: 112, kind: quoted, note: "Alfiyya 47-50"}
+  - {ref: hidayat-al-nahw, locator: "إعراب الاسم", kind: paraphrased}

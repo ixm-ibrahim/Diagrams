@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% block main %}
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ href('') }}">Map</a></li><li aria-current="page">{{ p.title_en }}</li></ol></nav>
+<header class="title-block">
+<h1 class="title"><span lang="ar" dir="rtl">{{ p.title_ar }}</span> <span class="en">{{ p.title_en }}</span></h1>
+<p class="badges"><span class="badge level">Level {{ p.level }} · {{ LEVEL_LABELS[p.level] }}</span> <span class="badge">{{ p.steps|length }} steps</span></p>
+<p class="summary">{{ p.description|bi }}</p>
+</header>
+<ol class="path-steps">
+{% for s in p.steps %}
+<li><a href="{{ href(s.path) }}" class="card kind-{{ KIND_GROUP[s.node.kind] }}"><span class="card-title"><span class="step-n">{{ s.n }}</span> {{ m.ar_en(s.node) }}</span>{% if s.note %}<small class="sum">{{ s.note|bi }}</small>{% endif %}</a></li>
+{% endfor %}
+</ol>
+<p><a class="button" href="{{ href(p.steps[0].path) }}">Begin with step 1</a></p>
+{% endblock %}

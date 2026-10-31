@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% block main %}
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ href('') }}">Map</a></li><li><a href="{{ url(domain.id) }}">{{ domain.en }}</a></li><li aria-current="page">Review copy</li></ol></nav>
+<header class="title-block">
+<h1 class="title"><span lang="ar" dir="rtl">{{ domain.ar }}</span> <span class="en">{{ domain.en }}: review copy</span></h1>
+<p class="summary">Every concept of this domain in reading order, everything open, Arabic at 24 px, for a teacher's red pen. {{ concepts|length }} concepts. Print with the browser; the page carries its own print stylesheet.</p>
+<p class="meta no-print"><a href="{{ href('d/' ~ domain.id ~ '/') }}">Chapter map</a> · <a href="{{ href('_status.html') }}">Status</a></p>
+</header>
+{% for c in concepts %}
+<article class="review-item kind-{{ KIND_GROUP[c.kind] }}" id="{{ c.id }}">
+<header class="title-block">
+<h2 class="title"><span lang="ar" dir="rtl">{{ c.ar }}</span> <span class="en">{{ c.en }}</span></h2>
+<p class="translit"><i lang="ar-Latn">{{ c.translit }}</i> · <code>{{ c.id }}</code>{% if c.spine %} · {% for n in c.spine %}{{ n.en }}{% if not loop.last %} › {% endif %}{% endfor %}{% endif %}</p>
+{{ m.badges(c.kind, c.status, c.level) }}
+{% if c.summary %}<p class="summary">{{ c.summary|bi }}</p>{% endif %}
+</header>
+{{ m.concept_body(c, review=true) }}
+{% if c.sources %}<section class="sec concept-sources"><h3>Sources</h3>{{ m.sources(c.sources) }}</section>{% endif %}
+<p class="review-notes" aria-hidden="true">Notes: ____________________________________________________________________</p>
+</article>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% block main %}
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ href('') }}">Map</a></li><li aria-current="page">Facets</li></ol></nav>
+<header class="title-block"><h1>Browse by facet</h1>
+<p class="summary">The old map's three organising principles (by category, by final vowel, by sign and function) are generated views over one set of facets. Only values present in the content are listed.</p></header>
+{% for f in facets %}
+<section class="sec facet-group"><h2>{{ f.label }}</h2>
+<ul class="chips">{% for v in f['values'] %}<li><a class="chip facet" href="{{ href(v.path) }}">{% if v.ar %}<span lang="ar" dir="rtl">{{ v.ar }}</span> {% endif %}<span class="en">{{ v.en }}</span> <small>{{ v.count }}</small></a></li>{% endfor %}</ul>
+</section>
+{% else %}
+<p>No facets assigned yet.</p>
+{% endfor %}
+{% endblock %}

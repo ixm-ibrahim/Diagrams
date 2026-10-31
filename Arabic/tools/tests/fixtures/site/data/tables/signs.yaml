@@ -1,0 +1,13 @@
+id: signs
+title_ar: عَلَامَاتُ الإِعْرَاب
+title_en: Signs of declension
+legend_en: Explicit signs only.
+columns:
+  - {key: case, label_ar: الحَالَة, label_en: Case, rtl: true}
+  - {key: sign, label_ar: العَلَامَة, label_en: Sign, rtl: true}
+  - {key: example, label_en: Example, rtl: true}
+rows:
+  - {case: رَفْع, sign: الضَّمَّة, example: كِتَابٌ, concept: ism}
+  - {case: نَصْب, sign: الفَتْحَة, example: كِتَابًا, concept: ism, note_en: accusative}
+sources:
+  - {ref: test-matn, kind: paraphrased}

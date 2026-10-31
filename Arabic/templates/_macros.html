@@ -1,0 +1,180 @@
+{# Shared macros. Imported "with context" so url(), href(), rel and the label tables are visible. #}
+
+{% macro ar_en(node) -%}
+<span lang="ar" dir="rtl">{{ node.ar }}</span> <span class="en">{{ node.en }}</span>
+{%- endmacro %}
+
+{% macro chip(node, cls='') -%}
+<a class="chip kind-{{ KIND_GROUP[node.kind] }}{% if STATUS_GROUP[node.status] == 'stub' %} is-stub{% endif %}{% if cls %} {{ cls }}{% endif %}" href="{{ url(node.id) }}">{{ ar_en(node) }}</a>
+{%- endmacro %}
+
+{% macro badges(kind, status, level) -%}
+<p class="badges">
+<span class="badge kind-{{ KIND_GROUP[kind] }}">{{ KIND_LABELS[kind] }}</span>
+<span class="badge status-{{ STATUS_GROUP[status] }}">{{ STATUS_LABELS[status] }}{% if status == 'verified' %} ✓{% endif %}</span>
+<span class="badge level">Level {{ level }} · {{ LEVEL_LABELS[level] }}</span>
+</p>
+{%- endmacro %}
+
+{% macro refchip(ref) -%}
+{% if ref %}{% if ref.get('href') %}<a class="ref {{ ref.kind }}" href="{{ ref.href }}">{{ ref.label }}</a>{% else %}<span class="ref {{ ref.kind }}">{{ ref.label }}</span>{% endif %}{% endif %}
+{%- endmacro %}
+
+{% macro examples(items) -%}
+<ul class="examples">
+{% for e in items %}
+<li><span lang="ar" dir="rtl">{{ e.ar }}</span> — {{ e.en|bi }}{% if e.ref %} {{ refchip(e.ref) }}{% endif %}{% if e.note %} <small class="note">{{ e.note|bi }}</small>{% endif %}</li>
+{% endfor %}
+</ul>
+{%- endmacro %}
+
+{# groups: build.Builder.source_groups(); consecutive citations of one book share a heading. #}
+{% macro sources(groups) -%}
+<ul class="sources">
+{% for g in groups %}{% set s = g.head %}
+<li>{% if s.title_ar %}<span lang="ar" dir="rtl">{{ s.title_ar }}</span> {% endif %}<cite>{{ s.title }}</cite>{% if s.author %}, {{ s.author }}{% if s.died_ah %} (d. {{ s.died_ah }} AH){% endif %}{% endif %}{% if s.turath %}, Turath book {{ s.book_id }}{% endif %} <span class="src-kind">{{ s.kind }}</span>
+{% if g['items']|length == 1 %}{% if s.locus %}<br>{{ s.locus|bi }}{% endif %}{% if s.note %}{{ ': ' if s.locus else '' }}<small>{{ s.note|bi }}</small>{% endif %}{% else %}<ul class="loci">{% for it in g['items'] %}<li>{{ it.locus|bi }}{% if it.note %}: <small>{{ it.note|bi }}</small>{% endif %}</li>{% endfor %}</ul>{% endif %}</li>
+{% endfor %}
+</ul>
+{%- endmacro %}
+
+{% macro irab_table(rows) -%}
+<div class="table-wrap"><table class="irab">
+<caption class="visually-hidden">Iʿrāb of the examples</caption>
+<thead><tr><th scope="col">Sentence</th><th scope="col">Word</th><th scope="col">Role</th><th scope="col">Case / mood</th><th scope="col">Sign</th><th scope="col">Type</th><th scope="col">Reason</th></tr></thead>
+<tbody>
+{% for r in rows %}
+<tr><td lang="ar" dir="rtl">{{ r.sentence }}</td><td lang="ar" dir="rtl"><b>{{ r.word }}</b></td><td><span lang="ar" dir="rtl">{{ r.role }}</span>{% if r.role_en %} <small>{{ r.role_en }}</small>{% endif %}</td><td><span lang="ar" dir="rtl">{{ r.case }}</span>{% if r.case_en %} <small>{{ r.case_en }}</small>{% endif %}</td><td lang="ar" dir="rtl">{{ r.sign }}</td><td><span lang="ar" dir="rtl">{{ r.sign_type }}</span>{% if r.sign_type_en %} <small>{{ r.sign_type_en }}</small>{% endif %}</td><td>{% if r.reason %}<span lang="ar" dir="rtl">{{ r.reason }}</span>{% endif %}{% if r.reason_en %}<small class="block">{{ r.reason_en|bi }}</small>{% endif %}</td></tr>
+{% endfor %}
+</tbody></table></div>
+{%- endmacro %}
+
+{% macro data_table(table) -%}
+{% if table.legend %}<p class="legend">{{ table.legend|bi }}</p>{% endif %}
+<div class="table-wrap"><table class="data">
+<thead><tr>{% for col in table.columns %}<th scope="col">{% if col.label_ar %}<span lang="ar" dir="rtl">{{ col.label_ar }}</span><br>{% endif %}<small>{{ col.label_en }}</small></th>{% endfor %}</tr></thead>
+<tbody>
+{% for row in table.rows %}
+<tr>{% for cell in row %}<td{% if cell.rtl %} lang="ar" dir="rtl"{% endif %}>{% if cell.link %}<a href="{{ href(cell.link) }}">{{ cell.text }}</a>{% elif cell.rtl %}{{ cell.text }}{% else %}{{ cell.text|bi }}{% endif %}</td>{% endfor %}</tr>
+{% endfor %}
+</tbody></table></div>
+{% if table.provenance %}<p class="provenance">{{ table.provenance|bi }}</p>{% endif %}
+{%- endmacro %}
+
+{% macro list_items(lst) -%}
+<ol class="list-items">
+{% for it in lst['items'] %}
+<li>{% if it.link %}<a href="{{ href(it.link) }}" lang="ar" dir="rtl">{{ it.ar }}</a>{% else %}<span lang="ar" dir="rtl">{{ it.ar }}</span>{% endif %}{% if it.en %} <span class="en">{{ it.en|bi }}</span>{% endif %}{% if it.note %} <small class="note">{{ it.note|bi }}</small>{% endif %}</li>
+{% endfor %}
+</ol>
+{%- endmacro %}
+
+{% macro tree(nodes) -%}
+<ul class="tree" role="list">
+{% for n in nodes %}
+<li{% if n.current %} class="current"{% endif %}>
+{% if n.children is not none %}
+<details data-id="{{ n.id }}"{% if n.open %} open{% endif %}{% if n.lazy %} data-lazy="{{ n.id }}"{% endif %}><summary><a href="{{ url(n.id) }}"{% if n.current %} aria-current="page"{% endif %}>{{ ar_en(n) }}</a></summary>
+{% if n.lazy %}<ul class="tree" role="list"><li class="more"><a href="{{ href('outline.html') }}?expand={{ n.id }}">Show all …</a></li></ul>{% else %}{{ tree(n.children) }}{% endif %}
+</details>
+{% else %}
+<a class="leaf" href="{{ url(n.id) }}"{% if n.current %} aria-current="page"{% endif %}>{{ ar_en(n) }}</a>
+{% endif %}
+</li>
+{% endfor %}
+</ul>
+{%- endmacro %}
+
+{% macro concept_body(c, review=false) -%}
+{% set open = c.open or review %}
+{% set h = 'h3' if review else 'h2' %}
+{# Review pages concatenate many concepts, so every id (and the #meaning-N anchors) is namespaced there. #}
+{% set pfx = c.id ~ '-' if review else '' %}
+<section class="sec definition" id="{{ pfx }}definition">
+<{{ h }}>Definition</{{ h }}>
+{% if c.definition_ar %}<p class="def-ar" lang="ar" dir="rtl">{{ c.definition_ar }}</p>{% endif %}
+{% if c.definition_en %}<p class="def-en">{{ c.definition_en|bi }}</p>{% endif %}
+{% if c.definition_rest %}<div class="md">{{ c.definition_rest }}</div>{% endif %}
+</section>
+{% if c.table %}
+<section class="sec" id="{{ pfx }}table"><{{ h }}>{{ c.table.title_en }}</{{ h }}>{{ data_table(c.table) }}<p><a href="{{ href(c.table.path) }}">Open the table on its own page</a></p></section>
+{% endif %}
+{% if c.list %}
+<section class="sec" id="{{ pfx }}list"><{{ h }}>{{ c.list.title_en }}</{{ h }}>{{ list_items(c.list) }}</section>
+{% endif %}
+{% for s in c.sections if s.name in ('Rules', 'Types', 'Contexts', 'Caveats') %}
+<details class="sec" id="{{ pfx }}{{ s.slug }}"{% if open %} open{% endif %}><summary><{{ h }}>{{ s.name }}</{{ h }}></summary><div class="sec-body md">{{ s.html }}</div></details>
+{% endfor %}
+{% if c.steps %}
+<details class="sec" id="{{ pfx }}steps"{% if open %} open{% endif %}><summary><{{ h }}>Steps</{{ h }}></summary>
+<ol class="steps">
+{% for s in c.steps %}
+<li><p class="step-en">{{ s.text_en|bi }}</p>{% if s.text_ar %}<p class="step-ar" lang="ar" dir="rtl">{{ s.text_ar }}</p>{% endif %}{% if s.example_ar or s.example_en %}<p class="step-ex">{% if s.example_ar %}<span lang="ar" dir="rtl">{{ s.example_ar }}</span>{% endif %}{% if s.example_ar and s.example_en %} <span class="dash" aria-hidden="true">—</span> {% endif %}{% if s.example_en %}<span class="en">{{ s.example_en|bi }}</span>{% endif %}</p>{% endif %}</li>
+{% endfor %}
+</ol></details>
+{% endif %}
+{% if c.meanings %}
+<section class="sec" id="{{ pfx }}meanings"><{{ h }}>Meanings <small>({{ c.meanings|length }})</small></{{ h }}>
+<ol class="meanings">
+{% for mn in c.meanings %}
+<li id="{{ pfx }}meaning-{{ mn.n }}"><details{% if open %} open{% endif %}><summary><span class="n">{{ mn.n }}.</span> <span lang="ar" dir="rtl">{{ mn.label_ar }}</span> <span class="en">{{ mn.label_en }}</span></summary>
+<div class="sec-body">
+{% if mn.conditions %}<ul class="conditions">{% for cnd in mn.conditions %}<li>{{ cnd|bi }}</li>{% endfor %}</ul>{% endif %}
+{% if mn.test %}<p class="test">Test: substitute <mark lang="ar" dir="rtl">{{ mn.test.substitute }}</mark> <span class="en">({{ mn.test.gloss|bi }})</span></p>{% endif %}
+{% if mn.examples %}{{ examples(mn.examples) }}{% endif %}
+{% if mn.overlaps %}<p class="overlaps">Overlaps with {% for o in mn.overlaps %}<a href="#{{ pfx }}meaning-{{ o }}">{{ o }}</a>{% if not loop.last %}, {% endif %}{% endfor %}.</p>{% endif %}
+{% if mn.frequency_note %}<p class="frequency">{{ mn.frequency_note|bi }}</p>{% endif %}
+{% if mn.khilaf %}<p class="khilaf-note"><b>Khilāf.</b> {{ mn.khilaf|bi }}</p>{% endif %}
+</div></details></li>
+{% endfor %}
+</ol></section>
+{% endif %}
+{% if c.minimal_pairs %}
+<section class="sec" id="{{ pfx }}pairs"><{{ h }}>Minimal pair{% if c.minimal_pairs|length > 1 %}s{% endif %}</{{ h }}>
+{% for mp in c.minimal_pairs %}
+<div class="pair">
+<div class="side"><p lang="ar" dir="rtl">{{ mp.a.ar }}</p><p class="en">{{ mp.a.en|bi }}</p>{% if mp.a.analysis %}<p class="analysis">{{ mp.a.analysis|bi }}</p>{% endif %}</div>
+<div class="side"><p lang="ar" dir="rtl">{{ mp.b.ar }}</p><p class="en">{{ mp.b.en|bi }}</p>{% if mp.b.analysis %}<p class="analysis">{{ mp.b.analysis|bi }}</p>{% endif %}</div>
+<p class="point">{{ mp.point|bi }}</p>
+</div>
+{% endfor %}
+</section>
+{% endif %}
+{% if c.examples %}
+<section class="sec" id="{{ pfx }}examples"><{{ h }}>Examples</{{ h }}>{{ examples(c.examples) }}</section>
+{% endif %}
+{% if c.irab or c.section_html.get('Iʿrāb') %}
+<details class="sec" id="{{ pfx }}irab"{% if open %} open{% endif %}><summary><{{ h }}>Iʿrāb</{{ h }}></summary><div class="sec-body">
+{% if c.irab %}{{ irab_table(c.irab) }}{% endif %}
+{% if c.section_html.get('Iʿrāb') %}<div class="md">{{ c.section_html['Iʿrāb'] }}</div>{% endif %}
+</div></details>
+{% endif %}
+{% if c.section_html.get('Notes') %}
+<details class="sec" id="{{ pfx }}notes"{% if open %} open{% endif %}><summary><{{ h }}>Notes</{{ h }}></summary><div class="sec-body md">{{ c.section_html['Notes'] }}</div></details>
+{% endif %}
+{% if c.khilaf or c.section_html.get('Khilāf') %}
+<details class="sec" id="{{ pfx }}khilaf"{% if open %} open{% endif %}><summary><{{ h }}>Khilāf</{{ h }}></summary><div class="sec-body">
+{% for k in c.khilaf %}
+<div class="khilaf"><p class="claim">{{ k.claim|bi }}</p>
+<ul class="positions">
+{% for p in k.positions %}
+<li><p class="holder" lang="ar" dir="rtl">{{ p.holder }}</p><p class="view">{{ p.view|bi }}</p>{% if p.source %}<small class="src">{{ p.source.title }}{% if p.source.turath %}, book {{ p.source.book_id }}{% if p.source.record_id %} record {{ p.source.record_id }}{% endif %}{% endif %}{% if p.source.page %}, p. {{ p.source.page }}{% endif %}</small>{% endif %}</li>
+{% endfor %}
+</ul></div>
+{% endfor %}
+{% if c.section_html.get('Khilāf') %}<div class="md">{{ c.section_html['Khilāf'] }}</div>{% endif %}
+</div></details>
+{% endif %}
+{% if c.mnemonics or c.section_html.get('Mnemonics') %}
+<details class="sec" id="{{ pfx }}mnemonics"{% if open %} open{% endif %}><summary><{{ h }}>Mnemonics</{{ h }}></summary><div class="sec-body">
+{% if c.mnemonics %}<ul class="mnemonics">{% for mn in c.mnemonics %}<li>{% if mn.text_ar %}<span class="big" lang="ar" dir="rtl">{{ mn.text_ar }}</span> {% endif %}<b>{{ mn.text_en|bi }}</b><br>{{ mn.explains|bi }}</li>{% endfor %}</ul>{% endif %}
+{% if c.section_html.get('Mnemonics') %}<div class="md">{{ c.section_html['Mnemonics'] }}</div>{% endif %}
+</div></details>
+{% endif %}
+{% if c.see_also or c.see_also_html %}
+<details class="sec" id="{{ pfx }}see-also"{% if open %} open{% endif %}><summary><{{ h }}>See also</{{ h }}></summary><div class="sec-body">
+{% if c.see_also %}<ul class="see-also">{% for it in c.see_also %}<li>{{ chip(it.node) }}{% if it.desc %} <span class="desc">{{ it.desc|bi }}</span>{% endif %}</li>{% endfor %}</ul>{% endif %}
+{% if c.see_also_html %}<div class="md">{{ c.see_also_html }}</div>{% endif %}
+</div></details>
+{% endif %}
+{%- endmacro %}

@@ -1,0 +1,46 @@
+/* Design tokens (DECISIONS §8). Eight semantic colours: five kind groups, three status groups.
+   Dark values are declared twice on purpose: once for the system preference (unless the reader
+   forced light) and once for an explicit data-theme="dark". A forced theme also pins
+   color-scheme so native controls, scrollbars and <details> markers follow the palette. */
+:root {
+  color-scheme: light dark;
+  --bg: #fffdf9;
+  --fg: #1f1a17;
+  --muted: #5a524c;
+  --line: #d9d2c9;
+  --brand: #800000;
+  --link: #7a1f1f;
+  --focus: #1a5fb4;
+  --mark: #fff0a6;
+  --k-structure: #3b4d8a;
+  --k-concept: #2f6b3a;
+  --k-particle: #8a4b11;
+  --k-data: #0f6b7a;
+  --k-device: #6b3d8a;
+  --s-stub: #6b6b6b;
+  --s-draft: #8a6200;
+  --s-done: #1f7a3a;
+  --font-ar: "Noto Naskh Arabic", "Scheherazade New", "Amiri", "Traditional Arabic", "Segoe UI", Tahoma, serif;
+  --font-latin: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --ar-size: 1.2em;
+  --ar-lh: 1.9;
+  --title-ar: clamp(28px, 6vw, 32px);
+  --gutter: 16px;
+  --tap: 44px;
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #15130f; --fg: #f1ebe2; --muted: #b9b0a4; --line: #3d3730;
+  --link: #f2a8a8; --focus: #7fb3ff; --mark: #5a4b00;
+  --k-structure: #aab8f2; --k-concept: #9fd3a8; --k-particle: #f0b07a; --k-data: #86d0dc; --k-device: #cfa9f0;
+  --s-stub: #a8a8a8; --s-draft: #f0c866; --s-done: #8fd9a3;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15130f; --fg: #f1ebe2; --muted: #b9b0a4; --line: #3d3730;
+    --link: #f2a8a8; --focus: #7fb3ff; --mark: #5a4b00;
+    --k-structure: #aab8f2; --k-concept: #9fd3a8; --k-particle: #f0b07a; --k-data: #86d0dc; --k-device: #cfa9f0;
+    --s-stub: #a8a8a8; --s-draft: #f0c866; --s-done: #8fd9a3;
+  }
+}

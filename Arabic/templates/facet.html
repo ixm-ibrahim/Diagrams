@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% block main %}
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ href('') }}">Map</a></li><li><a href="{{ href('f/') }}">Facets</a></li><li>{{ facet.label }}</li><li aria-current="page">{{ value.en }}</li></ol></nav>
+<header class="title-block">
+<h1 class="title">{% if value.ar %}<span lang="ar" dir="rtl">{{ value.ar }}</span> {% endif %}<span class="en">{{ facet.label }}: {{ value.en }}</span></h1>
+<p class="meta">{{ value.count }} concept{{ 's' if value.count != 1 }}, grouped by chapter.</p>
+</header>
+{% for g in groups %}
+<section class="sec"><h2>{{ g.chapter }}</h2>
+<ul class="cards">{% for k in g['items'] %}<li><a href="{{ url(k.id) }}" class="card kind-{{ KIND_GROUP[k.kind] }} status-{{ STATUS_GROUP[k.status] }}"><span class="card-title">{{ m.ar_en(k) }}</span>{% if k.summary %}<small class="sum">{{ k.summary|bi }}</small>{% endif %}</a></li>{% endfor %}</ul>
+</section>
+{% endfor %}
+{% endblock %}

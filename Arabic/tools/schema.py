@@ -610,7 +610,7 @@ class Domains(StrictModel):
 # Small text utilities shared by tools
 # --------------------------------------------------------------------------- #
 
-_DIACRITICS_RE = re.compile(r"[ؐ-ًؚ-ٰٟۖ-ۭـ]")
+_DIACRITICS_RE = re.compile("[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]")
 
 
 def strip_diacritics(s: str) -> str:

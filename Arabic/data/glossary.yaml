@@ -189,7 +189,7 @@ terms:
     translit: mufrad
   - ar: مُثَنًّى
     en: dual
-    translit: muthannā
+    translit: muthanná
   - ar: جَمْع
     en: plural
     translit: jamʿ
@@ -219,9 +219,11 @@ terms:
     en: primitive (underived) noun
     translit: jāmid
     forbidden_en: [frozen, solid, primary noun]
+    concept: ism-jamid
   - ar: مُشْتَقّ
     en: derived noun
     translit: mushtaqq
+    concept: ism-mushtaqq
   - ar: مَصْدَر
     en: verbal noun
     translit: maṣdar
@@ -253,6 +255,7 @@ terms:
     en: diptote
     translit: al-mamnūʿ min al-ṣarf
     forbidden_en: [non-declinable, triptote-less]
+    concept: mamnu-min-al-sarf
   - ar: المُنْصَرِف
     en: triptote (fully declinable noun)
     translit: al-munṣarif
@@ -305,3 +308,467 @@ terms:
   - ar: الكُوفِيُّون
     en: the Kufans
     translit: al-Kūfiyyūn
+  - ar: الجُمْهُور
+    en: the majority (of grammarians)
+    translit: al-jumhūr
+    note_en: Used as a khilāf holder.
+  # ---- domains ----------------------------------------------------------------
+  - ar: النَّحْو
+    en: Syntax
+    translit: al-naḥw
+    forbidden_en: ["grammar (alone, when naḥw specifically is meant)"]
+    note_en: Domain term. Covers declension and indeclinability of the word in composition.
+    concept: nahw
+  - ar: الصَّرْف
+    en: Morphology
+    translit: al-ṣarf
+    forbidden_en: [conjugation (for the science), etymology]
+    note_en: "Domain term. Synonym in the sources: التَّصْرِيف."
+    concept: sarf
+  # ---- iʿrāb, continued -----------------------------------------------------
+  - ar: المُعْرَبَات
+    en: declinable words
+    translit: al-muʿrabāt
+    note_en: Category heading; plural of muʿrab.
+    concept: muarabat
+  - ar: المَبْنِيَّات
+    en: indeclinable words
+    translit: al-mabniyyāt
+    forbidden_en: [fixed words, built words, uninflected words]
+    note_en: Category heading; plural of mabnī.
+    concept: mabniyyat
+  - ar: الإِعْرَابُ اللَّفْظِيّ
+    en: explicit declension
+    translit: al-iʿrāb al-lafẓī
+    forbidden_en: [verbal declension, phonetic declension, overt declension]
+    concept: irab-lafzi
+  - ar: الإِعْرَابُ التَّقْدِيرِيّ
+    en: implied declension
+    translit: al-iʿrāb al-taqdīrī
+    forbidden_en: [assumed declension, virtual declension, estimated declension]
+    concept: irab-taqdiri
+  - ar: الإِعْرَابُ المَحَلِّيّ
+    en: positional declension
+    translit: al-iʿrāb al-maḥallī
+    note_en: The declension of an indeclinable word by its position.
+  - ar: عَلَامَاتُ الإِعْرَاب
+    en: signs of declension
+    translit: ʿalāmāt al-iʿrāb
+    forbidden_en: [case markers, case endings]
+    note_en: Plural of عَلَامَةُ الإِعْرَاب.
+    concept: alamat-al-irab
+  - ar: التَّعَذُّر
+    en: impossibility (of showing the vowel)
+    translit: al-taʿadhdhur
+    note_en: Reason key for the implied signs on a final alif (the shortened noun).
+  - ar: الثِّقَل
+    en: heaviness (of the vowel on wāw or yāʾ)
+    translit: al-thiqal
+    forbidden_en: [weight]
+    note_en: Reason key for the implied ḍamma and kasra on a final wāw or yāʾ (the deficient noun).
+  - ar: حَرَكَةُ المُنَاسَبَة
+    en: vowel of agreement (with the first-person yāʾ)
+    translit: ḥarakat al-munāsaba
+    note_en: The kasra that precedes the first-person yāʾ; in the formula اِشْتِغَالُ المَحَلِّ بِحَرَكَةِ المُنَاسَبَة.
+  - ar: المُضَافُ إِلَى يَاءِ المُتَكَلِّم
+    en: noun annexed to the first-person yāʾ
+    translit: al-muḍāf ilá yāʾ al-mutakallim
+    concept: mudaf-ila-ya-al-mutakallim
+  # ---- iʿrāb role keys (irab[].role) ---------------------------------------
+  - ar: اِسْمٌ مَجْرُور
+    en: noun in the genitive (after a preposition)
+    translit: ism majrūr
+    note_en: Role key for the noun governed by a preposition; the case term stays مَجْرُور.
+  - ar: فِعْلٌ مُضَارِع
+    en: imperfect verb
+    translit: fiʿl muḍāriʿ
+    note_en: Role key used when the analysed word is the verb itself and case_or_mood is its mood; the concept term stays المُضَارِع.
+  - ar: فِعْلٌ مَاضٍ
+    en: perfect verb
+    translit: fiʿl māḍin
+    note_en: Role key; the concept term stays المَاضِي.
+  - ar: فِعْلُ أَمْر
+    en: imperative verb
+    translit: fiʿl amr
+    note_en: Role key; the concept term stays الأَمْر.
+  - ar: مَفْعُولٌ مُطْلَق
+    en: absolute object
+    translit: mafʿūl muṭlaq
+    forbidden_en: [cognate accusative (alone), internal object]
+    note_en: Role key.
+  - ar: مَعْطُوف
+    en: conjoined word
+    translit: maʿṭūf
+    note_en: The word that follows a conjunction and shares the case of what precedes it.
+  - ar: البَدَل
+    en: substitution
+    translit: al-badal
+    forbidden_en: [replacement, permutative]
+    note_en: "As a sense of bi and min: in place of. The same word names the appositive follower (a تَابِع); this one entry covers both."
+  # ---- noun classes, continued -----------------------------------------------
+  - ar: الصَّحِيحُ وَالمُعْتَلّ
+    en: sound and weak-ending nouns
+    translit: al-ṣaḥīḥ wa-al-muʿtall
+    note_en: Axis term; the division of declinable nouns by their final letter.
+    concept: sahih-wa-mutall
+  - ar: مُعْتَلّ
+    en: weak-ending (noun)
+    translit: muʿtall
+    forbidden_en: [defective, irregular]
+    note_en: Ibn Mālik's name for the maqṣūr and manqūṣ together (Alfiyya 46).
+  - ar: شِبْهُ الصَّحِيح
+    en: noun treated as sound
+    translit: shibh al-ṣaḥīḥ
+    note_en: Final wāw or yāʾ after a sukūn (دَلْو، ظَبْي); declines like a sound noun.
+  - ar: أَلِفٌ لَازِمَة
+    en: fixed alif
+    translit: alif lāzima
+  - ar: هَمْزَةُ التَّأْنِيث
+    en: feminine hamza
+    translit: hamzat al-taʾnīth
+    note_en: Makes the extended noun a diptote (صَحْرَاء، حَمْرَاء).
+  - ar: أَلِفُ التَّأْنِيث
+    en: feminine alif
+    translit: alif al-taʾnīth
+    note_en: Shortened (ḥublá) or extended (ḥamrāʾ); diptote cause that counts as two.
+  - ar: الإِلْحَاق
+    en: pattern-matching (ilḥāq)
+    translit: al-ilḥāq
+    note_en: An added letter that makes a word match a longer pattern (أَرْطَى، حِرْبَاء).
+  - ar: الجُمُودُ وَالاِشْتِقَاق
+    en: primitive and derived nouns
+    translit: al-jumūd wa-al-ishtiqāq
+    note_en: Axis term; the division of nouns by derivation.
+    concept: jumud-wa-ishtiqaq
+  - ar: اِشْتِقَاق
+    en: derivation
+    translit: ishtiqāq
+    forbidden_en: [etymology]
+  - ar: اِسْمُ ذَات
+    en: noun of a concrete thing
+    translit: ism dhāt
+    forbidden_en: [concrete noun (alone), substance noun]
+  - ar: اِسْمُ مَعْنًى
+    en: noun of an abstract meaning
+    translit: ism maʿnan
+    forbidden_en: [abstract noun (alone)]
+  - ar: صِيغَةُ المُبَالَغَة
+    en: intensive form
+    translit: ṣīghat al-mubālagha
+    forbidden_en: [exaggeration form, hyperbolic participle]
+  - ar: المَصْدَرُ الصَّرِيح
+    en: explicit verbal noun
+    translit: al-maṣdar al-ṣarīḥ
+  - ar: المَصْدَرُ المُؤَوَّل
+    en: verbal-noun clause
+    translit: al-maṣdar al-muʾawwal
+    forbidden_en: [interpreted masdar, implicit infinitive]
+    note_en: A clause after أَنْ، أَنَّ، مَا or كَيْ interpreted as a verbal noun.
+  - ar: المَصْدَرُ المِيمِيّ
+    en: verbal noun with prefixed mīm
+    translit: al-maṣdar al-mīmī
+    forbidden_en: [mimic masdar]
+  - ar: المَصْدَرُ الصِّنَاعِيّ
+    en: artificial verbal noun
+    translit: al-maṣdar al-ṣināʿī
+    forbidden_en: [industrial masdar]
+  - ar: اِسْمُ المَرَّة
+    en: noun of single occurrence
+    translit: ism al-marra
+    forbidden_en: [noun of instance]
+  - ar: اِسْمُ الهَيْئَة
+    en: noun of manner
+    translit: ism al-hayʾa
+    forbidden_en: [noun of state]
+  - ar: اِسْمُ المَصْدَر
+    en: noun of the verbal noun
+    translit: ism al-maṣdar
+    note_en: Names the event with fewer letters than its verb and no substitute (كَلَام for تَكَلَّمَ).
+  - ar: الأَسْمَاءُ الخَمْسَة
+    en: the five nouns
+    translit: al-asmāʾ al-khamsa
+    forbidden_en: [the five special nouns]
+    note_en: ab, akh, ḥam, fū, dhū; Ibn Mālik counts six by adding han.
+  - ar: جَمْعُ المُذَكَّرِ السَّالِم
+    en: sound masculine plural
+    translit: jamʿ al-mudhakkar al-sālim
+    forbidden_en: [regular masculine plural]
+  - ar: جَمْعُ المُؤَنَّثِ السَّالِم
+    en: sound feminine plural
+    translit: jamʿ al-muʾannath al-sālim
+    forbidden_en: [regular feminine plural]
+  - ar: جَمْعُ التَّكْسِير
+    en: broken plural
+    translit: jamʿ al-taksīr
+    forbidden_en: [irregular plural]
+  # ---- diptote causes ----------------------------------------------------------
+  - ar: العَلَمِيَّة
+    en: proper-noun status
+    translit: al-ʿalamiyya
+    note_en: Diptote cause.
+  - ar: الوَصْفِيَّة
+    en: adjective status
+    translit: al-waṣfiyya
+    note_en: Diptote cause.
+  - ar: العُجْمَة
+    en: foreign origin
+    translit: al-ʿujma
+    note_en: Diptote cause.
+  - ar: التَّرْكِيبُ المَزْجِيّ
+    en: blended compound
+    translit: al-tarkīb al-mazjī
+    note_en: Diptote cause (Maʿdīkarib, Baʿlabakk).
+  - ar: زِيَادَةُ الأَلِفِ وَالنُّون
+    en: added alif and nūn
+    translit: ziyādat al-alif wa-al-nūn
+    note_en: Diptote cause.
+  - ar: وَزْنُ الفِعْل
+    en: verbal pattern
+    translit: wazn al-fiʿl
+    note_en: Diptote cause (Aḥmad, Yazīd, aḥmar).
+  - ar: العَدْل
+    en: deviation (from the expected form)
+    translit: al-ʿadl
+    note_en: Diptote cause (ʿUmar, mathná, ukhar).
+  - ar: صِيغَةُ مُنْتَهَى الجُمُوع
+    en: ultimate plural pattern
+    translit: ṣīghat muntahá al-jumūʿ
+    note_en: Diptote cause that counts as two (masājid, maṣābīḥ).
+  # ---- indeclinable nouns -------------------------------------------------------
+  - ar: الضَّمِير
+    en: pronoun
+    translit: al-ḍamīr
+  - ar: ضَمِيرٌ مُتَّصِل
+    en: attached pronoun
+    translit: ḍamīr muttaṣil
+    forbidden_en: [suffixed pronoun, bound pronoun]
+  - ar: ضَمِيرٌ مُنْفَصِل
+    en: detached pronoun
+    translit: ḍamīr munfaṣil
+    forbidden_en: [independent pronoun, free pronoun]
+  - ar: ضَمِيرُ رَفْعٍ مُتَحَرِّك
+    en: moving subject pronoun
+    translit: ḍamīr rafʿ mutaḥarrik
+    note_en: تَاءُ الفَاعِل، نَا، نُونُ النِّسْوَة; forces sukūn on the final radical of the perfect (ضَرَبْنَا).
+  - ar: اِسْمُ الإِشَارَة
+    en: demonstrative
+    translit: ism al-ishāra
+  - ar: الاِسْمُ المَوْصُول
+    en: relative noun
+    translit: al-ism al-mawṣūl
+    forbidden_en: [relative pronoun]
+  - ar: اِسْمُ الشَّرْط
+    en: conditional noun
+    translit: ism al-sharṭ
+  - ar: اِسْمُ الاِسْتِفْهَام
+    en: interrogative noun
+    translit: ism al-istifhām
+  - ar: اِسْمُ الفِعْل
+    en: verb-like noun
+    translit: ism al-fiʿl
+    forbidden_en: [noun of action (nomen actionis is the maṣdar), verbal noun (that is the maṣdar), interjection]
+    note_en: صَهْ، حَيَّهَلْ، نَزَالِ، هَيْهَاتَ; conveys a verbal meaning but refuses the verb's signs, and is indeclinable because it acts like a verb without being governed.
+  # ---- verbs, continued -----------------------------------------------------------
+  - ar: الزَّوَائِدُ الأَرْبَع
+    en: the four additions (imperfect prefixes)
+    translit: al-zawāʾid al-arbaʿ
+    note_en: The Ājurrūmiyya's name for حُرُوفُ المُضَارَعَة.
+  - ar: عَيْنُ الفِعْل
+    en: middle radical
+    translit: ʿayn al-fiʿl
+    note_en: The second root letter; its vowel in the imperfect decides the vowel of the connective hamza of the imperative.
+  - ar: تَاءُ التَّأْنِيثِ السَّاكِنَة
+    en: quiescent feminine tāʾ
+    translit: tāʾ al-taʾnīth al-sākina
+    forbidden_en: [feminine ta marbuta (that is a noun ending)]
+    note_en: Sign of the perfect verb (قَامَتْ).
+  - ar: تَاءُ الفَاعِل
+    en: tāʾ of the subject
+    translit: tāʾ al-fāʿil
+    note_en: فَعَلْتُ، فَعَلْتَ، فَعَلْتِ; sign of the perfect verb.
+  - ar: يَاءُ المُخَاطَبَة
+    en: yāʾ of the feminine addressee
+    translit: yāʾ al-mukhāṭaba
+    note_en: اِفْعَلِي، تَفْعَلِينَ; sign of the imperative and the imperfect.
+  - ar: نُونُ التَّوْكِيد
+    en: nūn of emphasis
+    translit: nūn al-tawkīd
+    forbidden_en: [energetic nun, energetic nūn, nun of corroboration, corroborative nūn]
+    note_en: Light (اِفْعَلَنْ) or heavy (اِفْعَلَنَّ).
+  - ar: نُونُ النِّسْوَة
+    en: feminine plural nūn
+    translit: nūn al-niswa
+  - ar: هَمْزَةُ الوَصْل
+    en: connective hamza
+    translit: hamzat al-waṣl
+    forbidden_en: [elidable hamza, alif al-wasl (as the English gloss)]
+    note_en: Written as a bare alif; dropped in pronunciation after a preceding word.
+  - ar: هَمْزَةُ القَطْع
+    en: disjunctive hamza
+    translit: hamzat al-qaṭʿ
+    note_en: Always pronounced; the hamza of Form IV (أَكْرِمْ).
+  - ar: الإِسْنَادُ إِلَيْه
+    en: predication (being spoken about)
+    translit: al-isnād ilayhi
+    forbidden_en: [attribution (for isnād)]
+    note_en: Fifth sign of the noun in Alfiyya 10 (مُسْنَد).
+  # ---- particles, continued --------------------------------------------------------
+  - ar: حَرْفُ مَعْنًى
+    en: particle of meaning
+    translit: ḥarf maʿnan
+    note_en: The part of speech, a whole word such as فِي; contrasts with حَرْفُ مَبْنًى.
+  - ar: حَرْفُ مَبْنًى
+    en: letter of the alphabet
+    translit: ḥarf mabnan
+    forbidden_en: [particle (for a letter of the alphabet)]
+    note_en: A building block of words, not a part of speech.
+  - ar: مُخْتَصّ
+    en: specialised (particle)
+    translit: mukhtaṣṣ
+    note_en: A particle that enters nouns only (فِي) or verbs only (لَمْ).
+  - ar: مُشْتَرَك
+    en: shared (particle)
+    translit: mushtarak
+    forbidden_en: [common (for mushtarak)]
+    note_en: A particle that enters nouns and verbs alike (هَلْ); also Qaṭr al-Nadā's term for the prepositions that govern overt nouns and pronouns alike.
+  - ar: مُخْتَصٌّ بِالظَّاهِر
+    en: restricted to overt nouns
+    translit: mukhtaṣṣ bi-al-ẓāhir
+    forbidden_en: [specific to the apparent]
+    note_en: The seven prepositions that never govern a pronoun.
+  - ar: غَيْرُ عَامِل
+    en: non-governing
+    translit: ghayr ʿāmil
+    note_en: Of a particle that causes no case or mood.
+  - ar: حُرُوفُ الجَرّ
+    en: prepositions
+    translit: ḥurūf al-jarr
+    forbidden_en: [genitive particles, particles of attraction, particles of khafd]
+    note_en: Plural of حَرْفُ جَرّ; Kufan name حُرُوفُ الخَفْض; al-Ghalāyīnī also records حُرُوفُ الإِضَافَة.
+    concept: huruf-al-jarr
+  - ar: بِ
+    en: the preposition bi
+    translit: bi
+    note_en: Root meaning adherence.
+    concept: harf-bi
+  - ar: مِنْ
+    en: the preposition min
+    translit: min
+    note_en: Root meaning starting point.
+    concept: harf-min
+  - ar: الحَرْفُ الزَّائِد
+    en: redundant particle
+    translit: al-ḥarf al-zāʾid
+    forbidden_en: [extra particle, superfluous particle, pleonastic particle, expletive]
+    note_en: The noun after it is in the genitive in form and keeps its real case positionally.
+  - ar: التَّضْمِين
+    en: extended sense of a verb
+    translit: al-taḍmīn
+    forbidden_en: [implication (for taḍmīn), inclusion (for taḍmīn)]
+    note_en: The Basran device for keeping a preposition's root sense by reading the verb in the sense of another verb.
+  # ---- senses of the prepositions ----------------------------------------------------
+  - ar: الإِلْصَاق
+    en: adherence
+    translit: al-ilṣāq
+    forbidden_en: [attachment, contact]
+    note_en: Root meaning of bi, real or figurative.
+  - ar: التَّعْدِيَة
+    en: transitivising
+    translit: al-taʿdiya
+    forbidden_en: [transitivity, causative bāʾ]
+    note_en: Also called بَاءُ النَّقْل; the bi or hamza that makes an intransitive verb transitive.
+  - ar: الاِسْتِعَانَة
+    en: instrument
+    translit: al-istiʿāna
+    forbidden_en: [seeking help, instrumental]
+    note_en: Sense of bi before the tool or means.
+  - ar: السَّبَبِيَّة
+    en: cause
+    translit: al-sababiyya
+    forbidden_en: [causality, causation]
+    note_en: Label used for the causal sense of bi; التَّعْلِيل is the label used for min and li, with the same English gloss.
+  - ar: التَّعْلِيل
+    en: cause
+    translit: al-taʿlīl
+    forbidden_en: [justification, reasoning]
+    note_en: Causal sense of min, li and kay.
+  - ar: المُصَاحَبَة
+    en: accompaniment
+    translit: al-muṣāḥaba
+    forbidden_en: [comitative]
+    note_en: Sense of bi equal to مَعَ.
+  - ar: الظَّرْفِيَّة
+    en: location in time or place
+    translit: al-ẓarfiyya
+    forbidden_en: [adverbiality, circumstantiality, locative]
+    note_en: Sense of fī, and secondarily of bi and min.
+  - ar: المُقَابَلَة
+    en: exchange
+    translit: al-muqābala
+    forbidden_en: [compensation, counter-value]
+    note_en: Sense of bi before a price or requital; al-Ghalāyīnī calls it العِوَض.
+  - ar: المُجَاوَزَة
+    en: passing beyond
+    translit: al-mujāwaza
+    forbidden_en: [transgression, ablative]
+    note_en: The sense of ʿan, also claimed for bi and min.
+  - ar: مُرَادَفَةُ البَاء
+    en: like bi
+    translit: murādafat al-bāʾ
+    note_en: Sense label used for min when it stands where bi would.
+  - ar: مُوَافَقَةُ عِنْدَ
+    en: like ʿinda
+    translit: muwāfaqat ʿinda
+    note_en: Sense label used for min when it stands where ʿinda would.
+  - ar: مُرَادَفَةُ رُبَّمَا
+    en: like rubbamā
+    translit: murādafat rubbamā
+    note_en: Sense label used for min joined to mā (mimmā) in the sense of rubbamā.
+  - ar: الاِسْتِعْلَاء
+    en: superiority
+    translit: al-istiʿlāʾ
+    forbidden_en: [elevation, superposition]
+    note_en: The sense of ʿalá, also claimed for bi and min.
+  - ar: التَّبْعِيض
+    en: partitive
+    translit: al-tabʿīḍ
+    forbidden_en: [partition, partialness]
+    note_en: "Sense of min, test: substitute بَعْض; disputed for bi."
+  - ar: بَيَانُ الجِنْس
+    en: explicative
+    translit: bayān al-jins
+    forbidden_en: [genus explanation, explanation of kind]
+    note_en: "Sense of min, test: substitute الَّذِي هُوَ."
+  - ar: اِبْتِدَاءُ الغَايَة
+    en: starting point
+    translit: ibtidāʾ al-ghāya
+    forbidden_en: [inception, ablative of origin]
+    note_en: Root sense of min.
+  - ar: الغَايَة
+    en: end point
+    translit: al-ghāya
+    forbidden_en: [goal, purpose (for ghāya)]
+    note_en: Sense of ilá and ḥattá; Sībawayh's category for min; claimed for bi in 12:100.
+  - ar: القَسَم
+    en: oath
+    translit: al-qasam
+    forbidden_en: [swearing]
+    note_en: bi is the original oath particle; the wāw and the tāʾ replace it.
+  - ar: التَّوْكِيد
+    en: emphasis
+    translit: al-tawkīd
+    forbidden_en: [corroboration, confirmation, pleonasm]
+    note_en: Also spelled التَّأْكِيد; the function of a redundant particle.
+  - ar: التَّنْصِيصُ عَلَى العُمُوم
+    en: making the negation general
+    translit: al-tanṣīṣ ʿalá al-ʿumūm
+    note_en: Function of redundant min before an indefinite noun that is not itself general (مَا جَاءَنِي مِنْ رَجُلٍ).
+  - ar: تَوْكِيدُ العُمُوم
+    en: emphasising a general word
+    translit: tawkīd al-ʿumūm
+    note_en: Function of redundant min before a word of general scope (مَا جَاءَنِي مِنْ أَحَدٍ).
+  - ar: الفَصْل
+    en: separation
+    translit: al-faṣl
+    forbidden_en: [distinction (for faṣl)]
+    note_en: Ibn Mālik's sense of min after verbs of distinguishing (2:220).

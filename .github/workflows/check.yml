@@ -1,0 +1,33 @@
+# Lint, test and dry-run build the Arabic Map on every push that touches it.
+# This workflow never deploys: GitHub Pages keeps publishing main:/docs.
+name: Arabic Map check
+
+on:
+  push:
+    paths:
+      - "Arabic/**"
+      - ".github/workflows/check.yml"
+  pull_request:
+    paths:
+      - "Arabic/**"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: Arabic/tools/requirements.txt
+      - name: Install toolchain
+        run: python -I -X utf8 -m pip install -r Arabic/tools/requirements.txt
+      - name: Unit tests
+        run: python -I -X utf8 -m pytest Arabic/tools/tests -q
+      - name: Content checks
+        run: python -I -X utf8 Arabic/tools/check.py --all
+      - name: Dry-run build with byte budgets
+        run: |
+          python -I -X utf8 Arabic/tools/build.py --out "$RUNNER_TEMP/map"
+          python -I -X utf8 Arabic/tools/build.py --out "$RUNNER_TEMP/map" --check

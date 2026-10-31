@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "arabic-map",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-I",
+        "-X",
+        "utf8",
+        "tools/serve.py",
+        "--no-browser",
+        "--port",
+        "8765"
+      ],
+      "port": 8765
+    }
+  ]
+}
