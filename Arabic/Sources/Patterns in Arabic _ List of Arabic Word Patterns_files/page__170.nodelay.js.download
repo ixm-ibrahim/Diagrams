@@ -1,0 +1,55 @@
+/**
+ * DOMContentLoaded Event Deferral Helper
+ * 
+ * Intercepts DOMContentLoaded event listeners and automatically wraps their
+ * callbacks with requestAnimationFrame to prevent forced synchronous layouts
+ * (reflows) that negatively impact page performance metrics.
+ * 
+ * This approach maintains full backward compatibility while deferring layout-
+ * triggering operations (offsetHeight, getComputedStyle, etc.) until the next
+ * animation frame, allowing the browser to optimize rendering.
+ * 
+ * @see https://web.dev/avoid-large-complex-layouts-and-layout-thrashing/
+ */
+(function() {
+    'use strict';
+    
+    var originalAddEventListener = document.addEventListener;
+    var isDOMReady = document.readyState === 'complete' || document.readyState === 'interactive';
+    
+    /**
+     * Intercept document.addEventListener to defer DOMContentLoaded callbacks
+     * 
+     * @param {string} event - Event name
+     * @param {Function} callback - Event callback
+     * @param {Object|boolean} options - Event listener options
+     */
+    document.addEventListener = function(event, callback, options) {
+        if (event === 'DOMContentLoaded' && typeof callback === 'function') {
+            var deferredCallback = function(e) {
+                requestAnimationFrame(function() {
+                    callback.call(this, e);
+                }.bind(this));
+            };
+            
+            if (isDOMReady) {
+                // DOM already loaded, execute immediately but deferred
+                requestAnimationFrame(function() {
+                    callback.call(document, new Event('DOMContentLoaded'));
+                });
+            } else {
+                originalAddEventListener.call(document, event, deferredCallback, options);
+            }
+        } else {
+            originalAddEventListener.call(document, event, callback, options);
+        }
+    };
+    
+    // Track when DOM becomes ready
+    if (!isDOMReady) {
+        originalAddEventListener.call(document, 'DOMContentLoaded', function() {
+            isDOMReady = true;
+        });
+    }
+})();
+!function(e,t){var n={},r=function(e,n){var r;"function"!=typeof Event?(r=t.createEvent("Event")).initEvent(n,!0,!0):r=new Event(n,{bubbles:!0,cancelable:!0}),e.dispatchEvent(r)},c=function(n){e.removeEventListener("oprocket-userInteraction",c),e.addEventListener("oprocket-allScriptsLoaded",i),t.addEventListener("click",o),t.addEventListener("dblclick",o)},i=function(c){for(var v in e.removeEventListener("oprocket-allScriptsLoaded",i),t.removeEventListener("dblclick",o),t.removeEventListener("click",o),n)n[v].forEach(function(e){r(e,v)})},o=function(e){e.preventDefault();var t=e.type;t in n||(n[t]=[]),n[t].push(e.target)};e.addEventListener("oprocket-userInteraction",c)}(window,document);
