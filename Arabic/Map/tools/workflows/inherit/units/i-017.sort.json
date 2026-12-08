@@ -1,0 +1,45 @@
+{
+ "unit": "i-017",
+ "owner": "irab:163",
+ "moves": [
+  {
+   "ruling": "listed-يجب-نصبه-علي-استثناء-اذا-كان-كلام-تاما-موجبا",
+   "from": "irab:163",
+   "to": "irab:165",
+   "action": "push",
+   "why": "Its own condition, 'إذا كان الكلام تاما موجبا' (if the sentence is complete and affirmative), names the complete-affirmative kind alone; obligatory accusative is not true of the non-affirmative or the incomplete kinds. The kind holds no ruling yet, so nothing merges."
+  },
+  {
+   "ruling": "listed-يجوز-نصبه-علي-استثناء-واتباعه-علي-بدليه-اذا-كان-كلام-تاما-غير-موجب",
+   "from": "irab:163",
+   "to": "irab:166",
+   "action": "push",
+   "why": "Its condition, 'إذا كان الكلام تاما غير موجب', names the complete non-affirmative kind alone; the choice between accusative and following as a substitute exists only there. Not merged into إتباع المستثنى للمستثنى منه, which is the detailed statement (preference for following, connected-exception condition, Basran/Kufan disagreement), while this is the general two-option rule from another book."
+  },
+  {
+   "ruling": "listed-يعرب-علي-حسب-عوامل-داخله-عليه-اذا-كان-كلام-ناقصا",
+   "from": "irab:163",
+   "to": "irab:167",
+   "action": "push",
+   "why": "Its condition, 'إذا كان الكلام ناقصا' (if the sentence is incomplete), is the definition of the incomplete (مفرغ) kind; being inflected by the governor that precedes إلا is true of that kind only."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The two rules on the complete non-affirmative kind that decide between accusative and following presuppose the connected/disconnected classification (المتصل والمنقطع) of the same node: تسليط العامل على المستثنى (consensus accusative, Hijaz versus Tamim) holds for the disconnected kind only, and إتباع المستثنى للمستثنى منه (following preferred, as partial substitute or coordination) holds for the connected kind only. So within the non-affirmative kind the rule of the excepted noun splits again by connected/disconnected; that classification would sit beneath this kind, or these two rulings beneath its two kinds."
+  },
+  {
+   "note": "Two owner rulings, وجوب نصب المستثنى بإلا and تقدم المستثنى على المستثنى منه, hold for the two complete kinds only, because they turn on the order of the excepted noun and the excepted-from noun, and the incomplete kind has no excepted-from noun. They presuppose the order classification (تقدم المستثنى على المستثنى منه وتأخره عنه) and a 'complete sentence' grouping that this division flattens: its three kinds are really two criteria, complete versus incomplete and then affirmative versus non-affirmative. With a 'complete' node in between these two rulings would sit there; as it stands they stay on the owner and are inherited, vacuously, by the incomplete kind."
+  },
+  {
+   "note": "الإبدال على الموضع and تأخر صفة المستثنى منه عن المستثنى on the complete non-affirmative kind are rules of the 'following' option only (the excepted noun as substitute of the excepted-from noun), so they belong to connected exception in non-affirmative speech; الإبدال على الموضع is further tied to exception from a genitive after a redundant preposition, as its own cross-reference says."
+  },
+  {
+   "note": "The definitions of non-affirmation sit on two kinds: شبه النفي (prohibition and the denying interrogative) on the complete non-affirmative kind and غير الإيجاب (negation, prohibition, denying interrogative) on the incomplete kind. Both explain the criterion of this very division, 'affirmative or not', yet they cannot be lifted because they are false of the affirmative kind; they are not the same ruling either (one covers negation, the other excludes it; different books). A student opening the affirmative kind will not see what 'non-affirmative' means unless the division's criterion statement carries it."
+  },
+  {
+   "note": "Aside, not a dependency: the two pointer rulings on the owner titled الحالة الأولى and الحالة الثانية describe the conditional noun (اسم الشرط) parsed as fronted object or as subject of the verb of the condition. They have nothing to do with exception and look like a slug collision with an exception chapter's 'first case / second case' headings. They are left in place because no kind of this division is their home, but the user should check their source."
+  }
+ ],
+ "stays": 12
+}

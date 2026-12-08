@@ -1,0 +1,33 @@
+{
+ "changes": [
+  {
+   "id": "sarf:330",
+   "field": "question_en",
+   "old": "Alteration of the ʿayn by the kind of word and whether it runs on the verb",
+   "new": "Weak-letter change of the ʿayn by the kind of word and whether it is modelled on the verb",
+   "why": "'Alteration' is the everyday word the glossary dropped for الإعلال, whose exact name is 'weak-letter change' (the node holding this row and every kind beneath it say so); 'runs on the verb' is a word-for-word calque of الجاري على الفعل that a student cannot read, and the glossary's entry and both kinds beneath (sarf:333, sarf:334) name that notion 'modelled on the verb', so the statement now names both notions as its card does. Two swaps, the sentence keeps its shape, no fixed name or standard term touched. Accepted by the skeptic as proposed."
+  },
+  {
+   "id": "sarf:330",
+   "field": "criterion_en",
+   "old": "By whether the hollow word is a verb, a noun on a verb pattern or running on the verb (weakened by analogy with the verb), or a noun on no verb pattern and not running on it (kept sound, with listed exceptions) (8667)",
+   "new": "By whether the hollow word is a verb, a noun on a verb pattern or modelled on the verb (weakened by analogy with the verb), or a noun on no verb pattern and not modelled on it (kept sound, with listed exceptions) (8667)",
+   "why": "Amended to the skeptic's wording. 'running on the verb' / 'not running on it' is the calque of الجاري على الفعل; the glossary and the kinds of this very row (sarf:333, sarf:334) say 'modelled on the verb', so the criterion uses the same exact words. My bundled 'kept sound' → 'remaining sound' is withdrawn: 'kept sound' is the glossary's accepted English for التصحيح (u-027#1, u-027#11), data/english.json carries a dozen تصحيح concept names built on it, and the kind this bracket introduces, sarf:334, keeps it, so the criterion must name the notion as the kind does; 'kept sound' is also the passive parallel to 'weakened' in the previous bracket."
+  },
+  {
+   "id": "sarf:342",
+   "field": "criterion_en",
+   "old": "whether the letter is substituted so that two letters may assimilate, or for another cause (the nine/twelve letters of substitution proper)",
+   "new": "whether the letter is substituted so that two letters may assimilate, or for another purpose (the nine/twelve letters of substitution proper)",
+   "why": "Added from the skeptic's missed list. The row is 'Purpose of substitution' (أغراض الإبدال) and its statement 'Substitution by its purpose'; لأجل الإدغام أو لغيره names the end the substitution serves, while 'cause' is the map's word for the موجب, the phonetic cause (sarf:323 'despite the cause', sarf:326 'for a morphological cause'), so a student reads 'another cause' as a second cause of substitution, the wrong notion. One word swapped; the sentence keeps its shape and the kinds beneath ('for the sake of assimilation', 'not for the sake of assimilation') are untouched."
+  },
+  {
+   "id": "sarf:343",
+   "field": "criterion_en",
+   "old": "By which letter is the substitute: the nine letters of هدأت موطيا, each with its places (356, 3284, 9904, 11243, 121373 present the chapter letter by letter), plus the letters 22391 and 8667 add",
+   "new": "By which letter is the substitute: the nine letters of هدأت موطيا, each with its positions (356, 3284, 9904, 11243, 121373 present the chapter letter by letter), plus the letters 22391 and 8667 add",
+   "why": "'places' is the listed vague word; مواضع here are the positions in the word where each letter is substituted (the final after an additional alif, كساء; the ʿayn of the active participle, قائل; the tāʾ of افتعل after an emphatic, اصطبر), so 'positions' is the exact word and the one the parallel letter-by-letter criterion of the letters of augmentation already carries (sarf:13, p-044: 'each with its positions of augmentation'); it does not collide with 'Inflectional position' (محل), which is syntax. One word swapped, the sentence keeps its shape. Accepted by the skeptic as proposed."
+  }
+ ],
+ "note": "Read all six classifications of p-059 (sarf:323, sarf:328, sarf:330, sarf:338, sarf:342, sarf:343) with the proposal and the skeptic's file, and checked the skeptic's glossary claim in design/glossary.json (التصحيح → 'Weak letter kept sound', accepted u-027#1; 'Second radical kept sound in a noun neither matching a verb pattern nor modelled on a verb', accepted u-027#11 and fixed as the pattern for every تصحيح العين name) and in data/english.json (twelve تصحيح concept names built on 'kept sound', none of them in this unit's fields; no final of another unit touched them). The three 'kept sound' → 'remaining sound' changes (sarf:323 criterion, sarf:327 name, sarf:334 name) are withdrawn as churn: 'kept sound' is the decided term, says what taṣḥīḥ means (the weak letter maintained sound where change was due), stands in the criterion of sarf:323 as a treatment in gerund form parallel to 'removing the vowel', and renaming it here would name one Arabic notion two ways against the rulings on the same cards. Left as they are: 'Treatment of the weak letter', 'befalls' (يطرأ على), 'liable to weak-letter change', 'conversion', 'removing the vowel/transfer', 'deletion', 'leaving it sound despite the cause', 'Position of the weak letter' and its four 'Weak-letter change in the … radical' kinds, 'doubly weak', 'weak quadriliteral', 'Resemblance to the verb', 'matching a verb pattern', 'on a verb pattern', 'weakened by analogy with the verb', 'hollow word', 'Soundness of the two letters' with its three '… letter for … letter' kinds and 'is treated there', 'Purpose of substitution', 'for the sake of assimilation', 'so that two letters may assimilate', 'Substitute letter' and its ten '… as substitute' kinds ('Other letter as substitute' is exact after nine named letters and matches its criterion's 'the letters 22391 and 8667 add'), 'present the chapter letter by letter'; the pages and the Arabic are untouched."
+}

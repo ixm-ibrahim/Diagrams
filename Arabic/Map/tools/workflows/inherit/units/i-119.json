@@ -1,0 +1,160 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:322",
+  "en": "Weak-letter change",
+  "ar": "الإعلال",
+  "type": "kind",
+  "page": "تغيير حرف العلة للتخفيف. Its letters are alif, wāw, yāʾ (see حروف العلة). The books give it two cross-classifications: by kind of change (قلب، إسكان/نقل، حذف) and by which radical is weak (فاء، عين، لام). التصحيح (keeping the weak letter sound where weak-letter change would be expected) is the fourth kind of the first axis. Also on this page: the r",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:328",
+  "en": "Position of the weak letter",
+  "ar": "إعلال الفاء والعين واللام",
+  "question_en": "Weak-letter change by the position of the weak radical",
+  "criterion_en": "By which radical is weak: the fāʾ, the ʿayn, the lām, or more than one (the doubly weak and the weak quadriliteral)"
+ },
+ "kinds": [
+  {
+   "id": "sarf:329",
+   "en": "Weak-letter change in the first radical",
+   "ar": "إعلال الفاء",
+   "type": "kind",
+   "page": "Wāw as fāʾ: becomes hamza before another wāw (أواصل), yāʾ after kasra (ميزان), alif in the imperfect of افتعل (اتّعد ← ياتعد in some dialects); deletion in يعد; dialects of يوجل. Yāʾ as fāʾ: becomes wāw after ḍamma (موقن).",
+   "rulings": []
+  },
+  {
+   "id": "sarf:330",
+   "en": "Weak-letter change in the second radical",
+   "ar": "إعلال العين",
+   "type": "kind",
+   "page": "The hollow word: wāw/yāʾ vowelled after fatḥa → alif (قال، باع); vowel transfer in the verb (يقوم); the active participle (قائل); مفعول from hollow roots (مقول، مبيع); forms that keep the ʿayn sound (فاعل، تفاعل، فعّل، افعلّ) vs those that weaken it (أفعل، انف",
+   "rulings": [
+    {
+     "id": "قلب-ضمه-كسره-قبل-ياء-ساكنه",
+     "en": "Conversion of ḍamma to kasra before vowelless yāʾ",
+     "ar": "قلب الضمة كسرة قبل الياء الساكنة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "على مذهب سيبويه في الياء الساكنة بعد الضَّمَّة إذا كانت تَلي الطرف، فإنه تُقلب الضَّمَّة كسرة، مفردًا كان الاسم أو جميعًا، نحو \"بِيض\" جمع أبيضَ.",
+     "definition_en": "On Sībawayhi's view, when a quiescent ya follows damma and is adjacent to the end of the word, the damma becomes kasra, in singular or plural, as bīḍ plural of abyaḍ.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ما-فاؤه-غير-همزه",
+     "en": "First radical other than hamza",
+     "ar": "ما فاؤه غير همزة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وإن لم تكن الفاء همزة فحكمه حكم ما لامُه غير همزة، إِلَّا فيما أَستثنيه لك",
+     "definition_en": "If the fāʾ is not hamza its rule is that of words whose lām is not hamza, except for the exceptions listed.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ما-فاؤه-همزه",
+     "en": "First radical hamza",
+     "ar": "ما فاؤه همزة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فإن كانت همزة فإنه لا يجيء منه شيء في الأفعال؛ لأنَّ حروفه كلَّها تعتلُّ. وإنَّما يجيء في الأسماء؛ قالوا آءُ وهو شجر",
+     "definition_en": "If the fāʾ is hamza, no verb of this kind occurs since all its letters would be weak; it occurs only in nouns, e.g. āʾ, a tree.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تصحيح-واو-فعله-وجهان-في-فعل",
+     "en": "Wāw kept sound in fiʿala, two options in fiʿal",
+     "ar": "تصحيح واو فعلة والوجهان في فعل",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا وقعت الواو عين جمع مكسورا ما قبلها واعتلت في واحده أو سكنت ولم يقع بعدها الألف وكان على فعلة وجب تصحيحها نحو عود وعودة وكوز وكوزة وشذ ثور وثيرة",
+     "definition_en": "When wāw is the middle radical of a plural preceded by kasra, weakened or quiescent in the singular, not followed by alif, and on the fiʿla pattern, it must stay sound, as in ʿiwada and kiwaza; thiyara is anomalous.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اعلال-جمع-معتل-عين",
+     "en": "Second-radical change in the plural",
+     "ar": "إِعْلَالُ جَمْعِ مُعْتَلِّ الْعَيْنِ",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وَجَمْعُ ذِي عَيْنٍ أُعِلَّ أَوْ سَكَنْ فَاحْكُمْ بِذَا الْإِعْلَالِ فِيهِ حَيْثُ عَنَّ، وَصَحَّحُوا فِعَلَةً، وَفِي فِعَلْ وَجْهَانِ، وَالْإِعْلَالُ أَوْلَى كَالْحِيَلْ",
+     "definition_en": "The plural of a word whose 'ayn is weakened or quiescent undergoes this weakening; fi'ala is kept sound, fi'al allows two ways, weakening being preferable, as al-hiyal.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "شرط-اعلال-عين-في-اسم-غير-ثلاثي",
+     "en": "Condition for second-radical change in the non-triliteral noun",
+     "ar": "شرط إعلال العين في الاسم غير الثلاثي",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "موافقة الفعل حركة وسكونا مع مخالفته بزيادة أو بنية مخصوصتين به",
+     "definition_en": "Agreement with the verb in vowels and sukun while differing from it by an augment or pattern peculiar to the noun.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اسم-ذي-علي-ازيد-من-ثلاثه-احرف",
+     "en": "Noun of more than three letters",
+     "ar": "الاسم الذي على أزيد من ثلاثة أحرف",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "فإن كان الاسم على أزيدَ من ثلاثة أحرف فلا يخلو من أن يكون موافقًا للفعل في وزنه، أو لا يكون",
+     "definition_en": "If the noun has more than three letters, it either agrees with the verb in its pattern or does not.",
+     "cases": 1,
+     "sub_rulings": 4,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:335",
+   "en": "Weak-letter change in the third radical",
+   "ar": "إعلال اللام",
+   "type": "kind",
+   "page": "The defective word: wāw/yāʾ vowelled after fatḥa → alif (دعا، رمى); wāw after kasra → yāʾ (رضي); after ḍamma the ḍamma is changed to kasra at the end (يدعو vs قاضٍ); the final alif with subject pronouns (دعوا، رموا); فَعْلَى/فُعْلَى; the imperfect of the defec",
+   "rulings": [
+    {
+     "id": "ما-قبل-حرف-عله-ساكن-2",
+     "en": "Weak letter preceded by a vowelless letter",
+     "ar": "ما قبل حرف العلة ساكن",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "فإن كان ساكنًا فلا يخلو أن يكون الساكن حرف علَّة أو حرفًا صحيحًا",
+     "definition_en": "If it is quiescent, the quiescent letter is either a weak letter or a sound letter.",
+     "cases": 2,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:336",
+   "en": "Weak-letter change with more than one weak radical",
+   "ar": "إعلال ما اعتل منه أكثر من أصل",
+   "type": "kind",
+   "page": "When two radicals qualify for weak-letter change only one is altered (the second, as a rule: هوى، طوى, not both: حيّ); the weak quadriliteral (الرباعي المعتل: وسوس، زلزل-type) follows the positions of the triliteral (8667 treats the doubly weak and the weak qu",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 8,
+ "unit": "i-119"
+}

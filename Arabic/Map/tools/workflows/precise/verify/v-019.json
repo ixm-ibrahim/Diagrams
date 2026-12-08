@@ -1,0 +1,802 @@
+{
+ "unit": "v-019",
+ "changes": [
+  {
+   "id": "sarf:151",
+   "ar": "إسناد الفعل إلى الضمائر",
+   "field": "question_en",
+   "before": "The verb attached to the subject pronouns, by the class of the verb",
+   "after": "The verb attached to the nominative pronouns, by the class of the verb",
+   "why": "ضمائر الرفع are the nominative pronouns, the name the node ('Attachment of the nominative pronouns') and all six kinds beneath it already use, and the glossary's binding substitution ('with the subject pronouns' → 'with the nominative pronouns', 'subject' being reserved for المبتدأ). 'Subject pronouns' also misleads: the pronoun attached to a passive verb is the deputy doer, not a subject. One word swapped, the sentence shape kept. The skeptic accepted it.",
+   "units": [
+    "p-050"
+   ],
+   "context": {
+    "id": "sarf:151",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Verb morphology > Rules of the verb",
+    "node": {
+     "id": "sarf:151",
+     "en": "Attachment of the nominative pronouns",
+     "ar": "إسناد الفعل إلى الضمائر",
+     "type": "kind",
+     "page": "The overt subject pronouns (ضمائر الرفع البارزة) that attach to the perfect — التاء، نا، ألف الاثنين، واو الجماعة، نون النسوة — and to the imperfect and imperative — ياء المخاطبة، ألف الاثنين، واو الجماعة، نون النسوة (10018); the vowelled ones (التاء، نا، نون النسوة: ضمائر الرفع المتحركة) make the verb's ending vowelless, the vowelless ones (ألف الاثنين، واو",
+     "division_en": "Soundness of radicals"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Soundness of radicals",
+     "ar": "أحكام الأفعال عند الإسناد",
+     "question_en": "The verb attached to the subject pronouns, by the class of the verb",
+     "question_ar": "الفعل المسند إلى ضمائر الرفع باعتبار نوعه",
+     "criterion_en": "By the class of the attached verb (fully sound and hamzated, doubled, assimilated, hollow, defective, doubly weak): the soundness partition reused to give each class its rule when the pronouns are attached (11243: حكم الأفعال عند إسنادها إلى الضمائر; 10018; 3284)",
+     "criterion_ar": "باعتبار نوع الفعل المسند: السالم والمهموز، المضعف، المثال، الأجوف، الناقص، اللفيف (11243: حكم الأفعال عند إسنادها إلى الضمائر؛ 10018؛ 3284: تصريف الفعل مع الضمائر)؛ المعيار هو تقسيم الفعل بالصحة والاعتلال نفسه معادا هنا لبيان حكم كل قسم عند الإسناد"
+    },
+    "kinds": [
+     {
+      "id": "sarf:153",
+      "en": "Fully sound or hamzated verb with the nominative pronouns",
+      "ar": "حكم السالم والمهموز",
+      "page": "No change: the thirteen forms are made by suffixing the pronouns to the unchanged stem (كتبتُ، كتبنا، كتبوا؛ سألتُ); the"
+     },
+     {
+      "id": "sarf:154",
+      "en": "Doubled verb with the nominative pronouns",
+      "ar": "حكم المضعف",
+      "page": "The assimilation is undone (الفك) before a vowelled subject pronoun (مددتُ، مددنا، مددن) and kept before the vowelless o"
+     },
+     {
+      "id": "sarf:155",
+      "en": "First-weak verb with the nominative pronouns",
+      "ar": "حكم المثال",
+      "page": "Like the fully sound verb with the pronouns; its only change is the deletion of the wāw in the imperfect and imperative "
+     },
+     {
+      "id": "sarf:156",
+      "en": "Hollow verb with the nominative pronouns",
+      "ar": "حكم الأجوف",
+      "page": "In the perfect the ʿayn is dropped before a vowelled subject pronoun and the fāʾ takes the vowel that shows the origin o"
+     },
+     {
+      "id": "sarf:157",
+      "en": "Defective verb with the nominative pronouns",
+      "ar": "حكم الناقص",
+      "page": "The perfect: the alif returns to its origin or becomes yāʾ before تاء الفاعل، نا، نون النسوة (دعوتُ، رميتُ، استدعيتُ; رض"
+     },
+     {
+      "id": "sarf:158",
+      "en": "Doubly weak verb with the nominative pronouns",
+      "ar": "حكم اللفيف",
+      "page": "The adjoined (طوى، حيي): conjugated like the defective verb, the ʿayn kept sound (طويتُ، طوَوا، يطوون). The separated (و"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:151",
+   "ar": "إسناد الفعل إلى الضمائر",
+   "field": "criterion_en",
+   "before": "By the class of the attached verb (fully sound and hamzated, doubled, assimilated, hollow, defective, doubly weak): the soundness partition reused to give each class its rule when the pronouns are attached (11243: حكم الأفعال عند إسنادها إلى الضمائر; 10018; 3284)",
+   "after": "By the class of the attached verb (fully sound and hamzated, doubled, first-weak, hollow, defective, doubly weak): the soundness partition reused to give each class its rule when the pronouns are attached (11243: حكم الأفعال عند إسنادها إلى الضمائر; 10018; 3284)",
+   "why": "المثال is 'First-weak verb' in the glossary (the set review of the verb-class names: the first radical is wāw or yāʾ) and in the kind beneath this row (sarf:155 'First-weak verb with the nominative pronouns'); in this map 'assimilation' is الإدغام, which only the doubled verb undergoes, so 'assimilated' standing beside 'doubled' in the same list sends the student to the wrong class. The six class names in the criterion now match the six kinds; nothing else touched. The skeptic accepted it.",
+   "units": [
+    "p-050"
+   ],
+   "context": {
+    "id": "sarf:151",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Verb morphology > Rules of the verb",
+    "node": {
+     "id": "sarf:151",
+     "en": "Attachment of the nominative pronouns",
+     "ar": "إسناد الفعل إلى الضمائر",
+     "type": "kind",
+     "page": "The overt subject pronouns (ضمائر الرفع البارزة) that attach to the perfect — التاء، نا، ألف الاثنين، واو الجماعة، نون النسوة — and to the imperfect and imperative — ياء المخاطبة، ألف الاثنين، واو الجماعة، نون النسوة (10018); the vowelled ones (التاء، نا، نون النسوة: ضمائر الرفع المتحركة) make the verb's ending vowelless, the vowelless ones (ألف الاثنين، واو",
+     "division_en": "Soundness of radicals"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Soundness of radicals",
+     "ar": "أحكام الأفعال عند الإسناد",
+     "question_en": "The verb attached to the subject pronouns, by the class of the verb",
+     "question_ar": "الفعل المسند إلى ضمائر الرفع باعتبار نوعه",
+     "criterion_en": "By the class of the attached verb (fully sound and hamzated, doubled, assimilated, hollow, defective, doubly weak): the soundness partition reused to give each class its rule when the pronouns are attached (11243: حكم الأفعال عند إسنادها إلى الضمائر; 10018; 3284)",
+     "criterion_ar": "باعتبار نوع الفعل المسند: السالم والمهموز، المضعف، المثال، الأجوف، الناقص، اللفيف (11243: حكم الأفعال عند إسنادها إلى الضمائر؛ 10018؛ 3284: تصريف الفعل مع الضمائر)؛ المعيار هو تقسيم الفعل بالصحة والاعتلال نفسه معادا هنا لبيان حكم كل قسم عند الإسناد"
+    },
+    "kinds": [
+     {
+      "id": "sarf:153",
+      "en": "Fully sound or hamzated verb with the nominative pronouns",
+      "ar": "حكم السالم والمهموز",
+      "page": "No change: the thirteen forms are made by suffixing the pronouns to the unchanged stem (كتبتُ، كتبنا، كتبوا؛ سألتُ); the"
+     },
+     {
+      "id": "sarf:154",
+      "en": "Doubled verb with the nominative pronouns",
+      "ar": "حكم المضعف",
+      "page": "The assimilation is undone (الفك) before a vowelled subject pronoun (مددتُ، مددنا، مددن) and kept before the vowelless o"
+     },
+     {
+      "id": "sarf:155",
+      "en": "First-weak verb with the nominative pronouns",
+      "ar": "حكم المثال",
+      "page": "Like the fully sound verb with the pronouns; its only change is the deletion of the wāw in the imperfect and imperative "
+     },
+     {
+      "id": "sarf:156",
+      "en": "Hollow verb with the nominative pronouns",
+      "ar": "حكم الأجوف",
+      "page": "In the perfect the ʿayn is dropped before a vowelled subject pronoun and the fāʾ takes the vowel that shows the origin o"
+     },
+     {
+      "id": "sarf:157",
+      "en": "Defective verb with the nominative pronouns",
+      "ar": "حكم الناقص",
+      "page": "The perfect: the alif returns to its origin or becomes yāʾ before تاء الفاعل، نا، نون النسوة (دعوتُ، رميتُ، استدعيتُ; رض"
+     },
+     {
+      "id": "sarf:158",
+      "en": "Doubly weak verb with the nominative pronouns",
+      "ar": "حكم اللفيف",
+      "page": "The adjoined (طوى، حيي): conjugated like the defective verb, the ʿayn kept sound (طويتُ، طوَوا، يطوون). The separated (و"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:162",
+   "ar": "معاني صيغ الزوائد",
+   "field": "criterion_en",
+   "before": "By the meaning the additional letter conveys: quasi-passive (shared by forms VII, VIII, V, VI and tafaʿlala) and the remaining meanings (11243 and 121373 give the meanings of augmentation their own section; the two-way split is inferred)",
+   "after": "By the meaning the augmentation conveys: quasi-passive (shared by forms VII, VIII, V, VI and tafaʿlala) and the remaining meanings (11243 and 121373 give the meanings of augmentation their own section; the twofold division is inferred)",
+   "why": "Kept as proposed; the skeptic accepts it. 'split' is the everyday word for the exact term 'division' (التقسيم), the map's own word for what a row does; and with 'division' the idiom 'two-way' (which suggests mutuality) becomes 'twofold' (الثنائي), the grammarian's word for a division into two. Also, for accuracy: the Arabic is الزيادة, 'the augmentation', the term the statement itself uses ('Augmentation of the verb by its meaning'); 'the additional letter' in the singular is wrong for four of the five forms named, since انفعل، افتعل، تفعّل، تفاعل each add two letters.",
+   "units": [
+    "p-051"
+   ],
+   "context": {
+    "id": "sarf:162",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Verb morphology > Meanings of the verb patterns",
+    "node": {
+     "id": "sarf:162",
+     "en": "Meanings of the augmented forms",
+     "ar": "معاني صيغ الزوائد",
+     "type": "kind",
+     "page": "What the additional letters add to the bare verb (معاني صيغ الزوائد / معاني أبنية الأفعال المزيدة): the shared meaning المطاوعة and the remaining memorised meanings, each tied to the forms that carry it; the forms themselves (أفعل، فعّل، فاعل ... تفعلل، افعنلل) are the kinds under الفعل المزيد فيه, and each form page names its meanings.",
+     "division_en": "Meaning"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Meaning",
+     "ar": "المطاوعة وسائر المعاني",
+     "question_en": "Augmentation of the verb by its meaning (the meanings of the augmented forms)",
+     "question_ar": "الزيادة في الفعل باعتبار معناها (معاني صيغ الزوائد)",
+     "criterion_en": "By the meaning the additional letter conveys: quasi-passive (shared by forms VII, VIII, V, VI and tafaʿlala) and the remaining meanings (11243 and 121373 give the meanings of augmentation their own section; the two-way split is inferred)",
+     "criterion_ar": "باعتبار ما تفيده الزيادة من معنى: المطاوعة (المشتركة بين انفعل وافتعل وتفعّل وتفاعل وتفعلل) وسائر المعاني (11243 و121373 يفردان معاني الزيادة فصلا؛ التقسيم الثنائي مستنبط)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:164",
+      "en": "Quasi-passive",
+      "ar": "المطاوعة",
+      "page": "أن يدل أحد الفعلين على تأثير والآخر على قبول ذلك التأثير (كسرته فانكسر); the quasi-passive counterpart of the singly tra"
+     },
+     {
+      "id": "sarf:165",
+      "en": "Remaining meanings of augmentation",
+      "ar": "سائر معاني الزيادة",
+      "page": "The memorised meanings of the augmented forms, each named again on the page of its form but housed here: التعدية (أفعل، "
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:453",
+   "ar": "بنية الاسم",
+   "field": "question_en",
+   "before": "The noun by the letters it is built of, as it stands, classified two ways: by whether all its letters are radicals or some are additional letters (the bare and the augmented noun), and by what its last letter is (the sound-ending and quasi-sound-ending noun, and the shortened, lengthened and defective nouns)",
+   "after": "The noun by the letters it is built of, as it stands, classified in two respects: by whether all its letters are radicals or some are additional letters (the bare and the augmented noun), and by what its last letter is (the sound-ending and quasi-sound-ending noun, and the shortened, lengthened and defective nouns)",
+   "why": "Kept as proposed; the skeptic accepts it. 'ways' is on the list of words that fail the test; 'respect' is the exact word, the Arabic's own (باعتبار = in respect of) and already the map's word for وجه/اعتبار in the iʿrāb outline: each of the two rows classifies the noun in one respect. Nothing else in the statement changes. For the merge: 'classified two ways' stands in about nine other statements across the outlines, and the same rendering should be applied to all of them alike.",
+   "units": [
+    "p-051"
+   ],
+   "context": {
+    "id": "sarf:453",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Noun morphology",
+    "node": {
+     "id": "sarf:453",
+     "en": "Structure of the noun",
+     "ar": "بنية الاسم",
+     "type": "axis",
+     "page": "Kept as judged; the skeptic accepts it. Both proposals drew this group with the same two members, and the heading is the books' own word: بنية الكلمة is what Ibn ʿAqīl (9904, p. 191) and al-Ghalāyīnī (3284, p. 207) define the whole science by, and the two pairs of that definition, أصالة وزيادة and صحة وإعلال, are exactly these two rows; the glossary already "
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Structure of the noun",
+     "ar": "بنية الاسم",
+     "question_en": "The noun by the letters it is built of, as it stands, classified two ways: by whether all its letters are radicals or some are additional letters (the bare and the augmented noun), and by what its last letter is (the sound-ending and quasi-sound-ending noun, and the shortened, lengthened and defective nouns)",
+     "question_ar": "",
+     "criterion_en": "both classify the noun by the make-up of its own letters as it stands, before any question of where it is taken from: which of its letters are radicals and which are additional, and what its last letter is",
+     "criterion_ar": "ما يُقسَّم هنا هو الاسم باعتبار بنيته في نفسه: ما لحروفه من أصالة وزيادة، وما يكون عليه آخره، لا باعتبار أصله الذي أُخذ منه (9904 ص191 و3284 ص207: التصريف العلم بأحكام بنية الكلمة وبما لأحرفها من أصالة وزيادة وصحة وإعلال؛ 22391: تقسيم الأبنية إلى صحيح ومعتل)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:167",
+      "en": "Augmentation",
+      "ar": "الاسم المجرد والمزيد",
+      "page": ""
+     },
+     {
+      "id": "sarf:247",
+      "en": "Final letter",
+      "ar": "أواخر الأسماء",
+      "page": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:453",
+   "ar": "بنية الاسم",
+   "field": "criterion_en",
+   "before": "both classify the noun by the make-up of its own letters as it stands, before any question of where it is taken from: which of its letters are radicals and which are additional, and what its last letter is",
+   "after": "both classify the noun by the structure of its own letters as it stands, before any question of the origin it is taken from: which of its letters are radicals and which are additional, and what its last letter is",
+   "why": "Amended on the skeptic's objection, which is right. 'make-up' is an everyday word for بنية, and the map's fixed rendering of بنية is 'structure': the glossary's and this very heading's ('Structure of the noun'). My first wording, 'composition', is withdrawn: it is the naḥw outline's term for التركيب ('Used utterances by composition', 'Numeral composition'), so it would name a word's letters with the word of a different notion. The second swap stands: 'where it is taken from' is a vague locative where the Arabic names the notion exactly, أصله الذي أُخذ منه, 'the origin it is taken from', and 'origin' is the ṣarf outline's standing word for أصل, the derivational origin that the sibling row 'Derivation' treats.",
+   "units": [
+    "p-051"
+   ],
+   "context": {
+    "id": "sarf:453",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Noun morphology",
+    "node": {
+     "id": "sarf:453",
+     "en": "Structure of the noun",
+     "ar": "بنية الاسم",
+     "type": "axis",
+     "page": "Kept as judged; the skeptic accepts it. Both proposals drew this group with the same two members, and the heading is the books' own word: بنية الكلمة is what Ibn ʿAqīl (9904, p. 191) and al-Ghalāyīnī (3284, p. 207) define the whole science by, and the two pairs of that definition, أصالة وزيادة and صحة وإعلال, are exactly these two rows; the glossary already "
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Structure of the noun",
+     "ar": "بنية الاسم",
+     "question_en": "The noun by the letters it is built of, as it stands, classified two ways: by whether all its letters are radicals or some are additional letters (the bare and the augmented noun), and by what its last letter is (the sound-ending and quasi-sound-ending noun, and the shortened, lengthened and defective nouns)",
+     "question_ar": "",
+     "criterion_en": "both classify the noun by the make-up of its own letters as it stands, before any question of where it is taken from: which of its letters are radicals and which are additional, and what its last letter is",
+     "criterion_ar": "ما يُقسَّم هنا هو الاسم باعتبار بنيته في نفسه: ما لحروفه من أصالة وزيادة، وما يكون عليه آخره، لا باعتبار أصله الذي أُخذ منه (9904 ص191 و3284 ص207: التصريف العلم بأحكام بنية الكلمة وبما لأحرفها من أصالة وزيادة وصحة وإعلال؛ 22391: تقسيم الأبنية إلى صحيح ومعتل)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:167",
+      "en": "Augmentation",
+      "ar": "الاسم المجرد والمزيد",
+      "page": ""
+     },
+     {
+      "id": "sarf:247",
+      "en": "Final letter",
+      "ar": "أواخر الأسماء",
+      "page": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:247",
+   "ar": "أواخر الأسماء",
+   "field": "criterion_en",
+   "before": "By its ending: shortened, lengthened, defective, sound (11243 fourth division, four kinds, the sound being everything else); 3284 and 11825 add the quasi-sound ending (a weak final letter after a vowelless letter)",
+   "after": "By its ending: shortened, lengthened, defective, sound (11243 fourth division, four kinds, the sound being every other ending); 3284 and 11825 add the quasi-sound ending (a weak final letter after a vowelless letter)",
+   "why": "'everything else' is the vague 'thing'; what the sound kind gathers is the ending (11243: والصحيح ما عدا ذلك, every ending that is none of the other three), so the criterion names it, in step with the sentence's own 'the quasi-sound ending'. One word swapped, the citation and the rest kept. Accepted by the skeptic.",
+   "units": [
+    "p-052"
+   ],
+   "context": {
+    "id": "sarf:247",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Noun morphology > Structure of the noun",
+    "node": {
+     "id": "sarf:247",
+     "en": "Final letter",
+     "ar": "أواخر الأسماء",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Final letter",
+     "ar": "أواخر الأسماء",
+     "question_en": "The noun by its ending",
+     "question_ar": "الاسم باعتبار آخره",
+     "criterion_en": "By its ending: shortened, lengthened, defective, sound (11243 fourth division, four kinds, the sound being everything else); 3284 and 11825 add the quasi-sound ending (a weak final letter after a vowelless letter)",
+     "criterion_ar": "باعتبار آخره: المقصور والممدود والمنقوص والصحيح (11243: التقسيم الرابع، أربعة أقسام والصحيح ما عدا ذلك)؛ ويزيد 3284 و11825 شبه الصحيح الآخر (ما كان آخره حرف علة ساكنا ما قبله)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:248",
+      "en": "Sound-ending noun",
+      "ar": "الصحيح الآخر",
+      "page": "Neither a weak letter nor alif+hamza at its end (رجل، كتاب); no change in the dual, plural or nisba."
+     },
+     {
+      "id": "sarf:249",
+      "en": "Quasi-sound-ending noun",
+      "ar": "شبه الصحيح الآخر",
+      "page": "A weak letter at the end after a vowelless letter (ظبي، دلو، رمي); treated like the sound (3284)."
+     },
+     {
+      "id": "sarf:250",
+      "en": "Shortened noun",
+      "ar": "الاسم المقصور",
+      "page": "اسم معرب آخره ألف لازمة; its alif is never a radical: changed from wāw or yāʾ, or an additional letter for the feminine "
+     },
+     {
+      "id": "sarf:254",
+      "en": "Lengthened noun",
+      "ar": "الاسم الممدود",
+      "page": "اسم معرب آخره همزة قبلها ألف زائدة. The rules of its dual, sound plural and nisba all turn on the origin of its hamza. S"
+     },
+     {
+      "id": "sarf:263",
+      "en": "Defective noun",
+      "ar": "الاسم المنقوص",
+      "page": "اسم معرب آخره ياء لازمة مكسور ما قبلها (القاضي). Unchanged in the dual; the yāʾ drops in the sound masculine plural (قاض"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:251",
+   "ar": "المقصور القياسي والسماعي",
+   "field": "criterion_en",
+   "before": "whether it has a sound counterpart with a fixed fatḥa before the last letter (analogical) or not (heard)",
+   "after": "whether it has a sound counterpart with a fixed fatḥa before the last letter (regular) or not (attested)",
+   "why": "The two labels name the two kinds beneath this row, 'Regular shortened noun' and 'Attested shortened noun'; the glossary binds 'Regular' as the map's one English for القياسي ('analogical' is opaque to a beginner) and 'Attested' for السماعي, and 'heard' is the everyday calque that only gestures at attestation. One notion is now named alike in the row and its kinds. Accepted by the skeptic.",
+   "units": [
+    "p-052"
+   ],
+   "context": {
+    "id": "sarf:251",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Noun morphology > Structure of the noun > Final letter > Shortened noun",
+    "node": {
+     "id": "sarf:251",
+     "en": "Pattern regularity",
+     "ar": "المقصور القياسي والسماعي",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Pattern regularity",
+     "ar": "المقصور القياسي والسماعي",
+     "question_en": "The shortened noun by regularity",
+     "question_ar": "المقصور باعتبار القياس والسماع",
+     "criterion_en": "whether it has a sound counterpart with a fixed fatḥa before the last letter (analogical) or not (heard)",
+     "criterion_ar": "باعتبار جريانه على القياس: ما له نظير من الصحيح ملتزم فتح ما قبل آخره"
+    },
+    "kinds": [
+     {
+      "id": "sarf:252",
+      "en": "Regular shortened noun",
+      "ar": "المقصور القياسي",
+      "page": "3284's ten types; 11243 marks this as the morphologist's concern, the heard being the lexicographer's."
+     },
+     {
+      "id": "sarf:253",
+      "en": "Attested shortened noun",
+      "ar": "المقصور السماعي",
+      "page": "Without a sound counterpart (العصا، الرحى، الفتى، الحجا); memorised, the lexicographer's concern (11243: والسماعي منهما "
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:436",
+   "ar": "ألف المقصور باعتبار أصلها",
+   "field": "criterion_en",
+   "before": "whether the final alif comes from a wāw or from a yāʾ, or is an additional letter for the feminine or for appending to a pattern",
+   "after": "whether the final alif is changed from a wāw or from a yāʾ, or is an additional letter for the feminine or for appending to a pattern",
+   "why": "'comes from' is the everyday gesture; the exact process is substitution (منقلبة عن واو أو عن ياء: the alif stands in for an original wāw or yāʾ, which returns in the dual), and the map's word for it is 'changed from', in the kinds beneath this row ('Changed from wāw', 'Changed from yāʾ') and in sarf:258's criterion ('changed from a radical wāw/yāʾ'). Smallest swap; the second half of the sentence, already exact, is untouched. Accepted by the skeptic.",
+   "units": [
+    "p-052"
+   ],
+   "context": {
+    "id": "sarf:436",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Noun morphology > Structure of the noun > Final letter > Shortened noun",
+    "node": {
+     "id": "sarf:436",
+     "en": "Origin of the final alif",
+     "ar": "ألف المقصور باعتبار أصلها",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Origin of the final alif",
+     "ar": "ألف المقصور باعتبار أصلها",
+     "question_en": "Alif of the shortened noun by origin",
+     "question_ar": "ألف المقصور باعتبار أصلها",
+     "criterion_en": "whether the final alif comes from a wāw or from a yāʾ, or is an additional letter for the feminine or for appending to a pattern",
+     "criterion_ar": "أصل الألف: منقلبة عن واو أو عن ياء، أو زائدة للتأنيث أو للإلحاق"
+    },
+    "kinds": [
+     {
+      "id": "sarf:437",
+      "en": "Changed from wāw",
+      "ar": "المنقلبة عن واو",
+      "page": "عصا، قفا: the alif stands for a wāw, which returns in the dual (عصوان)."
+     },
+     {
+      "id": "sarf:438",
+      "en": "Changed from yāʾ",
+      "ar": "المنقلبة عن ياء",
+      "page": "فتى، رحى: the alif stands for a yāʾ, which returns in the dual (فتيان)."
+     },
+     {
+      "id": "sarf:439",
+      "en": "Added for the feminine",
+      "ar": "المزيدة للتأنيث",
+      "page": "حبلى، ذكرى: the alif is the feminine ending."
+     },
+     {
+      "id": "sarf:440",
+      "en": "Added for appending to a pattern",
+      "ar": "المزيدة للإلحاق",
+      "page": "أرطى، علقى: the alif matches the noun to a quadriliteral pattern."
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:454",
+   "ar": "أخذ الاسم من غيره",
+   "field": "question_en",
+   "before": "The noun by its being taken from another word, classified three ways: by whether it is taken from another word at all (primitive or derived), by whether it is a base noun or the diminutive made from one, and by whether it is a base noun or the relative adjective made from one",
+   "after": "The noun by its being taken from another word, classified in three respects: by whether it is taken from another word at all (non-derived or derived), by whether it is a non-diminutive noun or the diminutive formed from one, and by whether it is a base noun or the relative adjective formed from one",
+   "why": "Four swaps. 'three ways' → 'in three respects': 'ways' is on the fail list; each of the three is a respect (باعتبار) in which the noun is classified, the form the map's other multi-classification statements take (p-011, p-045, p-046, p-049, p-051, p-060). 'primitive' → 'non-derived': the kind beneath 'Derivation' (sarf:184) is 'Non-derived noun' and this row's own criterion says 'the non-derived noun', so the statement names the kind as the kind is named. 'made from' → 'formed from' (twice): 'made' is in none of the standard phrases here; the diminutive and the relative adjective are formed (صيغ) from their source, and the heading itself is 'Formation from another word'. The skeptic's addition, taken: the second respect's 'base noun' → 'non-diminutive noun', because 'base noun' stood for two notions in one sentence (المكبر in the second respect, المنسوب إليه in the third); the kind beneath 'Diminutive status' (sarf:289, المكبَّر) is 'Non-diminutive noun', and the glossary entry for المكبر rejects 'Base noun' for it since 'base' is the map's word for المنسوب إليه ('Base of the relative adjective', sarf:300). The third respect's 'base noun' stays, where 'base' is exact. All three respects now name their kinds as the kinds are named; the sentence keeps its shape.",
+   "units": [
+    "p-052"
+   ],
+   "context": {
+    "id": "sarf:454",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Noun morphology",
+    "node": {
+     "id": "sarf:454",
+     "en": "Formation from another word",
+     "ar": "أخذ الاسم من غيره",
+     "type": "axis",
+     "page": "Kept as judged, with the criterion tightened as the skeptic asks. 11243 draws this circle itself: after the ten things derived from the verbal noun it adds ويلحق بها شيئان: المنسوب والمصغر (p. 56), and opens التصغير with وقد سبق أنه من الملحق بالمشتقات لأنه وصف في المعنى (p. 99). 3284 draws it a second time, in its definition of تصريف as تحويل الكلمة إلى أبن"
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Formation from another word",
+     "ar": "أخذ الاسم من غيره",
+     "question_en": "The noun by its being taken from another word, classified three ways: by whether it is taken from another word at all (primitive or derived), by whether it is a base noun or the diminutive made from one, and by whether it is a base noun or the relative adjective made from one",
+     "question_ar": "",
+     "criterion_en": "each sets a source word against a noun made from it: the derived noun against the verbal noun the derivatives are taken from (the non-derived noun being taken from nothing), the diminutive against the base noun it is made from, and the relative adjective against the noun it is related to",
+     "criterion_ar": "ما يُقسَّم هنا هو الاسم باعتبار أخذه من غيره: فكل تقسيم يقابل بين أصلٍ واسمٍ مأخوذ منه (المشتق من المصدر، والمصغر من المكبر، والمنسوب من المنسوب إليه؛ 11243 ص56: ويشتق من المصدر عشرة أشياء ... ويلحق بها شيئان: المنسوب والمصغر؛ 3284 ص207: تحويل الكلمة إلى أبنية مختلفة لضروب من المعاني، كتحويل المصدر إلى صيغ الماضي والمضارع والأمر واسم الفاعل واسم المفعول وغيرهما، وكالنسبة والتصغير)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:183",
+      "en": "Derivation",
+      "ar": "الجامد والمشتق",
+      "page": ""
+     },
+     {
+      "id": "sarf:288",
+      "en": "Diminutive status",
+      "ar": "المكبر والمصغر",
+      "page": ""
+     },
+     {
+      "id": "sarf:299",
+      "en": "Relation (base or relative adjective)",
+      "ar": "المنسوب والمنسوب إليه",
+      "page": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:454",
+   "ar": "أخذ الاسم من غيره",
+   "field": "criterion_en",
+   "before": "each sets a source word against a noun made from it: the derived noun against the verbal noun the derivatives are taken from (the non-derived noun being taken from nothing), the diminutive against the base noun it is made from, and the relative adjective against the noun it is related to",
+   "after": "each sets a source word against a noun formed from it: the derived noun against the verbal noun the derivatives are taken from (the non-derived noun being taken from no other word), the diminutive against the non-diminutive noun it is formed from, and the relative adjective against the noun it is related to",
+   "why": "'made from' → 'formed from' (twice) for the reason given on the statement, the verb of the heading 'Formation from another word'. 'taken from nothing' → 'taken from no other word': 'nothing' carries the vague 'thing' and reads as creation from nothing, whereas الجامد is ما لم يؤخذ من غيره, the noun taken from no other word. The skeptic's addition, taken: 'the base noun it is formed from' → 'the non-diminutive noun it is formed from', the same notion named the same way as its kind (sarf:289, 'Non-diminutive noun'), with 'base' left to المنسوب إليه, the noun the next clause of this criterion describes. 'sets a source word against' (يقابل بين), 'the verbal noun the derivatives are taken from' and 'the noun it is related to' (المنسوب إليه) are exact and kept.",
+   "units": [
+    "p-052"
+   ],
+   "context": {
+    "id": "sarf:454",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Noun morphology",
+    "node": {
+     "id": "sarf:454",
+     "en": "Formation from another word",
+     "ar": "أخذ الاسم من غيره",
+     "type": "axis",
+     "page": "Kept as judged, with the criterion tightened as the skeptic asks. 11243 draws this circle itself: after the ten things derived from the verbal noun it adds ويلحق بها شيئان: المنسوب والمصغر (p. 56), and opens التصغير with وقد سبق أنه من الملحق بالمشتقات لأنه وصف في المعنى (p. 99). 3284 draws it a second time, in its definition of تصريف as تحويل الكلمة إلى أبن"
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Formation from another word",
+     "ar": "أخذ الاسم من غيره",
+     "question_en": "The noun by its being taken from another word, classified three ways: by whether it is taken from another word at all (primitive or derived), by whether it is a base noun or the diminutive made from one, and by whether it is a base noun or the relative adjective made from one",
+     "question_ar": "",
+     "criterion_en": "each sets a source word against a noun made from it: the derived noun against the verbal noun the derivatives are taken from (the non-derived noun being taken from nothing), the diminutive against the base noun it is made from, and the relative adjective against the noun it is related to",
+     "criterion_ar": "ما يُقسَّم هنا هو الاسم باعتبار أخذه من غيره: فكل تقسيم يقابل بين أصلٍ واسمٍ مأخوذ منه (المشتق من المصدر، والمصغر من المكبر، والمنسوب من المنسوب إليه؛ 11243 ص56: ويشتق من المصدر عشرة أشياء ... ويلحق بها شيئان: المنسوب والمصغر؛ 3284 ص207: تحويل الكلمة إلى أبنية مختلفة لضروب من المعاني، كتحويل المصدر إلى صيغ الماضي والمضارع والأمر واسم الفاعل واسم المفعول وغيرهما، وكالنسبة والتصغير)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:183",
+      "en": "Derivation",
+      "ar": "الجامد والمشتق",
+      "page": ""
+     },
+     {
+      "id": "sarf:288",
+      "en": "Diminutive status",
+      "ar": "المكبر والمصغر",
+      "page": ""
+     },
+     {
+      "id": "sarf:299",
+      "en": "Relation (base or relative adjective)",
+      "ar": "المنسوب والمنسوب إليه",
+      "page": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:183",
+   "ar": "الجامد والمشتق",
+   "field": "question_en",
+   "before": "The noun by primitive vs derived",
+   "after": "The noun by non-derived vs derived",
+   "why": "الجامد is named 'Non-derived noun' in this row's own kind list and in the glossary, which rejected Wright's 'primitive' as unclear to a beginner; the statement must call the notion what the kind beneath it is called. One word swapped, the rest unchanged.",
+   "units": [
+    "p-053"
+   ],
+   "context": {
+    "id": "sarf:183",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Noun morphology > Formation from another word",
+    "node": {
+     "id": "sarf:183",
+     "en": "Derivation",
+     "ar": "الجامد والمشتق",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Derivation",
+     "ar": "الجامد والمشتق",
+     "question_en": "The noun by primitive vs derived",
+     "question_ar": "الاسم باعتبار الجمود والاشتقاق",
+     "criterion_en": "By whether the noun is taken from another word: primitive (non-derived) or derived (mushtaqq) (11243 second division of the noun; 10018; 3284) — the verbal noun is inside the primitive as its noun of meaning",
+     "criterion_ar": "باعتبار الأخذ من غيره: الجامد (ما لم يؤخذ من غيره) والمشتق (ما أخذ من غيره ودل على ذات مع ملاحظة صفة) (11243: التقسيم الثاني للاسم من حيث الجمود والاشتقاق؛ 10018؛ 3284)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:184",
+      "en": "Non-derived noun",
+      "ar": "الاسم الجامد",
+      "page": "ما لم يؤخذ من غيره: it denotes an entity (اسم ذات: رجل، حجر) or a bare meaning (اسم معنى: the verbal noun and what stand"
+     },
+     {
+      "id": "sarf:205",
+      "en": "Derived noun",
+      "ar": "الاسم المشتق",
+      "page": "ما أخذ من غيره ودل على ذات مع ملاحظة صفة; the derived noun is always declinable (3284) and is one of seven by what it de"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:183",
+   "ar": "الجامد والمشتق",
+   "field": "criterion_en",
+   "before": "By whether the noun is taken from another word: primitive (non-derived) or derived (mushtaqq) (11243 second division of the noun; 10018; 3284) — the verbal noun is inside the primitive as its noun of meaning",
+   "after": "By whether the noun is taken from another word: non-derived or derived (mushtaqq) (11243 second division of the noun; 10018; 3284) — the verbal noun falls under the non-derived noun as its abstract noun",
+   "why": "Three words made exact. 'primitive' becomes the map's 'non-derived' (the gloss '(non-derived)' then says nothing and goes). 'is inside' is a spatial everyday word where the relation is class membership; the map's idiom for a word belonging to a class is 'falls under'. 'noun of meaning' is a word-for-word calque of اسم المعنى, whose kind two levels below this node is named 'Abstract noun' (glossary: اسم المعنى = Abstract noun), so the student now meets one name for one notion. 'taken from another word' stays: it is the definition of derivation itself and matches the parent node 'Formation from another word'.",
+   "units": [
+    "p-053"
+   ],
+   "context": {
+    "id": "sarf:183",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Noun morphology > Formation from another word",
+    "node": {
+     "id": "sarf:183",
+     "en": "Derivation",
+     "ar": "الجامد والمشتق",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Derivation",
+     "ar": "الجامد والمشتق",
+     "question_en": "The noun by primitive vs derived",
+     "question_ar": "الاسم باعتبار الجمود والاشتقاق",
+     "criterion_en": "By whether the noun is taken from another word: primitive (non-derived) or derived (mushtaqq) (11243 second division of the noun; 10018; 3284) — the verbal noun is inside the primitive as its noun of meaning",
+     "criterion_ar": "باعتبار الأخذ من غيره: الجامد (ما لم يؤخذ من غيره) والمشتق (ما أخذ من غيره ودل على ذات مع ملاحظة صفة) (11243: التقسيم الثاني للاسم من حيث الجمود والاشتقاق؛ 10018؛ 3284)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:184",
+      "en": "Non-derived noun",
+      "ar": "الاسم الجامد",
+      "page": "ما لم يؤخذ من غيره: it denotes an entity (اسم ذات: رجل، حجر) or a bare meaning (اسم معنى: the verbal noun and what stand"
+     },
+     {
+      "id": "sarf:205",
+      "en": "Derived noun",
+      "ar": "الاسم المشتق",
+      "page": "ما أخذ من غيره ودل على ذات مع ملاحظة صفة; the derived noun is always declinable (3284) and is one of seven by what it de"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:184",
+   "ar": "الاسم الجامد",
+   "field": "question_en",
+   "before": "The primitive noun by denoting an entity or a meaning",
+   "after": "The non-derived noun by denoting an entity or a meaning",
+   "why": "The node this statement belongs to is named 'Non-derived noun'; 'primitive' is the rejected second English for الجامد (glossary note: unclear to a beginner). One word swapped.",
+   "units": [
+    "p-053"
+   ],
+   "context": {
+    "id": "sarf:184",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Noun morphology > Formation from another word > Derivation",
+    "node": {
+     "id": "sarf:184",
+     "en": "Non-derived noun",
+     "ar": "الاسم الجامد",
+     "type": "kind",
+     "page": "ما لم يؤخذ من غيره: it denotes an entity (اسم ذات: رجل، حجر) or a bare meaning (اسم معنى: the verbal noun and what stands for it; 3284: ومنه مصادر الأفعال الثلاثية المجردة غير الميمية كعلم وقراءة). Its morphological change is limited to number, gender, ending, diminutive and nisba — except the verbal noun, which has its own patterns.",
+     "division_en": "Concreteness"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Concreteness",
+     "ar": "اسم الذات واسم المعنى",
+     "question_en": "The primitive noun by denoting an entity or a meaning",
+     "question_ar": "الجامد باعتبار دلالته على ذات أو معنى",
+     "criterion_en": "whether it names a concrete entity or an abstract meaning",
+     "criterion_ar": "باعتبار دلالته: اسم ذات واسم معنى (10018؛ 11243: أسماء الأجناس المحسوسة والمعنوية)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:186",
+      "en": "Concrete noun",
+      "ar": "اسم الذات",
+      "page": "أسماء الأجناس المحسوسة (رجل، شجر); not a source of derivation except in the broad sense (نسب، تصغير، ما يشتق من الجامد ك"
+     },
+     {
+      "id": "sarf:187",
+      "en": "Abstract noun",
+      "ar": "اسم المعنى",
+      "page": "أسماء الأجناس المعنوية (11243): the noun denoting an event or notion without an entity; its chief member is the verbal n"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:184",
+   "ar": "الاسم الجامد",
+   "field": "criterion_en",
+   "before": "whether it names a concrete entity or an abstract meaning",
+   "after": "whether it denotes a concrete entity or an abstract meaning",
+   "why": "The Arabic is دلالته (its denoting), and this row's own statement already says 'denoting', as do the kind pages ('it denotes an entity', 'the noun denoting an event'). 'names' is the everyday word and is loose here: a common noun such as رجل denotes a kind of entity rather than naming one, and a noun does not 'name' a meaning. One word swapped.",
+   "units": [
+    "p-053"
+   ],
+   "context": {
+    "id": "sarf:184",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Noun morphology > Formation from another word > Derivation",
+    "node": {
+     "id": "sarf:184",
+     "en": "Non-derived noun",
+     "ar": "الاسم الجامد",
+     "type": "kind",
+     "page": "ما لم يؤخذ من غيره: it denotes an entity (اسم ذات: رجل، حجر) or a bare meaning (اسم معنى: the verbal noun and what stands for it; 3284: ومنه مصادر الأفعال الثلاثية المجردة غير الميمية كعلم وقراءة). Its morphological change is limited to number, gender, ending, diminutive and nisba — except the verbal noun, which has its own patterns.",
+     "division_en": "Concreteness"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Concreteness",
+     "ar": "اسم الذات واسم المعنى",
+     "question_en": "The primitive noun by denoting an entity or a meaning",
+     "question_ar": "الجامد باعتبار دلالته على ذات أو معنى",
+     "criterion_en": "whether it names a concrete entity or an abstract meaning",
+     "criterion_ar": "باعتبار دلالته: اسم ذات واسم معنى (10018؛ 11243: أسماء الأجناس المحسوسة والمعنوية)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:186",
+      "en": "Concrete noun",
+      "ar": "اسم الذات",
+      "page": "أسماء الأجناس المحسوسة (رجل، شجر); not a source of derivation except in the broad sense (نسب، تصغير، ما يشتق من الجامد ك"
+     },
+     {
+      "id": "sarf:187",
+      "en": "Abstract noun",
+      "ar": "اسم المعنى",
+      "page": "أسماء الأجناس المعنوية (11243): the noun denoting an event or notion without an entity; its chief member is the verbal n"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:188",
+   "ar": "المصدر وما يقوم مقامه",
+   "field": "question_en",
+   "before": "What names the event by whether it runs on its verb and contains its letters",
+   "after": "What denotes the event by whether it is modelled on its verb and contains its letters",
+   "why": "ما يدل على الحدث is 'what denotes the event' (the same دلّ على as the previous change; 'what names the event' reads as asking for the event's name). 'runs on its verb' is a word-for-word calque of جرى على فعله that tells an English student nothing, the same failure as 'place' and 'show'; the glossary renders الجاري على الفعل as 'Modelled on the verb', so the statement takes that rendering. Two words swapped, the shape kept.",
+   "units": [
+    "p-053"
+   ],
+   "context": {
+    "id": "sarf:188",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Noun morphology > Formation from another word > Derivation > Non-derived noun > Abstract noun",
+    "node": {
+     "id": "sarf:188",
+     "en": "Correspondence to the verb's form",
+     "ar": "المصدر وما يقوم مقامه",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Correspondence to the verb's form",
+     "ar": "المصدر وما يقوم مقامه",
+     "question_en": "What names the event by whether it runs on its verb and contains its letters",
+     "question_ar": "ما يدل على الحدث باعتبار جريانه على فعله واشتماله على حروفه",
+     "criterion_en": "By whether the noun contains and runs on its verb's letters: the verbal noun, the quasi-verbal noun (11825), and the artificial verbal noun (a later term)",
+     "criterion_ar": "باعتبار اشتمال الاسم على حروف فعله وجريانه عليه: المصدر (يشتمل على حروف فعله)، واسم المصدر (يدل على الحدث ولا يجري على فعله)، والمصدر الصناعي (ما لحقته ياء مشددة وتاء) (11825 للمصدر واسم المصدر؛ المصدر الصناعي اصطلاح متأخر)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:189",
+      "en": "Verbal noun",
+      "ar": "المصدر",
+      "page": "اسم الحدث الجاري على الفعل (it contains the letters of its verb); the root of the derivatives for the Basrans, the verb "
+     },
+     {
+      "id": "sarf:203",
+      "en": "Quasi-verbal noun",
+      "ar": "اسم المصدر",
+      "page": "What denotes the event like the verbal noun but lacks some letter of its verb without compensation (عطاء for إعطاء، وضوء"
+     },
+     {
+      "id": "sarf:204",
+      "en": "Artificial verbal noun",
+      "ar": "المصدر الصناعي",
+      "page": "A noun with the doubled yāʾ and tāʾ added to denote the quality (الإنسانية، الحرية، الكيفية); formed from primitive and "
+     },
+     {
+      "id": "sarf:435",
+      "en": "Nouns on the patterns fāʿil and mafʿūl with verbal-noun meaning",
+      "ar": "أسماء بمعنى المصدر على فاعل ومفعول",
+      "page": "Nouns on the patterns of the two participles that carry the meaning of the verbal noun: العاقبة، الفاضلة، العافية، الكاف"
+     }
+    ]
+   }
+  }
+ ]
+}

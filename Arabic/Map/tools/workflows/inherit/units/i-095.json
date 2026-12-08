@@ -1,0 +1,114 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:189",
+  "en": "Verbal noun",
+  "ar": "المصدر",
+  "type": "kind",
+  "page": "اسم الحدث الجاري على الفعل (it contains the letters of its verb); the root of the derivatives for the Basrans, the verb for the Kufans. Classified by the books two ways: by the added mīm (المصدر غير الميمي / الميمي, 3284) and by what it adds to the bare event (المرة والهيئة, 356; 11825: أنواعه الخاصة); 121373's term لواحق المصدر for the appended no",
+  "rulings": [
+   {
+    "id": "اعمال-مصدر",
+    "en": "Government of the verbal noun",
+    "ar": "إعمال المصدر",
+    "group": "rule",
+    "books": 6,
+    "definition_ar": "بِفِعْلِهِ الْمَصْدَرَ أَلْحِقْ فِي الْعَمَلْ مُضَافًا اوْ مُجَرَّدًا أَوْ مَعَ «أَلْ» إِنْ كَانَ فِعْلٌ مَعَ «أَنْ» أَوْ «مَا» يَحُلّْ مَحَلَّهُ، وَبَعْدَ جَرِّهِ الَّذِي أُضِيفَ لَهْ كَمِّلْ بِنَصْبٍ أَوْ بِرَفْعٍ عَمَلَهْ",
+    "definition_en": "Make the maṣdar follow its verb in governing, whether annexed, bare, or with 'al-', if a verb with 'an' or 'mā' can take its place; after it governs its complement in the genitive, complete its governing with an accusative or a nominative.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "مصدر-مختص",
+    "en": "Specific verbal noun",
+    "ar": "المصدر المختص",
+    "group": "property",
+    "books": 4,
+    "definition_ar": "والمراد باختصاصه أن يكون مقيدًا غير مبهم، ويختص بالوصف، أو بيان العدد، أو ببيان النوع",
+    "definition_en": "Its being specified means it is restricted and not vague; it is specified by an attribute, by stating number, or by stating kind.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "sarf:199",
+  "en": "Meaning added to the event",
+  "ar": "المرة والهيئة",
+  "question_en": "The verbal noun by what it adds to the bare event",
+  "criterion_en": "By what it adds to the event: nothing, a single occurrence (number), a manner (kind) (356; 11825)"
+ },
+ "kinds": [
+  {
+   "id": "sarf:200",
+   "en": "Verbal noun marking neither single occurrence nor manner",
+   "ar": "المصدر غير المبين للمرة والهيئة",
+   "type": "kind",
+   "page": "The plain verbal noun denoting the bare event (ضَرْب، جلوس); inferred name for the complement of المرة and الهيئة.",
+   "rulings": []
+  },
+  {
+   "id": "sarf:201",
+   "en": "Noun of single occurrence",
+   "ar": "اسم المرة",
+   "type": "kind",
+   "page": "فَعْلة from the bare triliteral (ضَربة), the verbal noun plus tāʾ from other verbs (انطلاقة; إقامة واحدة by an adjective when the verbal noun already ends in tāʾ).",
+   "rulings": [
+    {
+     "id": "دلاله-علي-مره-بالوصف",
+     "en": "Denoting single occurrence by an adjective",
+     "ar": "الدلالة على المرة بالوصف",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا كانَ المَصدَرُ مخْتومًا بالتاءِ في الأصلِ كانت الدَّلالَةُ على المَرَّةِ بالْوَصْفِ لا بالصِّيغَةِ؛ هذا إذا كانَ المَصدَرُ على فَعلة بفتح الفاء، فإن كان مكسورها أو مضمومها فتحت الفاء للمرة",
+     "definition_en": "If the maṣdar originally ends in tā', single occurrence is indicated by an adjective, not by the form; this is when the maṣdar is faʿla with fatḥa, for with kasra or ḍamma the first radical takes fatḥa for single occurrence.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:202",
+   "en": "Noun of manner",
+   "ar": "اسم الهيئة",
+   "type": "kind",
+   "page": "فِعْلة from the bare triliteral (جِلسة); no pattern from other verbs (shown by annexation or an adjective).",
+   "rulings": [
+    {
+     "id": "دلاله-علي-هيئه-بالوصف-او-اضافه",
+     "en": "Denoting manner by an adjective or annexation",
+     "ar": "الدلالة على الهيئة بالوصف أو الإضافة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا كان مصدر الثلاثي في الأصل على وزن فِعْلة كخِبْرَة دُلَّ عَلَى الهيئة منه بالوصف، أو الإضافة",
+     "definition_en": "If the triliteral verb's maṣdar is originally on fiʿla, like khibra, manner is indicated by an adjective or by annexation.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مصدر-هيئه-من-غير-ثلاثي",
+     "en": "Noun of manner from the non-triliteral",
+     "ar": "مصدر الهيئة من غير الثلاثي",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "ولا يبنى من غير الثلاثي مصدر للهيئة، إلا ما شذ من قولهم: اختمرت خمرة، وانتقبت نقبة، وتعمم عمة، وتقمص قمصة",
+     "definition_en": "No verbal noun of manner is formed from the non-triliteral, except anomalous cases such as khimra from ikhtamarat, niqba, ʿimma, qimṣa.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 5,
+ "unit": "i-095"
+}

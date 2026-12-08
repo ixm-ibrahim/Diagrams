@@ -1,0 +1,42 @@
+{
+ "unit": "i-267",
+ "owner": "nahw:52",
+ "moves": [
+  {
+   "ruling": "ثم-3",
+   "from": "nahw:52",
+   "to": "nahw:54",
+   "action": "push",
+   "why": "Its own wording names the near degree: 'the near place (المكان القريب) is pointed to with هنا, and the alerting هاء may precede it: ههنا'. Nothing in it is true of the far demonstrative, whose place-forms are هناك، هنالك، ثم, so it does not hold for every kind of the division. The near page already lists هنا (with ها التنبيه)."
+  },
+  {
+   "ruling": "هناك-هنالك-ثم",
+   "from": "nahw:52",
+   "to": "nahw:56",
+   "action": "push",
+   "why": "Its own wording names the far degree: 'the far place (البعيد) is pointed to with هناك، هنالك، هنّا، ثم، هنت'. It is not true of the near demonstrative (هنا), so it cannot sit on the node shared by all degrees. The far page already lists هنالك. (It says 'on the author's view', Ibn Malik's two-rank scheme; see the dependencies.)"
+  },
+  {
+   "ruling": "لام-بعد",
+   "from": "nahw:52",
+   "to": "nahw:56",
+   "action": "push",
+   "why": "The lām of distance exists only to mark the far degree or to stress it ('للدلالة على البعد أو توكيده'): it appears in ذلك، تلك، هنالك and never in a near form (ذا، ذي، هنا). A part that only the far kind has is not true of everything beneath the owner. The far page names it ('with the kāf (and lām)'), where it joins the kāf of address already placed there."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "Two ranks or three. The far-place ruling (هناك-هنالك-ثم) is stated 'on the author's view', Ibn Malik's two-rank scheme (near / far), in which هناك, هنالك and ثم are all far. The middle kind (nahw:55) comes from the books that count three ranks, where هناك is the middle place-demonstrative and only هنالك and ثم are far. Pushing the ruling to the far kind therefore presupposes the two-rank view; a reader of the three-rank books would expect هناك under the middle kind."
+  },
+  {
+   "note": "The kāf of address (كاف-خطاب-في-اسم-اشاره, left on the far kind) is worded for 'the far demonstrative', again the two-rank view. In the three-rank view the kāf alone makes the middle forms (ذاك، تيك) and kāf plus lām makes the far forms (ذلك، تلك), so the kāf of address would then be true of the middle and far kinds together but not of the near kind; it would belong to a node above those two (demonstratives carrying the kāf) that this division does not have. The lām of distance is unaffected: in both views it belongs to the far kind alone."
+  },
+  {
+   "note": "Place versus persons and things. The two place rulings moved here (هنا to the near kind, هناك/هنالك/ثم to the far kind) are about the place-demonstratives only, not about ذا، ذي، ذان، تان، أولاء. They presuppose the sibling classification by what is pointed to (persons and things versus place) that the owner's page mentions; if that classification is ever made a division, these two rulings belong beneath its 'place' kind, and the degrees of distance would be repeated under each of its kinds."
+  },
+  {
+   "note": "Number and gender. The five form rulings (ذا، ذه، ذان، تان، أولاء) and the nūn of the dual (نون-اشاره) are by number and gender, a classification that crosses distance: every form has a bare near variant and a kāf/lām far variant. So they stay on the owner, and neither classification belongs beneath the other."
+  }
+ ],
+ "stays": 9
+}

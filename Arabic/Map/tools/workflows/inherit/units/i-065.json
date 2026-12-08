@@ -1,0 +1,183 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:5",
+  "en": "Declinable noun",
+  "ar": "الاسم المعرب (المتمكن)",
+  "type": "kind",
+  "page": "The noun whose ending changes with the governor (3284: والاسم إما متمكن وهو المعرب وإما غير متمكن وهو المبني); الأصل in nouns (11825). 38149 counts sixteen 'وجوه الإعراب' for it; the spine takes the two cuts that explain the endings: الصرف (full vs barred declension) and آخره (sound vs weak final). Its division by the final letter (الصحيح الآخر وال",
+  "rulings": []
+ },
+ "division": {
+  "id": "irab:5",
+  "en": "Full declension (triptote or diptote)",
+  "ar": "المنصرف وغير المنصرف",
+  "question_en": "Declinable noun by full declension",
+  "criterion_en": "whether the noun takes nunation and kasra (triptote) or is barred from them (diptote)"
+ },
+ "kinds": [
+  {
+   "id": "irab:7",
+   "en": "Triptote",
+   "ar": "المنصرف (المتمكن الأمكن)",
+   "type": "kind",
+   "page": "The noun that takes the nunation of التمكين and all three vowels (9904: متمكن أمكن وهو المنصرف كزيد وعمرو); the default state of the declinable noun. Its nunation is تنوين التمكين (id on this node); the kinds of nunation are listed under العاطل › التنوين.",
+   "rulings": [
+    {
+     "id": "منع-منصرف-من-صرف-للضروره",
+     "en": "Diptote status given to a triptote by poetic necessity",
+     "ar": "منع المنصرف من الصرف للضرورة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وأما منع المنصرف من الصرف للضرورة فأجازه قوم ومنعه آخرون وهم أكثر البصريين",
+     "definition_en": "Barring a fully declinable noun by poetic necessity: some allow it, others, most Basrans, forbid it.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:8",
+   "en": "Diptote",
+   "ar": "ما لا ينصرف (الممنوع من الصرف)",
+   "type": "kind",
+   "page": "The noun that takes no nunation and is jarr-ed with fatḥa instead of kasra (9904: متمكن غير أمكن وهو غير المنصرف نحو أحمد ومساجد); its inflection, and the return of kasra when it is annexed or takes أل (جر الممنوع من الصرف بالكسرة). This page carries the memor",
+   "rulings": [
+    {
+     "id": "صرف-ما-لا-ينصرف",
+     "en": "Full declension of the diptote",
+     "ar": "صرف ما لا ينصرف",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يُصْرَفُ الممنوعُ من الصرف، فيُجَرُّ بالكسرة في حالتين: إن دَخَلَتْهُ (أل)، إن أُضِيفَ",
+     "definition_en": "The diptote is declined, taking kasra in the genitive, in two cases: when al enters it, and when it is annexed.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "منقوص-ممنوع-من-صرف",
+     "en": "Defective diptote",
+     "ar": "المنقوص الممنوع من الصرف",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "كل منقوص كان نظيره من الصحيح الآخر ممنوعا من الصرف يعامل معاملة جوار في أنه ينون في الرفع والجر تنوين العوض وينصب بفتحة من غير تنوين",
+     "definition_en": "Every defective noun whose sound counterpart is a diptote is treated like jawarin: tanwin of compensation in nominative and genitive, fatha without tanwin in the accusative.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "صرف-ما-نكر",
+     "en": "Full declension of diptotes made indefinite",
+     "ar": "صرف ما نكر",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "ما كان منعه من الصرف للعلمية وعلة أخرى إذا زالت عنه العلمية بتنكيره صرف لزوال إحدى العلتين وبقاؤه بعلة واحدة لا يقتضي منع الصرف",
+     "definition_en": "What was barred for proper-name status plus another cause becomes fully declinable when made indefinite, since one cause alone does not bar.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "صرف-ما-لا-ينصرف-للضروره",
+     "en": "Full declension of diptotes by poetic necessity",
+     "ar": "صرف ما لا ينصرف للضرورة",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "يجوز في الضرورة صرف ما لا ينصرف وهو كثير وأجمع عليه البصريون والكوفيون",
+     "definition_en": "In poetic necessity a diptote may be fully declined; this is common and agreed on by Basrans and Kufans.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "صرف-ما-لا-ينصرف-للتناسب",
+     "en": "Full declension of diptotes for harmony",
+     "ar": "صرف ما لا ينصرف للتناسب",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وورد أيضا صرفه للتناسب فصرف سلاسل لمناسبة ما بعده",
+     "definition_en": "It also occurs fully declined for harmony, as salasil was declined to match what follows.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تنكير-علم-ممنوع-من-صرف",
+     "en": "Indefinite use of a diptote proper noun",
+     "ar": "تنكير العلم الممنوع من الصرف",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا عرضَ للعلم الممنوع من الصرف التنكير، كأن يراد به واحد لا بعينه ممن سمي به فإنه ينصرفُ... إلا إذا كان منقولًا عن صفة... فإنه لا ينصرف على المختار",
+     "definition_en": "When a diptote proper noun becomes indefinite, meaning any one bearing the name, it is fully declined, except one transferred from an adjective, which remains diptote on the preferred view.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ما-لا-يمنع-الا-مع-علميه",
+     "en": "Causes requiring proper-noun status",
+     "ar": "مَا لَا يَمْنَعُ إِلاَّ مَعَ الْعَلَمِيَّةِ",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "وَهُوَ التَّأْنِيثُ كَفَاطِمَةَ وَطَلْحَةَ وَزَيْنَبَ، وَيَجُوزُ فِي نَحْوِ هِنْدٍ وَجْهَانِ، وَالتَّرْكِيبُ الْمَزْجِيُّ كَمَعْدِيكَرِبَ، وَالْعُجْمَةُ كَإِبْرَاهِيمَ",
+     "definition_en": "Femininity (Fāṭima, Ṭalḥa, Zaynab; Hind admits both), fusional compounding (Maʿdīkarib), and foreignness (Ibrāhīm).",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ما-يمنع-تاره-مع-علميه-واخري-مع-صفه",
+     "en": "Causes requiring proper-noun or adjective status",
+     "ar": "مَا يمْنَعُ تَارَةً مَعَ الْعَلَمِيَّةِ وَأُخْرَى مَعَ الصِّفَةِ",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "وَهُوَ الْعَدْلُ كَعُمَرَ وَزُفَرَ، وَكَمَثْنَى وَثُلاَثَ وَأُخَرَ، وَالْوَزْنُ كَأَحْمَدَ، وَالزِّيَادَةُ كعُثْمَانَ وَغَضْبَانَ",
+     "definition_en": "Deviation (ʿUmar, Zufar; mathnā, thulātha, ukhar), verbal pattern (Aḥmad), and augment (ʿUthmān, ghaḍbān).",
+     "cases": 1,
+     "sub_rulings": 4,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "معرفه",
+     "en": "Definite noun",
+     "ar": "المعرفة",
+     "group": "property",
+     "books": 13,
+     "definition_ar": "المعرفةُ إِسمٌ دلَّ على مُعّينٍ… والمعارفُ سبعةُ أَنواعٍ الضميرُ والعَلمُ وإسمُ الإشارة والإسمُ الموصولُ والإسمُ المقترنُ بِـ (أل) والمضافُ إلى معرفة والمنادى المقصودُ بالنداءِ",
+     "definition_en": "The definite is a noun denoting a specific thing; the definites are seven: pronoun, proper noun, demonstrative, relative, the noun with al, the noun annexed to a definite, and the intended vocative.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "listed-وزن",
+     "en": "Matching a verb pattern",
+     "ar": "الوزن",
+     "group": "topic",
+     "books": 6,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 11,
+ "unit": "i-065"
+}

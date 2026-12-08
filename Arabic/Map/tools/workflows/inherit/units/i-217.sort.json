@@ -1,0 +1,34 @@
+{
+ "unit": "i-217",
+ "owner": "nahw:34",
+ "moves": [
+  {
+   "ruling": "تاخير-لقب-عن-اسم",
+   "from": "nahw:51",
+   "to": "nahw:34",
+   "action": "merge",
+   "same_as": "احكام-اسم-كنيه-لقب",
+   "why": "Restates the owner's ruling claim for claim: the epithet is placed after the given name, it may come first, and there is no fixed order between the kunya and the others. The owner's wording (2 books) is the fuller one, adding the condition for putting the epithet first (when it is better known). The kind's wording is also about all three naming types, not the epithet alone, so it does not belong on the epithet in any case."
+  },
+  {
+   "ruling": "اجتماع-اسم-لقب",
+   "from": "nahw:51",
+   "to": "nahw:34",
+   "action": "lift",
+   "same_as": "",
+   "why": "By its own wording this is a rule of the pairing of the given name and the epithet, not of the epithet: it governs the given name as much (the first is annexed to the second, the second follows the first). Left on the epithet, the given name would not inherit a rule that is about it. The owner already carries the parallel ordering rule of the pairing (احكام-اسم-كنيه-لقب), so this joins it there. Not merged: the ordering rule and the apposition/annexation rule differ in content."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The kunya is by definition a genitive compound (أبو، أم، ابن، بنت + a noun), so the kunya kind only makes sense as one kind of the proper noun's sibling classification by structure (simple / genitive compound): the owner's ruling 'Inflection of the proper noun' (اعراب-علم) applies to a kunya only in its compound half."
+  },
+  {
+   "note": "The rulings on combining the given name and the epithet presuppose the same structure classification: the annexation option in 'Combining the given name and the epithet' (اجتماع-اسم-لقب) is conditioned on both being simple (مفردين), and the other options (apposition or cutting off) are what remains when one of them is compound. So the naming-type classification's rules can only be read with the simple/compound classification of the same node in view."
+  },
+  {
+   "note": "The owner's two 'predominant' rulings (غالب-بالاضافه, غالب-بالاداه) are not about the naming types: they are the two kinds of the proper noun by predominance, i.e. they belong to a different classification of the proper noun (by origin: by convention / by predominance) and sit here as properties. They were left where they are because no kind of this division is their home; note that a predominant name by annexation (ابن عباس) is kunya-shaped, so that classification and this one overlap in form."
+  }
+ ],
+ "stays": 7
+}

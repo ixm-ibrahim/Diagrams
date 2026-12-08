@@ -1,0 +1,35 @@
+{
+ "unit": "i-216",
+ "owner": "nahw:34",
+ "moves": [
+  {
+   "ruling": "غالب-بالاضافه",
+   "from": "nahw:34",
+   "to": "nahw:43",
+   "action": "push",
+   "why": "Its heading (الغالب بالإضافة / المضاف) and every example (ابن عباس، ابن عمر، ابن عمرو، ابن مسعود) are two-word annexation phrases that became names. A name predominant 'by annexation' is, by that very condition, a compound; no single-word name can be one. So it holds for the compound kind only and sits too high on the proper noun. In the compound's own unit it belongs further down, on the annexation compound (nahw:45)."
+  },
+  {
+   "ruling": "غالب-بالاداه",
+   "from": "nahw:34",
+   "to": "nahw:42",
+   "action": "push",
+   "why": "Its heading (الغالب بالأداة / مصحوب أل) and every example (النجم، العقبة، البيت، المدينة، الأعشى) are single words carrying al, and the rule it states — this al is additional and inseparable, dropped in the vocative and in annexation — can only be met by a single word: an annexation compound's first part takes no al, and the mixed and predicative compounds take none. So it holds for the single-word kind only. Its sub-ruling حذف-ال (deletion of the article) goes down with it."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The sibling classification Naming type (nahw:48: given name / kunya / epithet) leans on this division. The epithet's ruling اجتماع-اسم-لقب (on nahw:51) and the owner's sub-ruling اعراب-اسم-كنيه-لقب both say that when a given name meets an epithet, annexing the first to the second (سعيدُ كرزٍ) is allowed — for the Basrans, required — only 'if both are single words' (إن كانا مفردين / إن أفردا); otherwise the second follows the first in apposition. So how a name joins its epithet is decided by this unit's criterion, applied to each of the two names. The ordering rule itself (احكام-اسم-كنيه-لقب: name before epithet, kunya in any position) does not depend on composition and stays on the proper noun."
+  },
+  {
+   "note": "The two 'predominant' rulings pushed here are the two forms of the name by predominance (العلم بالغلبة), which the tree files as a transferred name under Name origin (nahw:38, the منقول kind nahw:40) and houses on the proper noun's page. Their split 'by annexation / by the article' is not a criterion of its own: it is this division applied to predominance names. Every annexed one is an annexation compound (ابن عمر) and every article one a single word (النجم). Pushing them therefore divides العلم بالغلبة between the two kinds, and the page of nahw:40, which points the reader to 'the page of nahw:34' for العلم بالغلبة, needs its pointer updated. If the user would rather keep the name by predominance in one place, that place is a node of its own under the transferred name with these two as its kinds, not the proper noun's page."
+  },
+  {
+   "note": "إعراب العلم (اعراب-علم) is written along this division's own line, one clause per kind: the single-word name is declined as the sentence requires; the annexation compound's first part is declined and its second is genitive. It covers both kinds, so it is not pushed, but it is the division's statement rather than a rule the kinds share, and its compound clause speaks only of the annexation compound (nahw:45). The proper noun's page already refers the compound's declension to the inflection outline."
+  },
+  {
+   "note": "The ibn/ibna rule (علم-موصوف-بابن-او-ابنه-في-غير-نداء) half-depends on the inflection outline's classification of the name by whether it carries tanwin: dropping the first name's tanwin is possible only for a single-word, fully declinable name (an annexation compound's first part is annexed and takes none; mixed and predicative compounds take none), while dropping the hamza of ابن holds between any two names (عبد الله بن عمر). Its wording names no kind and half of it holds for both kinds, so it stays on the proper noun; its vocative counterpart lives in the inflection outline."
+  }
+ ],
+ "stays": 5
+}

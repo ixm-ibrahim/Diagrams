@@ -1,0 +1,257 @@
+{
+ "changes": [
+  {
+   "i": 2,
+   "ar": "اسم لا النافية للجنس",
+   "en_old": "Noun of lā of generic negation",
+   "en_new": "Noun of lā of absolute negation",
+   "reason": "Rule 1 over the note. The note chose 'generic' because it keeps the Arabic's genus, but 'generic negation' is not a received English name: the name students meet in Ājurrūmiyya classes and translations is 'lā of absolute negation', and it is also the scholars' term (Wright II, Haywood & Nahmad, Ryding; BCG's 'categorical negation' is the runner-up). The student had to work 'generic' out; the scholar confirms 'absolute' is by far the most widespread. The shape 'lā of absolute negation' keeps the parallel with 'lā of prohibition' and 'lām of command' that the note wanted. No collision: 'absolute' elsewhere occurs only in 'absolute object' (المفعول المطلق), a different compound that cannot be confused with a negation.",
+   "follow": [
+    "lā of generic negation -> lā of absolute negation",
+    "Predicate of lā of generic negation -> Predicate of lā of absolute negation"
+   ]
+  },
+  {
+   "i": 5,
+   "ar": "اسم لا الشبيه بالمضاف (منصوب)",
+   "en_old": "Quasi-annexed noun of lā (accusative)",
+   "en_new": "Noun of lā resembling the annexed (accusative)",
+   "reason": "Rules 2 and 3. 'Quasi-annexed' is the map's own coinage (the glossary records no reason for it); the scholar calls it 'not a received term' and 'a coinage', and the student had to decode it from the Arabic. The form the translations of Ibn ʿAqīl, Qaṭr al-nadā and the Ājurrūmiyya use, and the one the student was taught, is 'resembling the muḍāf', which in the map's English is 'resembling the annexed' (المضاف = annexed noun, kept). Plain English that says what the thing is, not worse for the scholar, clearly better for the student. '(accusative)' stays, as for the annexed noun of lā. The same Arabic الشبيه بالمضاف must change wherever it occurs (follow). حرف الجر الشبيه بالزائد ('Quasi-redundant preposition') is a different Arabic term and belongs to its own unit; its judge may wish to match ('preposition resembling the redundant').",
+   "follow": [
+    "Quasi-annexed -> Resembling the annexed",
+    "Quasi-annexed noun of lā -> Noun of lā resembling the annexed",
+    "Quasi-annexed vocative -> Vocative resembling the annexed"
+   ]
+  },
+  {
+   "i": 3,
+   "ar": "أقسام اسم لا",
+   "en_old": "Single, annexed and quasi-annexed noun of lā",
+   "en_new": "Kinds of the noun of lā",
+   "reason": "Heading, changed because of entry 5: once the third kind is 'resembling the annexed', the list-of-kinds form becomes too long for a heading, and the plain cut into kinds ('Kinds of the X', the README's first form and the map's existing pattern: 'Kinds of the verb', 'Kinds of the sound verb') is the Arabic أقسام exactly. It also removes the student's worry that 'single' reads as 'singular'; the three kinds remain visible beneath it as 'Single-word noun of lā', 'Annexed noun of lā (accusative)' and 'Noun of lā resembling the annexed (accusative)'. The question_en should read 'The noun of lā: single-word, annexed, or resembling the annexed'."
+  },
+  {
+   "i": 6,
+   "ar": "مفعولا ظن وأخواتها",
+   "en_old": "Objects of ẓanna and its sisters",
+   "en_new": "The two objects of ẓanna and its sisters",
+   "reason": "Rule 4 and both readers. The Arabic is dual (مفعولا) and the duality is the whole point of the category (two objects that were originally subject and predicate); plural 'objects' loses it. The glossary already fixes مفعولا ظن as 'The two objects of ẓanna', and the map says 'Governing two objects' for ما ينصب مفعولين, so this node is the odd one out. The student and the scholar both ask for 'the two objects'."
+  },
+  {
+   "i": 8,
+   "ar": "المجرورات",
+   "en_old": "Causes of the genitive",
+   "en_new": "Nouns in the genitive",
+   "reason": "Both readers mark it misleading/nonstandard, and they are right: المجرورات means the words that are in the genitive, parallel to المرفوعات and المنصوبات, not the governors that cause it; 'Causes of the genitive' sends the reader to the ʿawāmil al-jarr, a different topic. The standard term the heading hid (the user's question) is 'the nouns in the genitive' / 'the genitive nouns' (al-majrūrāt; the Ājurrūmiyya's chapter al-makhfūḍāt min al-asmāʾ, 'the nouns in the genitive case'), whose three heads are exactly this node's children: genitive by a preposition, genitive by annexation, follower of a genitive. 'Nouns in the genitive' is what the student knows from every book, what the scholar gives, and only nouns take the genitive, so 'nouns' is exact. Rule 4: the glossary and another node render the same Arabic as 'Genitive elements', so that must follow; 'elements' was a cover-term for the four states together and is not a name students meet. The question_en should read 'Nouns in the genitive by their governor'. The sibling headings for المرفوعات and المنصوبات ('Positions of the accusative' in this unit's parent line) belong to other units and should be brought into line by their judges ('Words in the nominative', 'Words in the accusative' or 'Nominative/Accusative nouns' as those units decide; المرفوعات includes the imperfect indicative, so not 'nouns' there).",
+   "follow": [
+    "Genitive elements -> Nouns in the genitive"
+   ]
+  },
+  {
+   "i": 11,
+   "ar": "المجزومات",
+   "en_old": "Causes of the jussive",
+   "en_new": "Verbs in the jussive",
+   "reason": "Same fault as entry 8, both readers: المجزومات is the verbs that are in the jussive, and the children are the three ways the imperfect ends up jussive, i.e. a division by governor, not a list of causes. 'Verbs in the jussive' is the student's and the scholar's wording, parallels the map's existing 'Imperfect in the jussive' (المضارع المجزوم), and avoids 'Jussive verbs', which in this map would be ambiguous because 'jussive' as a modifier already means jussive-making in 'Jussive governor', 'Jussive conditional nouns' and 'Jussive conditional words'. Only the imperfect verb takes the jussive, so 'verbs' is exact. Rule 4: the glossary's 'Jussive elements' for the same Arabic follows. The question_en should read 'Verbs in the jussive by their governor'.",
+   "follow": [
+    "Jussive elements -> Verbs in the jussive"
+   ]
+  },
+  {
+   "i": 12,
+   "ar": "المضارع المجزوم بجازم فعل واحد",
+   "en_old": "Imperfect after a single-verb jussive governor",
+   "en_new": "Imperfect after a jussive governor of one verb",
+   "reason": "Rule 5, both readers. 'Single-verb jussive governor' stacks three modifiers and the student had to decode it; the classical split is جوازم فعل واحد / جوازم فعلين, which the map elsewhere already renders as 'Governors of one verb' and 'Jussive governors of one or two verbs'. 'Jussive governor of one verb' unstacks the compound into that received phrasing (the scholar: 'a jussive particle that governs one verb reads more naturally and is the usual phrasing'), keeps 'imperfect' and 'governor' as the map's terms for المضارع and الجازم, and is not worse for the scholar. The glossary entry for جازم فعل واحد follows.",
+   "follow": [
+    "Single-verb jussive governor -> Jussive governor of one verb"
+   ]
+  },
+  {
+   "i": 13,
+   "ar": "فعل الشرط وجوابه",
+   "en_old": "Protasis and apodosis",
+   "en_new": "Conditional verb and its answer",
+   "reason": "Rule 1 over rule 2. The note's reason is that protasis/apodosis is the standard scholarly pair (Wright, BCG): true, but rule 1 ranks above it the name students meet, and the student says the Latin pair was never taught and that 'reading the English alone I would not be sure it meant this node', which is the strongest failure a name can have. The name students on the Madinah and Ājurrūmiyya track know is 'the conditional verb and its answer / response' (fiʿl al-sharṭ wa-jawāb al-sharṭ), and the scholar lists exactly that as the literal form of the Ibn ʿAqīl translations, so a scholar accepts it. 'Answer' rather than 'response' because the map already renders الجواب as 'answer' everywhere (Answer to a request, Answer to the oath), and the map's own step '5.4 The condition and the oath, and their answers' already calls جواب الشرط an answer, so 'apodosis' was inconsistent with the map as well as opaque. 'Conditional verb' is the student's and scholar's wording for فعل الشرط and collides with nothing. Every name built on protasis/apodosis follows; the page can note the Latin pair once for readers of Wright.",
+   "follow": [
+    "Protasis -> Conditional verb",
+    "Apodosis -> Answer to the condition",
+    "Apodosis of a non-jussive condition, or of a jussive one not joined by fāʾ or idhā -> Answer to a non-jussive condition, or to a jussive one not joined by fāʾ or idhā",
+    "As apodosis of a jussive condition joined by fāʾ or idhā -> As answer to a jussive condition joined by fāʾ or idhā"
+   ]
+  },
+  {
+   "i": 15,
+   "ar": "موضع أثر الإعراب",
+   "en_old": "Visible, implied and positional inflection",
+   "en_new": "Overt, implied and positional inflection",
+   "reason": "Consistency, asked for by both readers: the heading says 'visible' while the kind beneath it and the glossary say 'Overt inflection' (الإعراب اللفظي / الظاهر = overt, the glossary's fixed word for الظاهر against التقديري, also used in 'overt noun', 'overt subjunctive governor'). One word for ظاهر; the heading follows the glossary rather than the glossary following a heading. 'Implied' and 'positional' stay (both readers accept them; 'virtual' and 'local' rejected)."
+  },
+  {
+   "i": 25,
+   "ar": "الخطوة ١: افهم المعنى وحدِّد نوع الكلمة",
+   "en_old": "Step 1: understand the meaning, then fix the part of speech",
+   "en_new": "Step 1: understand the meaning, then identify the part of speech",
+   "reason": "Both readers independently: 'fix' reads as 'repair' in English. حدِّد is 'identify / determine'; 'identify the part of speech' is what a teacher says (student) and what Wright's 'determine the part of speech' means (scholar). The syntax guide renders the same verb حدِّد with the same 'fix' in 'Step 1: fix the sentence and its kind', so that follows for the same reason.",
+   "follow": [
+    "Step 1: fix the sentence and its kind -> Step 1: identify the sentence and its kind"
+   ]
+  },
+  {
+   "i": 31,
+   "ar": "٢.٢ إن كانت معربةً وظهرت العلامة",
+   "en_old": "2.2 If it is declinable and the sign shows",
+   "en_new": "2.2 If it is declinable and the sign is overt",
+   "reason": "Both readers call 'the sign shows' terse/informal, and the scholar asks that it use the word chosen for ظاهر. With entry 15 that word is 'overt', so 2.2 'the sign is overt' now pairs with 2.3 'the sign is implied' and with the kinds 'Overt inflection' and 'Implied inflection' that these two steps point to. 'Sign' for العلامة stays (standard, both readers)."
+  },
+  {
+   "i": 36,
+   "ar": "٣.٣ إن لم يسبقها عامل لفظي",
+   "en_old": "3.3 If nothing spoken governs it",
+   "en_new": "3.3 If no earlier word governs it",
+   "reason": "Scholar: nonstandard; student: misread it as speech versus writing. 'Spoken' misrenders لفظي: a عامل لفظي is a governor that is a word present in the utterance, against the abstract governor (معنوي: the inception that governs the subject, the bare position that keeps the imperfect indicative). The steps of this guide are plain sentences, not term names (3.1 'a verb or a governing noun earlier in the clause', 3.2 'a particle earlier in the clause', 3.4 'if it follows an earlier word'), so the plain rendering of إن لم يسبقها عامل لفظي is 'if no earlier word governs it', which is exact and continues the series of 3.1 and 3.2. The step's page should give the pair as the glossary fixes it, 'formal governor' (لفظي) against 'abstract governor' (معنوي), which is what the student learned as expressed versus abstract/notional."
+  }
+ ],
+ "kept": [
+  {
+   "i": 1,
+   "en": "Noun of inna and its sisters",
+   "reason": "Student known, scholar standard; 'subject of inna' (Wright, Ryding) is rejected because 'subject' is already the English of المبتدأ. Both readers object to the parent's 'abrogator' for ناسخ (a calque with no received English; English works keep nawāsikh or say 'kāna, inna and ẓanna and their sisters'); that term belongs to another unit and its judge should weigh it."
+  },
+  {
+   "i": 4,
+   "en": "Annexed noun of lā (accusative)",
+   "reason": "Student known, scholar acceptable. The student's 'muḍāf' is a transliteration, excluded by rule 3 when English exists; 'possessed' is wrong for non-possessive annexation and 'construct' names Wright's state, not the noun. 'Annexed' is the map's fixed English for المضاف (glossary note: kept strictly for the first term), used by Carter, Ryding and the Ājurrūmiyya translators, and the student accepts it once met."
+  },
+  {
+   "i": 7,
+   "en": "Follower of an accusative",
+   "reason": "Student known ('what English Ājurrūmiyya classes use'), scholar acceptable. The glossary rejects Wright's 'appositive' because in ordinary English an appositive is a بدل or عطف بيان only, whereas التابع also covers the adjective, emphasis and coordination; 'dependent' is vaguer. The parent heading 'Positions of the accusative' for المنصوبات is another unit's and should be brought into line with entry 8."
+  },
+  {
+   "i": 9,
+   "en": "Genitive by annexation (second term of annexation)",
+   "reason": "Scholar standard; the student knows only the transliteration 'muḍāf ilayh', which rule 3 excludes when English exists, and the Arabic stands beside the English in the map. 'Second term of annexation' is Ryding's and the clearest English (glossary note: 'annexed-to noun' and 'genitive of annexation' rejected; the pair 'annexed noun' / 'second term of annexation' keeps the two terms of the iḍāfa apart). 'Possessive construction' is wrong for non-possessive annexation."
+  },
+  {
+   "i": 10,
+   "en": "Follower of a genitive",
+   "reason": "Both readers accept it; same as entry 7."
+  },
+  {
+   "i": 14,
+   "en": "Jussive in answer to a request",
+   "reason": "Student known, scholar standard; 'request' is the usual cover-term for الطلب and 'answer' is the map's word for الجواب."
+  },
+  {
+   "i": 16,
+   "en": "Words with implied inflection",
+   "reason": "Both readers accept it; 'implied' is the map's fixed word for المقدر (Wright's 'virtual' rejected as opaque; 'estimated' and 'assumed' are the student's alternatives but 'implied' is one she has met)."
+  },
+  {
+   "i": 17,
+   "en": "Noun annexed to the first-person yāʾ",
+   "reason": "Student known, scholar standard. The scholar's 'add singular' is not needed as a name: the first person has only one yāʾ (the plural suffix is nā, not a yāʾ), so 'first-person yāʾ' already identifies -ī; the page can say so."
+  },
+  {
+   "i": 18,
+   "en": "Quoted form",
+   "reason": "Scholar: no fixed English term exists and 'quoted form' is as good as any; the student's 'quoted expression / quotation' is the same idea and her difficulty is the rarity of the topic in English materials, not the name. Keep, with the one-line gloss on the page (a word repeated in the form it had in the original utterance, so its own ending cannot show the new case)."
+  },
+  {
+   "i": 19,
+   "en": "Words by how many vowels are implied",
+   "reason": "Both readers accept it. The student notes that sukūn is not a vowel; the Arabic heading itself says الحركات and lists السكون beneath it, so the map keeps the books' own looseness, and 'vowel' is the glossary's one word for الحركة ('vowel marks' or 'ḥarakāt' would give the term a second English)."
+  },
+  {
+   "i": 20,
+   "en": "Words with all three vowels implied",
+   "reason": "Both readers accept it; the scholar's suggestion to name the case (the alif-final noun) is page content, and the Arabic name does not name it either."
+  },
+  {
+   "i": 21,
+   "en": "Words with two vowels implied",
+   "reason": "Both readers accept it; same as entry 20 (the yāʾ-final noun belongs on the page)."
+  },
+  {
+   "i": 22,
+   "en": "Words with only the ḍamma implied",
+   "reason": "Both readers accept it; the case (imperfect ending in wāw or yāʾ) belongs on the page."
+  },
+  {
+   "i": 23,
+   "en": "Words with the sukūn implied",
+   "reason": "Both readers accept the rendering; the scholar's doubt is about the category's source, not its English, and should be checked on the page against النحو التطبيقي."
+  },
+  {
+   "i": 24,
+   "en": "How to parse a word or a sentence",
+   "reason": "Student known, scholar standard: 'parse' is the English for إعراب as analysis, and the map keeps 'inflection' for إعراب as the endings; the guide's head should say so once."
+  },
+  {
+   "i": 26,
+   "en": "1.1 If it is a noun",
+   "reason": "Standard, both readers."
+  },
+  {
+   "i": 27,
+   "en": "1.2 If it is a verb",
+   "reason": "Standard, both readers."
+  },
+  {
+   "i": 28,
+   "en": "1.3 If it is a particle",
+   "reason": "Standard, both readers."
+  },
+  {
+   "i": 29,
+   "en": "Step 2: declinable or indeclinable, and what does the ending show?",
+   "reason": "Student known (Madinah's pair), scholar acceptable. 'Declinable / indeclinable' is the glossary's fixed pair for المعرب / المبني (rule 1: the pair students meet); Carter's 'inflected / invariable' is not what they meet. The scholar's point that the parent 'Inflection and indeclinability' mixes the pairs belongs to that node's unit."
+  },
+  {
+   "i": 30,
+   "en": "2.1 If the word is indeclinable",
+   "reason": "Same as entry 29."
+  },
+  {
+   "i": 32,
+   "en": "2.3 If it is declinable and the sign is implied",
+   "reason": "Both readers accept it; it now pairs with 2.2 'the sign is overt'."
+  },
+  {
+   "i": 33,
+   "en": "Step 3: find the governor",
+   "reason": "Student known, scholar standard: 'governor' is the usual English for العامل in Ājurrūmiyya and Alfiyya classes and the map's fixed term; 'operator' is Carter's."
+  },
+  {
+   "i": 34,
+   "en": "3.1 If its governor is a verb or a governing noun earlier in the clause",
+   "reason": "Both readers accept it; the list of governing nouns (participles, verbal noun, verbal adjective, elative) belongs on the page."
+  },
+  {
+   "i": 35,
+   "en": "3.2 If its governor is a particle earlier in the clause",
+   "reason": "Both readers accept it."
+  },
+  {
+   "i": 37,
+   "en": "3.4 If it follows an earlier word and takes its case",
+   "reason": "Both readers call it a good plain gloss of تابعة, consistent with 'follower'."
+  },
+  {
+   "i": 38,
+   "en": "Step 4: name the position",
+   "reason": "Both readers accept 'position' for الموقع / المحل; it matches 'positional inflection' and 'syntactic position' in the glossary."
+  },
+  {
+   "i": 39,
+   "en": "4.1 A nominative noun",
+   "reason": "Standard, both readers."
+  },
+  {
+   "i": 40,
+   "en": "4.2 An accusative noun",
+   "reason": "Standard, both readers. The scholar's remarks on the sub-questions ('specifier' for تمييز less usual than 'accusative of specification'; 'adverb' for ظرف should be 'adverbial accusative') concern glossary terms judged in other units."
+  }
+ ]
+}

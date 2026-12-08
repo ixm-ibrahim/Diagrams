@@ -1,0 +1,248 @@
+{
+ "changes": [
+  {
+   "i": 2,
+   "ar": "التابعة لجملة",
+   "en_old": "Following a sentence",
+   "en_new": "Follower of a sentence",
+   "reason": "Both readers misread it the same way: 'following a sentence' says 'coming after a sentence', while the Arabic التابعة is the technical tābiʿ, the sentence that is coordinated to or substituted for another sentence and takes that sentence's position (Ibn Hishām's seventh positioned and eighth unpositioned sentence). The map already has one English for التابع, 'Follower', and builds 'Follower of a nominative / an accusative / a genitive' on it (التابع للمرفوع ...), so 'Follower of a sentence' is the same family and the student, who said the word follower must appear, lands on it at once; the scholar's 'appositive' is barred by the glossary note that reserves apposition for عطف البيان. 'by following' for التبعية (Genitive by following, Governed by following) is the abstract noun of the same relation beside 'Follower of a genitive' and is not touched. The concept names in english.json that render جملة تابعة لـ... follow, spelled out so the relation is visible there too.",
+   "follow": [
+    "Following a positioned sentence or a single word -> Follower of a positioned sentence or of a single word",
+    "Following an unpositioned sentence -> Follower of an unpositioned sentence",
+    "Sentence following a sentence with no syntactic position -> Sentence that is a follower of a sentence with no syntactic position",
+    "Sentence following a sentence with a syntactic position -> Sentence that is a follower of a sentence with a syntactic position",
+    "Sentence following a single word -> Sentence that is a follower of a single word"
+   ]
+  },
+  {
+   "i": 9,
+   "ar": "المواضع",
+   "en_old": "Cases",
+   "en_new": "Instances",
+   "reason": "Rule 4: 'case' is the standard English of the iʿrāb cases (Wright, Ryding, BCG) and the map itself uses it in that sense ('takes its case', 'Sharing case and ruling', 'Detached pronouns by case', 'Attached pronouns by the cases they can take', where مواضع really are the nominative/accusative/genitive), so 'Cases of implied inflection' half-reads as 'the grammatical cases that take implied inflection', as both readers said. المواضع in these headings means the instances in which something happens; 'instances' is the word both readers offer, carries no second grammatical sense in the map (nothing else uses it), and works in every compound ('Instances where inna must take kasra'). 'Places' is the student's other word but is the map's English for مكان (Adverb of place, Noun of place); 'positions' is the map's rendering of المحل (Syntactic position, Pronoun positions) and stays only in the note's carve-out 'Positions of the hamza of connection', where no iʿrāb is involved. Apply as an exact-name change with the list below, not as a whole-word sweep of 'case', or the iʿrāb-case headings above would be wrecked; 'Pronoun positions' (مواضع الضمير) and 'Attached pronouns by the cases they can take' are correct as they stand. The spine heading 'Where the governor must be suppressed' is the same Arabic as 'Instances of obligatory suppression' in plain words and may stay. Flag for the units that own them: 'Cases restricted to poetry', 'Cases of separation permitted in ordinary speech', 'Prohibited cases of the verbal adjective' (مسائل), 'Cases where vowel transfer is barred' (ما يمتنع فيه) and 'Other cases' (غير ذلك) carry the same ambiguity and would read better as 'instances' or 'where ...'.",
+   "follow": [
+    "Cases of implied inflection -> Instances of implied inflection",
+    "Cases of obligatory suppression -> Instances of obligatory suppression",
+    "Cases of proximate assimilation -> Instances of proximate assimilation",
+    "Cases where both inna and anna are allowed -> Instances where both inna and anna are allowed",
+    "Cases where anna must take fatḥa -> Instances where anna must take fatḥa",
+    "Cases where inna must take kasra -> Instances where inna must take kasra",
+    "Cases barring elision of the genitive resumptive pronoun -> Instances barring elision of the genitive resumptive pronoun",
+    "Cases where the detached pronoun is required -> Instances where the detached pronoun is required",
+    "Cases where the detached pronoun is obligatory -> Instances where the detached pronoun is obligatory",
+    "Cases of frequent elision of the subject -> Instances of frequent elision of the subject",
+    "Cases where the object must follow the verb -> Instances where the object must follow the verb",
+    "Cases where multiple circumstantial accusatives are obligatory -> Instances where multiple circumstantial accusatives are obligatory",
+    "Cases requiring the direct object before the verb -> Instances requiring the direct object before the verb",
+    "Cases of obligatory elision of the adverb's governor -> Instances of obligatory elision of the adverb's governor",
+    "Cases of linking the apodosis with fāʾ -> Instances of linking the apodosis with fāʾ",
+    "Cases where a preposition is redundant -> Instances where a preposition is redundant",
+    "Cases of the optionally concealed pronoun -> Instances of the optionally concealed pronoun",
+    "Cases of the obligatorily concealed pronoun -> Instances of the obligatorily concealed pronoun",
+    "Obligatory elision of the subject in four cases -> Obligatory elision of the subject in four instances"
+   ]
+  },
+  {
+   "i": 12,
+   "ar": "الوجوه",
+   "en_old": "Grounds",
+   "en_new": "Ways",
+   "reason": "The scholar calls it wrong and the student never met it: 'grounds' means reasons, which is the map's 'Causes' (الأسباب / العلل), whereas وجه/وجوه is a way, manner or admissible alternative (Lane 'way, mode, manner'; Wright 'modes'): وجوه الإعراب are the possible parsings, وجوه التخفيف the ways of lightening the hamza, أوجه الوقف the ways of pausing. 'Ways' is both readers' first word and is already the map's own English in the two spine headings 'Ways of lightening the hamza' and 'Ways of pausing on a vowelled ending', so today one Arabic word has three Englishes (grounds, methods, modes, ways); the change unifies them and nothing else in the map uses 'ways'. The note's 'methods' for the hamza heading goes with it, since the spine already says 'ways' there and the criterion 'Lightening of the hamza by its method' renders طريقته, not وجوه. For وجوه عمل الاسم (by likeness to the verb, by annexation, by completeness ...) 'Ways a noun governs' says it plainly and replaces the two Englishes now in use. The one concept name where وجوه means 'the respects in which' (الوجوه التي يكون بسببها الأصل أولى) is renamed separately below so that a whole-word sweep does not turn it into 'ways for preferring'.",
+   "follow": [
+    "Grounds of noun government -> Ways a noun governs",
+    "Grounds on which a noun governs -> Ways a noun governs",
+    "Governing nouns by the ground of their government -> Governing nouns by the way they govern",
+    "Methods of hamza lightening -> Ways of lightening the hamza",
+    "Modes of pause -> Ways of pausing",
+    "Grounds for preferring one origin over another -> Respects in which one origin is preferred over another"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "i": 1,
+   "en": "idhā",
+   "reason": "Both readers accept the transliteration, which is what Wright, Ryding and BCG do for the particle (rule 3 allows it for particles). The macron is kept, as the scholar asks, so it does not blur with idh and idhan."
+  },
+  {
+   "i": 3,
+   "en": "Initial sentence",
+   "reason": "Known to the student, standard for the scholar. The scholar's remark that Ibn Hishām merges it with the resumptive is met by the spine, which lists the eight kinds of 121373/38149/10018 with both as siblings and records 3284's different count on the axis."
+  },
+  {
+   "i": 4,
+   "en": "Resumptive sentence",
+   "reason": "Known and standard (Carter, and the English Mughnī summaries the student met)."
+  },
+  {
+   "i": 5,
+   "en": "Parenthetical sentence",
+   "reason": "Wright's own term; both readers accept it."
+  },
+  {
+   "i": 6,
+   "en": "Explanatory sentence",
+   "reason": "Standard; it sits in one family with 'explanatory particle' for حرف التفسير, as the scholar notes."
+  },
+  {
+   "i": 7,
+   "en": "Kinds",
+   "reason": "Both readers accept it; 'types' would be a swap of equals across some forty 'Kinds of ...' headings. The scholar's one exception is already met: the map renders أقسام الكلمة as 'Parts of speech', never 'kinds of speech'."
+  },
+  {
+   "i": 8,
+   "en": "Branches",
+   "reason": "Both readers accept it; it is never shown bare (zero uses) and the note already gives 'variant letters' for the ṣarf heading, which the scholar confirms as the right word there. 'Derivatives' and 'secondary' are not taken because the map needs 'derived' for المشتق."
+  },
+  {
+   "i": 10,
+   "en": "Conditions",
+   "reason": "Standard for both. The scholar's ambiguity with الشرط (protasis) exists in the Arabic too; the glossary's الشرط entry was kept in unit u-004 with the same observation."
+  },
+  {
+   "i": 11,
+   "en": "Causes",
+   "reason": "Standard for both (ʿilla = cause in Versteegh, Carter, Owens), and the map's أسباب headings use it properly (Causes of indeclinability, Causes of elision, Causes of imāla, Causes of pause); the scholar's warning about علة in ṣarf is met, since الإعلال is 'weak-letter change'. To answer the question raised about 'Causes of the genitive': that heading is not أسباب at all. It is the spine's axis heading for المجرورات (criterion 'Genitive by what causes it': by a preposition, by annexation, by following a genitive). The standard name is the books' own chapter title المجرورات / المخفوضات, 'the genitive nouns' (Wright: nouns in the genitive), which the glossary already renders 'Genitive elements' in parallel with 'Nominative elements' and 'Accusative elements'; the classical phrase for what puts a noun in the genitive is عوامل الجر, 'the governors of the genitive', and the map already says 'governor' for عامل. Recommend the spine heading become 'Genitive elements' and its criterion 'Genitive by its governor', alongside the u-004 judge's flag that 'Positions of the nominative / accusative' should become 'Nominative / Accusative elements'; 'genitivity' is a word nobody uses. That is a change for the unit that owns the spine node, not for this entry."
+  },
+  {
+   "i": 13,
+   "en": "Purposes",
+   "reason": "Standard for both, including in the balāgha headings."
+  },
+  {
+   "i": 14,
+   "en": "Meanings",
+   "reason": "Standard for both (معاني الحروف)."
+  },
+  {
+   "i": 15,
+   "en": "Meaning",
+   "reason": "Standard for both. The scholar's exception (اسم المعنى = abstract noun) is a different term and is not affected."
+  },
+  {
+   "i": 16,
+   "en": "Given name",
+   "reason": "Standard for both as the ism of the ism/kunya/laqab triad. The matching set the scholar asks for is in place: the map says 'Given name', 'Kunya' and 'Epithet' ('Proper nouns as given name, kunya or epithet'), and the Arabic disambiguation keeps it apart from الاسم 'noun'."
+  },
+  {
+   "i": 17,
+   "en": "Indefinite noun",
+   "reason": "Universal (Madinah books, Wright, Ryding, BCG); 'common noun' is the older usage the student mentions, which nobody prefers."
+  },
+  {
+   "i": 18,
+   "en": "Definite noun",
+   "reason": "Standard for both."
+  },
+  {
+   "i": 19,
+   "en": "Definite nouns",
+   "reason": "Wright's own heading; standard for both."
+  },
+  {
+   "i": 20,
+   "en": "Made definite",
+   "reason": "A building block, not a heading: all ten uses are compounds that already carry the noun the readers ask for ('Noun made definite by the article / by the vocative / by annexation / by the generic article', 'Overt noun made definite by the generic article', 'faʿlān made definite', 'What accepts the article without being made definite'), and the bare glossary form appears nowhere in the viewer. Both readers accept the completed form, which is Wright's 'rendered definite by the article'. Lengthening the term to 'Noun made definite' would break 'faʿlān made definite' and 'never made definite'."
+  },
+  {
+   "i": 21,
+   "en": "First person",
+   "reason": "Standard for both."
+  },
+  {
+   "i": 22,
+   "en": "Second person",
+   "reason": "Standard for both."
+  },
+  {
+   "i": 23,
+   "en": "Third person",
+   "reason": "Standard for both; the literal 'absent' is only a parenthetical gloss in Wright and Carter."
+  },
+  {
+   "i": 24,
+   "en": "First-person pronoun",
+   "reason": "Standard for both."
+  },
+  {
+   "i": 25,
+   "en": "Second-person pronoun",
+   "reason": "Standard for both."
+  },
+  {
+   "i": 26,
+   "en": "Third-person pronoun",
+   "reason": "Standard for both."
+  },
+  {
+   "i": 27,
+   "en": "Overt pronoun",
+   "reason": "The student met it in English Alfiyya lectures and the scholar gives Carter and Owens for it. The student's 'apparent' is the map's English for الظاهر in ṣarf (Apparent change, Apparent and implied change), so taking it here would give one English to two Arabic terms. The scholar's near-collision with الظاهر as 'Overt noun' cannot be resolved with 'explicit noun', because 'explicit' is the map's English for الصريح (Explicit direct object, Explicit numeral); the two pairs read apart in practice, since the pronoun contrasts with 'concealed' and the noun with 'pronoun', and a bāriz pronoun and a ẓāhir noun are both simply words present in the utterance."
+  },
+  {
+   "i": 28,
+   "en": "Concealed pronoun",
+   "reason": "The student recognises it and names 'hidden' only as more frequent; the scholar says 'concealed' (Carter) is the right choice because it keeps المستتر apart from المقدر, which the map renders 'implied' (Implied inflection, Implied tāʾ), and from المضمر, which the map renders 'suppressed' (Suppressed governor). Three Arabic terms for hiddenness need three Englishes, and 'hidden' would blur the first with the other two in a reader's mind."
+  },
+  {
+   "i": 29,
+   "en": "Attached pronoun",
+   "reason": "Standard (Haywood & Nahmad, Ryding); both readers accept it."
+  },
+  {
+   "i": 30,
+   "en": "Detached pronoun",
+   "reason": "The Haywood & Nahmad pair with 'attached', which the map uses; 'separate' and 'independent' are as common but pair less neatly, as both readers note."
+  },
+  {
+   "i": 31,
+   "en": "Detached nominative pronoun",
+   "reason": "Standard for both."
+  },
+  {
+   "i": 32,
+   "en": "Detached accusative pronoun",
+   "reason": "Standard for both (Wright's separate accusative pronouns, إياك)."
+  },
+  {
+   "i": 33,
+   "en": "Obligatorily concealed pronoun",
+   "reason": "Standard for both; the wujūban/jawāzan pair is 'obligatorily/optionally' throughout the map (Optionally / optional = جوازاً / الجواز). 'Concealed' is kept for the reason given at entry 28."
+  },
+  {
+   "i": 34,
+   "en": "Optionally concealed pronoun",
+   "reason": "Same as entry 33."
+  },
+  {
+   "i": 35,
+   "en": "Personal proper noun",
+   "reason": "Standard for both as the partner of 'Generic proper noun'; the scholar grants that 'personal' is what most English treatments say even though ʿalam al-shakhṣ also names places and animals."
+  },
+  {
+   "i": 36,
+   "en": "Generic proper noun",
+   "reason": "Wright's own term; standard for both."
+  },
+  {
+   "i": 37,
+   "en": "Coined proper noun",
+   "reason": "Standard for both and pairs with 'transferred'; the note already rejected 'improvised', the literal rendering, and the scholar agrees 'coined' says it better."
+  },
+  {
+   "i": 38,
+   "en": "Transferred proper noun",
+   "reason": "Standard for both."
+  },
+  {
+   "i": 39,
+   "en": "Coined",
+   "reason": "Both readers accept it; it never stands alone in the viewer but inside 'Coined proper noun' and the verbal-interjection headings, where it pairs with 'transferred' and keeps one English for one Arabic, as the scholar prefers over 'primary'."
+  },
+  {
+   "i": 40,
+   "en": "Transferred",
+   "reason": "Standard for both, and the map also needs it for نقل الحركة in ṣarf. The scholar's collision with the specifier is weaker than it looks: the glossary records that the books call that specifier both المحوَّل and المنقول (التمييز المحوَّل / المنقول), so 'Transferred specifier' is in part the same Arabic word, and the proper noun and the specifier never sit together, so rule 4's 'where they could be confused' is not met. If the specifier unit's judge wants them apart, 'Converted specifier' is available (the map already says 'Converted from fāʿil' for the pattern المحوّلة عن فاعل) and would not touch المنقول; that decision belongs to that unit."
+  }
+ ]
+}

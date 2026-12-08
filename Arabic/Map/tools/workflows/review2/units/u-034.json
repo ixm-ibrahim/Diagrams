@@ -1,0 +1,688 @@
+{
+ "unit": "u-034",
+ "entries": [
+  {
+   "k": "node",
+   "id": "irab:207",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المضاف إلى ياء المتكلم",
+   "en": "Noun annexed to the first-person yāʾ",
+   "parent": {
+    "ar": "مواضع الإعراب التقديري",
+    "en": "Words with implied inflection"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "Noun annexed to the first-person ya",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "irab:208",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المحكي",
+   "en": "Quoted form",
+   "parent": {
+    "ar": "مواضع الإعراب التقديري",
+    "en": "Words with implied inflection"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "the quoted (reported) vocative",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "irab:210",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "عدد الحركات المقدرة",
+   "en": "Words by how many vowels are implied",
+   "parent": {
+    "ar": "الإعراب التقديري (المقدر)",
+    "en": "Implied inflection"
+   },
+   "beneath": [
+    "Words with all three vowels implied",
+    "Words with two vowels implied",
+    "Words with only the ḍamma implied",
+    "Words with the sukūn implied"
+   ],
+   "on_record": [],
+   "question_en": "Implied inflection by how many signs are implied",
+   "criterion_en": "whether all three vowels, two, one, or the sukūn are implied",
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "irab:211",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما يقدر فيه الحركات الثلاث",
+   "en": "Words with all three vowels implied",
+   "parent": {
+    "ar": "عدد الحركات المقدرة",
+    "en": "Words by how many vowels are implied"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "irab:212",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما يقدر فيه حركتان",
+   "en": "Words with two vowels implied",
+   "parent": {
+    "ar": "عدد الحركات المقدرة",
+    "en": "Words by how many vowels are implied"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "irab:213",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما تقدر فيه الضمة فقط",
+   "en": "Words with only the ḍamma implied",
+   "parent": {
+    "ar": "عدد الحركات المقدرة",
+    "en": "Words by how many vowels are implied"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "irab:214",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما يقدر فيه السكون",
+   "en": "Words with the sukūn implied",
+   "parent": {
+    "ar": "عدد الحركات المقدرة",
+    "en": "Words by how many vowels are implied"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "irab:353",
+   "outline": "inflection",
+   "type": "guide",
+   "ar": "كيف تُعرِب كلمةً أو جملةً",
+   "en": "How to parse a word or a sentence",
+   "parent": {
+    "ar": "الإعراب والبناء",
+    "en": "Inflection and indeclinability"
+   },
+   "beneath": [
+    "Step 1: understand the meaning, then identify the part of speech",
+    "Step 2: declinable or indeclinable, and what does the ending show?",
+    "Step 3: find the governor",
+    "Step 4: name the position",
+    "Step 5: complete what the word requires",
+    "Step 6: then parse the sentences and quasi-sentences"
+   ],
+   "on_record": [],
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "irab:354",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "الخطوة ١: افهم المعنى وحدِّد نوع الكلمة",
+   "en": "Step 1: understand the meaning, then identify the part of speech",
+   "parent": {
+    "ar": "كيف تُعرِب كلمةً أو جملةً",
+    "en": "How to parse a word or a sentence"
+   },
+   "beneath": [
+    "1.1 If it is a noun",
+    "1.2 If it is a verb",
+    "1.3 If it is a particle"
+   ],
+   "on_record": [],
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "irab:355",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "١.١ إن كانت اسماً",
+   "en": "1.1 If it is a noun",
+   "parent": {
+    "ar": "الخطوة ١: افهم المعنى وحدِّد نوع الكلمة",
+    "en": "Step 1: understand the meaning, then identify the part of speech"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "irab:356",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "١.٢ إن كانت فعلاً",
+   "en": "1.2 If it is a verb",
+   "parent": {
+    "ar": "الخطوة ١: افهم المعنى وحدِّد نوع الكلمة",
+    "en": "Step 1: understand the meaning, then identify the part of speech"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "irab:357",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "١.٣ إن كانت حرفاً",
+   "en": "1.3 If it is a particle",
+   "parent": {
+    "ar": "الخطوة ١: افهم المعنى وحدِّد نوع الكلمة",
+    "en": "Step 1: understand the meaning, then identify the part of speech"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "irab:358",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "الخطوة ٢: أمعربةٌ هي أم مبنية، وما الذي يظهر على آخرها؟",
+   "en": "Step 2: declinable or indeclinable, and what does the ending show?",
+   "parent": {
+    "ar": "كيف تُعرِب كلمةً أو جملةً",
+    "en": "How to parse a word or a sentence"
+   },
+   "beneath": [
+    "2.1 If the word is indeclinable",
+    "2.2 If it is declinable and the sign is overt",
+    "2.3 If it is declinable and the sign is implied"
+   ],
+   "on_record": [],
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "irab:359",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٢.١ إن كانت الكلمة مبنية",
+   "en": "2.1 If the word is indeclinable",
+   "parent": {
+    "ar": "الخطوة ٢: أمعربةٌ هي أم مبنية، وما الذي يظهر على آخرها؟",
+    "en": "Step 2: declinable or indeclinable, and what does the ending show?"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "irab:360",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٢.٢ إن كانت معربةً وظهرت العلامة",
+   "en": "2.2 If it is declinable and the sign is overt",
+   "parent": {
+    "ar": "الخطوة ٢: أمعربةٌ هي أم مبنية، وما الذي يظهر على آخرها؟",
+    "en": "Step 2: declinable or indeclinable, and what does the ending show?"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "irab:361",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٢.٣ إن كانت معربةً ولم تظهر العلامة",
+   "en": "2.3 If it is declinable and the sign is implied",
+   "parent": {
+    "ar": "الخطوة ٢: أمعربةٌ هي أم مبنية، وما الذي يظهر على آخرها؟",
+    "en": "Step 2: declinable or indeclinable, and what does the ending show?"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "irab:362",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "الخطوة ٣: ابحث عن العامل",
+   "en": "Step 3: find the governor",
+   "parent": {
+    "ar": "كيف تُعرِب كلمةً أو جملةً",
+    "en": "How to parse a word or a sentence"
+   },
+   "beneath": [
+    "3.1 If its governor is a verb or a governing noun earlier in the clause",
+    "3.2 If its governor is a particle earlier in the clause",
+    "3.3 If no earlier word governs it",
+    "3.4 If it follows an earlier word and takes its case"
+   ],
+   "on_record": [],
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "irab:363",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٣.١ إن كان عاملُها فعلاً أو اسماً عاملاً قبلها",
+   "en": "3.1 If its governor is a verb or a governing noun earlier in the clause",
+   "parent": {
+    "ar": "الخطوة ٣: ابحث عن العامل",
+    "en": "Step 3: find the governor"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "irab:364",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٣.٢ إن كان عاملُها حرفاً قبلها",
+   "en": "3.2 If its governor is a particle earlier in the clause",
+   "parent": {
+    "ar": "الخطوة ٣: ابحث عن العامل",
+    "en": "Step 3: find the governor"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "irab:365",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٣.٣ إن لم يسبقها عامل لفظي",
+   "en": "3.3 If no earlier word governs it",
+   "parent": {
+    "ar": "الخطوة ٣: ابحث عن العامل",
+    "en": "Step 3: find the governor"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "irab:366",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٣.٤ إن كانت تابعةً لما قبلها",
+   "en": "3.4 If it follows an earlier word and takes its case",
+   "parent": {
+    "ar": "الخطوة ٣: ابحث عن العامل",
+    "en": "Step 3: find the governor"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "irab:367",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "الخطوة ٤: سمِّ الموقع (المحل)",
+   "en": "Step 4: name the position",
+   "parent": {
+    "ar": "كيف تُعرِب كلمةً أو جملةً",
+    "en": "How to parse a word or a sentence"
+   },
+   "beneath": [
+    "4.1 A nominative noun",
+    "4.2 An accusative noun",
+    "4.3 A genitive noun",
+    "4.4 The imperfect verb",
+    "4.5 An indeclinable word, and a sentence: 'in the position of'"
+   ],
+   "on_record": [],
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "irab:368",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٤.١ الاسم المرفوع",
+   "en": "4.1 A nominative noun",
+   "parent": {
+    "ar": "الخطوة ٤: سمِّ الموقع (المحل)",
+    "en": "Step 4: name the position"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "irab:369",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٤.٢ الاسم المنصوب",
+   "en": "4.2 An accusative noun",
+   "parent": {
+    "ar": "الخطوة ٤: سمِّ الموقع (المحل)",
+    "en": "Step 4: name the position"
+   },
+   "beneath": [
+    "4.2.1 Direct object or absolute object?",
+    "4.2.2 Absolute object, adverb, circumstantial accusative or object of purpose?",
+    "4.2.3 Circumstantial accusative (حال) or specifier (تمييز)?",
+    "4.2.4 An accusative after wāw: coordinated noun or object of accompaniment?",
+    "4.2.5 The excepted noun after a negative: substitute or accusative of exception?"
+   ],
+   "on_record": [],
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "irab:370",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٤.٢.١ مفعول به أم مفعول مطلق؟",
+   "en": "4.2.1 Direct object or absolute object?",
+   "parent": {
+    "ar": "٤.٢ الاسم المنصوب",
+    "en": "4.2 An accusative noun"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "irab:371",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٤.٢.٢ مصدر أم ظرف أم حال أم مفعول لأجله؟",
+   "en": "4.2.2 Absolute object, adverb, circumstantial accusative or object of purpose?",
+   "parent": {
+    "ar": "٤.٢ الاسم المنصوب",
+    "en": "4.2 An accusative noun"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "4.2.2 Verbal noun (absolute object), adverb, circumstantial accusative or object of purpose?",
+     "src": "first review, refused"
+    }
+   ],
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "irab:372",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٤.٢.٣ حال أم تمييز؟",
+   "en": "4.2.3 Circumstantial accusative (حال) or specifier (تمييز)?",
+   "parent": {
+    "ar": "٤.٢ الاسم المنصوب",
+    "en": "4.2 An accusative noun"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "irab:373",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٤.٢.٤ المنصوب بعد الواو: معطوف أم مفعول معه؟",
+   "en": "4.2.4 An accusative after wāw: coordinated noun or object of accompaniment?",
+   "parent": {
+    "ar": "٤.٢ الاسم المنصوب",
+    "en": "4.2 An accusative noun"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "irab:374",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٤.٢.٥ المستثنى بعد النفي: بدل أم نصب على الاستثناء؟",
+   "en": "4.2.5 The excepted noun after a negative: substitute or accusative of exception?",
+   "parent": {
+    "ar": "٤.٢ الاسم المنصوب",
+    "en": "4.2 An accusative noun"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "irab:375",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٤.٣ الاسم المجرور",
+   "en": "4.3 A genitive noun",
+   "parent": {
+    "ar": "الخطوة ٤: سمِّ الموقع (المحل)",
+    "en": "Step 4: name the position"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "irab:376",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٤.٤ الفعل المضارع",
+   "en": "4.4 The imperfect verb",
+   "parent": {
+    "ar": "الخطوة ٤: سمِّ الموقع (المحل)",
+    "en": "Step 4: name the position"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "irab:377",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٤.٥ المبني والجملة: في محل كذا",
+   "en": "4.5 An indeclinable word, and a sentence: 'in the position of'",
+   "parent": {
+    "ar": "الخطوة ٤: سمِّ الموقع (المحل)",
+    "en": "Step 4: name the position"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "irab:378",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "الخطوة ٥: أكمل ما تطلبه الكلمة",
+   "en": "Step 5: complete what the word requires",
+   "parent": {
+    "ar": "كيف تُعرِب كلمةً أو جملةً",
+    "en": "How to parse a word or a sentence"
+   },
+   "beneath": [
+    "5.1 The verb and its doer, the subject and its predicate",
+    "5.2 The adverb and the prepositional phrase, and what they attach to",
+    "5.3 The relative pronoun, its clause and its returning pronoun",
+    "5.4 The condition and the oath, and their answers",
+    "5.5 When to assume a deleted word, where, and how much"
+   ],
+   "on_record": [],
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "irab:379",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٥.١ الفعل وفاعله، والمبتدأ وخبره",
+   "en": "5.1 The verb and its doer, the subject and its predicate",
+   "parent": {
+    "ar": "الخطوة ٥: أكمل ما تطلبه الكلمة",
+    "en": "Step 5: complete what the word requires"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "5.1 The verb and its agent, the subject and its predicate",
+     "src": "family decision replaced it"
+    }
+   ],
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "irab:380",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٥.٢ الظرف والجار والمجرور ومتعلَّقهما",
+   "en": "5.2 The adverb and the prepositional phrase, and what they attach to",
+   "parent": {
+    "ar": "الخطوة ٥: أكمل ما تطلبه الكلمة",
+    "en": "Step 5: complete what the word requires"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "irab:381",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٥.٣ الموصول وصلته وعائده",
+   "en": "5.3 The relative pronoun, its clause and its returning pronoun",
+   "parent": {
+    "ar": "الخطوة ٥: أكمل ما تطلبه الكلمة",
+    "en": "Step 5: complete what the word requires"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "5.3 The relative noun, its clause and its returning pronoun",
+     "src": "first review, accepted"
+    },
+    {
+     "en": "5.3 The relative, its clause and its returning pronoun",
+     "src": "family decision replaced it"
+    }
+   ],
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "irab:382",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٥.٤ الشرط والقسم وجوابهما",
+   "en": "5.4 The condition and the oath, and their answers",
+   "parent": {
+    "ar": "الخطوة ٥: أكمل ما تطلبه الكلمة",
+    "en": "Step 5: complete what the word requires"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "irab:383",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٥.٥ متى يُقدَّر محذوف، وأين، وكم",
+   "en": "5.5 When to assume a deleted word, where, and how much",
+   "parent": {
+    "ar": "الخطوة ٥: أكمل ما تطلبه الكلمة",
+    "en": "Step 5: complete what the word requires"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "5.5 When to assume an elided word, where, and how much",
+     "src": "first review, accepted"
+    }
+   ],
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "irab:384",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "الخطوة ٦: ثم أعرِب الجمل وأشباهها",
+   "en": "Step 6: then parse the sentences and quasi-sentences",
+   "parent": {
+    "ar": "كيف تُعرِب كلمةً أو جملةً",
+    "en": "How to parse a word or a sentence"
+   },
+   "beneath": [
+    "6.1 A sentence with a syntactic position",
+    "6.2 A sentence with no syntactic position",
+    "6.3 A clause read as a verbal noun (المصدر المؤول)"
+   ],
+   "on_record": [],
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "irab:385",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٦.١ الجملة التي لها محل",
+   "en": "6.1 A sentence with a syntactic position",
+   "parent": {
+    "ar": "الخطوة ٦: ثم أعرِب الجمل وأشباهها",
+    "en": "Step 6: then parse the sentences and quasi-sentences"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 40
+  }
+ ]
+}

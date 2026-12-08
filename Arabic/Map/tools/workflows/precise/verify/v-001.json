@@ -1,0 +1,791 @@
+{
+ "unit": "v-001",
+ "changes": [
+  {
+   "id": "irab:394",
+   "ar": "المفرد والجملة",
+   "field": "criterion_en",
+   "before": "whether the unit parsed is a single word, whose own ending shows the state, or a sentence, which holds a position only when it can be construed as a single word",
+   "after": "whether the unit parsed is a single word, whose own ending carries the state, or a sentence, which holds a position only when it can be construed as a single word",
+   "why": "'shows' is the vague word the user flagged; the exact notion (يظهر الإعراب أو البناء على آخرها) is that the word's own ending carries the state, as against the sentence, which has no ending of its own and is parsed by its position. 'carries' is the exact verb from the standard; the rest of the sentence is unchanged.",
+   "units": [
+    "p-001"
+   ],
+   "context": {
+    "id": "irab:394",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability",
+    "node": {
+     "id": "irab:394",
+     "en": "Units of inflection",
+     "ar": "المفرد والجملة",
+     "type": "axis",
+     "page": "The books parse two things: the single word, on whose ending inflection or indeclinability shows, and the sentence, which has no ending of its own and holds a position only when it stands where a single word could (3284; 38149). Ibn Hishām makes knowing which of the two one is parsing the parser's first duty (6972: أن يفهم معنى ما يعربه مفردًا أو مركبًا). Th"
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Units of inflection",
+     "ar": "المفرد والجملة",
+     "question_en": "What is parsed, by its unit: a single word or a sentence",
+     "question_ar": "ما يُعرَب باعتبار كونه مفردًا أو جملة",
+     "criterion_en": "whether the unit parsed is a single word, whose own ending shows the state, or a sentence, which holds a position only when it can be construed as a single word",
+     "criterion_ar": "المعرَب إما كلمة مفردة يظهر الإعراب أو البناء على آخرها، وإما جملة تُؤوَّل بمفرد فيكون لها محل من الإعراب أو لا تُؤوَّل فلا محل لها (6972: أول واجب على المعرب أن يفهم معنى ما يعربه مفردًا أو مركبًا؛ 3284، 38149: الجملة إن صح تأويلها بمفرد كان لها محل من الإعراب)"
+    },
+    "kinds": [
+     {
+      "id": "irab:395",
+      "en": "Single word",
+      "ar": "المفرد",
+      "page": "The single word as the unit of parsing (المفرد): the word on whose own ending inflection or indeclinability shows. Every"
+     },
+     {
+      "id": "irab:396",
+      "en": "Sentence",
+      "ar": "الجملة",
+      "page": "The sentence as the unit of parsing (الجملة): a predication of two words or more, which shows no ending of its own and i"
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:15",
+   "ar": "الممنوع من الصرف لعلتين",
+   "field": "question_en",
+   "before": "Diptote for two causes by the accompanying cause",
+   "after": "Diptote for two causes by the shared cause",
+   "why": "Accepted by the skeptic. 'Accompanying' is this map's English of المصاحبة, the companion cause one level down ('the cause accompanying proper-noun status'), so the statement sent the student to the wrong cause; the Arabic here is العلة الملازمة, the cause the row's own heading names 'Shared cause (proper noun or adjective)'. One word swapped, the same notion named the same way.",
+   "units": [
+    "p-002"
+   ],
+   "context": {
+    "id": "irab:15",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability > Declinable word > Types of declinable words > Declinable noun > Diptote",
+    "node": {
+     "id": "irab:15",
+     "en": "Diptote for two causes",
+     "ar": "الممنوع من الصرف لعلتين",
+     "type": "kind",
+     "page": "Barred by two of the nine causes, one of which is always العلمية or الوصفية (3284: إما علم وإما صفة); each pair and its examples.",
+     "division_en": "Shared cause (proper noun or adjective)"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Shared cause (proper noun or adjective)",
+     "ar": "العلم والصفة",
+     "question_en": "Diptote for two causes by the accompanying cause",
+     "question_ar": "الممنوع من الصرف لعلتين باعتبار العلة الملازمة",
+     "criterion_en": "whether the second cause is proper-noun status or adjectivality",
+     "criterion_ar": "إما علم وإما صفة (3284)؛ مع العلمية أو مع الوصف (356، 96770)"
+    },
+    "kinds": [
+     {
+      "id": "irab:17",
+      "en": "Diptote proper noun",
+      "ar": "العلم الممنوع من الصرف",
+      "page": "The proper noun made diptote by العلمية plus one of six companions (3284: إما علم وإما صفة; 356; 11825): its declension "
+     },
+     {
+      "id": "irab:26",
+      "en": "Diptote adjective",
+      "ar": "الصفة الممنوعة من الصرف",
+      "page": "The adjective made diptote by الوصفية plus one of three companions (3284; 356; 11825): no nunation, jarr by fatḥa; the c"
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:15",
+   "ar": "الممنوع من الصرف لعلتين",
+   "field": "criterion_en",
+   "before": "whether the second cause is proper-noun status or adjectivality",
+   "after": "whether the shared cause is proper-noun status or adjective status",
+   "why": "Accepted by the skeptic. 'Second' is an ordinal gesture at an unordered pair (the books say إما علم وإما صفة, not a first and a second cause); 'shared' is the heading's word for العلة الملازمة. 'Adjective status' is the glossary's English of الوصفية, the partner of 'proper-noun status' (العلمية) beside it. Two single-word swaps, the clause keeps its shape.",
+   "units": [
+    "p-002"
+   ],
+   "context": {
+    "id": "irab:15",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability > Declinable word > Types of declinable words > Declinable noun > Diptote",
+    "node": {
+     "id": "irab:15",
+     "en": "Diptote for two causes",
+     "ar": "الممنوع من الصرف لعلتين",
+     "type": "kind",
+     "page": "Barred by two of the nine causes, one of which is always العلمية or الوصفية (3284: إما علم وإما صفة); each pair and its examples.",
+     "division_en": "Shared cause (proper noun or adjective)"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Shared cause (proper noun or adjective)",
+     "ar": "العلم والصفة",
+     "question_en": "Diptote for two causes by the accompanying cause",
+     "question_ar": "الممنوع من الصرف لعلتين باعتبار العلة الملازمة",
+     "criterion_en": "whether the second cause is proper-noun status or adjectivality",
+     "criterion_ar": "إما علم وإما صفة (3284)؛ مع العلمية أو مع الوصف (356، 96770)"
+    },
+    "kinds": [
+     {
+      "id": "irab:17",
+      "en": "Diptote proper noun",
+      "ar": "العلم الممنوع من الصرف",
+      "page": "The proper noun made diptote by العلمية plus one of six companions (3284: إما علم وإما صفة; 356; 11825): its declension "
+     },
+     {
+      "id": "irab:26",
+      "en": "Diptote adjective",
+      "ar": "الصفة الممنوعة من الصرف",
+      "page": "The adjective made diptote by الوصفية plus one of three companions (3284; 356; 11825): no nunation, jarr by fatḥa; the c"
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:17",
+   "ar": "العلم الممنوع من الصرف",
+   "field": "question_en",
+   "before": "Diptote proper nouns by the cause accompanying properness",
+   "after": "Diptote proper nouns by the cause accompanying proper-noun status",
+   "why": "Accepted by the skeptic. The glossary's entry for العلمية is 'Proper-noun status' with the note that 'properness' is not English usage, and the parent's criterion already uses it. One word swapped; 'the cause accompanying' stays, the exact English of المصاحبة.",
+   "units": [
+    "p-002"
+   ],
+   "context": {
+    "id": "irab:17",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability > Declinable word > Types of declinable words > Declinable noun > Diptote > Diptote for two causes",
+    "node": {
+     "id": "irab:17",
+     "en": "Diptote proper noun",
+     "ar": "العلم الممنوع من الصرف",
+     "type": "kind",
+     "page": "The proper noun made diptote by العلمية plus one of six companions (3284: إما علم وإما صفة; 356; 11825): its declension (no nunation, jarr by fatḥa) and the return of صرف when the name is used as a common noun or loses its companion.",
+     "division_en": "Companion cause"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Companion cause",
+     "ar": "ما يَمنع مع العلمية",
+     "question_en": "Diptote proper nouns by the cause accompanying properness",
+     "question_ar": "العلم الممنوع من الصرف باعتبار العلة المصاحبة للعلمية",
+     "criterion_en": "feminine gender, foreignness, verbal pattern, mixed compounding, added alif-nūn, deviation, or the alif of appending",
+     "criterion_ar": "ما يمنع مع العلمية: التأنيث، والعجمة، ووزن الفعل، والتركيب المزجي، وزيادة الألف والنون، والعدل، وألف الإلحاق المقصورة (3284، 356، 11825، 9904)"
+    },
+    "kinds": [
+     {
+      "id": "irab:19",
+      "en": "Feminine proper noun",
+      "ar": "العلم المؤنث",
+      "page": "فاطمة، زينب، سعاد; the three-letter name with a still middle (هند) may take nunation (مذهبان). The feminine mark itself:"
+     },
+     {
+      "id": "irab:20",
+      "en": "Foreign proper noun",
+      "ar": "العلم الأعجمي",
+      "page": "إبراهيم، إسماعيل: diptote when foreign as a proper noun and above three letters; the three-letter foreign name (نوح، لوط"
+     },
+     {
+      "id": "irab:21",
+      "en": "Proper noun matching a verb pattern",
+      "ar": "العلم الموازن للفعل",
+      "page": "أحمد، يزيد، يشكر: the pattern peculiar to the verb or predominant in it (356: ذو وزن يخص الفعل أو غالب)."
+     },
+     {
+      "id": "irab:22",
+      "en": "Mixed compound proper noun",
+      "ar": "العلم المركب تركيب مزج",
+      "page": "بعلبك، حضرموت، معديكرب: the second part is declined as a diptote (مررت ببعلبكَّ); the compound ending in ويه is instead "
+     },
+     {
+      "id": "irab:23",
+      "en": "Proper noun with added alif and nūn",
+      "ar": "العلم المزيد فيه الألف والنون",
+      "page": "عثمان، سلمان، عمران: the added alif and nūn counted with العلمية (356: وزائدا فعلان في وصف سلم)."
+     },
+     {
+      "id": "irab:24",
+      "en": "Deviated proper noun",
+      "ar": "العلم المعدول",
+      "page": "عمر، زفر، زحل (معدول عن عامر…): deviation with properness. فَعالِ as a feminine name (حذامِ، رقاشِ) is diptote for Tamīm"
+     },
+     {
+      "id": "irab:25",
+      "en": "Proper noun ending in the shortened alif of appending to a pattern",
+      "ar": "العلم المختوم بألف الإلحاق المقصورة",
+      "page": "أرطى، علقى used as names: the alif that appends the word to a four-letter pattern, with العلمية."
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:17",
+   "ar": "العلم الممنوع من الصرف",
+   "field": "criterion_en",
+   "before": "feminine gender, foreignness, verbal pattern, mixed compounding, added alif-nūn, deviation, or the alif of appending",
+   "after": "feminine gender, foreignness, verb pattern, mixed compounding, added alif-nūn, deviation, or the alif of appending",
+   "why": "Added at the skeptic's objection, which is right under the test: the glossary fixes وزن الفعل / الموازن للفعل as 'Matching a verb pattern' ('one English for the diptote cause and the ṣarf use'), the kind on this very card is 'Proper noun matching a verb pattern', and every other unit says 'verb pattern' (Source verb pattern, Meanings of the verb patterns, a noun on a verb pattern); in this map 'verbal' qualifies the verbal noun (المصدر), the verbal interjection and the verbal sentence, so 'verbal pattern' can be read as a verbal noun's pattern. I had kept it as Arabist usage; a second name for a glossary-fixed notion is what the rule 'the same notion named the same way' excludes. One word swapped, the list keeps its shape.",
+   "units": [
+    "p-002"
+   ],
+   "context": {
+    "id": "irab:17",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability > Declinable word > Types of declinable words > Declinable noun > Diptote > Diptote for two causes",
+    "node": {
+     "id": "irab:17",
+     "en": "Diptote proper noun",
+     "ar": "العلم الممنوع من الصرف",
+     "type": "kind",
+     "page": "The proper noun made diptote by العلمية plus one of six companions (3284: إما علم وإما صفة; 356; 11825): its declension (no nunation, jarr by fatḥa) and the return of صرف when the name is used as a common noun or loses its companion.",
+     "division_en": "Companion cause"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Companion cause",
+     "ar": "ما يَمنع مع العلمية",
+     "question_en": "Diptote proper nouns by the cause accompanying properness",
+     "question_ar": "العلم الممنوع من الصرف باعتبار العلة المصاحبة للعلمية",
+     "criterion_en": "feminine gender, foreignness, verbal pattern, mixed compounding, added alif-nūn, deviation, or the alif of appending",
+     "criterion_ar": "ما يمنع مع العلمية: التأنيث، والعجمة، ووزن الفعل، والتركيب المزجي، وزيادة الألف والنون، والعدل، وألف الإلحاق المقصورة (3284، 356، 11825، 9904)"
+    },
+    "kinds": [
+     {
+      "id": "irab:19",
+      "en": "Feminine proper noun",
+      "ar": "العلم المؤنث",
+      "page": "فاطمة، زينب، سعاد; the three-letter name with a still middle (هند) may take nunation (مذهبان). The feminine mark itself:"
+     },
+     {
+      "id": "irab:20",
+      "en": "Foreign proper noun",
+      "ar": "العلم الأعجمي",
+      "page": "إبراهيم، إسماعيل: diptote when foreign as a proper noun and above three letters; the three-letter foreign name (نوح، لوط"
+     },
+     {
+      "id": "irab:21",
+      "en": "Proper noun matching a verb pattern",
+      "ar": "العلم الموازن للفعل",
+      "page": "أحمد، يزيد، يشكر: the pattern peculiar to the verb or predominant in it (356: ذو وزن يخص الفعل أو غالب)."
+     },
+     {
+      "id": "irab:22",
+      "en": "Mixed compound proper noun",
+      "ar": "العلم المركب تركيب مزج",
+      "page": "بعلبك، حضرموت، معديكرب: the second part is declined as a diptote (مررت ببعلبكَّ); the compound ending in ويه is instead "
+     },
+     {
+      "id": "irab:23",
+      "en": "Proper noun with added alif and nūn",
+      "ar": "العلم المزيد فيه الألف والنون",
+      "page": "عثمان، سلمان، عمران: the added alif and nūn counted with العلمية (356: وزائدا فعلان في وصف سلم)."
+     },
+     {
+      "id": "irab:24",
+      "en": "Deviated proper noun",
+      "ar": "العلم المعدول",
+      "page": "عمر، زفر، زحل (معدول عن عامر…): deviation with properness. فَعالِ as a feminine name (حذامِ، رقاشِ) is diptote for Tamīm"
+     },
+     {
+      "id": "irab:25",
+      "en": "Proper noun ending in the shortened alif of appending to a pattern",
+      "ar": "العلم المختوم بألف الإلحاق المقصورة",
+      "page": "أرطى، علقى used as names: the alif that appends the word to a four-letter pattern, with العلمية."
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:26",
+   "ar": "الصفة الممنوعة من الصرف",
+   "field": "question_en",
+   "before": "Diptote adjectives by the cause accompanying adjectivality",
+   "after": "Diptote adjectives by the cause accompanying adjective status",
+   "why": "Accepted by the skeptic. The glossary's English of الوصفية is 'Adjective status'; the two sibling statements now read in parallel ('the cause accompanying proper-noun status' / '… adjective status'). One word swapped.",
+   "units": [
+    "p-002"
+   ],
+   "context": {
+    "id": "irab:26",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability > Declinable word > Types of declinable words > Declinable noun > Diptote > Diptote for two causes",
+    "node": {
+     "id": "irab:26",
+     "en": "Diptote adjective",
+     "ar": "الصفة الممنوعة من الصرف",
+     "type": "kind",
+     "page": "The adjective made diptote by الوصفية plus one of three companions (3284; 356; 11825): no nunation, jarr by fatḥa; the companion condition (أفعل with no فعلاء; فعلان with no فعلانة) decides whether nunation returns.",
+     "division_en": "Companion cause"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Companion cause",
+     "ar": "ما يَمنع مع الوصفية",
+     "question_en": "Diptote adjectives by the cause accompanying adjectivality",
+     "question_ar": "الصفة الممنوعة من الصرف باعتبار العلة المصاحبة للوصفية",
+     "criterion_en": "verbal pattern (afʿal), added alif-nūn (faʿlān), or deviation",
+     "criterion_ar": "ما يمنع مع الوصفية: وزن الفعل (أفعل)، وزيادة الألف والنون (فعلان)، والعدل (مثنى وثلاث، أُخَر) (3284، 356، 11825، 9904)"
+    },
+    "kinds": [
+     {
+      "id": "irab:28",
+      "en": "Adjective on the pattern afʿal",
+      "ar": "الصفة على وزن أفعل",
+      "page": "أحمر، أفضل: diptote when its feminine is not formed with the tāʾ (356: ووصف أفعل ذي فعلاء وأفعل منك)."
+     },
+     {
+      "id": "irab:29",
+      "en": "Adjective on the pattern faʿlān",
+      "ar": "الصفة على وزن فعلان",
+      "page": "سكران، عطشان: diptote when its feminine is فعلى, not فعلانة (356: وزائدا فعلان في وصف سلم من أن يرى بتاء تأنيث ختم)."
+     },
+     {
+      "id": "irab:30",
+      "en": "Deviated adjective",
+      "ar": "الصفة المعدولة",
+      "page": "مثنى وثلاث ورباع (عن اثنين اثنين…), أُخَر (عن آخَر): deviation with adjectivality (356: ووزن مثنى وثلاث كهما من واحد لأر"
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:26",
+   "ar": "الصفة الممنوعة من الصرف",
+   "field": "criterion_en",
+   "before": "verbal pattern (afʿal), added alif-nūn (faʿlān), or deviation",
+   "after": "verb pattern (afʿal), added alif-nūn (faʿlān), or deviation",
+   "why": "Added at the skeptic's objection: same notion, same name. وزن الفعل is 'verb pattern' by the glossary ('Matching a verb pattern'), the kind beneath is 'Adjective on the pattern afʿal', and the swap mirrors the sibling criterion (irab:17) so the two companion-cause criteria stay parallel. One word swapped.",
+   "units": [
+    "p-002"
+   ],
+   "context": {
+    "id": "irab:26",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability > Declinable word > Types of declinable words > Declinable noun > Diptote > Diptote for two causes",
+    "node": {
+     "id": "irab:26",
+     "en": "Diptote adjective",
+     "ar": "الصفة الممنوعة من الصرف",
+     "type": "kind",
+     "page": "The adjective made diptote by الوصفية plus one of three companions (3284; 356; 11825): no nunation, jarr by fatḥa; the companion condition (أفعل with no فعلاء; فعلان with no فعلانة) decides whether nunation returns.",
+     "division_en": "Companion cause"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Companion cause",
+     "ar": "ما يَمنع مع الوصفية",
+     "question_en": "Diptote adjectives by the cause accompanying adjectivality",
+     "question_ar": "الصفة الممنوعة من الصرف باعتبار العلة المصاحبة للوصفية",
+     "criterion_en": "verbal pattern (afʿal), added alif-nūn (faʿlān), or deviation",
+     "criterion_ar": "ما يمنع مع الوصفية: وزن الفعل (أفعل)، وزيادة الألف والنون (فعلان)، والعدل (مثنى وثلاث، أُخَر) (3284، 356، 11825، 9904)"
+    },
+    "kinds": [
+     {
+      "id": "irab:28",
+      "en": "Adjective on the pattern afʿal",
+      "ar": "الصفة على وزن أفعل",
+      "page": "أحمر، أفضل: diptote when its feminine is not formed with the tāʾ (356: ووصف أفعل ذي فعلاء وأفعل منك)."
+     },
+     {
+      "id": "irab:29",
+      "en": "Adjective on the pattern faʿlān",
+      "ar": "الصفة على وزن فعلان",
+      "page": "سكران، عطشان: diptote when its feminine is فعلى, not فعلانة (356: وزائدا فعلان في وصف سلم من أن يرى بتاء تأنيث ختم)."
+     },
+     {
+      "id": "irab:30",
+      "en": "Deviated adjective",
+      "ar": "الصفة المعدولة",
+      "page": "مثنى وثلاث ورباع (عن اثنين اثنين…), أُخَر (عن آخَر): deviation with adjectivality (356: ووزن مثنى وثلاث كهما من واحد لأر"
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:406",
+   "ar": "علامات الإعراب",
+   "field": "question_en",
+   "before": "The declinable word by the sign that shows its inflection, classified two ways: by whether that sign is the original sign of its case or mood or a secondary sign standing in for it, and by whether it is a vowel or a letter",
+   "after": "The declinable word by the sign that marks its inflection, classified in two respects: by whether that sign is the original sign of its inflectional state or a secondary sign standing in for it, and by whether it is a vowel or a letter",
+   "why": "Accepted by the skeptic. 'Shows' is the user's flagged word; a sign marks the inflection, which is what علامة means. 'Two ways' is the listed vague 'ways'; 'by two criteria' says what the two rows are. 'Case or mood' is the notion the user named 'Inflectional state' today (رفع، نصب، جر، جزم), and it is exactly that notion here, since each state has one original sign (ḍamma, fatḥa, kasra, sukūn) for which a secondary sign may stand in; naming it the fixed way also removes the double 'or'. The sentence keeps its shape; 'standing in for' (the map's النيابة) and the fixed 'Signs of inflection' stay. || One vague word rendered two ways: the twelve 'classified N ways' statements became 'in N respects' in eight units (p-011, p-023, p-045, p-046, p-049, p-051, p-052, p-060) and 'by N criteria' in four (p-002, p-024, p-027, p-034). 'In N respects' is kept for all twelve: it is the Arabic's own باعتبار, it is the twin wording of nahw:610 / sarf:456, and 'by two criteria: by whether … and by whether …' stacks 'by' three times. Only the formula changes; p-002's other swaps stand.",
+   "units": [
+    "p-002",
+    "unify"
+   ],
+   "context": {
+    "id": "irab:406",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability > Declinable word",
+    "node": {
+     "id": "irab:406",
+     "en": "Signs of inflection",
+     "ar": "علامات الإعراب",
+     "type": "axis",
+     "page": "The two rows beneath sort the declinable word by one thing, the sign that shows its inflection, what appears at its end to mark the case or mood: 'Sign substitution' by whether that sign is the original sign of the case or mood (الضمة، الفتحة، الكسرة، السكون) or a secondary sign standing in for it, 'Sign type' by whether it is a vowel or a letter. The books "
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Signs of inflection",
+     "ar": "علامات الإعراب",
+     "question_en": "The declinable word by the sign that shows its inflection, classified two ways: by whether that sign is the original sign of its case or mood or a secondary sign standing in for it, and by whether it is a vowel or a letter",
+     "question_ar": "",
+     "criterion_en": "the declinable word by the sign of its inflection, not by which part of speech it is",
+     "criterion_ar": "المعرب باعتبار علامة إعرابه لا باعتبار نوع الكلمة"
+    },
+    "kinds": [
+     {
+      "id": "irab:54",
+      "en": "Sign substitution",
+      "ar": "العلامات الأصلية والفرعية",
+      "page": "The home of the signs as a system (الأصول والفروع; the seven أبواب خارجة عن قاعدة الإعراب). A sign is what a declinable "
+     },
+     {
+      "id": "irab:32",
+      "en": "Sign type (vowel or letter)",
+      "ar": "المعرب بالحركات والحروف",
+      "page": "The books' second cut of the declinable word (the first is by part of speech). 121373 and 11825 count seven 'أبواب خارجة"
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:54",
+   "ar": "العلامات الأصلية والفرعية",
+   "field": "criterion_en",
+   "before": "whether the sign is the original vowel/sukūn of the kind or a secondary sign standing in for it",
+   "after": "whether the sign is the original vowel/sukūn of its inflectional state or a secondary sign standing in for it",
+   "why": "Accepted by the skeptic. 'The kind' is a vague noun (kind of what?); the kind meant is the inflectional state, each of which has one original sign (الضمة للرفع، الفتحة للنصب، الكسرة للجر، السكون للجزم), and 'inflectional state' is the user's fixed name for it, the same wording as the parent's statement. One phrase swapped, the clause keeps its shape.",
+   "units": [
+    "p-002"
+   ],
+   "context": {
+    "id": "irab:54",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability > Declinable word > Signs of inflection",
+    "node": {
+     "id": "irab:54",
+     "en": "Sign substitution",
+     "ar": "العلامات الأصلية والفرعية",
+     "type": "axis",
+     "page": "The home of the signs as a system (الأصول والفروع; the seven أبواب خارجة عن قاعدة الإعراب). A sign is what a declinable word shows, so the axis sits under المعرب; each kind of inflection lists its own signs with their places on its page, and the root page gives the whole table."
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Sign substitution",
+     "ar": "العلامات الأصلية والفرعية",
+     "question_en": "Declinable words by their sign: original or secondary",
+     "question_ar": "المعرب باعتبار علامة إعرابه: أصلية أو نائبة",
+     "criterion_en": "whether the sign is the original vowel/sukūn of the kind or a secondary sign standing in for it",
+     "criterion_ar": "الأصالة والنيابة: علامات أصول وعلامات فروع نائبة عنها (11825: 'ولهذه الأنواع الأربعة علامات أصول… وعلامات فروع عن هذه العلامات وهي واقعة في سبعة أبواب'؛ 356، 10018، 11376، 96770)"
+    },
+    "kinds": [
+     {
+      "id": "irab:55",
+      "en": "Declined by original signs",
+      "ar": "المعرب بالعلامات الأصلية (الأصول)",
+      "page": "One sign per kind of inflection: الضمة للرفع، الفتحة للنصب، الكسرة للجر، السكون للجزم. They appear in الاسم المفرد، جمع "
+     },
+     {
+      "id": "irab:56",
+      "en": "Declined by secondary signs",
+      "ar": "المعرب بالعلامات الفرعية (النائبة)",
+      "page": "الألف والواو والياء والنون، والكسرة عن الفتحة، والفتحة عن الكسرة، وحذف النون وحذف حرف العلة: each stands in for a primar"
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:56",
+   "ar": "المعرب بالعلامات الفرعية (النائبة)",
+   "field": "division_en",
+   "before": "Nature of the substitute sign",
+   "after": "Type of the secondary sign",
+   "why": "Amended: my 'Nature of the secondary sign' folded into the skeptic's wording, which is better, so this field takes one change. 'Substitute' is the map's English of البدل ('Substitute', 'Whole-for-whole substitute') and appears in 'hamza as substitute' for الإبدال, so 'substitute sign' sends the student to the wrong chapter; the glossary fixes العلامة النائبة as 'Secondary sign', and the node itself is 'Declined by secondary signs'. 'Nature' is the everyday word and names no criterion (nature in what respect?): the Arabic is جنس العلامة النائبة, the sign's type, a letter, a vowel or a deletion, and the map's headings for this sort of criterion say 'type' or 'kind' ('Sign type (vowel or letter)', the parent's other row; 'Type of compounding'; 'Kind of follower'; 'Kind of word specified'). 'Nature of the governor' (irab:217, another unit) is the map's only other 'Nature of' heading, the unifier's to align.",
+   "units": [
+    "p-002"
+   ],
+   "context": {
+    "id": "irab:56",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability > Declinable word > Signs of inflection > Sign substitution",
+    "node": {
+     "id": "irab:56",
+     "en": "Declined by secondary signs",
+     "ar": "المعرب بالعلامات الفرعية (النائبة)",
+     "type": "kind",
+     "page": "الألف والواو والياء والنون، والكسرة عن الفتحة، والفتحة عن الكسرة، وحذف النون وحذف حرف العلة: each stands in for a primary sign in a fixed set of word classes — the seven الأبواب الخارجة عن قاعدة الإعراب (121373, 11825): الأسماء الستة، المثنى، جمع المذكر السالم، جمع المؤنث السالم، ما لا ينصرف، الأفعال الخمسة، المضارع المعتل الآخر, each housed under المعرب and",
+     "division_en": "Nature of the substitute sign"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Nature of the substitute sign",
+     "ar": "أنواع النيابة",
+     "question_en": "Sign substitution by what stands in: a letter, a vowel or deletion",
+     "question_ar": "العلامات الفرعية باعتبار جنس العلامة النائبة",
+     "criterion_en": "a letter for a vowel, a vowel for another vowel, or a deletion",
+     "criterion_ar": "علامة الإعراب حركة أو حرف أو حذف (3284)؛ 9904: ما تنوب فيه الحروف عن الحركات وما نابت فيه حركة عن حركة"
+    },
+    "kinds": [
+     {
+      "id": "irab:58",
+      "en": "Letter standing in for a vowel",
+      "ar": "نيابة الحرف عن الحركة",
+      "page": "الألف (رفع المثنى، نصب الأسماء الستة)، الواو (رفع جمع المذكر السالم والأسماء الستة)، الياء (نصب وجر المثنى وجمع المذكر ا"
+     },
+     {
+      "id": "irab:59",
+      "en": "Vowel standing in for a vowel",
+      "ar": "نيابة حركة عن حركة",
+      "page": "الكسرة عن الفتحة in جمع المؤنث السالم; الفتحة عن الكسرة in ما لا ينصرف."
+     },
+     {
+      "id": "irab:60",
+      "en": "Deletion standing in for a sign",
+      "ar": "نيابة الحذف",
+      "page": "حذف النون for subjunctive and jazm of الأفعال الخمسة; حذف حرف العلة (حذف الآخر) for jazm of the weak-ending imperfect (3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:56",
+   "ar": "المعرب بالعلامات الفرعية (النائبة)",
+   "field": "question_en",
+   "before": "Sign substitution by what stands in: a letter, a vowel or deletion",
+   "after": "Sign substitution by the secondary sign: a letter, a vowel or deletion",
+   "why": "Accepted by the skeptic. 'What stands in' is a free relative of the listed 'what it is' kind; the thing asked about is named in question_ar (جنس العلامة النائبة), the secondary sign, here by its glossary name, matching the node and its heading. The statement keeps the map's shape 'X by Y: a, b or c' and lists the sign's three types.",
+   "units": [
+    "p-002"
+   ],
+   "context": {
+    "id": "irab:56",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability > Declinable word > Signs of inflection > Sign substitution",
+    "node": {
+     "id": "irab:56",
+     "en": "Declined by secondary signs",
+     "ar": "المعرب بالعلامات الفرعية (النائبة)",
+     "type": "kind",
+     "page": "الألف والواو والياء والنون، والكسرة عن الفتحة، والفتحة عن الكسرة، وحذف النون وحذف حرف العلة: each stands in for a primary sign in a fixed set of word classes — the seven الأبواب الخارجة عن قاعدة الإعراب (121373, 11825): الأسماء الستة، المثنى، جمع المذكر السالم، جمع المؤنث السالم، ما لا ينصرف، الأفعال الخمسة، المضارع المعتل الآخر, each housed under المعرب and",
+     "division_en": "Nature of the substitute sign"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Nature of the substitute sign",
+     "ar": "أنواع النيابة",
+     "question_en": "Sign substitution by what stands in: a letter, a vowel or deletion",
+     "question_ar": "العلامات الفرعية باعتبار جنس العلامة النائبة",
+     "criterion_en": "a letter for a vowel, a vowel for another vowel, or a deletion",
+     "criterion_ar": "علامة الإعراب حركة أو حرف أو حذف (3284)؛ 9904: ما تنوب فيه الحروف عن الحركات وما نابت فيه حركة عن حركة"
+    },
+    "kinds": [
+     {
+      "id": "irab:58",
+      "en": "Letter standing in for a vowel",
+      "ar": "نيابة الحرف عن الحركة",
+      "page": "الألف (رفع المثنى، نصب الأسماء الستة)، الواو (رفع جمع المذكر السالم والأسماء الستة)، الياء (نصب وجر المثنى وجمع المذكر ا"
+     },
+     {
+      "id": "irab:59",
+      "en": "Vowel standing in for a vowel",
+      "ar": "نيابة حركة عن حركة",
+      "page": "الكسرة عن الفتحة in جمع المؤنث السالم; الفتحة عن الكسرة in ما لا ينصرف."
+     },
+     {
+      "id": "irab:60",
+      "en": "Deletion standing in for a sign",
+      "ar": "نيابة الحذف",
+      "page": "حذف النون for subjunctive and jazm of الأفعال الخمسة; حذف حرف العلة (حذف الآخر) for jazm of the weak-ending imperfect (3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:32",
+   "ar": "المعرب بالحركات والحروف",
+   "field": "question_en",
+   "before": "Declinable words by what marks their inflection",
+   "after": "Declinable words by the sign that marks their inflection",
+   "why": "Kept as proposed; the skeptic accepted it. 'what marks their inflection' names the marker only by gesture; the marker has an exact name, the sign (علامة الإعراب), which the fixed parent 'Signs of inflection' and this row's own criterion ('vowels or letters as the signs') already use. Smallest swap: 'what' → 'the sign that'; the rest of the sentence stays, and the heading 'Sign type (vowel or letter)' keeps the sort read as by the sign's type.",
+   "units": [
+    "p-003"
+   ],
+   "context": {
+    "id": "irab:32",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability > Declinable word > Signs of inflection",
+    "node": {
+     "id": "irab:32",
+     "en": "Sign type (vowel or letter)",
+     "ar": "المعرب بالحركات والحروف",
+     "type": "axis",
+     "page": "The books' second cut of the declinable word (the first is by part of speech). 121373 and 11825 count seven 'أبواب خارجة عن قاعدة الإعراب' (الأسماء الستة، المثنى، جمع المذكر السالم، جمع المؤنث السالم، ما لا ينصرف، الأفعال الخمسة، المضارع المعتل الآخر); five are kinds here, and the two that are elsewhere — ما لا ينصرف (under الاسم المتمكن باعتبار الصرف) and ا"
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Sign type (vowel or letter)",
+     "ar": "المعرب بالحركات والحروف",
+     "question_en": "Declinable words by what marks their inflection",
+     "question_ar": "المعرب باعتبار ما يُعرب به",
+     "criterion_en": "vowels or letters as the signs",
+     "criterion_ar": "المعربات قسمان: قسم يعرب بالحركات وقسم يعرب بالحروف (11371؛ 3284 'فالمعرب بالحركات أربعة أنواع والمعرب بالحروف أربعة')"
+    },
+    "kinds": [
+     {
+      "id": "irab:33",
+      "en": "Declined by vowels",
+      "ar": "المعرب بالحركات",
+      "page": "فالمعرب بالحركات أربعة أنواع: الاسم المفرد، وجمع التكسير، وجمع المؤنث السالم، والفعل المضارع الذي لم يتصل بآخره شيء (328"
+     },
+     {
+      "id": "irab:42",
+      "en": "Declined by letters",
+      "ar": "المعرب بالحروف",
+      "page": "والذي يعرب بالحروف أربعة أنواع: التثنية، وجمع المذكر السالم، والأسماء الخمسة، والأفعال الخمسة (11371; 3284 'والمعرب بالح"
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:37",
+   "ar": "جمع المؤنث السالم وما أُلحق به",
+   "field": "en",
+   "before": "Sound feminine plural and what is appended to it",
+   "after": "Sound feminine plural and the words appended to it",
+   "why": "Amended to the skeptic's wording, which is better. The diagnosis stands: 'what is appended to it' leaves a nameable element unnamed (words declined like the plural without being plurals of their singular: أولات، عرفات) and can be read as the plural's own suffix. But my 'its appended words' rewrote the phrase; the one-word swap 'what is' → 'the words' keeps the rest, states the target 'to it' outright (the glossary's الحقيقي والملحق به note records bare 'appended' with no target as this family's one reader-found defect, u-002#16, and records 'words appended to it' as the form for these node names), and keeps the three siblings parallel.",
+   "units": [
+    "p-003"
+   ],
+   "context": {
+    "id": "irab:37",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability > Declinable word > Signs of inflection > Sign type (vowel or letter) > Declined by vowels",
+    "node": {
+     "id": "irab:37",
+     "en": "Sound feminine plural and what is appended to it",
+     "ar": "جمع المؤنث السالم وما أُلحق به",
+     "type": "kind",
+     "page": "ما جُمع بألف وتاء مزيدتين: nominative by ḍamma, jarr by kasra, and accusative by kasra standing in for fatḥa (its one secondary sign). The morphology outline owns the plural's formation; here its declension and its appendages.",
+     "division_en": "Class membership"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Class membership",
+     "ar": "الحقيقي والملحق به",
+     "question_en": "The genuine sound feminine plural and its appended words, by being genuine or appended",
+     "question_ar": "جمع المؤنث السالم وما ألحق به باعتبار الحقيقة والإلحاق",
+     "criterion_en": "genuine member of the class, or a word appended to it in declension",
+     "criterion_ar": "ما كان جمع المؤنث السالم الحقيقي حقيقةً وما أُلحق به في الإعراب (356، 9904، 3284، 11825)"
+    },
+    "kinds": [
+     {
+      "id": "irab:39",
+      "en": "True sound feminine plural",
+      "ar": "جمع المؤنث السالم الحقيقي",
+      "page": "ما جمع بألف وتاء مزيدتين (مسلمات): nominative by ḍamma, accusative by kasra standing in for fatḥa, jarr by kasra; its nu"
+     },
+     {
+      "id": "irab:40",
+      "en": "Appended to the sound feminine plural",
+      "ar": "الملحق بجمع المؤنث السالم",
+      "page": "Words declined like the alif-tāʾ plural without being plurals of their singular: أولات, and names such as عرفات وأذرعات "
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:45",
+   "ar": "المثنى وما أُلحق به",
+   "field": "en",
+   "before": "Dual and what is appended to it",
+   "after": "Dual and the words appended to it",
+   "why": "Amended to the skeptic's wording, as for irab:37: the element is named ('the words': كلا وكلتا، اثنان، الأبوان…, declined like the dual without being a true dual), the swap is one word with the rest kept, the target 'to it' is stated as the glossary's recorded form 'words appended to it' requires, and the name stays parallel with the two sound plurals.",
+   "units": [
+    "p-003"
+   ],
+   "context": {
+    "id": "irab:45",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability > Declinable word > Signs of inflection > Sign type (vowel or letter) > Declined by letters",
+    "node": {
+     "id": "irab:45",
+     "en": "Dual and what is appended to it",
+     "ar": "المثنى وما أُلحق به",
+     "type": "kind",
+     "page": "nominative by alif, accusative and jarr by yāʾ; the nūn is deleted on annexation. Formation of the dual: morphology outline.",
+     "division_en": "Class membership"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Class membership",
+     "ar": "الحقيقي والملحق به",
+     "question_en": "The genuine dual and its appended words, by being genuine or appended",
+     "question_ar": "المثنى وما ألحق به باعتبار الحقيقة والإلحاق",
+     "criterion_en": "genuine member of the class, or a word appended to it in declension",
+     "criterion_ar": "ما كان المثنى الحقيقي حقيقةً وما أُلحق به في الإعراب (356، 9904، 3284، 11825)"
+    },
+    "kinds": [
+     {
+      "id": "irab:47",
+      "en": "True dual",
+      "ar": "المثنى الحقيقي",
+      "page": "ما دل على اثنين بزيادة ألف ونون أو ياء ونون في آخره (3284): nominative by the alif, accusative and jarr by the yāʾ; the "
+     },
+     {
+      "id": "irab:48",
+      "en": "Appended to the dual",
+      "ar": "الملحق بالمثنى",
+      "page": "Words declined like the dual without being a true dual (356, 10018, 121373, 9904, 11825, 3284)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:49",
+   "ar": "جمع المذكر السالم وما أُلحق به",
+   "field": "en",
+   "before": "Sound masculine plural and what is appended to it",
+   "after": "Sound masculine plural and the words appended to it",
+   "why": "Amended to the skeptic's wording, as for irab:37 and irab:45: the element is named ('the words': أولو، عشرون، سنون…, declined like the sound plural without meeting its conditions), the swap is one word with the rest kept, the target 'to it' is stated as the glossary's recorded form requires, and the three siblings stay parallel.",
+   "units": [
+    "p-003"
+   ],
+   "context": {
+    "id": "irab:49",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability > Declinable word > Signs of inflection > Sign type (vowel or letter) > Declined by letters",
+    "node": {
+     "id": "irab:49",
+     "en": "Sound masculine plural and what is appended to it",
+     "ar": "جمع المذكر السالم وما أُلحق به",
+     "type": "kind",
+     "page": "nominative by wāw, accusative and jarr by yāʾ; the nūn is deleted on annexation. What is named with its form (ما سمي به) keeps its declension.",
+     "division_en": "Class membership"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Class membership",
+     "ar": "الحقيقي والملحق به",
+     "question_en": "The genuine sound masculine plural and its appended words, by being genuine or appended",
+     "question_ar": "جمع المذكر السالم وما ألحق به باعتبار الحقيقة والإلحاق",
+     "criterion_en": "genuine member of the class, or a word appended to it in declension",
+     "criterion_ar": "ما كان جمع المذكر السالم الحقيقي حقيقةً وما أُلحق به في الإعراب (356، 9904، 3284، 11825)"
+    },
+    "kinds": [
+     {
+      "id": "irab:51",
+      "en": "True sound masculine plural",
+      "ar": "جمع المذكر السالم الحقيقي",
+      "page": "ما دل على أكثر من اثنين بزيادة واو ونون أو ياء ونون (3284): nominative by the wāw, accusative and jarr by the yāʾ; its n"
+     },
+     {
+      "id": "irab:52",
+      "en": "Appended to the sound masculine plural",
+      "ar": "الملحق بجمع المذكر السالم",
+      "page": "Forms declined like the sound plural without meeting its conditions (356, 121373, 10018, 9904, 11825)."
+     }
+    ]
+   }
+  }
+ ]
+}

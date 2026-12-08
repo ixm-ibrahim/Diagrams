@@ -1,0 +1,676 @@
+{
+ "unit": "u-040",
+ "entries": [
+  {
+   "k": "node",
+   "id": "nahw:477",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "فاعل نعم وبئس المضاف إلى ما فيه أل",
+   "en": "Agent annexed to an article-bearing noun",
+   "parent": {
+    "ar": "صور فاعل نعم وبئس",
+    "en": "Forms of the agent of niʿma and biʾsa"
+   },
+   "beneath": [],
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "nahw:478",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "فاعل نعم وبئس الضمير المستتر المفسر بتمييز",
+   "en": "Concealed-pronoun agent explained by a specifier",
+   "parent": {
+    "ar": "صور فاعل نعم وبئس",
+    "en": "Forms of the agent of niʿma and biʾsa"
+   },
+   "beneath": [],
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "nahw:479",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "فاعل نعم وبئس «ما»",
+   "en": "The word mā as agent",
+   "parent": {
+    "ar": "صور فاعل نعم وبئس",
+    "en": "Forms of the agent of niʿma and biʾsa"
+   },
+   "beneath": [],
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "nahw:581",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "العقود",
+   "en": "Contracts",
+   "parent": {
+    "ar": "أنواع الإنشاء غير الطلبي",
+    "en": "Kinds of non-request performative"
+   },
+   "beneath": [],
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "nahw:481",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الجملة الاسمية والفعلية",
+   "en": "Nominal, verbal and adverbial sentences",
+   "parent": {
+    "ar": "الكلام (الجملة)",
+    "en": "Sentence"
+   },
+   "beneath": [
+    "Nominal sentence",
+    "Verbal sentence",
+    "Adverbial sentence"
+   ],
+   "question_en": "Sentences by their first part",
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "nahw:483",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الجملة المجردة والمنسوخة",
+   "en": "Bare and abrogated nominal sentences",
+   "parent": {
+    "ar": "الجملة الاسمية",
+    "en": "Nominal sentence"
+   },
+   "beneath": [
+    "Bare nominal sentence (subject and predicate)",
+    "Abrogated nominal sentence"
+   ],
+   "question_en": "Nominal sentences by abrogation",
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "nahw:484",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "الجملة الاسمية المجردة (المبتدأ والخبر)",
+   "en": "Bare nominal sentence (subject and predicate)",
+   "parent": {
+    "ar": "الجملة المجردة والمنسوخة",
+    "en": "Bare and abrogated nominal sentences"
+   },
+   "beneath": [],
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "nahw:485",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "الجملة الاسمية المنسوخة",
+   "en": "Abrogated nominal sentence",
+   "parent": {
+    "ar": "الجملة المجردة والمنسوخة",
+    "en": "Bare and abrogated nominal sentences"
+   },
+   "beneath": [
+    "Abrogating verbs and particles"
+   ],
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "nahw:486",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "النواسخ",
+   "en": "Abrogating verbs and particles",
+   "parent": {
+    "ar": "الجملة الاسمية المنسوخة",
+    "en": "Abrogated nominal sentence"
+   },
+   "beneath": [
+    "Abrogated by a verb (abrogating verbs)",
+    "Abrogated by a particle (abrogating particles)"
+   ],
+   "question_en": "Abrogated sentences by their abrogator: verb or particle",
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "nahw:487",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المنسوخة بفعل (الأفعال الناسخة)",
+   "en": "Abrogated by a verb (abrogating verbs)",
+   "parent": {
+    "ar": "النواسخ",
+    "en": "Abrogating verbs and particles"
+   },
+   "beneath": [
+    "Kinds of abrogating verb"
+   ],
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "nahw:488",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام الأفعال الناسخة",
+   "en": "Kinds of abrogating verb",
+   "parent": {
+    "ar": "المنسوخة بفعل (الأفعال الناسخة)",
+    "en": "Abrogated by a verb (abrogating verbs)"
+   },
+   "beneath": [
+    "kāna and its sisters",
+    "kāda and its sisters",
+    "ẓanna and its sisters"
+   ],
+   "question_en": "Abrogating verbs by class",
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "nahw:490",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "شروط العمل",
+   "en": "Conditions under which kāna's sisters govern",
+   "parent": {
+    "ar": "كان وأخواتها",
+    "en": "kāna and its sisters"
+   },
+   "beneath": [
+    "Governing unconditionally",
+    "Preceded by a negation or its like",
+    "Preceded by temporal mā"
+   ],
+   "question_en": "kāna's sisters by condition of government",
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "nahw:493",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "ما يعمل بشرط تقدم ما المصدرية الظرفية",
+   "en": "Preceded by temporal mā",
+   "parent": {
+    "ar": "شروط العمل",
+    "en": "Conditions under which kāna's sisters govern"
+   },
+   "beneath": [],
+   "members": [
+    "dāma"
+   ],
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "nahw:494",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "تصرف كان وأخواتها",
+   "en": "How fully kāna's sisters conjugate",
+   "parent": {
+    "ar": "كان وأخواتها",
+    "en": "kāna and its sisters"
+   },
+   "beneath": [
+    "Fully conjugating sisters",
+    "Partly conjugating sisters",
+    "Non-conjugating sisters"
+   ],
+   "question_en": "kāna's sisters by inflectability",
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "nahw:495",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "ما يتصرف تصرفاً تاماً",
+   "en": "Fully conjugating sisters",
+   "parent": {
+    "ar": "تصرف كان وأخواتها",
+    "en": "How fully kāna's sisters conjugate"
+   },
+   "beneath": [],
+   "members": [
+    "كان",
+    "أمسى",
+    "أصبح",
+    "أضحى",
+    "ظل",
+    "بات",
+    "صار"
+   ],
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "nahw:496",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "ما يتصرف تصرفاً ناقصاً",
+   "en": "Partly conjugating sisters",
+   "parent": {
+    "ar": "تصرف كان وأخواتها",
+    "en": "How fully kāna's sisters conjugate"
+   },
+   "beneath": [],
+   "members": [
+    "زال",
+    "برح",
+    "فتئ",
+    "انفك"
+   ],
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "nahw:497",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "ما لا يتصرف",
+   "en": "Non-conjugating sisters",
+   "parent": {
+    "ar": "تصرف كان وأخواتها",
+    "en": "How fully kāna's sisters conjugate"
+   },
+   "beneath": [],
+   "members": [
+    "ليس",
+    "دام"
+   ],
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "nahw:498",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "كان التامة والناقصة",
+   "en": "Complete and incomplete use of kāna's sisters",
+   "parent": {
+    "ar": "كان وأخواتها",
+    "en": "kāna and its sisters"
+   },
+   "beneath": [
+    "Sisters used both complete and incomplete",
+    "Sisters always incomplete"
+   ],
+   "question_en": "kāna's sisters by completeness",
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "nahw:499",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ما يأتي تاماً وناقصاً",
+   "en": "Sisters used both complete and incomplete",
+   "parent": {
+    "ar": "كان التامة والناقصة",
+    "en": "Complete and incomplete use of kāna's sisters"
+   },
+   "beneath": [],
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "nahw:500",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ما يلزم النقصان",
+   "en": "Sisters always incomplete",
+   "parent": {
+    "ar": "كان التامة والناقصة",
+    "en": "Complete and incomplete use of kāna's sisters"
+   },
+   "beneath": [],
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "nahw:502",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أفعال المقاربة والرجاء والشروع",
+   "en": "Verbs of approach, hope and beginning",
+   "parent": {
+    "ar": "كاد وأخواتها (أفعال المقاربة)",
+    "en": "kāda and its sisters"
+   },
+   "beneath": [
+    "Verbs of approach",
+    "Verbs of hope",
+    "Verbs of beginning"
+   ],
+   "question_en": "By what they signify",
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "nahw:507",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أفعال القلوب والتحويل",
+   "en": "Verbs of the heart and of transformation",
+   "parent": {
+    "ar": "ظن وأخواتها",
+    "en": "ẓanna and its sisters"
+   },
+   "beneath": [
+    "Verbs of the heart",
+    "Verbs of transformation"
+   ],
+   "question_en": "By meaning",
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "nahw:509",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "عمل أفعال القلوب",
+   "en": "Whether verbs of the heart take two objects",
+   "parent": {
+    "ar": "أفعال القلوب",
+    "en": "Verbs of the heart"
+   },
+   "beneath": [
+    "Governing two objects",
+    "Not governing two objects"
+   ],
+   "question_en": "Verbs of the heart by whether they govern two objects",
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "nahw:511",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أفعال اليقين والرجحان",
+   "en": "Verbs of certainty and of probability",
+   "parent": {
+    "ar": "ما ينصب مفعولين من أفعال القلوب",
+    "en": "Governing two objects"
+   },
+   "beneath": [
+    "Verbs of certainty",
+    "Verbs of probability"
+   ],
+   "question_en": "Verbs of the heart by certainty",
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "nahw:514",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ما لا ينصب مفعولين من أفعال القلوب",
+   "en": "Not governing two objects",
+   "parent": {
+    "ar": "عمل أفعال القلوب",
+    "en": "Whether verbs of the heart take two objects"
+   },
+   "beneath": [
+    "Verbs of the heart by transitivity"
+   ],
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "nahw:515",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "اللازم والمتعدي إلى واحد",
+   "en": "Verbs of the heart by transitivity",
+   "parent": {
+    "ar": "ما لا ينصب مفعولين من أفعال القلوب",
+    "en": "Not governing two objects"
+   },
+   "beneath": [
+    "Intransitive verbs of the heart",
+    "Verbs of the heart taking one object"
+   ],
+   "question_en": "By transitivity",
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "nahw:516",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ما لا يتعدى بنفسه (اللازم)",
+   "en": "Intransitive verbs of the heart",
+   "parent": {
+    "ar": "اللازم والمتعدي إلى واحد",
+    "en": "Verbs of the heart by transitivity"
+   },
+   "beneath": [],
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "nahw:517",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ما يتعدى إلى واحد",
+   "en": "Verbs of the heart taking one object",
+   "parent": {
+    "ar": "اللازم والمتعدي إلى واحد",
+    "en": "Verbs of the heart by transitivity"
+   },
+   "beneath": [],
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "nahw:573",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أفعال القلوب باعتبار التصرف",
+   "en": "Conjugating and non-conjugating verbs of the heart",
+   "parent": {
+    "ar": "أفعال القلوب",
+    "en": "Verbs of the heart"
+   },
+   "beneath": [
+    "Conjugating verbs of the heart",
+    "Non-conjugating verbs of the heart"
+   ],
+   "question_en": "Heart-verbs by conjugation",
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "nahw:519",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المنسوخة بحرف (الحروف الناسخة)",
+   "en": "Abrogated by a particle (abrogating particles)",
+   "parent": {
+    "ar": "النواسخ",
+    "en": "Abrogating verbs and particles"
+   },
+   "beneath": [
+    "Kinds of abrogating particle"
+   ],
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "nahw:520",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام الحروف الناسخة",
+   "en": "Kinds of abrogating particle",
+   "parent": {
+    "ar": "المنسوخة بحرف (الحروف الناسخة)",
+    "en": "Abrogated by a particle (abrogating particles)"
+   },
+   "beneath": [
+    "Inna and its sisters",
+    "Lā of generic negation",
+    "Laysa-like particles"
+   ],
+   "question_en": "Abrogating particles by class",
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "nahw:522",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "معاني إن وأخواتها",
+   "en": "Meanings of inna's sisters",
+   "parent": {
+    "ar": "إن وأخواتها",
+    "en": "Inna and its sisters"
+   },
+   "beneath": [
+    "Inna and anna of emphasis",
+    "Lākinna of rectification",
+    "Ka-anna of comparison",
+    "Layta of wish",
+    "Laʿalla of hope and apprehension"
+   ],
+   "question_en": "By meaning",
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "nahw:523",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "إن وأن للتوكيد",
+   "en": "Inna and anna of emphasis",
+   "parent": {
+    "ar": "معاني إن وأخواتها",
+    "en": "Meanings of inna's sisters"
+   },
+   "beneath": [],
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "nahw:524",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "لكن للاستدراك",
+   "en": "Lākinna of rectification",
+   "parent": {
+    "ar": "معاني إن وأخواتها",
+    "en": "Meanings of inna's sisters"
+   },
+   "beneath": [],
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "nahw:525",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "كأن للتشبيه",
+   "en": "Ka-anna of comparison",
+   "parent": {
+    "ar": "معاني إن وأخواتها",
+    "en": "Meanings of inna's sisters"
+   },
+   "beneath": [],
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "nahw:526",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ليت للتمني",
+   "en": "Layta of wish",
+   "parent": {
+    "ar": "معاني إن وأخواتها",
+    "en": "Meanings of inna's sisters"
+   },
+   "beneath": [],
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "nahw:527",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "لعل للترجي والإشفاق",
+   "en": "Laʿalla of hope and apprehension",
+   "parent": {
+    "ar": "معاني إن وأخواتها",
+    "en": "Meanings of inna's sisters"
+   },
+   "beneath": [],
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "nahw:532",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الجملة الشرطية وغير الشرطية",
+   "en": "Conditional and non-conditional sentences",
+   "parent": {
+    "ar": "الكلام (الجملة)",
+    "en": "Sentence"
+   },
+   "beneath": [
+    "Non-conditional sentence",
+    "Conditional sentence"
+   ],
+   "question_en": "Sentences by being tied to a condition",
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "nahw:535",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الكلام الموجب وغير الموجب",
+   "en": "Affirmative and non-affirmative sentences",
+   "parent": {
+    "ar": "الكلام (الجملة)",
+    "en": "Sentence"
+   },
+   "beneath": [
+    "Affirmative sentence",
+    "Non-affirmative sentence"
+   ],
+   "question_en": "Sentences by affirmation",
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "nahw:538",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "النفي وشبه النفي",
+   "en": "Negation and quasi-negation",
+   "parent": {
+    "ar": "الكلام غير الموجب",
+    "en": "Non-affirmative sentence"
+   },
+   "beneath": [
+    "Negation",
+    "Quasi-negation"
+   ],
+   "question_en": "Non-affirmative sentences by what they carry",
+   "i": 40
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "unit": "i-227",
+ "owner": "nahw:365",
+ "moves": [
+  {
+   "ruling": "عددان-واحد-و-اثنان",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "Names واحد and اثنان and their gender agreement with the counted noun in every state (simple, compound, conjoined). Only the explicit numeral has gender forms; كم، كأين، كذا do not agree in gender, so the rule is not true of the allusive kind."
+  },
+  {
+   "ruling": "ما-يجري-علي-قياس-في-تذكير-تانيث",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "Lists واحد، ثانٍ، اثنان، ثالث … عاشر as the numerals with regular gender agreement; every one is an explicit numeral (cardinal or ordinal), and the allusive nouns have no gender agreement at all."
+  },
+  {
+   "ruling": "listed-عددان-واحد-واثنان",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "Listed twin of عددان-واحد-و-اثنان (same name, no definition); names واحد and اثنان, which are explicit numerals only. It goes with its twin; the two are a same-node duplicate the user may want to fold."
+  },
+  {
+   "ruling": "ما-يجري-علي-عكس-قياس-دائما",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "Names ثلاثة to تسعة and their reversed gender; explicit numerals only, nothing of it applies to كم، كأين، كذا."
+  },
+  {
+   "ruling": "اعداد-من-ثلاثه-الي-تسعه",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "Names three to nine opposing the counted noun in gender; explicit numerals only. It is another book's wording of ما-يجري-علي-عكس-قياس-دائما and moves with it (both sit on the same node, so no merge is made here)."
+  },
+  {
+   "ruling": "ما-له-حالتان",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "Names عشرة and its two states (compounded: regular gender; alone: reversed like ثلاثة); explicit numeral only."
+  },
+  {
+   "ruling": "عدد-عشره",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "The number ten has two states (with its four cases and sub-ruling); explicit numeral only. Another book's wording of ما-له-حالتان; moves with it."
+  },
+  {
+   "ruling": "اعداد-مائه-و-الف-ومضاعفاتها-فاظ-عقود",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "Names مائة، ألف, their multiples and ألفاظ العقود as having one form for both genders; explicit numerals only."
+  },
+  {
+   "ruling": "listed-اعداد-مائه-والف-ومضاعفتها-فاظ-عقود",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "Listed twin of اعداد-مائه-و-الف-ومضاعفاتها-فاظ-عقود (same name, no definition); names explicit numerals only and goes with its twin."
+  },
+  {
+   "ruling": "اعداد-من-ثلاثه-الي-عشره",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "The specifier of 3–10 is a plural in jarr parsed as muḍāf ilayh. The wording names explicit numerals, and the allusive nouns carry their own specifier rules on nahw:373 (كم الخبرية prefers a singular, كذا is always singular accusative), so this is not true of that kind. nahw:367 already states this range inside تمييز-عدد-صريح from another book; the two keep different details (parsing label here, وجوبًا there), so they are left side by side rather than merged."
+  },
+  {
+   "ruling": "اعداد-من-احد-عشر-الي-تسعه-وتسعين",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "The specifier of 11–99 is a singular in naṣb parsed as tamyīz. Names explicit numerals; the allusive nouns have their own specifier rules (كم الخبرية and كأين take a genitive specifier), so it is not true of that kind. Overlaps the 11–99 clause of تمييز-عدد-صريح on nahw:367; left beside it, not merged."
+  },
+  {
+   "ruling": "اعداد-مائه-و-الف-ومضاعفاتهما",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "The specifier of مائة، ألف and their multiples is a singular in jarr parsed as muḍāf ilayh. Names explicit numerals only. Overlaps the hundred/thousand clause of تمييز-عدد-صريح on nahw:367; left beside it, not merged."
+  },
+  {
+   "ruling": "listed-اعداد-مائه-و-الف-ومضاعفاتها",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "Listed twin of اعداد-مائه-و-الف-ومضاعفاتهما (same name, no definition); names explicit numerals only and goes with its twin."
+  },
+  {
+   "ruling": "اضافه-عدد",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "Not moved for its name but for its content: annexing the numeral to something other than a specifier so that the specifier is dropped (ثلاثةُ الرجالِ), with اثنا عشر and اثنتا عشرة excepted, is a construction of the explicit numeral. كم الخبرية is annexed to its specifier itself (the specifier is not dispensed with), and كأين and كذا are not annexed, so the rule does not hold of the allusive kind."
+  },
+  {
+   "ruling": "اعراب-عدد",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "Says the indeclinable numeral is the compound and the declinable is the non-compound. Compound versus non-compound is the composition classification of the explicit numeral (nahw:367's own division), and the statement is false of كم، كأين، كذا, which are non-compound yet indeclinable."
+  },
+  {
+   "ruling": "فاعل-مصوغ-من-اسم-عدد",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "Forming the ordinal on فاعل from اثنين up to عشرة (with feminine تاء and the compound ثاني اثنين); the wording names explicit numerals only, and no ordinal is formed from an allusive noun."
+  },
+  {
+   "ruling": "قراءه-اعداد-في-تاريخ-وغيره",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "Reading a date (سنة خمسٍ وعشرين وأربعمائة وألف) means composing explicit numerals from units, tens, hundreds and thousands; كم، كأين، كذا cannot read a date. The definition itself only counts four rules, so this rests on the heading's condition rather than on the definition's wording; it is the least certain of the pushes."
+  },
+  {
+   "ruling": "حكم-عدد-مع-معدود",
+   "from": "nahw:365",
+   "to": "nahw:367",
+   "action": "push",
+   "why": "Names واحد/اثنين (agree in gender) and ثلاثة–عشرة (opposite gender) with the counted noun; explicit numerals only. It combines, in another book's words, the content of عددان-واحد-و-اثنان and اعداد-من-ثلاثه-الي-تسعه, and moves with them."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "Every ruling the owner card 'The numeral and its specifier' (nahw:365) carries comes from باب العدد and is true of the explicit numeral (واحد … ألف) alone; none holds of كم، كأين، كذا, which carry their own specifier rules on nahw:373. So the explicit/allusive division is the first cut, and after the pushes the owner card holds nothing but that division. The user may want to decide whether the allusive nouns really sit beneath 'the numeral' as a kind or beside it (the books treat كنايات العدد after باب العدد), and whether the owner's page text (which describes the specifier by range, gender agreement and the annexed numeral) should move to nahw:367 with the rulings."
+  },
+  {
+   "note": "Several pushed rulings presuppose the composition classification of the explicit numeral (nahw:367 is 'classified below by composition': simple, compound, conjoined, tens). اعراب-عدد ('the compound is indeclinable, the non-compound declinable') is in effect a ruling of the compound kind set against the rest; عددان-واحد-و-اثنان speaks of the numeral 'whether simple, compound, or conjoined'; ما-له-حالتان and عدد-عشره distinguish ten compounded from ten alone; اضافه-عدد's exception names the compounds اثنا عشر and اثنتا عشرة. They should be re-examined in the unit for nahw:367's composition division, where some may push further down."
+  },
+  {
+   "note": "The three specifier rulings by range (3–10, 11–99, 100/1000 and multiples) and the kind's own تمييز-عدد-صريح split the explicit numeral by range, which coincides with its composition classification (simple 3–10, compound and conjoined 11–99, مائة/ألف). The same lower unit should decide whether each range's clause sits on the matching composition kind, and whether the four overlapping statements on nahw:367 (one book's combined ruling and another book's three single-range rulings) are folded into one."
+  },
+  {
+   "note": "ما-يجري-علي-قياس-في-تذكير-تانيث mixes cardinals (واحد، اثنان) with ordinals (ثانٍ … عاشر), and فاعل-مصوغ-من-اسم-عدد is wholly about ordinals; together they presuppose a cardinal/ordinal classification of the explicit numeral that this unit does not show."
+  },
+  {
+   "note": "On the allusive side, the rulings presuppose sub-divisions that nahw:373 (a list, not a divided kind) does not make: حكم-مميز-كم-استفهاميه and حكم-مميز-كم-خبريه split كم into interrogative and predicative (and اعراب-كم covers both), while the three topics مفردة، مركبة، معطوفا عليها مثلها are the forms of كذا by composition. The page note also says كم الاستفهامية is listed again under the interrogative nouns, so its specifier ruling here depends on that other outline's placement of the interrogative كم."
+  }
+ ],
+ "stays": 9
+}

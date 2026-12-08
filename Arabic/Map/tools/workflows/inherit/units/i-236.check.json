@@ -1,0 +1,38 @@
+{
+ "unit": "i-236",
+ "ok": true,
+ "reason": "All six pushes stand. Three are settled by wording alone: وقوع-اسم-بعد-اداه-شرط, دخول-اداه-شرط-جازمه-علي-لم and تخليص-زمان-شرط-جواب-للمستقبل each say «أداة/أدوات الشرط الجازمة», and each is also false of some member of the non-jussive list (لولا and أما take a noun directly; لو، لولا، لوما، لمّا put the condition in the past; the lam question arises only for a word that puts the verb in the jussive). The other three (denoting an entity, an event, a state) do not name a kind, but their condition is met only by words on the jussive list (من، ما، مهما، أي، كيفما); none of لو، لولا، لوما، لمّا، كلما، إذا، أما denotes an entity, event or state, so for the non-jussive kind the rulings are only vacuously true, which the push rule covers ('the condition it states applies to that kind alone'). The sibling time-or-place ruling rightly stays, since إذا and كلما on the non-jussive list meet its condition; with inheritance the jussive kind still shows all four parsing rulings and the non-jussive kind shows the one that fits it. The kinds carry no rulings, so no lift, merge or move was possible, and the three stays are right. The dependency note is accurate: i-237.json confirms nahw:406 with nahw:408 holding حاله-اولي، حاله-ثانيه، من-وما-ومهما (one small slip: nahw:409 as listed holds only jussive time words, متى وأيان وإذ ما, not إذا and كلما).",
+ "moves": [
+  {
+   "ruling": "وقوع-اسم-بعد-اداه-شرط",
+   "ok": true,
+   "reason": "The definition names the kind outright: «أدوات الشرط الجازمة لا تدخل على الأسماء». The content also fails for the other kind: لولا زيدٌ and أما زيدٌ فقائم put a noun straight after the word with no verb supplied. That إذا behaves like the jussive words in practice does not matter; the wording limits the rule to الجازمة, and the push follows the wording."
+  },
+  {
+   "ruling": "دخول-اداه-شرط-جازمه-علي-لم",
+   "ok": true,
+   "reason": "The definition names the kind («بأداة شرط جازمة، نحو: إن، من») and its question, which word puts the verb after لم in the jussive, cannot arise for لو، لولا، لوما، لمّا، كلما، إذا، أما, which govern no jussive. Being a pointer does not bar the push."
+  },
+  {
+   "ruling": "تخليص-زمان-شرط-جواب-للمستقبل",
+   "ok": true,
+   "reason": "The definition names the kind («أدوات الشرط الجازمة تخلص زمان الشرط والجواب للمستقبل») and is false of most non-jussive words: لو، لولا، لوما and لمّا put the condition in the past. Only إذا and كلما share the future sense, and the wording excludes them."
+  },
+  {
+   "ruling": "اداه-شرط-داله-علي-ذات",
+   "ok": true,
+   "reason": "Not settled by naming (the wording is «إن دلت على ذات»), but by the condition against the unit's own lists: the words that denote an entity are من، ما، مهما، أي, all on the jussive list. The non-jussive list holds particles (لو، لولا، لوما، أما) and time words (لمّا، كلما، إذا), none denoting an entity, so for nahw:405 the ruling is true only vacuously and would wrongly suggest that a non-jussive word can be subject or object. The condition applies to one kind alone, which is the push rule's second ground."
+  },
+  {
+   "ruling": "اداه-شرط-داله-علي-حدث",
+   "ok": true,
+   "reason": "Same ground: the words that denote an event (ما، مهما، أي with a verbal noun, as in ما تضربْ من ضربٍ) are all on the jussive list, and no non-jussive word denotes an event, so the absolute-object parsing holds for the jussive kind alone and is vacuous for the other."
+  },
+  {
+   "ruling": "اداه-شرط-داله-علي-حال",
+   "ok": true,
+   "reason": "Same ground: the state-denoting word is كيفما (and أي when joined to حال), on the jussive list; no word on the non-jussive list denotes a state. One caveat that does not block the push here: bare كيف is conditional in sense but not jussive for the Basrans; it sits on neither list in this unit, so if it were ever added to the non-jussive list this ruling would belong back at the owner."
+  }
+ ],
+ "missed": []
+}

@@ -1,0 +1,101 @@
+{
+ "unit": "g-014",
+ "node": {
+  "id": "sarf:7",
+  "outline": "morphology",
+  "path": "Morphology > Word patterns and derivation > Preliminaries of morphology",
+  "node": {
+   "id": "sarf:7",
+   "en": "Word structure",
+   "ar": "بنية الكلمة",
+   "type": "kind",
+   "page": "The word regarded as a build of letters: which of its letters are radicals and which additional letters (and why a letter is added), which are weak and which sound, and whether the word as a whole is bare or augmented. 8667 calls knowing the radicals and additional letters the first task of morphology; the scale that records them is the sibling concept الميزان الصرفي."
+  },
+  "above": {
+   "id": "sarf:5",
+   "en": "Preliminaries of morphology",
+   "ar": "مقدمات التصريف",
+   "type": "kind",
+   "page": "What one must know of any word before conjugating or deriving it: its letters (radicals and additional letters, weak and sound), the letters of Arabic by articulation and attribute, and its scale. No index concept carries this name (ids: none in index). The term التصريف المشترك is NOT used for it: i"
+  },
+  "classifications": [
+   {
+    "id": "sarf:8",
+    "en": "Root membership of the letter",
+    "ar": "الأصول والزوائد",
+    "question_en": "The letters of a word by radical or additional",
+    "criterion_en": "whether the letter persists through all the word's derivations (radical) or drops in some (additional letter)",
+    "books": [
+     356,
+     3284,
+     8667,
+     9904,
+     22391
+    ],
+    "kinds": [
+     {
+      "id": "sarf:9",
+      "en": "Radical letter",
+      "ar": "الحرف الأصلي"
+     },
+     {
+      "id": "sarf:10",
+      "en": "Additional letter",
+      "ar": "الحرف الزائد"
+     }
+    ]
+   },
+   {
+    "id": "sarf:29",
+    "en": "Soundness of the letter",
+    "ar": "الحروف الصحيحة والمعتلة",
+    "question_en": "The letters of a word by sound vs weak",
+    "criterion_en": "whether the letter is a weak letter or a sound letter",
+    "books": [
+     8667,
+     11243,
+     22391
+    ],
+    "kinds": [
+     {
+      "id": "sarf:30",
+      "en": "Weak letters",
+      "ar": "حروف العلة"
+     },
+     {
+      "id": "sarf:31",
+      "en": "Sound letters",
+      "ar": "الحروف الصحيحة"
+     }
+    ]
+   },
+   {
+    "id": "sarf:32",
+    "en": "Augmentation",
+    "ar": "المجرد والمزيد فيه",
+    "question_en": "The word by bare vs augmented",
+    "criterion_en": "whether all the word's letters are radicals (bare) or some are additional letters (augmented); the patterns of each are given under the verb and the noun",
+    "books": [
+     3284,
+     8667,
+     11243,
+     22391,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "sarf:33",
+      "en": "Bare word",
+      "ar": "المجرد"
+     },
+     {
+      "id": "sarf:34",
+      "en": "Augmented word",
+      "ar": "المزيد فيه (ذو الزيادة)"
+     }
+    ]
+   }
+  ],
+  "note": ""
+ }
+}

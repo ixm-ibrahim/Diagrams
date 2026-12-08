@@ -1,0 +1,42 @@
+{
+ "unit": "i-109",
+ "owner": "sarf:274",
+ "moves": [
+  {
+   "ruling": "جمع-ممدود",
+   "from": "sarf:276",
+   "to": "sarf:274",
+   "action": "lift",
+   "same_as": "",
+   "why": "The same card (same id, same one-book wording) sits on both kinds, and the rule is true of both: the hamza of a lengthened noun follows its dual ruling whether the plural is wāw-nūn (قرّاؤون، زكرياوون) or alif-tāʾ (صحراوات، زكرياوات). It belongs on the sound plural itself, whose page already expects 'how the lengthened noun takes it'. This is the copy to keep."
+  },
+  {
+   "ruling": "جمع-ممدود",
+   "from": "sarf:277",
+   "to": "sarf:274",
+   "action": "lift",
+   "same_as": "جمع-ممدود",
+   "why": "Identical copy of the card kept from sarf:276 (same id, same wording); it folds into that card on the owner."
+  },
+  {
+   "ruling": "جمع-مقصور",
+   "from": "sarf:277",
+   "to": "sarf:276",
+   "action": "move",
+   "same_as": "",
+   "why": "Its content, 'the alif is dropped and the fatḥa remains to indicate it' (مصطفَوْن، الأعلَوْن), is the rule of the wāw-nūn plural only. In the alif-tāʾ plural the alif is not dropped: it is treated as in the dual (عصا → عصَوات، فتى → فتَيات، حُبلى → حُبلَيات). The sound masculine plural's own page describes exactly this rule ('the shortened noun drops its alif (مصطفَون)'), so the card is on the wrong kind."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "No sibling classification of the sound plural is presupposed by these rulings. What they do presuppose is classifications of the noun elsewhere in the outline: the kinds' conditions are built on proper noun vs adjective vs verbal noun vs diminutive, rational vs non-rational, and the noun's ending (feminine tāʾ, shortened, lengthened); the two 'Inflection of …' cards and the two 'Appended to …' cards belong to the inflection outline, as the owner's page says."
+  },
+  {
+   "note": "The division is headed 'Grammatical gender', but the kinds' conditions show the criterion is really the suffix and who the plural is of, with rationality counting as much as gender: the alif-tāʾ plural takes adjectives and diminutives of non-rational masculines (صفة المذكر غير العاقل، مصغر المذكر غير العاقل، ابن آوى، ذو القعدة), and the wāw-nūn plural is barred from any female (زينب) and from any non-rational male (واشق، سابق). A heading naming the suffix, or 'rational males vs everything else', would fit the rulings better than gender alone."
+  },
+  {
+   "note": "Outside the five actions, but worth a look: (1) the card علم-مؤنث on the sound feminine plural carries, as its best definition, the diptote rule for feminine proper nouns (هند، دَعْد may be declined or barred, declining preferred), not anything about the plural; it reads as a card from the diptote node that shares the name 'العلم المؤنث'. (2) اعراب-جمع-مؤنث-سالم and the pointer اعراب-ما-جمع-بالالف-تاء, both on the feminine kind, say the same thing in two books' words (nominative by ḍamma, accusative and genitive by kasra); a restatement on the same kind is not a lift or a merge into the owner, so both were left, but they could be folded into one."
+  }
+ ],
+ "stays": 40
+}

@@ -1,0 +1,63 @@
+{
+ "unit": "i-162",
+ "ok": true,
+ "reason": "All eleven pushes hold up under the wording. The six نون الوقاية rulings each show or name ياء المتكلم (دعاني، دراكني، لدني، أبي، ضاربي, 'اسم الفاعل المضاف إلى ياء المتكلم', and the particle rule's ليتني/مني/عني), and the nūn of protection has no form before كاف الخطاب or هاء الغائب, so each would be false if inherited by the second or third person; the first-person kind is the only kind of this division where they are true. The five antecedent (عود/مرجع) rulings presuppose a مرجع, which the unit's own ruling المفسِّر gives to ضمير الغائب خاصةً; the four 'listed-' positions carry no definition text, so I traced them to their source record (data/concepts.json), where book 3284 lists them as the kinds of عود الضمير under the wording 'إن كان الضمير للغَيبة فلا بد له من مرجعٍ يُرجع إليه', and I checked the fifth ruling's five nested cases in trees/nahw.md (نعم/بئس, التنازع, ربّ, the subject explained by a following noun, the pronoun substituted for by a noun): every one is a third-person pronoun. The seven stays are right: اتصال الضمير وانفصاله, تقديم الأخص, ثاني متحدي الرتبة and شروط ضمير الفصل govern pronouns of any person, بناء المضمر says 'المضمرات كلها', الأخص ranks the three kinds against each other, and المفسِّر stays on the third person by its own 'خاصةً'. Nothing is missed: the first- and second-person kinds carry no rulings, so no lift or merge is possible, and المفسِّر restates no owner ruling. The three dependency notes are sound; two small wrinkles for the user, neither affecting a move: the third-person page credits the five antecedent positions to 96770 (متن شذور الذهب), but the four listed positions are recorded from 3284 and the fifth from 11825 (أوضح المسالك); and the sorter's gloss of the fifth ruling's cases ('ضمير الشأن, ربه رجلا, نعم رجلا, التنازع') is approximate, though every actual case is third-person.",
+ "moves": [
+  {
+   "ruling": "نون-وقايه-مع-فعل",
+   "ok": true,
+   "reason": "Every example in the wording (دعاني، يكرمني، أعطني، ما خلاني، ما عداني، حاشاني) ends in ـني: the nūn stands before ياء المتكلم, and the nūn of protection is by definition the nūn that guards the verb's last letter before that yāʾ. It never stands before كاف الخطاب or هاء الغائب (يكرمك، يكرمه take none), so the ruling is false of the second and third person and true of the first alone; it cannot stay on الضمير. Within the first person it is confined to the attached singular yāʾ (not أنا، نحن، تُ، نا), which the sorter rightly recorded as a dependency rather than a reason to keep it higher. Its one sub-ruling goes with it."
+  },
+  {
+   "ruling": "نون-وقايه-مع-اسم-فعل",
+   "ok": true,
+   "reason": "دراكني، تراكني، عليكني, glossed in the wording itself as أدركني، اتركني، الزمني: all three examples carry ياء المتكلم. Same condition as the verb ruling, true of the first person only."
+  },
+  {
+   "ruling": "حكم-نون-وقايه-مع-حروف",
+   "ok": true,
+   "reason": "The wording decides, particle by particle, whether نون الوقاية is kept (ليتني، مني، عني), dropped (لعلي) or optional (إني/إنني and sisters). The nūn of protection has no form with any pronoun but ياء المتكلم (ليتك، ليته، منك، منه never take it), so the condition it states applies to the first person alone. Its five sub-rulings, one per particle group, go with it."
+  },
+  {
+   "ruling": "نون-وقايه-مع-لدن-وقط-وقد",
+   "ok": true,
+   "reason": "'وإن خفضها مضاف': the 'ها' is the yāʾ that the whole نون الوقاية passage in أوضح المسالك is about, and لدُنّي، قطني، قدني are those three words annexed to ياء المتكلم. No second- or third-person pronoun ever takes the nūn after them. First person only."
+  },
+  {
+   "ruling": "نون-وقايه-مع-سائر-مضاف",
+   "ok": true,
+   "reason": "'وإن كان غيرهن امتنعت، نحو أبي وأخي': the annexed noun with ياء المتكلم and no nūn. It is the counterpart of the لدن/قط/قد ruling and belongs on the same kind."
+  },
+  {
+   "ruling": "نون-وقايه-مع-اسم-معرب",
+   "ok": true,
+   "reason": "The wording names the kind outright, 'اسم الفاعل المضاف إلى ياء المتكلم', and ضاربي، مكرمي are a declinable noun carrying that yāʾ. True of the first person alone."
+  },
+  {
+   "ruling": "listed-عود-الي-اسم-سبقه-في-لفظ",
+   "ok": true,
+   "reason": "The entry has no definition text, so I checked its source record (data/concepts.json): the four 'عود إلى…' entries are listed in book 3284 as the kinds of عود الضمير, whose wording is 'إن كان الضمير للغَيبة فلا بد له من مرجعٍ يُرجع إليه'. The positions of the antecedent are therefore stated of the third-person pronoun by the source's own wording, and the kind's own ruling المفسِّر says the same ('ضمير الغائب خاصةً يحتاج إلى ما يعود عليه'). First- and second-person pronouns have no مرجع, so the ruling would be false if inherited by nahw:15 or nahw:16; the third-person page already claims these positions."
+  },
+  {
+   "ruling": "listed-عود-الي-متاخر-لفظا-متقدم-رتبه",
+   "ok": true,
+   "reason": "Second of the four antecedent positions that book 3284 lists under 'إن كان الضمير للغَيبة فلا بد له من مرجعٍ يُرجع إليه' (the antecedent follows in wording but precedes in rank, as in ضرب غلامُه زيدًا, where the pronoun is third-person). A position of the مرجع is a ruling of the only kind that has a مرجع, which the unit's المفسِّر names as ضمير الغائب خاصةً."
+  },
+  {
+   "ruling": "listed-عود-الي-مذكور-قبله-معني-لا-لفظا",
+   "ok": true,
+   "reason": "Third of the four antecedent positions from the same source wording ('إن كان الضمير للغَيبة فلا بد له من مرجعٍ يُرجع إليه'): the antecedent is understood from an earlier word rather than stated, as in اعدلوا هو أقرب, a third-person pronoun. Holds for ضمير الغائب alone, as المفسِّر on the kind states."
+  },
+  {
+   "ruling": "listed-عود-الي-غير-مذكور-يعينه-سياق",
+   "ok": true,
+   "reason": "Fourth of the four antecedent positions from the same source wording: the antecedent is unstated and fixed by context, as in حتى توارت بالحجاب, a third-person pronoun. Holds for ضمير الغائب alone, as المفسِّر on the kind states."
+  },
+  {
+   "ruling": "عود-ضمير-علي-متاخر-لفظا-ورتبه",
+   "ok": true,
+   "reason": "'عود الضمير على متأخر لفظًا ورتبة' presupposes a مرجع, which by the unit's المفسِّر only the third person has. I also checked its five nested cases in trees/nahw.md: the pronoun raised by نعم وبئس (نعم رجلاً محمد), the pronoun raised by the first of two contesting governors (the واو of جفوني ولم أجفُ الأخلاء), the pronoun governed by ربّ (ربه رجلاً, which the text requires to be مفرد مذكر), the subject pronoun explained by a following noun, and the pronoun substituted for by a noun: every one is a third-person pronoun. Nothing in the ruling or its cases can hold of أنا or أنت. The sorter's gloss of the cases is approximate (it names ضمير الشأن and التنازع loosely), but the verdict does not depend on it."
+  }
+ ],
+ "missed": []
+}

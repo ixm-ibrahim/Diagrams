@@ -1,0 +1,237 @@
+{
+ "outline": "syntax",
+ "owner": {
+  "id": "nahw:312",
+  "en": "Adverbial object (adverb of time or place)",
+  "ar": "المفعول فيه (الظرف)",
+  "type": "kind",
+  "page": "A noun of time or place meaning في; its governor, its substitute (نائب الظرف), what may be a place-adverb; the built adverbs' بناء is inflection's. Referral: الظروف المبنية (إذ، إذا، حيث، أمس …) are the inflection outline's (المبني من الأسماء).",
+  "rulings": [
+   {
+    "id": "نصب-ظرف",
+    "en": "Accusative of the adverb",
+    "ar": "نَصْبُ الظَّرْفِ",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "يُنصَبُ الظّرفُ الزَّماني مُطلقًا، سواءٌ أكانَ مُبهَمًا أم محدودًا... على شرط أن يَتضمنَ معنى (في). ولا يُنصَبُ من ظروف المكان إلا شيئانِ",
+    "definition_en": "The time adverb is put in the accusative absolutely, vague or specific, provided it implies 'in'; of place adverbs only two kinds take the accusative.",
+    "cases": 2,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ناصب-ظرف-مذكور",
+    "en": "Stated governor of the adverb",
+    "ar": "ناصب الظرف المذكور",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "أن يكون مذكورا، كـ: امكث هنا أزمنا، وهذا هو الأصل",
+    "definition_en": "That it be stated, as in 'stay here for a time'; this is the default.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ناصب-ظرف-محذوف-جوازا",
+    "en": "Optionally deleted governor of the adverb",
+    "ar": "ناصب الظرف المحذوف جوازا",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "أن يكون محذوفا جوازا، وذلك كقولك: فرسخين أو يوم الجمعة جوابا لمن قال: كم سرت؟ أو متى صمت؟",
+    "definition_en": "That it be optionally omitted, as in 'two parasangs' or 'Friday' answering 'how far did you travel?' or 'when did you fast?'.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ناصب-ظرف-محذوف-وجوبا",
+    "en": "Obligatorily deleted governor of the adverb",
+    "ar": "ناصب الظرف المحذوف وجوبا",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "أن يكون محذوفا وجوبا، وذلك في ست مسائل، وهي: أن يقع صفة أو صلة أو حالا أو خبرا أو مشتغلا عنه أو مسموعا بالحذف لا غير",
+    "definition_en": "That it be obligatorily omitted, in six cases: when the adverbial is an adjective, relative clause, circumstantial, predicate, object of preoccupation, or attested only with omission.",
+    "cases": 6,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ضمير-ظرف",
+    "en": "Pronoun referring to an adverb",
+    "ar": "ضميرُ الظّرفِ",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "ضميرَ الظّرفِ لا يُنصَبُ على الظرفيّة، بل يجبُ جرهُ بفي",
+    "definition_en": "A pronoun referring to an adverb is not put in the adverbial accusative but must take the genitive after 'in'.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "listed-بعض-وكل-مضافين-الي-ظرف",
+    "en": "baʿḍ and kull annexed to an adverb",
+    "ar": "بعض وكل مضافين إلى الظرف",
+    "group": "rule",
+    "books": 2,
+    "definition_ar": "",
+    "definition_en": "",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "مواضع-وجوب-حذف-عامل-ظرف",
+    "en": "Where the adverb's governor must be deleted",
+    "ar": "مواضع وجوب حذف عامل الظرف",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "كما إذا وقع الظرف صفة أو صلة أو حالا أو خبرا في الحال أو في الأصل فالعامل في هذه الظروف محذوف وجوبا والتقدير في غير الصلة استقر أو مستقر وفي الصلة استقر",
+    "definition_en": "When the adverbial is an adjective, relative clause, circumstantial or predicate, its governor is necessarily omitted, implied as 'istaqarra' or 'mustaqirr', and 'istaqarra' in the relative clause.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ظرف-معرب",
+    "en": "Declinable adverb",
+    "ar": "الظَّرفُ المُعْرَب",
+    "group": "property",
+    "books": 1,
+    "definition_ar": "الظروفُ كلها مُعرَبةٌ مُتغيرةُ الآخر، إلا ألفاظًا محصورةً",
+    "definition_en": "All adverbs are declinable with a changing ending, except a limited set of words.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ظرف-مبني",
+    "en": "Indeclinable adverb",
+    "ar": "الظَّرفُ الْمَبْنِي",
+    "group": "property",
+    "books": 2,
+    "definition_ar": "ألفاظًا محصورةً، منها ما هو للزمان، ومنها ما هو للمكان، ومنها ما يُستعمَلُ لهما",
+    "definition_en": "A limited set of words, some for time, some for place, and some used for both.",
+    "cases": 9,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ما-خرج-عن-حد-ظرف",
+    "en": "What falls outside the definition of the adverb",
+    "ar": "ما خرج عن حد الظرف",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "وخرج عن الحد ثلاثة أمور",
+    "definition_en": "Three matters fall outside the definition.",
+    "cases": 3,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "listed-ما-عرضت-دلالته-علي-احدهما",
+    "en": "Nouns denoting time or place only in context",
+    "ar": "ما عرضت دلالته على أحدهما",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "",
+    "definition_en": "",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "جاري-مجري-ظرف",
+    "en": "Treated as an adverb",
+    "ar": "الجاري مجرى الظرف",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "ألفاظ مسموعة توسعوا فيها، فنصبوها على تضمين معنى في؛ وهي جارية مجرى ظرف الزمان دون ظرف المكان، ولهذا تقع خبرا عن المصادر دون الجثث",
+    "definition_en": "Attested words used loosely and put in the accusative as implying 'in'; they run the course of time adverbials, not place adverbials, hence serve as predicates of verbal nouns, not of bodies.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": [
+     "Attested words used with latitude",
+     "Attested words"
+    ]
+   },
+   {
+    "id": "listed-مذكور",
+    "en": "Stated governor",
+    "ar": "مذكور",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "",
+    "definition_en": "",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "listed-محذوف-جوازا",
+    "en": "Optionally deleted governor",
+    "ar": "محذوف جوازًا",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "",
+    "definition_en": "",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "listed-محذوف-وجوبا",
+    "en": "Obligatorily deleted governor",
+    "ar": "محذوف وجوبًا",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "",
+    "definition_en": "",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "nahw:313",
+  "en": "Setting (time or place)",
+  "ar": "ظرف الزمان والمكان",
+  "question_en": "Adverbs by time and place",
+  "criterion_en": "by time or place"
+ },
+ "kinds": [
+  {
+   "id": "nahw:314",
+   "en": "Adverb of time",
+   "ar": "ظرف الزمان",
+   "type": "kind",
+   "page": "Any time-noun may be adverbial (المبهم والمختص alike); its vagueness is the axis below.",
+   "rulings": []
+  },
+  {
+   "id": "nahw:318",
+   "en": "Adverb of place",
+   "ar": "ظرف المكان",
+   "type": "kind",
+   "page": "Only the vague (الجهات، المقادير) or what shares the verb's root may be adverbial.",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 15,
+ "unit": "i-209"
+}

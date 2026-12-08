@@ -1,0 +1,44 @@
+{
+ "unit": "p-025",
+ "verdicts": [
+  {
+   "id": "nahw:168",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'Transitive verbs by means of transitivity' is read as the idiom 'by means of' ('transitive verbs through transitivity'), so the sort key is lost; 'their' restores it with one added word and gives the statement the shape of the fixed 'Sentences by their opening pillar'. 'Means' for طريق التعدي was already exact and stays, the heading 'Means of reaching the object' matches it, and no fixed name or standard term is touched."
+  },
+  {
+   "id": "nahw:181",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'what they enter on' is the vague 'what' the test names. The kinds are the particle specific to nouns, the one specific to verbs and the one common to both, so the sort key is the part of speech of the word the particle enters on; 'part of speech' is exact and the user's standard keeps it inside statements. 'Enter on' (دخل على) stays, the criterion 'by whether it precedes nouns, verbs or both' still agrees, and the change is one phrase for one pronoun."
+  },
+  {
+   "id": "nahw:183",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'noun-particle' names no relation and can be read as a particle that is a noun; 'noun-specific' says المختص بالأسماء exactly and is the natural adjectival form of the node's own name 'Particle specific to nouns', with 'Verb-specific particles' (p-026, nahw:214) as its parallel for المختص بالأفعال. One word added, 'by meaning' untouched. If the p-026 twin does not go through, the fallback that keeps the two alike is 'Particles specific to nouns by meaning', the node's name in the plural."
+  },
+  {
+   "id": "nahw:186",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'what they govern' is the vague 'what'; 'the word they govern' names the governed element in one swap, and the heading ('Ability to take pronouns') and the criterion then say which words. 'Word' rather than 'noun' is right here, because the kind names contrast 'overt nouns' with 'pronouns', so 'noun' would be read as the overt noun alone. The iʿrāb twin (irab:230) moving the same way keeps the one classification alike in both outlines."
+  },
+  {
+   "id": "nahw:189",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'originality' means novelty to an English reader and so only gestures at الأصالة; 'redundancy' is the exact word for الزيادة that the heading 'Redundancy' and the kind 'Redundant preposition' already use, and the three kinds (original, redundant, resembling the redundant) are sorted by exactly that. One word swapped; statement and heading now agree, and the iʿrāb twin (irab:226) moves alike."
+  }
+ ],
+ "missed": [
+  {
+   "id": "nahw:186",
+   "field": "criterion_en",
+   "old": "by whether they govern pronouns too",
+   "new": "by whether they govern pronouns as well as overt nouns",
+   "why": "'too' gestures at a contrast it never names. The Arabic sorts by what the preposition governs, overt noun or pronoun (من ظاهر ومضمر), and the kinds are 'Taking overt nouns and pronouns alike' and 'Specific to overt nouns', so the criterion should name the other member itself; 'too' is swapped for the phrase that names it and the rest of the sentence stays."
+  }
+ ]
+}

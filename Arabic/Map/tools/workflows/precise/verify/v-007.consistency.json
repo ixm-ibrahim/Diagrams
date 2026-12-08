@@ -1,0 +1,99 @@
+{
+ "unit": "v-007",
+ "lens": "consistency",
+ "verdicts": [
+  {
+   "id": "irab:205",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'occupied' is the map's one word for اشتغال: the kind's own page (irab:207) says 'occupied by the kasra that suits the yāʾ', and the inflection outline renders الاشتغال as 'a governor occupied by a pronoun'. The row now names the cause the way its kind does; nothing else in the field moved, and the fixed heading 'What prevents the overt sign' is untouched."
+  },
+  {
+   "id": "nahw:4",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "المستعمل (القول) is the fixed name 'Meaningful utterance'; the glossary entry المستعمل and the overlay (english.json 'مستعمل') agree. The glossary's القول row still prints 'Used utterance' in its en field, but its own note says القول takes المستعمل's English, so the statement now names the node as the node is named. Shape '<kinds> by <division>' kept, parallel to 'Utterances by meaningfulness'."
+  },
+  {
+   "id": "nahw:4",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'one word' here renders كلمة with a count (criterion_ar: من كلمة أو أكثر), not the notion المفرد, so it does not compete with the fixed 'Single word'; the two branches now read as one word / more than one, matching the kinds Single word / Compound, where before 'one word or more' read as 'at least one word'. Shape kept."
+  },
+  {
+   "id": "nahw:7",
+   "field": "criterion_en",
+   "verdict": "amend",
+   "better": "by whether the word signifies a meaning in itself and whether that meaning is associated with time",
+   "reason": "Both swaps stand: 'signifies' is the map's verb for دلّ (the Single word page: 'by what it signifies in itself'; the verb's row: 'by the time it signifies'), and 'associated with time' is one of the two renderings the concept cards already carry for مقترن بزمان ('linked to time' is the other; the glossary binds neither). But في نفسها is rendered 'in itself' on the parent page (Single word, nahw:6) and in every concept definition ('signifies a meaning in itself'), and 'by itself', carried over from the old text, is a second rendering of the same phrase on the card right beneath that page. One phrase, one English: 'in itself'."
+  },
+  {
+   "id": "nahw:608",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'features' is the fixed heading's own word ('Agreement features of the noun'); 'made to agree with' is the criterion's rendering of المطابقة on the same row, and the glossary reserves 'agreement' for المطابقة (note at المعمول بالتبعية). After this no 'matched' or 'concord' remains in the spine for that notion. The long statement's shape is unchanged."
+  },
+  {
+   "id": "nahw:9",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'designates its referent' is the proper noun's page wording for وُضع لـ (nahw:34), and 'referent' is the word of 'Scope of reference' and 'Referent of the personal proper noun'. In this family 'names' is the proper noun's act (nahw:35 criterion: 'names an individual or a whole kind'), so the swap separates two notions the old text merged."
+  },
+  {
+   "id": "nahw:11",
+   "field": "question_en",
+   "verdict": "amend",
+   "better": "Definite nouns by the source of their definiteness",
+   "reason": "The change rightly replaces 'how they are definite' with a named notion, but the card already names that notion 'Source of definiteness': it is the row heading and the division_en, printed after 'Its kinds, sorted by:'. 'Means', taken from the criterion, is a second name for the same notion on the same card. This unit's own nahw:43 verdict (the statement carries the heading's and division's name, 'Type of compounding') applies here. Shape kept, the same as nahw:30's 'Concealed pronouns by the necessity of their concealment'."
+  },
+  {
+   "id": "nahw:14",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'signify' is the map's verb for دلّ (question_ar: من يدل عليه). 'stand for' is the spine's phrase for substitution (verbal interjections 'by the verb they stand for', 'the tense of the verb it stands for'), a different notion; the swap gives each notion its one verb. Shape 'X by Y' kept with the sister statements."
+  },
+  {
+   "id": "nahw:35",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'name' is the verb of the row's own criterion ('names an individual or a whole kind'), of both kinds' pages, and of the sibling row's criterion ('apart from what it names', nahw:609); 'fix' had no partner anywhere on the card. One-word swap, shape kept, the heading 'Scope of reference' untouched."
+  },
+  {
+   "id": "nahw:36",
+   "field": "en",
+   "verdict": "revert",
+   "reason": "The glossary binds علم الشخص / العلم الشخصي to 'Personal proper noun' (design/glossary.json lines 1907-1908), and the overlay carries 'علم-شخص': 'Personal proper noun' and 'مسمي-علم-شخصي': 'Referent of the personal proper noun' (data/english.json lines 608 and 6549; also design/evidence/axes-11825.json). Renaming the kind alone makes one Arabic term read two ways in the map: the kind 'Individual proper noun', its referent 'Referent of the personal proper noun'. The change concedes this by asking the glossary and overlay to follow, which a precision sweep of classifications cannot do. A bound name changes by a glossary decision that moves the glossary row, the overlay and the spine together; the argument for it (مكة is no person; 'individual' is the criterion's own word and pairs with 'Generic proper noun') is sound and belongs in that proposal. Until then the kind keeps the glossary's name."
+  },
+  {
+   "id": "nahw:609",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'single word' is the fixed name's and the glossary's English for المفرد (مقابل المركب; 'never simple'); the kind beneath the row is 'Single-word proper noun', the row's criterion (nahw:41, this unit) now says 'a single word or a compound', and the spine's other criteria render المفرد the same way ('a single word, a clause, or ...'). One word swapped, shape kept."
+  },
+  {
+   "id": "nahw:30",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The statement now names the complement as the heading and division_en 'Necessity of concealment' do, so the card carries one name for the notion; bare 'by necessity' read as the idiom and named only the first kind. Shape 'X by Y' kept, parallel to 'Overt pronouns by attachment' and 'Detached pronouns by case'."
+  },
+  {
+   "id": "nahw:41",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'a single word' is the glossary's English for المفرد (مقابل المركب), the kind beneath is 'Single-word proper noun', and the parent statement at nahw:609 (this unit) now says the same; 'compound' already matched 'Compound proper noun'. The two changes render الإفراد one way."
+  },
+  {
+   "id": "nahw:43",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The row heading and division_en name the notion 'Type of compounding' (نوع التركيب); the statement now carries that name, and 'kind' no longer collides with the map's word for a concept. Outside this unit, the fragment's criterion at design/spine-nahw.json line 11747 still says 'by the kind of composition' for the same notion and should be brought to the same name."
+  },
+  {
+   "id": "nahw:48",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The kinds' names 'Kunya' and 'Epithet' are the glossary's; 'opening word' renders ما صدر بـ with the map's word 'opening' (as 'Opening pillar' for صدر الجملة); the parenthetical now states exactly the two definitions the Arabic criterion gives (the kunya by its opening word, the epithet by its meaning) and no more. Shape kept."
+  }
+ ],
+ "note": "Fixed names checked: none altered in this unit. The headings 'What prevents the overt sign', 'Types of words' and 'Agreement features of the noun' and the names 'Meaningful utterance', 'Single word' and 'Compound' are unchanged; nahw:4's statement uses the fixed name's plural as its kinds, which is the statement's shape. Two amends (nahw:7 'in itself' for في نفسها as the parent page and every concept definition render it; nahw:11 'source' as the card's own division names it) and one revert (nahw:36, a glossary-bound name that the overlay still carries as 'Referent of the personal proper noun'). Observed outside the unit: the glossary's القول row prints 'Used utterance' while its note says it takes المستعمل's 'Meaningful utterance'; the concept cards render مقترن بزمان both 'linked to time' and 'associated with time'; spine-nahw.json line 11747 says 'by the kind of composition' where nahw:43 says 'type of compounding'."
+}

@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خريطة النحو والصرف</title>
+<style>
+  :root {
+    --bg: #faf8f3; --panel: #ffffff; --ink: #1d1b16; --muted: #6b665c; --line: #e4dfd3;
+    --accent: #8a4b1f; --accent-soft: #f3e6d8; --flash: #fff0b3; --ref: #8b8578; --chip: #ece7dc;
+    --khilaf: #a33a2a; --sarf: #2f6b5a; --irab: #3b5a9a; --nahw: #8a4b1f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17160f; --panel: #1f1d15; --ink: #ebe6da; --muted: #a39d90; --line: #35322a;
+      --accent: #d8a06a; --accent-soft: #33281c; --flash: #4a3f12; --ref: #7f7a6e; --chip: #2b2920;
+      --khilaf: #e08070; --sarf: #7fc0a8; --irab: #92acdf; --nahw: #d8a06a;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #17160f; --panel: #1f1d15; --ink: #ebe6da; --muted: #a39d90; --line: #35322a;
+    --accent: #d8a06a; --accent-soft: #33281c; --flash: #4a3f12; --ref: #7f7a6e; --chip: #2b2920;
+    --khilaf: #e08070; --sarf: #7fc0a8; --irab: #92acdf; --nahw: #d8a06a;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font-family: "Noto Naskh Arabic", "Amiri", "Scheherazade New", "Traditional Arabic", "Tahoma", serif;
+    font-size: 17px; line-height: 1.7; display: flex; flex-direction: column;
+  }
+  /* the English page: Latin type for the page itself, the Arabic names keep their own face and a little more size */
+  html[lang="en"] body { font-family: system-ui, "Segoe UI", sans-serif; font-size: 15px; line-height: 1.55; }
+  .ar { font-family: "Noto Naskh Arabic", "Amiri", "Scheherazade New", "Traditional Arabic", "Tahoma", serif; unicode-bidi: isolate; }
+  html[lang="en"] .ar { font-size: 1.2em; line-height: 1.3; }
+  .ltr { direction: ltr; unicode-bidi: isolate; font-family: system-ui, "Segoe UI", sans-serif; font-size: 0.85em; }
+  html[lang="en"] .ltr { font-size: 1em; }
+  header {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 10px 16px;
+    border-bottom: 1px solid var(--line); background: var(--panel); position: relative; z-index: 2;
+  }
+  header h1 { font-size: 1.15em; margin: 0; margin-inline-end: 8px; font-weight: 700; color: var(--accent); }
+  .tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+  .tabs button {
+    font: inherit; font-size: 0.95em; padding: 4px 12px; border: 1px solid var(--line); background: transparent;
+    color: var(--ink); border-radius: 999px; cursor: pointer;
+  }
+  .tabs button.on { background: var(--accent); color: var(--panel); border-color: var(--accent); }
+  .tabs button small { color: inherit; opacity: 0.75; font-size: 0.8em; margin-inline-start: 4px; }
+  .tools { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 0.9em; color: var(--muted); }
+  .tools button, .tools label { font: inherit; font-size: 0.95em; cursor: pointer; }
+  .tools button { padding: 2px 9px; border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 6px; }
+  .tools button:hover { background: var(--accent-soft); }
+  .tools button.lang { border-color: var(--accent); color: var(--accent); font-weight: 700; margin-inline-start: 6px; }
+  .search { position: relative; flex: 1 1 260px; min-width: 220px; }
+  .search input {
+    width: 100%; font: inherit; padding: 6px 12px; border: 1px solid var(--line); border-radius: 8px;
+    background: var(--bg); color: var(--ink);
+  }
+  .search .results {
+    position: absolute; top: 100%; right: 0; left: 0; max-height: 60vh; overflow: auto; background: var(--panel);
+    border: 1px solid var(--line); border-radius: 8px; margin-top: 4px; display: none; box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  }
+  .search .results.open { display: block; }
+  .search .results div { padding: 6px 12px; cursor: pointer; border-bottom: 1px solid var(--line); }
+  .search .results div:hover { background: var(--accent-soft); }
+  .search .results .en { color: var(--muted); }
+  main { flex: 1; display: flex; min-height: 0; }
+  #tree { flex: 1; overflow: auto; padding: 14px 18px 60vh 18px; }
+  #detail {
+    width: min(460px, 42vw); overflow: auto; border-inline-start: 1px solid var(--line); background: var(--panel);
+    padding: 16px 18px 40px; font-size: 0.97em;
+  }
+  #detail:empty::before { content: "اختر مفهومًا من الشجرة لترى تعريفاته في كل كتاب."; color: var(--muted); }
+  html[lang="en"] #detail:empty::before { content: "Pick a concept in the tree to see each book's definition of it."; }
+  #tree ul { list-style: none; margin: 0; padding-inline-start: 0; }
+  #tree ul ul { padding-inline-start: 1.4em; border-inline-start: 1px dotted var(--line); margin-inline-start: 0.45em; }
+  #tree li { margin: 0; }
+  .row { display: flex; align-items: baseline; gap: 6px; padding: 1px 4px; border-radius: 6px; flex-wrap: wrap; }
+  .row:hover { background: var(--accent-soft); }
+  .row.sel { outline: 2px solid var(--accent); }
+  .row.flash { background: var(--flash); }
+  .tg { width: 1.2em; display: inline-block; text-align: center; cursor: pointer; color: var(--muted); user-select: none; flex: none; }
+  .tg.leaf { visibility: hidden; }
+  .nm { cursor: pointer; font-weight: 700; }
+  .nm:hover { color: var(--accent); }
+  /* a link row: the concept belongs here too, but is shown in full at one other place */
+  .ref .nm { font-weight: 400; color: var(--ink); }
+  .ref .sec, .ref .en { color: var(--muted); }
+  .en, .sec { color: var(--muted); }
+  body.nosec .sec { display: none; }
+  .badge { font-size: 0.72em; color: var(--muted); background: var(--chip); border-radius: 999px; padding: 0 7px; line-height: 1.5; white-space: nowrap; }
+  .badge.kh { color: var(--khilaf); border: 1px solid var(--khilaf); background: transparent; }
+  .badge.rel { opacity: 0.8; }
+  .jump { font-size: 0.8em; color: var(--accent); cursor: pointer; text-decoration: none; }
+  .jump:hover { text-decoration: underline; }
+  .tag { font-size: 0.72em; padding: 0 6px; border-radius: 4px; color: var(--panel); }
+  .tag.nahw { background: var(--nahw); } .tag.irab { background: var(--irab); } .tag.sarf { background: var(--sarf); }
+  #detail h2 { margin: 0 0 4px; font-size: 1.25em; color: var(--accent); }
+  #detail .sub { color: var(--muted); margin-bottom: 4px; }
+  html[lang="en"] #detail .sub .ar { font-size: 1.4em; color: var(--ink); }
+  #detail h3 { margin: 18px 0 6px; font-size: 1em; color: var(--muted); border-bottom: 1px solid var(--line); }
+  #detail .id { color: var(--muted); font-size: 0.8em; }
+  #detail .id button { font: inherit; font-size: 0.9em; margin-inline-start: 6px; cursor: pointer; border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 5px; }
+  #detail .names span { display: inline-block; margin: 2px 0; margin-inline-end: 8px; }
+  #detail .names small { color: var(--muted); }
+  #detail .ev { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin: 8px 0; }
+  #detail .ev .bk { font-weight: 700; }
+  #detail .ev .ch { color: var(--muted); font-size: 0.85em; }
+  #detail .ev .def { margin: 4px 0; }
+  #detail .ev .kinds { color: var(--muted); font-size: 0.9em; }
+  #detail .khilaf { color: var(--khilaf); }
+  #detail .rulings li.again { color: var(--muted); }
+  #detail .rulings li.again a { color: var(--muted); }
+  #detail .note { color: var(--muted); font-size: 0.9em; }
+  #detail a.link { color: var(--accent); cursor: pointer; }
+  .intro { color: var(--muted); font-size: 0.9em; margin: 0 0 10px; }
+  .editor { font-size: 0.75em; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; }
+  /* the designed structure (questions, kinds, lists) stands apart from the concepts hung beneath it */
+  .row.spine { border-inline-start: 3px solid var(--accent-soft); }
+  .row.axis .nm { color: var(--accent); }
+  .badge.axis { color: var(--accent); border: 1px solid var(--accent); background: transparent; }
+  .badge.list { border: 1px solid var(--line); }
+  .badge.guide, .badge.step { color: var(--accent); border: 1px solid var(--accent-soft); background: transparent; }
+  .row.guide .nm { font-weight: 600; }
+  #detail .see a { margin-inline-end: 10px; }
+  /* a ruling shown in the tree (only when 'Rulings in the tree' is on) */
+  .badge.rl { color: var(--muted); border: 1px solid var(--line); background: transparent; }
+  .row.rl .nm { font-weight: 500; }
+  .crit .dv { font-weight: 600; }
+  .legend { font-size: 0.86em; color: var(--muted); margin: -4px 0 12px; }
+  .legend summary { cursor: pointer; font-weight: 600; }
+  .legend ul { margin: 6px 0 0; padding-inline-start: 1.2em; }
+  .legend li { margin: 2px 0; }
+  .legend .s-c { color: var(--ink); font-weight: 700; }
+  .legend .s-a { color: var(--accent); font-weight: 700; }
+  .legend .s-r { color: var(--ink); }
+  .legend .s-r::after { content: " ↗"; color: var(--accent); font-size: 0.85em; }
+  .legend .s-k { color: var(--ink); }
+  .legend .s-b { font-size: 0.85em; color: var(--muted); background: var(--chip); border-radius: 999px; padding: 0 7px; }
+  /* the card: the rulings of a concept, and its other English names */
+  #detail .rulings ul { margin: 2px 0; padding-inline-start: 1.2em; }
+  #detail .rulings li { margin: 3px 0; }
+  #detail .rulings .grp { font-weight: 600; color: var(--muted); margin-top: 8px; }
+  #detail .rulings .also { color: var(--muted); font-size: 0.9em; }
+  #detail .rulings .note { margin-inline-start: 0.5em; }
+  #detail .alts span { display: inline-block; margin: 2px 0; margin-inline-end: 4px; }
+  #detail .alts small { color: var(--muted); }
+  #detail .crit { background: var(--accent-soft); border-radius: 8px; padding: 8px 12px; margin: 6px 0; }
+  #detail .page { white-space: pre-wrap; margin: 6px 0; }
+  #detail .members span { display: inline-block; margin: 2px 0; margin-inline-end: 10px; }
+  #detail .attached { border-top: 1px dashed var(--line); margin-top: 14px; padding-top: 6px; }
+  #detail .attached .who { font-weight: 700; }
+  @media (max-width: 800px) {
+    main { flex-direction: column; }
+    #detail { width: auto; max-height: 45vh; border-inline-start: none; border-top: 1px solid var(--line); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">خريطة النحو والصرف</h1>
+  <div class="tabs" id="tabs"></div>
+  <div class="search">
+    <input id="q" type="search" autocomplete="off">
+    <div class="results" id="results"></div>
+  </div>
+  <div class="tools">
+    <span id="lvlLabel"></span>
+    <button data-lvl="1"></button><button data-lvl="2"></button><button data-lvl="3"></button><button data-lvl="4"></button><button data-lvl="99"></button>
+    <button id="collapse"></button>
+    <label><input type="checkbox" id="showsec" checked> <span id="secLabel"></span></label>
+    <label><input type="checkbox" id="showrl"> <span id="rlLabel"></span></label>
+    <label><input type="checkbox" id="dark"> <span id="darkLabel"></span></label>
+    <button id="lang" class="lang"></button>
+  </div>
+</header>
+<main>
+  <div id="tree"></div>
+  <aside id="detail"></aside>
+</main>
+<script src="data/viewer_data.js"></script>
+<script src="data/viewer_evidence.js"></script>
+<script>
+(function () {
+  const D = window.MAP_DATA, EV = window.MAP_EVIDENCE || {};
+  if (!D) { document.getElementById('tree').textContent = 'لم تُحمَّل البيانات: شغّل tools/build_viewer.py أولًا. — Data not loaded: run tools/build_viewer.py first.'; return; }
+  const N = D.nodes, BOOKS = D.books, VE = D.vedges || {}, AT = D.at || {};
+  // each hung outline has its own links (spine nodes and what hangs beneath them); the merged tree keeps the books' links
+  const edgesOf = k => VE[k] || D.edges;
+  let E = D.edges;
+  const PARENTS = {};
+  for (const p in D.edges) for (const c of D.edges[p]) (PARENTS[c.i] = PARENTS[c.i] || []).push(p);
+  // a concept folded into another one (it restates it): no row of its own; its names and wording are in the kept concept's card
+  const SAME = {}, ALSO = {};
+  for (const k in VE) for (const p in VE[k]) for (const c of VE[k][p]) for (const a of (c.al || [])) {
+    SAME[a] = c.i;
+    const lst = ALSO[c.i] = ALSO[c.i] || [];
+    if (!lst.includes(a)) lst.push(a);
+  }
+
+  // ---- the page in its two languages (the concepts themselves keep every name the books give them)
+  const T = {
+    ar: {
+      dir: 'rtl', title: 'خريطة النحو والصرف', search: 'ابحث عن مفهوم (عربي أو إنجليزي)… اضغط / للبحث',
+      level: 'افتح إلى المستوى', digits: ['١', '٢', '٣', '٤'], all: 'الكل', collapse: 'أغلق الكل', sec: 'الإنجليزية', dark: 'داكن', lang: 'English',
+      views: { nahw: 'النحو', irab: 'الإعراب', sarf: 'الصرف', all: 'الكتب كما دُمجت', unplaced: 'ما لم يصله مخطط' },
+      intro: {
+        all: 'الشجرة كما دُمجت من الكتب قبل التصميم: كل مفهوم مرة واحدة كاملًا في أقرب موضع له من الأعلى، وفي مواضعه الأخرى إشارة إليه.',
+        unplaced: 'مفاهيم لا يسمّيها مخطط من المخططات الثلاثة ولا تتعلّق بما يسمّيه؛ أُبقيت هنا كي لا يضيع شيء مما قُرئ.',
+      },
+      types: { axis: 'تقسيم', kind: 'نوع', list: 'قائمة', guide: 'دليل', step: 'خطوة' }, seeL: 'انظر',
+      groups: { rule: 'حكم', condition: 'شرط', property: 'صفة', part: 'جزء', topic: 'مبحث', case: 'حالة' },
+      groupsL: { rule: 'أحكامه', condition: 'شروطه', property: 'صفاته', part: 'أجزاؤه', topic: 'مباحثه', case: 'حالاته' },
+      rulingsL: n => 'الأحكام والمسائل (' + num(n) + ')', alsoL: 'وبعبارة أخرى: ', againL: 'ذُكر أعلاه', altsL: 'أسماء إنجليزية أخرى', showRl: 'الأحكام في الشجرة', divL: 'أنواعه بحسب: ', divNote: 'تقسيمه الوحيد، فأنواعه تحته مباشرة', foldedInto: 'يُعرض في بطاقة', inCard: 'يُعرض في بطاقة ما فوقه',
+      qL: 'التقسيم: ', critL: 'المعيار: ', placedL: 'سبب الموضع:', inferredL: 'تقسيم مستنبط، لم تنصّ عليه الكتب', pageL: 'الصفحة', membersL: n => 'أفرادها (' + num(n) + ')',
+      attachedL: n => 'ما تقوم مقامه من مفاهيم الكتب (' + num(n) + ')', foldedL: n => 'وبعبارة أخرى في الكتب (' + num(n) + ')', partition: 'التقسيم عند: ',
+      rel: { 'kind-of': 'نوع', 'part-of': 'جزء', 'property-of': 'صفة', 'rule-about': 'حكم', 'topic': 'مبحث' },
+      conf: { high: 'عالية', medium: 'متوسطة', low: 'منخفضة' },
+      books: n => n === 1 ? 'كتاب' : n === 2 ? 'كتابان' : n <= 10 ? num(n) + ' كتب' : num(n) + ' كتابًا',
+      beneath: n => n === 1 ? 'تحته مفهوم واحد.' : n === 2 ? 'تحته مفهومان.' : n <= 10 ? 'تحته ' + num(n) + ' مفاهيم.' : 'تحته ' + num(n) + ' مفهومًا.',
+      khilaf: 'خلاف', seePlace: 'انظر موضعه ↗', inOutline: x => 'في مخطط ' + x + ' ↗', inWhole: 'في الشجرة كلها ↗',
+      refTip: 'هذا المفهوم ينتمي إلى هنا أيضًا، لكن بطاقته الكاملة بأنواعها معروضة في موضع آخر؛ الوصلة تنقلك إليه.',
+      legend: { title: 'كيف تقرأ هذه الشجرة', rows: [
+        ['s-c', 'غامق', 'مفهوم، له بطاقة وكتبٌ تتناوله. إذا لم يكن له إلا تقسيم واحد فأنواعه تحته مباشرة، وبطاقته تذكر المعيار الذي يفرزها. انقر عليه لترى بطاقته: أسماءه وأحكامه وكلام الكتب فيه.'],
+        ['s-a', 'بُنّي', 'تقسيم: إذا قُسّم المفهوم بأكثر من اعتبار كان لكل اعتبار سطر بُنّي يسمّي معياره وتحته أنواعه؛ وقد يجمع السطر البُنّي تقسيمات تشترك في موضوعها (أقسام الإعراب).'],
+        ['s-r', 'غير غامق مع سهم', 'وصلة: المفهوم ينتمي إلى هنا أيضًا، لكن بطاقته الكاملة بأنواعها معروضة في موضع آخر واحد، والسهم ينقلك إليه. كل مفهوم يُعرض كاملًا مرة واحدة.'],
+        ['s-k', 'الأحكام (سطور بشارة المجموعة)', 'لا تظهر إلا إذا شُغّل خيار «الأحكام في الشجرة» في الرأس: ما قالته الكتب في المفهوم مما ليس نوعًا منه (أحكامه وشروطه وصفاته وأجزاؤه ومباحثه)؛ وإلا فهي في بطاقة المفهوم.'],
+        ['s-b', 'الشارات', '«تقسيم» و«نوع» و«قائمة» و«دليل» و«خطوة» تقول ما السطر؛ و«كتب» عدد الكتب التي تتناوله؛ و«خلاف» اختلاف بين الكتب.'],
+      ] },
+      id: 'المعرّف: ', copy: 'نسخ', copied: 'نُسخ', names: 'الأسماء في الكتب', here: 'في هذا الموضع', of: ' من ', confL: ' — ثقة: ',
+      khilafL: 'خلاف:', noteL: 'ملاحظة القارئ:', places: n => 'مواضعه (' + num(n) + ')', wording: n => 'كلام الكتب (' + num(n) + ')', noText: 'لا نصّ مقتبس',
+      editor: 'من المحقق', term: 'المصطلح: ', under: ' — تحت: ', kinds: 'أنواعه: ', comma: '، ', noResults: 'لا نتائج',
+    },
+    en: {
+      dir: 'ltr', title: 'Map of Arabic grammar', search: 'Search for a concept (Arabic or English)… press / to search',
+      level: 'Open to level', digits: ['1', '2', '3', '4'], all: 'all', collapse: 'Close all', sec: 'Arabic', dark: 'Dark', lang: 'العربية',
+      views: { nahw: 'Syntax', irab: 'Inflection', sarf: 'Morphology', all: 'As merged from the books', unplaced: 'Unreached' },
+      intro: {
+        all: 'The tree as merged from the books, before the designed structure: every concept once, in full, at its shallowest place; its other places refer back to it.',
+        unplaced: 'Concepts that none of the three spines names and that hang under nothing a spine names, kept here so that nothing read from the books is lost.',
+      },
+      types: { axis: 'classification', kind: 'kind', list: 'list', guide: 'guide', step: 'step' }, seeL: 'See',
+      groups: { rule: 'ruling', condition: 'condition', property: 'property', part: 'part', topic: 'topic', case: 'case' },
+      groupsL: { rule: 'Its rulings', condition: 'Its conditions', property: 'Its properties', part: 'Its parts', topic: 'Topics about it', case: 'Its cases' },
+      rulingsL: n => 'Rulings and topics (' + num(n) + ')', alsoL: 'Also stated as: ', againL: 'listed above', altsL: 'Other English names', showRl: 'Rulings in the tree', divL: 'Its kinds, sorted by: ', divNote: 'its only classification, so its kinds sit directly beneath it', foldedInto: 'Shown in the card of', inCard: 'shown in the card of the node above',
+      qL: 'Classification: ', critL: 'The criterion: ', placedL: 'Placed here because:', inferredL: 'an inferred division, not stated in the books', pageL: 'The page', membersL: n => 'Its members (' + num(n) + ')',
+      attachedL: n => "The books' concepts it stands for (" + num(n) + ')', foldedL: n => 'Also stated in the books as (' + num(n) + ')', partition: 'Division made by: ',
+      rel: { 'kind-of': 'kind', 'part-of': 'part', 'property-of': 'property', 'rule-about': 'rule', 'topic': 'topic' },
+      conf: { high: 'high', medium: 'medium', low: 'low' },
+      books: n => n === 1 ? '1 book' : num(n) + ' books',
+      beneath: n => n === 1 ? '1 concept beneath it.' : num(n) + ' concepts beneath it.',
+      khilaf: 'dispute', seePlace: 'see its place ↗', inOutline: x => 'in the ' + x + ' outline ↗', inWhole: 'in the whole tree ↗',
+      refTip: 'This concept also belongs here, but its full card, with its kinds, is shown at another place; the link goes there.',
+      legend: { title: 'How to read this tree', rows: [
+        ['s-c', 'Bold', 'a concept, with its card and the books that treat it. When it is classified in one way only, its kinds sit directly beneath it and its card states the criterion that sorts them. Click it to see its card: its names, its rulings, and what each book says.'],
+        ['s-a', 'Brown', 'a classification: when a concept is classified in more than one way, each way is a brown row naming its criterion, with its kinds beneath; a brown row may also hold classifications that share a subject (Kinds of inflection).'],
+        ['s-r', 'Not bold, with an arrow', 'a link: the concept also belongs here, but its full card, with its kinds, is shown at one other place, and the arrow goes there. Every concept is shown in full once.'],
+        ['s-k', 'Rulings (rows with a group badge)', "shown only while 'Rulings in the tree' is on in the header: what the books say about a concept that is not a kind of it (its rules, conditions, properties, parts and topics); otherwise these are in the concept's card."],
+        ['s-b', 'Badges', "'classification', 'kind', 'list', 'guide' and 'step' say what the row is; 'N books' how many books treat it; 'dispute' a disagreement among the books."],
+      ] },
+      id: 'id: ', copy: 'copy', copied: 'copied', names: 'Names in the books', here: 'In this place', of: ' of ', confL: ' — confidence: ',
+      khilafL: 'Dispute:', noteL: "Reader's note:", places: n => 'Its places (' + num(n) + ')', wording: n => "The books' wording (" + num(n) + ')', noText: 'No quoted text',
+      editor: "editor's note", term: 'Term: ', under: ' — under: ', kinds: 'Its kinds: ', comma: ', ', noResults: 'No results',
+    },
+  };
+  let LANG = 'ar', L = T.ar;
+  const num = n => n.toLocaleString(LANG === 'ar' ? 'ar-EG' : 'en');
+
+  const VIEWS = {};
+  for (const k in D.views) {
+    const v = D.views[k];
+    VIEWS[k] = { key: k, intro: { ar: v.intro_ar || v.intro || '', en: v.intro || v.intro_ar || '' }, roots: v.roots.filter(r => N[r]), tag: v.tag || k, spine: !!VE[k] };
+  }
+  VIEWS.all = { key: 'all', intro: { ar: T.ar.intro.all, en: T.en.intro.all }, roots: D.roots.filter(r => N[r]), tag: '' };
+
+  // ---- walk a view: shallowest depth of each node, and the parent it is shown under (BFS, roots in order)
+  function walk(view) {
+    const roots = view.roots, tag = view.tag;
+    // which nodes this view shows in full: the ones carrying its tag (or every node when it has none);
+    // the view of loose nodes shows only those, their children being references into the outlines that hold them
+    const inside = view.only ? (id => id in view.rootSet)
+      : view.spine ? (id => id in view.rootSet || (N[id].v || []).includes(tag))
+      : (id => !tag || id in view.rootSet || (N[id].d || []).includes(tag));
+    view.rootSet = Object.fromEntries(roots.map(r => [r, 1]));
+    const EE = edgesOf(view.key);
+    const depth = {}, prev = {};
+    let frontier = [];
+    for (const r of roots) if (!(r in depth)) { depth[r] = 0; prev[r] = null; frontier.push(r); }
+    while (frontier.length) {
+      const next = [];
+      for (const u of frontier) for (const c of (EE[u] || [])) {
+        const v = c.i;
+        if (!(v in depth) && inside(v)) { depth[v] = depth[u] + 1; prev[v] = u; next.push(v); }
+      }
+      frontier = next;
+    }
+    view.depth = depth; view.prev = prev; view.inside = inside;
+    return view;
+  }
+  for (const k in VIEWS) walk(VIEWS[k]);
+  {
+    const reached = {};
+    for (const k of ['nahw', 'irab', 'sarf']) if (VIEWS[k]) { for (const id in VIEWS[k].depth) reached[id] = 1; for (const id in (AT[k] || {})) reached[id] = 1; }
+    for (const id in N) if (N[id].t) reached[id] = 1;
+    for (const id in SAME) reached[id] = 1;      // folded into another concept: shown in its card
+    const loose = Object.keys(N).filter(id => !reached[id]).sort((a, b) => (N[b].b.length - N[a].b.length) || a.localeCompare(b));
+    VIEWS.unplaced = walk({ key: 'unplaced', intro: { ar: T.ar.intro.unplaced, en: T.en.intro.unplaced }, roots: loose, tag: '', only: true });
+  }
+
+  // ---- helpers
+  const TASHKEEL = /[ً-ْٰـۖ-ۭ]/g;
+  const norm = s => (s || '').replace(TASHKEEL, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/^ال/, '').replace(/ ال/g, ' ').toLowerCase();
+  const AUTO = /\b(khilaf|note|def|kinds|ch|intro)\b/;
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; if (cls && AUTO.test(cls)) e.dir = 'auto'; return e; };
+  // an Arabic phrase kept apart from the text around it, whichever way the page runs
+  const ar = text => el('bdi', 'ar', text);
+  const bookTitle = b => (BOOKS[String(b)] || String(b)).replace(/\s*[-=].*$/, '').slice(0, 40);
+  // a labelled line whose text takes its direction from its own first letter (notes are Arabic or English)
+  const labelled = (cls, label, text) => { const d = el('div', cls); d.dir = L.dir; d.appendChild(el('b', null, label + ' ')); const s = el('span'); s.dir = 'auto'; s.textContent = text; d.appendChild(s); return d; };
+  // a concept's name for the page language: English first on the English page when the concept has one, Arabic always
+  function nameInto(e, id) { const n = N[id]; if (LANG === 'en' && n.e) e.append(n.e + ' '); e.appendChild(ar(n.n)); return e; }
+  const closedGlyph = () => LANG === 'ar' ? '◂' : '▸';
+
+  let cur = null, curKey = null, selRow = null, selId = null, selEdge = null;
+  const treeBox = document.getElementById('tree'), detail = document.getElementById('detail');
+  let primaryLi = new Map();
+  // the rulings of a concept (links marked g) live in its card; the header switch puts them in the tree too
+  let SHOW_RL = false;
+  try { SHOW_RL = localStorage.getItem('map-rl') === 'on'; } catch (e) {}
+  const treeKids = id => (E[id] || []).filter(c => SHOW_RL || !c.g);
+
+  function makeLi(id, edge, d) {
+    const n = N[id], view = cur;
+    const li = el('li'); li.dataset.id = id; li.dataset.d = d;
+    const primary = view.inside(id) && view.depth[id] === d && view.prev[id] === (edge ? edge.parent : null);
+    const row = el('div', 'row' + (primary ? '' : ' ref') + (n.t ? ' spine ' + n.t : '') + (edge && edge.g ? ' rl' : ''));
+    const kids = primary ? treeKids(id) : [];
+    const tg = el('span', 'tg' + (kids.length ? '' : ' leaf'), closedGlyph());
+    row.appendChild(tg);
+    const names = (n.a.length ? n.a.slice(0, 3).map(x => x.ar) : [n.n]).join(' / ');
+    const allNames = n.a.map(x => x.ar).join(' / ');
+    const tip = !primary ? L.refTip : n.t ? [LANG === 'en' ? (n.qe || n.q) : (n.q || n.qe), LANG === 'en' ? (n.ce || n.cr) : (n.cr || n.ce)].filter(Boolean).join('\n') : allNames;
+    if (LANG === 'en' && n.e) {
+      const nm = el('span', 'nm', n.e); nm.title = tip; row.appendChild(nm);
+      const a = el('bdi', 'sec ar', names); a.title = tip; row.appendChild(a);
+    } else {
+      const nm = el('bdi', 'nm ar', names); nm.title = tip; row.appendChild(nm);
+      if (n.e) row.appendChild(el('span', 'sec en ltr', n.e));
+    }
+    if (edge && edge.g && L.groups[edge.g]) row.appendChild(el('span', 'badge rl', L.groups[edge.g]));
+    else if (edge && edge.r && edge.r !== 'kind-of' && !cur.spine && L.rel[edge.r]) row.appendChild(el('span', 'badge rel', L.rel[edge.r]));
+    if (n.t) {
+      const cnt = n.t === 'list' ? (n.m || []).length : 0;
+      row.appendChild(el('span', 'badge ' + n.t, L.types[n.t] + (cnt ? ' · ' + num(cnt) : '')));
+    }
+    if (n.b && n.b.length) row.appendChild(el('span', 'badge', L.books(n.b.length)));
+    if (edge && edge.k) { const b = el('span', 'badge kh', L.khilaf); b.title = edge.k; row.appendChild(b); }
+    if (!primary) {
+      // the link names the page it goes to when that page is a spine node under another name (the concept is attached to it)
+      const nameOf = x => (LANG === 'en' && N[x].e) ? N[x].e : N[x].n;
+      if (view.inside(id)) {
+        const at = (AT[curKey] || {})[id];
+        const j = el('a', 'jump', (at && N[at] ? nameOf(at) + ' · ' : '') + L.seePlace);
+        j.onclick = ev => { ev.stopPropagation(); jump(id); }; row.appendChild(j);
+      } else {
+        const where = n.v && n.v.length ? n.v : (n.d || []);
+        const others = where.filter(x => x !== view.tag && L.views[x]).map(x => L.views[x]);
+        const k = where.find(x => VIEWS[x] && x !== view.tag) || 'all';
+        const at = (AT[k] || {})[id];
+        const j = el('a', 'jump', (at && N[at] ? nameOf(at) + ' · ' : '') + (others.length ? L.inOutline(others.join(' / ')) : L.inWhole));
+        j.onclick = ev => { ev.stopPropagation(); setView(k); jump(id); };
+        row.appendChild(j);
+      }
+    }
+    li.appendChild(row);
+    if (primary) primaryLi.set(id, li);
+    row.onclick = () => select(id, edge, row);
+    row.ondblclick = ev => { ev.preventDefault(); toggle(li); };
+    tg.onclick = ev => { ev.stopPropagation(); toggle(li); };
+    return li;
+  }
+  function renderChildren(li) {
+    if (li.dataset.done) return li.querySelector(':scope > ul');
+    li.dataset.done = '1';
+    const id = li.dataset.id, d = +li.dataset.d;
+    const kids = treeKids(id);
+    if (!kids.length) return null;
+    const ul = el('ul');
+    for (const c of kids) ul.appendChild(makeLi(c.i, Object.assign({ parent: id }, c), d + 1));
+    li.appendChild(ul);
+    return ul;
+  }
+  function isOpen(li) { const ul = li.querySelector(':scope > ul'); return ul && ul.style.display !== 'none'; }
+  function open(li) { const ul = renderChildren(li); if (!ul) return; ul.style.display = ''; li.querySelector(':scope > .row > .tg').textContent = '▾'; }
+  function close(li) { const ul = li.querySelector(':scope > ul'); if (!ul) return; ul.style.display = 'none'; li.querySelector(':scope > .row > .tg').textContent = closedGlyph(); }
+  function toggle(li) { isOpen(li) ? close(li) : open(li); }
+
+  function setView(key, keep) {
+    cur = VIEWS[key]; curKey = key; primaryLi = new Map(); E = edgesOf(key);
+    for (const b of document.querySelectorAll('#tabs button')) b.classList.toggle('on', b.dataset.v === key);
+    treeBox.innerHTML = '';
+    const intro = cur.intro[LANG];
+    if (intro) treeBox.appendChild(el('p', 'intro', intro));
+    if (L.legend) {
+      const d = el('details', 'legend'); d.dir = L.dir;
+      let closed = false; try { closed = localStorage.getItem('map-legend') === 'closed'; } catch (e) {}
+      d.open = !closed;
+      d.appendChild(el('summary', null, L.legend.title));
+      const lu = el('ul');
+      for (const [cls, sample, text] of L.legend.rows) { if (cls === 's-k' && !SHOW_RL) continue; const li = el('li'); li.appendChild(el('span', cls, sample)); li.append(' — ' + text); lu.appendChild(li); }
+      d.appendChild(lu);
+      d.addEventListener('toggle', () => { try { localStorage.setItem('map-legend', d.open ? 'open' : 'closed'); } catch (e) {} });
+      treeBox.appendChild(d);
+    }
+    const ul = el('ul');
+    for (const r of cur.roots) ul.appendChild(makeLi(r, null, 0));
+    treeBox.appendChild(ul);
+    if (key !== 'unplaced' && !keep) expandTo(1);
+    try { localStorage.setItem('map-view', key); } catch (e) {}
+  }
+  function expandTo(level) {
+    let lis = [...treeBox.querySelectorAll(':scope > ul > li')];
+    for (let d = 0; d < level && lis.length; d++) {
+      const next = [];
+      for (const li of lis) { open(li); const ul = li.querySelector(':scope > ul'); if (ul) next.push(...ul.children); }
+      lis = next.filter(li => !li.querySelector(':scope > .row').classList.contains('ref'));
+    }
+  }
+  function pathTo(id) { const p = []; for (let x = id; x != null; x = cur.prev[x]) p.unshift(x); return p; }
+  function jump(id) {
+    if (SAME[id] && !(id in cur.depth)) {
+      // a folded concept is shown in the card of the concept it restates
+      const s = SAME[id];
+      if (s in cur.depth) id = s;
+      else { const k = (N[s].v || []).find(x => VIEWS[x] && x !== curKey && s in VIEWS[x].depth); if (k) { setView(k); id = s; } }
+    }
+    if (!(id in cur.depth)) {
+      // a concept the current outline's spine stands for lives on its spine node's page
+      const s = (AT[curKey] || {})[id];
+      if (s && s in cur.depth) id = s;
+      else {
+        const k = (N[id].v || []).find(x => VIEWS[x] && x !== curKey);
+        if (k) { setView(k); const s2 = (AT[k] || {})[id]; if (s2 && s2 in cur.depth) id = s2; }
+        if (!(id in cur.depth)) { setView('all'); if (!(id in cur.depth)) { setView('unplaced'); } }
+      }
+    }
+    const path = pathTo(id);
+    let li = null, last = null, ul = null;
+    for (let i = 0; i < path.length; i++) {
+      if (i === 0) li = [...treeBox.querySelectorAll(':scope > ul > li')].find(x => x.dataset.id === path[0]);
+      else {
+        open(li); ul = li.querySelector(':scope > ul');
+        li = ul ? [...ul.children].find(x => x.dataset.id === path[i] && !x.querySelector(':scope > .row').classList.contains('ref')) : null;
+      }
+      if (!li) break;
+      last = li;
+    }
+    // a ruling has no row of its own (unless the switch is on): its owner's row is shown and its card opened
+    const target = li || last;
+    if (!target) return;
+    const row = target.querySelector(':scope > .row');
+    row.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    row.classList.add('flash'); setTimeout(() => row.classList.remove('flash'), 1600);
+    const edgeParent = cur.prev[id];
+    const edge = edgeParent ? Object.assign({ parent: edgeParent }, (E[edgeParent] || []).find(c => c.i === id) || {}) : null;
+    select(id, edge, li ? row : null);
+  }
+
+  // ---- detail pane
+  function hereBlock(edge) {
+    detail.appendChild(el('h3', null, L.here));
+    const p = el('div'); p.append((edge.g ? L.groups[edge.g] : (L.rel[edge.r] || L.types[edge.r] || edge.r || '')) + L.of);
+    const a = el('a', 'link'); if (N[edge.parent]) nameInto(a, edge.parent); else a.textContent = edge.parent;
+    a.onclick = () => jump(edge.parent); p.appendChild(a);
+    if (edge.c) p.append(L.confL + (L.conf[edge.c] || edge.c));
+    detail.appendChild(p);
+    if (edge.k) detail.appendChild(labelled('khilaf', L.khilafL, edge.k));
+    if (edge.t) detail.appendChild(labelled('note', L.noteL, edge.t));
+    if (edge.w) detail.appendChild(labelled('note', L.placedL, edge.w));
+    if (edge.g && !SHOW_RL) detail.appendChild(el('div', 'note', L.inCard));
+  }
+  // the other English names on record for a concept or term (data/english_alts.json): by node id, then by each Arabic name
+  function altsBlock(box, n, id) {
+    const A = D.alts || {}, byAr = A.by_ar || {}, byId = A.by_id || {};
+    const seen = new Set([(n.e || '').trim().toLowerCase()]), out = [];
+    const add = list => { for (const x of (list || [])) { const k = (x.en || '').trim().toLowerCase(); if (!k || seen.has(k)) continue; seen.add(k); out.push(x); } };
+    add(byId[id]);
+    for (const k of [n.n, ...n.a.map(x => x.ar)]) add(byAr[norm(k)]);
+    if (!out.length) return;
+    box.appendChild(el('h3', null, L.altsL));
+    const d = el('div', 'alts ltr');
+    out.forEach((x, i) => { if (i) d.append(' · '); const s = el('span'); s.textContent = x.en; if (x.src) { const sm = el('small'); sm.textContent = ' (' + x.src + ')'; s.appendChild(sm); } d.appendChild(s); });
+    box.appendChild(d);
+  }
+  // the rulings of a node: the links marked g beneath it, grouped, nested (cases and sub-rulings), duplicates folded
+  function rulingLink(cid, edge) {
+    const a = el('a', 'link'); nameInto(a, cid);
+    if (edge.x) {
+      const where = (N[cid].v && N[cid].v.length ? N[cid].v : (N[cid].d || [])).filter(x => x !== cur.tag && VIEWS[x]);
+      a.onclick = () => { const k = where[0] || 'all'; setView(k); jump(cid); };
+    } else a.onclick = () => { select(cid, edge, primaryLi.get(cid) ? primaryLi.get(cid).querySelector(':scope > .row') : null); detail.scrollTop = 0; };
+    return a;
+  }
+  function rulingList(items, parent, sameOf, depth, seen) {
+    seen = seen || new Set();
+    const ul = el('ul');
+    for (const c of items) {
+      const li = el('li'), cid = c.i, edge = Object.assign({ parent }, c);
+      const again = seen.has(cid);          // reached by a second path within this card: a link back, not a second copy
+      seen.add(cid);
+      li.appendChild(rulingLink(cid, edge));
+      if (again) { li.className = 'again'; li.append(' '); li.appendChild(el('span', 'badge', L.againL)); ul.appendChild(li); continue; }
+      if (c.x) { li.append(' '); const where = (N[cid].v || []).filter(x => x !== cur.tag && L.views[x]).map(x => L.views[x]); li.appendChild(el('span', 'badge', where.length ? L.inOutline(where.join(' / ')) : L.inWhole)); }
+      if (N[cid].b && N[cid].b.length) { li.append(' '); li.appendChild(el('span', 'badge', L.books(N[cid].b.length))); }
+      if (c.k) { li.append(' '); const b = el('span', 'badge kh', L.khilaf); b.title = c.k; li.appendChild(b); }
+      if (c.w) li.firstChild.title = c.w;
+      const same = sameOf[cid] || [];
+      if (same.length) {
+        const d = el('div', 'also'); d.append(L.alsoL);
+        same.forEach((s, i) => { if (i) d.append(L.comma); d.appendChild(rulingLink(s, Object.assign({ parent }, (E[parent] || []).find(e => e.i === s) || {}))); });
+        li.appendChild(d);
+      }
+      if (depth < 3 && !c.x) {
+        const kids = (E[cid] || []).filter(k => k.g), sub = {};
+        for (const k of kids) if (k.s) (sub[k.s] = sub[k.s] || []).push(k.i);
+        const shown = kids.filter(k => !k.s);
+        if (shown.length) li.appendChild(rulingList(shown, cid, sub, depth + 1, seen));
+      }
+      ul.appendChild(li);
+    }
+    return ul;
+  }
+  function rulingsBlock(box, id) {
+    const all = (E[id] || []).filter(c => c.g);
+    if (!all.length) return;
+    const sameOf = {};
+    for (const c of all) if (c.s) (sameOf[c.s] = sameOf[c.s] || []).push(c.i);
+    const main = all.filter(c => !c.s);
+    box.appendChild(el('h3', null, L.rulingsL(main.length)));
+    const wrap = el('div', 'rulings');
+    const groups = ['case', 'rule', 'condition', 'property', 'part', 'topic'];
+    const several = new Set(main.map(c => c.g)).size > 1;
+    const seen = new Set();
+    for (const g of groups) {
+      const items = main.filter(c => c.g === g);
+      if (!items.length) continue;
+      if (several) wrap.appendChild(el('div', 'grp', L.groupsL[g]));
+      wrap.appendChild(rulingList(items, id, sameOf, 0, seen));
+    }
+    box.appendChild(wrap);
+  }
+  // the concepts folded into this one (they restate it under another book's name): their names, books and wording are part of this card
+  function foldedBlock(box, id) {
+    const al = (ALSO[id] || []).filter(c => N[c]);
+    if (!al.length) return;
+    box.appendChild(el('h3', null, L.foldedL(al.length)));
+    for (const cid of al) {
+      const b = el('div', 'attached');
+      const who = el('div', 'who'); nameInto(who, cid); who.append(' '); who.appendChild(el('span', 'badge', L.books(N[cid].b.length)));
+      const idc = el('span', 'id'); idc.style.marginInlineStart = '8px'; idc.append(L.id + cid); who.appendChild(idc);
+      b.appendChild(who);
+      namesBlock(b, N[cid]);
+      wordingBlock(b, cid, [0, 0]);
+      box.appendChild(b);
+    }
+  }
+  function namesBlock(box, n) {
+    const nms = el('div', 'names');
+    for (const x of n.a) {
+      const s = el('span'); s.appendChild(ar(x.ar));
+      if (x.b && x.b.length) { const sm = el('small'); sm.append(' ('); sm.appendChild(ar(x.b.map(bookTitle).join(L.comma))); sm.append(')'); s.appendChild(sm); }
+      nms.appendChild(s);
+    }
+    box.appendChild(nms);
+  }
+  function wordingBlock(box, id, pick) {
+    const rows = (EV[id] || []).slice();
+    box.appendChild(el('h3', null, rows.length ? L.wording(rows.length) : L.noText));
+    rows.sort((a, b) => ((b.b === pick[0] && b.h === pick[1]) - (a.b === pick[0] && a.h === pick[1])) || (b.d.length - a.d.length));
+    for (const r of rows) {
+      const ev = el('div', 'ev');
+      const head = el('div'); const bk = el('span', 'bk'); bk.appendChild(ar(bookTitle(r.b))); head.appendChild(bk);
+      if (r.ed) { const e = el('span', 'editor', L.editor); e.style.marginInlineStart = '6px'; head.appendChild(e); }
+      ev.appendChild(head);
+      if (r.c) ev.appendChild(el('div', 'ch', r.c));
+      const tl = el('div'); tl.append(L.term); tl.appendChild(ar(r.t)); if (r.pa) { tl.append(L.under); tl.appendChild(ar(r.pa)); } ev.appendChild(tl);
+      const defs = []; if (r.d) defs.push(el('div', 'def', r.d)); if (r.de) defs.push(el('div', 'def en ltr', r.de));
+      if (LANG === 'en') defs.reverse();
+      for (const x of defs) ev.appendChild(x);
+      if (r.k && r.k.length) { const k = el('div', 'kinds'); k.append(L.kinds); k.appendChild(ar(r.k.join(L.comma))); ev.appendChild(k); }
+      if (r.kh) ev.appendChild(labelled('khilaf', L.khilafL, r.kh));
+      box.appendChild(ev);
+    }
+  }
+  function spineDetail(id, edge) {
+    const n = N[id];
+    const idl = el('div', 'id'); idl.append(L.id + id);
+    for (const t of (n.v || [])) if (L.views[t]) { const s = el('span', 'tag ' + t, L.views[t]); s.style.marginInlineStart = '6px'; idl.appendChild(s); }
+    detail.appendChild(idl);
+    detail.appendChild(el('div', 'note', L.types[n.t] + (n.inf ? ' — ' + L.inferredL : '')));
+    if (n.dv || n.dva) {   // a lone classification folded into this node: the node is the classification, and this names it
+      const d = el('div', 'crit'); d.appendChild(el('b', null, L.divL));
+      const nm = el('span', 'dv');
+      if (LANG === 'en') { nm.append((n.dv || '') + (n.dva ? ' ' : '')); if (n.dva) nm.appendChild(ar(n.dva)); }
+      else { if (n.dva) nm.appendChild(ar(n.dva)); if (n.dv) nm.appendChild(el('span', 'en ltr', (n.dva ? ' ' : '') + n.dv)); }
+      d.appendChild(nm);
+      d.appendChild(el('div', 'note', L.divNote + (n.dinf ? ' — ' + L.inferredL : '')));
+      detail.appendChild(d);
+    }
+    if (n.q || n.qe) {
+      const q = el('div', 'crit'); q.appendChild(el('b', null, L.qL));
+      for (const p of (LANG === 'en' ? [n.qe, n.q] : [n.q, n.qe])) if (p) { const d = el('div'); d.dir = 'auto'; d.textContent = p; q.appendChild(d); }
+      detail.appendChild(q);
+    }
+    if (n.cr || n.ce) {
+      const c = el('div', 'crit'); c.appendChild(el('b', null, L.critL));
+      for (const p of (LANG === 'en' ? [n.ce, n.cr] : [n.cr, n.ce])) if (p) { const d = el('div'); d.dir = 'auto'; d.textContent = p; c.appendChild(d); }
+      detail.appendChild(c);
+    }
+    if (n.dpg) { const p = el('div', 'page'); p.dir = 'auto'; p.textContent = n.dpg; detail.appendChild(p); }
+    if (n.dbk && n.dbk.length) { const b = el('div', 'note'); b.append(L.partition); b.appendChild(ar(n.dbk.map(bookTitle).join(L.comma))); detail.appendChild(b); }
+    if (n.pg) { detail.appendChild(el('h3', null, L.pageL)); const p = el('div', 'page'); p.dir = 'auto'; p.textContent = n.pg; detail.appendChild(p); }
+    if (n.m && n.m.length) {
+      detail.appendChild(el('h3', null, L.membersL(n.m.length)));
+      const ms = el('div', 'members');
+      for (const m of n.m) { const s = el('span'); s.appendChild(ar(m.ar)); if (m.en) s.appendChild(el('small', 'en ltr', ' ' + m.en)); ms.appendChild(s); }
+      detail.appendChild(ms);
+    }
+    if (n.b && n.b.length) { const b = el('div', 'note'); b.append(L.partition); b.appendChild(ar(n.b.map(bookTitle).join(L.comma))); detail.appendChild(b); }
+    const rt = (n.rt || []).filter(r => N[r]);
+    if (rt.length) { const d = el('div', 'see'); d.append(L.seeL + ': '); for (const r of rt) { const a = el('a', 'link'); nameInto(a, r); a.onclick = () => jump(r); d.appendChild(a); } detail.appendChild(d); }
+    altsBlock(detail, n, id);
+    if (edge) hereBlock(edge);
+    const kids = treeKids(id);
+    if (kids.length) detail.appendChild(el('div', 'note', L.beneath(kids.length)));
+    rulingsBlock(detail, id);
+    const at = (n.at || []).filter(c => N[c]);
+    if (at.length) {
+      detail.appendChild(el('h3', null, L.attachedL(at.length)));
+      for (const cid of at) {
+        const box = el('div', 'attached');
+        const who = el('div', 'who'); nameInto(who, cid); who.append(' '); who.appendChild(el('span', 'badge', L.books(N[cid].b.length)));
+        const idc = el('span', 'id'); idc.style.marginInlineStart = '8px'; idc.append(L.id + cid); who.appendChild(idc);
+        box.appendChild(who);
+        namesBlock(box, N[cid]);
+        altsBlock(box, N[cid], cid);
+        wordingBlock(box, cid, [0, 0]);
+        detail.appendChild(box);
+      }
+    }
+  }
+  function select(id, edge, row) {
+    if (selRow) selRow.classList.remove('sel');
+    selRow = row; if (row) row.classList.add('sel');
+    selId = id; selEdge = edge;
+    const n = N[id];
+    detail.innerHTML = '';
+    const h = el('h2'), sub = el('div', 'sub');
+    if (LANG === 'en' && n.e) { h.textContent = n.e; sub.appendChild(ar(n.n)); }
+    else { h.appendChild(ar(n.n)); if (n.e) { sub.className = 'sub en ltr'; sub.textContent = n.e; } }
+    detail.appendChild(h);
+    if (sub.hasChildNodes()) detail.appendChild(sub);
+    if (n.t) { spineDetail(id, edge); detail.scrollTop = 0; return; }
+    const idl = el('div', 'id'); idl.append(L.id + id);
+    const cp = el('button', null, L.copy); cp.onclick = () => { try { navigator.clipboard.writeText(id); cp.textContent = L.copied; } catch (e) {} }; idl.appendChild(cp);
+    for (const t of (n.v && n.v.length ? n.v : (n.d || []))) if (L.views[t]) { const s = el('span', 'tag ' + t, L.views[t]); s.style.marginInlineStart = '6px'; idl.appendChild(s); }
+    detail.appendChild(idl);
+    detail.appendChild(el('h3', null, L.names));
+    namesBlock(detail, n);
+    altsBlock(detail, n, id);
+    foldedBlock(detail, id);
+    if (SAME[id] && N[SAME[id]]) { const fd = el('div', 'note'); fd.append(L.foldedInto + ' '); const fa = el('a', 'link'); nameInto(fa, SAME[id]); fa.onclick = () => jump(SAME[id]); fd.appendChild(fa); detail.appendChild(fd); }
+    if (edge) hereBlock(edge);
+    const ps = (PARENTS[id] || []);
+    if (ps.length) {
+      detail.appendChild(el('h3', null, L.places(ps.length)));
+      const ul = el('ul'); ul.style.paddingInlineStart = '1.2em';
+      for (const p of ps) { const li = el('li'); const a = el('a', 'link'); if (N[p]) nameInto(a, p); else a.textContent = p; a.onclick = () => jump(p); li.appendChild(a); ul.appendChild(li); }
+      detail.appendChild(ul);
+    }
+    const kids = treeKids(id);
+    if (kids.length) detail.appendChild(el('div', 'note', L.beneath(kids.length)));
+    rulingsBlock(detail, id);
+    wordingBlock(detail, id, edge && edge.f ? edge.f : [0, 0]);
+    detail.scrollTop = 0;
+  }
+
+  // ---- search
+  const INDEX = Object.keys(N).map(id => ({ id, s: norm([N[id].n, ...N[id].a.map(x => x.ar), N[id].e, N[id].cr || '', N[id].ce || '', id].join(' ')) }));
+  const q = document.getElementById('q'), results = document.getElementById('results');
+  let timer = null;
+  q.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(search, 120); });
+  q.addEventListener('keydown', ev => { if (ev.key === 'Escape') { q.value = ''; results.classList.remove('open'); } if (ev.key === 'Enter') { const f = results.firstChild; if (f) f.click(); } });
+  document.addEventListener('keydown', ev => { if (ev.key === '/' && document.activeElement !== q) { ev.preventDefault(); q.focus(); } });
+  document.addEventListener('click', ev => { if (!ev.target.closest('.search')) results.classList.remove('open'); });
+  function search() {
+    const t = norm(q.value.trim());
+    results.innerHTML = '';
+    if (t.length < 2) { results.classList.remove('open'); return; }
+    const exact = id => (norm(N[id].n) === t || N[id].a.some(x => norm(x.ar) === t)) ? 1 : 0;
+    const hits = INDEX.filter(x => x.s.includes(t)).sort((a, b) => (exact(b.id) - exact(a.id)) || (N[b.id].b.length - N[a.id].b.length)).slice(0, 80);
+    for (const h of hits) {
+      const n = N[h.id];
+      const d = el('div');
+      const names = n.a.slice(0, 3).map(x => x.ar).join(' / ') || n.n;
+      if (LANG === 'en' && n.e) { d.appendChild(el('span', 'nm', n.e)); d.append(' '); d.appendChild(el('bdi', 'sec ar', names)); }
+      else { d.appendChild(el('bdi', 'nm ar', names)); if (n.e) d.appendChild(el('span', 'sec en ltr', ' ' + n.e)); }
+      d.append(' '); d.appendChild(n.t ? el('span', 'badge ' + n.t, L.types[n.t] + ' · ' + (L.views[n.v[0]] || '')) : el('span', 'badge', L.books(n.b.length)));
+      d.onclick = () => { results.classList.remove('open'); jump(h.id); };
+      results.appendChild(d);
+    }
+    if (!hits.length) results.appendChild(el('div', 'en', L.noResults));
+    results.classList.add('open');
+  }
+
+  // ---- controls
+  const tabs = document.getElementById('tabs');
+  function renderTabs() {
+    tabs.innerHTML = '';
+    for (const k of ['irab', 'nahw', 'sarf', 'unplaced', 'all']) {
+      if (!VIEWS[k]) continue;
+      const b = el('button'); b.dataset.v = k; b.textContent = L.views[k] || k;
+      b.appendChild(el('small', null, num(Object.keys(VIEWS[k].depth).length)));
+      b.classList.toggle('on', k === curKey);
+      b.onclick = () => setView(k); tabs.appendChild(b);
+    }
+  }
+  const lvlBtns = [...document.querySelectorAll('.tools button[data-lvl]')];
+  for (const b of lvlBtns) b.onclick = () => expandTo(+b.dataset.lvl);
+  document.getElementById('collapse').onclick = () => { for (const li of treeBox.querySelectorAll(':scope > ul > li')) close(li); };
+  document.getElementById('showsec').onchange = ev => document.body.classList.toggle('nosec', !ev.target.checked);
+  const showrl = document.getElementById('showrl');
+  showrl.checked = SHOW_RL;
+  showrl.onchange = () => { SHOW_RL = showrl.checked; try { localStorage.setItem('map-rl', SHOW_RL ? 'on' : 'off'); } catch (e) {} if (cur) { const s = snapshot(); setView(curKey, true); restore(s); } };
+  const dark = document.getElementById('dark');
+  dark.onchange = () => { document.documentElement.dataset.theme = dark.checked ? 'dark' : 'light'; try { localStorage.setItem('map-theme', dark.checked ? 'dark' : 'light'); } catch (e) {} };
+  try { const th = localStorage.getItem('map-theme'); if (th) { dark.checked = th === 'dark'; document.documentElement.dataset.theme = th; } } catch (e) {}
+
+  // what is open, selected and scrolled to, so that a change of language redraws the tree in the same state
+  function snapshot() {
+    const open = [...primaryLi].filter(([, li]) => isOpen(li)).map(([id]) => id).sort((a, b) => cur.depth[a] - cur.depth[b]);
+    return { open, sel: selId, edge: selEdge, scroll: treeBox.scrollTop };
+  }
+  function restore(s) {
+    for (const id of s.open) { const li = primaryLi.get(id); if (li) open(li); }
+    if (s.sel != null && N[s.sel]) { const li = primaryLi.get(s.sel); select(s.sel, s.edge, li ? li.querySelector(':scope > .row') : null); }
+    treeBox.scrollTop = s.scroll;
+  }
+  const langBtn = document.getElementById('lang');
+  function applyLang(lang) {
+    LANG = lang; L = T[lang];
+    const root = document.documentElement; root.lang = lang; root.dir = L.dir;
+    document.title = L.title; document.getElementById('title').textContent = L.title;
+    q.placeholder = L.search;
+    document.getElementById('lvlLabel').textContent = L.level;
+    for (const b of lvlBtns) b.textContent = b.dataset.lvl === '99' ? L.all : L.digits[+b.dataset.lvl - 1];
+    document.getElementById('collapse').textContent = L.collapse;
+    document.getElementById('secLabel').textContent = L.sec;
+    document.getElementById('rlLabel').textContent = L.showRl;
+    document.getElementById('darkLabel').textContent = L.dark;
+    langBtn.textContent = L.lang;
+    renderTabs();
+    if (cur) { const s = snapshot(); setView(curKey, true); restore(s); }
+    try { localStorage.setItem('map-lang', lang); } catch (e) {}
+  }
+  langBtn.onclick = () => applyLang(LANG === 'ar' ? 'en' : 'ar');
+  let lang = 'ar';
+  try { lang = localStorage.getItem('map-lang') || lang; } catch (e) {}
+  applyLang(T[lang] ? lang : 'ar');
+  let first = 'irab';
+  try { first = localStorage.getItem('map-view') || first; } catch (e) {}
+  setView(VIEWS[first] ? first : 'irab');
+})();
+</script>
+</body>
+</html>

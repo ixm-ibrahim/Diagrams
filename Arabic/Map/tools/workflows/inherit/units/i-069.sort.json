@@ -1,0 +1,52 @@
+{
+ "unit": "i-069",
+ "owner": "irab:71",
+ "moves": [
+  {
+   "ruling": "اختصاص-استتار-بضمير-رفع",
+   "from": "irab:71",
+   "to": "irab:73",
+   "action": "push",
+   "why": "Its wording names the nominative pronoun alone (يختص الاستتار بضمير الرفع، فكل ضمير مستتر في محل رفع): the property it states, that only these pronouns can be hidden, holds for the kind specific to the nominative position and for no other kind. On the node it is inherited by إيا, the كاف/هاء/ياء and نا, which are never hidden."
+  },
+  {
+   "ruling": "ضمير-مستتر-في-فعل-ماضي",
+   "from": "irab:71",
+   "to": "irab:73",
+   "action": "push",
+   "why": "A ruling about the hidden pronoun, which by the card's own rule (فكل ضمير مستتر في محل رفع) can fill only the nominative position and so is a member of this kind alone; it is true of no pronoun of the other three kinds. Travels with اختصاص الاستتار بضمير الرفع."
+  },
+  {
+   "ruling": "ضمير-مستتر-في-مضارع",
+   "from": "irab:71",
+   "to": "irab:73",
+   "action": "push",
+   "why": "Same condition as the previous ruling: the hidden pronoun of the imperfect verb is always its subject, in the nominative position, so the ruling holds for the nominative-only kind and for no other. Travels with اختصاص الاستتار بضمير الرفع."
+  },
+  {
+   "ruling": "ضمير-مستتر-في-فعل-امر",
+   "from": "irab:71",
+   "to": "irab:73",
+   "action": "push",
+   "why": "Same condition again: the hidden أنت of the imperative is its subject, in the nominative position, so the ruling holds for the nominative-only kind and for no other. Travels with اختصاص الاستتار بضمير الرفع."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The four pushed rulings belong to the hidden/overt classification of the pronoun (المستتر والبارز), which this outline does not divide the pronoun node by. In the books (Ibn Hisham in 10018, Ibn Malik in 356) the positions division is made of the OVERT pronoun only, and twice: within the attached (nominative only / accusative and genitive / all three) and within the detached (nominative / accusative). So this whole division would sit beneath the overt kind of that classification, and the hidden pronoun appears on none of the four kinds' pages. I pushed its rulings to irab:73 because by this division's own criterion it can fill only the nominative position; if the books' scheme is preferred, the four rulings stay on irab:71 instead."
+  },
+  {
+   "note": "This division cross-cuts the attached/detached classification, whose two kinds are the listed topics الضمائر المتصلة and الضمائر المنفصلة on irab:71: irab:74 (إيا) is detached only, irab:75 (الياء، الكاف، الهاء) and irab:76 (نا) are attached only, and irab:73 alone holds both the attached (التاء، الألف، الواو، النون، ياء المخاطبة) and the detached (أنا، أنت، هو…) nominative pronouns. The owner's attachment rules (وصل الضمير وفصله، اتصال الضمير وانفصاله، وقوع الضمير المتصل بعد إلا، تقديم الأخص) therefore touch the kinds unevenly, but each spans more than one kind, so they stay on the node."
+  },
+  {
+   "note": "The ruling الياء (الضمير المتصل) on irab:76 presupposes the person classification: the yāʾ is second person in the nominative (ياء المخاطبة, a member of irab:73) and first person in the accusative and genitive (ياء المتكلم, a member of irab:75), which is why it is not one pronoun common to the three positions and نا is the only member of irab:76. It names pronouns of two other kinds, but its content is the boundary of irab:76, so it stays there rather than being moved."
+  },
+  {
+   "note": "ضمير الفصل takes the form of irab:73's detached pronouns (هو، أنت، أنا…) but by the Basran view fills no position at all (لا محل له من الإعراب), so it is outside this division's criterion; ضمير الشأن is detached, attached or hidden according to its governor. Both are usages of the pronoun at large and stay on irab:71."
+  },
+  {
+   "note": "Not an inheritance matter, noted in passing: on irab:71, وصل الضمير وفصله (1 book) and اتصال الضمير وانفصاله (2 books) state the same rule in two books' words (attach whenever attachment is possible; the detached form only where attachment is impossible, as before the operator or after إلا). They could be folded into one entry, keeping اتصال الضمير وانفصاله as the fuller wording."
+  }
+ ],
+ "stays": 17
+}

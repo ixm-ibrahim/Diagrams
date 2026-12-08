@@ -1,0 +1,32 @@
+{
+ "id": "sarf:7",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "group",
+   "members": [
+    "sarf:8",
+    "sarf:29"
+   ],
+   "heading_en": "The letters of the word",
+   "heading_ar": "حروف الكلمة",
+   "question_en": "The letters a word is built of, each taken on its own: as radical or additional, and as sound or weak",
+   "criterion_en": "what each member sorts is a single letter of the word, not the word as a whole",
+   "criterion_ar": "ما يُقسَّم فيه الحرفُ الواحد من حروف الكلمة، لا الكلمةُ بجملتها",
+   "why": "Both members sort one letter of the word and nothing else; their own headings already say 'of the letter'. The books settle the letters before anything about the word as a whole: Ibn Usfur (8667 p. 33) says most of morphology is 'مبني على معرفة الزائد من الأصلي' and so opens his first part with باب تبيين الحروف الزوائد, before the builds of nouns and verbs; Hamlawi (11243) puts the letters of augmentation in the chapter common to noun and verb (الباب الثالث في أحكام تعم الاسم والفعل) and defines sound and weak by the letters; Ghalayini (3284 p. 52) states the sound / weak cut 'باعتبار قوة أحرفه وضعفها' and judges it by the radical letters ('ما كانت أحرفه الأصلية أحرفا صحيحة'). No book heads the pair with one phrase, so the Arabic is the books' plain term for the letters a word is made of, حروف الكلمة (فاء الكلمة وعينها ولامها). 'Kinds of letter' is avoided because the alphabet's classification by articulation and attribute stands beside this node under Preliminaries and would be confused with it. Order inside the group keeps the present one: root membership first, the primary classification (8667's first task; the scale, augmentation and the word's soundness all rest on it), then soundness."
+  },
+  {
+   "kind": "single",
+   "id": "sarf:32",
+   "why": "Sorts the word as a whole, not a letter: bare is 'ما كانت جميع حروفه أصلية', augmented 'ما زيد فيه حرف أو أكثر' (11243 p. 21). It shares no grouping criterion with the two letter rows, and a group of one is not allowed, so it stays ungrouped. It follows the letter group because it is read off the letters, which is every book's order: 8667 the additional letters, then أبنية الأسماء and أبنية الأفعال; 11243 the scale and التقسيم الثاني (sound / weak), then التقسيم الثالث بحسب التجرد والزيادة; 22391 الميزان الصرفي and الصحيح والمعتل, then the أبنية of المجرد and المزيد فيه; and the node's page runs in the same order."
+  }
+ ],
+ "dependencies": [
+  {
+   "classification": "sarf:32",
+   "depends_on": "sarf:8",
+   "note": "Definitional, not a placement: a word is augmented exactly when one of its letters is an additional letter and bare when none is (11243 p. 21), so Augmentation is read off Root membership. It applies to every word, not to one kind of letter, so it belongs beneath neither 'Additional letter' (a bare word has none) nor 'Radical letter' (every word has those). No move is proposed; the order, root membership before augmentation, records the link. Kept on record because proposal A listed it; proposal B found nothing to report, for the same reason."
+  }
+ ],
+ "why": "Grouped, as both proposals propose and in the shape of the user's own inflection example: one group of two beside one classification left on its own. Two rows sort each letter of the word (radical or additional; sound or weak) and the third sorts the word as a whole (bare or augmented): the part / whole split (the thing / its carrier), which the node's own page states in that order ('which of its letters are radicals ..., which are weak and which sound, and whether the word as a whole is bare or augmented'). The grouping criterion, a single letter against the whole word, is a short phrase plainly true of each member. Flat was considered: three distinct criteria is often right, and the two letter headings already say 'of the letter', so the gain is modest; but left flat, Augmentation reads as a third property on the same footing as the two letter rows, when it is the word-level outcome of the first, and the two levels are exactly what the books teach (letters first, then builds: 8667, 11243, 22391, 3284). The other possible cut, Root membership with Augmentation (the radical / additional theme at letter and word level) beside Soundness, was rejected: it groups by a dependence (augmentation is read off root membership), which rule 4 says to report rather than build on, and by the content of a criterion rather than by what aspect of the node is classified. The two proposals differ only in wording; this layout takes B's heading, shortens the statement and criterion to the register of the sibling rows, and keeps A's dependency with the note that it forces no move. Citations checked against the library: 8667 p. 33 and its chapter order, 3284 p. 52, 11243 p. 21 and its chapter order, 22391's chapter order; A's 121373 p. 146 was not checked and is not relied on. Order: the letter group, then Augmentation; inside the group, root membership then soundness. The three classifications' own headings and kinds are untouched."
+}

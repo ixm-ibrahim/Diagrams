@@ -1,0 +1,55 @@
+{
+ "unit": "i-009",
+ "ok": false,
+ "reason": "All eight pushes hold. The six four-way follower rulings (Ibn Hisham's three and al-Ghalayini's three) are framed on the contrast between the vocative's wording (damma) and its position (accusative), or grant the follower a nominative option; that contrast and that option exist only for the vocative built on damma, and the owner's own ruling تابع-منادي-معرب-منصوب says the accusative vocative's follower is 'always declinable accusative', which refutes the option for that kind. That ruling names the accusative kind in its first words and goes to it. The Alfiyya's 'ما سواه ارفع أو انصب' is pushed on the same ground, its nominative option. One entry is missed: the pointer ايها is the Alfiyya's own wording of the nominative-follower-of-ayy rule that the sorter pushed in Ibn Hisham's and al-Ghalayini's words, and ayyuha is itself always a built vocative, so after the sort the same rule sits at two levels. No lift or merge is possible: the accusative kind carries no rulings, and none of the built kind's six rulings restates a ruling of the Vocative. The two 'treated as an independent vocative' rulings rightly stay above, since al-Ghalayini states that exception for the accusative vocative too.",
+ "moves": [
+  {
+   "ruling": "ما-يجب-نصبه-مراعاه-لمحل-منادي",
+   "ok": true,
+   "reason": "The heading says the follower is accusative 'in observance of the vocative's position' as against its wording; only a built vocative has a position (في محل نصب) that differs from its wording (damma). After an accusative vocative such a follower is accusative too, but by the vocative's wording, and the owner carries that separately in تابع-منادي-معرب-منصوب. The ruling as worded presupposes the built kind."
+  },
+  {
+   "ruling": "ما-يجوز-رفعه-ونصبه",
+   "ok": true,
+   "reason": "It grants the single-word adjective, apposition, emphasis and the al-bearing coordinated noun a nominative option. The owner's تابع-منادي-معرب-منصوب says the accusative vocative's follower is always accusative, so the option is false for that kind and true only where the vocative's wording is damma, the built kind."
+  },
+  {
+   "ruling": "ما-يجب-رفعه-مراعاه-للفظ-منادي",
+   "ok": true,
+   "reason": "Nominative 'in observance of the vocative's wording' requires a vocative whose wording is damma, and its members, ayy/ayya and the demonstrative, are single definite words, which are built. Nothing in it can apply to an accusative vocative."
+  },
+  {
+   "ruling": "تابع-منادي-معرب-منصوب",
+   "ok": true,
+   "reason": "The definition opens 'if the vocative is declinable accusative' and states that kind's follower rule and its exception; it names the kind outright."
+  },
+  {
+   "ruling": "ما-يجوز-فيه-وجهان-2",
+   "ok": true,
+   "reason": "Its definition is 'nominative declinable following the vocative's wording, or accusative following its position'; a vocative whose wording yields nominative and whose position yields accusative is the built one alone, and the owner's تابع-منادي-معرب-منصوب denies the option after an accusative vocative. Its two sub-rulings go with it."
+  },
+  {
+   "ruling": "ما-سواه",
+   "ok": true,
+   "reason": "The card's definition is only 'raise it or make it accusative'; the nominative option is what settles it, since تابع-منادي-معرب-منصوب excludes a nominative follower after an accusative vocative. The sorter's point that the verse continues 'تابع ذي الضم' (the follower of the vocative with damma) is correct, though that context is not in the card."
+  },
+  {
+   "ruling": "ما-يجب-رفعه-معربا-تبعا-للفظ-منادي",
+   "ok": true,
+   "reason": "Nominative 'following the vocative's wording' presupposes a wording of damma, and its members (the follower of ayy, ayya and the demonstrative) are followers of built vocatives. Same ground as Ibn Hisham's entry; keeping the two as separate entries on the same node is outside this check."
+  },
+  {
+   "ruling": "ما-يجب-نصبه-تبعا-لمحل-منادي",
+   "ok": true,
+   "reason": "'Accusative following the vocative's position' as against its wording presupposes the built kind, as with Ibn Hisham's entry above. The outcome (an annexed follower without al is accusative) also results after an accusative vocative, but there by wording, and تابع-منادي-معرب-منصوب already states it for that kind."
+  }
+ ],
+ "missed": [
+  {
+   "ruling": "ايها",
+   "action": "push",
+   "to": "irab:136",
+   "why": "'After ayyuha, the word bearing al is an adjective obligatorily nominative' is the Alfiyya's wording of the rule the sorter pushed in Ibn Hisham's words (ما-يجب-رفعه-مراعاه-للفظ-منادي) and al-Ghalayini's (ما-يجب-رفعه-معربا-تبعا-للفظ-منادي), and its second half (which qualifiers ayy admits) is likewise about ayy, a vocative that is always built on damma. Left on the Vocative, the accusative vocative inherits a follower rule for a vocative it can never be, and the same rule sits at two levels. The sorter kept it for its pairing with نداء-ما-فيه-ال (an al-noun is called through ayyuha or a demonstrative); that is a reason of neighbourhood, not of inheritance, and it is a pointer, so the full card is unaffected. If the user prefers to keep that pair together, this is the one debatable item in the unit."
+  }
+ ]
+}

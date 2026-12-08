@@ -1,0 +1,33 @@
+{
+ "unit": "i-191",
+ "ok": true,
+ "reason": "All five moves are pushes from the Doer (nahw:257) to the explicit-noun doer (nahw:259), and each is supported by the ruling's own wording or examples, with one reservation on تجريد-فعل: its third line (the ta is obligatory with every real feminine) is general and holds for a pronoun doer too, so the card is not about the explicit noun alone; the push is acceptable only because that line is already a separate Doer entry with identical wording (تانيث-حقيقي), so the parent loses nothing. Nothing missed: nahw:259 and nahw:260 carry no rulings, so no lift or merge is possible, and سابك on nahw:261 restates nothing on the Doer. Considered and left as the sorter left them: وجوب-تاخير-فاعل names 'الفاعل اسما ظاهرا' but is true of the clause doer as well (يسرني أن تقوم; a fronted clause becomes a subject, exactly as a fronted noun does), so it is a two-kind ruling with no node of its own, and the sorter's first dependency note is the right way to report it; قرينه and the ambiguity case of the order rulings have content only for an explicit-noun doer whose case mark is hidden, but their wording names no kind, so they stay. The sorter's three dependency notes are accurate: the books split the doer two ways (ظاهر against مضمر) with the clause on the overt side; the obligatory-gender rulings left on the Doer are bundles with one branch per kind of this division; the doer-object order rulings presuppose a transitive governor, a classification of the verb, not of the doer. Same-node observation for the user, not an action in this pass: تجريد-فعل and فعله-يوحد-مع-تثنيته-وجمعه say the same thing and could be shown as one card on nahw:259.",
+ "moves": [
+  {
+   "ruling": "تجريد-فعل",
+   "ok": true,
+   "reason": "Its first two lines (وحّد الفعل مع الجماعة: سار الرجالُ الساعة; add the ta if you wish: اشتكت عراتنا الشتاء) describe a verb left unmarked for number while its doer is dual or plural, which is only possible when the doer is a word separate from the verb: with a pronoun doer the dual or plural pronoun (قاما، قاموا، قمن) is itself the doer, so there is no verb 'kept singular' beside it, and a clause doer has no number. Both examples are explicit nouns. Reservation: the third line (وتلحق التاء على التحقيق بكل ما تأنيثه حقيقي) is general and true of a pronoun doer too (هند قامت), so the card as a whole does not apply to the explicit noun alone; the push stands only because that line is already its own Doer entry with the same wording (تانيث-حقيقي), so nothing is lost from the parent."
+  },
+  {
+   "ruling": "فعله-يوحد-مع-تثنيته-وجمعه",
+   "ok": true,
+   "reason": "'Its verb stays singular with its dual and plural as with its singular' (قام الزيدان، قام الزيدون) is the explicit noun's rule: the books state it against الزيدان قاما، الزيدون قاموا, where the ا or و is the pronoun doer and the verb visibly carries it. For the pronoun doer the rule is at best vacuous and on its face contradicted; a clause doer has no dual or plural. It says the same as the first line of تجريد-فعل and belongs with it on nahw:259."
+  },
+  {
+   "ruling": "جمعا-تصحيح",
+   "ok": true,
+   "reason": "Its stated ground and both examples make the sound-plural word itself the doer (قام الزيدون، قامت الهندات): the verb's gender is fixed because the plural keeps the singular's form intact. A pronoun or a clause is never a sound plural. The pronoun that refers to a sound plural (الهندات قمن) is a different case and is covered by the pronoun branch of وجوب-تانيث, which stays on the Doer."
+  },
+  {
+   "ruling": "جواز-وجهين",
+   "ok": true,
+   "reason": "Case one, the doer separated from its verb (حضر القاضيَ امرأةٌ), cannot be a pronoun doer as this map defines it (attached or concealed), and a clause doer has no gender. Case two, المجازي التأنيث with either gender allowed (طلع الشمس / طلعت الشمس), is the overt noun: this node's own وجوب-تانيث and وجوب-تانيث-فعل make the ta obligatory when the doer is a pronoun referring to a figurative feminine (الشمس طلعت), so the pronoun kind is excluded by the unit's wording, not by inference alone. Marginal only: a separate pronoun after إلا (ما قام إلا هي) is a separated pronoun doer, but the books' examples for المنفصل are explicit nouns and this map's pronoun doer does not include it, so it does not unsettle the push."
+  },
+  {
+   "ruling": "جواز-تانيث-فعل",
+   "ok": true,
+   "reason": "Branch (ب) names اسما ظاهرا outright; branch (أ), a real feminine separated from its verb, and branch (ج), the doer being a broken plural, state conditions only a noun can meet (a pronoun is attached or concealed and is never a broken plural; a clause is masculine singular). The pronoun's counterpart cases sit in وجوب-تانيث and وجوب-تانيث-فعل, which rightly stay on the Doer."
+  }
+ ],
+ "missed": []
+}

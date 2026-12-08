@@ -1,0 +1,169 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:166",
+  "en": "Noun morphology",
+  "ar": "تصريف الأسماء",
+  "type": "kind",
+  "page": "The declinable noun (الاسم المتمكن) classified by the five criteria of 11243 (bare/augmented; primitive/derived with the verbal noun inside the primitive and the derivatives; gender; ending; number) and, as inferred parallels to the number axis, by diminution (المكبر / المصغر) and by relation (غير المنسوب / المنسوب) — the books treat التصغير and ال",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:247",
+  "en": "Final letter",
+  "ar": "أواخر الأسماء",
+  "question_en": "The noun by its ending",
+  "criterion_en": "By its ending: shortened, lengthened, defective, sound (11243 fourth division, four kinds, the sound being everything else); 3284 and 11825 add the quasi-sound ending (a weak final letter after a vowelless letter)"
+ },
+ "kinds": [
+  {
+   "id": "sarf:248",
+   "en": "Sound-ending noun",
+   "ar": "الصحيح الآخر",
+   "type": "kind",
+   "page": "Neither a weak letter nor alif+hamza at its end (رجل، كتاب); no change in the dual, plural or nisba.",
+   "rulings": []
+  },
+  {
+   "id": "sarf:249",
+   "en": "Quasi-sound-ending noun",
+   "ar": "شبه الصحيح الآخر",
+   "type": "kind",
+   "page": "A weak letter at the end after a vowelless letter (ظبي، دلو، رمي); treated like the sound (3284).",
+   "rulings": []
+  },
+  {
+   "id": "sarf:250",
+   "en": "Shortened noun",
+   "ar": "الاسم المقصور",
+   "type": "kind",
+   "page": "اسم معرب آخره ألف لازمة; its alif is never a radical: changed from wāw or yāʾ, or an additional letter for the feminine or for appending to a pattern (3284). In the dual the alif becomes wāw or yāʾ by its origin and count of letters; in the sound masculine plu",
+   "rulings": [
+    {
+     "id": "تنوين-مقصور",
+     "en": "Nunation of the shortened noun",
+     "ar": "تنوين المقصور",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذَا نُوِّن الْمَقْصُورُ حُذفت ألِفُه لَفْظًا لاَ خطا في الرفع والنَّصْبِ والجَرِّ",
+     "definition_en": "When the maqṣūr takes tanwīn, its alif is dropped in speech but not in writing in the nominative, accusative and genitive.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "قلب-الف-مقصور-ياء-عند-اضافته-الي-ضمير",
+     "en": "Shortened noun's alif to yāʾ before a pronoun",
+     "ar": "قلب ألف المقصور ياء عند إضافته إلى الضمير",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وأجازت هذيل في ألف المقصور قلبها ياء ... واتفق الجميع على ذلك في علي ولدي، ولا يختص بياء المتكلم، بل هو عام في كل ضمير",
+     "definition_en": "Hudhayl permit changing the alif of the maqṣūr noun to yāʾ; all agree on it in ʿalayya and ladayya, and it applies with every pronoun, not only the first-person yāʾ.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "احوال-اعراب-مقصور",
+     "en": "States of inflection of the shortened noun",
+     "ar": "أحوال إعراب المقصور",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "تُقَدَّرُ عَلَى آخِرِ الْمَقْصُورِ حَرَكات الإِعْرَابِ الثَّلاثُ",
+     "definition_en": "The three inflectional vowels are implied on the ending of the maqsur.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:254",
+   "en": "Lengthened noun",
+   "ar": "الاسم الممدود",
+   "type": "kind",
+   "page": "اسم معرب آخره همزة قبلها ألف زائدة. The rules of its dual, sound plural and nisba all turn on the origin of its hamza. Shortening it is poetic licence. Hamza cross-reference: its lightening is تخفيف الهمزة, its onset همزة الوصل والقطع, its writing الخط (about ",
+   "rulings": [
+    {
+     "id": "قصر-ممدود",
+     "en": "Shortening the lengthened noun",
+     "ar": "قصر الممدود",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يجوزُ قَصرُ الممدود",
+     "definition_en": "Shortening the lengthened noun is permitted.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:263",
+   "en": "Defective noun",
+   "ar": "الاسم المنقوص",
+   "type": "kind",
+   "page": "اسم معرب آخره ياء لازمة مكسور ما قبلها (القاضي). Unchanged in the dual; the yāʾ drops in the sound masculine plural (قاضون); in the nisba by its position (third → wāw with fatḥa, fourth → either, fifth or later → dropped); in pause the yāʾ is dropped when nuna",
+   "rulings": [
+    {
+     "id": "تنوين-منقوص",
+     "en": "Nunation of the defective noun",
+     "ar": "تنوين المنقوص",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا نُوِّن المنقوصُ حُذفت ياؤه لَفْظًا وخَطًّا في الرَّفْعِ والجَرِّ، وبَقيَت في النَّصْبِ",
+     "definition_en": "When the manqūṣ takes tanwīn, its yāʾ is dropped in speech and writing in the nominative and genitive, and remains in the accusative.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "جموع-علي-مثال-مفاعل",
+     "en": "Plurals on the pattern mafāʿil",
+     "ar": "الجموع على مثال مَفاعِل",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وأمَّا غيرهم من العرب فلا يُجيز ذلك إِلَّا فيما كان من الجموع على مثال مَفاعِل، نحو قولك في مَعايٍ جمع مُعْيِية: مَعايا، وفي مَدارٍ جمع مِدْرًى: مَدارَى",
+     "definition_en": "The other Arabs allow this (kasra to fatḥa, yāʾ to alif) only in plurals on the pattern mafāʿil, such as maʿāyā for maʿāyin and madārā for madārin.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اجراء-منقوص-مجري-صحيح-اخر",
+     "en": "Treating the defective noun like a sound-ending noun",
+     "ar": "إجراء المنقوص مُجرى الصحيح الآخِر",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وقد تُجري العرب الاسمَ الذي في آخره ياء مكسور ما قبلها مُجرى الصحيح الآخِر، في الأحوال كلِّها، فتُظهر الإعراب. وذلك في ضرورة الشعر",
+     "definition_en": "The Arabs sometimes treat the noun ending in yāʾ preceded by kasra like a sound-final noun in all cases, showing the inflection; this is in poetic necessity.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "احوال-اعراب-منقوص",
+     "en": "States of inflection of the defective noun",
+     "ar": "أحوال إعراب المنقوص",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "تُقَدَّرُ الضَّمَّةُ وَالكَسْرَةُ عَلَى آخر المنقُوصِ في حَالتيِ الرَّفْع وَالْجَرِّ، أَما النَّصْبُ فَيَكُونُ بِفَتْحَةٍ ظَاهِرَةٍ عَلَى الآخِرِ",
+     "definition_en": "The damma and kasra are implied on the ending of the manqus in raf' and jarr, while nasb is with an explicit fatha on the ending.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 8,
+ "unit": "i-087"
+}

@@ -1,0 +1,820 @@
+{
+ "unit": "v-017",
+ "changes": [
+  {
+   "id": "nahw:468",
+   "ar": "الإنشاء غير الطلبي",
+   "field": "question_en",
+   "before": "Non-demanding performatives by kind",
+   "after": "Non-request performatives by the speaker's purpose",
+   "why": "The kind this row sorts is named 'Non-request performative' (الإنشاء غير الطلبي, glossary); 'non-demanding' is a second name for the same notion, and 'demand' overstates الطلب (see nahw:456). || Same ruling on bare 'by kind' as nahw:255: the heading of this row is 'Speaker's purpose' and its criterion 'by purpose: wonder, praise and blame, oath', so the statement names the criterion as the row does; p-041's 'Non-request' swap stands.",
+   "units": [
+    "p-041",
+    "unify"
+   ],
+   "context": {
+    "id": "nahw:468",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Compound > Sentence (complete compound) > Meaning of the sentence > Truth-aptness > Performative sentence",
+    "node": {
+     "id": "nahw:468",
+     "en": "Non-request performative",
+     "ar": "الإنشاء غير الطلبي",
+     "type": "kind",
+     "page": "The performative sentence that does not demand something not yet obtained: wonder, praise and blame, oath (38149, 3284).",
+     "division_en": "Speaker's purpose"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Speaker's purpose",
+     "ar": "أنواع الإنشاء غير الطلبي",
+     "question_en": "Non-demanding performatives by kind",
+     "question_ar": "الإنشاء غير الطلبي باعتبار نوعه",
+     "criterion_en": "by purpose: wonder, praise and blame, oath",
+     "criterion_ar": "باعتبار الغرض: التعجب أو المدح والذم أو القسم"
+    },
+    "kinds": [
+     {
+      "id": "nahw:470",
+      "en": "Wonder",
+      "ar": "التعجب",
+      "page": "The two forms and the conditions of the verb they are built from; periphrasis with أشد for what fails them."
+     },
+     {
+      "id": "nahw:474",
+      "en": "Praise and blame",
+      "ar": "المدح والذم",
+      "page": "نعم وبئس وما جرى مجراهما (ساء، حبذا، فَعُل); المخصوص بالمدح أو الذم; the doer's admissible forms are the axis below."
+     },
+     {
+      "id": "nahw:480",
+      "en": "Oath",
+      "ar": "القسم",
+      "page": "Its particles (الواو، الباء، التاء), its answer and what strengthens it, اجتماع القسم والشرط."
+     },
+     {
+      "id": "nahw:581",
+      "en": "Contract formula",
+      "ar": "العقود",
+      "page": "The performative of contract, صيغ العقود: بعتُ، اشتريتُ، وهبتُ، زوّجتُ, a perfect verb that brings the transaction about"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:535",
+   "ar": "الكلام الموجب وغير الموجب",
+   "field": "criterion_en",
+   "before": "by whether the sentence is affirmative or carries a negation or its like",
+   "after": "by whether the sentence is affirmative or carries a negation or a quasi-negation",
+   "why": "'its like' only gestures at the notion; the exact term exists in the map: 'Quasi-negation' (شبه النفي, glossary term and the kind nahw:540 directly beneath 'Non-affirmative sentence'), formed like the user's 'quasi-sentence' for شبه الجملة. It is the prohibition and the interrogation, which the books treat as negation (in exception and in الابتداء بالنكرة), exactly the النهي أو الاستفهام that the Arabic criterion names.",
+   "units": [
+    "p-041"
+   ],
+   "context": {
+    "id": "nahw:535",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Compound > Sentence (complete compound) > Meaning of the sentence",
+    "node": {
+     "id": "nahw:535",
+     "en": "Affirmation",
+     "ar": "الكلام الموجب وغير الموجب",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Affirmation",
+     "ar": "الكلام الموجب وغير الموجب",
+     "question_en": "Sentences by affirmation",
+     "question_ar": "الجملة باعتبار الإيجاب",
+     "criterion_en": "by whether the sentence is affirmative or carries a negation or its like",
+     "criterion_ar": "باعتبار وجود النفي أو النهي أو الاستفهام (الموجب وغير الموجب)"
+    },
+    "kinds": [
+     {
+      "id": "nahw:536",
+      "en": "Affirmative sentence",
+      "ar": "الكلام الموجب",
+      "page": "The sentence free of negation and its like; the default that exception and other rules refer to."
+     },
+     {
+      "id": "nahw:537",
+      "en": "Non-affirmative sentence",
+      "ar": "الكلام غير الموجب",
+      "page": "The sentence that carries negation or its like; المستثنى and الابتداء بالنكرة refer to it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:537",
+   "ar": "الكلام غير الموجب",
+   "field": "question_en",
+   "before": "Non-affirmative sentences by what they carry",
+   "after": "Non-affirmative sentences by the form of non-affirmation they carry",
+   "why": "'what they carry' leaves the sort key unnamed; the row's own heading names it, 'Form of non-affirmation' (negation proper or quasi-negation), so the statement names the same notion the same way, as 'Particles by the part of speech they enter on' (p-025) does. 'carry' stays: the Arabic is ما يشتمل عليه and 'carries' is the criterion's own verb.",
+   "units": [
+    "p-042"
+   ],
+   "context": {
+    "id": "nahw:537",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Compound > Sentence (complete compound) > Meaning of the sentence > Affirmation",
+    "node": {
+     "id": "nahw:537",
+     "en": "Non-affirmative sentence",
+     "ar": "الكلام غير الموجب",
+     "type": "kind",
+     "page": "The sentence that carries negation or its like; المستثنى and الابتداء بالنكرة refer to it.",
+     "division_en": "Form of non-affirmation"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Form of non-affirmation",
+     "ar": "النفي وشبه النفي",
+     "question_en": "Non-affirmative sentences by what they carry",
+     "question_ar": "غير الموجب باعتبار ما يشتمل عليه",
+     "criterion_en": "by whether the sentence carries a negation proper or its like",
+     "criterion_ar": "باعتبار ما يشتمل عليه: النفي أو شبه النفي"
+    },
+    "kinds": [
+     {
+      "id": "nahw:539",
+      "en": "Negation",
+      "ar": "النفي",
+      "page": "The negated sentence and its particles (أحرف النفي under الحرف)."
+     },
+     {
+      "id": "nahw:540",
+      "en": "Quasi-negation",
+      "ar": "شبه النفي",
+      "page": "النهي والاستفهام, which the books treat like negation (in exception, in الابتداء بالنكرة)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:537",
+   "ar": "الكلام غير الموجب",
+   "field": "criterion_en",
+   "before": "by whether the sentence carries a negation proper or its like",
+   "after": "by whether the sentence carries a negation proper or a quasi-negation",
+   "why": "'its like' only gestures at شبه النفي; the kind beneath this very row is named 'Quasi-negation', the glossary's English for شبه النفي, so the criterion names the kind by its name (the same move as p-008's 'negation or quasi-negation').",
+   "units": [
+    "p-042"
+   ],
+   "context": {
+    "id": "nahw:537",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Compound > Sentence (complete compound) > Meaning of the sentence > Affirmation",
+    "node": {
+     "id": "nahw:537",
+     "en": "Non-affirmative sentence",
+     "ar": "الكلام غير الموجب",
+     "type": "kind",
+     "page": "The sentence that carries negation or its like; المستثنى and الابتداء بالنكرة refer to it.",
+     "division_en": "Form of non-affirmation"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Form of non-affirmation",
+     "ar": "النفي وشبه النفي",
+     "question_en": "Non-affirmative sentences by what they carry",
+     "question_ar": "غير الموجب باعتبار ما يشتمل عليه",
+     "criterion_en": "by whether the sentence carries a negation proper or its like",
+     "criterion_ar": "باعتبار ما يشتمل عليه: النفي أو شبه النفي"
+    },
+    "kinds": [
+     {
+      "id": "nahw:539",
+      "en": "Negation",
+      "ar": "النفي",
+      "page": "The negated sentence and its particles (أحرف النفي under الحرف)."
+     },
+     {
+      "id": "nahw:540",
+      "en": "Quasi-negation",
+      "ar": "شبه النفي",
+      "page": "النهي والاستفهام, which the books treat like negation (in exception, in الابتداء بالنكرة)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:590",
+   "ar": "إعراب الجمل",
+   "field": "criterion_en",
+   "before": "whether the sentence can be construed as a single word and so occupies a position",
+   "after": "whether the sentence can be construed as a single word and so occupies an inflectional position",
+   "why": "'a position' alone reads as a place in the word order (the glossary records that very misreading for مواقع الجملة); محل من الإعراب is the fixed 'inflectional position', the name of the row and of both kinds beneath it. The inflection-outline twin irab:396 takes the identical wording in p-010.",
+   "units": [
+    "p-042"
+   ],
+   "context": {
+    "id": "nahw:590",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Compound > Sentence (complete compound)",
+    "node": {
+     "id": "nahw:590",
+     "en": "Inflectional position",
+     "ar": "إعراب الجمل",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Inflectional position",
+     "ar": "إعراب الجمل",
+     "question_en": "Sentences by inflectional position",
+     "question_ar": "الجملة باعتبار محلها من الإعراب",
+     "criterion_en": "whether the sentence can be construed as a single word and so occupies a position",
+     "criterion_ar": "تنقسم الجمل من حيث محلها من الإعراب وعدمه إلى قسمين (121373)؛ الجملة إن صح تأويلها بمفرد كان لها محل من الإعراب (3284، 38149)"
+    },
+    "kinds": [
+     {
+      "id": "nahw:591",
+      "en": "Sentence with an inflectional position",
+      "ar": "الجمل التي لها محل من الإعراب",
+      "page": "A sentence standing where a single word would stand takes that word's position (في محل رفع، نصب، جر، جزم)."
+     },
+     {
+      "id": "nahw:592",
+      "en": "Sentence with no inflectional position",
+      "ar": "الجمل التي لا محل لها من الإعراب",
+      "page": "A sentence that cannot be construed as a single word."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:541",
+   "ar": "المركب غير المفيد",
+   "field": "criterion_en",
+   "before": "by the kind of composition: annexation, explanation, conjunction, mixing, numeral",
+   "after": "by the kind of composition: annexation, clarification, coordination, mixing, numeral",
+   "why": "Two words name kinds by other names than the kinds carry. 'explanation' for البياني: the kind is 'Clarifying compound', and the glossary reserves 'explicative' for عطف البيان and 'explanatory' for التفسير, so 'explanation' points the student at the wrong notion; 'clarification' is the kind's own word. 'conjunction' for العطفي: in the glossary 'conjunction' is حرف العطف, the particle, while the relation العطف is 'coordination' and the kind is 'Coordinative compound'; a grammarian calls the compound a coordination, not a conjunction. 'annexation', 'mixing' and 'numeral' already match their kinds.",
+   "units": [
+    "p-042"
+   ],
+   "context": {
+    "id": "nahw:541",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Compound",
+    "node": {
+     "id": "nahw:541",
+     "en": "Fragment (incomplete compound)",
+     "ar": "المركب غير المفيد",
+     "type": "kind",
+     "page": "Compounds that do not complete a sense; they are always part of a sentence (38149).",
+     "division_en": "Relation between the parts"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Relation between the parts",
+     "ar": "أقسام المركب غير المفيد",
+     "question_en": "Fragments by the relation of their parts",
+     "question_ar": "المركب غير المفيد باعتبار العلاقة بين جزأيه",
+     "criterion_en": "by the kind of composition: annexation, explanation, conjunction, mixing, numeral",
+     "criterion_ar": "باعتبار نوع التركيب: إضافي أو بياني أو عطفي أو مزجي أو عددي"
+    },
+    "kinds": [
+     {
+      "id": "nahw:543",
+      "en": "Annexation compound",
+      "ar": "المركب الإضافي (الإضافة)",
+      "page": "The phrase of مضاف ومضاف إليه; what the annexed noun sheds and gains, ما يلزم الإضافة, الإضافة إلى الجمل, المضاف إلى ياء"
+     },
+     {
+      "id": "nahw:551",
+      "en": "Clarifying compound",
+      "ar": "المركب البياني",
+      "page": "A word and its clarifying follower: وصفي، توكيدي، بدلي; the followers themselves are housed under التابع."
+     },
+     {
+      "id": "nahw:556",
+      "en": "Coordinative compound",
+      "ar": "المركب العطفي",
+      "page": "معطوف ومعطوف عليه; see عطف النسق."
+     },
+     {
+      "id": "nahw:557",
+      "en": "Mixed compound",
+      "ar": "المركب المزجي",
+      "page": "Two words fused into one (بعلبك، سيبويه، خمسة عشر); its chief case is the mixed-compound proper noun (العلم المركب المزج"
+     },
+     {
+      "id": "nahw:558",
+      "en": "Numeral compound",
+      "ar": "المركب العددي",
+      "page": "The compound numeral (أحد عشر … تسعة عشر), 38149's fifth kind of المركب غير المفيد; the same concept as العدد المركب und"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:544",
+   "ar": "الإضافة المعنوية واللفظية",
+   "field": "question_en",
+   "before": "Annexation by the annexed noun's nature",
+   "after": "Annexation by whether the annexed noun is a governing adjective",
+   "why": "'nature' names no property; the Arabic statement says which one (كون المضاف وصفا عاملا): whether the annexed noun is a governing adjective, the words the criterion beneath already uses. The X-by-Y shape is kept.",
+   "units": [
+    "p-042"
+   ],
+   "context": {
+    "id": "nahw:544",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Compound > Fragment (incomplete compound) > Annexation compound",
+    "node": {
+     "id": "nahw:544",
+     "en": "Genuineness of annexation",
+     "ar": "الإضافة المعنوية واللفظية",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Genuineness of annexation",
+     "ar": "الإضافة المعنوية واللفظية",
+     "question_en": "Annexation by the annexed noun's nature",
+     "question_ar": "الإضافة باعتبار كون المضاف وصفا عاملا",
+     "criterion_en": "by whether the annexed noun is a governing adjective annexed to its complement",
+     "criterion_ar": "باعتبار كون المضاف صفة مضافة إلى معمولها"
+    },
+    "kinds": [
+     {
+      "id": "nahw:545",
+      "en": "True annexation",
+      "ar": "الإضافة المعنوية (المحضة)",
+      "page": "Gives definiteness or specification."
+     },
+     {
+      "id": "nahw:546",
+      "en": "False annexation",
+      "ar": "الإضافة اللفظية (غير المحضة)",
+      "page": "Only lightens; the annexed noun may take أل."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:544",
+   "ar": "الإضافة المعنوية واللفظية",
+   "field": "criterion_en",
+   "before": "by whether the annexed noun is a governing adjective annexed to its complement",
+   "after": "by whether the annexed noun is a governing adjective annexed to its governed word",
+   "why": "معمولها is 'governed word': the glossary's entry for المعمول (Wright, Haywood & Nahmad), and the glossary rejects 'complement' outright (in English a complement is required). 'complement' also names a different notion in English grammar, so the student would misplace the doer or object the adjective governs. The inflection-outline twin irab:298 (p-009) has the same phrase and should move with it.",
+   "units": [
+    "p-042"
+   ],
+   "context": {
+    "id": "nahw:544",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Compound > Fragment (incomplete compound) > Annexation compound",
+    "node": {
+     "id": "nahw:544",
+     "en": "Genuineness of annexation",
+     "ar": "الإضافة المعنوية واللفظية",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Genuineness of annexation",
+     "ar": "الإضافة المعنوية واللفظية",
+     "question_en": "Annexation by the annexed noun's nature",
+     "question_ar": "الإضافة باعتبار كون المضاف وصفا عاملا",
+     "criterion_en": "by whether the annexed noun is a governing adjective annexed to its complement",
+     "criterion_ar": "باعتبار كون المضاف صفة مضافة إلى معمولها"
+    },
+    "kinds": [
+     {
+      "id": "nahw:545",
+      "en": "True annexation",
+      "ar": "الإضافة المعنوية (المحضة)",
+      "page": "Gives definiteness or specification."
+     },
+     {
+      "id": "nahw:546",
+      "en": "False annexation",
+      "ar": "الإضافة اللفظية (غير المحضة)",
+      "page": "Only lightens; the annexed noun may take أل."
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:1",
+   "ar": "علم الصرف",
+   "field": "question_en",
+   "before": "Morphological change by its purpose: for a meaning, or for the sake of the letters",
+   "after": "Morphological change by its purpose: for a meaning, or for a cause other than meaning",
+   "why": "'for the sake of the letters' is a figurative gesture at the sound changes, not the books' division: 8667's second division is change لغير معنى, a change of the word from its base form that signifies no added meaning. The unit's own criterion already names it exactly ('for a cause other than meaning') and the kind beneath is 'Changes of form without change of meaning', so the statement now names the same notion the same way. Added on the skeptic's objection, which is right under the test; only the phrase is swapped and the sentence keeps its shape.",
+   "units": [
+    "p-043"
+   ],
+   "context": {
+    "id": "sarf:1",
+    "outline": "morphology",
+    "path": "",
+    "node": {
+     "id": "sarf:1",
+     "en": "Morphology",
+     "ar": "علم الصرف",
+     "type": "kind",
+     "page": "The root of the form-first outline and its one 'about the science' page (rule 9). One question hangs from it, the books' own first cut (8667): is the word changed to carry a meaning (its patterns and derivatives), or changed in its letters for a cause other than meaning (the sound changes)? What the science applies to is part of its subject and is stated her",
+     "division_en": "Purpose of morphological change"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Purpose of morphological change",
+     "ar": "قسما التصريف",
+     "question_en": "Morphological change by its purpose: for a meaning, or for the sake of the letters",
+     "question_ar": "التصريف باعتبار الغرض من التغيير",
+     "criterion_en": "whether the word is changed to carry a meaning (its patterns and derivatives) or changed in its letters for a cause other than meaning (the sound changes): 8667's two divisions",
+     "criterion_ar": "باعتبار كون التغيير لمعنى طارئ أو لغير معنى: القسم الأول جعل الكلمة على صيغ مختلفة لضروب من المعاني، والقسم الآخر تغيير الكلمة عن أصلها من غير أن يكون ذلك دلالة على معنى طارئ (8667؛ 121373: الميزان الصرفي وتغييرات أصول الكلمة)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:3",
+      "en": "Word patterns and derivation (changes carrying meaning)",
+      "ar": "الأبنية والاشتقاق",
+      "page": "8667: making the word into different forms for different meanings (الماضي والمضارع والأمر، اسم الفاعل والمفعول، التصغير "
+     },
+     {
+      "id": "sarf:318",
+      "en": "Changes of form without change of meaning",
+      "ar": "تغييرات الكلمة لغير معنى",
+      "page": "8667's القسم الآخر من التصريف (changing a word from its base form without signalling an added meaning), 121373's تغييرات"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:5",
+   "ar": "مقدمات التصريف",
+   "field": "criterion_en",
+   "before": "By what is examined: the word's letters (radical/additional, sound/weak), the Arabic letters by articulation and attribute, or the word's scale",
+   "after": "By what is examined: the word's letters (radical/additional, sound/weak), the Arabic letters by point of articulation and attribute, or the word's scale",
+   "why": "'articulation' alone names the act of pronouncing and covers both the place and the manner of producing the letter, and the manner is what 'attribute' (صفة) already names, so a student could not tell what the first word sorted by. مخرج is the point of articulation, the exact term the card for The Arabic letters already uses ('sixteen points of articulation'); the criterion now names the notion the same way as the card. The skeptic agreed.",
+   "units": [
+    "p-043"
+   ],
+   "context": {
+    "id": "sarf:5",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning)",
+    "node": {
+     "id": "sarf:5",
+     "en": "Preliminaries of morphology",
+     "ar": "مقدمات التصريف",
+     "type": "kind",
+     "page": "What one must know of any word before conjugating or deriving it: its letters (radicals and additional letters, weak and sound), the letters of Arabic by articulation and attribute, and its scale. No index concept carries this name (ids: none in index). The term التصريف المشترك is NOT used for it: in 3284 'التصريف المشترك' heads الإدغام، الإعلال، الإبدال، ال",
+     "division_en": "What is examined"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "What is examined",
+     "ar": "مباحث المقدمات",
+     "question_en": "The preliminaries by what is examined in the word",
+     "question_ar": "مقدمات التصريف باعتبار ما ينظر فيه من الكلمة",
+     "criterion_en": "By what is examined: the word's letters (radical/additional, sound/weak), the Arabic letters by articulation and attribute, or the word's scale",
+     "criterion_ar": "باعتبار ما ينظر فيه: حروف الكلمة أصالة وزيادة وصحة واعتلالا، أو حروف العربية مخرجا وصفة، أو وزن الكلمة"
+    },
+    "kinds": [
+     {
+      "id": "sarf:7",
+      "en": "Word structure",
+      "ar": "بنية الكلمة",
+      "page": "The word regarded as a build of letters: which of its letters are radicals and which additional letters (and why a lette"
+     },
+     {
+      "id": "sarf:35",
+      "en": "The Arabic letters",
+      "ar": "حروف العربية",
+      "page": "The twenty-nine original letters of the alphabet (حروف المعجم الأصول) and their derived variants; sixteen points of arti"
+     },
+     {
+      "id": "sarf:40",
+      "en": "Morphological scale",
+      "ar": "الميزان الصرفي",
+      "page": "The morphological scale فَعَلَ: the radicals are weighed by fāʾ, ʿayn, lām (a second and third lām for four- and five-ra"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:13",
+   "ar": "الزيادة بحروف سألتمونيها",
+   "field": "criterion_en",
+   "before": "By which letter is the additional letter: the ten letters, each with its places of augmentation (8667, 22391 go letter by letter)",
+   "after": "By which letter is the additional letter: the ten letters, each with its positions of augmentation (8667, 22391 proceed letter by letter)",
+   "why": "'places' here means the positions in the word where each letter is augmentative (مواضع زيادة كل حرف: initial, medial, final, as the kinds' pages say), so 'positions' is the exact word; 'go letter by letter' is the everyday phrase for 'proceed letter by letter', what the Arabic says the two books do (يذكران مواضع زيادة كل حرف على حدة). Accepted by the skeptic.",
+   "units": [
+    "p-044"
+   ],
+   "context": {
+    "id": "sarf:13",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Preliminaries of morphology > Word structure > The letters of the word > Root membership of the letter > Additional letter > Means of augmentation",
+    "node": {
+     "id": "sarf:13",
+     "en": "Augmentation by the ten letters of saʾaltumūnīhā",
+     "ar": "الزيادة بحروف سألتمونيها",
+     "type": "kind",
+     "page": "Augmentation other than by doubling or appending to a pattern can only be by one of the ten letters of سألتمونيها (22391: لا تكون الزيادة لغير الإلحاق والتضعيف إلا منها). The memorised set سألتمونيها (also أمان وتسهيل, اليوم تنساه, يا هول استنم). Dispute: al-Mubarrad excludes the hāʾ. Each letter's own conditions of augmentation are on the pages of the lette",
+     "division_en": "Letter added"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Letter added",
+     "ar": "حروف الزيادة العشرة",
+     "question_en": "The letters of augmentation, letter by letter",
+     "question_ar": "حروف الزيادة باعتبار الحرف الزائد",
+     "criterion_en": "By which letter is the additional letter: the ten letters, each with its places of augmentation (8667, 22391 go letter by letter)",
+     "criterion_ar": "باعتبار الحرف الزائد: الهمزة، الألف، الياء، الواو، الميم، النون، التاء، السين، اللام، الهاء (8667 و22391 يذكران مواضع زيادة كل حرف على حدة)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:15",
+      "en": "Hamza",
+      "ar": "الهمزة",
+      "page": "Augmentative when initial with three certain radicals (أحمد، أفكل); 8667 and 22391 give its places and the evidences; no"
+     },
+     {
+      "id": "sarf:16",
+      "en": "Alif",
+      "ar": "الألف",
+      "page": "Always an additional letter where it occurs with three radicals (ضارب، كتاب، حبلى); the alif with nūn (سكران، عثمان) by "
+     },
+     {
+      "id": "sarf:17",
+      "en": "Yāʾ",
+      "ar": "الياء",
+      "page": "Augmentative when with three certain radicals, in any position (يرمع، صيرف، عثير، كرسي)."
+     },
+     {
+      "id": "sarf:18",
+      "en": "Wāw",
+      "ar": "الواو",
+      "page": "An additional letter with three certain radicals except initially (جوهر، عجوز، كوثر); never initial as an additional let"
+     },
+     {
+      "id": "sarf:19",
+      "en": "Mīm",
+      "ar": "الميم",
+      "page": "Augmentative when initial with three certain radicals (مضرب، مكرم); otherwise by derivation (دلامص is disputed)."
+     },
+     {
+      "id": "sarf:20",
+      "en": "Nūn",
+      "ar": "النون",
+      "page": "An additional letter with an alif before it finally (سكران), initially in انفعل and its kin, in the third place of عنبس-"
+     },
+     {
+      "id": "sarf:21",
+      "en": "Tāʾ",
+      "ar": "التاء",
+      "page": "The tāʾ always judged augmentative (the second-person tāʾ, the feminine tāʾ, the tāʾ of افتعل، تفعّل، تفاعل، استفعل، تفع"
+     },
+     {
+      "id": "sarf:22",
+      "en": "Sīn",
+      "ar": "السين",
+      "page": "Augmentative only in استفعل and what is built on it (استخراج، مستخرج)."
+     },
+     {
+      "id": "sarf:23",
+      "en": "Lām",
+      "ar": "اللام",
+      "page": "Augmentative in few words (ذلك، تلك، هنالك، عبدل، زيدل); the dispute whether it counts among the letters of augmentation"
+     },
+     {
+      "id": "sarf:24",
+      "en": "Hāʾ",
+      "ar": "الهاء",
+      "page": "Augmentative only in هاء السكت and in a few heard words (أمهات، هركولة; 22391 and 8667 discuss whether it belongs to سأل"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:25",
+   "ar": "أغراض الزيادة",
+   "field": "criterion_en",
+   "before": "By the purpose of the additional letter: for a meaning, for appending to a pattern (11243), or for neither — 8667 adds five purposes that are not for a meaning (to make a form possible, to show a vowel, for lengthening, as compensation, to lengthen the word)",
+   "after": "By the purpose of the additional letter: for a meaning, for appending to a pattern (11243), or for neither — 8667 adds five purposes that are not for a meaning (to make pronunciation possible, to make a vowel evident, for lengthening, as compensation, to enlarge the word)",
+   "why": "Three member phrases of 8667's list were gestures. 'to make a form possible' hid behind the thing-word 'form' what 8667 (heading 34) defines الزيادة للإمكان as: the connective hamza, added ليُتوصَّل بها إلى النطق بالساكن, and the hāʾ of one-letter verbs in pause (قِهْ), so what is made possible is pronunciation, and the map already names the concept 'Augmentation to make pronunciation possible' (data/english.json, زياده-للامكان). 'show a vowel' is the listed vague verb for بيان الحركة, where the added letter (the pausal hāʾ, the alif of أنا) makes the vowel evident. 'lengthen the word' named تكثير الكلمة with the same verb as 'for lengthening' (المد) two items earlier, so two purposes read alike, while 'enlarge the word' says exactly that the word's letters are increased (قبعثرى, كنهبل). The 'form' swap is the skeptic's addition, folded in so the field has one final wording.",
+   "units": [
+    "p-044"
+   ],
+   "context": {
+    "id": "sarf:25",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Preliminaries of morphology > Word structure > The letters of the word > Root membership of the letter > Additional letter",
+    "node": {
+     "id": "sarf:25",
+     "en": "Purpose of augmentation",
+     "ar": "أغراض الزيادة",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Purpose of augmentation",
+     "ar": "أغراض الزيادة",
+     "question_en": "Augmentation by its purpose",
+     "question_ar": "الزيادة باعتبار غرضها",
+     "criterion_en": "By the purpose of the additional letter: for a meaning, for appending to a pattern (11243), or for neither — 8667 adds five purposes that are not for a meaning (to make a form possible, to show a vowel, for lengthening, as compensation, to lengthen the word)",
+     "criterion_ar": "باعتبار الغرض من الزيادة: لإفادة معنى، أو للإلحاق (11243)، أو لغيرهما: للإمكان، لبيان الحركة، للمد، للعوض، لتكثير الكلمة (8667: سبعة أغراض)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:26",
+      "en": "Augmentation for a meaning",
+      "ar": "الزيادة لمعنى",
+      "page": "The additional letter carries meaning (فرَّح from فرح; the mīm of مقتل; أفعل، فعّل، فاعل are not pattern-appending becau"
+     },
+     {
+      "id": "sarf:27",
+      "en": "Augmentation for appending to a pattern",
+      "ar": "الزيادة للإلحاق",
+      "page": "A letter added so that a pattern matches a longer one and is treated like it (قردد on جعفر؛ جلبب on دحرج). Known by the "
+     },
+     {
+      "id": "sarf:28",
+      "en": "Augmentation for neither meaning nor appending to a pattern",
+      "ar": "الزيادة لغير معنى ولا إلحاق",
+      "page": "8667's five remaining purposes of augmentation, which 11243's two-way reading leaves out: for possibility (الزيادة للإمك"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:35",
+   "ar": "حروف العربية",
+   "field": "question_en",
+   "before": "The letters by what is examined: articulation, attribute, or whether original or secondary",
+   "after": "The letters by what is examined: point of articulation, characteristic, or whether original or secondary",
+   "why": "المخرج is the point of articulation, not articulation itself (which could be read as the manner); the criterion ('its point of articulation') and the kind name ('Points of articulation') already use the exact term. And 'attribute' named صفات الحروف by a word different from the kind directly beneath this row, 'Characteristics of the letters', the term the glossary decided (design/glossary.json: the term of the English tajwīd literature, chosen by both readers independently), so the statement takes the decided word 'characteristic'. The kind name stays; my earlier proposal to rename it 'Attributes of the letters' is dropped as churn against a decided name, the skeptic's objection being right.",
+   "units": [
+    "p-044"
+   ],
+   "context": {
+    "id": "sarf:35",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Preliminaries of morphology",
+    "node": {
+     "id": "sarf:35",
+     "en": "The Arabic letters",
+     "ar": "حروف العربية",
+     "type": "kind",
+     "page": "The twenty-nine original letters of the alphabet (حروف المعجم الأصول) and their derived variants; sixteen points of articulation (22391, 8667; fourteen in 11243) and the paired and single attributes (الجهر والهمس، الشدة والرخاوة، الإطباق والانفتاح، الاستعلاء والانخفاض، الذلاقة والإصمات؛ القلقلة، الصفير، اللين، التكرير، الانحراف). The books set this out as a ",
+     "division_en": "What is examined"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "What is examined",
+     "ar": "مباحث الحروف",
+     "question_en": "The letters by what is examined: articulation, attribute, or whether original or secondary",
+     "question_ar": "الحروف باعتبار جهة النظر فيها: المخرج أو الصفة أو التفرع",
+     "criterion_en": "By what is examined in the letter: its point of articulation, its attribute, or whether it is an original or a secondary letter",
+     "criterion_ar": "باعتبار ما ينظر فيه من الحرف: مخرجه، أو صفته، أو كونه أصلا أو فرعا"
+    },
+    "kinds": [
+     {
+      "id": "sarf:37",
+      "en": "Points of articulation",
+      "ar": "مخارج الحروف",
+      "page": "The sixteen points of 22391 and 8667 (Sībawayh), from the deepest throat to the lips and the nasal cavity; 11243 counts "
+     },
+     {
+      "id": "sarf:38",
+      "en": "Characteristics of the letters",
+      "ar": "صفات الحروف",
+      "page": "The paired attributes (each letter has one of each pair) and the single attributes; 22391 states each pair as a binary p"
+     },
+     {
+      "id": "sarf:39",
+      "en": "Approved and disapproved secondary letters",
+      "ar": "الفروع الحسنة والمستقبحة",
+      "page": "Letters derived from the originals (المتفرع): six approved variants used in eloquent speech (المتفرع الفصيح) and eight d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:35",
+   "ar": "حروف العربية",
+   "field": "criterion_en",
+   "before": "By what is examined in the letter: its point of articulation, its attribute, or whether it is an original or a secondary letter",
+   "after": "By what is examined in the letter: its point of articulation, its characteristic, or whether it is an original or a secondary letter",
+   "why": "Same notion, same name: the kind beneath is 'Characteristics of the letters', the glossary's decided term for صفات الحروف, so the criterion names it 'characteristic' too; one word, same shape. The skeptic's addition.",
+   "units": [
+    "p-044"
+   ],
+   "context": {
+    "id": "sarf:35",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Preliminaries of morphology",
+    "node": {
+     "id": "sarf:35",
+     "en": "The Arabic letters",
+     "ar": "حروف العربية",
+     "type": "kind",
+     "page": "The twenty-nine original letters of the alphabet (حروف المعجم الأصول) and their derived variants; sixteen points of articulation (22391, 8667; fourteen in 11243) and the paired and single attributes (الجهر والهمس، الشدة والرخاوة، الإطباق والانفتاح، الاستعلاء والانخفاض، الذلاقة والإصمات؛ القلقلة، الصفير، اللين، التكرير، الانحراف). The books set this out as a ",
+     "division_en": "What is examined"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "What is examined",
+     "ar": "مباحث الحروف",
+     "question_en": "The letters by what is examined: articulation, attribute, or whether original or secondary",
+     "question_ar": "الحروف باعتبار جهة النظر فيها: المخرج أو الصفة أو التفرع",
+     "criterion_en": "By what is examined in the letter: its point of articulation, its attribute, or whether it is an original or a secondary letter",
+     "criterion_ar": "باعتبار ما ينظر فيه من الحرف: مخرجه، أو صفته، أو كونه أصلا أو فرعا"
+    },
+    "kinds": [
+     {
+      "id": "sarf:37",
+      "en": "Points of articulation",
+      "ar": "مخارج الحروف",
+      "page": "The sixteen points of 22391 and 8667 (Sībawayh), from the deepest throat to the lips and the nasal cavity; 11243 counts "
+     },
+     {
+      "id": "sarf:38",
+      "en": "Characteristics of the letters",
+      "ar": "صفات الحروف",
+      "page": "The paired attributes (each letter has one of each pair) and the single attributes; 22391 states each pair as a binary p"
+     },
+     {
+      "id": "sarf:39",
+      "en": "Approved and disapproved secondary letters",
+      "ar": "الفروع الحسنة والمستقبحة",
+      "page": "Letters derived from the originals (المتفرع): six approved variants used in eloquent speech (المتفرع الفصيح) and eight d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarf:40",
+   "ar": "الميزان الصرفي",
+   "field": "question_en",
+   "before": "What befalls the weighed word and how the scale shows it",
+   "after": "What befalls the weighed word and how the scale represents it",
+   "why": "'shows' is the listed vague verb; the scale represents what befalls the word (an additional letter by its own letter, a deleted letter by its absence from the scale, the substituted tāʾ of افتعل by tāʾ). One word, same shape; accepted by the skeptic.",
+   "units": [
+    "p-044"
+   ],
+   "context": {
+    "id": "sarf:40",
+    "outline": "morphology",
+    "path": "Morphology > Word patterns and derivation (changes carrying meaning) > Preliminaries of morphology",
+    "node": {
+     "id": "sarf:40",
+     "en": "Morphological scale",
+     "ar": "الميزان الصرفي",
+     "type": "kind",
+     "page": "The morphological scale فَعَلَ: the radicals are weighed by fāʾ, ʿayn, lām (a second and third lām for four- and five-radical words), an additional letter is written with its own letter, a repeated radical with the letter it repeats, the tāʾ of افتعل with tāʾ even when changed; what is deleted from the word is deleted from the scale (قُل = فُل، عِدْ = عِل، ي",
+     "division_en": "Change in the weighed word"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Change in the weighed word",
+     "ar": "ما يطرأ على الموزون",
+     "question_en": "What befalls the weighed word and how the scale shows it",
+     "question_ar": "ما يطرأ على الموزون في الميزان",
+     "criterion_en": "By what befalls the weighed word: addition, deletion, metathesis (11243), or substitution (22391, 10018: the tāʾ of iftiʿāl changed to ṭāʾ or dāl, weak-letter change)",
+     "criterion_ar": "باعتبار ما يطرأ على الموزون: الزيادة، أو الحذف، أو القلب (11243)، أو الإبدال (22391: المبدل من تاء الافتعال؛ 10018: ما فيه إبدال أو إعلال)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:42",
+      "en": "Weighing words with additional letters",
+      "ar": "وزن الزوائد (الزيادة)",
+      "page": "An additional letter is spelled by its own letter (مَفعَل for مقتل), a repeated radical by the radical's scale letter (ف"
+     },
+     {
+      "id": "sarf:43",
+      "en": "Weighing words with a deleted letter",
+      "ar": "وزن ما حذف منه حرف",
+      "page": "What is deleted from the word is deleted from the scale: قُل = فُل، عِدْ = عِل، يد = فَع، قاضٍ = فاعٍ; the deleted radic"
+     },
+     {
+      "id": "sarf:44",
+      "en": "Weighing words with metathesis",
+      "ar": "القلب المكاني (القلب)",
+      "page": "Reordering of radicals (أيس from يئس، جاه from وجه، ناء from نأى); the scale follows the new order (عَفَل). Known by: th"
+     },
+     {
+      "id": "sarf:45",
+      "en": "Weighing words with substitution",
+      "ar": "وزن ما فيه إبدال",
+      "page": "The tāʾ of افتعل changed to ṭāʾ or dāl is written on the scale as tāʾ (اضطرب = افتعل، ازدجر = افتعل); 10018 adds what ha"
+     }
+    ]
+   }
+  }
+ ]
+}

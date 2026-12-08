@@ -1,0 +1,805 @@
+{
+ "unit": "v-015",
+ "changes": [
+  {
+   "id": "nahw:386",
+   "ar": "الاستثناء التام والمفرغ",
+   "field": "en",
+   "before": "Mention of the whole",
+   "after": "Mention of the excepted-from",
+   "why": "Identical to the change accepted in unit p-035 for this node (same old, same new), repeated here only so the kinds list under 'Kinds of exception' names المستثنى منه as its sister row 'Membership in the excepted-from' and the parent's statement do; the apply script skips a duplicate whose text already matches, so there is no conflict. Skeptic: ok.",
+   "units": [
+    "p-034"
+   ],
+   "context": {
+    "id": "nahw:386",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Exception > Kinds of exception",
+    "node": {
+     "id": "nahw:386",
+     "en": "Mention of the whole",
+     "ar": "الاستثناء التام والمفرغ",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Mention of the whole",
+     "ar": "الاستثناء التام والمفرغ",
+     "question_en": "Exception by completeness",
+     "question_ar": "الاستثناء باعتبار ذكر المستثنى منه",
+     "criterion_en": "by whether the whole is mentioned",
+     "criterion_ar": "باعتبار ذكر المستثنى منه"
+    },
+    "kinds": [
+     {
+      "id": "nahw:387",
+      "en": "Complete exception",
+      "ar": "الاستثناء التام",
+      "page": "The excepted-from is mentioned (3284, 9904, 121373)."
+     },
+     {
+      "id": "nahw:388",
+      "en": "Incomplete exception",
+      "ar": "الاستثناء المفرغ",
+      "page": "The excepted-from is not mentioned, and the tool's governor acts on what follows it (ما جاء إلا زيدٌ) (3284, 9904, 12137"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:386",
+   "ar": "الاستثناء التام والمفرغ",
+   "field": "criterion_en",
+   "before": "by whether the whole is mentioned",
+   "after": "by whether the excepted-from is mentioned",
+   "why": "Same word as the heading: 'the whole' is everyday for المستثنى منه, whose exact term is 'the excepted-from' (criterion_ar: باعتبار ذكر المستثنى منه).",
+   "units": [
+    "p-035"
+   ],
+   "context": {
+    "id": "nahw:386",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Exception > Kinds of exception",
+    "node": {
+     "id": "nahw:386",
+     "en": "Mention of the whole",
+     "ar": "الاستثناء التام والمفرغ",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Mention of the whole",
+     "ar": "الاستثناء التام والمفرغ",
+     "question_en": "Exception by completeness",
+     "question_ar": "الاستثناء باعتبار ذكر المستثنى منه",
+     "criterion_en": "by whether the whole is mentioned",
+     "criterion_ar": "باعتبار ذكر المستثنى منه"
+    },
+    "kinds": [
+     {
+      "id": "nahw:387",
+      "en": "Complete exception",
+      "ar": "الاستثناء التام",
+      "page": "The excepted-from is mentioned (3284, 9904, 121373)."
+     },
+     {
+      "id": "nahw:388",
+      "en": "Incomplete exception",
+      "ar": "الاستثناء المفرغ",
+      "page": "The excepted-from is not mentioned, and the tool's governor acts on what follows it (ما جاء إلا زيدٌ) (3284, 9904, 12137"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:398",
+   "ar": "الأداة",
+   "field": "criterion_en",
+   "before": "by what the tool brings: interrogation, condition, negation, exception, calling, request",
+   "after": "by what the function word conveys: interrogation, condition, negation, exception, the vocative, request",
+   "why": "'brings' is everyday for تفيده; the exact verb for a meaning a tool imparts is 'conveys'. 'calling' is everyday for النداء; the exact term is 'the vocative', the name the kind beneath already carries ('Vocative words'), so the same notion is named the same way. || p-035's new text ('by what the tool conveys: …') kept 'tool' for الأداة; it is brought to the node's own name 'function word', as in nahw:615's criterion (p-034). p-035's two swaps ('conveys', 'the vocative') stand.",
+   "units": [
+    "p-035",
+    "unify"
+   ],
+   "context": {
+    "id": "nahw:398",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence",
+    "node": {
+     "id": "nahw:398",
+     "en": "Function word",
+     "ar": "الأداة",
+     "type": "kind",
+     "page": "3284's fourth part of الكلمة الإعرابية: «الأداة كلمة تكون رابطة بين جزءي الجملة، أو بينهما وبين الفضلة، أو بين جملتين». The books classify the tools by their meaning across noun and particle (9904/10018 name the families); each kind refers to the noun and particle nodes for the individual words. Page section الأدوات الكثيرة المعاني: the lexemes with several ",
+     "division_en": "Meaning"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Meaning",
+     "ar": "أقسام الأدوات",
+     "question_en": "Tools by meaning",
+     "question_ar": "الأداة باعتبار معناها",
+     "criterion_en": "by what the tool brings: interrogation, condition, negation, exception, calling, request",
+     "criterion_ar": "باعتبار ما تفيده الأداة من استفهام أو شرط أو نفي أو استثناء أو نداء أو طلب"
+    },
+    "kinds": [
+     {
+      "id": "nahw:400",
+      "en": "Interrogative words",
+      "ar": "أدوات الاستفهام",
+      "page": "The two particles (الهمزة، هل) and the interrogative nouns; 10018 classifies them by what is asked about. The words them"
+     },
+     {
+      "id": "nahw:402",
+      "en": "Conditional words",
+      "ar": "أدوات الشرط",
+      "page": "The words that tie a condition to its answer (3284: thirteen jussive ones; 10018 adds the non-jussive لو، لولا، لوما، لم"
+     },
+     {
+      "id": "nahw:411",
+      "en": "Negation words",
+      "ar": "أدوات النفي",
+      "page": "The words that negate: the particles (ما، لا، إنْ، لات; لم، لمّا، لن) under أحرف النفي, the verb ليس, the noun غير; the "
+     },
+     {
+      "id": "nahw:412",
+      "en": "Exception words",
+      "ar": "أدوات الاستثناء",
+      "page": "3284: «وللاستثناء ثماني أدوات، وهي إلا وغير وسوى وخلا وعدا وحاشا وليس ولا يكون»; the excepted noun is under الفضلة → الا"
+     },
+     {
+      "id": "nahw:418",
+      "en": "Vocative words",
+      "ar": "أدوات النداء",
+      "page": "The vocative particles (يا، أيا، هيا، أي، الهمزة، وا); housed as particles under حروف النداء, referred here as tools."
+     },
+     {
+      "id": "nahw:419",
+      "en": "Request words",
+      "ar": "أدوات الطلب",
+      "page": "The words that make a request: لام الأمر، لا الناهية، أدوات الاستفهام، أدوات العرض والتحضيض، أدوات التمني; the request k"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:403",
+   "ar": "الجازمة وغير الجازمة",
+   "field": "criterion_en",
+   "before": "by whether they put the two verbs in the jussive",
+   "after": "by whether they make the two verbs jussive",
+   "why": "'put' is on the list of vague words; 'make jussive' is the standard phrase for الجزم (as 'made jussive' is kept in the standard), so the criterion says exactly what a جازمة does.",
+   "units": [
+    "p-035"
+   ],
+   "context": {
+    "id": "nahw:403",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Function word > Conditional words",
+    "node": {
+     "id": "nahw:403",
+     "en": "Jussive government",
+     "ar": "الجازمة وغير الجازمة",
+     "type": "axis",
+     "page": "10018: «أدوات الشرط الجازمة وإعرابها … أدوات الشرط التي لا تجزم»; the jussive itself is referred to the inflection outline (جوازم المضارع)."
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Jussive government",
+     "ar": "الجازمة وغير الجازمة",
+     "question_en": "Conditional tools by governing the jussive",
+     "question_ar": "أدوات الشرط باعتبار الجزم",
+     "criterion_en": "by whether they put the two verbs in the jussive",
+     "criterion_ar": "باعتبار الجزم: جازمة وغير جازمة"
+    },
+    "kinds": [
+     {
+      "id": "nahw:404",
+      "en": "Jussive conditional words",
+      "ar": "أدوات الشرط الجازمة (كلم المجازاة)",
+      "page": "3284: «الذي يجزم فعلين ثلاث عشرة أداة»: إن، إذ ما، من، ما، مهما، متى، أيان، أين، أنى، حيثما، كيفما، أي (إذا in poetry)."
+     },
+     {
+      "id": "nahw:405",
+      "en": "Non-jussive conditional words",
+      "ar": "أدوات الشرط غير الجازمة",
+      "page": "10018: «لو، ولولا، ولوما، ولمّا، وكلما، وإذا، وأما جميعها أدوات تفيد الشرط ولا تجزم»."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:406",
+   "ar": "حروف الشرط وأسماؤه",
+   "field": "question_en",
+   "before": "Conditional tools by word class",
+   "after": "Conditional words by word class",
+   "why": "Added at the skeptic's finding, which is right under the test: 'tools' is a calque of أدوات that names no class a student knows, and the glossary fixes أدوات الشرط as 'Conditional words' (الأداة as 'Function word', with 'tool' rejected); the statement now names the notion as the node's own heading 'Types of conditional words' and its parent 'Function word' do. Smallest swap; 'by word class' stays, since its four members (particle, vague noun, time adverb, place adverb) are classes of word.",
+   "units": [
+    "p-036"
+   ],
+   "context": {
+    "id": "nahw:406",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Function word > Conditional words",
+    "node": {
+     "id": "nahw:406",
+     "en": "Types of conditional words",
+     "ar": "حروف الشرط وأسماؤه",
+     "type": "axis",
+     "page": "3284: «أدوات الشرط منها ما هو حرف، ومنها ما هو اسم مبهم تضمن معنى الشرط، ومنها ما هو ظرف زمان تضمن معنى الشرط، ومنها ما هو ظرف مكان تضمن معنى الشرط»; 356/9904 divide the jussive tools into حرف/اسم."
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Types of conditional words",
+     "ar": "حروف الشرط وأسماؤه",
+     "question_en": "Conditional tools by word class",
+     "question_ar": "أدوات الشرط باعتبار نوع الكلمة",
+     "criterion_en": "by word class: particle, vague noun, time adverb, place adverb",
+     "criterion_ar": "باعتبار نوع الكلمة: حرف أو اسم مبهم أو ظرف زمان أو ظرف مكان"
+    },
+    "kinds": [
+     {
+      "id": "nahw:407",
+      "en": "Conditional particle",
+      "ar": "الحرف من أدوات الشرط",
+      "page": "إنْ وإذ ما (the particles under أحرف الشرط)."
+     },
+     {
+      "id": "nahw:408",
+      "en": "Vague noun with conditional meaning",
+      "ar": "الاسم المبهم المتضمن معنى الشرط",
+      "page": "من وما ومهما وأي وكيفما (under أسماء الشرط)."
+     },
+     {
+      "id": "nahw:409",
+      "en": "Adverb of time with conditional meaning",
+      "ar": "ظرف الزمان المتضمن معنى الشرط",
+      "page": "متى وأيان وإذ ما (3284 lists أين وأنى here too)."
+     },
+     {
+      "id": "nahw:410",
+      "en": "Adverb of place with conditional meaning",
+      "ar": "ظرف المكان المتضمن معنى الشرط",
+      "page": "أين وأنى وحيثما."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:412",
+   "ar": "أدوات الاستثناء",
+   "field": "question_en",
+   "before": "Exception tools by word class",
+   "after": "Exception words by word class",
+   "why": "Added at the skeptic's finding, for the same reason: the glossary fixes أدوات الاستثناء as 'Exception words', which is this node's own name, so 'tools' in its statement was the same notion under a rejected calque. Smallest swap; nothing else in the statement changes.",
+   "units": [
+    "p-036"
+   ],
+   "context": {
+    "id": "nahw:412",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Function word",
+    "node": {
+     "id": "nahw:412",
+     "en": "Exception words",
+     "ar": "أدوات الاستثناء",
+     "type": "kind",
+     "page": "3284: «وللاستثناء ثماني أدوات، وهي إلا وغير وسوى وخلا وعدا وحاشا وليس ولا يكون»; the excepted noun is under الفضلة → الاستثناء.",
+     "division_en": "Part of speech"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Part of speech",
+     "ar": "أقسام أدوات الاستثناء",
+     "question_en": "Exception tools by word class",
+     "question_ar": "أدوات الاستثناء باعتبار نوع الكلمة",
+     "criterion_en": "by word class: particle, noun, verb, or verb-or-preposition",
+     "criterion_ar": "باعتبار نوع الكلمة: حرف أو اسم أو فعل أو ما يكون فعلا وحرفا"
+    },
+    "kinds": [
+     {
+      "id": "nahw:414",
+      "en": "illā (particle)",
+      "ar": "إلا",
+      "page": "إلا, the mother of the tools."
+     },
+     {
+      "id": "nahw:415",
+      "en": "ghayr and siwā (nouns)",
+      "ar": "غير وسوى",
+      "page": "غير وسوى, declined with the case إلا would give the excepted noun."
+     },
+     {
+      "id": "nahw:416",
+      "en": "laysa and lā yakūnu (verbs)",
+      "ar": "ليس ولا يكون",
+      "page": "The two defective verbs used for exception."
+     },
+     {
+      "id": "nahw:417",
+      "en": "khalā, ʿadā and ḥāshā (verbs or prepositions)",
+      "ar": "خلا وعدا وحاشا",
+      "page": "Past verbs carrying the meaning of إلا, or prepositions, with ما المصدرية fixing the verbal reading."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:422",
+   "ar": "التابع",
+   "field": "question_en",
+   "before": "Followers by kind",
+   "after": "Followers by what they add to their followed word",
+   "why": "Kept, accepted by the skeptic: 'by kind' states no criterion ('kind' is this map's structural word for the members of a classification), while the node's one criterion is what the follower adds to its followed word (describing, emphasising, clarifying, sharing another word with it, substituting), which is how the books tell the five التوابع apart; the statement now says that, in the same 'Followers by …' shape and in the criterion's own words.",
+   "units": [
+    "p-036"
+   ],
+   "context": {
+    "id": "nahw:422",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Inflectional dependence",
+    "node": {
+     "id": "nahw:422",
+     "en": "Follower",
+     "ar": "التابع",
+     "type": "kind",
+     "page": "The word that shares its inflection with a preceding word and has no role of its own in predication; the five kinds are the books' التوابع. The sharing of inflection is the inflection outline's; what each follower adds to the meaning is here.",
+     "division_en": "Relation to the word it follows"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Relation to the word it follows",
+     "ar": "أنواع التوابع",
+     "question_en": "Followers by kind",
+     "question_ar": "التابع باعتبار نوعه",
+     "criterion_en": "by what the follower adds to its followed word: describing it, emphasising it, clarifying it, sharing another word with it, or substituting for it",
+     "criterion_ar": "باعتبار ما يفيده التابع في متبوعه: بيان صفته أو توكيده أو بيانه أو تشريك غيره معه أو إبداله منه"
+    },
+    "kinds": [
+     {
+      "id": "nahw:424",
+      "en": "Adjective",
+      "ar": "النعت",
+      "page": "The follower that describes its followed word or what relates to it; النعت بالجملة وشبه الجملة, قطع النعت, أغراض النعت a"
+     },
+     {
+      "id": "nahw:432",
+      "en": "Emphasis",
+      "ar": "التوكيد",
+      "page": "The follower that removes a suspicion of figurative sense or of non-totality, or repeats the followed word (3284, 9904, "
+     },
+     {
+      "id": "nahw:439",
+      "en": "Explicative apposition",
+      "ar": "عطف البيان",
+      "page": "Clarifies a definite, specifies an indefinite; when it must be عطف بيان rather than بدل."
+     },
+     {
+      "id": "nahw:440",
+      "en": "Coordination",
+      "ar": "عطف النسق",
+      "page": "Coordination by a conjunction: the follower shares its followed word's inflection through a particle. The particles and "
+     },
+     {
+      "id": "nahw:441",
+      "en": "Substitute",
+      "ar": "البدل",
+      "page": "The follower intended by the ruling itself; إبدال الظاهر والمضمر."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:425",
+   "ar": "النعت الحقيقي والسببي",
+   "field": "criterion_en",
+   "before": "by describing the followed word or something linked to it",
+   "after": "by describing the followed word or a noun linked to it",
+   "why": "Kept, accepted by the skeptic: 'something' is a vague noun on the banned list, and what the causal adjective describes is always an overt noun bound to the followed word by a pronoun (Ibn Hishām: ما رفع اسما ظاهرا متصلا بضمير المنعوت; جاء رجل كريم أبوه), so 'a noun' is exact and parallel to 'the followed word'. Smallest swap; 'linked' and the rest untouched.",
+   "units": [
+    "p-036"
+   ],
+   "context": {
+    "id": "nahw:425",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Inflectional dependence > Follower > Adjective",
+    "node": {
+     "id": "nahw:425",
+     "en": "What the adjective describes",
+     "ar": "النعت الحقيقي والسببي",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "What the adjective describes",
+     "ar": "النعت الحقيقي والسببي",
+     "question_en": "Adjectives by what they describe",
+     "question_ar": "النعت باعتبار ما يبينه",
+     "criterion_en": "by describing the followed word or something linked to it",
+     "criterion_ar": "باعتبار بيان صفة المتبوع أو صفة ما يتعلق به"
+    },
+    "kinds": [
+     {
+      "id": "nahw:426",
+      "en": "True adjective",
+      "ar": "النعت الحقيقي",
+      "page": "Describes its followed word itself (جاء رجل كريم) (3284, 9904, 11825)."
+     },
+     {
+      "id": "nahw:427",
+      "en": "Causal adjective",
+      "ar": "النعت السببي",
+      "page": "Describes something connected to its followed word and carrying a pronoun referring to it (جاء رجل كريم أبوه) (3284, 990"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:428",
+   "ar": "النعت المفرد والجملة وشبهها",
+   "field": "criterion_en",
+   "before": "by being a single word, a clause or a phrase",
+   "after": "by being a single word, a clause or a quasi-sentence",
+   "why": "Kept, accepted by the skeptic: 'a phrase' stood for شبه الجملة (criterion_ar: الإفراد والجملة وشبه الجملة), which the user fixed as 'quasi-sentence', keeping 'phrase' only in 'prepositional phrase'; the criterion now also matches the kind beneath it, 'Quasi-sentence adjective'. 'a single word' and 'a clause' are exact and stay.",
+   "units": [
+    "p-036"
+   ],
+   "context": {
+    "id": "nahw:428",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Inflectional dependence > Follower > Adjective",
+    "node": {
+     "id": "nahw:428",
+     "en": "Form",
+     "ar": "النعت المفرد والجملة وشبهها",
+     "type": "axis",
+     "page": "3284 and 11825 treat النعت بالجملة وشبه الجملة with their own conditions (شروط النعت بالجملة), parallel to الخبر and الحال."
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Form",
+     "ar": "النعت المفرد والجملة وشبهها",
+     "question_en": "Adjectives by form",
+     "question_ar": "النعت باعتبار صورته",
+     "criterion_en": "by being a single word, a clause or a phrase",
+     "criterion_ar": "باعتبار الإفراد والجملة وشبه الجملة"
+    },
+    "kinds": [
+     {
+      "id": "nahw:429",
+      "en": "Single-word adjective",
+      "ar": "النعت المفرد",
+      "page": "The adjective that is one word (a derivative or what is interpreted as one)."
+     },
+     {
+      "id": "nahw:430",
+      "en": "Clausal adjective",
+      "ar": "النعت الجملة",
+      "page": "A clause describing an indefinite noun, with the conditions 11825 lists (خبرية، مشتملة على رابط)."
+     },
+     {
+      "id": "nahw:431",
+      "en": "Quasi-sentence adjective",
+      "ar": "النعت شبه الجملة",
+      "page": "An adverb or prepositional phrase standing as adjective."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:435",
+   "ar": "التوكيد المعنوي",
+   "field": "question_en",
+   "before": "Abstract emphasis by what it removes",
+   "after": "Abstract emphasis by the misreading it removes",
+   "why": "Kept (skeptic ok). 'what it removes' names nothing; 'the misreading' is this card's own name for التوهم (heading 'Misreading removed', criterion 'by the misreading it removes'), so the statement names the notion the same way as its criterion. One swap, same sentence shape.",
+   "units": [
+    "p-037"
+   ],
+   "context": {
+    "id": "nahw:435",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Inflectional dependence > Follower > Emphasis",
+    "node": {
+     "id": "nahw:435",
+     "en": "Abstract emphasis (by set words)",
+     "ar": "التوكيد المعنوي",
+     "type": "kind",
+     "page": "Emphasis by one of the set words (النفس، العين، كل، جميع، كلا، أجمع …) (3284, 9904, 11825).",
+     "division_en": "Misreading removed"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Misreading removed",
+     "ar": "ألفاظ التوكيد المعنوي",
+     "question_en": "Abstract emphasis by what it removes",
+     "question_ar": "التوكيد المعنوي باعتبار ما يرفعه من التوهم",
+     "criterion_en": "by the misreading it removes",
+     "criterion_ar": "باعتبار ما يرفعه من التوهم"
+    },
+    "kinds": [
+     {
+      "id": "nahw:437",
+      "en": "Removing the possibility of a figurative reading",
+      "ar": "ما يرفع توهم المجاز (النفس والعين)",
+      "page": "Emphasisers that remove the suspicion that the followed word is meant figuratively (9904, 11825)."
+     },
+     {
+      "id": "nahw:438",
+      "en": "Removing the possibility of a partial reading",
+      "ar": "ما يرفع توهم عدم الشمول",
+      "page": "Emphasisers that remove the suspicion that not all is meant (9904, 11825, 11371)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:441",
+   "ar": "البدل",
+   "field": "criterion_en",
+   "before": "by how the substitute relates to what it replaces",
+   "after": "by how the substitute relates to the replaced word",
+   "why": "Kept (skeptic ok). 'what it replaces' is a gesture by function; 'the replaced word' is the heading's own name for المبدل منه on this card ('Relation to the replaced word') and on the divergent card ('Intent behind the replaced word'). One swap; 'followed word' (المتبوع) in the statement is exact and stays.",
+   "units": [
+    "p-037"
+   ],
+   "context": {
+    "id": "nahw:441",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Inflectional dependence > Follower",
+    "node": {
+     "id": "nahw:441",
+     "en": "Substitute",
+     "ar": "البدل",
+     "type": "kind",
+     "page": "The follower intended by the ruling itself; إبدال الظاهر والمضمر.",
+     "division_en": "Relation to the replaced word"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Relation to the replaced word",
+     "ar": "أقسام البدل",
+     "question_en": "Substitutes by relation to the followed word",
+     "question_ar": "البدل باعتبار علاقته بالمبدل منه",
+     "criterion_en": "by how the substitute relates to what it replaces",
+     "criterion_ar": "باعتبار علاقة البدل بالمبدل منه"
+    },
+    "kinds": [
+     {
+      "id": "nahw:443",
+      "en": "Whole-for-whole substitute",
+      "ar": "بدل الكل من الكل (المطابق)",
+      "page": "The substitute is the followed word itself (جاء أخوك زيدٌ) (3284, 9904, 11825)."
+     },
+     {
+      "id": "nahw:444",
+      "en": "Part-for-whole substitute",
+      "ar": "بدل البعض من الكل",
+      "page": "The substitute is a part of the followed word (أكلت الرغيف ثلثه) (3284, 9904, 11825)."
+     },
+     {
+      "id": "nahw:445",
+      "en": "Substitute of inclusion",
+      "ar": "بدل الاشتمال",
+      "page": "The substitute is something the followed word includes (أعجبني زيدٌ علمُه) (3284, 9904, 11825)."
+     },
+     {
+      "id": "nahw:446",
+      "en": "Divergent substitute",
+      "ar": "البدل المباين",
+      "page": "The substitute is other than the followed word: retraction, error or forgetting (3284, 9904, 11825)."
+     },
+     {
+      "id": "nahw:571",
+      "en": "Substitute of detailing",
+      "ar": "بدل التفصيل",
+      "page": "Details what precedes it by enumerating its parts (وكنتم أزواجاً ثلاثة: فأصحاب الميمنة…); named in أوضح المسالك beside t"
+     },
+     {
+      "id": "nahw:572",
+      "en": "Whole-for-part substitute",
+      "ar": "بدل الكل من البعض",
+      "page": "A substitute that is the whole of which the followed word is a part; a disputed kind that أوضح المسالك lists while most "
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:446",
+   "ar": "البدل المباين",
+   "field": "criterion_en",
+   "before": "by whether the first was meant",
+   "after": "by whether the replaced word was intended",
+   "why": "Amended to the skeptic's wording. 'the first' is an ellipsis (the first what?); the Arabic criterion names المبدل منه, which the heading on the same card calls 'the replaced word'. And 'meant' is an everyday verb that in a grammar map also reads as 'signified'; قصد is 'intend', and the heading reads 'Intent behind the replaced word', so 'was intended' is the exact and parallel word. Accurate for the three kinds: retraction (intended, then turned from), error and forgetting (not intended).",
+   "units": [
+    "p-037"
+   ],
+   "context": {
+    "id": "nahw:446",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Inflectional dependence > Follower > Substitute",
+    "node": {
+     "id": "nahw:446",
+     "en": "Divergent substitute",
+     "ar": "البدل المباين",
+     "type": "kind",
+     "page": "The substitute is other than the followed word: retraction, error or forgetting (3284, 9904, 11825).",
+     "division_en": "Intent behind the replaced word"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Intent behind the replaced word",
+     "ar": "أقسام البدل المباين",
+     "question_en": "Divergent substitutes by intent",
+     "question_ar": "البدل المباين باعتبار القصد",
+     "criterion_en": "by whether the first was meant",
+     "criterion_ar": "باعتبار قصد المبدل منه"
+    },
+    "kinds": [
+     {
+      "id": "nahw:448",
+      "en": "Substitute of retraction",
+      "ar": "بدل الإضراب (البداء)",
+      "page": "The speaker turns from the first to the second on purpose (3284, 9904)."
+     },
+     {
+      "id": "nahw:449",
+      "en": "Substitute of error",
+      "ar": "بدل الغلط",
+      "page": "The first was a slip of the tongue (3284, 9904)."
+     },
+     {
+      "id": "nahw:450",
+      "en": "Substitute of forgetting",
+      "ar": "بدل النسيان",
+      "page": "The first was a slip of the mind (3284, 11825)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:451",
+   "ar": "المركب",
+   "field": "criterion_en",
+   "before": "by whether the hearer gets a complete statement or request",
+   "after": "by whether the hearer receives a complete statement or request",
+   "why": "Kept (skeptic ok). 'gets' is on the vague list; 'receives' is its exact word and renders حصول خبر أو طلب للسامع. One swap; 'statement' and 'request' are exact for خبر and طلب and stay.",
+   "units": [
+    "p-037"
+   ],
+   "context": {
+    "id": "nahw:451",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance",
+    "node": {
+     "id": "nahw:451",
+     "en": "Compound",
+     "ar": "المركب",
+     "type": "kind",
+     "page": "قول مؤلف من كلمتين أو أكثر; the first question is whether it completes a sense.",
+     "division_en": "Completeness of sense"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Completeness of sense",
+     "ar": "المركب المفيد وغير المفيد",
+     "question_en": "Compounds by completeness of sense",
+     "question_ar": "المركب باعتبار الإفادة",
+     "criterion_en": "by whether the hearer gets a complete statement or request",
+     "criterion_ar": "باعتبار الإفادة: حصول خبر أو طلب للسامع عند السكوت عليه"
+    },
+    "kinds": [
+     {
+      "id": "nahw:453",
+      "en": "Sentence (complete compound)",
+      "ar": "الكلام (الجملة)",
+      "page": "اللفظ المركب المفيد بالوضع; the الإسناد between المسند and المسند إليه, the relation of الكلام to الجملة, الصغرى والكبرى"
+     },
+     {
+      "id": "nahw:541",
+      "en": "Fragment (incomplete compound)",
+      "ar": "المركب غير المفيد",
+      "page": "Compounds that do not complete a sense; they are always part of a sentence (38149)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:616",
+   "ar": "تركيب الجملة",
+   "field": "question_en",
+   "before": "The classifications of the sentence by what it is built of: by the part it opens with (a noun, a verb or an adverbial), and by whether it is built of a condition and its answer bound by a conditional tool",
+   "after": "The classifications of the sentence by what it is built of: by the pillar it opens with (a noun, a verb or an adverbial), and by whether it is built of a condition and its answer bound by a conditional word",
+   "why": "Two swaps in one field. (1) Kept (skeptic ok): 'part' stands where the technical term exists; 'pillar' is the fixed name's own word ('Opening pillar') and the model statement 'Sentences by their opening pillar: a noun, a verb, or an adverbial' already counts the adverbial opening among the pillars. (2) Added, missed by both of us: 'tool' is an everyday word standing where the map's exact name exists; design/glossary.json renders الأداة 'Function word' with the note \"'tool' rejected\", and the syntax outline's own kind for أدوات الشرط (nahw:402) is 'Conditional words', whose page reads 'The words that tie a condition to its answer', so 'a conditional word' names the notion as the map does (accurate: the conditional words are nouns and particles alike, so 'particle' would be wrong). 'What it is built of' and 'bound by' (ربط) stay.",
+   "units": [
+    "p-037"
+   ],
+   "context": {
+    "id": "nahw:616",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Compound > Sentence (complete compound)",
+    "node": {
+     "id": "nahw:616",
+     "en": "Structure of the sentence",
+     "ar": "تركيب الجملة",
+     "type": "axis",
+     "page": "Both rows sort the sentence by what it is made of, and in the books they are one division: Naḥw Mīr (38149) counts the conditional sentence as the fourth of its four أوجه beside the nominal, verbal and adverbial, and defines all four by the one formula ما تتركب من (المبتدأ والخبر / الفعل وفاعله / الظرف والمظروف / الشرط والجزاء); Jāmiʿ al-durūs (3284) opens i"
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Structure of the sentence",
+     "ar": "تركيب الجملة",
+     "question_en": "The classifications of the sentence by what it is built of: by the part it opens with (a noun, a verb or an adverbial), and by whether it is built of a condition and its answer bound by a conditional tool",
+     "question_ar": "",
+     "criterion_en": "each sorts the sentence by its parts, what it is composed of, not by what it says nor by where it stands in a larger sentence",
+     "criterion_ar": "كلٌّ منهما يقسّم الجملة باعتبار ما تتركب منه لا باعتبار معناها ولا محلها من الإعراب: أصدرها اسمٌ أم فعلٌ أم ظرف، وأتتركب من شرط وجزاء أم لا (38149: «أصل الجملة على أربعة أوجه: اسمية، وفعلية، وظرفية، وشرطية»، وكلٌّ منها معرَّف بـ«ما تتركب من...»)"
+    },
+    "kinds": [
+     {
+      "id": "nahw:481",
+      "en": "Opening pillar",
+      "ar": "الجملة الاسمية والفعلية",
+      "page": "121373: الجملة by نوع صدرها = اسمية | فعلية | ظرفية; 38149: «أصل الجملة على أربعة أوجه: اسمية، وفعلية، وظرفية، وشرطية» f"
+     },
+     {
+      "id": "nahw:532",
+      "en": "Conditionality",
+      "ar": "الجملة الشرطية وغير الشرطية",
+      "page": "Inferred: 38149 lists الشرطية beside الاسمية والفعلية, but a conditional sentence begins with a tool then a verb, so it "
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:616",
+   "ar": "تركيب الجملة",
+   "field": "criterion_en",
+   "before": "each sorts the sentence by its parts, what it is composed of, not by what it says nor by where it stands in a larger sentence",
+   "after": "each sorts the sentence by its parts, what it is composed of, not by its meaning nor by its inflectional position in a larger sentence",
+   "why": "Kept (skeptic ok). 'what it says' and 'where it stands' are gestures at معناها and محلها من الإعراب; 'its meaning' matches the fixed sister axis 'Meaning of the sentence', and 'its inflectional position' is the fixed term for محل من الإعراب, with 'in a larger sentence' keeping the sense (the sentence occupying a single word's position). 'By its parts, what it is composed of' stays: the Arabic has no term there (ما تتركب منه), and 'pillars' would be wrong for the conditional row's condition and answer.",
+   "units": [
+    "p-037"
+   ],
+   "context": {
+    "id": "nahw:616",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Compound > Sentence (complete compound)",
+    "node": {
+     "id": "nahw:616",
+     "en": "Structure of the sentence",
+     "ar": "تركيب الجملة",
+     "type": "axis",
+     "page": "Both rows sort the sentence by what it is made of, and in the books they are one division: Naḥw Mīr (38149) counts the conditional sentence as the fourth of its four أوجه beside the nominal, verbal and adverbial, and defines all four by the one formula ما تتركب من (المبتدأ والخبر / الفعل وفاعله / الظرف والمظروف / الشرط والجزاء); Jāmiʿ al-durūs (3284) opens i"
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Structure of the sentence",
+     "ar": "تركيب الجملة",
+     "question_en": "The classifications of the sentence by what it is built of: by the part it opens with (a noun, a verb or an adverbial), and by whether it is built of a condition and its answer bound by a conditional tool",
+     "question_ar": "",
+     "criterion_en": "each sorts the sentence by its parts, what it is composed of, not by what it says nor by where it stands in a larger sentence",
+     "criterion_ar": "كلٌّ منهما يقسّم الجملة باعتبار ما تتركب منه لا باعتبار معناها ولا محلها من الإعراب: أصدرها اسمٌ أم فعلٌ أم ظرف، وأتتركب من شرط وجزاء أم لا (38149: «أصل الجملة على أربعة أوجه: اسمية، وفعلية، وظرفية، وشرطية»، وكلٌّ منها معرَّف بـ«ما تتركب من...»)"
+    },
+    "kinds": [
+     {
+      "id": "nahw:481",
+      "en": "Opening pillar",
+      "ar": "الجملة الاسمية والفعلية",
+      "page": "121373: الجملة by نوع صدرها = اسمية | فعلية | ظرفية; 38149: «أصل الجملة على أربعة أوجه: اسمية، وفعلية، وظرفية، وشرطية» f"
+     },
+     {
+      "id": "nahw:532",
+      "en": "Conditionality",
+      "ar": "الجملة الشرطية وغير الشرطية",
+      "page": "Inferred: 38149 lists الشرطية beside الاسمية والفعلية, but a conditional sentence begins with a tool then a verb, so it "
+     }
+    ]
+   }
+  }
+ ]
+}

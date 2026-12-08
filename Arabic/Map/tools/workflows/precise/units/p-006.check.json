@@ -1,0 +1,43 @@
+{
+ "unit": "p-006",
+ "verdicts": [
+  {
+   "id": "irab:217",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'Formal' is the map's settled English for اللفظي opposed to المعنوي (glossary: 'Formal' — formal governor, formal annexation, formal emphasis; english.json عامل-لفظي = 'Formal governor'), and the formal/abstract pair is the standard one in English writing on the Arabic grammarians. The statement sorts 'Formal governor' and 'Abstract governor' yet called the first 'spoken', naming one notion two ways; a student would not connect 'spoken' with the kind 'Formal governor' beneath it. One word swapped, the shape 'Governors by being X or Y' kept. The criterion's 'a spoken word' rightly stays: it is the books' definition of the formal governor (ما للسان فيه حظ), not a second name for it."
+  },
+  {
+   "id": "irab:219",
+   "field": "question_en",
+   "ok": true,
+   "reason": "The node is 'Formal governor'; its statement called it 'Spoken governors'. glossary.json (entry أقسام العامل اللفظي, note on u-008#17) already records the accepted verdict that this line should say 'Formal governors by part of speech', so the change carries out a decision taken earlier. 'Part of speech' stays inside the statement, as the fixed list allows. Smallest change."
+  },
+  {
+   "id": "irab:221",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'What they govern' leaves the governed element unnamed, the same gesture the user rejected in 'what it is'. The heading already names it ('Word governed') and the criterion says which words ('a noun or the imperfect verb'); both governed elements are single words, so 'word' is exact and matches the fixed model statement's habit of naming the element ('Sentences by their opening pillar'). One phrase swapped, the sentence shape kept; parallel to the p-009 statement 'Abstract governor by the word it raises'."
+  },
+  {
+   "id": "irab:223",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "Two exact swaps, nothing else touched. (1) The map names جر 'Genitive' (english.json: \"جر\": \"Genitive\"; every مجرور name is 'Genitive by …'), and the Inflectional-state criterion reads 'nominative (رفع), accusative (نصب), genitive (جر), jussive (جزم)' (spine-irab.json:5285); this list was the one statement or criterion in the map that wrote 'jarr' beside 'accusative' and 'nominative', so the swap names the same notion the same way. The rule that transliterations stay protects inna, lā and laysa used as names; it does not protect a stray transliteration of a state the map already names in English. (2) 'Generic noun' is this map's اسم الجنس ('Singular generic noun', 'Collective generic noun'), a different notion, so the old wording misdirected the student. The Arabic criterion says نصب الاسم بلا تنوين; the list already calls the اسم of إنّ and of ما 'subject' ('accusative of subject and nominative of predicate'), and 'subject' is on the fixed list of exact terms, so 'accusative of the subject without nunation' renders the Arabic exactly, keeps the list's own convention, and distinguishes lā's effect from inna's by the nunation. The map's kind name 'Noun of lā' would be as exact but would break the list's parallel use of 'subject'."
+  },
+  {
+   "id": "irab:226",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'Originality' reads as novelty in English, so the student learns nothing exact from it. The axis is headed 'Redundancy' (الأصالة والزيادة) and its kinds are the original, the redundant and the preposition resembling the redundant, which sort on the degree of redundancy, so 'by redundancy' names the axis as its heading does. 'Redundant' is the standard English for زائد and already the kind name. One word swapped. The nahw twin nahw:189 (spine-nahw.json:3957) carries the same statement under the same heading 'Redundancy' and should move with it."
+  },
+  {
+   "id": "irab:230",
+   "field": "question_en",
+   "ok": true,
+   "reason": "Same defect and same remedy as irab:221: 'what' names nothing, 'the word' names the governed element, and the list after the colon (overt nouns only, or overt nouns and pronouns) says which words; overt nouns and pronouns are both words. The colon list is untouched, so the statement's shape is kept. The nahw twin nahw:186 'Prepositions by what they govern' (spine-nahw.json:3846, heading 'Ability to take pronouns') should move with it."
+  }
+ ],
+ "missed": [],
+ "note": "Re-read every English name, heading, statement and criterion of the six classifications after the proposal. Nothing vague remains: 'Governor', 'Nature of the governor' (a natural heading; no exact single noun names the formal/abstract contrast, and the glossary keeps 'formal' for the kind), 'whether the governor is a spoken word or an abstract relation' (the books' own definition, ما للسان فيه حظ), 'Part of speech' as a sort key, 'which part of speech the governor is', 'Governing particles / verbs / nouns', 'Word governed', 'whether the particle governs a noun or the imperfect verb', 'Particles governing nouns / the imperfect', 'Effect on the noun', 'Noun-governing particles by the effect they produce', 'Prepositions', 'Verb-like particles (inna and its sisters)', 'Laysa-like particles', 'lā of absolute negation', 'Vocative particles', 'Redundancy', 'original, redundant, or resembling-the-redundant use' ('use' is the axis's object), 'Original / Redundant preposition', 'Preposition resembling the redundant', 'Ability to take pronouns' ('take' is the grammarian's word for a preposition's object and is listed as an exact word), 'whether the preposition governs only overt nouns or pronouns too', 'Specific to overt nouns', 'Taking overt nouns and pronouns alike'. 'Overt' for الظاهر matches the fixed 'Overt inflection'."
+}

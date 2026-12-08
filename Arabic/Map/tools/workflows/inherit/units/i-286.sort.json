@@ -1,0 +1,22 @@
+{
+ "unit": "i-286",
+ "owner": "nahw:82",
+ "moves": [
+  {
+   "ruling": "جمع-اعلام",
+   "from": "nahw:82",
+   "to": "nahw:95",
+   "action": "push",
+   "why": "The ruling's condition is 'إذا جُمعَ العلمُ' (when a proper noun is made into a plural), and its product, المحمدون or a broken plural such as زيود, has a singular of its own form, which is exactly the criterion of the true plural (nahw:95). The other kind, ما يدل على معنى الجمع وليس بجمع (قوم، رهط، تمر), is never produced by pluralizing a proper noun, so the ruling says nothing about it and does not hold for everything beneath nahw:82. It holds for sound and broken plurals of proper nouns alike, so it stops at True plural and goes no lower here."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The other classifications of the Plural node (sound vs broken, paucity vs multitude, and the plural patterns referred to the morphology outline) only make sense for the true plural: a collective noun (اسم الجمع) or a generic collective (اسم الجنس الجمعي) is neither sound nor broken and has no plural pattern, and the True plural page itself says it is 'classified on the sibling axis'. Those classifications presuppose this one, so they would belong beneath nahw:95 (True plural) rather than beside this division on nahw:82."
+  },
+  {
+   "note": "The proper-noun ruling (جمع-اعلام), now on True plural, is illustrated with a sound masculine plural (المحمدون). When the sound-vs-broken classification under nahw:95 is checked, the sorter should see whether the book states it only for the sound masculine plural; by its own wording (إذا جُمع العلم) it covers any plural of a proper noun, so it should stay on True plural unless the book restricts it."
+  }
+ ],
+ "stays": 0
+}

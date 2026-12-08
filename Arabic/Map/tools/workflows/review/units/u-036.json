@@ -1,0 +1,705 @@
+{
+ "unit": "u-036",
+ "entries": [
+  {
+   "k": "node",
+   "id": "nahw:35",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "علم الشخص وعلم الجنس",
+   "en": "Proper nouns naming an individual or a kind",
+   "parent": {
+    "ar": "العلم",
+    "en": "Proper noun"
+   },
+   "beneath": [
+    "Personal proper noun",
+    "Generic proper noun"
+   ],
+   "question_en": "Proper nouns by what they fix",
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "nahw:38",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "العلم المرتجل والمنقول",
+   "en": "Proper nouns by origin",
+   "parent": {
+    "ar": "العلم",
+    "en": "Proper noun"
+   },
+   "beneath": [
+    "Coined proper noun",
+    "Transferred proper noun"
+   ],
+   "question_en": "Proper nouns by origin",
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "nahw:41",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "العلم المفرد والمركب",
+   "en": "Proper nouns by composition",
+   "parent": {
+    "ar": "العلم",
+    "en": "Proper noun"
+   },
+   "beneath": [
+    "Single-word proper noun",
+    "Compound proper noun"
+   ],
+   "question_en": "Proper nouns by composition",
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "nahw:44",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام العلم المركب",
+   "en": "Kinds of compound proper noun",
+   "parent": {
+    "ar": "العلم المركب",
+    "en": "Compound proper noun"
+   },
+   "beneath": [
+    "Annexation compound proper noun",
+    "Fused compound proper noun",
+    "Predicative compound proper noun"
+   ],
+   "question_en": "Compound proper nouns by kind of composition",
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "nahw:48",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الاسم والكنية واللقب",
+   "en": "Proper nouns as given name, kunya or epithet",
+   "parent": {
+    "ar": "العلم",
+    "en": "Proper noun"
+   },
+   "beneath": [
+    "Given name",
+    "Kunya",
+    "Epithet"
+   ],
+   "question_en": "Proper nouns by naming type",
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "nahw:53",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "مراتب المشار إليه",
+   "en": "Demonstratives by distance",
+   "parent": {
+    "ar": "اسم الإشارة",
+    "en": "Demonstrative"
+   },
+   "beneath": [
+    "Near demonstrative",
+    "Middle demonstrative",
+    "Far demonstrative"
+   ],
+   "question_en": "Demonstratives by distance",
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "nahw:58",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الموصول الخاص والمشترك",
+   "en": "Specific and common relative nouns",
+   "parent": {
+    "ar": "الموصول (الاسم الموصول)",
+    "en": "Relative noun"
+   },
+   "beneath": [
+    "Specific relative noun",
+    "Common relative noun"
+   ],
+   "question_en": "Relative nouns by specificity",
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "nahw:62",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "معاني أل",
+   "en": "Meanings of the article",
+   "parent": {
+    "ar": "المعرف بأل",
+    "en": "Noun made definite by the article"
+   },
+   "beneath": [
+    "Noun with the article of familiarity",
+    "Noun with the generic article"
+   ],
+   "question_en": "Nouns with the article by the article's meaning in them",
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "nahw:63",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المعرف بأل العهدية",
+   "en": "Noun with the article of familiarity",
+   "parent": {
+    "ar": "معاني أل",
+    "en": "Meanings of the article"
+   },
+   "beneath": [],
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "nahw:64",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المعرف بأل الجنسية",
+   "en": "Noun with the generic article",
+   "parent": {
+    "ar": "معاني أل",
+    "en": "Meanings of the article"
+   },
+   "beneath": [],
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "nahw:65",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المضاف إلى معرفة",
+   "en": "Noun annexed to a definite",
+   "parent": {
+    "ar": "أقسام المعارف",
+    "en": "Kinds of definite noun"
+   },
+   "beneath": [],
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "nahw:67",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المذكر والمؤنث",
+   "en": "Nouns by gender",
+   "parent": {
+    "ar": "الاسم",
+    "en": "Noun"
+   },
+   "beneath": [
+    "Masculine noun",
+    "Feminine noun"
+   ],
+   "question_en": "Nouns by gender",
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "nahw:68",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المذكر",
+   "en": "Masculine noun",
+   "parent": {
+    "ar": "المذكر والمؤنث",
+    "en": "Nouns by gender"
+   },
+   "beneath": [],
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "nahw:69",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المؤنث",
+   "en": "Feminine noun",
+   "parent": {
+    "ar": "المذكر والمؤنث",
+    "en": "Nouns by gender"
+   },
+   "beneath": [
+    "True and figurative feminine nouns",
+    "Feminine nouns by form and meaning"
+   ],
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "nahw:70",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المؤنث الحقيقي والمجازي",
+   "en": "True and figurative feminine nouns",
+   "parent": {
+    "ar": "المؤنث",
+    "en": "Feminine noun"
+   },
+   "beneath": [
+    "True feminine",
+    "Figurative feminine"
+   ],
+   "question_en": "Feminine nouns by real sex",
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "nahw:73",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المؤنث اللفظي والمعنوي",
+   "en": "Feminine nouns by form and meaning",
+   "parent": {
+    "ar": "المؤنث",
+    "en": "Feminine noun"
+   },
+   "beneath": [
+    "Formal feminine",
+    "Semantic feminine"
+   ],
+   "question_en": "Feminine nouns by marking",
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "nahw:76",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المفرد والمثنى والجمع",
+   "en": "Nouns by number",
+   "parent": {
+    "ar": "الاسم",
+    "en": "Noun"
+   },
+   "beneath": [
+    "Singular",
+    "Dual",
+    "Plural"
+   ],
+   "question_en": "Nouns by number",
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "nahw:79",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحقيقي والملحق به",
+   "en": "True duals and appended words",
+   "parent": {
+    "ar": "المثنى",
+    "en": "Dual"
+   },
+   "beneath": [
+    "True dual",
+    "Appended to the dual"
+   ],
+   "question_en": "Duals by being true duals or attached to the dual",
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "nahw:83",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "جمع السلامة وجمع التكسير",
+   "en": "Sound and broken plurals",
+   "parent": {
+    "ar": "الجمع",
+    "en": "Plural"
+   },
+   "beneath": [
+    "Sound plural",
+    "Broken plural"
+   ],
+   "question_en": "Plurals by the singular's shape",
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "nahw:85",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "جمعا السلامة",
+   "en": "Sound plurals by gender",
+   "parent": {
+    "ar": "الجمع السالم",
+    "en": "Sound plural"
+   },
+   "beneath": [
+    "Sound masculine plural",
+    "Sound feminine plural"
+   ],
+   "question_en": "Sound plurals by gender",
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "nahw:87",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "شروط جمع المذكر السالم",
+   "en": "Conditions of the sound masculine plural",
+   "parent": {
+    "ar": "جمع المذكر السالم",
+    "en": "Sound masculine plural"
+   },
+   "beneath": [],
+   "members": [
+    "Proper noun of a rational male, without tāʾ, not compound",
+    "Adjective of a rational male, without tāʾ, that admits it or is an elative",
+    "What is attached to it"
+   ],
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "nahw:89",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "ما يجمع جمع المؤنث السالم",
+   "en": "Nouns that take the sound feminine plural",
+   "parent": {
+    "ar": "جمع المؤنث السالم",
+    "en": "Sound feminine plural"
+   },
+   "beneath": [],
+   "members": [
+    "Feminine proper noun",
+    "Noun ending in the feminine tāʾ",
+    "Adjective of a non-rational masculine",
+    "Feminine adjective",
+    "Noun ending in the extended feminine alif",
+    "Noun ending in the shortened feminine alif",
+    "Diminutive of a non-rational masculine",
+    "Maṣdar of more than three letters"
+   ],
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "nahw:91",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "جموع القلة والكثرة",
+   "en": "Broken plurals of paucity and multitude",
+   "parent": {
+    "ar": "جمع التكسير",
+    "en": "Broken plural"
+   },
+   "beneath": [
+    "Plural of paucity",
+    "Plural of multitude"
+   ],
+   "question_en": "Broken plurals by count",
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "nahw:94",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الجمع وما في معناه",
+   "en": "True plurals and plurals in meaning only",
+   "parent": {
+    "ar": "الجمع",
+    "en": "Plural"
+   },
+   "beneath": [
+    "True plural",
+    "Plural in meaning only"
+   ],
+   "question_en": "Plurals by being a plural in form or in meaning only",
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "nahw:97",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "اسم الجمع واسم الجنس",
+   "en": "Collective and generic nouns",
+   "parent": {
+    "ar": "ما يدل على معنى الجمع وليس بجمع",
+    "en": "Plural in meaning only"
+   },
+   "beneath": [
+    "Collective noun",
+    "Collective generic noun",
+    "Singular generic noun"
+   ],
+   "question_en": "By kind",
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "nahw:101",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الموصوف والصفة",
+   "en": "Nouns as substantives or adjectives",
+   "parent": {
+    "ar": "الاسم",
+    "en": "Noun"
+   },
+   "beneath": [
+    "Substantive",
+    "Adjective"
+   ],
+   "question_en": "Nouns as substantive or attribute",
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "nahw:103",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "اسم الذات واسم المعنى",
+   "en": "Concrete and abstract nouns",
+   "parent": {
+    "ar": "الاسم الموصوف",
+    "en": "Substantive"
+   },
+   "beneath": [
+    "Concrete noun",
+    "Abstract noun"
+   ],
+   "question_en": "Substantives by self-subsistence of the meaning",
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "nahw:106",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المعنى الوجودي والعدمي",
+   "en": "Positive and privative abstract nouns",
+   "parent": {
+    "ar": "اسم المعنى (المصدر)",
+    "en": "Abstract noun"
+   },
+   "beneath": [
+    "Positive abstract noun",
+    "Privative abstract noun"
+   ],
+   "question_en": "Abstract nouns by positivity",
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "nahw:110",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الجامد والمشتق",
+   "en": "Nouns by derivation",
+   "parent": {
+    "ar": "الاسم",
+    "en": "Noun"
+   },
+   "beneath": [
+    "Non-derived noun",
+    "Derived noun"
+   ],
+   "question_en": "Nouns by derivation",
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "nahw:113",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المشتق العامل وغير العامل",
+   "en": "Verb-like and non-verb-like derived nouns",
+   "parent": {
+    "ar": "المشتق",
+    "en": "Derived noun"
+   },
+   "beneath": [
+    "Verb-like derivative",
+    "Non-verb-like derivative"
+   ],
+   "question_en": "Derivatives by verb-likeness",
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "nahw:115",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام المشتق العامل",
+   "en": "Kinds of verb-like derived noun",
+   "parent": {
+    "ar": "المشتق الجاري مجرى الفعل",
+    "en": "Verb-like derivative"
+   },
+   "beneath": [
+    "Active participle",
+    "Passive participle",
+    "Verbal adjective",
+    "Elative"
+   ],
+   "question_en": "Verb-like derivatives by kind",
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "nahw:117",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "اسم الفاعل وصيغ المبالغة",
+   "en": "Active participles and intensive forms",
+   "parent": {
+    "ar": "اسم الفاعل",
+    "en": "Active participle"
+   },
+   "beneath": [
+    "Plain active participle",
+    "Intensive forms"
+   ],
+   "question_en": "Active participles by intensification",
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "nahw:123",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أحوال اسم التفضيل",
+   "en": "Elatives: bare, with the article, or annexed",
+   "parent": {
+    "ar": "اسم التفضيل",
+    "en": "Elative"
+   },
+   "beneath": [
+    "Bare elative",
+    "Elative with the article",
+    "Annexed elative"
+   ],
+   "question_en": "Elatives by their state",
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "nahw:124",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "اسم التفضيل المجرد من أل والإضافة",
+   "en": "Bare elative",
+   "parent": {
+    "ar": "أحوال اسم التفضيل",
+    "en": "Elatives: bare, with the article, or annexed"
+   },
+   "beneath": [],
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "nahw:125",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "اسم التفضيل المقترن بأل",
+   "en": "Elative with the article",
+   "parent": {
+    "ar": "أحوال اسم التفضيل",
+    "en": "Elatives: bare, with the article, or annexed"
+   },
+   "beneath": [],
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "nahw:559",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "اسم التفضيل المضاف",
+   "en": "Annexed elative",
+   "parent": {
+    "ar": "أحوال اسم التفضيل",
+    "en": "Elatives: bare, with the article, or annexed"
+   },
+   "beneath": [
+    "Elatives annexed to definite or indefinite nouns"
+   ],
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "nahw:560",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المضاف إليه معرفة أو نكرة",
+   "en": "Elatives annexed to definite or indefinite nouns",
+   "parent": {
+    "ar": "اسم التفضيل المضاف",
+    "en": "Annexed elative"
+   },
+   "beneath": [
+    "Elative annexed to an indefinite",
+    "Elative annexed to a definite"
+   ],
+   "question_en": "Annexed elatives by the annexed noun",
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "nahw:126",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "اسم التفضيل المضاف إلى نكرة",
+   "en": "Elative annexed to an indefinite",
+   "parent": {
+    "ar": "المضاف إليه معرفة أو نكرة",
+    "en": "Elatives annexed to definite or indefinite nouns"
+   },
+   "beneath": [],
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "nahw:127",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "اسم التفضيل المضاف إلى معرفة",
+   "en": "Elative annexed to a definite",
+   "parent": {
+    "ar": "المضاف إليه معرفة أو نكرة",
+    "en": "Elatives annexed to definite or indefinite nouns"
+   },
+   "beneath": [],
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "nahw:129",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام المشتق غير العامل",
+   "en": "Nouns of time, place and instrument",
+   "parent": {
+    "ar": "المشتق غير الجاري مجرى الفعل",
+    "en": "Non-verb-like derivative"
+   },
+   "beneath": [
+    "Nouns of time and place",
+    "Noun of instrument"
+   ],
+   "question_en": "Non-verb-like derivatives by kind",
+   "i": 40
+  }
+ ]
+}

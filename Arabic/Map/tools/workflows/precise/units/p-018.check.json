@@ -1,0 +1,40 @@
+{
+ "verdicts": [
+  {
+   "id": "nahw:41",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'a single word' names المفرد the way the fixed name 'Single word' and the kind beneath this row ('Single-word proper noun') do, so the same notion is named the same way on the card; the change swaps one word, keeps the sentence's shape, and is not a fancier synonym.",
+   "better": ""
+  },
+  {
+   "id": "nahw:43",
+   "field": "question_en",
+   "ok": true,
+   "reason": "The row heading and the card's division already say 'Type of compounding' for نوع التركيب; the statement now names that notion the same way, and 'kind' no longer collides with the map's own word for a concept. The statement keeps its shape ('Compound proper nouns by ...').",
+   "better": ""
+  },
+  {
+   "id": "nahw:48",
+   "field": "criterion_en",
+   "ok": false,
+   "reason": "'content' is vague and needs replacing, but 'defines the three by their opening word and their meaning' is not what 9904 says: it defines the kunya by its opening word (ما صدر بأب أو أم), the epithet by its meaning (ما أشعر برفعة المسمى أو ضعته), and the given name only by exclusion (ما ليس بكنية ولا لقب). Read as written, each of the three would be defined by both features. The Arabic parenthetical gives exactly the two definitions, so the English should too.",
+   "better": "by naming type: given name, kunya, epithet (9904 defines the kunya by its opening word and the epithet by its meaning)"
+  },
+  {
+   "id": "nahw:59",
+   "field": "en",
+   "ok": true,
+   "reason": "'one' stood as a vague noun; 'form' (لفظ) is the word the heading ('Form variation with number and gender'), the criterion and the page already use, and the sibling now reads in parallel. Name stays singular and about the same length.",
+   "better": ""
+  },
+  {
+   "id": "nahw:60",
+   "field": "en",
+   "ok": true,
+   "reason": "'one form for all' is the page's own wording ('One form for all') and the direct contrast to the sibling's 'one form per number and gender'; smallest change, nothing else touched.",
+   "better": ""
+  }
+ ],
+ "missed": []
+}

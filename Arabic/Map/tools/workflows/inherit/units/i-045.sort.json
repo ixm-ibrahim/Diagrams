@@ -1,0 +1,46 @@
+{
+ "unit": "i-045",
+ "owner": "irab:298",
+ "moves": [
+  {
+   "ruling": "اضافه-اسم-تفضيل-الي-معرفه",
+   "from": "irab:298",
+   "to": "irab:300",
+   "action": "push",
+   "why": "Its whole content is that the elative annexed to a definite noun is a true (semantic) annexation, 'not a verbal one'. It names the kind and says nothing that holds of false annexation; it is a ruling of True annexation about what falls under it (a derived adjective whose annexation is nevertheless true)."
+  },
+  {
+   "ruling": "حروف-مقدره-في-اضافه",
+   "from": "irab:298",
+   "to": "irab:300",
+   "action": "push",
+   "why": "The implied preposition (من، في، اللام) is the mark of true annexation: the kind's own page defines it by 'implies a preposition', and the books attach the three meanings to the pure annexation, while a verb-like adjective annexed to its complement (الضارب زيدٍ) implies no preposition and gives only lightening. Left on the owner, False annexation would inherit a rule the books deny it."
+  },
+  {
+   "ruling": "معاني-اضافه",
+   "from": "irab:298",
+   "to": "irab:300",
+   "action": "push",
+   "why": "The same content as the implied prepositions, with their frequency (the lām most often, من often, في rarely). These senses are those of the pure annexation only, so it goes down with the implied prepositions."
+  },
+  {
+   "ruling": "تخصيص-نكره",
+   "from": "irab:298",
+   "to": "irab:300",
+   "action": "push",
+   "why": "Specification of the indefinite is the effect that true annexation gives (its page: 'definiteness or specification'); false annexation gives neither definiteness nor specification, only lightening (the annexed adjective stays indefinite: رُبَّ راجينا عظيمِ الأمل). The property holds of one kind only."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The three meanings of annexation (اللام، من، في), which the owner's page leaves to the syntax outline, divide true annexation only: the books split the pure annexation by its implied preposition, and a verb-like adjective annexed to its complement implies none. If that division is attached to the annexation node as a sibling classification, it belongs beneath True annexation (irab:300), not beside this classification."
+  },
+  {
+   "note": "The always-annexed nouns (ما يلزم الإضافة), divided by the ruling's own wording into those annexed to a single word (كلا، كلتا، كل، بعض، عند…) and those annexed to a sentence (حيث، إذ، إذا), are all true annexations: none of them is a verb-like adjective, and a false annexation is never to a sentence. A classification of annexed nouns by whether the second term is a word or a sentence would sit beneath True annexation. The rulings on these words (كلتا وكلا, ما يضاف إلى الجملة وجوبا وجوازا, الإضافة إلى الجمل, ما يلزم الإضافة) were left on the owner only because their wording names the words, not the kind."
+  },
+  {
+   "note": "The two rulings on separating the two terms (permitted in ordinary speech; restricted to poetry) are stated for annexation as a whole and stay, but their cases fall on different sides of this division: a verbal noun annexed to its agent and separated by its object is a true annexation, while a participle annexed to its object and separated by its second object is a false one. If the cases are ever sorted, they split between the two kinds."
+  }
+ ],
+ "stays": 22
+}

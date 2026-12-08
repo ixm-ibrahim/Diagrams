@@ -1,0 +1,744 @@
+{
+ "unit": "v-013",
+ "changes": [
+  {
+   "id": "nahw:565",
+   "ar": "المفعول المطلق باعتبار موافقة لفظ الفعل",
+   "field": "question_en",
+   "before": "Absolute objects by wording",
+   "after": "Absolute objects by match with the verb's wording",
+   "why": "Added, the word the skeptic found that I missed. The statement drops موافقة (question_ar: باعتبار موافقة لفظ الفعل), so 'by wording' only gestures: a student cannot tell whose wording is compared with what, and may read it as how the object itself is worded; the glossary's note on this very node records the same fault when the node name dropped موافقة. Restoring the heading's own words ('Match with the verb's wording') keeps the 'Absolute objects by <heading>' shape of its sisters ('by function', 'by versatility') and introduces no new term; 'wording' is the map's exact word for لفظ and stays, and 'agreement' is not free for موافقة now that 'Agreement features of the noun' is fixed.",
+   "units": [
+    "p-030"
+   ],
+   "context": {
+    "id": "nahw:565",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Object > Absolute object",
+    "node": {
+     "id": "nahw:565",
+     "en": "Match with the verb's wording",
+     "ar": "المفعول المطلق باعتبار موافقة لفظ الفعل",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Match with the verb's wording",
+     "ar": "المفعول المطلق باعتبار موافقة لفظ الفعل",
+     "question_en": "Absolute objects by wording",
+     "question_ar": "المفعول المطلق باعتبار موافقة لفظ الفعل",
+     "criterion_en": "whether the verbal noun matches its verb in wording (قتلته قتلاً) or only in meaning (جلست قعوداً)",
+     "criterion_ar": "موافقة المصدر لفظَ فعله، أو معناه دون لفظه (11371)"
+    },
+    "kinds": [
+     {
+      "id": "nahw:566",
+      "en": "Cognate absolute object",
+      "ar": "المصدر اللفظي",
+      "page": "The absolute object whose wording is its verb's: قتلته قتلاً."
+     },
+     {
+      "id": "nahw:567",
+      "en": "Non-cognate absolute object",
+      "ar": "المصدر المعنوي",
+      "page": "The absolute object that matches its verb in meaning but not in wording: جلست قعوداً، قمت وقوفاً."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:583",
+   "ar": "المصدر المتصرف وغير المتصرف",
+   "field": "criterion_en",
+   "before": "whether the verbal noun may leave the accusative for another position (doer, subject and the rest) or always stays accusative (سبحان، معاذ، لبيك)",
+   "after": "whether the verbal noun may leave the accusative for another inflectional position (doer, subject and the rest) or always stays accusative (سبحان، معاذ، لبيك)",
+   "why": "Kept, accepted by the skeptic. The Arabic is غيره من مواقع الإعراب, the notion whose fixed name is 'Inflectional position' (محل من الإعراب); a bare 'position' could be read as word order. One word added, nothing swapped; 'leave the accusative', 'stays accusative', 'doer' and 'subject' are exact and stay.",
+   "units": [
+    "p-030"
+   ],
+   "context": {
+    "id": "nahw:583",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Object > Absolute object",
+    "node": {
+     "id": "nahw:583",
+     "en": "Absolute object versatility",
+     "ar": "المصدر المتصرف وغير المتصرف",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Absolute object versatility",
+     "ar": "المصدر المتصرف وغير المتصرف",
+     "question_en": "Absolute objects by versatility: whether the verbal noun can leave the accusative",
+     "question_ar": "المفعول المطلق باعتبار تصرفه",
+     "criterion_en": "whether the verbal noun may leave the accusative for another position (doer, subject and the rest) or always stays accusative (سبحان، معاذ، لبيك)",
+     "criterion_ar": "ما يتصرف فيخرج عن النصب على المصدرية إلى غيره من مواقع الإعراب (فاعلًا ومبتدأً وغيرهما)، وما يلازم النصب على المصدرية (سبحان، معاذ، لبيك)"
+    },
+    "kinds": [
+     {
+      "id": "nahw:584",
+      "en": "Versatile verbal noun",
+      "ar": "المصدر المتصرف",
+      "page": "A verbal noun that leaves the accusative of the absolute object for other positions (ضربٌ as doer, subject, object)."
+     },
+     {
+      "id": "nahw:585",
+      "en": "Non-versatile verbal noun",
+      "ar": "المصدر غير المتصرف",
+      "page": "A verbal noun that never leaves the accusative of the absolute object: سبحانَ، معاذَ، لبيكَ، سعديكَ، حنانيكَ."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:314",
+   "ar": "ظرف الزمان",
+   "field": "criterion_en",
+   "before": "By being vague or specified (timed)",
+   "after": "by being vague or specific (timed)",
+   "why": "Added at the skeptic's finding, which is right under the test: مختص is 'specific', the word the kind 'Specific adverb of time' already carries, while 'specified' names the act of specifying rather than the adverb's quality, so one notion was named two ways in one card (the same test as 'plain'/'pure' below); 'vague or specific' is also the parallel adjective pair. The stray capital 'By' is lowered to 'by' in the same field, as every sibling criterion opens.",
+   "units": [
+    "p-031"
+   ],
+   "context": {
+    "id": "nahw:314",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Object > Adverbial object (adverb of time or place) > Setting (time or place)",
+    "node": {
+     "id": "nahw:314",
+     "en": "Adverb of time",
+     "ar": "ظرف الزمان",
+     "type": "kind",
+     "page": "Any time-noun may be adverbial (المبهم والمختص alike); its vagueness is the axis below.",
+     "division_en": "Vagueness"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Vagueness",
+     "ar": "ظرف الزمان المبهم والمختص",
+     "question_en": "Time-adverbs by vagueness",
+     "question_ar": "ظرف الزمان باعتبار الإبهام والاختصاص",
+     "criterion_en": "By being vague or specified (timed)",
+     "criterion_ar": "باعتبار الإبهام والاختصاص (التوقيت)"
+    },
+    "kinds": [
+     {
+      "id": "nahw:316",
+      "en": "Vague adverb of time",
+      "ar": "ظرف الزمان المبهم",
+      "page": "ما دل على زمن غير مقدر (وقت، حين، زمن) and does not answer متى or كم; includes the time-nouns annexed to clauses (إذ، إذ"
+     },
+     {
+      "id": "nahw:317",
+      "en": "Specific adverb of time",
+      "ar": "ظرف الزمان المختص (المؤقت)",
+      "page": "ما دل على زمن مقدر: by annexation (يوم الجمعة), by description (يوما طويلا) or by number (يومين: المعدود)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:327",
+   "ar": "أقسام المنادى",
+   "field": "question_en",
+   "before": "Vocatives by kind",
+   "after": "Vocatives by form and definiteness",
+   "why": "'by kind' names no criterion (every classification sorts into kinds), so a student learns nothing of how the vocatives are sorted. The row's own heading 'Form and definiteness' and its criterion 'single or annexed, then definite or intended' already name it exactly; the statement now says the same notion the same way, parallel to the sister row 'Vocatives by the purpose of the call'. Skeptic agreed.",
+   "units": [
+    "p-031"
+   ],
+   "context": {
+    "id": "nahw:327",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Vocative",
+    "node": {
+     "id": "nahw:327",
+     "en": "Form and definiteness",
+     "ar": "أقسام المنادى",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Form and definiteness",
+     "ar": "أقسام المنادى",
+     "question_en": "Vocatives by kind",
+     "question_ar": "المنادى باعتبار نوعه",
+     "criterion_en": "by being single or annexed, then definite or intended",
+     "criterion_ar": "باعتبار الإفراد والإضافة ثم التعريف والقصد"
+    },
+    "kinds": [
+     {
+      "id": "nahw:328",
+      "en": "Single-word definite vocative",
+      "ar": "المنادى المفرد العلم (المفرد المعرفة)",
+      "page": "The single-word definite vocative (يا زيدُ), built on its nominative sign (11371, 3284, 9904)."
+     },
+     {
+      "id": "nahw:329",
+      "en": "Intended indefinite vocative",
+      "ar": "النكرة المقصودة",
+      "page": "Becomes definite by the call."
+     },
+     {
+      "id": "nahw:330",
+      "en": "Unintended indefinite vocative",
+      "ar": "النكرة غير المقصودة",
+      "page": "The indefinite vocative not addressed to a particular person (يا رجلاً خذ بيدي), in the accusative (11371, 3284, 9904)."
+     },
+     {
+      "id": "nahw:331",
+      "en": "Annexed vocative",
+      "ar": "المنادى المضاف",
+      "page": "Including المنادى المضاف إلى ياء المتكلم. No separate index id for the general kind (the index names it only inside اسم "
+     },
+     {
+      "id": "nahw:332",
+      "en": "Vocative resembling the annexed",
+      "ar": "المنادى الشبيه بالمضاف",
+      "page": "The vocative that has a complement completing its meaning (يا طالعاً جبلاً), in the accusative (11371, 3284, 9904)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:333",
+   "ar": "أغراض النداء",
+   "field": "criterion_en",
+   "before": "by whether the call is plain or made for help, lament or wonder",
+   "after": "by whether the call is pure or made for help, lament or wonder",
+   "why": "محض is 'pure', the word the kind name 'Pure vocative' already uses; 'plain' named the same notion a second way in one card. One word swapped, the three other purposes and the sentence's shape kept. Skeptic agreed.",
+   "units": [
+    "p-031"
+   ],
+   "context": {
+    "id": "nahw:333",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Vocative",
+    "node": {
+     "id": "nahw:333",
+     "en": "Purpose of the call",
+     "ar": "أغراض النداء",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Purpose of the call",
+     "ar": "أغراض النداء",
+     "question_en": "Vocatives by the purpose of the call",
+     "question_ar": "المنادى باعتبار الغرض من ندائه",
+     "criterion_en": "by whether the call is plain or made for help, lament or wonder",
+     "criterion_ar": "باعتبار الغرض من النداء: محض أو استغاثة أو ندبة أو تعجب"
+    },
+    "kinds": [
+     {
+      "id": "nahw:334",
+      "en": "Pure vocative",
+      "ar": "المنادى المحض",
+      "page": "The ordinary call (يا زيدُ): the vocative made for nothing beyond addressing; the base the remaining three purposes modi"
+     },
+     {
+      "id": "nahw:335",
+      "en": "Vocative of appeal for help",
+      "ar": "المستغاث",
+      "page": "الاستغاثة: يا لَزيدٍ لعمرٍو; the lām on المستغاث and on المستغاث من أجله."
+     },
+     {
+      "id": "nahw:336",
+      "en": "Vocative of lament",
+      "ar": "المندوب",
+      "page": "الندبة: وا زيداه; the alif and hāʾ of lament."
+     },
+     {
+      "id": "nahw:337",
+      "en": "Vocative of wonder",
+      "ar": "المنادى المتعجب منه",
+      "page": "يا لَلماءِ: wonder in the form of the call for help."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:355",
+   "ar": "الحال الحقيقية والسببية",
+   "field": "en",
+   "before": "Whose state it shows",
+   "after": "Whose state it describes",
+   "why": "'shows' is on the vague list; the verb in the books is تبيّن (3284: «تبين هيئة صاحبها»), which the parent heading 'The state it describes' already renders as 'describes', so the same verb is named the same way; one word swapped, the heading stays a noun phrase beside 'Timing of the state'. Kept: the skeptic agreed, and p-033 proposes the identical change for this node.",
+   "units": [
+    "p-032"
+   ],
+   "context": {
+    "id": "nahw:355",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Circumstantial accusative > The state it describes",
+    "node": {
+     "id": "nahw:355",
+     "en": "Whose state it shows",
+     "ar": "الحال الحقيقية والسببية",
+     "type": "axis",
+     "page": "3284: «الحال الحقيقية: وهي التي تبين هيئة صاحبها»; «الحال السببية: وهي ما تبين هيئة ما يحمل ضميرا يعود إلى صاحبها» (parallel to النعت الحقيقي والسببي)."
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Whose state it shows",
+     "ar": "الحال الحقيقية والسببية",
+     "question_en": "Circumstantial accusative by whose state it shows",
+     "question_ar": "الحال باعتبار ما تبينه من هيئة",
+     "criterion_en": "by showing the state of its owner or of something connected to it",
+     "criterion_ar": "باعتبار بيان هيئة صاحبها أو هيئة ما يتعلق به"
+    },
+    "kinds": [
+     {
+      "id": "nahw:356",
+      "en": "True circumstantial accusative",
+      "ar": "الحال الحقيقية",
+      "page": "Shows the state of its own owner (3284)."
+     },
+     {
+      "id": "nahw:357",
+      "en": "Causal circumstantial accusative",
+      "ar": "الحال السببية",
+      "page": "Shows the state of something carrying a pronoun referring to the owner (3284)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:342",
+   "ar": "الحال المفردة والجملة وشبهها",
+   "field": "criterion_en",
+   "before": "by whether the circumstantial accusative is a word, a clause or a phrase",
+   "after": "by whether the circumstantial accusative is a single word, a clause or a quasi-sentence",
+   "why": "'phrase' stood for شبه الجملة, whose fixed name is 'quasi-sentence' ('phrase' stays only in 'prepositional phrase'), and 'a word' stood for المفرد, whose fixed name is 'Single word' (a clause is also made of words); the criterion now names the three kinds beneath it ('Single-word', 'Clausal', 'Quasi-sentence circumstantial accusative') as they are named and matches the parent statement. Kept: the skeptic agreed.",
+   "units": [
+    "p-032"
+   ],
+   "context": {
+    "id": "nahw:342",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Circumstantial accusative > Form of the circumstantial accusative",
+    "node": {
+     "id": "nahw:342",
+     "en": "Form",
+     "ar": "الحال المفردة والجملة وشبهها",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Form",
+     "ar": "الحال المفردة والجملة وشبهها",
+     "question_en": "Circumstantial accusative by form",
+     "question_ar": "الحال باعتبار صورتها",
+     "criterion_en": "by whether the circumstantial accusative is a word, a clause or a phrase",
+     "criterion_ar": "باعتبار الإفراد والجملة وشبه الجملة"
+    },
+    "kinds": [
+     {
+      "id": "nahw:343",
+      "en": "Single-word circumstantial accusative",
+      "ar": "الحال المفردة",
+      "page": "The derived (or interpreted) single word."
+     },
+     {
+      "id": "nahw:344",
+      "en": "Clausal circumstantial accusative",
+      "ar": "الحال الجملة",
+      "page": "The clause with its الرابط (الواو، الضمير); the clause's position is the inflection outline's."
+     },
+     {
+      "id": "nahw:345",
+      "en": "Quasi-sentence circumstantial accusative",
+      "ar": "الحال شبه الجملة",
+      "page": "The adverb or prepositional phrase as circumstantial accusative."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:612",
+   "ar": "الحال باعتبار لفظها",
+   "field": "criterion_en",
+   "before": "each sorts the circumstantial accusative by the expression that stands as it, not by the state it describes nor by what it is mentioned for",
+   "after": "each sorts the circumstantial accusative by the expression that stands as it, not by the state it describes nor by the purpose of mentioning it",
+   "why": "'what it is mentioned for' only gestures at الغرض من ذكرها, whose exact noun is 'purpose'. Amended to the skeptic's wording: the sister row nahw:614's own criterion already says 'the purpose of mentioning it' and p-033 renames that heading 'Purpose of mentioning it', so the same notion is named the same way, and it is a smaller change than my 'the purpose for which it is mentioned'.",
+   "units": [
+    "p-032"
+   ],
+   "context": {
+    "id": "nahw:612",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Circumstantial accusative",
+    "node": {
+     "id": "nahw:612",
+     "en": "Form of the circumstantial accusative",
+     "ar": "الحال باعتبار لفظها",
+     "type": "axis",
+     "page": "Heading on the user's model 'Form of the noun' (الاسم باعتبار لفظه); the books name no such chapter, so the Arabic is the plain division idiom. The pairing is the books' own: every circumstantial accusative is a وصف in meaning, explicit or interpreted, and the two interpreted cases are exactly these two rows, the clause and quasi-sentence standing in the pla"
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Form of the circumstantial accusative",
+     "ar": "الحال باعتبار لفظها",
+     "question_en": "The classifications of the circumstantial accusative by the expression that stands as it: a single word, a clause or a quasi-sentence; and, for the single word, a derived word or a primitive",
+     "question_ar": "",
+     "criterion_en": "each sorts the circumstantial accusative by the expression that stands as it, not by the state it describes nor by what it is mentioned for",
+     "criterion_ar": "كلٌّ منهما يقسّم الحال باعتبار لفظها لا معناها: أمفردةٌ هي أم جملةٌ أم شبهُ جملة، وإن كانت مفردةً أمشتقةٌ هي أم جامدة"
+    },
+    "kinds": [
+     {
+      "id": "nahw:342",
+      "en": "Form",
+      "ar": "الحال المفردة والجملة وشبهها",
+      "page": ""
+     },
+     {
+      "id": "nahw:352",
+      "en": "Derivation",
+      "ar": "الحال المشتقة والجامدة",
+      "page": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:613",
+   "ar": "الحال باعتبار الهيئة التي تبيِّنها",
+   "field": "question_en",
+   "before": "The classifications of the circumstantial accusative by the state (الهيئة) it describes: whether that state passes or is permanent, whether it holds at the time of its governor or is anticipated for later, and whether it is the owner's own state or that of something connected to the owner",
+   "after": "The classifications of the circumstantial accusative by the state (الهيئة) it describes: whether that state is transient or permanent, whether it holds at the time of its governor or is anticipated for later, and whether it is the owner's own state or that of a noun connected to the owner",
+   "why": "'passes' is an everyday verb where the kinds' own names exist ('Transient' and 'Permanent circumstantial accusative', the row 'Transience'), so 'transient or permanent' names both. 'something' names nothing: what the causal kind describes is a noun carrying a pronoun that refers back to the owner (3284: «ما يحمل ضميرا يعود إلى صاحبها»), so 'a noun' is exact. Amended to the skeptic's wording: 'a noun connected to the owner' is the whole fix, keeps the third clause as short as its two siblings, follows the criterion_ar (لما يتعلق به) and names the notion as the sister row nahw:355's criterion does in p-033 ('a noun connected to it'); my 'a noun bearing a pronoun that refers to the owner' rewrote the phrase into the book's definition, more than the smallest change.",
+   "units": [
+    "p-032"
+   ],
+   "context": {
+    "id": "nahw:613",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Circumstantial accusative",
+    "node": {
+     "id": "nahw:613",
+     "en": "The state it describes",
+     "ar": "الحال باعتبار الهيئة التي تبيِّنها",
+     "type": "axis",
+     "page": "The three rows say so themselves: 'by whether the state passes or is permanent', 'Timing of the state', 'Whose state it shows'; each asks about the هيئة the حال names (its duration, its time, its subject) and nothing about the wording or the point of saying it. The Arabic avoids 'معناها', which in the grammarians' idiom is broad enough to claim the purpose r"
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "The state it describes",
+     "ar": "الحال باعتبار الهيئة التي تبيِّنها",
+     "question_en": "The classifications of the circumstantial accusative by the state (الهيئة) it describes: whether that state passes or is permanent, whether it holds at the time of its governor or is anticipated for later, and whether it is the owner's own state or that of something connected to the owner",
+     "question_ar": "",
+     "criterion_en": "each sorts the circumstantial accusative by a property of the state itself: how long it lasts, when it holds, whose it is",
+     "criterion_ar": "كلٌّ منها يقسّم الحال باعتبار الهيئة التي تدل عليها لا باعتبار لفظها ولا الغرض من ذكرها: أتنتقل الهيئة أم تثبت، وأتقارن عاملَها أم تُقدَّر بعده، وألصاحب الحال هي أم لما يتعلق به"
+    },
+    "kinds": [
+     {
+      "id": "nahw:349",
+      "en": "Transience",
+      "ar": "الحال المنتقلة والثابتة",
+      "page": ""
+     },
+     {
+      "id": "nahw:568",
+      "en": "Timing of the state",
+      "ar": "الحال باعتبار زمانها",
+      "page": ""
+     },
+     {
+      "id": "nahw:355",
+      "en": "Whose state it shows",
+      "ar": "الحال الحقيقية والسببية",
+      "page": "3284: «الحال الحقيقية: وهي التي تبين هيئة صاحبها»; «الحال السببية: وهي ما تبين هيئة ما يحمل ضميرا يعود إلى صاحبها» (para"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:613",
+   "ar": "الحال باعتبار الهيئة التي تبيِّنها",
+   "field": "criterion_en",
+   "before": "each sorts the circumstantial accusative by a property of the state itself: how long it lasts, when it holds, whose it is",
+   "after": "each sorts the circumstantial accusative by a property of the state itself: whether it is transient, when it holds, whose it is",
+   "why": "الانتقال والثبوت is not a duration: 'how long it lasts' sends a student to a scale, while the division is the pair transient/permanent (a permanent state is one that does not change, not one that lasts long); 'whether it is transient' names the kind by its own name and keeps the three indirect questions (whether / when / whose) parallel. Kept: the skeptic agreed.",
+   "units": [
+    "p-032"
+   ],
+   "context": {
+    "id": "nahw:613",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Circumstantial accusative",
+    "node": {
+     "id": "nahw:613",
+     "en": "The state it describes",
+     "ar": "الحال باعتبار الهيئة التي تبيِّنها",
+     "type": "axis",
+     "page": "The three rows say so themselves: 'by whether the state passes or is permanent', 'Timing of the state', 'Whose state it shows'; each asks about the هيئة the حال names (its duration, its time, its subject) and nothing about the wording or the point of saying it. The Arabic avoids 'معناها', which in the grammarians' idiom is broad enough to claim the purpose r"
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "The state it describes",
+     "ar": "الحال باعتبار الهيئة التي تبيِّنها",
+     "question_en": "The classifications of the circumstantial accusative by the state (الهيئة) it describes: whether that state passes or is permanent, whether it holds at the time of its governor or is anticipated for later, and whether it is the owner's own state or that of something connected to the owner",
+     "question_ar": "",
+     "criterion_en": "each sorts the circumstantial accusative by a property of the state itself: how long it lasts, when it holds, whose it is",
+     "criterion_ar": "كلٌّ منها يقسّم الحال باعتبار الهيئة التي تدل عليها لا باعتبار لفظها ولا الغرض من ذكرها: أتنتقل الهيئة أم تثبت، وأتقارن عاملَها أم تُقدَّر بعده، وألصاحب الحال هي أم لما يتعلق به"
+    },
+    "kinds": [
+     {
+      "id": "nahw:349",
+      "en": "Transience",
+      "ar": "الحال المنتقلة والثابتة",
+      "page": ""
+     },
+     {
+      "id": "nahw:568",
+      "en": "Timing of the state",
+      "ar": "الحال باعتبار زمانها",
+      "page": ""
+     },
+     {
+      "id": "nahw:355",
+      "en": "Whose state it shows",
+      "ar": "الحال الحقيقية والسببية",
+      "page": "3284: «الحال الحقيقية: وهي التي تبين هيئة صاحبها»; «الحال السببية: وهي ما تبين هيئة ما يحمل ضميرا يعود إلى صاحبها» (para"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:349",
+   "ar": "الحال المنتقلة والثابتة",
+   "field": "criterion_en",
+   "before": "by whether the state passes or is permanent",
+   "after": "by whether the state is transient or permanent",
+   "why": "'passes' is the everyday verb where the kind's own term exists ('Transient circumstantial accusative', الحال المنتقلة); 'transient or permanent' names both kinds and is parallel, one word swapped, consistent with the parent statement. Kept: the skeptic agreed.",
+   "units": [
+    "p-032"
+   ],
+   "context": {
+    "id": "nahw:349",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Circumstantial accusative > The state it describes",
+    "node": {
+     "id": "nahw:349",
+     "en": "Transience",
+     "ar": "الحال المنتقلة والثابتة",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Transience",
+     "ar": "الحال المنتقلة والثابتة",
+     "question_en": "Circumstantial accusative by transience",
+     "question_ar": "الحال باعتبار الانتقال والثبوت",
+     "criterion_en": "by whether the state passes or is permanent",
+     "criterion_ar": "باعتبار الانتقال والثبوت"
+    },
+    "kinds": [
+     {
+      "id": "nahw:350",
+      "en": "Transient circumstantial accusative",
+      "ar": "الحال المنتقلة",
+      "page": "The usual case: a state that passes."
+     },
+     {
+      "id": "nahw:351",
+      "en": "Permanent circumstantial accusative",
+      "ar": "الحال الثابتة (اللازمة)",
+      "page": "The three instances where the state is permanent (المؤكدة، ما دل على خلقة…)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:612",
+   "ar": "الحال باعتبار لفظها",
+   "field": "question_en",
+   "before": "The classifications of the circumstantial accusative by the expression that stands as it: a single word, a clause or a quasi-sentence; and, for the single word, a derived word or a primitive",
+   "after": "The classifications of the circumstantial accusative by the expression that stands as it: a single word, a clause or a quasi-sentence; and, for the single word, a derived word or a non-derived word",
+   "why": "Added from the skeptic's missed list, rightly: 'primitive' is Wright's word for الجامد, which the glossary rejects as unclear to a beginner (الجامد → 'Non-derived noun'; الحال الجامدة → 'Non-derived circumstantial accusative'), and the kind beneath this row is 'Non-derived circumstantial accusative', so the statement calls the notion what the kind is called; p-053 makes the same replacement for the noun. One word swapped.",
+   "units": [
+    "p-032"
+   ],
+   "context": {
+    "id": "nahw:612",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Circumstantial accusative",
+    "node": {
+     "id": "nahw:612",
+     "en": "Form of the circumstantial accusative",
+     "ar": "الحال باعتبار لفظها",
+     "type": "axis",
+     "page": "Heading on the user's model 'Form of the noun' (الاسم باعتبار لفظه); the books name no such chapter, so the Arabic is the plain division idiom. The pairing is the books' own: every circumstantial accusative is a وصف in meaning, explicit or interpreted, and the two interpreted cases are exactly these two rows, the clause and quasi-sentence standing in the pla"
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Form of the circumstantial accusative",
+     "ar": "الحال باعتبار لفظها",
+     "question_en": "The classifications of the circumstantial accusative by the expression that stands as it: a single word, a clause or a quasi-sentence; and, for the single word, a derived word or a primitive",
+     "question_ar": "",
+     "criterion_en": "each sorts the circumstantial accusative by the expression that stands as it, not by the state it describes nor by what it is mentioned for",
+     "criterion_ar": "كلٌّ منهما يقسّم الحال باعتبار لفظها لا معناها: أمفردةٌ هي أم جملةٌ أم شبهُ جملة، وإن كانت مفردةً أمشتقةٌ هي أم جامدة"
+    },
+    "kinds": [
+     {
+      "id": "nahw:342",
+      "en": "Form",
+      "ar": "الحال المفردة والجملة وشبهها",
+      "page": ""
+     },
+     {
+      "id": "nahw:352",
+      "en": "Derivation",
+      "ar": "الحال المشتقة والجامدة",
+      "page": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:352",
+   "ar": "الحال المشتقة والجامدة",
+   "field": "criterion_en",
+   "before": "by whether the circumstantial accusative is a derived word or a primitive",
+   "after": "by whether the circumstantial accusative is a derived word or a non-derived word",
+   "why": "Added from the skeptic's missed list, rightly: the same word, 'primitive', the rejected rendering of الجامد; the row's kinds are 'Derived circumstantial accusative' and 'Non-derived circumstantial accusative', so the criterion names them as they are named. One word swapped, the pair stays parallel.",
+   "units": [
+    "p-032"
+   ],
+   "context": {
+    "id": "nahw:352",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Circumstantial accusative > Form of the circumstantial accusative",
+    "node": {
+     "id": "nahw:352",
+     "en": "Derivation",
+     "ar": "الحال المشتقة والجامدة",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Derivation",
+     "ar": "الحال المشتقة والجامدة",
+     "question_en": "Circumstantial accusative by derivation",
+     "question_ar": "الحال باعتبار الاشتقاق والجمود",
+     "criterion_en": "by whether the circumstantial accusative is a derived word or a primitive",
+     "criterion_ar": "باعتبار الاشتقاق والجمود"
+    },
+    "kinds": [
+     {
+      "id": "nahw:353",
+      "en": "Derived circumstantial accusative",
+      "ar": "الحال المشتقة",
+      "page": "The default: a descriptive."
+     },
+     {
+      "id": "nahw:354",
+      "en": "Non-derived circumstantial accusative",
+      "ar": "الحال الجامدة",
+      "page": "The primitive interpreted as a descriptive, or allowed bare (المسعرة، المؤولة بمشتق)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:338",
+   "ar": "الترخيم",
+   "field": "criterion_en",
+   "before": "by whether its ending is truncated (the books' term المنادى المرخم)",
+   "after": "by whether its end is truncated (the books' term المنادى المرخم)",
+   "why": "Added from the skeptic's missed list, rightly: 'ending' in this map means the case or vowel ending (the glossary says so where it renamed 'Nouns by ending' over the same collision), and truncation does not delete that: it deletes the end of the word itself, آخر المنادى (its last letter, two letters, or the second element of a mixed compound: يا حارِ from حارث, يا منصُ from منصور), as the kind's own page says ('whose end is dropped'). A student reading 'ending' would learn the wrong notion; 'end' is the books' آخر. One word swapped.",
+   "units": [
+    "p-032"
+   ],
+   "context": {
+    "id": "nahw:338",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Vocative",
+    "node": {
+     "id": "nahw:338",
+     "en": "Truncation",
+     "ar": "الترخيم",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Truncation",
+     "ar": "الترخيم",
+     "question_en": "Vocatives by truncation",
+     "question_ar": "المنادى باعتبار الترخيم",
+     "criterion_en": "by whether its ending is truncated (the books' term المنادى المرخم)",
+     "criterion_ar": "باعتبار الترخيم: المرخم وغير المرخم"
+    },
+    "kinds": [
+     {
+      "id": "nahw:339",
+      "en": "Truncated vocative",
+      "ar": "المنادى المرخم",
+      "page": "The vocative whose end is dropped (ترخيم): what is dropped (المحذوف للترخيم: the final letter, or two in some instances,"
+     },
+     {
+      "id": "nahw:340",
+      "en": "Non-truncated vocative",
+      "ar": "المنادى غير المرخم",
+      "page": "The vocative kept whole; the default, defined by contrast."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:355",
+   "ar": "الحال الحقيقية والسببية",
+   "field": "question_en",
+   "before": "Circumstantial accusative by whose state it shows",
+   "after": "Circumstantial accusative by whose state it describes",
+   "why": "The same word as the heading; the statement keeps its shape. Skeptic: ok.",
+   "units": [
+    "p-033"
+   ],
+   "context": {
+    "id": "nahw:355",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Non-essential element > Circumstantial accusative > The state it describes",
+    "node": {
+     "id": "nahw:355",
+     "en": "Whose state it shows",
+     "ar": "الحال الحقيقية والسببية",
+     "type": "axis",
+     "page": "3284: «الحال الحقيقية: وهي التي تبين هيئة صاحبها»; «الحال السببية: وهي ما تبين هيئة ما يحمل ضميرا يعود إلى صاحبها» (parallel to النعت الحقيقي والسببي)."
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Whose state it shows",
+     "ar": "الحال الحقيقية والسببية",
+     "question_en": "Circumstantial accusative by whose state it shows",
+     "question_ar": "الحال باعتبار ما تبينه من هيئة",
+     "criterion_en": "by showing the state of its owner or of something connected to it",
+     "criterion_ar": "باعتبار بيان هيئة صاحبها أو هيئة ما يتعلق به"
+    },
+    "kinds": [
+     {
+      "id": "nahw:356",
+      "en": "True circumstantial accusative",
+      "ar": "الحال الحقيقية",
+      "page": "Shows the state of its own owner (3284)."
+     },
+     {
+      "id": "nahw:357",
+      "en": "Causal circumstantial accusative",
+      "ar": "الحال السببية",
+      "page": "Shows the state of something carrying a pronoun referring to the owner (3284)."
+     }
+    ]
+   }
+  }
+ ]
+}

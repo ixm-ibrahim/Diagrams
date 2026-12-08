@@ -1,0 +1,65 @@
+{
+ "outline": "syntax",
+ "owner": {
+  "id": "nahw:456",
+  "en": "Performative sentence",
+  "ar": "الجملة الإنشائية",
+  "type": "kind",
+  "page": "A sentence whose content comes about by uttering it; not true or false. 38149's flat list of ten kinds («الأمر، النهي، الاستفهام، التمني، الترجي، العقود، النداء، العرض، القسم، التعجب», named only): العقود (بعت، اشتريت) has no node (no definition, no index id); المدح والذم is added from the verb chapters (3284 treats نعم وبئس as a verb chapter); الت",
+  "rulings": []
+ },
+ "division": {
+  "id": "nahw:456",
+  "en": "Presence of a request",
+  "ar": "الإنشاء الطلبي وغير الطلبي",
+  "question_en": "Performatives by whether they demand",
+  "criterion_en": "by whether something not yet existing is demanded"
+ },
+ "kinds": [
+  {
+   "id": "nahw:458",
+   "en": "Request",
+   "ar": "الطلب",
+   "type": "kind",
+   "page": "Demanding what is not yet so; the kinds the books list (3284, 11825, 38149, 10018); its grammatical effects (جزم جواب الطلب، فاء السببية) are inflection's.",
+   "rulings": [
+    {
+     "id": "جزم-جواب-طلب",
+     "en": "Jussive of the answer to a request",
+     "ar": "جزم جواب الطلب",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يجوز في جواب غير النفي من الأشياء التي سبق ذكرها أن تجزم إذا سقطت الفاء وقصد الجزاء ولا يجوز الجزم في النفي",
+     "definition_en": "The answer to any of the above except negation may be jussive when fa is dropped and a conditional sense is intended; not allowed after negation.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "طلب-محض",
+     "en": "Pure request",
+     "ar": "الطلب المحض",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "ومعنى أن يكون الطلب محضا أن لا يكون مدلولا عليه باسم فعل ولا بلفظ الخبر",
+     "definition_en": "A request is pure when not expressed by a verbal noun or by a declarative form.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "nahw:468",
+   "en": "Non-request performative",
+   "ar": "الإنشاء غير الطلبي",
+   "type": "kind",
+   "page": "The performative sentence that does not demand something not yet obtained: wonder, praise and blame, oath (38149, 3284).",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 2,
+ "unit": "i-251"
+}

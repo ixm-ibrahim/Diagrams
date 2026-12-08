@@ -1,0 +1,63 @@
+{
+ "unit": "i-236",
+ "owner": "nahw:402",
+ "moves": [
+  {
+   "ruling": "وقوع-اسم-بعد-اداه-شرط",
+   "from": "nahw:402",
+   "to": "nahw:404",
+   "action": "push",
+   "why": "Its wording names the kind: «أدوات الشرط الجازمة لا تدخل على الأسماء». It is a rule of the jussive words only; non-jussive words such as لولا and أما take a noun directly (لولا زيدٌ، أما زيدٌ فقائم) with no verb supplied."
+  },
+  {
+   "ruling": "دخول-اداه-شرط-جازمه-علي-لم",
+   "from": "nahw:402",
+   "to": "nahw:404",
+   "action": "push",
+   "why": "Its wording names the kind («بأداة شرط جازمة») and the question it settles, which word puts the verb in the jussive when لم follows, can only arise for a word that governs the jussive. Pointer, but it may still be pushed."
+  },
+  {
+   "ruling": "تخليص-زمان-شرط-جواب-للمستقبل",
+   "from": "nahw:402",
+   "to": "nahw:404",
+   "action": "push",
+   "why": "Its wording names the kind («أدوات الشرط الجازمة تخلص زمان الشرط والجواب للمستقبل»), and it is false of most non-jussive words: لو، لولا، لوما and لمّا put the condition in the past."
+  },
+  {
+   "ruling": "اداه-شرط-داله-علي-ذات",
+   "from": "nahw:402",
+   "to": "nahw:404",
+   "action": "push",
+   "why": "Its condition, 'if the word denotes an entity', is met only by من، ما، مهما، أي, all on the jussive list; none of لو، لولا، لوما، لمّا، كلما، إذا، أما denotes an entity, so at the owner the rule is only vacuously true of the non-jussive kind. Read at the owner it would tell the student that non-jussive words can stand as subject or object."
+  },
+  {
+   "ruling": "اداه-شرط-داله-علي-حدث",
+   "from": "nahw:402",
+   "to": "nahw:404",
+   "action": "push",
+   "why": "Its condition, 'if the word denotes an event', is met only by ما، مهما، أي used of an action (ما تفعل من خير), all jussive; no non-jussive word denotes an event, so the absolute-object parsing holds for the jussive kind alone."
+  },
+  {
+   "ruling": "اداه-شرط-داله-علي-حال",
+   "from": "nahw:402",
+   "to": "nahw:404",
+   "action": "push",
+   "why": "Its condition, 'if the word denotes a state', is met only by كيفما (and أي in that sense), both jussive; no non-jussive word denotes a state, so the circumstantial parsing holds for the jussive kind alone."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The four parsing rulings (denoting an entity, an event, time or place, a state) presuppose the sibling classification of this same node, nahw:406 Part of speech (particle / vague noun / time adverb / place adverb): a conditional word has a syntactic position only when it is a noun or an adverb, and a particle (إن، إذ ما، لو، لولا، لوما، أما) has none. By their wording they belong beneath the noun kinds of that classification: entity, event and state under nahw:408 Vague noun (من، ما، مهما، أي، كيفما), time or place under nahw:409 Time adverb and nahw:410 Place adverb (متى، أيان، أين، أنى، حيثما، and the non-jussive إذا، كلما). nahw:408 already carries three rulings (حاله-اولي، حاله-ثانيه، من-وما-ومهما) that state the same content as the entity ruling (subject when the condition verb is intransitive, defective or has its object; object when the verb acts on the word itself), so the entity ruling would merge into them there. That is a move across classifications, which this unit cannot make; the push to the jussive kind is the best home available within it, and the time-or-place ruling stays at the owner because إذا and كلما on the non-jussive list are time adverbs too."
+  },
+  {
+   "note": "The ruling اعراب-ادوات-شرط (particle, vague noun, time adverb, place adverb) is the statement of that sibling classification nahw:406 itself, its four classes being exactly its four kinds. It is left at the owner as the general statement, but the user may prefer it as the division's own statement rather than a ruling of the node."
+  },
+  {
+   "note": "The two classifications do not nest: the jussive list holds particles (إن، إذ ما), vague nouns and adverbs, and the non-jussive list holds particles (لو، لولا، لوما، أما) and time adverbs (إذا، كلما، لمّا), so neither classification belongs beneath one kind of the other. Only the parsing rulings depend on part of speech."
+  },
+  {
+   "note": "Not a dependency, for the user's eye: احكام-ادوات-شرط is left at the owner although its first clause names the jussive words (all that put two verbs in the jussive are nouns except إن) because its second clause is general (every conditional word must head its sentence). If the pointer's full text is ever split, the first clause belongs at nahw:404. Likewise two pushed rulings are shared by إذا in practice (a noun after إذا also needs a supplied verb, and إذا also points to the future), but their wording names الجازمة, so they go with the jussive kind."
+  }
+ ],
+ "stays": 3
+}

@@ -1,0 +1,93 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:90",
+  "en": "Resemblance to the particle in needing a complement",
+  "ar": "ما أشبه الحرف في الافتقار",
+  "type": "kind",
+  "page": "Nouns that, like particles, need a sentence to complete them (11825: كأن يفتقر افتقاراً متأصلاً إلى جملة): the relative pronouns and the adverbs annexed only to sentences (إذ، إذا، حيث، لدن). The relatives as a noun class belong to syntax; here their محل.",
+  "rulings": []
+ },
+ "division": {
+  "id": "irab:90",
+  "en": "Complement needed",
+  "ar": "ما يُفتقر إليه",
+  "question_en": "Resemblance in needing a complement, by what is needed",
+  "criterion_en": "needs a relative clause, or needs a sentence to be annexed to"
+ },
+ "kinds": [
+  {
+   "id": "irab:92",
+   "en": "Relative pronouns",
+   "ar": "الأسماء الموصولة",
+   "type": "kind",
+   "page": "Built (except اللذان/اللتان and أي when annexed); their محل is that of a single noun (محل الموصول من الإعراب). The relatives and their صلة: syntax.",
+   "rulings": [
+    {
+     "id": "اعراب-اسماء-موصوله",
+     "en": "Inflection of relative pronouns",
+     "ar": "إعراب الأسماء الموصولة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "الأسماء الموصولة كلها مبنية ماعدا (اللَّذَانِ) و (اللَّتَانِ) فإنهما يُعرَبانِ إعرابَ المثنى أي بالألف في حالة الرفع وبالياء في حالتي النصب والجر",
+     "definition_en": "All relative nouns are indeclinable except اللذان and اللتان, which are declined like the dual: alif in the nominative, yāʾ in the accusative and genitive.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "حذف-موصول",
+     "en": "Deletion of the relative pronoun",
+     "ar": "حذف الموصول",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "لا يجوز حذف الموصول الحرفي؛ لضعف الحرف عن أن يؤثر، وهو محذوف، وأما الموصول الاسمي، فإن الكوفيين، ومعهم الأخفش، يجيزون حذفه مطلقا",
+     "definition_en": "The particle relative cannot be elided, as a particle is too weak to govern while elided; the nominal relative, the Kufans and al-Akhfash allow its elision absolutely.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اخبار-ب-ذي",
+     "en": "Predication with alladhī",
+     "ar": "الإخبار ب (الّذي)",
+     "group": "topic",
+     "books": 3,
+     "definition_ar": "هذا الباب وضعه النحويون لامتحان الطالب وتدريبه، فجيء بالذي واجعله مبتدأ واجعل ذلك الاسم خبرا عن الذي وخذ الجملة التي كان فيها ذلك الاسم فوسطها بين الذي وبين خبره واجعل الجملة صلة الذي",
+     "definition_en": "An exercise chapter devised by grammarians: take alladhi as subject, make the noun its predicate, insert the original clause as the relative clause between them, with a pronoun replacing the noun.",
+     "cases": 1,
+     "sub_rulings": 3,
+     "pointer": false,
+     "also": [
+      "Predication with alladhī and the article"
+     ]
+    },
+    {
+     "id": "ما-اسميه",
+     "en": "Nominal mā",
+     "ar": "(ما) الاسميّة",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "و(ما) الاسميّة: موصولة، واستفهاميّة، وشرطيّة، وموصوفة، وتامّة بمعنى (شيء) و(صفة).",
+     "definition_en": "Nominal mā is relative, interrogative, conditional, qualified, complete in the sense of 'thing', and adjectival.",
+     "cases": 5,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:93",
+   "en": "Adverbs always annexed to a sentence",
+   "ar": "الظروف الملازمة للإضافة إلى الجملة",
+   "type": "kind",
+   "page": "إذ، إذا، حيث، لدن (and لمّا): built because they always need a sentence after them (3284: بعض الظروف الملازمة للإضافة إلى الجملة; 11825). The remaining built adverbs (أمسِ، الآن، قطُّ…) are the fifth kind of the resemblance axis; the adverb as an object is الم",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 4,
+ "unit": "i-074"
+}

@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "id": "sarf:385",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'truncation' is the glossary's settled English for الترخيم and the kind beneath is 'Deletion by truncation', so 'trimming' was the everyday word standing for a fixed term. 'the meeting of' restores the head noun of التقاء الساكنين that the kind 'Deletion at the meeting of two vowelless letters' carries (the glossary note records the readers asking for it back): the cause of the deletion is the meeting, not the two letters. Two swaps; the sentence's shape and the kinds' order kept."
+  },
+  {
+   "id": "sarf:390",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'compensated' is what the Arabic says (عُوِّض عنه; العوض = compensation) and what the statement and both kinds ('Uncompensated deletion', 'Compensated deletion') already use; 'made up for' was the everyday phrase for it. One phrase swapped, nothing else moved."
+  },
+  {
+   "id": "sarf:393",
+   "field": "division_en",
+   "ok": true,
+   "reason": "'happens' is on the fail list and 'occurs' is the word given for it; the heading keeps the 'What ...' shape of the fixed 'What prevents the overt sign'. This is the folded node's heading (the card's 'Its kinds, sorted by:'), and export_precise.py copies division_en into the heading, so the one field covers both places the unit shows it. The glossary's noun 'Pronunciation phenomena' would be a larger change than the sweep asks for."
+  },
+  {
+   "id": "sarf:393",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "All three swaps name the kinds as the kinds are named. 'the meeting of two vowelless letters' is the kind sarf:399 and is what يعرض predicates in the Arabic (the meeting arises, not the letters). 'beginning the word' is the glossary's English of الابتداء (الصرف) and the name of the kind sarf:403, while 'onset' names a syllable part in phonology (english_alts.json records that objection against this very shorthand), and this criterion was the only non-page field in spine-sarf.json still using it. 'the hamza of connection' is the glossary's one English for همزة الوصل, used throughout english.json. The sentence keeps its shape and the four items keep the kinds' order."
+  }
+ ],
+ "missed": [
+  {
+   "id": "sarf:377",
+   "field": "criterion_en",
+   "old": "whether the hamza is replaced by a weak letter, dropped with its vowel transferred, or pronounced between the hamza and the letter of its vowel",
+   "new": "whether the hamza is replaced by a weak letter, deleted with its vowel transferred, or pronounced between the hamza and the letter of its vowel",
+   "why": "'dropped' is the everyday word standing where the map's exact term for الحذف, 'deletion', exists: the criterion names the kind directly beneath it, 'Lightening by deletion' (تخفيف الهمزة بالحذف: the hamza deleted and its vowel transferred to the preceding letter), so the student should meet the kind's own word, as the sibling 'Deletion by truncation' family does. 'replaced by a weak letter' and 'pronounced between the hamza and the letter of its vowel' are plain exact descriptions of الإبدال and بين بين and stay. One word swapped."
+  }
+ ]
+}

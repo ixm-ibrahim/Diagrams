@@ -1,0 +1,33 @@
+{
+ "unit": "i-027",
+ "owner": "irab:225",
+ "moves": [
+  {
+   "ruling": "حذف-متعلق",
+   "from": "irab:225",
+   "to": "irab:227",
+   "action": "push",
+   "why": "Only an original preposition has a متعلق to drop: the kinds are defined by this very point (original = ما يحتاج إلى متعلق; redundant and resembling-the-redundant = ما لا يحتاج إلى متعلق). So a rule about omitting the متعلق, whether permissibly or obligatorily, is true of the original kind alone and false of the other two."
+  },
+  {
+   "ruling": "حذف-ايصال",
+   "from": "irab:225",
+   "to": "irab:227",
+   "action": "push",
+   "why": "By its own wording the preposition was carrying a verb to its object (حذف الجار وإيصال الفعل إلى المفعول بنفسه), and after it is dropped the noun becomes accusative by analogy with the direct object. That needs a preposition attached to a verb, i.e. an original one. A dropped redundant preposition leaves the noun in the case its position already gave it (كفى بالله → كفى اللهُ), and the deletion of رب keeps the genitive (ruling حذف-حرف-جر), so neither other kind fits."
+  },
+  {
+   "ruling": "حذف-ايصال-2",
+   "from": "irab:225",
+   "to": "irab:227",
+   "action": "push",
+   "why": "Same rule in another book's words, and even more explicit: the intransitive verb is connected to the noun that was genitive and makes it accusative (أوصل الفعل اللازم إلى الاسم الذي كان مجرورا فنصبه). A preposition that links a verb to its complement is an original one; it goes with حذف-ايصال to the original kind."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "No dependency on another classification was found. The only kind-level ruling (مواضع زيادة الجار, on the redundant kind) stands on its own. The owner's letter-by-letter rulings (ما after من/عن/الباء, ما after رب/الكاف, the five letters shared with nouns, the three irregular letters) are organised by letter, not by use, and each names letters from more than one kind of this division (الكاف and من are original or redundant; رب, and لعل in the ʿUqayl reading, are resembling-the-redundant; عن, على, مذ, منذ, متى, كي are original only), so they cut across the division and stay above it. Two things worth knowing: membership of لعل in the resembling-the-redundant kind rests on the irregular-letters ruling (dialect of ʿUqayl); and the row 'Verb' (فعل, 16 books) on this node is the definition of the verb as a part of speech, not a ruling about prepositions, so it belongs to no kind here and was left as it is."
+  }
+ ],
+ "stays": 11
+}

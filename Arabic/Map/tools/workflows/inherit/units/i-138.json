@@ -1,0 +1,270 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:48",
+  "en": "Kinds of the verb",
+  "ar": "أقسام الفعل",
+  "type": "kind",
+  "page": "The verb classified by the criteria of 11243 (time; soundness; bare/augmented with the vowel classes, the forms and their meanings; frozen/conjugable; transitivity as a formal matter; voice) with 3284's parallel divisions; 11243's seventh division (مؤكد / غير مؤكد) is housed with the operation توكيد الفعل بالنون. No index concept carries this group",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:49",
+  "en": "Tense",
+  "ar": "الماضي والمضارع والأمر",
+  "question_en": "The verb by its time",
+  "criterion_en": "by the time it denotes: perfect, imperfect, imperative; here the morphological side (how each form is built from the other)"
+ },
+ "kinds": [
+  {
+   "id": "sarf:50",
+   "en": "Perfect verb",
+   "ar": "الماضي",
+   "type": "kind",
+   "page": "The base form: bare triliteral فَعَلَ/فَعِلَ/فَعُلَ, bare quadriliteral فَعْلَلَ, the augmented patterns (25 in 22391 counting appending to a pattern). Feminine marked by a vowelless tāʾ; never emphasised; thirteen forms with the subject pronouns. Its syntacti",
+   "rulings": [
+    {
+     "id": "اشتقاق-ماضي",
+     "en": "Derivation of the perfect",
+     "ar": "اشتقاق الماضي",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يؤخذُ الماضي من المصدر على أوزانٍ مختلفة",
+     "definition_en": "The perfect is taken from the masdar on various patterns.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "علامه-فعل-ماضي",
+     "en": "Sign of the perfect verb",
+     "ar": "علامة الفعل الماضي",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "قبولُهُ تاءَ الثَّأنيث السَّاكنة، قبولُهُ تاءَ الفاعل.",
+     "definition_en": "Its accepting the quiescent feminine tāʾ and the agent tāʾ.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "بناء-فعل-ماضي",
+     "en": "Fixed endings of the perfect",
+     "ar": "بناء الفعل الماضي",
+     "group": "property",
+     "books": 3,
+     "definition_ar": "الفعلُ الماضي مبنيٌّ، وله ثلاثةُ أحوالٍ في البِناءِ، هي: الفَتْحُ، وهو الأصْلُ؛ الضمُّ، إذا اتَّصَلتْ به واوُ الجماعة؛ السُّكونُ، إذا اتَّصَلَ به الضَّميرُ المرفوعُ المتحرِّكُ.",
+     "definition_en": "The past verb is invariable with three states: fatḥa (the default), ḍamma when the plural wāw attaches, and sukūn when a vowelled nominative pronoun attaches.",
+     "cases": 6,
+     "sub_rulings": 3,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:51",
+   "en": "Imperfect verb",
+   "ar": "المضارع",
+   "type": "kind",
+   "page": "Built from the perfect by prefixing one of أنيت/نأيت: ḍamma on the prefix when the perfect has four letters (يُدحرج، يُكرم), fatḥa otherwise; the ʿayn vowel follows the vowel class (مضارع فَعُلَ always يفعُل, فَعِلَ يفعَل, فَعَلَ three ways); the letter before",
+   "rulings": [
+    {
+     "id": "مضارع-فعل-صحيح-غير-حلقي",
+     "en": "Imperfect of sound non-guttural faʿala",
+     "ar": "مضارع فَعَلَ الصحيح غير الحلقي",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فإِنَّ مضارعه أبدًا يحيء على يَفْعِلُ ويَفْعُلُ بكسر العين وضمّها. وقد يجتمعان في الفعل الواحد. وهما جائزان، سُمِعا للكلمة أو لم يُسمع إِلَّا أحدهما",
+     "definition_en": "Its imperfect comes as yaf'ilu and yaf'ulu, with kasra or ḍamma; both may occur in one verb, and both are permissible whether heard or only one of them heard.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مضارع-فعل-مضعف",
+     "en": "Imperfect of doubled faʿala",
+     "ar": "مضارع فَعَلَ المضعَّف",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فلا يخلو أن يكون مُتعدِّيًا أو غيرَ مُتعدّ. فإِن كان غير مُتعدّ فإِنَّ مُضارعه أبدًا يجيء على يَفْعِلُ بكسر العين. وإِن كان متعدِّيًا فإِن مضارعه أبدًا يجيء على يَفعُلُ بضمّ العين",
+     "definition_en": "It is either transitive or not: if intransitive, its imperfect is always yaf'ilu with kasra; if transitive, always yaf'ulu with ḍamma.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مضارع-فعل-2",
+     "en": "Imperfect of faʿila",
+     "ar": "مضارع فَعِلَ",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "وَإِن يكن مَاض على وزن فعل بِالْكَسْرِ تفتح عينه مثل عجل وَجَاء كسر الْعين فِي الْمِثَال كَأَن تمق زيدا تَرث لِلْمَالِ",
+     "definition_en": "If the perfect is faʿila with kasra, its middle radical takes fatḥa, like ʿajila; kasra of the middle radical came in the mithāl, like tamiqu, tarithu.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مضارع-فعل-3",
+     "en": "Imperfect of faʿula",
+     "ar": "مضارع فَعُلَ",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "أن يجيء مضارعُ فَعُلَ أبدًا على يَفْعُلُ بضمّ العين كالماضي",
+     "definition_en": "The imperfect of fa'ula always comes as yaf'ulu with ḍamma on the 'ayn, like the perfect.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مضارع-غير-مجرد",
+     "en": "Imperfect of the augmented verb",
+     "ar": "مضارع غير المجرد",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وَإِن يكن غير مُجَرّد مضى فَكسر مَا قبل الْأَخير افترضا مَا لم يكن أول ماضيه بتا فَلَا يُغير كتصدى مثبتا",
+     "definition_en": "If the perfect is augmented, kasra of the letter before the last is required, unless its perfect begins with tāʾ, in which case it is unchanged, like taṣaddā.",
+     "cases": 0,
+     "sub_rulings": 3,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مضارع-ثلاثي-مزيد",
+     "en": "Imperfect of the augmented triliteral",
+     "ar": "مضارع الثلاثي المزيد",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فلا يخلو أن تكون في أَوَّله همزةُ وصلٍ، أو تاءٌ زائِدةٌ، أو لا يكون كذلك",
+     "definition_en": "It either begins with hamzat al-waṣl, or an augment tā', or neither.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "بناء-مضارع",
+     "en": "Fixed endings of the imperfect",
+     "ar": "بناء المضارع",
+     "group": "property",
+     "books": 3,
+     "definition_ar": "يُبْنَى في حالتين : يُبْنَى على السكون إذا اتصلت به نون النسوة ، يُبْنَى على الفتح إذا بَاشَرَتْهُ نونُ التوكيد ، سواءٌ أكانت ثقيلةً أم خفيفةً",
+     "definition_en": "It is indeclinable in two cases: on sukun when the feminine-plural nun attaches, and on fath when the emphatic nun, heavy or light, directly attaches.",
+     "cases": 2,
+     "sub_rulings": 6,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اعراب-مضارع",
+     "en": "Inflection of the imperfect",
+     "ar": "إعراب المضارع",
+     "group": "property",
+     "books": 8,
+     "definition_ar": "يُرفَع الْفِعْلُ الْمُضَارعُ بِالضَّمَّةِ وتَنُوبُ عَنْها النُّونُ في الأفعال الخمسة، ويُنصَب بالْفَتْحَةِ ويَنُوبُ عَنْها حَذْفُ النُّونِ في الأفعال الخمسة، ويُجزَم بِالسُكونِ ويَنوبُ عَنْها حَذْفُ حَرْفِ العِلَّةِ في الأفْعالِ الْمُعْتلَّ",
+     "definition_en": "The imperfect is raised by damma (replaced by the nun in the five verbs), made accusative by fatha (replaced by dropping the nun), and jussive by sukun (replaced by dropping the weak letter or the nun).",
+     "cases": 8,
+     "sub_rulings": 8,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "همزه-مضارعه",
+     "en": "Imperfect-prefix hamza",
+     "ar": "همزة المضارعة",
+     "group": "part",
+     "books": 1,
+     "definition_ar": "فالهمزة للمفرد المتكلم مثل أكتب",
+     "definition_en": "The hamza is for the first person singular.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تداخل-لغات",
+     "en": "Interference of dialects",
+     "ar": "تداخل اللغات",
+     "group": "topic",
+     "books": 2,
+     "definition_ar": "على أنه يمكن أن يكون هذا من تداخل اللُّغات وذلك أنهم قد قالوا: مُتَّ ودُمتَ كـ\"عُدتَ\"، فيكون \"تدوم\" و\"تموت\" مضارعين لـ\"دُمتَ\" و\"مُتَّ\".",
+     "definition_en": "The anomalous imperfects tamūtu and tadūmu may arise from dialect interference: tadūmu and tamūtu are the imperfects of dumta and mutta, not of dimta and mitta.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:52",
+   "en": "Imperative verb",
+   "ar": "الأمر",
+   "type": "kind",
+   "page": "Built from the imperfect by dropping the prefix; if the remainder begins with a vowelless letter a connective hamza is added, with ḍamma when the ʿayn of the imperfect has ḍamma (اُكتب), kasra otherwise (اِجلس); the imperative of أفعل keeps a disjunctive hamza",
+   "rulings": [
+    {
+     "id": "اشتقاق-امر",
+     "en": "Derivation of the imperative",
+     "ar": "اشتقاق الأمر",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "يؤخذ الأمر من المضارع بعد حذف حرف المضارعة من أوله، ثم إن كان ما بعد حرف المضارعة متحركا تركت الباقي على حاله، إلا أنك تحذف عين الأجوف، وإن كان ما بعد حرف المضارعة ساكنا اجتلبت همزة وصل",
+     "definition_en": "The imperative is taken from the imperfect by dropping the prefix; if what follows is vowelled the rest is left as is except the hollow verb's medial is dropped, and if quiescent a hamzat al-waṣl is added.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تصرف-امر",
+     "en": "Conjugation of the imperative",
+     "ar": "تصرف الأمر",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "ويتصرف الأمر إلى خمسة",
+     "definition_en": "The imperative conjugates into five forms.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "امر-لغوي",
+     "en": "Command in the linguistic sense",
+     "ar": "الأمر اللغوي",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "والأمر قوله إن أمر فهم هو الأمر اللغوي، ومعناه الطلب الجازم على وجه الاستعلاء",
+     "definition_en": "The command meant here is the linguistic command: a decisive demand made from a position of superiority.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "احوال-بناء-امر",
+     "en": "Fixed endings of the imperative",
+     "ar": "أحوال بناء الأمر",
+     "group": "property",
+     "books": 3,
+     "definition_ar": "يُبنى الأمر على السكون وهو الأصل في بنائه، وذلك إن اتصل بنون النسوة، أو كان صحيح الآخر ولم يتصل به شيء. وعلى حذف آخره، إن كان معتل الآخر. وعلى حذف النون، إن كان متصلا بألف الاثنين، أو واو الجماعة، أو ياء المخاطبة. وعلى الفتح، إن اتصلت به إح",
+     "definition_en": "The imperative is built on sukūn, its default, with the nūn of women or when sound-final and bare; on deletion of its last letter when weak-final; on deletion of the nūn with the dual alif, plural wāw or feminine yāʾ; on fatḥa with a nūn of",
+     "cases": 12,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 17,
+ "unit": "i-138"
+}

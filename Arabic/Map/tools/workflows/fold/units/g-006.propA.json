@@ -1,0 +1,40 @@
+{
+ "id": "nahw:154",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "group",
+   "heading_en": "The verb in itself",
+   "heading_ar": "الفعل في نفسه",
+   "members": [
+    "nahw:155",
+    "nahw:175"
+   ],
+   "question_en": "The verb by its own form and the time it signifies, classified two ways: by which of the three tense-forms it is (perfect, imperfect, imperative), and by whether it moves between those forms or is frozen in one",
+   "criterion_en": "both classify the verb by what its own form shows, read off the word alone before any subject or object is looked at: the time its form signifies, and whether it takes more than one form",
+   "criterion_ar": "ما يُقسَّم هنا هو الفعل باعتبار صيغته وزمانه لا باعتبار ما يعمل فيه: فينقسم باعتبار زمانه إلى ماضٍ ومضارع وأمر (3284: ينقسم الفعل باعتبار زمانه؛ 10018: تقسيم الفعل باعتبار زمنه؛ 11243: التقسيم الأول)، وبحسب الجمود والتصريف إلى جامد ومتصرف (11243: التقسيم الرابع للفعل بحسب الجمود والتصريف، فالجامد ما لازم صورة واحدة؛ 3284: الفعل من حيث أداؤه معنى لا يتعلق بزمان أو يتعلق به قسمان جامد ومتصرف)",
+   "why": "Heading: no book names this pair, so a plain phrase in the user's own pattern ('The word in itself'); it says what the student can check at once, that both answers are read off the verb alone (ضَرَبَ is perfect and conjugable, نِعْمَ is perfect and frozen, whatever sentence they stand in). Ghalāyīnī even derives the one from the other: a verb changes form because it signifies time, and the frozen verb is the one whose meaning is tied to no time (3284, 1/55), so the two divisions are two readings of the verb's own build. Order inside: 'Tense' first, the primary division and every book's first (11371 'الأفعال ثلاثة', 11376 'الفعل ثلاثة أقسام', 3284 فصل ١, 11243 التقسيم الأول, 121373 'أقسامه: الماضي، الأمر، المضارع'); 'Conjugability' after it, as in Shadhā al-ʿArf (التقسيم الرابع) and Ghalāyīnī, who sets الجامد والمتصرف with the build divisions (after الصحيح والمعتل and المجرد والمزيد), far from his two government divisions."
+  },
+  {
+   "kind": "group",
+   "heading_en": "The verb's government",
+   "heading_ar": "عمل الفعل",
+   "members": [
+    "nahw:159",
+    "nahw:172"
+   ],
+   "question_en": "The verb by what it does to its subject and object, classified two ways: by whether it carries over to an object, and by whether its subject is the named doer or a deputy standing in for a doer left unnamed",
+   "criterion_en": "both classify the verb by its work on the words it governs, not by its own form: whether it reaches an object (transitive or intransitive), and whether the doer is named as its subject or dropped and replaced (active or passive)",
+   "criterion_ar": "ما يُقسَّم هنا هو الفعل باعتبار عمله في فاعله ومفعوله: فينقسم باعتبار فاعله إلى معلوم ومجهول (3284: ينقسم الفعل باعتبار فاعله إلى معلوم ومجهول؛ 38149: الباب الثاني في عمل الأفعال: الأفعال في العمل قسمان، المعروف والمجهول)، ومن حيث التعدي واللزوم إلى متعدٍّ ولازم (11243: التقسيم الخامس؛ 96770 في باب عمل الفعل: كل الأفعال ترفع إما الفاعل أو نائبه ... وإلا المفعول به فإنها بالنسبة إليه سبعة أقسام، ما لا يتعدى إليه أصلًا ...)",
+   "why": "Heading: the books' own chapter name, عمل الفعل (96770 'باب في عمل الفعل', which holds both the raising of الفاعل أو نائبه and the seven kinds of verb relative to the object; 38149 'الباب الثاني: في عمل الأفعال', whose first cut is المعروف والمجهول and whose فصل في أقسام المتعدي sits inside it), and 'Government' is already the map's English for العمل (design/glossary.json), so the same Arabic keeps the same English; the statement spells it out in plain words for the student (what the verb does to its subject and object). Order inside: 'Transitivity' then 'Voice', the present order, as in the two books that state these as divisions of the verb (3284 فصل ٢ then ٣; 11243 التقسيم الخامس then السادس), and because the passive is the derived form of the active and is built chiefly from the transitive verb. The chapter-ordered books run the other way, voice before transitivity (356, 9904, 11825: النائب عن الفاعل before تعدي الفعل ولزومه; 122234: فعل ما لم يسم فاعله before المتعدي وغير المتعدي), only because the subject's chapters precede the object's; if the user prefers subject-before-object to match the heading, the two rows swap and nothing else changes."
+  }
+ ],
+ "dependencies": [
+  {
+   "classification": "nahw:172",
+   "depends_on": "nahw:155",
+   "note": "Partial, two kinds of three. Voice applies to the perfect and the imperfect only: the books give the passive's build for those two alone ('فإن كان ماضيا ... وإن كان مضارعا', 11243 التقسيم السادس; 122234 فعل ما لم يسم فاعله) and the imperative has no passive. Since it holds of two tense kinds, not one, 'Voice' does not belong beneath a kind of 'Tense'; no move, at most a line on the Voice page. Nothing else nests: transitivity holds of every tense and of frozen verbs too (نِعْمَ, لَيْسَ), the frozen verbs are sorted by which tense-form they keep (ملازم للماضي كليس، ملازم للأمر كهَبْ, 11243) without that making conjugability depend on one tense kind, and the passive is built from intransitive verbs as well when a prepositional phrase, adverb or maṣdar deputises (سِيرَ بزيد), so voice does not hang beneath the transitive verb."
+  }
+ ],
+ "why": "Grouped, two beside two. The four classifications fall into two aspects that the student can verify from the criteria as they stand: 'Tense' (by the time it signifies) and 'Conjugability' (by whether it takes more than one form) are read off the verb alone, while 'Transitivity' (by whether it reaches an object) and 'Voice' (by whether the doer is named) are read off the verb with the words it governs, its object and its subject. The books that organise by chapter arrange them exactly so: Naḥw Mīr (38149) puts the verb's signs and its three forms in the opening فصول and then opens 'الباب الثاني: في عمل الأفعال' with 'اعلم أن كل فعل عامل، والأفعال في العمل قسمان: المعروف ... والمجهول', with 'فصل: في أقسام المتعدي' inside that same باب; Shudhūr al-dhahab (96770) has one 'باب في عمل الفعل' in which every verb 'ترفع إما الفاعل أو نائبه' and is 'بالنسبة إلى المفعول به سبعة أقسام'; the Alfiyya, Ibn ʿAqīl and Awḍaḥ al-masālik (356, 9904, 11825) give the three tenses in باب الكلام and then treat النائب عن الفاعل and تعدي الفعل ولزومه as two chapters of the verb's government between الفاعل and المفعول به; the Kāfiya (122234) sets فعل ما لم يسم فاعله and المتعدي وغير المتعدي back to back after the three tense sections; al-Naḥw al-wāḍiḥ (10018) teaches 'تقسيم الفعل باعتبار زمنه' with the parts of speech and نائب الفاعل and اللازم والمتعدي as later lessons on the sentence. The case for flat is real and is stated here so the user can weigh it: the two books that enumerate the verb's divisions as divisions list them side by side with a separate اعتبار each, Ghalāyīnī (3284, فصول ١-٣ and ٦: باعتبار زمانه، باعتبار معناه، باعتبار فاعله، من حيث أداؤه معنى يتعلق بزمان أو لا) and Shadhā al-ʿArf (11243, التقسيم الأول، الرابع، الخامس، السادس: بحسب الجمود والتصريف، من حيث التعدي واللزوم، من حيث بناؤه للفاعل أو المفعول), and Ghalāyīnī files transitivity under the verb's meaning, not its subject or object. What tips it to grouping: the pairing is not mine but the government chapters' own, the grouping criterion is one short phrase (the verb alone, or the verb with what it governs) that is self-evidently true of each member from its stated criterion, and the student gains a real distinction, which two of the four questions are answered by looking at the word and which two need the sentence, with the second pair pointing straight at the chapters on the subject, the deputy subject and the object. Shape is the minimum the rules allow (2 + 2); each group is headed by a phrase, not a remainder. Order of groups: 'The verb in itself' first, since tense is the primary division and every book's first, then 'The verb's government', as in 38149 (the signs and forms, then عمل الأفعال) and in the Alfiyya family (باب الكلام, then the government chapters). One partial dependence is reported, voice on tense, and no move is recommended. Headings and kinds of the four classifications are unchanged."
+}

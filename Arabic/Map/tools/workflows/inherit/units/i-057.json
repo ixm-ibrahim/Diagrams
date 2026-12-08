@@ -1,0 +1,65 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:37",
+  "en": "Sound feminine plural and what is appended to it",
+  "ar": "جمع المؤنث السالم وما أُلحق به",
+  "type": "kind",
+  "page": "ما جُمع بألف وتاء مزيدتين: nominative by ḍamma, jarr by kasra, and accusative by kasra standing in for fatḥa (its one secondary sign). The morphology outline owns the plural's formation; here its declension and its appendages.",
+  "rulings": []
+ },
+ "division": {
+  "id": "irab:37",
+  "en": "Class membership",
+  "ar": "الحقيقي والملحق به",
+  "question_en": "The genuine sound feminine plural and its appended words, by being genuine or appended",
+  "criterion_en": "genuine member of the class, or a word appended to it in declension"
+ },
+ "kinds": [
+  {
+   "id": "irab:39",
+   "en": "True sound feminine plural",
+   "ar": "جمع المؤنث السالم الحقيقي",
+   "type": "kind",
+   "page": "ما جمع بألف وتاء مزيدتين (مسلمات): nominative by ḍamma, accusative by kasra standing in for fatḥa, jarr by kasra; its nunation is تنوين المقابلة (see التنوين under العاطل).",
+   "rulings": [
+    {
+     "id": "نصب-محذوف-لام-بالفتحه",
+     "en": "Accusative by fatḥa with an deleted third radical",
+     "ar": "نصب محذوف اللام بالفتحة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إن كانت اللام المحذوفة من المفرد قد ردت إليه في الجمع المذكور، أعرب بالكسرة نيابة عن الفتحة في جميع لغات العرب، وإن كانت لم ترد إليه فمن العرب من ينصبه بالفتحة الظاهرة",
+     "definition_en": "If the dropped final radical is restored in the plural, it takes kasra for the accusative in all dialects; if not restored, some Arabs give it an overt fatha.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "قاعده-في-حركه-عين-كلمه-فعلات",
+     "en": "Rule for the second-radical vowel in faʿalāt",
+     "ar": "قاعدة في حركة عين الكلمة (فعلات)",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "الجمعُ بألفٍ وتاءٍ قدْ تتأثَّرُ به عينُ الكلمةِ من جهةِ ضَبْطِها عمَّا هي عليه في المفرَدِ، وهي على صورَتَينِ.",
+     "definition_en": "The alif-tāʾ plural may alter the vowelling of the word's middle radical from that of the singular; there are two forms.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:40",
+   "en": "Appended to the sound feminine plural",
+   "ar": "الملحق بجمع المؤنث السالم",
+   "type": "list",
+   "page": "Words declined like the alif-tāʾ plural without being plurals of their singular: أولات, and names such as عرفات وأذرعات (3284, 356).",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 2,
+ "unit": "i-057"
+}

@@ -1,0 +1,826 @@
+{
+ "unit": "u-035",
+ "entries": [
+  {
+   "k": "node",
+   "id": "irab:386",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٦.٢ الجملة التي لا محل لها",
+   "en": "6.2 A sentence with no syntactic position",
+   "parent": {
+    "ar": "الخطوة ٦: ثم أعرِب الجمل وأشباهها",
+    "en": "Step 6: then parse the sentences and quasi-sentences"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "irab:387",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٦.٣ الجملة المؤولة بمصدر",
+   "en": "6.3 A clause read as a verbal noun (المصدر المؤول)",
+   "parent": {
+    "ar": "الخطوة ٦: ثم أعرِب الجمل وأشباهها",
+    "en": "Step 6: then parse the sentences and quasi-sentences"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "irab:388",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "الخطوة ٧: إذا احتملت الكلمة أكثر من وجه",
+   "en": "Step 7: when the word admits more than one parsing",
+   "parent": {
+    "ar": "كيف تُعرِب كلمةً أو جملةً",
+    "en": "How to parse a word or a sentence"
+   },
+   "beneath": [
+    "7.1 Drop what contradicts the meaning or the technical rules of grammar, or what is unattested",
+    "7.2 Prefer the default and the apparent: what wins when readings tie",
+    "7.3 Let parallels and contextual indicators decide",
+    "7.4 The ambiguities a student meets most",
+    "7.5 Otherwise record both readings"
+   ],
+   "on_record": [],
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "irab:389",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٧.١ أسقِط ما يخالف المعنى أو الصناعة أو ما لم يثبت",
+   "en": "7.1 Drop what contradicts the meaning or the technical rules of grammar, or what is unattested",
+   "parent": {
+    "ar": "الخطوة ٧: إذا احتملت الكلمة أكثر من وجه",
+    "en": "Step 7: when the word admits more than one parsing"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "irab:390",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٧.٢ قدِّم الأصلَ والظاهر",
+   "en": "7.2 Prefer the default and the apparent: what wins when readings tie",
+   "parent": {
+    "ar": "الخطوة ٧: إذا احتملت الكلمة أكثر من وجه",
+    "en": "Step 7: when the word admits more than one parsing"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "irab:391",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٧.٣ احتكم إلى النظير والقرينة",
+   "en": "7.3 Let parallels and contextual indicators decide",
+   "parent": {
+    "ar": "الخطوة ٧: إذا احتملت الكلمة أكثر من وجه",
+    "en": "Step 7: when the word admits more than one parsing"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "irab:392",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٧.٤ الأوجه الكثيرة الدوران",
+   "en": "7.4 The ambiguities a student meets most",
+   "parent": {
+    "ar": "الخطوة ٧: إذا احتملت الكلمة أكثر من وجه",
+    "en": "Step 7: when the word admits more than one parsing"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "irab:393",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٧.٥ وإلا فاذكر الوجهين",
+   "en": "7.5 Otherwise record both readings",
+   "parent": {
+    "ar": "الخطوة ٧: إذا احتملت الكلمة أكثر من وجه",
+    "en": "Step 7: when the word admits more than one parsing"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "nahw:2",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المستعمل والمهمل",
+   "en": "Meaningful and meaningless utterances",
+   "parent": {
+    "ar": "اللفظ",
+    "en": "Utterance"
+   },
+   "beneath": [
+    "Meaningless utterance",
+    "Meaningful utterance"
+   ],
+   "on_record": [],
+   "question_en": "Utterances by use (meaningful or meaningless)",
+   "criterion_en": "by being used for a meaning or not (9904: المهمل كديز والمستعمل كعمرو)",
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "nahw:5",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المفرد والمركب",
+   "en": "Words and compounds",
+   "parent": {
+    "ar": "المستعمل (القول)",
+    "en": "Meaningful utterance"
+   },
+   "beneath": [
+    "Word",
+    "Compound"
+   ],
+   "on_record": [],
+   "question_en": "Meaningful utterances by composition",
+   "criterion_en": "by being one word or more",
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "nahw:7",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام الكلمة",
+   "en": "Parts of speech",
+   "parent": {
+    "ar": "الكلمة",
+    "en": "Word"
+   },
+   "beneath": [
+    "Noun",
+    "Verb",
+    "Particle"
+   ],
+   "on_record": [],
+   "question_en": "Words by independent meaning and time",
+   "criterion_en": "by whether the word means something by itself and whether that meaning is tied to time",
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "nahw:9",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "النكرة والمعرفة",
+   "en": "Nouns by definiteness",
+   "parent": {
+    "ar": "الاسم",
+    "en": "Noun"
+   },
+   "beneath": [
+    "Indefinite noun",
+    "Definite noun"
+   ],
+   "on_record": [],
+   "question_en": "Nouns by definiteness",
+   "criterion_en": "by whether the noun names a specific referent",
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "nahw:12",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام المعارف",
+   "en": "Kinds of definite noun",
+   "parent": {
+    "ar": "المعرفة",
+    "en": "Definite noun"
+   },
+   "beneath": [
+    "Pronoun",
+    "Proper noun",
+    "Demonstrative",
+    "Relative pronoun",
+    "Noun made definite by the article",
+    "Noun annexed to a definite"
+   ],
+   "on_record": [],
+   "question_en": "Definite nouns by how they are definite",
+   "criterion_en": "by the means that makes the noun definite",
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "nahw:14",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المتكلم والمخاطب والغائب",
+   "en": "Pronouns by person",
+   "parent": {
+    "ar": "الضمير",
+    "en": "Pronoun"
+   },
+   "beneath": [
+    "First-person pronoun",
+    "Second-person pronoun",
+    "Third-person pronoun"
+   ],
+   "on_record": [],
+   "question_en": "Pronouns by the person they stand for",
+   "criterion_en": "by presence or absence of the referent: speaker, addressee, absent",
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "nahw:18",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الضمير البارز والمستتر",
+   "en": "Overt and concealed pronouns",
+   "parent": {
+    "ar": "الضمير",
+    "en": "Pronoun"
+   },
+   "beneath": [
+    "Overt pronoun",
+    "Concealed pronoun"
+   ],
+   "on_record": [],
+   "question_en": "Pronouns by overtness",
+   "criterion_en": "by whether the pronoun has a form in the utterance",
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "nahw:20",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الضمير المتصل والمنفصل",
+   "en": "Attached and detached pronouns",
+   "parent": {
+    "ar": "الضمير البارز",
+    "en": "Overt pronoun"
+   },
+   "beneath": [
+    "Attached pronoun",
+    "Detached pronoun"
+   ],
+   "on_record": [],
+   "question_en": "Overt pronouns by attachment",
+   "criterion_en": "by whether it attaches to its governor or stands alone",
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "nahw:22",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "مواضع الضمير المتصل",
+   "en": "Attached pronouns by the positions they can fill",
+   "parent": {
+    "ar": "الضمير المتصل",
+    "en": "Attached pronoun"
+   },
+   "beneath": [
+    "Specific to the nominative position",
+    "Common to the accusative and genitive",
+    "Common to the three positions"
+   ],
+   "on_record": [
+    {
+     "en": "Attached pronouns by the cases they can take",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Attached pronouns by the position they can fill",
+   "criterion_en": "by which positions (nominative, accusative, genitive) the attached form can fill",
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "nahw:23",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "ما يختص بمحل الرفع",
+   "en": "Specific to the nominative position",
+   "parent": {
+    "ar": "مواضع الضمير المتصل",
+    "en": "Attached pronouns by the positions they can fill"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "Restricted to the nominative position",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "attached pronouns restricted to the nominative",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "members": [
+    "tāʾ of the doer",
+    "Dual alif",
+    "Plural wāw",
+    "Feminine plural nūn",
+    "Second-person feminine yāʾ"
+   ],
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "nahw:24",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "ما يشترك بين النصب والجر",
+   "en": "Common to the accusative and genitive",
+   "parent": {
+    "ar": "مواضع الضمير المتصل",
+    "en": "Attached pronouns by the positions they can fill"
+   },
+   "beneath": [],
+   "on_record": [],
+   "members": [
+    "First-person yāʾ",
+    "kāf of address",
+    "Third-person hāʾ"
+   ],
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "nahw:25",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "ما يشترك بين الثلاثة",
+   "en": "Common to the three positions",
+   "parent": {
+    "ar": "مواضع الضمير المتصل",
+    "en": "Attached pronouns by the positions they can fill"
+   },
+   "beneath": [],
+   "on_record": [],
+   "members": [
+    "nā"
+   ],
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "nahw:27",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "ضمائر الرفع والنصب المنفصلة",
+   "en": "Detached pronouns by case",
+   "parent": {
+    "ar": "الضمير المنفصل",
+    "en": "Detached pronoun"
+   },
+   "beneath": [
+    "Detached nominative pronouns",
+    "Detached accusative pronouns"
+   ],
+   "on_record": [],
+   "question_en": "Detached pronouns by case",
+   "criterion_en": "by whether the detached form is nominative or accusative (the case is the iʿrāb outline's; the two sets are memorised)",
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "nahw:28",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "الضمير المرفوع المنفصل",
+   "en": "Detached nominative pronouns",
+   "parent": {
+    "ar": "ضمائر الرفع والنصب المنفصلة",
+    "en": "Detached pronouns by case"
+   },
+   "beneath": [],
+   "on_record": [],
+   "members": [
+    "أنا",
+    "نحن",
+    "أنتَ",
+    "أنتِ",
+    "أنتما",
+    "أنتم",
+    "أنتن",
+    "هو"
+   ],
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "nahw:29",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "الضمير المنصوب المنفصل",
+   "en": "Detached accusative pronouns",
+   "parent": {
+    "ar": "ضمائر الرفع والنصب المنفصلة",
+    "en": "Detached pronouns by case"
+   },
+   "beneath": [],
+   "on_record": [],
+   "members": [
+    "إياي",
+    "إيانا",
+    "إياكَ",
+    "إياكِ",
+    "إياكما",
+    "إياكم",
+    "إياكن",
+    "إياه"
+   ],
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "nahw:31",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المستتر وجوباً وجوازاً",
+   "en": "Obligatorily and optionally concealed pronouns",
+   "parent": {
+    "ar": "الضمير المستتر",
+    "en": "Concealed pronoun"
+   },
+   "beneath": [
+    "Obligatorily concealed pronoun",
+    "Optionally concealed pronoun"
+   ],
+   "on_record": [],
+   "question_en": "Concealed pronouns by necessity",
+   "criterion_en": "by whether an overt noun could replace it",
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "nahw:35",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "علم الشخص وعلم الجنس",
+   "en": "Proper nouns naming an individual or a kind",
+   "parent": {
+    "ar": "العلم",
+    "en": "Proper noun"
+   },
+   "beneath": [
+    "Personal proper noun",
+    "Generic proper noun"
+   ],
+   "on_record": [],
+   "question_en": "Proper nouns by what they fix",
+   "criterion_en": "by whether it names an individual or a whole kind",
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "nahw:38",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "العلم المرتجل والمنقول",
+   "en": "Proper nouns by origin",
+   "parent": {
+    "ar": "العلم",
+    "en": "Proper noun"
+   },
+   "beneath": [
+    "Coined proper noun",
+    "Transferred proper noun"
+   ],
+   "on_record": [],
+   "question_en": "Proper nouns by origin",
+   "criterion_en": "by whether the word was used before becoming a name",
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "nahw:41",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "العلم المفرد والمركب",
+   "en": "Proper nouns by composition",
+   "parent": {
+    "ar": "العلم",
+    "en": "Proper noun"
+   },
+   "beneath": [
+    "Single-word proper noun",
+    "Compound proper noun"
+   ],
+   "on_record": [],
+   "question_en": "Proper nouns by composition",
+   "criterion_en": "by whether the name is one word or a compound",
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "nahw:44",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام العلم المركب",
+   "en": "Kinds of compound proper noun",
+   "parent": {
+    "ar": "العلم المركب",
+    "en": "Compound proper noun"
+   },
+   "beneath": [
+    "Annexation compound proper noun",
+    "Mixed compound proper noun",
+    "Predicative compound proper noun"
+   ],
+   "on_record": [],
+   "question_en": "Compound proper nouns by kind of composition",
+   "criterion_en": "by whether the parts are joined by annexation, mixing or predication",
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "nahw:48",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الاسم والكنية واللقب",
+   "en": "Proper nouns as given name, kunya or epithet",
+   "parent": {
+    "ar": "العلم",
+    "en": "Proper noun"
+   },
+   "beneath": [
+    "Given name",
+    "Kunya",
+    "Epithet"
+   ],
+   "on_record": [],
+   "question_en": "Proper nouns by naming type",
+   "criterion_en": "by naming type: given name, kunya, epithet (9904 defines the three by content)",
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "nahw:53",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "مراتب المشار إليه",
+   "en": "Demonstratives by distance",
+   "parent": {
+    "ar": "اسم الإشارة",
+    "en": "Demonstrative"
+   },
+   "beneath": [
+    "Near demonstrative",
+    "Middle demonstrative",
+    "Far demonstrative"
+   ],
+   "on_record": [
+    {
+     "en": "Degrees of distance of the referent",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "question_en": "Demonstratives by distance",
+   "criterion_en": "by the distance of the referent",
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "nahw:58",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الموصول الخاص والمشترك",
+   "en": "Specific and common relative pronouns",
+   "parent": {
+    "ar": "الموصول (الاسم الموصول)",
+    "en": "Relative pronoun"
+   },
+   "beneath": [
+    "Specific relative pronoun",
+    "Common relative pronoun"
+   ],
+   "on_record": [
+    {
+     "en": "Specific and common relative nouns",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Relative pronouns by specificity",
+   "criterion_en": "by whether the form changes with number and gender",
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "nahw:62",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "معاني أل",
+   "en": "Meanings of the article",
+   "parent": {
+    "ar": "المعرف بأل",
+    "en": "Noun made definite by the article"
+   },
+   "beneath": [
+    "Noun with the article of familiarity",
+    "Noun with the generic article"
+   ],
+   "on_record": [],
+   "question_en": "Nouns with the article by the article's meaning in them",
+   "criterion_en": "by whether the article marks acquaintance or genus",
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "nahw:63",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المعرف بأل العهدية",
+   "en": "Noun with the article of familiarity",
+   "parent": {
+    "ar": "معاني أل",
+    "en": "Meanings of the article"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "nahw:64",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المعرف بأل الجنسية",
+   "en": "Noun with the generic article",
+   "parent": {
+    "ar": "معاني أل",
+    "en": "Meanings of the article"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "Noun defined by generic al-",
+     "src": "a reader's English for a concept of this name"
+    },
+    {
+     "en": "subject bearing the (generic) definite article",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "nahw:65",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المضاف إلى معرفة",
+   "en": "Noun annexed to a definite",
+   "parent": {
+    "ar": "أقسام المعارف",
+    "en": "Kinds of definite noun"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "The elative annexed to a definite noun",
+     "src": "a reader's English for a concept of this name"
+    },
+    {
+     "en": "elative annexed to a definite noun",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "nahw:67",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المذكر والمؤنث",
+   "en": "Nouns by gender",
+   "parent": {
+    "ar": "الاسم",
+    "en": "Noun"
+   },
+   "beneath": [
+    "Masculine noun",
+    "Feminine noun"
+   ],
+   "on_record": [],
+   "question_en": "Nouns by gender",
+   "criterion_en": "by gender",
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "nahw:68",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المذكر",
+   "en": "Masculine noun",
+   "parent": {
+    "ar": "المذكر والمؤنث",
+    "en": "Nouns by gender"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "Masculine (gender of a noun)",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "nahw:69",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المؤنث",
+   "en": "Feminine noun",
+   "parent": {
+    "ar": "المذكر والمؤنث",
+    "en": "Nouns by gender"
+   },
+   "beneath": [
+    "True and figurative feminine nouns",
+    "Feminine nouns by form and meaning"
+   ],
+   "on_record": [
+    {
+     "en": "Feminine proper name",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "nahw:70",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المؤنث الحقيقي والمجازي",
+   "en": "True and figurative feminine nouns",
+   "parent": {
+    "ar": "المؤنث",
+    "en": "Feminine noun"
+   },
+   "beneath": [
+    "True feminine",
+    "Figurative feminine"
+   ],
+   "on_record": [],
+   "question_en": "Feminine nouns by real sex",
+   "criterion_en": "by whether a male counterpart exists",
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "nahw:73",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المؤنث اللفظي والمعنوي",
+   "en": "Feminine nouns by form and meaning",
+   "parent": {
+    "ar": "المؤنث",
+    "en": "Feminine noun"
+   },
+   "beneath": [
+    "Feminine in form",
+    "Feminine in meaning"
+   ],
+   "on_record": [
+    {
+     "en": "formally and semantically feminine",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "question_en": "Feminine nouns by marking",
+   "criterion_en": "by whether the feminine sign appears in the word",
+   "i": 40
+  }
+ ]
+}

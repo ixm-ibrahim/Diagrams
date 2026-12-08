@@ -1,0 +1,12 @@
+{
+ "changes": [
+  {
+   "id": "irab:394",
+   "field": "criterion_en",
+   "old": "whether the unit parsed is a single word, whose own ending shows the state, or a sentence, which holds a position only when it can be construed as a single word",
+   "new": "whether the unit parsed is a single word, whose own ending carries the state, or a sentence, which holds a position only when it can be construed as a single word",
+   "why": "'shows' is the vague word the user flagged; the exact notion (يظهر الإعراب أو البناء على آخرها) is that the word's own ending carries the state, as against the sentence, which has no ending of its own and is parsed by its position. 'carries' is the exact verb from the standard; the rest of the sentence is unchanged."
+  }
+ ],
+ "note": "Read all six classifications of p-001 (Units of inflection, Word declinability, Types of declinable words, Full declension, Number of causes, Sole cause) and every English name, statement and criterion in them. Left as exact: the fixed names 'Units of inflection', 'Single word', 'Inflectional position', 'Types of declinable words'; 'Word declinability' and its criterion ('stays fixed' uses a listed exact word for يلزم حالة واحدة); 'part of speech' inside the statement and criterion of irab:4, and 'established noun', the literal gloss of the technical term المتمكن, which the criterion needs so as not to read 'the declinable noun is declined'; 'barred' and 'bar' for منع الصرف, exact and the word the kind pages use; 'standing for two' and 'counts for two' for تقوم مقام علتين, both exact; 'takes nunation and kasra'; 'construed as a single word' for تُؤوَّل بمفرد; 'Triptote', 'Diptote', the feminine-alif and ultimate-plural kind names, 'Sole cause', 'Shared cause (proper noun or adjective)'. The user's extra request about 'Case and mood' (why not 'signs of inflection') concerns a node that is not in this unit, so nothing here acts on it; the computed task fixes that name as 'Inflectional state' and lists 'Signs of inflection' as an already fixed name of another node, which the user may want to reconcile."
+}

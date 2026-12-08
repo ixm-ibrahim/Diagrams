@@ -1,0 +1,64 @@
+{
+ "unit": "i-064",
+ "owner": "irab:49",
+ "moves": [
+  {
+   "ruling": "حذف-نون-عند-اضافه",
+   "from": "irab:51",
+   "to": "irab:49",
+   "action": "lift",
+   "same_as": "",
+   "why": "Its own wording covers both kinds: the nūn is dropped 'from the sound masculine plural and what is appended to it (والملحق به)' in annexation. The owner's page already states it; the appended kind carries no restatement to merge."
+  },
+  {
+   "ruling": "لغات-جمع-مذكر-سالم",
+   "from": "irab:51",
+   "to": "irab:49",
+   "action": "lift",
+   "same_as": "",
+   "why": "Its wording is explicit: 'the Arabs have five dialects in the sound masculine plural and what is appended to it (وما لحق به)'. The five dialects themselves already sit on the owner as the listed rulings (wāw/yāʾ declension; invariable wāw with implied vowels; invariable wāw with overt vowels on a nunated or non-nunated nūn; invariable yāʾ with a vowelled nunated nūn), so the summary belongs beside them."
+  },
+  {
+   "ruling": "جمع-مذكر-سالم-مضاف-الي-ياء-متكلم",
+   "from": "irab:51",
+   "to": "irab:49",
+   "action": "merge",
+   "same_as": "قلب-واو-جمع-ياء",
+   "why": "Same ruling in another book's words: when the plural is annexed to the first-person yāʾ, its wāw becomes yāʾ and the ḍamma before it becomes kasra (زيدوي → زيديّ; the owner's examples are مسلميّ and بنيّ). The owner's entry already shows it holds for an appended word too (بنيّ from بنون), so it sits at the right level. The kind's wording carries the mechanism (wāw and yāʾ meet, the first quiescent) and should survive the fold."
+  },
+  {
+   "ruling": "شروط-جمع-مذكر-سالم",
+   "from": "irab:49",
+   "to": "irab:51",
+   "action": "push",
+   "why": "The three conditions (no feminine tāʾ, denoting a male, denoting a rational being; then a non-compound proper noun or an adjective that takes tāʾ or denotes comparison) are what makes a plural genuine. The appended kind is, by its own page, 'declined like the sound plural without meeting its conditions' (عشرون، أهلون، أولو، سنون، أرضون), so the ruling holds for the genuine kind alone."
+  },
+  {
+   "ruling": "جمع-صحيح-اخر-وشبهه",
+   "from": "irab:49",
+   "to": "irab:51",
+   "action": "push",
+   "why": "A formation rule: how a qualifying singular is pluralized ('if what is to be given the sound masculine plural is sound-ending or quasi-sound, wāw-nūn or yāʾ-nūn is added without change'). It is not true of the appended words, which are a heard list rather than the product of this rule, and several of them alter the singular (أرض → أرَضون, سنة → سنون, ابن → بنون), contrary to 'without change'."
+  },
+  {
+   "ruling": "جمع-ممدود",
+   "from": "irab:49",
+   "to": "irab:51",
+   "action": "push",
+   "why": "Formation of the genuine plural from a mamdūd singular (its hamza treated as in the dual). No appended word is mamdūd, so the rule says nothing about that kind; it is true of the genuine kind alone and belongs with the conditions and the other formation rules."
+  },
+  {
+   "ruling": "جمع-منقوص-مقصور-جمعا-سالما",
+   "from": "irab:49",
+   "to": "irab:51",
+   "action": "push",
+   "why": "Formation of the genuine plural from a defective or shortened singular (قاضون، مصطفون), dropping the final letter and fixing the vowel before wāw and yāʾ. No appended word is manqūṣ or maqṣūr; the rule describes pluralizing a noun that qualifies for the plural, so it holds for the genuine kind only."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The ruling 'proper noun transferred from the dual or sound plural' (left on the genuine kind) presupposes a different split of the same node: a true plural versus its form used as a proper name (ما سمي به, which the owner's page mentions). A name such as زيدون or قنسرون no longer meets the conditions, so by this classification's criterion it is an appended word, yet the ruling treats it as the genuine plural's form and allows either declension (by the letters as a plural, or by vowels on the nūn). If the map adds a 'plural / named with its form' classification, the genuine-versus-appended split would sit beneath its 'plural' side and the naming ruling beneath the other; until then the ruling stays where it is."
+  }
+ ],
+ "stays": 7
+}

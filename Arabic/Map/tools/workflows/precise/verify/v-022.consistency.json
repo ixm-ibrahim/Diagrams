@@ -1,0 +1,98 @@
+{
+ "unit": "v-022",
+ "lens": "consistency",
+ "verdicts": [
+  {
+   "id": "sarf:373",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Every term now carries its glossary name: 'vowelless' (الساكن), 'deleted' (الحذف = Deletion), 'transferred' (النقل = Vowel transfer), and 'by origin' is the wording of the kind beneath, Minor assimilation ('The first letter is vowelless by origin'), under the heading 'Original vowelling of the first letter'. The pair 'deleted or transferred' is the source's own pair (حذف حركته / نقل حركته) and reads the same in the statement of sarf:455. 'Silenced' was a metaphor no glossary term carries. The 'whether ... (minor) or ... (major)' shape is unchanged."
+  },
+  {
+   "id": "sarf:377",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'deleted' is the glossary's one English for الحذف and the word of the kind this item names, 'Lightening by deletion'; the three items still name the three kinds in their order (substitution, deletion, between-between). Nothing else in the field moved."
+  },
+  {
+   "id": "sarf:385",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'truncation' is the glossary's الترخيم and the word of the kind 'Deletion by truncation'; 'the meeting of two vowelless letters' is the glossary's التقاء الساكنين ('Meeting of two vowelless letters') and the kind 'Deletion at the meeting of two vowelless letters', whose glossary note records that both readers wanted the head noun 'meeting'. The 'By its cause: ...' shape and the four-item order are unchanged."
+  },
+  {
+   "id": "sarf:390",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'compensated' is the glossary's العوض (Compensation) and the word already used by this row's statement ('whether the deleted letter is compensated') and both kinds ('Uncompensated deletion', 'Compensated deletion'); 'made up for' was a second name for the one notion."
+  },
+  {
+   "id": "sarf:393",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The four items now carry the four kinds' names in order: Inclination, Meeting of two vowelless letters, Beginning the word (hamza of connection), Pause. 'Beginning the word' is the glossary's الابتداء (الصرف) and 'hamza of connection' its همزة الوصل, the parenthesis the kind itself carries; 'onset' and 'the connective hamza' were names the glossary does not hold. 'By the kind of phenomenon: ...' keeps its shape."
+  },
+  {
+   "id": "sarf:412",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'treatment' is the word of the child heading 'Treatment of the final vowel' (ما يفعل بـ) and of the glossary's 'Treatment of identical letters' (ما يجري على); 'ending' is this classification's word for آخر الكلمة in its statement and in every kind ('vowelless ending', 'vowelled ending'). The swap is sound. Note only: 'the modes of pausing on it' and 'lists the modes' were in the text before the sweep and are not part of this change; the glossary binds أوجه الوقف as 'Ways of pausing' (see sarf:414 question_en)."
+  },
+  {
+   "id": "sarf:414",
+   "field": "question_en",
+   "verdict": "revert",
+   "reason": "The glossary's binding English for this row's Arabic, أوجه الوقف, is 'Ways of pausing', and its note states that the same Arabic reads 'Ways of pausing on a vowelled ending' on this node, that 'Ways' is what the student was taught and the scholar accepted, that it matches the map's 'Ways of lightening the hamza' (وجوه تخفيف الهمزة) and 'Ways a noun governs' (وجوه عمل الاسم), and that 'Modes' was 'only a more formal synonym'. The change therefore renders one Arabic word a second way against a recorded decision, and it buys no precision: 'mode' is not the exact grammatical notion that 'way' gestured at, it is the same notion in a dressier word. If the map is to say 'modes', the glossary's three 'Ways' entries and the parent criterion of sarf:412 must change together in one decision, not one statement alone."
+  },
+  {
+   "id": "sarf:414",
+   "field": "criterion_en",
+   "verdict": "amend",
+   "better": "by the treatment of the final vowel: removed, faintly sounded, indicated by lip-rounding, replaced by doubling the consonant, or transferred onto the previous consonant",
+   "reason": "The three swaps are right: 'treatment' is this node's own heading, 'lip-rounding' is the glossary's الإشمام and the kind beneath, 'transferred' is the glossary's النقل ('Vowel transfer') and the kind beneath. But the list names the five kinds in the order of the Arabic (التسكين، الروم، الإشمام، التضعيف، النقل) and its first item still says 'dropped' for التسكين, whose glossary name and kind name is 'Removing the vowel' (and 'Weak-letter change by removing the vowel' for الإعلال بالإسكان). 'dropped' is also the everyday word the sweep itself replaced for الحذف in sarf:377, so a student would read deletion here. 'removed' names the kind as the other four items now do and keeps the five participles parallel; the rest of the field is the sweep's text unchanged."
+  },
+  {
+   "id": "sarf:426",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'verification' follows the map's own name for الوقف الاستثباتي, 'Verifying pause' (data/english.json, وقف-استثباتي), and the kind's page gloss 'asking to confirm'; and it frees 'Affirmation', the user's fixed name for a different notion (الإثبات), which the old text had lent to this one. 'running out of breath' describes عند قطع النفس and collides with no term. The kinds' names voluntary / compelled / testing are untouched and the 'By its cause: ...' shape stands."
+  },
+  {
+   "id": "irab:358",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "'appears' is the plain verb of the step's own Arabic (ما الذي يظهر على آخرها); the sub-steps keep the glossary's adjectives for the two outcomes ('the sign is overt' = الظاهر, 'the sign is implied' = المقدر), so no notion gains a second name. 'Step 2:' and 'the ending' are kept, and no fixed name ('Inflection visibility', 'Overt inflection', 'Implied inflection', 'What prevents the overt sign') is touched."
+  },
+  {
+   "id": "irab:362",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "'governor' stays the glossary's العامل; 'identify' is the verb Step 1 already uses, so the two steps now share one word for the parser's act; the 'Step 3:' prefix is kept. The fixed 'How to find each word's role in the sentence' is the title of another guide, not a sibling of this step, and is untouched."
+  },
+  {
+   "id": "irab:383",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "'supply' is the verb the step's own page uses for التقدير three times ('Supply a deleted word only where ...', 'the supplied word', 'supply as little as possible'), so name and page now agree; 'deleted word' keeps the glossary's الحذف. The map's 'implied' (المقدر) names the state of the word, not the parser's act, so it is not displaced; 'assume' was a second, looser name for the act."
+  },
+  {
+   "id": "irab:389",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "'reject' is free in the glossary (no Arabic term carries it), whereas 'drop' is the map's everyday word for letters and vowels falling away, so in a parsing step it read as elision. The imperative shape stands beside 7.2 'Prefer' and 7.5 'record'."
+  },
+  {
+   "id": "irab:390",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "وجه is already 'parsing' in Step 7's own name ('more than one parsing'); 'parsings' keeps that one name and leaves 'reading' to قراءة in 7.6, so each Arabic word has one English. The gloss after the colon keeps its shape."
+  },
+  {
+   "id": "irab:393",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "الوجهين are the two parsings of Step 7 and 7.2; 'both parsings' is the same name for the same notion, and 'readings' would have sent the student to the Qurʾānic readings of 7.6. The imperative is kept."
+  }
+ ],
+ "note": "Fixed names: none altered by the fifteen changes. One tension for the orchestrator: the sweep's banned word 'way' collides with the glossary, which binds الوجوه = 'Ways', أوجه الوقف = 'Ways of pausing', وجوه تخفيف الهمزة = 'Ways of lightening the hamza' and وجوه عمل الاسم = 'Ways a noun governs', with a note that rejects 'Modes' by name. Under this lens the glossary wins until it is changed, so sarf:414 question_en is reverted; 'modes' in sarf:412's criterion predates the sweep and was left alone. The one amendment (sarf:414 criterion_en) only aligns the first list item with its kind's glossary name, 'Removing the vowel'."
+}

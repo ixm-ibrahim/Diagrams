@@ -1,0 +1,77 @@
+{
+ "unit": "i-009",
+ "owner": "irab:134",
+ "moves": [
+  {
+   "ruling": "ما-يجب-نصبه-مراعاه-لمحل-منادي",
+   "from": "irab:134",
+   "to": "irab:136",
+   "action": "push",
+   "why": "A follower made accusative 'in regard to the vocative's position' is the follower of a vocative whose wording shows damma but whose position is accusative, which is the indeclinable vocative alone; after an accusative vocative the follower is accusative by the vocative's own wording, and that case is carried by تابع-منادي-معرب-منصوب. In Ibn Hisham this is the first of the four divisions of the built vocative's follower."
+  },
+  {
+   "ruling": "ما-يجوز-رفعه-ونصبه",
+   "from": "irab:134",
+   "to": "irab:136",
+   "action": "push",
+   "why": "The option of a nominative follower exists only when the vocative's wording is damma, that is when it is built; the accusative vocative's follower is always accusative. Fourth division of the built vocative's follower in Ibn Hisham."
+  },
+  {
+   "ruling": "ما-يجب-رفعه-مراعاه-للفظ-منادي",
+   "from": "irab:134",
+   "to": "irab:136",
+   "action": "push",
+   "why": "Nominative 'in regard to the vocative's wording' presupposes a vocative whose wording is nominative (damma), the indeclinable one; its members, ayy/ayya and the demonstrative, are themselves built vocatives. The pointer ايها stays above because its content is the ayyuha construction itself (which qualifiers it admits) and it pairs with نداء-ما-فيه-ال."
+  },
+  {
+   "ruling": "تابع-منادي-معرب-منصوب",
+   "from": "irab:134",
+   "to": "irab:137",
+   "action": "push",
+   "why": "Its wording names the kind: 'if the vocative is declinable accusative, its follower is always declinable accusative, except a substitute or coordinated noun free of al and not annexed'. It is the one follower rule the accusative vocative has, and holds for nothing else."
+  },
+  {
+   "ruling": "ما-يجوز-فيه-وجهان-2",
+   "from": "irab:134",
+   "to": "irab:136",
+   "action": "push",
+   "why": "'Nominative declinable following the vocative's form, or accusative following its position': only the built vocative has a nominative form and an accusative position. al-Ghalayini's fourth division of the follower of the vocative built on damma."
+  },
+  {
+   "ruling": "ما-سواه",
+   "from": "irab:134",
+   "to": "irab:136",
+   "action": "push",
+   "why": "The Alfiyya's 'raise it or make it accusative' continues the line on تابع ذي الضم, the follower of the vocative with damma; a nominative follower is impossible after an accusative vocative, so the choice it grants exists for the built kind alone."
+  },
+  {
+   "ruling": "ما-يجب-رفعه-معربا-تبعا-للفظ-منادي",
+   "from": "irab:134",
+   "to": "irab:136",
+   "action": "push",
+   "why": "Nominative following the vocative's wording, which is damma only for the built vocative; al-Ghalayini's first division of the follower of the vocative built on damma. Same subject as Ibn Hisham's ما-يجب-رفعه-مراعاه-للفظ-منادي but kept as its own entry, since that one adds the condition on the demonstrative and carries cases."
+  },
+  {
+   "ruling": "ما-يجب-نصبه-تبعا-لمحل-منادي",
+   "from": "irab:134",
+   "to": "irab:136",
+   "action": "push",
+   "why": "'Accusative following the vocative's position' as against its wording presupposes the built vocative; al-Ghalayini's second division of the follower of the vocative built on damma. Its effect after an accusative vocative is already stated in تابع-منادي-معرب-منصوب."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The two conditions on the indeclinable vocative (definiteness, single-word status) are the criteria of the vocative's other classification by form and definiteness: single proper noun and specified indefinite are built; unspecified indefinite, annexed and resembling the annexed are accusative. This division by case ruling is that five-way division regrouped, so if the five-way division sits as a sibling on the Vocative page the two say the same thing at different grain, and the case ruling could be stated as a property of each of the five kinds instead."
+  },
+  {
+   "note": "The sibling classification 'branches of the call' (الاستغاثة والندبة والترخيم والمضاف إلى ياء المتكلم) interlocks with this one: the vocative annexed to the speaker's ya' is always an annexed, hence accusative, vocative, so its rulings presuppose the accusative kind; truncation is of the single vocative, so its rulings (built on damma on what remains, or kept on the vowel before the deleted letter) presuppose the indeclinable kind; the one called for help is pulled by the lam of help, a case ruling neither kind of this division covers; the lamented follows whichever case ruling it would have had anyway."
+  },
+  {
+   "note": "The follower rulings pushed here sort the follower by its own kinds (adjective, explicative apposition, emphasis, substitute, coordinated noun) and by its form (annexed or single, with or without al); they presuppose the followers' outline, not a classification of the vocative. Two follower rulings stay on the Vocative page because they hold after both kinds: the substitute and the coordinated noun free of al are treated as independent vocatives (ما-يعطي-تابعا-ما-يستحقه-اذا-كان-منادي-مستقلا) and so built on damma when single (ما-يجب-ضمه-للبناء); the accusative kind's own rule states that same exception."
+  },
+  {
+   "note": "Not a dependency, but seen while sorting: the indeclinable vocative carries the rule on nunation by poetic necessity three times in three books' words (تنوين-منادي-مبني-للضروره, تنوين-منادي-مضموم-للضروره, ما-يجوز-ضمه-ونصبه), all on the same node, so no lift or merge applies here; by that rule a vocative due to be built may be nunated with fatha and become a declinable accusative, crossing into the other kind."
+  }
+ ],
+ "stays": 14
+}

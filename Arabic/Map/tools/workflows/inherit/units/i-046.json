@@ -1,0 +1,79 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:3",
+  "en": "Declinable word",
+  "ar": "المعرب",
+  "type": "kind",
+  "page": "The word whose ending changes with the governor (38149: ما تختلف حركة آخره باختلاف العوامل; 10018). Its members are the declinable noun — which the books call المتمكن — and the imperfect verb; the name المتمكن is not used of the verb, so it stays on the noun's node. Two axes: which words, and by what signs. Whether its inflection shows (11825: ما ي",
+  "rulings": [
+   {
+    "id": "مقصور-ممدود",
+    "en": "Shortened and lengthened nouns",
+    "ar": "الْمَقْصُورُ وَالْمَمْدُودُ",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "",
+    "definition_en": "",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "irab:4",
+  "en": "Part of speech",
+  "ar": "ما يُعرب من الكلم",
+  "question_en": "Declinable words by part of speech",
+  "criterion_en": "which parts of speech are declined: the established noun and the imperfect verb"
+ },
+ "kinds": [
+  {
+   "id": "irab:5",
+   "en": "Declinable noun",
+   "ar": "الاسم المعرب (المتمكن)",
+   "type": "kind",
+   "page": "The noun whose ending changes with the governor (3284: والاسم إما متمكن وهو المعرب وإما غير متمكن وهو المبني); الأصل in nouns (11825). 38149 counts sixteen 'وجوه الإعراب' for it; the spine takes the two cuts that explain the endings: الصرف (full vs barred decl",
+   "rulings": []
+  },
+  {
+   "id": "irab:31",
+   "en": "Declinable imperfect verb",
+   "ar": "الفعل المضارع المعرب",
+   "type": "kind",
+   "page": "The imperfect verb free of نون الإناث and نون التوكيد المباشرة (38149: فالاسم المتمكن والفعل المضارع معربان وما عداهما فمبني); why it is declined (علة إعراب المضارع: مشابهته الاسم); its three kinds of inflection (رفع ونصب وجزم, never جر). 38149's summary of it",
+   "rulings": [
+    {
+     "id": "اشتقاق-مضارع",
+     "en": "Derivation of the imperfect",
+     "ar": "اشتقاق المضارع",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يُؤخذُ المضارعُ من الماضي، بزيادة حرفٍ من أحرف المضارَعة في أوَّله",
+     "definition_en": "The imperfect is taken from the perfect by adding one of the imperfect prefixes at its beginning.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "احرف-مضارعه",
+     "en": "Imperfect prefixes",
+     "ar": "أحرف المضارعة",
+     "group": "part",
+     "books": 9,
+     "definition_ar": "فالهمزة للمتكلّم مفردا، والنّون له مع غيره، والتّاء للمخاطب وللمؤنّث والمؤنّثين غيبة، والياء للغائب غيرهما. وحروف المضارعة مضمومة في الرّباعيّ، ومفتوحة فيما سواه.",
+     "definition_en": "Hamza for the singular speaker, nūn for the speaker with others, tāʾ for the addressee and the feminine third person, yāʾ for other third persons; they take ḍamma in the quadriliteral and fatḥa elsewhere.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 3,
+ "unit": "i-046"
+}

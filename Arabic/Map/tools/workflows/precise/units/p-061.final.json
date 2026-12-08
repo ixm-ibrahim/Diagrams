@@ -1,0 +1,40 @@
+{
+ "changes": [
+  {
+   "id": "sarf:377",
+   "field": "criterion_en",
+   "old": "whether the hamza is replaced by a weak letter, dropped with its vowel transferred, or pronounced between the hamza and the letter of its vowel",
+   "new": "whether the hamza is replaced by a weak letter, deleted with its vowel transferred, or pronounced between the hamza and the letter of its vowel",
+   "why": "Added from the skeptic, rightly: 'dropped' is the everyday word standing where the map's exact term for الحذف, 'deletion', exists. The criterion names the kind directly beneath it, 'Lightening by deletion' (تخفيف الهمزة بالحذف: the hamza deleted and its vowel transferred to the preceding letter), so the student meets the kind's own word, as 'Deletion by truncation' and its siblings do. 'replaced by a weak letter' and 'pronounced between the hamza and the letter of its vowel' are plain exact descriptions of الإبدال and بين بين and stay. One word swapped."
+  },
+  {
+   "id": "sarf:385",
+   "field": "criterion_en",
+   "old": "By its cause: for weak-letter change, for trimming, for two vowelless letters, or arbitrarily contrary to analogy (22391; 11243 states قياسي / غير قياسي)",
+   "new": "By its cause: for weak-letter change, for truncation, for the meeting of two vowelless letters, or arbitrarily contrary to analogy (22391; 11243 states قياسي / غير قياسي)",
+   "why": "'trimming' is the everyday word standing where the exact term 'truncation' (الترخيم) exists; the glossary fixes it and the kind beneath is 'Deletion by truncation'. 'for two vowelless letters' names two letters, not the cause of the deletion: the cause is their meeting (التقاء الساكنين, the map's 'Meeting of two vowelless letters'), as the kind 'Deletion at the meeting of two vowelless letters' says; the head noun 'meeting' is added and nothing else changes. Approved by the skeptic."
+  },
+  {
+   "id": "sarf:390",
+   "field": "criterion_en",
+   "old": "By whether the deleted letter is made up for: deletion without compensation, and deletion compensated by a letter or nunation (inferred; the books mention the compensation at each deletion: the tāʾ of عِدة and استقامة, the nunation of جوارٍ, the hamza of ابن and اسم)",
+   "new": "By whether the deleted letter is compensated: deletion without compensation, and deletion compensated by a letter or nunation (inferred; the books mention the compensation at each deletion: the tāʾ of عِدة and استقامة, the nunation of جوارٍ, the hamza of ابن and اسم)",
+   "why": "'made up for' is the everyday phrase standing where the exact term 'compensated' (التعويض، العوض = compensation) exists; the statement already says 'is compensated' and the kinds are 'Uncompensated deletion' and 'Compensated deletion'. One phrase swapped, the rest unchanged. Approved by the skeptic."
+  },
+  {
+   "id": "sarf:393",
+   "field": "division_en",
+   "old": "What happens in pronunciation",
+   "new": "What occurs in pronunciation",
+   "why": "'happens' is on the list of words that fail the test, and 'occurs' is the exact word given for it: the heading sorts the kinds by the phenomenon that occurs in pronunciation (عوارض النطق; the statement says 'The pronunciation phenomenon by its kind'). One word swapped; the heading keeps the 'What ...' shape of the fixed 'What prevents the overt sign'. This is the folded node's heading: export_precise.py copies division_en into the heading, so this one field covers both the card's 'Its kinds, sorted by:' line and the heading. Approved by the skeptic."
+  },
+  {
+   "id": "sarf:393",
+   "field": "criterion_en",
+   "old": "By the kind of phenomenon: inclination, two vowelless letters, onset (the connective hamza), pause; two vowelless letters can arise in connected speech and in pause alike",
+   "new": "By the kind of phenomenon: inclination, the meeting of two vowelless letters, beginning the word (the hamza of connection), pause; the meeting of two vowelless letters can arise in connected speech and in pause alike",
+   "why": "The criterion lists the four kinds, so each must be named as the kind is named. 'two vowelless letters' names two letters, not a phenomenon: the phenomenon is their meeting (التقاء الساكنين, the kind 'Meeting of two vowelless letters'), and it is the meeting, not the letters, that 'can arise' in connected speech and in pause (يعرض); 'the meeting of' is added at both places. 'onset' is the phonological term for the first consonant of a syllable, so for الابتداء it points a student at the wrong notion; the map's fixed name is 'Beginning the word', the kind beneath. 'the connective hamza' becomes 'the hamza of connection', the glossary's one English for همزة الوصل and the parenthesis the kind itself carries. Approved by the skeptic."
+  }
+ ],
+ "note": "Final for p-061: the skeptic approved all four proposed changes, refused none, and found one missed word, 'dropped' in the lightening criterion (sarf:377), which is right under the test and is added; nothing else in the unit fails it. Read again and left as exact: 'Lightening method' / 'Lightening of the hamza by its method' ('method' for وجوه), 'replaced by a weak letter' and 'pronounced between the hamza and the letter of its vowel' (الإبدال، بين بين) and the glossary-fixed kinds 'Lightening by substitution / by deletion / by between-between'; 'Where two hamzas meet', 'meet' (اجتماع) and 'Two hamzas in one word / in two words'; 'Causes of deletion', 'weak-letter change' (الإعلال), 'arbitrarily contrary to analogy' (على غير قياس), 'Arbitrary deletion'; 'Compensation for the deleted letter', 'Deletion by whether the deleted letter is compensated', 'Uncompensated / Compensated deletion'; 'Change in the pronunciation', 'The pronunciation phenomenon by its kind', 'can arise' (يعرض), and the kinds 'Inclination', 'Meeting of two vowelless letters', 'Beginning the word (hamza of connection)', 'Pause'; the kinds' own headings 'Ruling on the meeting' and 'Retention of the initial hamza' belong to other units; 'Motive for inclination' / 'Inclination by its motive' (داعي; 'cause' would collide with the kind 'Inclination for a cause'), 'attached cause' (سبب متصل), 'done only for assonance with a neighbouring word' ('assonance' is exact and more specific than the kind's glossary-fixed 'harmony'; 'done' carries no grammatical notion of its own, so swapping it would be churn), 'Inclination for a cause', 'Inclination for harmony'. Pages and Arabic untouched. The user's request about 'Case and mood' (now fixed as 'Inflectional state') concerns a syntax node outside this morphology unit."
+}

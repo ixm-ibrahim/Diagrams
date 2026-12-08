@@ -1,0 +1,79 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:376",
+  "en": "Lightening of the hamza",
+  "ar": "تخفيف الهمزة",
+  "type": "kind",
+  "page": "The hamza (not word-initial) is lightened by substitution, deletion or بين بين (22391: يجمعه الإبدال والحذف وبين بين; 3284: تحقيق / تخفيف / حذف). The lightened hamza is vowelless (→ the letter of the preceding vowel: راس، بير، سوت), vowelled after a vowelless letter (after additional wāw/yāʾ: converted and assimilated; after alif: بين بين; otherwis",
+  "rulings": [
+   {
+    "id": "همزه-متحركه",
+    "en": "Vowelled hamza",
+    "ar": "الهمزة المتحركة",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "إن كان ما قبلها ساكن وهو واو أو ياء زائدتان لغير الإلحاق قلبت إليها وأدغمت فيها وإن كان ألفا فبين بين المشهور وإن كان حرفا صحيحا أو معتلا غير ذلك نقلت حركتها إليه وحذفت",
+    "definition_en": "If preceded by a quiescent augmentative waw or ya (not for ilhaq) it becomes that letter and is assimilated; if preceded by alif, bayna bayna; if preceded by another sound or weak letter, its vowel is transferred and it is elided.",
+    "cases": 0,
+    "sub_rulings": 2,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "sarf:381",
+  "en": "Where two hamzas meet",
+  "ar": "اجتماع الهمزتين",
+  "question_en": "Two hamzas by where they meet",
+  "criterion_en": "whether the two hamzas meet in one word or in two"
+ },
+ "kinds": [
+  {
+   "id": "sarf:382",
+   "en": "Two hamzas in one word",
+   "ar": "الهمزتان في كلمة",
+   "type": "kind",
+   "page": "The second, vowelless, must change to the letter of the first's vowel (آدم، إيمان، أوتمن); vowelled after a vowelless letter it stays (سأّل); both vowelled: the second becomes yāʾ after kasra, wāw otherwise (أئمة → أيمّة, أؤمّ with two options). Except when bo",
+   "rulings": [
+    {
+     "id": "listed-ابدال",
+     "en": "Letter substitution",
+     "ar": "الإبدال",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-تحقيق",
+     "en": "Confirmation",
+     "ar": "التحقيق",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:383",
+   "en": "Two hamzas in two words",
+   "ar": "الهمزتان في كلمتين",
+   "type": "kind",
+   "page": "Both may be realised, both lightened, or either one lightened by its own rule (جاء أحمد).",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 3,
+ "unit": "i-128"
+}

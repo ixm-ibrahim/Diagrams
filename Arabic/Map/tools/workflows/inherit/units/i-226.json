@@ -1,0 +1,311 @@
+{
+ "outline": "syntax",
+ "owner": {
+  "id": "nahw:363",
+  "en": "Specifier of an entity",
+  "ar": "تمييز الذات (المفرد)",
+  "type": "kind",
+  "page": "The specifier that clears the vagueness of a word (عشرون درهماً، رطلٌ زيتاً); the specified word (المميَّز) is one of four classes, listed below; the numeral itself is under الاسم → أسماء العدد.",
+  "rulings": [
+   {
+    "id": "حكم-تمييز-ذات",
+    "en": "Rule for the specifier of an entity",
+    "ar": "حكم تمييز الذات",
+    "group": "rule",
+    "books": 3,
+    "definition_ar": "يجوز نصبُهُ، ويجوزُ جرُّه بمن، وبالإضافة، إلا إذا اقتضت إضافتُهُ إضافتْين بأن كانَ المُمَيّزُ مضافًا فتمتنعُ الإضافةُ، ويتَعيَّنُ نصبُهُ أو جَرُّهُ بِمِن",
+    "definition_en": "It may be in the accusative, or governed by min, or by annexation, unless annexation would require two annexations, in which case it must be accusative or governed by min.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "nahw:363",
+  "en": "Kind of word specified",
+  "ar": "أقسام تمييز الذات",
+  "question_en": "Specifiers of a word by the kind of word specified",
+  "criterion_en": "by the specified word: a numeral, a measure, what resembles a measure, what is treated like a measure, or what is made of a material"
+ },
+ "kinds": [
+  {
+   "id": "nahw:365",
+   "en": "The numeral and its specifier",
+   "ar": "العدد (تمييز العدد)",
+   "type": "kind",
+   "page": "The numeral (اسم العدد): its specifier (تمييز العدد: singular genitive after 3–10, singular accusative after 11–99, singular genitive after 100 and 1000), its gender agreement, its definiteness, the annexed numeral (العدد المضاف). Housed under تمييز الذات beca",
+   "rulings": [
+    {
+     "id": "عددان-واحد-و-اثنان",
+     "en": "The numerals one and two",
+     "ar": "العددان (واحد) و (اثنان)",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يوافقان المعدود في التذكير والتأنيث على كل حال ، أي : سواءٌ أكان العددُ مفردًا أم مُرَكَّبًا أم مَعْطُوفًا",
+     "definition_en": "They agree with the counted noun in gender in every case: whether the number is simple, compound, or conjoined.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ما-يجري-علي-قياس-في-تذكير-تانيث",
+     "en": "Regular in gender",
+     "ar": "ما يجري على القِياسِ في التَّذكيرِ والتَّأنيثِ",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فيُذكَّرُ معَ المذكَّرِ ويؤنَّثُ معَ المؤنَّث، وهو: (واحدٌ، ثانٍ، اثنانِ، ثالثٌ، رابعٌ، خامِسٌ، سادِسٌ، سابعٌ، ثامِنٌ، تاسِعٌ، عاشِرٌ) للمذكَّر",
+     "definition_en": "Masculine with masculine and feminine with feminine: one, second, two, third ... tenth.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-عددان-واحد-واثنان",
+     "en": "The numerals one and two",
+     "ar": "العددان واحد واثنان",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ما-يجري-علي-عكس-قياس-دائما",
+     "en": "Always reversed in gender",
+     "ar": "ما يجري على عكسِ القِياسِ دائمًا",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فيؤنَّثُ معَ المذكَّرِ ويُذكَّرُ معَ المؤنَّث، وهو: (ثلاثة) إلى (تِسعة)",
+     "definition_en": "Feminine with masculine and masculine with feminine: three to nine.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اعداد-من-ثلاثه-الي-تسعه",
+     "en": "Numerals from three to nine",
+     "ar": "الأعداد من (ثَلَاثَة) إلى (تِسْعَة)",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "تخالِفُ المعدودَ في التذكير والتأنيث ، فَتُذَكَّرُ مع المؤنث ، وتُؤَنَّثُ مع الـمُذَكَّرِ على كل حالٍ",
+     "definition_en": "They oppose the counted noun in gender: masculine with feminine and feminine with masculine, in every case.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ما-له-حالتان",
+     "en": "Numeral with two states",
+     "ar": "ما له حالَتان",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وهو (عشرة) فيأتي: مركَّبًا، فيُذكَّرُ معَ المذكَّرِ ويؤنَّثُ مع المؤنَّث، مُفردًا، فعلى عكْسِ القِياسِ كـ (ثلاثة) وأخواتها",
+     "definition_en": "Ten: compounded it follows regular agreement; alone it follows the reversed pattern like three.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "عدد-عشره",
+     "en": "The numeral ten",
+     "ar": "العدد (عشرة)",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "العدد (عشرة) له حالتان",
+     "definition_en": "The number ten has two states.",
+     "cases": 4,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اعداد-مائه-و-الف-ومضاعفاتها-فاظ-عقود",
+     "en": "Hundred, thousand, their multiples and the tens",
+     "ar": "الأعداد (مائة) و (ألف) ومضاعفاتها ، وألفاظ العقود",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "تكون بلفظ واحد مع الـمُذَكَّر والمؤنث",
+     "definition_en": "They have one form with both masculine and feminine.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-اعداد-مائه-والف-ومضاعفتها-فاظ-عقود",
+     "en": "Hundred, thousand, their multiples and the tens",
+     "ar": "الأعداد مائة وألف ومضاعفتها وألفاظ العقود",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اعداد-من-ثلاثه-الي-عشره",
+     "en": "Numerals from three to ten",
+     "ar": "الأعداد من (ثلاثة) إلى (عشرة)",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "تمييزها جمع مجرور ، ويُعْرَبُ مضافًا إليه مجرورًا",
+     "definition_en": "Their specification is a plural in jarr, parsed as muḍāf ilayhi.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اعداد-من-احد-عشر-الي-تسعه-وتسعين",
+     "en": "Numerals from eleven to ninety-nine",
+     "ar": "الأعداد من (أحد عشر) إلى (تسعة وتسعين)",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "تمييزها مفرد منصوب ، ويُعْرَبُ تمييزًا منصوبًا",
+     "definition_en": "Their specification is a singular in naṣb, parsed as a tamyīz in naṣb.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اعداد-مائه-و-الف-ومضاعفاتهما",
+     "en": "Hundred, thousand and their multiples",
+     "ar": "الأعداد (مائة) و (ألف) ومُضَاعَفَاتُـهُـمَـا",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "تمييزها مفرد مجرور ، ويُعْرَب مضافًا إليه مجرورًا",
+     "definition_en": "Their specification is a singular in jarr, parsed as muḍāf ilayhi.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-اعداد-مائه-و-الف-ومضاعفاتها",
+     "en": "Hundred, thousand and their multiples",
+     "ar": "الأعداد (مِائَة) و (أَلْف) ومضاعفاتها",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اضافه-عدد",
+     "en": "Annexation of the numeral",
+     "ar": "إضافة العدد",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "قد يضافُ العددُ فيستغنى عن التّمييز... ويستثنى من ذلك اثنا عشرَ واثنتا عَشْرةَ، فلم يُجيزُوا إضافتها",
+     "definition_en": "The number may be annexed, dispensing with the specifier; excepted are ithna 'ashar and ithnata 'ashrata, whose annexation they did not allow.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اعراب-عدد",
+     "en": "Inflection of the numeral",
+     "ar": "إعراب العدد",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "العدد من هذه الجهة نوعان : (مَبْنِيٌّ ، ومُعْرَبٌ) . فالمبنيُّ هو العدد المركب ، والـمُعْرَبُ هو غير المركب",
+     "definition_en": "From this angle number is of two kinds: indeclinable (the compound number) and declinable (the non-compound).",
+     "cases": 1,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "فاعل-مصوغ-من-اسم-عدد",
+     "en": "fāʿil formed from the numeral (ordinal numeral)",
+     "ar": "فاعل المصوغ من اسم العدد",
+     "group": "rule",
+     "books": 4,
+     "definition_ar": "وَصُغْ مِنِ «اثْنَيْنِ» فَمَا فَوْقُ إِلَى «عَشَرَةٍ»: كَـ «فَاعِلٍ» مِنْ «فَعَلَا» وَاخْتِمْهُ فِي التَّأْنِيثِ بِالتَّا، وَمَتَى ذَكَّرْتَ فَاذْكُرْ «فَاعِلًا» بِغَيْرِ تَا وَإِنْ أَرَدْتَ مِثْلَ «ثَانِي اثْنَيْنِ» مُرَكَّبًا فَجِئْ بِتَر",
+     "definition_en": "Form from two up to ten on the pattern fa'il from fa'ala; end it with ta for feminine, without ta for masculine; for the like of 'second of two' in compound form, use two compounds.",
+     "cases": 3,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "قراءه-اعداد-في-تاريخ-وغيره",
+     "en": "Reading numerals in dates and elsewhere",
+     "ar": "قراءةُ الأعدادِ في التاريخِ وغَيْرِهِ",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يشتملُ هذا المبحثُ على أرْبَعِ قواعدَ مهمةٍ",
+     "definition_en": "This section comprises four important rules.",
+     "cases": 0,
+     "sub_rulings": 4,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "حكم-عدد-مع-معدود",
+     "en": "Rule for the numeral with the counted noun",
+     "ar": "حكم العدد مع المعدود",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إن كان العدد (واحدًا) أو (اثنين) فحُكمُهُ أن يُذَكَّرَمع المذَكر، ويُؤنث مع المؤنث ... وإن كان من الثلاثة الى العشرة، يجب أن يؤنث مع المذكر، ويُذكر مع المؤنث",
+     "definition_en": "One and two agree in gender with the counted noun; three to ten take the opposite gender.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "nahw:374",
+   "en": "Specifier of a measure",
+   "ar": "تمييز المقدار",
+   "type": "kind",
+   "page": "The specified word is a measure: area, capacity or weight (المساحة والكيل والوزن).",
+   "rulings": []
+  },
+  {
+   "id": "nahw:375",
+   "en": "Specifier of what resembles a measure",
+   "ar": "تمييز ما يشبه المقدار",
+   "type": "kind",
+   "page": "What resembles a measure (مثل، غير، quantities such as قدر، نحو).",
+   "rulings": []
+  },
+  {
+   "id": "nahw:376",
+   "en": "Specifier of what is treated as a measure",
+   "ar": "تمييز ما أجري مجرى المقادير",
+   "type": "kind",
+   "page": "Containers and the like used as measures (3284).",
+   "rulings": []
+  },
+  {
+   "id": "nahw:377",
+   "en": "Specifier of what is made of a material",
+   "ar": "تمييز ما كان فرعاً للتمييز",
+   "type": "kind",
+   "page": "The specified word is of the same material as the specifier (خاتم حديدا) (3284).",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 19,
+ "unit": "i-226"
+}

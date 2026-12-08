@@ -1,0 +1,46 @@
+{
+ "unit": "i-039",
+ "owner": "irab:269",
+ "moves": [
+  {
+   "ruling": "حذف-اقتصارا",
+   "from": "irab:271",
+   "to": "irab:269",
+   "action": "merge",
+   "same_as": "حذف-مفعولين",
+   "why": "Restates the prohibition half of the owner's ruling «حذف المفعولين» (ابن عقيل: لا يجوز في هذا الباب سقوط المفعولين ولا سقوط أحدهما إلا إذا دل دليل): both objects, or one of them, may not be dropped without evidence. The owner's wording covers the whole chapter (هذا الباب), verbs of transformation included, so the rule already sits where it holds; this entry adds only the technical name الحذف اقتصارًا, which the merged entry should keep as an alternative wording."
+  },
+  {
+   "ruling": "حذف-اختصارا",
+   "from": "irab:271",
+   "to": "irab:269",
+   "action": "merge",
+   "same_as": "حذف-مفعولين",
+   "why": "Restates the exception clause of the same owner ruling (إلا إذا دل دليل على ذلك): dropping both objects or one of them is allowed when evidence points to what was dropped. Same content in الغلاييني's words; keep the name الحذف اختصارًا as the alternative wording. Together with الحذف اقتصارًا this entry reproduces the owner's ruling exactly, so neither is a separate rule."
+  },
+  {
+   "ruling": "قول-متضمن-معني-ظن",
+   "from": "irab:269",
+   "to": "irab:271",
+   "action": "push",
+   "same_as": "اجراء-قول-مجري-ظن",
+   "why": "By its own wording this is about a verb that takes on the meaning of ẓanna (القول المتضمن معنى الظن) and so governs like ẓanna; a verb with ẓanna's meaning is a verb of the heart by this division's criterion (meaning), and nothing in the rule can apply to a verb of transformation, so the verbs of transformation should not inherit it. Verbs of the heart already carries the same rule in fuller form, «إجراء القول مجرى الظن» (4 books, 2 cases, 6 sub-rulings: the same conditions — the form تقول, after an interrogative, separated only by an adverb, prepositional phrase or dependent — plus the Banū Sulaym dialect that allows it unconditionally). Keep that fuller entry and fold this one-book restatement into it rather than leaving two entries on the kind."
+  },
+  {
+   "ruling": "فرق-بين-الغاء-تعليق",
+   "from": "irab:269",
+   "to": "irab:271",
+   "action": "push",
+   "why": "Cancellation and suspension exist only for the verbs of the heart: the books restrict both to the conjugable heart verbs (ابن مالك: «وخص بالتعليق والإلغاء ما من قبل هب» — the verbs listed before هب; هب and تعلّم are excluded, and the verbs of transformation, صيّر and its like, are never cancelled or suspended). A comparison of the two therefore holds for one kind only, and the verbs of transformation would inherit it for nothing. The owner's whole state-of-government axis carries the same restriction (see the dependency note), and this ruling should travel with it."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The owner's other axis, the state of their government (working, cancelled, suspended — الإعمال والإلغاء والتعليق), presupposes one kind of this division: the books confine cancellation and suspension to the conjugable verbs of the heart (ابن مالك: «وخص بالتعليق والإلغاء ما من قبل هب»; ابن عقيل and الغلاييني say outright that أفعال التحويل, and هب and تعلّم, admit neither). So that classification belongs beneath Verbs of the heart (irab:271), not on ظن وأخواتها, and the owner's ruling «الفرق بين الإلغاء والتعليق» (pushed in this unit) goes with it. Strictly it belongs beneath the conjugable heart verbs, which would call for a conjugable / non-conjugable split of the heart verbs as well (هب and تعلّم are imperative-only, which is also why the derived-forms ruling «تصاريف ظن وأخواتها» does not reach them)."
+  },
+  {
+   "note": "Within Verbs of the heart, «ما يفيد اليقين» and «الرجحان» are not rulings true of every heart verb but the two members of a further division of the heart verbs by what they convey about the predicate (certainty / probability — the division the kind's page attributes to 11825); they presuppose that sub-classification, and the one-object cases «ظن تهمة» and «علم عرفان» would then sit with the individual verbs beneath it (ظن under probability, علم under certainty). Left in place here because that division is below this unit."
+  }
+ ],
+ "stays": 8
+}

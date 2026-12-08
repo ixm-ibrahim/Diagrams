@@ -1,0 +1,37 @@
+{
+ "unit": "i-108",
+ "owner": "sarf:272",
+ "moves": [
+  {
+   "ruling": "فيعل",
+   "from": "sarf:278",
+   "to": "sarf:278",
+   "action": "merge",
+   "same_as": "جمع-فيعل",
+   "why": "Kept after the check. Same ruling twice on the same kind, both from 22391: the verse at heading 62 (في فيعل جياد أبيناء كذاك أموات بها يجاء) and the prose at heading 24 (فيعل نحو ميت على أموات وجياد وأبيناء) both say that a singular on فيعل takes فِعال, أفعِلاء or أفعال (جياد، أبيناء، أموات); the prose adds only the example singular ميت. Kept: جمع-فيعل, whose wording names the singular and carries the standard name Plural of fayʿil; the bare pattern-heading row فيعل restates it. A within-node duplicate rather than a kind restating the parent, and design/rulings.json already records it as same_as جمع-فيعل, so the merge confirms that record."
+  },
+  {
+   "ruling": "listed-ثلاثي-مؤنث-اسما",
+   "from": "sarf:278",
+   "to": "sarf:278",
+   "action": "merge",
+   "same_as": "ثلاثي-مؤنث-اسما",
+   "why": "Kept after the check. Same heading on the same kind (الثلاثي المؤنث اسما, 22391 heading 62): the listed row is the chapter's list entry for the feminine triliteral noun and carries no wording, cases or sub-rulings of its own, while ثلاثي-مؤنث-اسما is the section itself with its five singular patterns (فَعْلة، فِعْلة، فُعْلة، فَعَلة، فَعِلة/فُعَلة) as cases. An empty list entry cannot differ in content from the section it names; kept: ثلاثي-مؤنث-اسما. A within-node duplicate, already recorded as same_as in design/rulings.json; the merge confirms that record."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "Dropped on the skeptic's objection, which is right under the rules: the three lifts of the compound link rows (مركب-اضافي، مركب-مزجي، علم-مركب-اسنادي) from the broken plural (sarf:278) to the Plural (sarf:272). Each row's own wording is the compound's definition and inflection (two nouns with the second as the first's tanwīn; two words with the second as the feminine tāʾ, -wayhi on kasra; a sentence made a name and quoted as is) and says nothing of the plural, so it holds for the sound and the broken plural only trivially, which is no ground for a lift, and the wording does not settle the destination. What tied the rows to a kind was never their wording but the rule they were hung for, 3284's جمع المركبات (heading 44): a compound headed by ابن takes the sound masculine plural or the broken plural, one headed by ذو only the sound masculine plural. That rule is the concept جمع-مركبات, not a ruling of this unit; it still hangs on the broken plural (data/hung.json: جمع-مركبات → sarf:278) although its own hung note says it also covers sound plurals. The real move is that concept's, to the Plural node (sarf:272) beside مركبات-مزجيه-اسناديه and جمع-اعلام, which were lifted out of the same 3284 broken-plural chapter for the same reason (hung.json's note on جمع-اعلام: the rule covers sound plurals too, 3284 simply places it in the broken-plural chapter); its three link rows go with it then, not ahead of it. The apply step leaves pointers alone in any case."
+  },
+  {
+   "note": "The whole division (the plural by whether the singular's form is kept or broken) and every ruling under it presuppose a plural that has a singular of its own wording, a form that can be kept intact or broken. The owner's page appends what resembles the plural and is not of it: اسم الجمع (قوم، رهط، إبل, no singular from its own wording) and اسم الجنس الجمعي (شجر / شجرة). If that section is ever drawn as a classification of the Plural node (the plural proper vs. the plural-like noun), this sound/broken classification belongs beneath the plural-proper kind, since a collective noun has nothing to keep or break."
+  },
+  {
+   "note": "The Plural node has no other classification today (sound/broken is its only division), so no kind's rulings here depend on a sibling classification of the Plural. What the broken plural's rulings presuppose are classifications of the singular, not of the plural: noun vs. adjective, masculine vs. feminine, letter count (triliteral, quadriliteral, quinqueliteral) and the singular's pattern (فاعل، أفعل، فعلان، فيعل، a third-letter long vowel), which is 22391's ordering. The three boundary rules of which plural a word takes each also name a kind of the sound plural's own gender classification: ما-جري-علي-فعل (sarf:274, 11243: mīm-initial participles take the sound plural, بابه التصحيح ولا يكسر), صفات-بالتصحيح (sarf:278, 22391: feminine adjectives are sound only, سالم لا غير, no broken plural except عبال، كماش، علج) and تكسير-اسماء-صفات (sarf:278, 3284: only nouns of three, four or five letters are broken; adjectives default to the sound plural). Correction to the earlier note, as the skeptic pointed out: the books' wording does not divide them; ما-جري-علي-فعل and صفات-بالتصحيح both say both halves (takes the sound plural, is not broken), so rules of one shape sit on different kinds. They are left where they are, since each names both kinds and the wording does not settle it; but if the user's practice of filing the positions that take the nominative under المرفوعات is applied here, the rules of which words take the sound plural (feminine adjectives; verb-patterned participles) belong on the sound plural (sarf:274), and صفات-بالتصحيح would move there with its exception (the three broken plurals) riding along. That is the user's call, not a move the wording makes."
+  },
+  {
+   "note": "One rule from two books split across the two kinds, outside this unit's 25 rulings: 3284 states the sound-plural rule for verb-patterned adjectives (مكرم، منطلق، مستخرج، مكرم take the sound plural, wāw-nūn for the rational masculine, alif-tāʾ for the feminine and the non-rational; with a khilāf on breaking مفعول, which the grammarians count as heard only and the author thinks too narrow) as the sub-ruling تكسير-ما-جري-علي-فعل-من-صفات nested under the broken plural's condition تكسير-اسماء-صفات (sarf:278, heading 44), while 11243 states the same rule as ما-جري-علي-فعل on the sound plural (sarf:274). The 3284 copy is nested, so it is not a move of this unit; when sub-rulings are re-hung it should sit with ما-جري-علي-فعل as the fuller wording, its gender split and khilāf riding along."
+  }
+ ],
+ "stays": 23
+}

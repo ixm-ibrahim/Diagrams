@@ -1,0 +1,33 @@
+{
+ "changes": [
+  {
+   "id": "sarf:224",
+   "field": "division_en",
+   "old": "Source verb length",
+   "new": "Number of letters in the source verb",
+   "why": "'length' does not say what is measured; the criterion divides the verb by how many letters it has (the triliteral, three letters, against the non-triliteral, which is longer whether by augmentation or a fourth radical), and the map's sibling classification sarf:291 already names this notion 'Number of letters in the noun'. 'Letters', not 'radicals', because the augmented triliteral (مُخرَج from أخرج) counts as non-triliteral. The same heading stands on sarf:192, sarf:208 and the passive participle's node in p-053 and p-054; the unifier should align them."
+  },
+  {
+   "id": "sarf:226",
+   "field": "division_en",
+   "old": "Imperfect's middle vowel and verb weakness",
+   "new": "Imperfect's middle-radical vowel and verb weakness",
+   "why": "'middle vowel' does not say which letter carries the vowel; the notion is حركة عين المضارع, the vowel of the middle radical (the ʿayn), and the map's verb classifications already head the same notion 'Middle-radical vowel in the imperfect'. Nothing else in the heading changes."
+  },
+  {
+   "id": "sarf:226",
+   "field": "question_en",
+   "old": "From the triliteral, by the imperfect ʿayn and the verb's weakness",
+   "new": "From the triliteral, by the vowel of the imperfect ʿayn and the verb's weakness",
+   "why": "The sort is by the ʿayn's vowel (باعتبار حركة عين المضارع), not by the ʿayn itself; 'by the imperfect ʿayn' only gestures at it, and the map's verb statements say 'by the vowel of the imperfect ʿayn'. The sentence keeps its shape."
+  },
+  {
+   "id": "sarf:295",
+   "field": "criterion_en",
+   "old": "By regularity: the regular diminutive and the irregular ones (22391 lists them together with the truncated diminutive, which is the regular diminutive on a base stripped of its additional letters and so a kind of it, without stating one criterion; inferred)",
+   "new": "By regularity: the regular diminutive and the irregular diminutives (22391 lists them together with the truncated diminutive, which is the regular diminutive on a base stripped of its additional letters and so a kind of it, without stating one criterion; inferred)",
+   "why": "'ones' is the vague noun on the user's list; it stands for 'diminutives' (شواذ التصغير), the kind named beneath. Only that word changes."
+  }
+ ],
+ "note": "Read all six classifications of p-055 (sarf:218 Assimilated adjective, sarf:224 Noun of time or place, sarf:226 its triliteral kind, sarf:288 Diminutive status, sarf:291 Number of letters in the noun, sarf:295 Pattern regularity) with every heading, statement, criterion and kind name. Left as exact: 'Assimilated adjective', 'Source verb pattern' with 'by the class of its verb' (باب) and 'by the pattern of the source verb' (بناء), the three 'From faʿila / faʿula / faʿala' kinds with their class labels; 'Noun of time or place' (named exact in the standard) and its two kinds 'from the triliteral' / 'from the non-triliteral', the statement 'by their verb' (the Arabic's باعتبار فعلهما, the shape its three sibling nodes share), the criterion's 'triliteral', 'non-triliteral', 'passive-participle form'; in sarf:226 the criterion's 'defective verb' (الناقص), 'first-weak verb' (the map's المثال), 'sound lām', and the pattern names mafʿal / mafʿil; 'Diminutive status' (the map's 'X status' form shared with 'Annexation status' and 'Ultimate plural status'), 'by diminution', 'the base noun', 'Non-diminutive noun', 'Diminutive noun'; 'Number of letters in the noun', 'long vowel' (the map's حرف مد) and the three fuʿayl patterns; 'Pattern regularity', 'by regularity', 'Regular diminutive', 'Truncation', 'truncated diminutive', 'stripped of its additional letters' (the map's الزوائد, by the u-020 decision), and the plural 'Irregular diminutives', which is the open plural-kind-name question and not a precision matter."
+}

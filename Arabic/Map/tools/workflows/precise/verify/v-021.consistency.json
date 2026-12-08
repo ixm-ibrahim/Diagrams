@@ -1,0 +1,100 @@
+{
+ "unit": "v-021",
+ "lens": "consistency",
+ "verdicts": [
+  {
+   "id": "sarf:272",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'preserved' names the notion exactly as this row's own heading and division do ('Preservation of the singular's form', سلامة بناء المفرد); the kinds keep the glossary's 'Sound plural' (جمع السلامة) and 'Broken plural' (جمع التكسير); the statement keeps its '<kinds> by <criterion>' shape; no fixed name touched."
+  },
+  {
+   "id": "sarf:235",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The glossary binds الحقيقي to 'True' everywhere and records 'real' as dropped for consistency; المؤنث الحقيقي = 'True feminine' is the kind beneath this very statement, so 'true vs figurative' now reads straight into 'True feminine' / 'Figurative feminine'. One word, shape intact."
+  },
+  {
+   "id": "sarf:285",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The glossary binds التغيير الظاهر to 'Overt change' and its note rejects 'apparent' outright (seeming, not necessarily real); the kind beneath is 'Overt change', the fixed name 'Overt inflection' carries the same word, and 'implied' is the glossary's المقدر. The pair now reads 'overt ... or implied' as the kinds do."
+  },
+  {
+   "id": "sarf:318",
+   "field": "division_en",
+   "verdict": "keep",
+   "reason": "محل التغيير here is the locus of the change, not the syntactic المحل ('Inflectional position', untouched); the glossary gives this sense the 'Where ...' heading shape ('Where proximate letters assimilate', 'Where the hamza of connection occurs'), and the row's statement and criterion already say 'by where the change falls', so heading, statement and criterion now name the notion one way and read into 'Change in the letters' / 'Change in the pronunciation'. (export_precise.py copies division_en into the heading, so the one field covers both.)"
+  },
+  {
+   "id": "sarf:320",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'treated under' is already the spine's one idiom for a topic handled under another heading (sarf:59 'are treated under الإعلال باعتبار موضع حرف العلة', sarf:388 'is treated under التقاء الساكنين'), so the calque 'is read under' now joins the existing wording rather than adding a third. I weighed the collision with the bound term 'Treatment of the two letters' (ما يجري على المثلين); that pairing already stands in the map, and a different verb here would split the idiom."
+  },
+  {
+   "id": "sarf:393",
+   "field": "division_en",
+   "verdict": "amend",
+   "better": "Pronunciation phenomenon",
+   "reason": "The division's Arabic is عوارض النطق, which the glossary binds to 'Pronunciation phenomena', and the row's own statement ('The pronunciation phenomenon by its kind') and criterion ('By the kind of phenomenon') already name the notion so; 'What occurs in pronunciation' names the same notion a second way on the same card, a gesture where the exact name exists. The singular is the map's division form for a plural Arabic (حروف الإبدال = 'Substitute letter', مواضع إدغام المتقاربين = 'Assimilated letter') and parallels the sibling division 'Operation on the letters'. The row's own unit (p-061) chose the same 'What occurs in pronunciation' for the 'What ...' shape; the judge should weigh that against the glossary's name."
+  },
+  {
+   "id": "sarf:330",
+   "field": "question_en",
+   "verdict": "amend",
+   "better": "Weak-letter change in the second radical by the kind of word and whether it is modelled on the verb",
+   "reason": "Both swaps follow the glossary (الإعلال = 'Weak-letter change', 'alteration' dropped; الجاري على الفعل = 'Modelled on the verb'), but the statement still says 'of the ʿayn' where the glossary binds العين (موضع الوزن) to 'Second radical', and the node this statement introduces ('Weak-letter change in the second radical') and all three kinds beneath it say 'in the second radical'; one notion, two names on one card. The amended statement opens with the node's own name, as 'Substitution by its purpose' and 'The plural by ...' do, and keeps the '<kinds> by <criterion>' shape."
+  },
+  {
+   "id": "sarf:330",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'modelled on the verb' / 'not modelled on it' is the glossary's الجاري على الفعل and the wording of the kinds sarf:333 and sarf:334; 'kept sound' stays as the glossary's التصحيح ('Weak letter kept sound') and as the parallel of 'weakened'; the same Arabic is rendered the same way in both sarf:330 changes."
+  },
+  {
+   "id": "sarf:342",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The glossary binds أغراض الإبدال to 'Purposes of substitution'; the row's heading is 'Purpose of substitution' and its statement 'Substitution by its purpose', so 'another purpose' names the notion as the card does, while 'cause' is the map's word for the موجب; the glossary note on الإبدال لغير الإدغام itself rejects wording that 'sounds like a list of causes'. The kinds 'for the sake of' / 'not for the sake of assimilation' are untouched."
+  },
+  {
+   "id": "sarf:343",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The glossary's مواضع entry fixes 'position' for a letter's slot in the word ('Positions of the additional letter', 'Positions of the weak letters') and lists 'places' among the rejected renderings; the positions here are the final after an additional alif, the ʿayn of the active participle and the tāʾ of افتعل, so 'positions' is the bound word and does not collide with the syntactic 'Inflectional position'."
+  },
+  {
+   "id": "sarf:455",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'classified in two respects' is the formula the unify pass settled for all twelve multi-classification statements (irab:406, nahw:607, 610, 611, 615, sarf:451–456), so this statement reads as its twins; 'assimilation' is the glossary's الإدغام; 'vowelless by origin' is the Minor assimilation page's own phrase (sarf:374); 'deleted or transferred' follow the glossary's الحذف = 'Deletion' and النقل = 'Vowel transfer'; 'identical' / 'proximate' are المثلان / المتقاربان. Shape of the multi-classification statement unchanged."
+  },
+  {
+   "id": "sarf:455",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'assimilation' / 'assimilate' render الإدغام as the heading, the statement and the sibling row 'Ruling on assimilation' do; the parenthesis now quotes both rows beneath by their names ('Similarity of the two letters', 'Original vowelling of the first letter') instead of the everyday 'likeness' for the first."
+  },
+  {
+   "id": "sarf:358",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'treatment' is the heading's word ('Treatment of the two letters') and the glossary's ما يجري على المثلين = 'Treatment of identical letters'; 'Two identical letters' is the glossary's المثلان; the '<kinds> by <criterion>' shape is kept."
+  },
+  {
+   "id": "sarf:358",
+   "field": "criterion_en",
+   "verdict": "amend",
+   "better": "By the treatment the pair undergoes: non-assimilation, assimilation, or concealment of the vowel, a middle state (8667)",
+   "reason": "The 'treatment' swap is right (heading and statement now name it alike), but the enumeration still names الإظهار 'full articulation' where the glossary binds الإظهار / البيان (مقابل الإدغام) to 'Non-assimilation' and the first kind beneath is 'Non-assimilation of the two letters'; the three items should name the three kinds as the kinds are named, as this unit's sarf:363 change does for 'the remaining proximate letters'. Only that item changes; 'assimilation', 'concealment of the vowel' (الإخفاء, glossary) and the source stay."
+  },
+  {
+   "id": "sarf:363",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The glossary binds سائر to 'the remaining X' inside a heading, and the fourth kind is 'Assimilation of the remaining proximate letters' (إدغام سائر المتقاربين); the criterion's four items now match the four kinds, and 'other' no longer invites the identical letters of the sister row."
+  }
+ ],
+ "note": "No fixed name is altered by any change in this unit. Across the unit each Arabic word is rendered one way: الإدغام 'assimilation', الحذف 'deletion', ظاهر 'overt', الجاري على الفعل 'modelled on the verb', التصحيح 'kept sound', سائر 'remaining', الحقيقي 'true'. The two division changes (sarf:318, sarf:393) also set the folded heading, since export_precise.py copies division_en into it (p-061's note). Two of the three amendments reach beyond the sweep's own swap to words it left standing ('of the ʿayn', 'full articulation') because the lens is the whole text after, not the swapped word alone; the judge may keep the sweep's text if the pass is confined to the swapped words."
+}

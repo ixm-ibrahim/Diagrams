@@ -1,0 +1,23 @@
+{
+ "unit": "i-159",
+ "ok": true,
+ "reason": "The sorter's three pushes stand. They are the two conditions on which the bare participle governs (present-or-future tense, and reliance on something before it) and the corollary of the second (reliance on an implied qualified noun counts). The division's own criterion says the participle with al governs 'unconditional' and the bare one 'on two conditions', the with-al kind's page says 'governs in every tense without condition', the owner's page itself calls the bare kind 'المجرد المعتمد', and the books say the same (Ibn Malik: 'وإن يكن صلة أل ففي المضي وغيره إعماله قد ارتضي'; Ibn Hisham: 'وإن كان مجردا عمل بشرطين'). Left on the owner, the with-al kind would inherit conditions that are false of it (جاء الضاربُ زيدًا governs with nothing before it and in any tense), which is exactly the inheritance error the user's principle forbids. The only weakness is that two of the three rulings name اسم الفاعل in general rather than the bare kind, so the pushes rest on the condition stated, not on the name; that is enough under the push rule. The seven stays are right: formation, annexation to the object (stated of 'اسم الفاعل العامل', the owner itself) and to the subject, the follower of the genitive, and the two dual-and-plural rulings hold for both kinds; fronting the governed word names 'مقترنا بأل' inside its own exception list, so it is one rule-with-exceptions covering both kinds, and splitting the al-exception onto nahw:587 is not an inheritance move. Both kinds have empty ruling lists, so no lift, merge or move is possible, and I found nothing missed. The two duplicate dual-and-plural rulings sit on the same node and are outside this check, as the sorter noted. Of the dependency notes, the first (this division presupposes a governing / non-governing split of the active participle) is well grounded in the rulings' wording; the second (a by-tense classification) is conditional and speculative but harmless.",
+ "moves": [
+  {
+   "ruling": "كونه-للحال-او-استقبال",
+   "ok": true,
+   "reason": "Supported. The wording 'كونه للحال أو الاستقبال، لا الماضي' is the first of the two conditions the books put on the bare participle (Ibn Hisham: 'وإن كان مجردا عمل بشرطين: كونه للحال أو الاستقبال'), and 'لا الماضي' is precisely the contrast with the participle with al, which governs in the past as well (Ibn Malik: 'ففي المضي وغيره إعماله قد ارتضي'). The division's criterion and the with-al kind's page ('governs in every tense without condition') say the same, so the condition applies to the bare kind alone and is false of the other kind; it cannot sit where nahw:587 would inherit it."
+  },
+  {
+   "ruling": "اعتماد",
+   "ok": true,
+   "reason": "Supported, with a caveat: the wording says 'اسم الفاعل لا يعمل إلا إذا اعتمد على شيء قبله', naming the parent, not the bare kind, so the push does not rest on the name but on the condition stated. That condition (reliance on a question, a vocative particle, a negation, a qualified noun, a hal-owner or a subject) is the bare participle's second condition and is not demanded of the participle with al, which governs as the relative clause of أل with nothing before it (جاء الضاربُ زيدًا). The division's criterion ('unconditional' with al), the bare kind's page (which lists exactly this reliance) and the owner's own page phrase 'المجرد المعتمد' all tie reliance to the bare kind. The nested case goes with it. This is not a move 'because it mentions the parent's name': the ruling is false of the with-al kind."
+  },
+  {
+   "ruling": "اعتماد-علي-موصوف-مقدر",
+   "ok": true,
+   "reason": "Supported as the companion of الاعتماد. The ruling says reliance on an implied qualified noun counts, and the participle 'then governs as if relying on a stated one' (Ibn Malik's 'وقد يكون نعت محذوف عرف فيستحق العمل الذي وصف', whose stock example كناطحٍ صخرةً is a bare participle). It makes government depend on reliance, which is how only the bare kind governs; for the with-al kind reliance is never the ground of government, so the ruling has no bearing on it. It therefore holds for one kind only, and it must go wherever الاعتماد goes; had الاعتماد stayed on the owner, this would have to stay too."
+  }
+ ],
+ "missed": []
+}

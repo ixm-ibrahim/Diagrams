@@ -1,0 +1,23 @@
+{
+ "unit": "i-006",
+ "owner": "irab:126",
+ "moves": [],
+ "dependencies": [
+  {
+   "note": "The state of the governor (stated / optionally suppressed / obligatorily suppressed) is given in the tree as the direct object's own classification (irab:130, irab:131, irab:132), yet the same three states sit as rulings on the absolute object (محذوف-جوازا, محذوف-وجوبا), on the adverb (ناصب-ظرف-مذكور, ناصب-ظرف-محذوف-جوازا, ناصب-ظرف-محذوف-وجوبا, with the listed مذكور / محذوف جوازًا / محذوف وجوبًا and مواضع-وجوب-حذف-عامل-ظرف) and on the object of accompaniment (عامل-مقدر-في-مفعول-معه, نصب-بعد-ما-استفهاميه-و-كيف). So that cut runs across all the objects, not the direct object alone: it could be a second classification on Objects (irab:126) itself, crossing this five-way one, with each kind keeping its own list of where the governor may or must be dropped (the absolute object: only a verbal noun of kind or number; the adverb: six positions; the accompaniment: only after ما and كيف). Neither classification sits beneath a kind of the other, so nothing moves on that account."
+  },
+  {
+   "note": "The versatile / non-versatile cut, which the tree gives to the adverb (irab:150, irab:151), is also carried by the absolute object as a ruling (مصدر-متصرف; its page says the same cut applies to the verbal noun), but not by the direct object, the object of purpose or the object of accompaniment, so it belongs to those two kinds only and cannot rise to Objects."
+  },
+  {
+   "note": "Not a dependency, but worth knowing: listed-مصدر is one id doing two jobs. On the adverb it is the verbal noun standing in for a dropped adverb (جئتك طلوعَ الشمس); on the absolute object it is the verbal noun as one of the three governors of the absolute object (ينتصب المصدر بمثله, Ibn ʿAqīl), which is why it sits between فعل-ناصب-للمفعول-مطلق and وصف-ناصب-للمفعول-مطلق. The placement is right and it stays, but the shared English name 'Verbal noun with an adverb's meaning' is the adverb's and reads wrongly on the absolute object's card; the two need separate ids or names, not a move."
+  },
+  {
+   "note": "Not a dependency, but worth knowing: بوجهين-نمي on the object of accompaniment merges two different headings both called جواز الأمرين: Ghalayini's (3284) 'the verb may be masculine or feminine with its subject, in nine cases' and النحو التطبيقي's (900001) 'either coordination or the accusative of accompaniment is allowed when nothing requires one of them', the third state of the noun after the wāw. Only the second belongs here, but the card shows the first's name and definition. It stays because the entry does stand for a ruling of this kind; the fix is to split the concept, which a move cannot do."
+  },
+  {
+   "note": "Not a dependency, but worth knowing: listed-فعل on the object of accompaniment is الفعل, the verb, as the usual governor of the object of accompaniment (beside listed-اسم-ذي-يشبه-فعل, the verb-like noun); the English name 'faʿl' reads it as a word pattern. It stays; only the name is off."
+  }
+ ],
+ "stays": 76
+}

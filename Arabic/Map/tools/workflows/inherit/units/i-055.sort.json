@@ -1,0 +1,29 @@
+{
+ "unit": "i-055",
+ "owner": "irab:331",
+ "moves": [
+  {
+   "ruling": "listed-رابط",
+   "from": "irab:334",
+   "to": "irab:334",
+   "action": "merge",
+   "same_as": "رابط",
+   "why": "Both entries are the same part of the same kind under the same name, الرابط (the link that ties the circumstantial clause to the word it describes): the listed- entry is a bare item from a book's list with no words of its own (0 books, no definition), while رابط carries six books, the definition of the three link forms (wāw and pronoun, pronoun alone, wāw alone), seven cases and a sub-ruling. Nothing in the listed entry goes beyond the kept one, so it folds into it. Both sit on irab:334, so this is a duplicate on one card, not a restatement of the parent, which has no rulings at all."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "Three kinds carry a restriction that presupposes the classification of sentences by mood (declarative خبرية against request / non-declarative طلبية، إنشائية), which is a classification of the sentence itself, not of this node: the circumstantial clause must be declarative (first condition of شروط الجملة الحالية), the adjective clause cannot be a request sentence (الجملة الطلبية في النعت), and the predicate clause excludes only the vocative (ألا تكون ندائية); the adjective card's ruling even says a request clause can be a predicate (زيدٌ اضربْه). So the circumstantial and adjective positions are open only to the declarative kind of that classification, while the predicate, the direct object (مقول القول takes any sentence) and the remaining kinds are open to both. This classification therefore does not sit wholly beneath one mood kind, and nothing was moved for it."
+  },
+  {
+   "note": "The well-known rule 'sentences after indefinites are adjectives, after definites circumstantial accusatives' sits on both kinds it tells apart, in two books' words: as a property on the circumstantial kind (الجمل بعد المعارف أحوال وبعد النكرات صفات, leading with the ḥāl) and as a rule on the adjective kind (الجمل بعد النكرات صفات وبعد المعارف أحوال, leading with the adjective). It is the boundary between irab:334 and irab:337 and presupposes the noun's own classification into definite and indefinite. It was not lifted: by its bare wording it is not true of the predicate clause, which also follows a definite noun (the subject in زيدٌ يقومُ) without being a ḥāl, nor of the four kinds that follow no noun. It was not merged either: the merge rule is for a kind restating its parent, and each card leads with its own kind. If one copy is wanted, the adjective card's entry (the one its book calls the famous rule) is the fuller home and the ḥāl card's entry could point to it."
+  },
+  {
+   "note": "A link (رابط) back to the word the clause stands for is required by three kinds only: the predicate clause ('Containing a link'), the circumstantial clause ('Connector', and the third condition of شروط الجملة الحالية) and, by the books though no ruling here says so, the adjective clause. The content differs between them (the ḥāl's link may be the wāw alone; the predicate's and the adjective's must be a pronoun or what stands in for one), and the direct-object, annexed, conditional-answer and follower clauses need none; so there is no lift, and no sibling node gathers just those three. 'Containing a link' on the predicate and 'Connector' on the ḥāl are different rulings and both stay."
+  },
+  {
+   "note": "Within the circumstantial kind, 'Clausal circumstantial accusatives that cannot be introduced by wāw' (seven cases) and the three link forms under 'Connector' presuppose that kind's own split by the wāw (its page: with or without the wāw). That is a division beneath irab:334, not a sibling classification of the owner, so nothing moves here; it is the business of the unit owned by irab:334, if the map draws that split."
+  }
+ ],
+ "stays": 9
+}

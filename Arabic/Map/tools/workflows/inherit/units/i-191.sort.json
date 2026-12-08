@@ -1,0 +1,53 @@
+{
+ "unit": "i-191",
+ "owner": "nahw:257",
+ "moves": [
+  {
+   "ruling": "تجريد-فعل",
+   "from": "nahw:257",
+   "to": "nahw:259",
+   "action": "push",
+   "why": "Its rule is 'keep the verb singular with a dual or plural doer' (سار الرجالُ, not ساروا الرجالُ). That only arises when the doer is a separate noun: with a pronoun doer the dual or plural pronoun (ا، و، ن) is itself the doer, so there is nothing to keep singular, and a clause doer has no dual or plural. Its second line (optional ta with a broken plural, اشتكت عراتنا) is also an explicit-noun case. The one general line in it, the ta being obligatory with a real feminine, stays available on the Doer through its own entry تانيث-حقيقي."
+  },
+  {
+   "ruling": "فعله-يوحد-مع-تثنيته-وجمعه",
+   "from": "nahw:257",
+   "to": "nahw:259",
+   "action": "push",
+   "why": "Ibn Hisham's fifth rule of the doer says the same thing as تجريد-فعل in other words: the verb stays singular with the doer's dual and plural as with its singular (قام الزيدان، قام الزيدون). Only an explicit noun has a dual and a plural that leave the verb unmarked; with a pronoun doer the ا/و/ن is the doer, and a clause doer has no dual or plural. It goes with تجريد-فعل to the explicit-noun doer, where the two could be shown as one rule."
+  },
+  {
+   "ruling": "جمعا-تصحيح",
+   "from": "nahw:257",
+   "to": "nahw:259",
+   "action": "push",
+   "why": "Its condition is that the doer is itself a sound plural (قام الزيدون، قامت الهندات): the gender of the verb is fixed because the singular's form is intact inside the plural word. A pronoun or a clause is never a sound plural, so the rule concerns the explicit-noun doer only. (When a pronoun refers to a sound plural the gender rule is the pronoun branch of وجوب-تانيث, which stays on the Doer.)"
+  },
+  {
+   "ruling": "جواز-وجهين",
+   "from": "nahw:257",
+   "to": "nahw:259",
+   "action": "push",
+   "why": "Both cases where either gender is allowed are explicit-noun cases. A doer separated from its verb (حضر القاضيَ امرأةٌ) can only be an overt noun, since a pronoun doer is attached or hidden. The figurative feminine with optional gender is the overt one (طلع الشمس / طلعت الشمس): when the doer is a pronoun referring to a figurative feminine the ta is obligatory, per وجوب-تانيث on this same node. A clause doer is always masculine singular."
+  },
+  {
+   "ruling": "جواز-تانيث-فعل",
+   "from": "nahw:257",
+   "to": "nahw:259",
+   "action": "push",
+   "why": "All three of its conditions name an explicit noun: a real feminine separated from its verb, an 'اسم ظاهر' of figurative gender, and a broken plural as the doer. None of them can be met by a pronoun doer (always attached or hidden, and taking its referent's gender obligatorily) or by a clause doer (always masculine singular). Its sibling وجوب-تانيث-فعل stays on the Doer because it has a pronoun branch."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The books' own split of the doer is two-way, overt (ظاهر) against pronoun (مضمر), and the clause read as a verbal noun is counted on the overt side. Rulings worded with 'اسم ظاهر' therefore cover two of the three kinds here. وجوب-تاخير-فاعل (the doer must follow an attached-pronoun object: ضربني زيدٌ, and likewise يسرني أن تقوم) holds for the explicit-noun doer and the clause doer but has no content for the pronoun doer; it stays on the Doer because no node covers exactly those two. If this division were two-level (overt doer, split into explicit noun and clause; pronoun doer), that ruling, and the 'ظاهر' branches of the gender rules, would sit on the overt-doer node."
+  },
+  {
+   "note": "The obligatory-gender rulings left on the Doer (وجوب-تانيث, وجوب-تانيث-فعل, and the three-state ruling حالات-فعل-مع-فاعل-من-حيث-تذكير-تانيث) are each a bundle with one branch per kind of this very division: an overt real feminine joined to its verb, and a pronoun referring to a feminine. They stay because they span both kinds, but their branches follow the form division and could be split between the explicit-noun doer and the pronoun doer in a later pass."
+  },
+  {
+   "note": "The doer-object order rulings (تقدم-فاعل-علي-مفعول-به, وجوب-تقدم-فاعل-علي-مفعول, وجوب-تاخير-فاعل, قرينه) presuppose a direct object, that is a transitive governor. That is a classification of the verb, not of the doer, so they stay here; but they only have content for the doer of a transitive verb or its like, and the ambiguity case (ضرب موسى عيسى) only for an explicit-noun doer whose case mark is hidden."
+  }
+ ],
+ "stays": 20
+}

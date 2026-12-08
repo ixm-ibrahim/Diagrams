@@ -1,0 +1,1079 @@
+[
+  {
+    "concept_ar": "الكلام",
+    "concept_en": "Speech",
+    "criterion_ar": "نوع الكلمة",
+    "criterion_en": "kind of word",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الاسم", "en": "noun"},
+      {"ar": "الفعل", "en": "verb"},
+      {"ar": "حرف معنى", "en": "particle of meaning"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب تعريف الكلام",
+    "quote": "ونَوعُهُ الَّذِي عليهِ يُبنَى اسمٌ وفِعلٌ ثمَّ حرفُ مَعنَى",
+    "science": "nahw",
+    "notes": "Presented as the complete set of types on which speech is built; no explicit 'لا رابع'."
+  },
+  {
+    "concept_ar": "الاسم",
+    "concept_en": "Noun",
+    "criterion_ar": "التعريف والتنكير",
+    "criterion_en": "definiteness",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "النكرة / المُنَكَّر", "en": "indefinite"},
+      {"ar": "المعرفة", "en": "definite"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب النكره والمعرفه",
+    "quote": "فَكلُّ مَا رُبَّ عليهِ تَدخُلُ فإنهُ مُنَكَّرٌ يَا رَجُلُ ومَا عَدا ذلكَ فَهْوَ مَعرِفَهْ",
+    "science": "nahw",
+    "notes": "Binary by complement ('وما عدا ذلك')."
+  },
+  {
+    "concept_ar": "المعرفة",
+    "concept_en": "Definite noun",
+    "criterion_ar": "أمثلة المعرفة",
+    "criterion_en": "examples of definite nouns (by type of definiteness)",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الدار", "en": "al-dar (with al)"},
+      {"ar": "زيد", "en": "Zayd (proper name)"},
+      {"ar": "أنا", "en": "ana (pronoun)"},
+      {"ar": "ذا", "en": "dha (demonstrative)"},
+      {"ar": "تلك", "en": "tilka (demonstrative)"},
+      {"ar": "الذي", "en": "alladhi (relative)"},
+      {"ar": "ذو الغنى", "en": "dhu al-ghina (annexed)"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب النكره والمعرفه",
+    "quote": "مِثَالُهُ الدَّارُ وزَيدٌ وأنَا وذَا وتلكَ وَالَّذِي وذُو الغِنَى",
+    "science": "nahw",
+    "notes": "Given as examples ('مثاله'), not as named kinds; the examples span the classical kinds of definite noun."
+  },
+  {
+    "concept_ar": "الفعل",
+    "concept_en": "Verb",
+    "criterion_ar": "الزمان",
+    "criterion_en": "tense/time",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الماضي", "en": "past"},
+      {"ar": "فعل الأمر", "en": "imperative"},
+      {"ar": "المضارع", "en": "imperfect"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب قسمه الافعال",
+    "quote": "فكلُّ مَا يَصلُحُ فيهِ أَمسِ فإنهُ ماضٍ بغيرِ لَبْسِ ... والأمرُ مبنيٌّ على السُّكُونِ ... فإنهُ المُضارِعُ المُستَعلي",
+    "science": "nahw",
+    "notes": "Three chapters (قسمة الأفعال / معرفة الأمر / أحرف المضارعة) carry the partition."
+  },
+  {
+    "concept_ar": "الفعل",
+    "concept_en": "Verb",
+    "criterion_ar": "الإعراب والبناء",
+    "criterion_en": "declinable vs built",
+    "criterion_inferred": false,
+    "members": [
+      {"ar": "المضارع (يُعرَب)", "en": "imperfect (declined)"},
+      {"ar": "ما سواه (الماضي والأمر، مبني)", "en": "the rest (past and imperative, built)"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب احرف المضارعه",
+    "quote": "وليسَ فِي الأفعالِ فِعلٌ يُعرَبُ سِواهُ",
+    "science": "irab",
+    "notes": "Past has 'فتح الأخير', imperative 'مبني على السكون'; يفعلن also built (باب المبنيات)."
+  },
+  {
+    "concept_ar": "أحرف المضارعة",
+    "concept_en": "Letters of the imperfect",
+    "criterion_ar": "الحرف المزيد أول الفعل",
+    "criterion_en": "the prefixed letter",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الهمزة", "en": "hamza"},
+      {"ar": "التاء", "en": "ta"},
+      {"ar": "النون", "en": "nun"},
+      {"ar": "الياء", "en": "ya"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب احرف المضارعه",
+    "quote": "والأحرُفُ الأربَعةُ المُتَابَعَهْ مُسَمَّياتٌ أحرُفَ المُضَارَعَهْ وسِمطُهَا الحَاوي لهَا نَأَيْتُ",
+    "science": "sarf",
+    "notes": "Counted as four, gathered in نأيت."
+  },
+  {
+    "concept_ar": "حروف العلة في فعل الأمر",
+    "concept_en": "Weak letters in the imperative",
+    "criterion_ar": "موضع حرف العلة من الفعل",
+    "criterion_en": "position of the weak letter in the verb",
+    "criterion_inferred": false,
+    "members": [
+      {"ar": "أول", "en": "initial"},
+      {"ar": "وسط", "en": "medial"},
+      {"ar": "آخر", "en": "final"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب معرفه الامر",
+    "quote": "واحذف حُرُوف الْعلَّة الْمَشْهُورَة أَنَّى أَتَتْ مِنْ فِعْلِها مَذْكورَهْ مِنْ أول أَوْ وَسَطٍ أَو آخِرِ",
+    "science": "sarf",
+    "notes": "Three positions where the weak letter is dropped."
+  },
+  {
+    "concept_ar": "الإعراب",
+    "concept_en": "Declension",
+    "criterion_ar": "أنواع الإعراب",
+    "criterion_en": "kinds of inflection",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الرفع", "en": "raf"},
+      {"ar": "الجر", "en": "jarr"},
+      {"ar": "النصب", "en": "nasb"},
+      {"ar": "الجزم", "en": "jazm"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب معرفه الاعراب",
+    "quote": "فإنهُ بالرفعِ ثمّ الجَرِّ والنَّصبِ والجَزمِ جَميعًا يَجري",
+    "science": "irab",
+    "notes": "'جميعاً' marks the four as the whole."
+  },
+  {
+    "concept_ar": "الإعراب",
+    "concept_en": "Declension",
+    "criterion_ar": "ما يدخله من الاسم والفعل",
+    "criterion_en": "which word class each kind enters",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الرفع والنصب (في الاسم والمضارع)", "en": "raf and nasb (noun and imperfect)"},
+      {"ar": "الجر (يستأثر بالأسماء)", "en": "jarr (nouns only)"},
+      {"ar": "الجزم (في الفعل)", "en": "jazm (verbs only)"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب معرفه الاعراب",
+    "quote": "فالرفعُ والنّصبُ بِلَا مُمَانعِ قد دَخَلا فِي الاسمِ والمُضَارِعِ والجرُّ يَستَأثِرُ بالأسمَاءِ والجَزمُ فِي الفعلِ بِلا امتِرَاءِ",
+    "science": "irab",
+    "notes": "Cross-classification of the four kinds against noun/verb."
+  },
+  {
+    "concept_ar": "علامات الإعراب الأصلية",
+    "concept_en": "Primary signs of declension",
+    "criterion_ar": "علامة كل نوع من الإعراب في السالم",
+    "criterion_en": "the sign of each kind of inflection (in the sound word)",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الرفع: ضم آخر الحروف", "en": "raf: damma"},
+      {"ar": "النصب: الفتح", "en": "nasb: fatha"},
+      {"ar": "الجر: الكسرة", "en": "jarr: kasra"},
+      {"ar": "الجزم: التسكين", "en": "jazm: sukun"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب معرفه الاعراب",
+    "quote": "فالرفعُ ضَمُّ ءاخرِ الحُروفِ والنّصبُ بالفتحِ بِلَا وُقوفِ والجَرُّ بالكسرةِ للتَّبيينِ والجَزمُ فِي السَّالِمِ بالتَّسكينِ",
+    "science": "irab",
+    "notes": "One sign per kind; the following chapters give the sub-signs by noun type."
+  },
+  {
+    "concept_ar": "الاسم",
+    "concept_en": "Noun",
+    "criterion_ar": "علامات الإعراب (صورة الاسم)",
+    "criterion_en": "declension signs by noun form",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الاسم الفريد المنصرف", "en": "singular fully declinable noun"},
+      {"ar": "الأسماء الستة المعتلة المضافة", "en": "the six nouns"},
+      {"ar": "الأسماء المنقوصة", "en": "defective nouns"},
+      {"ar": "الأسماء المقصورة", "en": "shortened nouns"},
+      {"ar": "المثنى", "en": "dual"},
+      {"ar": "جمع المذكر السالم", "en": "sound masculine plural"},
+      {"ar": "جمع التأنيث", "en": "feminine plural"},
+      {"ar": "جمع التكسير", "en": "broken plural"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب / فصل في الاسماء السته المعتله المضافه / فصل في الاسماء المنقوصه / فصل في الاسماء المقصور / فصل في التثنيه / باب جمع المذكر السالم / فصل في جمع التانيث / باب جمع التكسير",
+    "quote": "ونَوِّنِ الاسمَ الفَريدَ المُنصَرِفْ ... وسِتّةٌ تَرفَعُهَا بالواوِ ... والياءُ فِي القَاضِي ... وليسَ للإعرابِ فِيمَا قد قُصِرْ ... ورَفْعُ مَا ثَنَّيتَهُ بالألفِ ... وكلُّ جَمعٍ صحَّ فيهِ وَاحدُهْ",
+    "science": "irab",
+    "notes": "Partition carried by the chapter sequence h11-h18, each giving the raf/nasb/jarr signs of one noun form."
+  },
+  {
+    "concept_ar": "الأسماء الستة المعتلة المضافة",
+    "concept_en": "The six nouns",
+    "criterion_ar": "عدّ أفرادها",
+    "criterion_en": "enumeration of members",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "أخوك", "en": "akhuka"},
+      {"ar": "أبو", "en": "abu"},
+      {"ar": "ذو", "en": "dhu"},
+      {"ar": "فوك", "en": "fuka"},
+      {"ar": "حمو", "en": "hamu"},
+      {"ar": "هنوك", "en": "hanuka"}
+    ],
+    "exhaustive": "yes",
+    "heading": "فصل في الاسماء السته المعتله المضافه",
+    "quote": "وسِتّةٌ تَرفَعُهَا بالواوِ ... وَهْيَ أخُوكَ وَأَبُو عِمرَانَا وذُو وَفُوكَ وَحَمُو عُثمَانَا ثمّ هَنُوكَ",
+    "science": "irab",
+    "notes": "Counted as six."
+  },
+  {
+    "concept_ar": "حروف الاعتلال",
+    "concept_en": "Weak letters",
+    "criterion_ar": "عدّ الحروف",
+    "criterion_en": "enumeration of letters",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الياء", "en": "ya"},
+      {"ar": "الواو", "en": "waw"},
+      {"ar": "الألف", "en": "alif"}
+    ],
+    "exhaustive": "yes",
+    "heading": "فصل في الاسماء السته المعتله المضافه",
+    "quote": "والياءُ وَالواوُ جَمِيعًا والألفْ هُنَّ حروفُ الاعتِلالِ المُكتَنِفْ",
+    "science": "sarf",
+    "notes": "'جميعاً ... هن' presents the three as the set."
+  },
+  {
+    "concept_ar": "التنوين",
+    "concept_en": "Nunation",
+    "criterion_ar": "ما يُسقط التنوين",
+    "criterion_en": "what removes the tanwin",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الوقف", "en": "pause"},
+      {"ar": "الإضافة", "en": "annexation"},
+      {"ar": "التعريف باللام", "en": "definition by al"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب",
+    "quote": "ونَوِّنِ الاسمَ الفَريدَ المُنصَرِفْ إِذا دَرَجتَ قَائلًا وَلم تَقِفْ ... وتُسقِطُ التَّنوينَ إنْ أضَفتَهْ أَو إنْ يَكنْ باللامِ قَدْ عَرَّفتَهْ",
+    "science": "irab",
+    "notes": "Also an implicit درج / وقف distinction."
+  },
+  {
+    "concept_ar": "الجر",
+    "concept_en": "Genitive",
+    "criterion_ar": "العامل الجارّ",
+    "criterion_en": "the governor producing the genitive",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "حروف الجر", "en": "prepositions"},
+      {"ar": "أحرف القسم", "en": "oath particles"},
+      {"ar": "الإضافة", "en": "annexation"},
+      {"ar": "كم الخبرية", "en": "predicative kam"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب حروف الجر / فصل في القسم / فصل في الاضافه / باب كم الخبريه",
+    "quote": "والجرُّ فِي الِاسْم الصحيحِ المنصَرِفْ بأحرفٍ ... ثمّ تَجُرُّ الاسمَ بَاءُ القَسَمِ ... وَقد يُجَرُّ الاسمُ بالإضَافَهْ ... واجرُرْ بكمْ",
+    "science": "irab",
+    "notes": "Chapter structure h19-h22 partitions the governors of jarr."
+  },
+  {
+    "concept_ar": "حروف الجر",
+    "concept_en": "Prepositions",
+    "criterion_ar": "عدّ الحروف",
+    "criterion_en": "enumeration of particles",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "من", "en": "min"},
+      {"ar": "إلى", "en": "ila"},
+      {"ar": "في", "en": "fi"},
+      {"ar": "حتى", "en": "hatta"},
+      {"ar": "على", "en": "ala"},
+      {"ar": "عن", "en": "an"},
+      {"ar": "منذ", "en": "mundhu"},
+      {"ar": "كم", "en": "kam"},
+      {"ar": "حاشا", "en": "hasha"},
+      {"ar": "خلا", "en": "khala"},
+      {"ar": "الباء", "en": "ba"},
+      {"ar": "الكاف", "en": "kaf"},
+      {"ar": "اللام", "en": "lam"},
+      {"ar": "رُبَّ", "en": "rubba"},
+      {"ar": "مُذْ", "en": "mudh"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب حروف الجر",
+    "quote": "بأحرفٍ هُنّ إِذا مَا قيلَ صِفْ مِن وَإِلَى وَفِي وَحَتَّى وعَلى وعَن ومنذُ كَمْ وحَاشَا وخَلا والباءُ والكافُ ... واللامُ ... ورُبَّ أَيْضا ثمّ مُذْ",
+    "science": "irab",
+    "notes": "Fifteen listed; no closing count."
+  },
+  {
+    "concept_ar": "القسم",
+    "concept_en": "Oath",
+    "criterion_ar": "أحرف القسم",
+    "criterion_en": "the oath particles",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "باء القسم", "en": "ba"},
+      {"ar": "واو القسم", "en": "waw"},
+      {"ar": "تاء القسم", "en": "ta"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "فصل في القسم",
+    "quote": "ثمّ تَجُرُّ الاسمَ بَاءُ القَسَمِ وَوَاوُهُ والتّاءُ أَيْضا فاعلَمِ",
+    "science": "irab",
+    "notes": "The ta restricted to the name of God in wonder."
+  },
+  {
+    "concept_ar": "الإضافة",
+    "concept_en": "Annexation",
+    "criterion_ar": "معنى الإضافة",
+    "criterion_en": "the meaning the annexation carries",
+    "criterion_inferred": false,
+    "members": [
+      {"ar": "الإضافة بمعنى اللام", "en": "annexation meaning 'of/for' (lam)"},
+      {"ar": "الإضافة بمعنى من", "en": "annexation meaning 'of' (min)"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "فصل في الاضافه",
+    "quote": "فَتَارَة تَأتي بمَعنى اللامِ نحوُ أتَى عَبدُ أبي تَمَّامِ وَتارَة تَأتي بمعنَى مِنْ إِذا قلتَ مَنَا زيتٍ",
+    "science": "nahw",
+    "notes": "'تارة ... وتارة' stated by the book."
+  },
+  {
+    "concept_ar": "المرفوعات",
+    "concept_en": "Nominative functions",
+    "criterion_ar": "ما يرتفع من الأسماء",
+    "criterion_en": "nouns that take raf",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "المبتدأ", "en": "subject"},
+      {"ar": "الخبر", "en": "predicate"},
+      {"ar": "الفاعل", "en": "agent"},
+      {"ar": "المفعول الذي لم يسم فاعله", "en": "object whose agent is not named"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب المبتدا والخبر / باب الفاعل / باب المفعول الذي لم يسم فاعله",
+    "quote": "فارْفَعْهُ والأخبارَ عنهُ أبَدَا ... فارفَعْهُ إذْ تُعرِبُ فَهْوَ الفاعلُ ... بالرّفعِ فِيمَا لم يُسَمَّ فاعِلُهْ",
+    "science": "irab",
+    "notes": "The book never names 'المرفوعات'; the partition is the chapter sequence h23-h27 (الاشتغال sits between, with raf or nasb)."
+  },
+  {
+    "concept_ar": "المنصوبات",
+    "concept_en": "Accusative functions",
+    "criterion_ar": "ما ينتصب من الأسماء",
+    "criterion_en": "nouns that take nasb",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "المفعول به", "en": "direct object"},
+      {"ar": "المصدر", "en": "verbal noun"},
+      {"ar": "المفعول له", "en": "object of purpose"},
+      {"ar": "المفعول معه", "en": "object of accompaniment"},
+      {"ar": "الحال", "en": "circumstantial"},
+      {"ar": "التمييز", "en": "specification"},
+      {"ar": "كم الاستفهامية", "en": "interrogative kam"},
+      {"ar": "الظروف", "en": "adverbials"},
+      {"ar": "الاستثناء", "en": "exception"},
+      {"ar": "لا في النفي", "en": "noun of generic la"},
+      {"ar": "التعجب", "en": "wonder"},
+      {"ar": "الإغراء", "en": "incitement"},
+      {"ar": "التحذير", "en": "warning"},
+      {"ar": "اسم إن وأخواتها", "en": "noun of inna"},
+      {"ar": "خبر كان وأخواتها", "en": "predicate of kana"},
+      {"ar": "المنادى النكرة والمضاف", "en": "indefinite and annexed vocative"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب المفعول به ... باب النداء",
+    "quote": "والنّصبُ للمفعولِ حُكمٌ وَجَبَا ... والحالُ والتّمييزُ منصوبانِ ... والكلُّ منصوبٌ على إضمارِ فِي ... وتُنصَبُ الأسماءُ فِي التَّعجُّبِ ... والنّصبُ فِي الإغراءِ",
+    "science": "irab",
+    "notes": "Not named as a group by the book; the chapter sequence h28-h47 treats the nasb cases one by one."
+  },
+  {
+    "concept_ar": "الاشتغال",
+    "concept_en": "Preoccupation",
+    "criterion_ar": "الوجه الجائز في إعراب الاسم المشغول عنه",
+    "criterion_en": "permitted case of the fronted noun",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الرفع", "en": "raf"},
+      {"ar": "النصب", "en": "nasb"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب الاشتغال",
+    "quote": "فالرّفعُ فيهِ جَائزٌ والنّصبُ كلاهُمَا دَلَّتْ عليهِ الكُتْبُ",
+    "science": "irab",
+    "notes": "'كلاهما' = both and only these."
+  },
+  {
+    "concept_ar": "لحوق تاء التأنيث بالفعل",
+    "concept_en": "Attaching the feminine ta to the verb",
+    "criterion_ar": "حقيقة تأنيث الفاعل",
+    "criterion_en": "whether the agent's femininity is real",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "جائز (مع الجماعة ونحوها)", "en": "optional (with collective/plural agent)"},
+      {"ar": "واجب (مع ما تأنيثه حقيقي)", "en": "obligatory (with truly feminine agent)"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "فصل في افراد الفعل مع الفاعل وتذكيره وتانيثه",
+    "quote": "وإنْ تَشَأْ فَزِدْ عليهِ التّاءَ نحوُ اشتَكَتْ عُرَاتُنَا الشّتاءَ وتُلحَقُ التاءُ على التّحقيقِ بكلّ مَا تَأنِيثُهُ حَقيقي",
+    "science": "nahw",
+    "notes": "Names التأنيث الحقيقي; the opposite (غير الحقيقي) is implied only."
+  },
+  {
+    "concept_ar": "الفعل",
+    "concept_en": "Verb",
+    "criterion_ar": "التعدي واللزوم",
+    "criterion_en": "transitivity",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "اللازم", "en": "intransitive"},
+      {"ar": "المتعدي", "en": "transitive"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب الافعال المتعديه وهي ظننت واخواتها / باب اسم الفاعل المنون",
+    "quote": "وكُلُّ فعلٍ مُتَعَدَ يَنصِبُ مفعولَهُ ... فارفَعْ بهِ فِي لازمِ الأفعالِ وانصِبْ إِذا عُدّي بكلّ حَالِ",
+    "science": "nahw",
+    "notes": "Binary opposition stated across two chapters."
+  },
+  {
+    "concept_ar": "الفعل المتعدي",
+    "concept_en": "Transitive verb",
+    "criterion_ar": "عدد المفاعيل",
+    "criterion_en": "number of objects governed",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "ما ينصب مفعولاً واحداً", "en": "governs one object"},
+      {"ar": "فعل الشك واليقين (ظننت وأخواتها) ينصب مفعولين", "en": "verbs of doubt and certainty, two objects"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب الافعال المتعديه وهي ظننت واخواتها",
+    "quote": "وكُلُّ فعلٍ مُتَعَدَ يَنصِبُ مفعولَهُ مثلُ سَقَى ويَشرَبُ لكنَّ فعلَ الشكِّ واليَقينِ يَنصِبُ مفعولينِ فِي التَّلقينِ",
+    "science": "nahw",
+    "notes": ""
+  },
+  {
+    "concept_ar": "ظننت وأخواتها / فعل الشك واليقين",
+    "concept_en": "Zanantu and its sisters",
+    "criterion_ar": "عدّ الأفعال",
+    "criterion_en": "enumeration of verbs",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "خلت", "en": "khiltu"},
+      {"ar": "وجدت", "en": "wajadtu"},
+      {"ar": "ظننت", "en": "zanantu"},
+      {"ar": "رأيت", "en": "ra'aytu"},
+      {"ar": "علمت", "en": "alimtu"},
+      {"ar": "حسبت", "en": "hasibtu"},
+      {"ar": "زعمت", "en": "za'amtu"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب الافعال المتعديه وهي ظننت واخواتها",
+    "quote": "لكنَّ فعلَ الشكِّ واليَقينِ يَنصِبُ مفعولينِ فِي التَّلقينِ",
+    "science": "nahw",
+    "notes": "Members from the kinds line; criterion of the group is meaning (doubt and certainty)."
+  },
+  {
+    "concept_ar": "المصدر (ما يقوم مقامه)",
+    "concept_en": "What stands in place of the verbal noun",
+    "criterion_ar": "النائب عن المصدر",
+    "criterion_en": "substitutes for the masdar",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الوصف", "en": "its attribute"},
+      {"ar": "الآلات", "en": "the instrument"},
+      {"ar": "العدد", "en": "the number"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب المصدر",
+    "quote": "وقدْ أُقيمَ الوصفُ والآلاتُ مَقَامَهُ والعددُ الإثبَاتُ",
+    "science": "nahw",
+    "notes": ""
+  },
+  {
+    "concept_ar": "الفضلة المنكرة بعد تمام الجملة",
+    "concept_en": "Indefinite surplus after a complete sentence",
+    "criterion_ar": "اختلاف الوضع والمباني",
+    "criterion_en": "difference of placement and structure",
+    "criterion_inferred": false,
+    "members": [
+      {"ar": "الحال (مشتق من الأفعال، جواب كيف)", "en": "hal (derived, answers 'how')"},
+      {"ar": "التمييز (بعد العدد والوزن والكيل والمذروع)", "en": "tamyiz (after number, weight, measure, length)"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب الحال",
+    "quote": "والحالُ والتّمييزُ منصوبانِ على اختلافِ الوَضعِ والمَبَاني ثمَّ كِلا النّوعينِ جاءَ فَضلَهْ مُنكَّرًا بعدَ تمامِ الجُملَهْ",
+    "science": "nahw",
+    "notes": "The book pairs the two as 'كلا النوعين' and separates them by derivation and by what they answer/follow."
+  },
+  {
+    "concept_ar": "التمييز",
+    "concept_en": "Specification",
+    "criterion_ar": "ما يذكر بعده التمييز",
+    "criterion_en": "what the tamyiz follows",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "العدد", "en": "number"},
+      {"ar": "الوزن", "en": "weight"},
+      {"ar": "الكيل", "en": "measure"},
+      {"ar": "مذروع اليد", "en": "length"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب التمييز",
+    "quote": "فَهْوَ الَّذِي يُذكَرُ بعدَ العَددِ والوَزنِ والكَيلِ ومَذروعِ اليدِ",
+    "science": "nahw",
+    "notes": ""
+  },
+  {
+    "concept_ar": "أساليب المدح والذم",
+    "concept_en": "Constructions of praise and blame",
+    "criterion_ar": "أداة المدح والذم",
+    "criterion_en": "the praise/blame verb",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "نعم", "en": "ni'ma"},
+      {"ar": "بئس", "en": "bi'sa"},
+      {"ar": "حبذا", "en": "habbadha"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "اساليب المدح والذم",
+    "quote": "named only, not defined here",
+    "science": "nahw",
+    "notes": "The file records the members only; no definition text."
+  },
+  {
+    "concept_ar": "الظرف",
+    "concept_en": "Adverbial",
+    "criterion_ar": "الزمان والمكان",
+    "criterion_en": "time vs place",
+    "criterion_inferred": false,
+    "members": [
+      {"ar": "ظرف الأزمنة", "en": "adverbial of time"},
+      {"ar": "ظرف الأمكنة", "en": "adverbial of place"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب الظروف",
+    "quote": "والظرفُ نوعانِ فظرفُ أزمِنَهْ يجْرِي مَعَ الدّهرِ وظرفُ أمْكِنَهْ والكلُّ منصوبٌ على إضمارِ فِي",
+    "science": "nahw",
+    "notes": "'نوعان' explicit."
+  },
+  {
+    "concept_ar": "المستثنى (إعرابه)",
+    "concept_en": "Case of the excepted noun",
+    "criterion_ar": "إيجاب الكلام وتمامه وتقدم المستثنى",
+    "criterion_en": "affirmative vs non-affirmative sentence, and fronting",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "المستثنى من موجب تام الكلام (النصب)", "en": "from affirmative complete sentence: nasb"},
+      {"ar": "المستثنى فيما سوى الإيجاب (البدل)", "en": "in non-affirmative: badal"},
+      {"ar": "المستثنى المقدم (النصب)", "en": "fronted excepted: nasb"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب الاستثناء",
+    "quote": "وكلُّ مَا استثنَيتَهُ مِن مُوجَبِ تمَّ الكلامُ عندَهُ فليُنصَبِ وإنْ يكنْ فِيمَا سِوى الإيجَابِ فأَوْلِهِ الإبدالَ فِي الإعرابِ وانصِبْ إِذا مَا قُدّمَ المُستثنَى",
+    "science": "irab",
+    "notes": ""
+  },
+  {
+    "concept_ar": "الاستثناء",
+    "concept_en": "Exception",
+    "criterion_ar": "أداة الاستثناء",
+    "criterion_en": "the exceptive instrument",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الاستثناء بإلا", "en": "with illa"},
+      {"ar": "الاستثناء بما عدا وما خلا وليس", "en": "with ma ada, ma khala, laysa"},
+      {"ar": "غير", "en": "ghayr"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب الاستثناء",
+    "quote": "وَإِن تكنْ مُستثنيًا بِمَا عدَا أوْ مَا خَلا أَو ليسَ فانصِبْ أبدَا وغيرُ إنْ جئتَ بهَا مُستَثنيَهْ جَرَّتْ على الإضافةِ المُستوليَهْ",
+    "science": "nahw",
+    "notes": "Each instrument carries its own case rule."
+  },
+  {
+    "concept_ar": "اسم لا في النفي (إعرابه)",
+    "concept_en": "Case of the noun after generic la",
+    "criterion_ar": "اتصال النكرة بلا وتكرار النفي",
+    "criterion_en": "contiguity with la and repetition of the negation",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "النكرة المتصلة بلا (النصب)", "en": "indefinite directly after la: nasb"},
+      {"ar": "ما بينهما معترض (الرفع)", "en": "something intervening: raf"},
+      {"ar": "النفي المكرر (الرفع أو النصب أو المغايرة)", "en": "repeated negation: raf, nasb or mixed"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب لا في النفي",
+    "quote": "وانصِب بِلَا فِي النّفي كلَّ نَكِرَهْ ... وإنْ بَدَا بينَهُما مُعترِضُ فارفعْ ... وارفعْ إِذا كرَّرتَ نفيا وانصِبِ أَو غايِرِ الإعرابَ فيهِ تُصِبِ",
+    "science": "irab",
+    "notes": "Three options under repetition (رفع، نصب، مغايرة) all 'تصب'."
+  },
+  {
+    "concept_ar": "التعجب",
+    "concept_en": "Wonder",
+    "criterion_ar": "المتعجب منه (ألوان وعاهات أو غيرها)",
+    "criterion_en": "what is wondered at (colours/defects vs other)",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "التعجب بما أفعل (ما أحسن زيداً)", "en": "standard wonder form"},
+      {"ar": "التعجب من الألوان والعاهات (بفعل من الثلاثي)", "en": "wonder at colours and bodily defects via a triliteral verb"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب التعجب",
+    "quote": "تقولُ مَا أحسَنَ زيدا إِذْ خَطَا ... وإنْ تعجَّبتَ منَ الألوانِ أَو عَاهةٍ تَحدُثُ فِي الأبدانِ فابنِ لَهَا فعلا مِنَ الثُّلاثي",
+    "science": "nahw",
+    "notes": ""
+  },
+  {
+    "concept_ar": "إن وأخواتها",
+    "concept_en": "Inna and its sisters",
+    "criterion_ar": "عدّ الحروف",
+    "criterion_en": "enumeration of particles",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "إنَّ", "en": "inna"},
+      {"ar": "أنَّ", "en": "anna"},
+      {"ar": "ليت", "en": "layta"},
+      {"ar": "كأنَّ", "en": "ka'anna"},
+      {"ar": "لكنَّ", "en": "lakinna"},
+      {"ar": "لعلَّ", "en": "la'alla"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب ان واخواتها",
+    "quote": "وسِتَّةٌ تَنتَصِبُ الأسماءُ بهَا كَمَا تَرتَفِعُ الأنباءُ وَهْيَ ... إنَّ وأنَّ يَا فتَى وليتَا ثمَّ كأنَّ ثمَّ لكنَّ وعَلْ",
+    "science": "irab",
+    "notes": "Counted as six; عَلْ given as variant of لعلَّ."
+  },
+  {
+    "concept_ar": "كان وأخواتها",
+    "concept_en": "Kana and its sisters",
+    "criterion_ar": "عدّ الأفعال",
+    "criterion_en": "enumeration of verbs",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "كان", "en": "kana"},
+      {"ar": "ما انفك", "en": "ma infakka"},
+      {"ar": "لم يزل", "en": "lam yazal"},
+      {"ar": "أصبح", "en": "asbaha"},
+      {"ar": "أمسى", "en": "amsa"},
+      {"ar": "ظل", "en": "zalla"},
+      {"ar": "بات", "en": "bata"},
+      {"ar": "أضحى", "en": "adha"},
+      {"ar": "صار", "en": "sara"},
+      {"ar": "ليس", "en": "laysa"},
+      {"ar": "ما برح", "en": "ma bariha"},
+      {"ar": "ما فتئ", "en": "ma fati'a"},
+      {"ar": "ما دام", "en": "ma dama"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب كان واخواتها",
+    "quote": "وعَكسُ إنَّ يَا أُخَيَّ فِي العَمَلْ كانَ وَمَا انفَكَّ الفتَى وَلم يَزَلْ وَهَكَذَا أصبحَ ثمّ أمسَى وظلَّ ثمَّ بَاتَ ثمّ أضحَى وصارَ ثمَّ ليسَ ثمَّ مَا بَرِحْ وَمَا فتِي ... وأُختُها مَا دامَ",
+    "science": "irab",
+    "notes": "Thirteen listed, no count; defined as the reverse of inna in governance."
+  },
+  {
+    "concept_ar": "كان",
+    "concept_en": "Kana",
+    "criterion_ar": "معناها (حدث أو غيره) وحاجتها إلى الخبر",
+    "criterion_en": "meaning 'happened' vs copula; need of a predicate",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "كان بمعنى حدث (لا تحتاج إلى خبر)", "en": "kana meaning 'happened' (complete, no predicate)"},
+      {"ar": "كان الناقصة (تحتاج إلى خبر)", "en": "kana needing a predicate"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب كان واخواتها",
+    "quote": "وإنْ تَقُلْ يَا قومِ قد كانَ المَطَرْ فلستَ تحتَاجُ لَهَا إِلَى خَبَرْ وَهَكَذَا يصنَعُ كلُّ من نَفَثْ بهَا إِذا جٍاءَتْ ومعنَاهَا حَدَثْ",
+    "science": "nahw",
+    "notes": "The book does not use the names تامة/ناقصة."
+  },
+  {
+    "concept_ar": "حروف النداء",
+    "concept_en": "Vocative particles",
+    "criterion_ar": "عدّ الحروف",
+    "criterion_en": "enumeration of particles",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "يا", "en": "ya"},
+      {"ar": "أيا", "en": "aya"},
+      {"ar": "الهمزة", "en": "hamza"},
+      {"ar": "أي", "en": "ay"},
+      {"ar": "هيا", "en": "haya"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب النداء",
+    "quote": "ونادِ مَن تدعُو بيَا أَو بِأيَا أَو همزةٍ أَو أيْ وإنْ شئتَ هَيَا",
+    "science": "nahw",
+    "notes": ""
+  },
+  {
+    "concept_ar": "المنادى",
+    "concept_en": "The called noun",
+    "criterion_ar": "تنكيره وتعريفه وإضافته",
+    "criterion_en": "indefinite, definite, or annexed",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "المنادى النكرة (نصب وتنوين)", "en": "indefinite: nasb with tanwin"},
+      {"ar": "المنادى المعرفة المشتهرة (ضم بلا تنوين)", "en": "definite: damma, no tanwin"},
+      {"ar": "المنادى المضاف (نصب)", "en": "annexed: nasb"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب النداء",
+    "quote": "وانصِبْ ونوّنْ إنْ تُنادِي النَّكِرَهْ وإنْ يكن معرفَة مُشتَهِرَهْ فَلَا تنوّنْهُ وضُمَّ ءاخرَهْ وتَنصِبُ المُضافَ فِي النّداءِ",
+    "science": "irab",
+    "notes": "Khilaf noted on the noun annexed to the ya of the speaker."
+  },
+  {
+    "concept_ar": "حذف يا في النداء",
+    "concept_en": "Omitting the vocative ya",
+    "criterion_ar": "جواز الحذف وامتناعه",
+    "criterion_en": "permitted vs impossible",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "ما يجوز فيه حذف يا (ربِّ استجب)", "en": "omission permitted"},
+      {"ar": "ما يمتنع فيه (يا هذه، يا ذا)", "en": "omission impossible (demonstratives)"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب النداء",
+    "quote": "وحَذفُ يَا يجوزُ فِي النّدَاءِ كقولِهم ربِّ استجِبْ دُعائي وإنْ تَقُلْ يَا هذهِ أَو يَا ذَا فَحذفُ يَا مُمتَنِعٌ يَا هَذَا",
+    "science": "nahw",
+    "notes": ""
+  },
+  {
+    "concept_ar": "التصغير",
+    "concept_en": "Diminutive",
+    "criterion_ar": "الغرض من التصغير",
+    "criterion_en": "purpose of the diminutive",
+    "criterion_inferred": false,
+    "members": [
+      {"ar": "التهاون", "en": "belittling"},
+      {"ar": "الصغر", "en": "smallness"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب التصغير",
+    "quote": "وَإِن تُرِدْ تصغيرَ الاسمِ المُحتَقَرْ إِمَّا لتَهَاونٍ وَإِمَّا لصِغَرْ",
+    "science": "sarf",
+    "notes": "'إما ... وإما' presents two purposes."
+  },
+  {
+    "concept_ar": "الحروف الزوائد",
+    "concept_en": "Augmentative letters",
+    "criterion_ar": "عدّ الحروف (يا هول استنم)",
+    "criterion_en": "enumeration (gathered in ya hawlu istanim)",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الياء", "en": "ya"},
+      {"ar": "الألف", "en": "alif"},
+      {"ar": "الهاء", "en": "ha"},
+      {"ar": "الواو", "en": "waw"},
+      {"ar": "اللام", "en": "lam"},
+      {"ar": "السين", "en": "sin"},
+      {"ar": "التاء", "en": "ta"},
+      {"ar": "النون", "en": "nun"},
+      {"ar": "الميم", "en": "mim"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب الحروف الزوائد",
+    "quote": "والأحرفُ اللَّاتِي تُزادُ فِي الكَلِمْ مجموعُهَا قولُكَ يَا هَوْلُ استَنِمْ",
+    "science": "sarf",
+    "notes": "'مجموعها' = their totality; members unpacked from the mnemonic phrase, not listed letter by letter in the book."
+  },
+  {
+    "concept_ar": "النسب",
+    "concept_en": "Relative adjective",
+    "criterion_ar": "صيغة النسب (ياء النسب أو وزن فعّال)",
+    "criterion_en": "form of the nisba (ya of relation vs fa''al)",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "النسب بياء النسب المشددة (إلى اسم في العرب أو بلدة)", "en": "with doubled ya (to a tribe or town)"},
+      {"ar": "النسب بوزن فعّال (أخو الحرفة كالبقال)", "en": "pattern fa''al (practitioner of a craft)"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب النسب",
+    "quote": "وكلُّ منسوبٍ إِلَى اسمٍ فِي العرَبْ أَو بلدةٍ تَلحَقُهُ ياءُ النَّسَبْ ... وانسُبْ أخَا الحِرفَةِ كالبَقَّالِ ومَنْ يُضاهيهِ إِلَى فَعَّالِ",
+    "science": "sarf",
+    "notes": "Also an implicit partition of the referent: اسم في العرب / بلدة / حرفة."
+  },
+  {
+    "concept_ar": "التوابع",
+    "concept_en": "Followers (appositives)",
+    "criterion_ar": "أنواع التابع",
+    "criterion_en": "kinds of follower",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "العطف", "en": "coordination"},
+      {"ar": "التوكيد", "en": "emphasis"},
+      {"ar": "البدل", "en": "substitution"},
+      {"ar": "الوصف", "en": "attribute"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب التوابع",
+    "quote": "والعَطفُ والتّوكيدُ أَيْضا والبَدَلْ توابِعٌ يُعرَبْنَ إعرابَ الأُوَلْ وَهَكَذَا الوَصفُ إِذا ضاهَى الصِّفَهْ مَوصوفُهَا مُنَكَّرًا أَو معرِفَهْ",
+    "science": "nahw",
+    "notes": "Four named; no count given."
+  },
+  {
+    "concept_ar": "أحرف العطف",
+    "concept_en": "Coordinating particles",
+    "criterion_ar": "عدّ الحروف",
+    "criterion_en": "enumeration of particles",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الواو", "en": "waw"},
+      {"ar": "الفاء", "en": "fa"},
+      {"ar": "ثم", "en": "thumma"},
+      {"ar": "لا", "en": "la"},
+      {"ar": "حتى", "en": "hatta"},
+      {"ar": "أو", "en": "aw"},
+      {"ar": "أم", "en": "am"},
+      {"ar": "بل", "en": "bal"},
+      {"ar": "لكن", "en": "lakin"},
+      {"ar": "إما", "en": "imma"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب العطف",
+    "quote": "وأحرُفُ العطفِ جَمِيعًا عَشَرَهْ محصورَةٌ مأثُورَةٌ مُسَتطَّرَهْ",
+    "science": "nahw",
+    "notes": "'جميعاً عشرة محصورة' — explicitly closed list; ثم for delay, إما for choice."
+  },
+  {
+    "concept_ar": "المعطوف",
+    "concept_en": "What coordination enters upon",
+    "criterion_ar": "دخول العطف في الأسماء والأفعال",
+    "criterion_en": "nouns vs verbs",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "الأسماء", "en": "nouns"},
+      {"ar": "الأفعال", "en": "verbs"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب العطف",
+    "quote": "والعطفُ قدْ يدخُلُ فِي الأفعالِ كقولِهِم ثِبْ واسمُ للمَعَالي",
+    "science": "nahw",
+    "notes": "Minor extension: coordination 'may also' enter verbs."
+  },
+  {
+    "concept_ar": "الاسم",
+    "concept_en": "Noun",
+    "criterion_ar": "الصرف ومنعه",
+    "criterion_en": "full declinability",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "المنصرف", "en": "fully declinable (triptote)"},
+      {"ar": "ما لا ينصرف", "en": "diptote"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب ما لا ينصرف",
+    "quote": "وَفِي الأسماءِ مَا لَا يَنصَرِفْ فَجَرُّهُ كنَصبِهِ لَا يَختَلِفْ وليسَ للتّنوينِ فيهِ مَدخَلُ لِشِبْهِهِ الفِعلَ الَّذِي يُستَقْبَلُ",
+    "science": "irab",
+    "notes": "Binary; the منصرف is 'الاسم الفريد المنصرف' of the tanwin chapter."
+  },
+  {
+    "concept_ar": "ما لا ينصرف",
+    "concept_en": "Diptote",
+    "criterion_ar": "أسباب منع الصرف (الصيغة أو العلة)",
+    "criterion_en": "the cause preventing full declension",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "أفعل في الصفات", "en": "af'al as adjective"},
+      {"ar": "وزن سكرى ودنيا وذكرى", "en": "pattern of sakra, dunya, dhikra"},
+      {"ar": "فعلان الذي مؤنثه فعلى", "en": "fa'lan with feminine fa'la"},
+      {"ar": "فعلاء وأفعلاء", "en": "fa'la' and af'ila'"},
+      {"ar": "مثنى وثلاث في العدد", "en": "mathna, thulath (distributive numbers)"},
+      {"ar": "الجمع الخماسي الذي بعد ثانيه ألف", "en": "five-letter plural with alif after second letter"},
+      {"ar": "ما تأنيثه بلا ألف إذا عُرّف", "en": "feminine without alif when definite (proper)"},
+      {"ar": "ما جاء بوزن الفعل", "en": "on a verb pattern"},
+      {"ar": "المعدول عن فاعل إلى فُعَل", "en": "deflected from fa'il to fu'al"},
+      {"ar": "الأعجمي", "en": "foreign name"},
+      {"ar": "تركيب مزج", "en": "fused compound"},
+      {"ar": "فعلان المعرف", "en": "definite fa'lan"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب ما لا ينصرف",
+    "quote": "والأعجميُّ مثلُ مِيكَائيلا كذاكَ فِي الحُكمِ وإسمَاعيلا وَهَكَذَا الاسمانِ حينَ رُكِّبَا تركيبَ مَزجٍ نحوُ مَعدِ يْكَرِبَا",
+    "science": "irab",
+    "notes": "Twelve kinds from the kinds line; poetic licence to decline them noted separately."
+  },
+  {
+    "concept_ar": "العدد",
+    "concept_en": "Numerals",
+    "criterion_ar": "العقود والمركب",
+    "criterion_en": "tens vs compound (11-19)",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "العقود", "en": "the decades"},
+      {"ar": "العدد المركب", "en": "compound numeral"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب العدد",
+    "quote": "وإنْ نَطقتَ بالعقودِ فِي العَددْ ... وإنْ ذكرتَ العددَ المُركَّبَا فَهْوَ الَّذِي استَوجَبَ أنْ لَا يُعرَبَا",
+    "science": "nahw",
+    "notes": "Compound numeral is built on fatha (باب المبنيات)."
+  },
+  {
+    "concept_ar": "المعدود",
+    "concept_en": "The counted noun",
+    "criterion_ar": "التذكير والتأنيث",
+    "criterion_en": "gender of the counted noun",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "المذكر (تثبت الهاء)", "en": "masculine: keep the ha"},
+      {"ar": "المؤنث (تحذف الهاء)", "en": "feminine: drop the ha"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب العدد",
+    "quote": "فانظُرْ إِلَى المَعدودِ لُقّيتَ الرَّشَدْ فأَثبِتِ الهَاءَ مَعَ المُذكَّرِ واحذِفْ مَعَ المؤنَّثِ المُشتَهِرِ",
+    "science": "nahw",
+    "notes": "Reverse rule for the compound numeral's second part."
+  },
+  {
+    "concept_ar": "نواصب الفعل المستقبل",
+    "concept_en": "Subjunctive governors",
+    "criterion_ar": "عدّ النواصب",
+    "criterion_en": "enumeration of governors",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "أن", "en": "an"},
+      {"ar": "لن", "en": "lan"},
+      {"ar": "كي", "en": "kay"},
+      {"ar": "كيلا", "en": "kayla"},
+      {"ar": "حتى", "en": "hatta"},
+      {"ar": "إذن", "en": "idhan"},
+      {"ar": "اللام", "en": "lam"},
+      {"ar": "الفاء", "en": "fa"},
+      {"ar": "الواو", "en": "waw"},
+      {"ar": "أو", "en": "aw"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب نواصب الفعل المستقبل",
+    "quote": "فتنصِبُ الفعلَ السّليمَ أنْ ولَنْ وكي وكَيْلا ثُمّ حَتَّى وإذَنْ والنّصبُ فِي المُعتلِّ كالسّليمِ",
+    "science": "irab",
+    "notes": "Six in the opening verse, then لام/فاء/واو/أو added with their conditions."
+  },
+  {
+    "concept_ar": "الفاء الناصبة",
+    "concept_en": "Subjunctive fa",
+    "criterion_ar": "ما تقع جواباً له",
+    "criterion_en": "what the fa answers",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "النهي", "en": "prohibition"},
+      {"ar": "الأمر", "en": "command"},
+      {"ar": "العرض", "en": "offer"},
+      {"ar": "النفي", "en": "negation"},
+      {"ar": "ليت", "en": "layta (wish)"},
+      {"ar": "هل", "en": "hal (question)"},
+      {"ar": "أين", "en": "ayna"},
+      {"ar": "أنى", "en": "anna"},
+      {"ar": "متى", "en": "mata"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب نواصب الفعل المستقبل",
+    "quote": "والفَاءُ إنْ جاءتْ جوَابَ النَّهي والأمرِ والعَرْضِ مَعًا والنَّفي وَفِي جَوابِ ليتَ لي وهَلْ فتَى وأينَ مَغْدَاكَ وأنَّى ومتَى",
+    "science": "nahw",
+    "notes": "The waw likewise 'بمعنى الجمع' after command or prohibition."
+  },
+  {
+    "concept_ar": "الفعل المضارع",
+    "concept_en": "Imperfect verb",
+    "criterion_ar": "سلامة الآخر واعتلاله",
+    "criterion_en": "sound vs weak final radical",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "السليم / السالم", "en": "sound"},
+      {"ar": "المعتل", "en": "weak"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب نواصب الفعل المستقبل / باب ما يجزم الفعل المضارع",
+    "quote": "والنّصبُ فِي المُعتلِّ كالسّليمِ ... والجَزمُ فِي السَّالِمِ بالتَّسكينِ ... وَإنْ تَرَ المُعْتَلَّ فِيَها رِدْفَا أَوْ آخِرَ الفِعْلِ فَسِمْهُ الحَذْفَا",
+    "science": "sarf",
+    "notes": "Jazm by sukun in the sound verb, by deletion in the weak; nasb alike in both."
+  },
+  {
+    "concept_ar": "الأفعال الخمسة",
+    "concept_en": "The five verb forms",
+    "criterion_ar": "عدّ الصيغ",
+    "criterion_en": "enumeration of forms",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "تفعلان", "en": "taf'alani"},
+      {"ar": "يفعلان", "en": "yaf'alani"},
+      {"ar": "تفعلون", "en": "taf'aluna"},
+      {"ar": "يفعلون", "en": "yaf'aluna"},
+      {"ar": "تفعلين", "en": "taf'alina"}
+    ],
+    "exhaustive": "yes",
+    "heading": "فصل الافعال الخمسه",
+    "quote": "وخمسةٌ تَحذِفُ منهُنَّ الطَّرَفْ فِي نَصبِهَا ... وَهْيَ لَقِيتَ الخَيرَ تَفعَلانِ ويَفعلانِ ... وتفعلونَ ثمّ يَفعلونَا وأنتِ يَا أسمَاءُ تَفعَلينَا",
+    "science": "irab",
+    "notes": "Counted as five; sign is deletion of the nun."
+  },
+  {
+    "concept_ar": "حروف الجزم",
+    "concept_en": "Jussive particles",
+    "criterion_ar": "عدّ الجوازم",
+    "criterion_en": "enumeration of jussive particles",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "لم (في النفي)", "en": "lam (negation)"},
+      {"ar": "لام الأمر", "en": "lam of command"},
+      {"ar": "لا في النهي", "en": "la of prohibition"},
+      {"ar": "لمّا", "en": "lamma"},
+      {"ar": "ألمّا", "en": "alamma"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب ما يجزم الفعل المضارع",
+    "quote": "وَيُجْزَمُ الفِعْلُ بِلَمْ فِي النَّفْي واللاَّمِ فِي الأَمْرِ وَلاَ فِي النَّهْيِ وَمِنْ حُرُوفِ الجَزمِ أَيْضًا لمَّا وَمَنْ يَزِدْ فِيهَا يَقُلْ أَلَّما",
+    "science": "irab",
+    "notes": "Each particle paired with its meaning (نفي / أمر / نهي)."
+  },
+  {
+    "concept_ar": "أدوات الشرط / جوازم الأفعال",
+    "concept_en": "Conditional instruments",
+    "criterion_ar": "عدّ الأدوات",
+    "criterion_en": "enumeration of instruments",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "إن", "en": "in"},
+      {"ar": "أي", "en": "ayy"},
+      {"ar": "من", "en": "man"},
+      {"ar": "مهما", "en": "mahma"},
+      {"ar": "حيثما", "en": "haythuma"},
+      {"ar": "ما", "en": "ma"},
+      {"ar": "إذما", "en": "idhma"},
+      {"ar": "أين", "en": "ayna"},
+      {"ar": "أنى", "en": "anna"},
+      {"ar": "متى", "en": "mata"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب الشرط والجزاء",
+    "quote": "وتِلوهَا أيٌّ ومَنْ ومَهمَا وحيثُمَا أَيْضا ومَا وإذمَا وأينَ منهُنَّ وأَنَّى ومَتَى فاحفَظْ جميعَ الأدَوَاتِ يَا فتَى",
+    "science": "irab",
+    "notes": "'جميع الأدوات' suggests closure, but khilaf adds إمّا وأينما وأيّامّا."
+  },
+  {
+    "concept_ar": "الكلم",
+    "concept_en": "Words",
+    "criterion_ar": "الإعراب والبناء",
+    "criterion_en": "declinable vs built",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "المعرب", "en": "declinable"},
+      {"ar": "المبني", "en": "built (indeclinable)"}
+    ],
+    "exhaustive": "yes",
+    "heading": "باب المبنيات",
+    "quote": "ثمَّ تَعَلَّمْ أنَّ فِي بعضِ الكَلِمْ مَا هُوَ مبنيٌّ على وَضعٍ رُسِمْ وكلُّ مَبنيَ يكونُ ءاخِرَهُ على سَوَاءٍ",
+    "science": "irab",
+    "notes": "'بعض الكلم' built, the rest declined (the subject of the whole book)."
+  },
+  {
+    "concept_ar": "المبني / المبنيات",
+    "concept_en": "Indeclinable words",
+    "criterion_ar": "حركة البناء",
+    "criterion_en": "the vowel it is built on",
+    "criterion_inferred": true,
+    "members": [
+      {"ar": "المبني على السكون (من، إذ، أجل، مذ، لكن، نعم، كم، هل)", "en": "on sukun"},
+      {"ar": "المبني على الضم (الغاية: قبلُ، بعدُ؛ حيث، منذ، نحن، قط)", "en": "on damma"},
+      {"ar": "المبني على الفتح (أين، أيان، كيف، شتان، رب، العدد المركب)", "en": "on fatha"},
+      {"ar": "المبني على الكسر (أمس، جير، هؤلاء، نزال، حذام، قطام)", "en": "on kasra"},
+      {"ar": "يفعلن (من الأفعال)", "en": "yaf'alna (among verbs)"}
+    ],
+    "exhaustive": "unclear",
+    "heading": "باب المبنيات",
+    "quote": "فسَكَّنوا مَنْ إِذْ بَنَوْهَا ... وضُمَّ فِي الغَايَةِ مِن قَبلُ ومِنْ بَعدُ ... والفتحُ فِي أينَ وأيَّانَ ... وأَمسِ مبنيٌّ على الكسرِ ... وَقد بُنِيْ يَفعَلْنَ فِي الأفعَالِ",
+    "science": "irab",
+    "notes": "Four vowel classes from the kinds line; الغاية a named sub-kind of the damma class; يفعلن listed as a built verb form."
+  }
+]

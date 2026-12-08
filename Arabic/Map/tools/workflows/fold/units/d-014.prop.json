@@ -1,0 +1,66 @@
+{
+ "divisions": [
+  {
+   "id": "sarf:393",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:395", "en": "Inclination", "changed": false},
+    {"id": "sarf:399", "en": "Meeting of two vowelless letters", "changed": false},
+    {"id": "sarf:403", "en": "Beginning the word (hamza of connection)", "changed": false},
+    {"id": "sarf:411", "en": "Pause", "changed": false}
+   ],
+   "why": "The node's own name states the criterion (the kind of pronunciation phenomenon), and each kind is the standard name of one phenomenon: inclination, the meeting of two vowelless letters, beginning the word, pause. As with Noun / Verb / Particle, the names are the sorting itself; there is no hidden criterion to embed, so nothing changes."
+  },
+  {
+   "id": "sarf:395",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:397", "en": "Inclination for a cause", "changed": false},
+    {"id": "sarf:398", "en": "Inclination for harmony", "changed": false}
+   ],
+   "why": "The criterion is the motive for inclining, and both names carry it in the 'for ...' phrase, in parallel: for an attached cause (a kasra or ya') or for harmony with a neighbouring inclined alif. They are also the glossary's settled renderings of الإمالة لسبب / الإمالة للتناسب, so a student reads the motive from the names alone."
+  },
+  {
+   "id": "sarf:399",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:401", "en": "Tolerated meeting of two vowelless letters", "changed": false},
+    {"id": "sarf:402", "en": "Meeting of two vowelless letters that must be resolved", "changed": false}
+   ],
+   "why": "The criterion is the ruling on the meeting, and the two names say it outright: tolerated, or must be resolved; both keep the standard term as head. A shorter symmetric pair (tolerated / intolerable, resolved / unresolved) would misstate the books, which say the second kind must be got rid of, not that it is already resolved or forbidden to occur. The second name runs to eight words, but it is the wording the glossary and the concept card already use, and nothing shorter is both accurate and clear."
+  },
+  {
+   "id": "sarf:403",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:405", "en": "Hamza of connection", "changed": false},
+    {"id": "sarf:410", "en": "Hamza of disjunction", "changed": false}
+   ],
+   "why": "'Hamza of connection' / 'Hamza of disjunction' are the standard pair (Wright, Haywood and Nahmad) and are the two values of the criterion in the grammarians' own words: the connecting hamza joins the word to what precedes and so drops in connected speech, the disjoining hamza cuts the join and so stays. Like Triptote / Diptote under full declension, the paired terms are the sorting; a parenthesis such as '(dropped in connected speech)' / '(kept in connected speech)' would be a gloss for the card rather than a name, and would lengthen a pair every textbook uses bare."
+  },
+  {
+   "id": "sarf:405",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:407", "en": "Hamza of connection in the particle", "changed": true},
+    {"id": "sarf:408", "en": "Hamza of connection in the verb", "changed": true},
+    {"id": "sarf:409", "en": "Hamza of connection in the noun", "changed": true}
+   ],
+   "why": "'In the particle' / 'In the verb' / 'In the noun' were fragments that read only beneath the old row 'Where the hamza of connection occurs'; standing directly under 'Hamza of connection' they name nothing on their own and are not kind names. The Arabic is همزة الوصل في الحرف / في الفعل / في الاسم, so each kind takes the standard term as head with the part of speech after it: the three read in parallel and show that the sort is by the part of speech of the word that begins with the hamza (the article only; verbs by analogy; the verbal nouns and ten heard nouns). Singular, six words, unique in the outline, and the literal rendering of the Arabic. The concept cards' plural forms ('Hamza of connection in particles / verbs / nouns') are the same Arabic and should follow the singular."
+  },
+  {
+   "id": "sarf:414",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:416", "en": "Removing the vowel", "changed": false},
+    {"id": "sarf:417", "en": "Faint vowelling", "changed": false},
+    {"id": "sarf:418", "en": "Lip-rounding", "changed": false},
+    {"id": "sarf:419", "en": "Doubling", "changed": false},
+    {"id": "sarf:420", "en": "Vowel transfer", "changed": false},
+    {"id": "sarf:421", "en": "Adding the hāʾ of silence", "changed": false},
+    {"id": "sarf:443", "en": "Adding an alif", "changed": false}
+   ],
+   "why": "The criterion is what is done with the final vowel when pausing, and every kind is named by exactly that action: removing the vowel, sounding it faintly, rounding the lips for it, doubling the consonant in its place, transferring it back, adding a ha' of silence or an alif to carry the pause. The seven read in parallel as a list of ways of pausing, and five are the glossary's settled translations of التسكين، الروم، الإشمام، التضعيف، النقل chosen to sit side by side here. Prefixing 'Pause by ...' to each would only repeat the node above."
+  }
+ ]
+}

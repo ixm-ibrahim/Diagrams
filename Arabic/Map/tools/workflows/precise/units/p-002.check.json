@@ -1,0 +1,84 @@
+{
+ "verdicts": [
+  {
+   "id": "irab:15",
+   "field": "question_en",
+   "ok": true,
+   "reason": "The old word is not merely vague but misleading: 'accompanying' is this map's English of المصاحبة, the companion cause one level down (irab:17's statement, 'the cause accompanying proper-noun status'), so the parent's statement sent the student to the wrong cause. The Arabic here is العلة الملازمة, the cause the row's own heading names 'Shared cause (proper noun or adjective)' (a heading p-001's skeptic also kept). One word swapped, the statement now names its criterion as its heading does, the sentence keeps its shape, no fixed name or standard term is touched, and 'old' matches the unit.",
+   "better": ""
+  },
+  {
+   "id": "irab:15",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'Second' is an ordinal gesture at an unordered pair (the books say إما علم وإما صفة, not a first and a second cause), and if anything it points at the companion; 'shared' is the heading's own word for العلة الملازمة. 'Adjective status' is the glossary's fixed English of الوصفية and the partner of 'proper-noun status' (العلمية) beside it, so the clause now names the two statuses alike. Two single-word swaps, the clause keeps its shape.",
+   "better": ""
+  },
+  {
+   "id": "irab:17",
+   "field": "question_en",
+   "ok": true,
+   "reason": "The glossary entry for العلمية is 'Proper-noun status', with the note 'Properness is not English usage', and the parent's criterion already uses it. One word swapped; 'the cause accompanying …' stays, since it is the exact English of المصاحبة.",
+   "better": ""
+  },
+  {
+   "id": "irab:26",
+   "field": "question_en",
+   "ok": true,
+   "reason": "The glossary's English of الوصفية is 'Adjective status'; after #3 the two sibling statements read in parallel ('the cause accompanying proper-noun status' / '… adjective status'). One word swapped.",
+   "better": ""
+  },
+  {
+   "id": "irab:406",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'Shows' is the user's flagged word and 'marks' is one of the listed exact verbs: the sign marks the inflection, which is what علامة means. 'Two ways' is the listed vague 'ways'; 'by two criteria' says what the two rows are, each a classification by a criterion. 'Case or mood' is the notion the user named 'Inflectional state' today (رفع، نصب، جر، جزم), and it is exactly that notion here: each state has one original sign (ḍamma, fatḥa, kasra, sukūn) for which a secondary sign may stand in; 'its inflectional state' names it the fixed way and removes the double 'or'. The sentence keeps its shape, 'standing in for' (the map's النيابة) stays, the fixed 'Signs of inflection' is untouched. The user's late question (whether 'Case and mood' might be called 'signs of inflection') does not change this: 'Signs of inflection' is this very node's fixed name for علامات الإعراب, the signs themselves, so the state node keeps 'Inflectional state' as decided (hand_edits.tsv, irab:106) and the two stay apart.",
+   "better": ""
+  },
+  {
+   "id": "irab:54",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'The kind' is a vague noun: kind of what? The kind meant is the inflectional state, each of which has one original sign (irab:55's page: الضمة للرفع، الفتحة للنصب، الكسرة للجر، السكون للجزم), and 'inflectional state' is the user's fixed name for it, the same wording as #5. One phrase swapped, the clause keeps its shape and 'standing in for' stays.",
+   "better": ""
+  },
+  {
+   "id": "irab:56",
+   "field": "division_en",
+   "ok": true,
+   "reason": "The glossary fixes العلامة الفرعية / النائبة as 'Secondary sign' and records why 'substitute' was rejected: it is the map's English of البدل ('Substitute', 'Whole-for-whole substitute') and appears in 'hamza as substitute' for الإبدال, so 'substitute sign' sends the student to the wrong chapter. The node itself is 'Declined by secondary signs', and the parent axis keeps the glossary's 'Sign substitution' for النيابة. One word swapped. The heading's other word, 'Nature', fails the test too; it is listed under missed, and that entry folds this swap in so the field takes one change.",
+   "better": ""
+  },
+  {
+   "id": "irab:56",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'What stands in' is a free relative of the listed 'what it is' kind; the thing asked about is named in question_ar (جنس العلامة النائبة), the secondary sign, here by its glossary name, matching the node and (after #7) its heading. The statement keeps the map's shape 'X by Y: a, b or c' ('Sentences by their opening pillar: a noun, a verb, or an adverbial') and lists the sign's three types.",
+   "better": ""
+  }
+ ],
+ "missed": [
+  {
+   "id": "irab:56",
+   "field": "division_en",
+   "old": "Nature of the substitute sign",
+   "new": "Type of the secondary sign",
+   "why": "'Nature' is the everyday word and names no criterion (nature in what respect?): the Arabic is جنس العلامة النائبة, the sign's type, a letter, a vowel or a deletion, and the map's headings for this sort of criterion say 'type' or 'kind': 'Sign type (vowel or letter)', the parent's other row, which asks the same question of all signs; 'Type of compounding' (nahw:43); 'Kind of follower' (nahw:551). One word swapped, 'of the … sign' kept; 'secondary' is #7's swap folded in, so this field takes one change. 'Nature of the governor' (irab:217, in another unit) is the map's only other 'Nature of' heading and is the unifier's to align."
+  },
+  {
+   "id": "irab:17",
+   "field": "criterion_en",
+   "old": "feminine gender, foreignness, verbal pattern, mixed compounding, added alif-nūn, deviation, or the alif of appending",
+   "new": "feminine gender, foreignness, verb pattern, mixed compounding, added alif-nūn, deviation, or the alif of appending",
+   "why": "Not a vague word but a second name for one notion: the glossary fixes وزن الفعل / الموازن للفعل as 'Matching a verb pattern' ('one English for the diptote cause and the ṣarf use'), and the kind on this card is 'Proper noun matching a verb pattern'; 'verbal' in this map qualifies the verbal noun (المصدر), so a student can read 'verbal pattern' as a verbal noun's pattern. One word swapped, the list keeps its shape; the same swap in the sibling criterion (irab:26) keeps the two companion-cause criteria parallel."
+  },
+  {
+   "id": "irab:26",
+   "field": "criterion_en",
+   "old": "verbal pattern (afʿal), added alif-nūn (faʿlān), or deviation",
+   "new": "verb pattern (afʿal), added alif-nūn (faʿlān), or deviation",
+   "why": "Same notion, same name: وزن الفعل is 'verb pattern' by the glossary ('Matching a verb pattern'), the kind beneath is 'Adjective on the pattern afʿal', and the swap mirrors irab:17's criterion so the two companion-cause criteria stay parallel. One word swapped."
+  }
+ ],
+ "note": "Re-read every English field of the six classifications. Left as exact: 'Diptote for two causes' (glossary: العلتان), 'Shared cause (proper noun or adjective)' (the map's name for العلة الملازمة; kept by p-001's skeptic too), 'Companion cause' (المصاحبة), every kind name (all glossary terms), 'foreignness', 'mixed compounding', 'added alif-nūn', 'deviation' and 'the alif of appending' (each parallel to its kind), the fixed 'Signs of inflection' and its criterion 'by the sign of its inflection, not by which part of speech it is' (it already says which), 'Sign substitution' and 'Sign type (vowel or letter)' (glossary; p-003's skeptic kept the latter), 'Declinable words by their sign: original or secondary', 'Declined by original / secondary signs', 'standing in for' (the map's النيابة), and 'a letter for a vowel, a vowel for another vowel, or a deletion'. All eight proposals stand; the three missed entries are one everyday word ('Nature') and one second name for a glossary-fixed notion ('verbal pattern', twice). On the user's late question: 'Signs of inflection' is the fixed name of irab:406 in this unit (علامات الإعراب, the signs ḍamma, wāw, alif …), so the former 'Case and mood' node (irab:106) cannot also be 'signs of inflection'; 'Inflectional state', as decided, keeps the two apart, and #5 and #6 use it for that notion."
+}

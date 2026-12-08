@@ -1,0 +1,26 @@
+{
+ "unit": "i-228",
+ "owner": "nahw:367",
+ "moves": [
+  {
+   "ruling": "تمييز-عدد-مركب",
+   "from": "nahw:370",
+   "to": "nahw:367",
+   "action": "merge",
+   "same_as": "تمييز-عدد-صريح",
+   "why": "Restates what the owner's ruling already carries for this kind. The owner's تمييز العدد الصريح (جامع الدروس) states 'with eleven to ninety-nine the specifier is singular accusative', which covers أحد عشر to تسعة عشر by name; the compound kind's entry (شرح ابن عقيل) says the same thing, 'singular and accusative', adding only the comparison 'like twenty and its sisters', which is an analogy to the Tens kind, not a different rule, condition or exception. Folding it in also lets the compound inherit the owner's dispute (some allow a plural specifier for 11–99), which explicitly includes the compound range."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The owner's specifier ruling does not follow this classification's lines: it cuts the numerals by range, not by composition. One rule (singular accusative) spans three kinds at once (compound 11–19, tens 20–90, coordinated 21–99), while the single-word kind alone holds two different rules (3–10 plural genitive; 100 and 1000 singular genitive). This is why the ruling must stay on the explicit numeral and cannot be pushed to any kind; the single-word kind's own entries (ثلاثة إلى عشرة, مائة وألف) already carry its two halves."
+  },
+  {
+   "note": "The compound numeral's annexation ruling (إضافة العدد المركب) presupposes the general annexation ruling two levels up, إضافة العدد on the numeral node nahw:365 (annexing the numeral in place of giving it a specifier, with اثنا عشر excepted). The compound's entry repeats that exception and adds what is special to compounds (both parts keep their built form, the second may decline). It is the compound-specific case of that general rule, not the same ruling, so it stays here; but a reader of this kind's card needs the parent rule to make sense of it."
+  },
+  {
+   "note": "Both the classification by composition and the specifier ruling presuppose cardinal numerals (العدد الأصلي). The syntax outline has no cardinal/ordinal classification of العدد, so nothing in this unit needs to move beneath one; if ordinals (العدد الترتيبي: ثالث، عاشر) are ever added to the numeral node, this whole classification and its specifier ruling would belong beneath the cardinal kind only, since ordinals take no specifier."
+  }
+ ],
+ "stays": 2
+}

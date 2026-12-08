@@ -1,0 +1,117 @@
+{
+ "unit": "g-003",
+ "node": {
+  "id": "nahw:6",
+  "outline": "syntax",
+  "path": "Utterance > Meaningful utterance",
+  "node": {
+   "id": "nahw:6",
+   "en": "Word",
+   "ar": "الكلمة",
+   "type": "kind",
+   "page": "اللفظ الموضوع لمعنى مفرد; classified twice: by what it signifies in itself (noun, verb, particle: the parts of speech and their signs) and by the place it takes in predication (3284's الكلمة الإعرابية: pillar, complement, follower, tool: the sentence functions). الكلم is the collective."
+  },
+  "above": {
+   "id": "nahw:4",
+   "en": "Meaningful utterance",
+   "ar": "المستعمل (القول)",
+   "type": "kind",
+   "page": "The utterance coined for a meaning (القول), the meaningful utterance: what grammar studies; divided into the word and the compound. The page also treats الحكاية (quoting a word or a sentence as it was uttered: حكاية الجملة بعد القول, حكاية الكلمة, and حكاية الاستفهام بأي ومن), which the books place "
+  },
+  "classifications": [
+   {
+    "id": "nahw:7",
+    "en": "Part of speech",
+    "ar": "أقسام الكلمة",
+    "question_en": "Words by independent meaning and time",
+    "criterion_en": "by whether the word means something by itself and whether that meaning is tied to time",
+    "books": [
+     356,
+     3284,
+     7840,
+     9904,
+     10018,
+     11243,
+     11371,
+     11376,
+     11825,
+     38149,
+     96770,
+     121373,
+     122234
+    ],
+    "kinds": [
+     {
+      "id": "nahw:8",
+      "en": "Noun",
+      "ar": "الاسم"
+     },
+     {
+      "id": "nahw:154",
+      "en": "Verb",
+      "ar": "الفعل"
+     },
+     {
+      "id": "nahw:181",
+      "en": "Particle",
+      "ar": "الحرف"
+     }
+    ]
+   },
+   {
+    "id": "nahw:252",
+    "en": "Role in building the sentence",
+    "ar": "العمدة والفضلة والأداة",
+    "question_en": "Words by their place in predication",
+    "criterion_en": "by its place in the predication: pillar (predicate or predicated-of), complement, or connective tool",
+    "books": [
+     3284,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "nahw:253",
+      "en": "Essential element",
+      "ar": "العمدة"
+     },
+     {
+      "id": "nahw:283",
+      "en": "Non-essential element",
+      "ar": "الفضلة"
+     },
+     {
+      "id": "nahw:398",
+      "en": "Function word",
+      "ar": "الأداة"
+     }
+    ]
+   },
+   {
+    "id": "nahw:420",
+    "en": "Inflectional dependence",
+    "ar": "التابع والمتبوع",
+    "question_en": "Words by taking their inflection in their own right or as followers",
+    "criterion_en": "by whether the word takes its inflection in its own right or as a follower of the word before it (the books' definition of التابع: ما يتبع ما قبله في الإعراب)",
+    "books": [
+     3284,
+     9904,
+     11825,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "nahw:421",
+      "en": "Followed word",
+      "ar": "المتبوع (الأصل)"
+     },
+     {
+      "id": "nahw:422",
+      "en": "Follower",
+      "ar": "التابع"
+     }
+    ]
+   }
+  ],
+  "note": "the user asked why the classification 'Part of speech' is not 'Types of words'"
+ }
+}

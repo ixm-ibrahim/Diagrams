@@ -1,0 +1,50 @@
+{
+ "unit": "i-072",
+ "owner": "irab:8",
+ "moves": [
+  {
+   "ruling": "صرف-ما-نكر",
+   "from": "irab:8",
+   "to": "irab:15",
+   "action": "push",
+   "same_as": "",
+   "why": "Its own wording names the two-cause kind: 'what was barred for proper-noun status plus another cause' becomes declinable when made indefinite 'since one cause alone does not bar'. That reasoning is false of the single-cause kind, where the feminine alif or the ultimate-plural pattern bars on its own (a name like سلمى or a plural like مساجد stays diptote when made indefinite), so the rule holds for diptotes of two causes only."
+  },
+  {
+   "ruling": "تنكير-علم-ممنوع-من-صرف",
+   "from": "irab:8",
+   "to": "irab:15",
+   "action": "push",
+   "same_as": "",
+   "why": "Same mechanism as صرف ما نكر in another book's words, with its exception (a name transferred from an adjective keeps the bar because adjective status replaces proper-noun status as the second cause): a diptote proper noun is declined once indefinite only when proper-noun status was one of two causes. A name barred by the feminine alif or the ultimate-plural pattern alone is unaffected by losing proper-noun status, so this holds for the two-cause kind alone. Kept separate from صرف ما نكر because it carries an exception the other lacks."
+  },
+  {
+   "ruling": "ما-لا-يمنع-الا-مع-علميه",
+   "from": "irab:8",
+   "to": "irab:15",
+   "action": "push",
+   "same_as": "",
+   "why": "It lists the causes that bar only when paired with proper-noun status (femininity, fusional compound, foreignness): by definition pairs of two causes. It is the second of the same book's three groups of the nine causes; the first group, 'what bars on its own' (feminine alif, ultimate plural), already sits on the single-cause kind as التأنيث بالألف, so this group belongs on the two-cause kind beside it, where the page promises 'each pair and its examples'."
+  },
+  {
+   "ruling": "ما-يمنع-تاره-مع-علميه-واخري-مع-صفه",
+   "from": "irab:8",
+   "to": "irab:15",
+   "action": "push",
+   "same_as": "",
+   "why": "The third group of the same book: causes that bar only when paired with proper-noun or adjective status (deviation, verb pattern, augment), again always two causes. Its one case and four sub-rulings (the pairings and their examples) go with it to the two-cause kind, parallel to the first group on the single-cause kind."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The two kinds here are set apart by WHICH cause bars the noun, not merely by how many: the single-cause kind is exactly the nouns barred by the feminine alif or the ultimate-plural pattern, and the two-cause kind is every pairing of the other seven causes with proper-noun or adjective status. So this classification presupposes the diptote's classification by preventing cause (the memorised list of the nine causes kept on the Diptote page, of which listed-وزن is one entry): the single-cause kind is the union of two of those causes, and the two-cause kind is where the pairings (the two pushed 'condition' rulings) live. I left listed-وزن on the Diptote page because it is a member of that list and has no wording to settle it, though the verb pattern itself only ever bars as one of two causes."
+  },
+  {
+   "note": "The two rulings about making a diptote indefinite (صرف ما نكر, تنكير العلم الممنوع من الصرف) and the pointer 'Definite noun' (المعرفة) only make sense for two-cause diptotes whose constant cause is proper-noun status; an adjective diptote (أحمر، سكران، مثنى) never had definiteness to lose. They presuppose a classification of 'Diptote for two causes' by its constant cause, proper noun versus adjective (3284: إما علم وإما صفة), which is how the books themselves divide it. If that classification exists beneath irab:15, the two indefiniteness rulings belong under its proper-noun kind, and 'what bars only with proper-noun status' belongs there too, while 'what bars sometimes with proper-noun and sometimes with adjective status' spans both kinds and stays on irab:15."
+  },
+  {
+   "note": "The ruling on the defective diptote (المنقوص الممنوع من الصرف) presupposes the noun's classification by its ending (sound, defective, shortened), a classification of the noun rather than of the diptote. It applies to both kinds here (جوارٍ is a single-cause ultimate plural; a name like أُعَيْمٍ is two-cause), so it stays on the Diptote page. Likewise the 'harmony' licence (صرف ما لا ينصرف للتناسب) is stated generally though its only example, سلاسل, is a single-cause plural; the wording does not restrict it, so it stays."
+  }
+ ],
+ "stays": 7
+}

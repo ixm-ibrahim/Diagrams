@@ -1,0 +1,165 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:340",
+  "en": "Sentences with no syntactic position",
+  "ar": "الجمل التي لا محل لها من الإعراب",
+  "type": "kind",
+  "page": "A sentence that cannot be construed as a single word.",
+  "rulings": []
+ },
+ "division": {
+  "id": "irab:340",
+  "en": "Sentence roles",
+  "ar": "أنواع الجمل بلا محل",
+  "question_en": "Unpositioned sentences by kind",
+  "criterion_en": "the eight kinds of 121373/38149/10018; 3284 counts nine by separating the causal clause"
+ },
+ "kinds": [
+  {
+   "id": "irab:342",
+   "en": "Initial sentence",
+   "ar": "الابتدائية",
+   "type": "kind",
+   "page": "The sentence that opens the discourse.",
+   "rulings": []
+  },
+  {
+   "id": "irab:343",
+   "en": "Resumptive sentence",
+   "ar": "الاستئنافية",
+   "type": "kind",
+   "page": "Cut off from what precedes. 3284 counts التعليلية (the clause giving the reason, often after الفاء or لام التعليل) as a ninth separate kind ('تسع'); the remaining three books do not list it, so it is merged here with its id.",
+   "rulings": []
+  },
+  {
+   "id": "irab:344",
+   "en": "Parenthetical sentence",
+   "ar": "الاعتراضية (المعترضة)",
+   "type": "kind",
+   "page": "Between two connected parts.",
+   "rulings": []
+  },
+  {
+   "id": "irab:345",
+   "en": "Explanatory sentence",
+   "ar": "التفسيرية (المفسرة)",
+   "type": "kind",
+   "page": "Explaining a preceding ambiguity.",
+   "rulings": []
+  },
+  {
+   "id": "irab:346",
+   "en": "Relative clause",
+   "ar": "صلة الموصول",
+   "type": "kind",
+   "page": "Of the relative pronoun and of the verbal-noun particle.",
+   "rulings": [
+    {
+     "id": "فصل-بين-موصول-صله",
+     "en": "Separation between relative pronoun and relative clause",
+     "ar": "الفصل بين الموصول والصلة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "ينبغي أن تقع الصلة بعد الموصول مباشرة، وألا يفصل بينهما أجنبي ليس من جملة الصلة نفسها، ويجوز الفصل بالنداء، إذا تقدم ضمير المخاطب، ويجوز الفصل بالقسم، ويجوز الفصل بالجملة المعترضة",
+     "definition_en": "The ṣila should follow the relative directly with no foreign element between them; separation is allowed by a vocative after a second-person pronoun, by an oath, and by a parenthetical sentence.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "حذف-صله",
+     "en": "Deletion of the relative clause",
+     "ar": "حذف الصلة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يجوز حذف الصلة إن دلت عليها قرينة لفظية، أو قرينة معنوية، يدل عليها المقام كالفخر والتهويل والتعظيم",
+     "definition_en": "The ṣila may be elided if a verbal clue indicates it, or a contextual clue such as boasting, awe or magnification.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "شروط-جمله-موصول-بها",
+     "en": "Conditions on the relative clause",
+     "ar": "شروط الجملة الموصول بها",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "ويشترط في الجملة الموصول بها ثلاثة شروط: أحدها: أن تكون خبرية، الثاني: كونها خالية من معنى التعجب، الثالث: كونها غير مفتقرة إلى كلام قبلها",
+     "definition_en": "Three conditions are required of the clause used as ṣila: that it be declarative, free of the sense of wonder, and not dependent on preceding speech.",
+     "cases": 3,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تام-2",
+     "en": "Complete quasi-sentence",
+     "ar": "التام",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "ويشترط في الظرف والجار والمجرور أن يكونا تامين والمعنى بالتام أن يكون في الوصل به فائدة",
+     "definition_en": "The adverbial and prepositional phrase must be complete; complete means that using it as ṣila yields a benefit of meaning.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "متعلق-شبه-جمله-في-صله",
+     "en": "Governing element of a quasi-sentence relative clause",
+     "ar": "متعلق شبه الجملة في الصلة",
+     "group": "part",
+     "books": 1,
+     "definition_ar": "شبه الجملة (الظرف والجار والمجرور) يكون متعلقًا بفعل محذوف تقديره (اسْتَقَرَّ) وهذا الفعل المحذوف مع الضمير المستتر فيه جملة فعلية هي في الحقيقة صلة الموصول",
+     "definition_en": "The quasi-sentence is attached to an elided verb estimated as استقرّ; this elided verb with its hidden pronoun is a verbal sentence that is in reality the relative clause.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "عائد",
+     "en": "Returning pronoun",
+     "ar": "العائد",
+     "group": "part",
+     "books": 9,
+     "definition_ar": "ويشترط في صلة الموصول الاسمي أن تشتمل على ضمير لائق بالموصول إن كان مفردا فمفرد وإن كان مذكرا فمذكر وإن كان غيرهما فغيرهما",
+     "definition_en": "The clause of a relative noun must contain a pronoun agreeing with the relative: singular for singular, masculine for masculine, and likewise otherwise.",
+     "cases": 0,
+     "sub_rulings": 4,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:347",
+   "en": "Answer to the oath",
+   "ar": "جواب القسم",
+   "type": "kind",
+   "page": "The clause answering an oath (جواب القسم): no position; its joining by اللام or إنّ or by the negation, and the clause that is both answer to the condition and oath-answer.",
+   "rulings": []
+  },
+  {
+   "id": "irab:348",
+   "en": "Answer to a non-jussive condition, or to a jussive one when not introduced by fāʾ or idhā of surprise",
+   "ar": "جواب الشرط غير الجازم، أو الجازم غير المقترن بالفاء أو إذا",
+   "type": "kind",
+   "page": "After لو، لولا، إذا، لما، كلما (3284/10018: الواقعة جواباً لشرط غير جازم)، and the answer to a jussive condition when not joined by الفاء or إذا الفجائية (its jussive verb has overt inflection, the clause no position).",
+   "rulings": []
+  },
+  {
+   "id": "irab:349",
+   "en": "Follower of a sentence with no syntactic position",
+   "ar": "التابعة لجملة لا محل لها",
+   "type": "kind",
+   "page": "A clause coordinated onto, or substituted for, an unpositioned clause has no position (3284); the causal clause (التعليلية) is 3284's addition.",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 6,
+ "unit": "i-056"
+}

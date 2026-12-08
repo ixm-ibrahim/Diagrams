@@ -1,0 +1,32 @@
+{
+ "unit": "p-050",
+ "verdicts": [
+  {
+   "id": "sarf:141",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "ممتنع is the ruling opposite to جائز, not a physical impossibility; the kind beneath this row is 'Impermissible emphasis', the glossary entry for التوكيد الممتنع says this criterion follows it, and 'impermissible' is the map's word for الممتنع everywhere else (Impermissible assimilation, Impermissible deletion of the object). One word swapped, the list of grades untouched. The same field still holds two everyday words the proposal missed ('oath complement', 'extra mā'); the combined text under 'missed' should stand as the one change to this field."
+  },
+  {
+   "id": "sarf:151",
+   "field": "question_en",
+   "ok": true,
+   "reason": "ضمير الرفع is the map's 'nominative pronoun' (glossary: the panel's binding substitution, 'subject' being reserved for المبتدأ); the node is 'Attachment of the nominative pronouns' and all six kinds beneath say 'with the nominative pronouns', so the row now names the notion as its node and kinds do. 'Subject pronouns' would also mislead: the pronoun attached to a passive verb is the deputy doer, not a subject. One word swapped, the sentence shape kept."
+  },
+  {
+   "id": "sarf:151",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "المثال is 'First-weak verb' in the glossary and in the kind beneath this row (sarf:155 'First-weak verb with the nominative pronouns'); in this map 'assimilation' is الإدغام, which is what the doubled verb undergoes, so 'assimilated' standing beside 'doubled' in the same list sends the student to the wrong class. The six class names in the criterion now match the six kinds; nothing else touched."
+  }
+ ],
+ "missed": [
+  {
+   "id": "sarf:141",
+   "field": "criterion_en",
+   "old": "By obligation and frequency: obligatory (the future affirmative oath complement), near-obligatory (after conditional immā), frequent (after a request), rare (after negative lā, extra mā), impossible (11825)",
+   "new": "By obligation and frequency: obligatory (the future affirmative answer to the oath), near-obligatory (after conditional immā), frequent (after a request), rare (after negative lā, redundant mā), impermissible (11825)",
+   "why": "Two everyday words left in the same field. 'Oath complement' stands for جواب القسم, which the map names 'Answer to the oath' (glossary entry and the naḥw node of that name); 'complement' is the word the glossary rejected because in English a complement is a required element. 'Extra mā' stands for ما الزائدة, and الزائد is the map's 'redundant' (Redundant preposition, Redundant kāna, Redundant an, 'Conditional in assimilated into redundant mā'); 'extra' was rejected as informal. The text carries the accepted 'impermissible' as well, so the final file should list it as the single change to this field, with the spine's current text as 'old'."
+  }
+ ]
+}

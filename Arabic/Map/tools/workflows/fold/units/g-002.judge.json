@@ -1,0 +1,32 @@
+{
+ "id": "irab:61",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "group",
+   "heading_en": "The indeclinable word in itself",
+   "heading_ar": "المبني في نفسه",
+   "question_en": "Indeclinable words by what they are in themselves, apart from any sentence: their part of speech and the ending they are fixed on",
+   "criterion_en": "a property the word has in itself and keeps in every construction, not one given by its place under a governor",
+   "criterion_ar": "ما يثبت للمبني في نفسه قبل التركيب ولا يتغير به: نوعه من الكلم وما بُني عليه",
+   "members": [
+    "irab:62",
+    "irab:98"
+   ],
+   "why": "Both members are facts about the word taken alone. Its part of speech never changes with the sentence, and its fixed ending by definition keeps one state في جميع التراكيب (the node's own page, 10018); 3284 adds that the fixed ending is known by transmission, not from any governor. The books treat the two together, in this order, in the one chapter on building: first what is built (المبنيات: all particles, the perfect, the imperative, the imperfect with a nūn, some nouns), then the kinds of building (أنواع البناء): 356/9904 (وكل حرف مستحق للبنا ... ومنه ذو فتح وذو كسر وضم), 11825 p.63, 3284 p.19, 10018 pp.94–97, 38149 (فصل في أقسام المبني). The group is the لفظاً half of the parsing formula مبني على الفتح في محل نصب."
+  },
+  {
+   "kind": "single",
+   "id": "irab:103",
+   "why": "The indeclinable word in the sentence: whether it stands in a position a declinable word could fill is read off its place under a governor, and the books treat it apart from building, as الإعراب المحلي (10018 p.120, 3284 p.28) or among the things that have a position (121373); the map's page for Word declinability already names it المبني باعتبار محله. It stays ungrouped because a group of one is forbidden, and its own heading says 'syntactic position', which is in-the-sentence by nature, so the contrast with the group beside it is labelled on both sides without renaming it (rule 5). It is the محلاً half of the parsing formula."
+  }
+ ],
+ "dependencies": [
+  {
+   "classification": "irab:103",
+   "depends_on": "irab:62",
+   "note": "Partial, not strict, so the structure is left alone and the user decides. The division by syntactic position sorts nothing among particles (irab:63), which never stand in a position (3284 p.28: الحروف لا محل لها من الإعراب), and is live only under the indeclinable verb (irab:64: the imperfect with a nūn has a position, the imperative does not, the perfect only after a jussive conditional on the common view) and the indeclinable noun (irab:69: in a position, with أسماء الأفعال disputed). Because the live part spans two of the three kinds there is no single kind to move it beneath, and moving it would hide that the particle is the plainest case of 'no position'. Both proposals report this dependence the same way."
+  }
+ ],
+ "why": "Grouped, as proposal A lays it out: one group of two beside one ungrouped classification, the shape of the user's example at the inflection root, under the aspect the user named 'the word in itself / the word in the sentence'. Part of speech and Fixed ending are properties the indeclinable word has in itself and keeps in every construction; Having a syntactic position is a property it has only in a sentence, under a governor. The criterion is a short phrase and self-evidently true of each member: no one disputes that a particle is a particle in every sentence, that the fixed ending is the word's own and not set by any governor (that is what 'indeclinable' means), or that a syntactic position exists only in a sentence. Proposal B's case for a flat list was weighed and set aside. B itself concedes that this grouping is true; its objections are that it restates the node's definition (so does 'Kinds of inflection' at the root, and a structure that makes the definition visible is the point), that the lone row would carry the contrast unlabelled (its heading says 'syntactic position', in-the-sentence by nature, and the page above already calls it المبني باعتبار محله), and that the student gains nothing. On the last: the student gains the distinction that carries the parsing of every indeclinable word, مبني على الفتح في محل نصب: the first half is fixed in the word itself and never changes, the second changes from sentence to sentence; a flat list shows the position as a third property of the same standing as the fixed ending, which is exactly what students confuse. Nor is the grouping debatable in rule 2's sense: the only competitor, {Fixed ending, Having a syntactic position} as the two things the parsing states, fails on B's own showing, and the books present لفظاً and محلاً as a contrast, which puts the fixed ending on the in-itself side, with A. The books arrange the three the same way: every cited book treats ما يبنى and أنواع البناء together in the chapter on المعرب والمبني and the position elsewhere. Edits to A: the English heading uses the map's term 'indeclinable' rather than 'built', the statement is restyled to match the sibling rows ('Indeclinable words by ...'), and 'settled by transmission' is dropped from the criterion, since it is true of the fixed ending but is not what the part of speech shares with it; the Arabic heading stays a plain phrase because no book heads this pair as one. Order per rule 3: part of speech before fixed ending, as in every book, and the group before the single, since the books treat building before positional inflection and the primary classification comes first. Headings and kinds of the three classifications are unchanged. The one partial dependence both proposals found is reported, not acted on. A distribution fact that is not a dependence: the fixed endings do not spread evenly over the parts of speech (kasr never enters the verb; the proposals differ on whether ḍamm does), but each fixed ending has members in at least two parts of speech, so no row belongs beneath a kind of another."
+}

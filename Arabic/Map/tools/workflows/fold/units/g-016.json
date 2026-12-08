@@ -1,0 +1,240 @@
+{
+ "unit": "g-016",
+ "node": {
+  "id": "sarf:166",
+  "outline": "morphology",
+  "path": "Morphology > Word patterns and derivation",
+  "node": {
+   "id": "sarf:166",
+   "en": "Noun morphology",
+   "ar": "تصريف الأسماء",
+   "type": "kind",
+   "page": "The declinable noun (الاسم المتمكن) classified by the five criteria of 11243 (bare/augmented; primitive/derived with the verbal noun inside the primitive and the derivatives; gender; ending; number) and, as inferred parallels to the number axis, by diminution (المكبر / المصغر) and by relation (غير المنسوب / المنسوب) — the books treat التصغير and النسب as chapters after the divisions (11243, 22391, 3284), and 11243 counts المصغر والمنسوب among the derived nouns. The indeclinable noun is outside morphology (3284)."
+  },
+  "above": {
+   "id": "sarf:3",
+   "en": "Word patterns and derivation",
+   "ar": "الأبنية والاشتقاق",
+   "type": "kind",
+   "page": "8667: making the word into different forms for different meanings (الماضي والمضارع والأمر، اسم الفاعل والمفعول، التصغير والنسب، التثنية والجمع...). It needs what is common to noun and verb (the radicals and additional letters, the scale, derivation) and then the patterns proper to the verb and to th"
+  },
+  "classifications": [
+   {
+    "id": "sarf:167",
+    "en": "Augmentation",
+    "ar": "الاسم المجرد والمزيد",
+    "question_en": "The noun by bare vs augmented",
+    "criterion_en": "whether all its letters are radicals or some are additional letters; the bare noun has three to five radicals, the augmented up to seven letters",
+    "books": [
+     356,
+     3284,
+     8667,
+     9904,
+     11243,
+     22391,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "sarf:168",
+      "en": "Bare noun",
+      "ar": "الاسم المجرد"
+     },
+     {
+      "id": "sarf:173",
+      "en": "Augmented noun",
+      "ar": "الاسم المزيد فيه"
+     }
+    ]
+   },
+   {
+    "id": "sarf:183",
+    "en": "Derivation",
+    "ar": "الجامد والمشتق",
+    "question_en": "The noun by primitive vs derived",
+    "criterion_en": "By whether the noun is taken from another word: primitive (non-derived) or derived (mushtaqq) (11243 second division of the noun; 10018; 3284) — the verbal noun is inside the primitive as its noun of meaning",
+    "books": [
+     3284,
+     10018,
+     11243,
+     38149,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "sarf:184",
+      "en": "Non-derived noun",
+      "ar": "الاسم الجامد"
+     },
+     {
+      "id": "sarf:205",
+      "en": "Derived noun",
+      "ar": "الاسم المشتق"
+     }
+    ]
+   },
+   {
+    "id": "sarf:232",
+    "en": "Grammatical gender",
+    "ar": "المذكر والمؤنث",
+    "question_en": "The noun by gender",
+    "criterion_en": "whether the noun is masculine (the base, unmarked) or feminine",
+    "books": [
+     356,
+     3284,
+     9904,
+     10018,
+     11243,
+     38149,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "sarf:233",
+      "en": "Masculine noun",
+      "ar": "المذكر"
+     },
+     {
+      "id": "sarf:234",
+      "en": "Feminine noun",
+      "ar": "المؤنث"
+     }
+    ]
+   },
+   {
+    "id": "sarf:247",
+    "en": "Final letter",
+    "ar": "أواخر الأسماء",
+    "question_en": "The noun by its ending",
+    "criterion_en": "By its ending: shortened, lengthened, defective, sound (11243 fourth division, four kinds, the sound being everything else); 3284 and 11825 add the quasi-sound ending (a weak final letter after a vowelless letter)",
+    "books": [
+     356,
+     3284,
+     9904,
+     10018,
+     11243,
+     22391,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "sarf:248",
+      "en": "Sound-ending noun",
+      "ar": "الصحيح الآخر"
+     },
+     {
+      "id": "sarf:249",
+      "en": "Quasi-sound-ending noun",
+      "ar": "شبه الصحيح الآخر"
+     },
+     {
+      "id": "sarf:250",
+      "en": "Shortened noun",
+      "ar": "الاسم المقصور"
+     },
+     {
+      "id": "sarf:254",
+      "en": "Lengthened noun",
+      "ar": "الاسم الممدود"
+     },
+     {
+      "id": "sarf:263",
+      "en": "Defective noun",
+      "ar": "الاسم المنقوص"
+     }
+    ]
+   },
+   {
+    "id": "sarf:264",
+    "en": "Grammatical number",
+    "ar": "المفرد والمثنى والجمع",
+    "question_en": "The noun by number",
+    "criterion_en": "whether it denotes one, two, or three and more",
+    "books": [
+     356,
+     3284,
+     10018,
+     11243,
+     22391,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "sarf:265",
+      "en": "Singular",
+      "ar": "المفرد"
+     },
+     {
+      "id": "sarf:266",
+      "en": "Dual",
+      "ar": "المثنى"
+     },
+     {
+      "id": "sarf:272",
+      "en": "Plural",
+      "ar": "الجمع"
+     }
+    ]
+   },
+   {
+    "id": "sarf:288",
+    "en": "Diminutive status",
+    "ar": "المكبر والمصغر",
+    "question_en": "The noun by diminution",
+    "criterion_en": "By diminution: the base noun and the diminutive (inferred: the books treat التصغير as a chapter of noun morphology; 11243 counts the diminutive among the derived nouns)",
+    "books": [
+     356,
+     3284,
+     7840,
+     9904,
+     10018,
+     11243,
+     22391,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "sarf:289",
+      "en": "Non-diminutive noun",
+      "ar": "المكبَّر"
+     },
+     {
+      "id": "sarf:290",
+      "en": "Diminutive noun",
+      "ar": "المصغَّر (التصغير)"
+     }
+    ]
+   },
+   {
+    "id": "sarf:299",
+    "en": "Relation (base or relative adjective)",
+    "ar": "المنسوب والمنسوب إليه",
+    "question_en": "The noun by relation (nisba)",
+    "criterion_en": "By relation: the unrelated noun and the relative adjective (inferred: the books treat النسب as a chapter of noun morphology; 11243 counts المنسوب among the derived nouns)",
+    "books": [
+     356,
+     3284,
+     7840,
+     9904,
+     10018,
+     11243,
+     22391,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "sarf:300",
+      "en": "Base of the relative adjective",
+      "ar": "المنسوب إليه"
+     },
+     {
+      "id": "sarf:301",
+      "en": "Relative adjective",
+      "ar": "المنسوب (النسب)"
+     }
+    ]
+   }
+  ],
+  "note": ""
+ }
+}

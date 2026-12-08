@@ -1,0 +1,35 @@
+{
+ "unit": "p-009",
+ "verdicts": [
+  {
+   "id": "irab:285",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'readily' only gestures at a tendency (ease? willingness? strength?). The Arabic criterion ranks the three states by frequency of government (المضاف أكثر إعمالًا من المنون، والمنون أكثر من المحلى بأل), and the kind pages say 'most frequent' and 'rarely governs'. 'often' is the exact word, a one-word swap, no standard term or fixed name touched.",
+   "better": ""
+  },
+  {
+   "id": "irab:298",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'defines' reads to a student as 'gives a definition'; the notion is التعريف, the annexed noun made definite, and the kind page (irab:300) already says 'definiteness or specification'. 'confers definiteness or specification' names both effects of إفادة التعريف أو التخصيص exactly, keeps the statement's shape ('by whether it … or not' still contrasts true with false annexation, which confers neither), and 'confer definiteness' is standard linguistic phrasing, not a fancier synonym for a word that was already exact.",
+   "better": ""
+  },
+  {
+   "id": "irab:305",
+   "field": "question_en",
+   "ok": false,
+   "reason": "The element does need naming ('what it raises' is of the 'thing' family), but 'word' is the wrong name: 38149 has الابتداء raise the predicate as well as the subject, and a predicate may be a sentence or quasi-sentence raised in position, not a word; and the heading of this very row already names the notion (معموله) 'Element each governs', so 'word' would name the same notion two ways in one card. Use the heading's own word.",
+   "better": "Abstract governor by the element it raises"
+  }
+ ],
+ "missed": [
+  {
+   "id": "irab:305",
+   "field": "criterion_en",
+   "old": "inception raises the subject; freedom from governors raises the imperfect",
+   "new": "inception raises the subject; absence of a subjunctive or jussive governor raises the imperfect",
+   "why": "'freedom from' is a metaphor for التجرد, and 'governors' is broader than the Arabic (التجرد من الناصب والجازم: the subjunctive and jussive governors only). The kind beneath already names this notion exactly, 'Absence of a subjunctive or jussive governor (raising the imperfect)', and the first half of the criterion already matches its kind's name 'Inception', so the second half should match its kind's name too: the same notion named the same way."
+  }
+ ]
+}

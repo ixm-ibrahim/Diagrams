@@ -1,0 +1,275 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:154",
+  "en": "Specifier",
+  "ar": "التمييز",
+  "type": "kind",
+  "page": "The accusative that removes the vagueness of a word or of a relation; its governor is the complete noun (الاسم التام) or the sentence; jarr of the specifier by من. The one axis kept here is the books' own cut by what the specifier clarifies, because it changes the admissible ending (the specifier of a noun may be jarr by annexation or من; the trans",
+  "rulings": [
+   {
+    "id": "حكم-تمييز",
+    "en": "Rule for the specifier and its governor",
+    "ar": "حكم التمييز",
+    "group": "rule",
+    "books": 2,
+    "definition_ar": "وحكم التمييز النصب، والناصب لمبين الاسم هو ذلك الاسم المبهم، كعشرين درهما، والناصب لمبين النسبة المسند من فعل أو شبهه، كطاب نفسا.",
+    "definition_en": "The tamyiz is in the accusative; the governor of the noun-clarifying tamyiz is that ambiguous noun itself, and the governor of the predication-clarifying tamyiz is the predicate, a verb or verb-like word.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "تمييز-افعل-تفضيل",
+    "en": "Specifier after the elative",
+    "ar": "تمييز أفعل التفضيل",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "إن كان فاعلا في المعنى وجب نصبه وإن لم يكن كذلك وجب جره بالإضافة",
+    "definition_en": "If it is an agent in meaning it must be accusative; otherwise it must be genitive by annexation",
+    "cases": 0,
+    "sub_rulings": 2,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "تمييز-تعجب",
+    "en": "Specifier of wonder",
+    "ar": "تمييز التعجب",
+    "group": "rule",
+    "books": 2,
+    "definition_ar": "يقع التمييز بعد كل ما دل على تعجب",
+    "definition_en": "The specifier occurs after everything that denotes wonder",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "تقديم-تمييز-علي-عامله",
+    "en": "Fronting the specifier before its governor",
+    "ar": "تقديم التمييز على عامله",
+    "group": "rule",
+    "books": 3,
+    "definition_ar": "لا يتقدم التمييز على عامله إذا كان اسما، كرطل زيتا، أو فعلا جامدا، نحو: ما أحسنه رجلا، وندر تقدمه على المتصرف.",
+    "definition_en": "The tamyiz does not precede its governor when it is a noun or a non-inflecting verb; its preceding an inflecting verb is rare.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "تمييز-مؤكد",
+    "en": "Emphatic specifier",
+    "ar": "التمييز المؤكِّد",
+    "group": "property",
+    "books": 1,
+    "definition_ar": "قد يأتي التمييزُ مؤكّدًا، خلافًا لكثير من العُلماءِ... فشهرًا وكتابًا لم يذكرا للبيانِ، لأنَّ الذات معروفة، وإنما ذُكرا للتأكيد",
+    "definition_en": "The specifier may come as emphasis, contrary to many scholars: not mentioned for clarification since the entity is known, but for emphasis.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "مميز",
+    "en": "Specified element",
+    "ar": "المُميَّز",
+    "group": "part",
+    "books": 2,
+    "definition_ar": "الْمُمَيزُ قِسْمانَ مَلْفُوظٌ ومَلْحُوظٌ",
+    "definition_en": "The specified noun is of two kinds: expressed and implied.",
+    "cases": 2,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "فرق-بين-حال-تمييز",
+    "en": "Difference between circumstantial accusative and specifier",
+    "ar": "الفرق بين الحال والتمييز",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "يتفق الحال والتمييز في أن كلا منهما: اسم، نكرة، منصوب، فضلة رافع للإبهام. ويختلفان في أن التمييز لا يكون إلا اسما مفردا، أما الحال فيجيء جملة وشبه جملة.",
+    "definition_en": "Both hal and tamyiz are indefinite accusative complement nouns that remove ambiguity; they differ in that the tamyiz is always a single noun while the hal may be a clause or quasi-clause.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "irab:154",
+  "en": "What is specified",
+  "ar": "أنواع التمييز",
+  "question_en": "Specifier by what it clarifies: a noun or a relation",
+  "criterion_en": "By what is specified: a vague noun (specifier of an entity / of a single word) or a vague relation (specifier of a relation / of a sentence)"
+ },
+ "kinds": [
+  {
+   "id": "irab:156",
+   "en": "Specifier of an entity",
+   "ar": "تمييز الذات (المفرد)",
+   "type": "kind",
+   "page": "The specifier that clarifies a vague noun (الاسم المبهم): a number (تمييز العدد), a measure of weight, volume or area, or what is a derivative of its specifier (خاتمٌ فضةً: ما كان فرعاً للتمييز) — the kinds of the vague noun live on this page (10018, 3284). It",
+   "rulings": [
+    {
+     "id": "نصب-تمييز-بعد-مقدار-مضاف-الي-غيره",
+     "en": "Accusative specifier after a measure annexed to another",
+     "ar": "نصب التمييز بعد المقدار المضاف إلى غيره",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فإن أضيف الدال على مقدار إلى غير التمييز وجب نصب التمييز",
+     "definition_en": "If the word denoting a measure is annexed to something other than the specifier, the specifier must be accusative",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اعداد-من-ثلاثه-الي-عشره",
+     "en": "Numerals from three to ten",
+     "ar": "الأعداد من (ثلاثة) إلى (عشرة)",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "تمييزها جمع مجرور ، ويُعْرَبُ مضافًا إليه مجرورًا",
+     "definition_en": "Their specification is a plural in jarr, parsed as muḍāf ilayhi.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اعداد-من-احد-عشر-الي-تسعه-وتسعين",
+     "en": "Numerals from eleven to ninety-nine",
+     "ar": "الأعداد من (أحد عشر) إلى (تسعة وتسعين)",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "تمييزها مفرد منصوب ، ويُعْرَبُ تمييزًا منصوبًا",
+     "definition_en": "Their specification is a singular in naṣb, parsed as a tamyīz in naṣb.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اعداد-مائه-و-الف-ومضاعفاتهما",
+     "en": "Hundred, thousand and their multiples",
+     "ar": "الأعداد (مائة) و (ألف) ومُضَاعَفَاتُـهُـمَـا",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "تمييزها مفرد مجرور ، ويُعْرَب مضافًا إليه مجرورًا",
+     "definition_en": "Their specification is a singular in jarr, parsed as muḍāf ilayhi.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "عددان-واحد-و-اثنان",
+     "en": "The numerals one and two",
+     "ar": "العددان (واحد) و (اثنان)",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يوافقان المعدود في التذكير والتأنيث على كل حال ، أي : سواءٌ أكان العددُ مفردًا أم مُرَكَّبًا أم مَعْطُوفًا",
+     "definition_en": "They agree with the counted noun in gender in every case: whether the number is simple, compound, or conjoined.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-اعداد-مائه-و-الف-ومضاعفاتها",
+     "en": "Hundred, thousand and their multiples",
+     "ar": "الأعداد (مِائَة) و (أَلْف) ومضاعفاتها",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:157",
+   "en": "Specifier of a relation",
+   "ar": "تمييز النسبة (الجملة)",
+   "type": "kind",
+   "page": "The specifier that clarifies a vague predication (طاب زيدٌ نفساً); the books cut it by whether it is transformed from a term of the sentence, because that decides whether it may be jarr by من.",
+   "rulings": [
+    {
+     "id": "حكم-تمييز-اذا-كان-مميز-ملحوظا",
+     "en": "Rule for the specifier whose specified is implied",
+     "ar": "حكم التمييز إذا كان المميز ملحوظا",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يُنْصَبُ التَّمْيِيزُ إِذَا كان المميز ملحوظا",
+     "definition_en": "The tamyīz is put in the accusative when the specified element is implied (not stated).",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تمييز-ما-بعد-اسم-تفضيل",
+     "en": "Specifier after the elative",
+     "ar": "تمييز ما بعد اسم التفضيل",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "ما بعدَ اسم التفضيل ينصَبُ وجوبًا على التَّمييزِ، إن لم يكن من جنس ما قبلَهُ. فإن كان من جنس ما قبلهُ وجبَ جَرُّهُ بإضافتهِ إلى أفعل",
+     "definition_en": "What follows the elative is obligatorily accusative as specification if not of the same genus as what precedes; if of the same genus, it must be governed by annexation to af'al.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مواضع-كثره-تمييز-نسبه",
+     "en": "Where the specifier of a relation is frequent",
+     "ar": "مواضع كثرة تمييز النسبة",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "يكثر تمييز النسبة بعد ما يلي : أ ـ (أَفْعَل) التفضيل ، ب ـ بعد هذه الكلمات (حَسُنَ ، سَاءَ ، كَبُرَ ، ازْدَادَ)",
+     "definition_en": "Relation-specification is frequent after the elative afʿal and after ḥasuna, sāʾa, kabura, izdāda.",
+     "cases": 2,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مميز-نسبه-واقع-بعد-ما-يفيد-تعجب",
+     "en": "Specifier after an expression of wonder",
+     "ar": "مميز النسبة الواقع بعد ما يفيد التعجب",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "من مميز النسبة الواقع بعد ما يفيد التعجب، نحو: أكرم به أبا، وما أشجعه رجلا، ولله دره فارسا.",
+     "definition_en": "Among the predication-clarifying specifiers is the one occurring after an expression of wonder.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "وصف-بعد-فعل-كفي",
+     "en": "Adjective after the verb kafā",
+     "ar": "الوصف بعد الفعل (كَفَى)",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "الوصف بعد الفعل (كَفَى) يجوز أن يكون تمييزًا ، ويجوز أن يكون حالًا",
+     "definition_en": "The descriptive noun after kafā may be a tamyīz or a ḥāl.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 18,
+ "unit": "i-014"
+}

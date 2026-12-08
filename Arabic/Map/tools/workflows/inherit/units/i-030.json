@@ -1,0 +1,105 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:239",
+  "en": "Subjunctive governors",
+  "ar": "نواصب المضارع",
+  "type": "kind",
+  "page": "The particles that make the imperfect accusative: by themselves (أن، لن، كي، إذن) or through an implied أن after لام كي، لام الجحود، حتى، فاء السببية، واو المعية، أو.",
+  "rulings": []
+ },
+ "division": {
+  "id": "irab:239",
+  "en": "Governor visibility",
+  "ar": "الناصب الظاهر والمضمر",
+  "question_en": "Subjunctive governors by whether they govern directly or through implied an",
+  "criterion_en": "whether the particle itself or an implied an governs"
+ },
+ "kinds": [
+  {
+   "id": "irab:241",
+   "en": "Particles governing by themselves",
+   "ar": "الأحرف الناصبة بنفسها",
+   "type": "list",
+   "page": "أن، لن، كي، إذن: each makes the imperfect subjunctive directly (conditions of إذن; كي with and without اللام).",
+   "rulings": [
+    {
+     "id": "عمل-ان",
+     "en": "Government of an",
+     "ar": "عملُ (أنْ)",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "تَنْصِبُ (أنْ) الفِعْلَ المضارعَ الواقِعَ بعدَها بشرطِ أن لا تَكُونَ مسبوقةً بلَفْظِ عِلْمٍ وما في معناهُ",
+     "definition_en": "an makes the following imperfect subjunctive provided it is not preceded by a word of knowing or its like.",
+     "cases": 2,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ان-واقعه-بعد-ظن",
+     "en": "An after ẓanna",
+     "ar": "أن الواقعة بعد ظن",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وإن وقعت بعد ظن ونحوه مما يدل على الرجحان جاز في الفعل بعدها وجهان أحدهما النصب على جعل أن من نواصب المضارع الثاني الرفع على جعل أن مخففة من الثقيلة",
+     "definition_en": "After 'thought' or any verb of probability, the verb may be subjunctive, taking an as a subjunctive particle, or indicative, taking an as lightened from anna.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "شروط-اعمال-اذن",
+     "en": "Conditions for idhan to govern",
+     "ar": "شروط إعمال إذن",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "وهي لا تنصبُ المضارعَ إلا بثلاثة شروطٍ. الأولُ أَن تكونَ في صدر الكلام. الثاني أَن يكون الفعلُ بعدها خالصًا للاستقبالِ. الثالثُ ألاّ يُفصَلَ بينهما وبينَ الفعل بفاصلٍ غير القسمِ ولا النافية.",
+     "definition_en": "It makes the imperfect mansub only on three conditions: it heads its clause, the verb is purely future, and nothing separates them except an oath or negative la.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:242",
+   "en": "Subjunctive by suppressed an",
+   "ar": "النصب بأن مضمرة",
+   "type": "kind",
+   "page": "The imperfect made subjunctive by أن understood after certain particles (3284: وإضمارها على ضربين جائز وواجب); the particle itself does not govern.",
+   "rulings": [
+    {
+     "id": "شذوذ-حذف-ان",
+     "en": "Irregular deletion of an",
+     "ar": "شُذوذ حذف أنْ",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "لا تَعمل أن مُقدَّرة إلا في المواضع التي سبقَ ذِكرُها. وقد ورد حذفُها ونصب الفعلِ بعدها في غير ما سبق الكلام عليه، وذلك شاذّ لا يقاسُ عليه. والفصيحُ أن يُرفعَ الفعلُ بعد حذفِ أن.",
+     "definition_en": "Implied an governs only in the positions mentioned; its omission with a mansub verb elsewhere is irregular and not a model, the eloquent usage being raf' after its omission.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "حذف-ان-شذوذا",
+     "en": "Irregular deletion of an",
+     "ar": "حذف أن شذوذا",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "حذف أن والنصب بها في غير ما ذكر شاذ لا يقاس عليه",
+     "definition_en": "Eliding an and governing the subjunctive by it outside the cases mentioned is anomalous and not a basis for analogy.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 5,
+ "unit": "i-030"
+}

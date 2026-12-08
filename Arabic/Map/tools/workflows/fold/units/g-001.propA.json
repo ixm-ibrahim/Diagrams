@@ -1,0 +1,26 @@
+{
+ "id": "irab:3",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "single",
+   "id": "irab:4",
+   "why": "Which words are declined is the books' first cut of المعرب, stated before any sign is mentioned (38149: 'فالاسم المتمكن والفعل المضارع معربان وما عداهما فمبني'; 356: 'والاسم منه معرب ومبني… وأعربوا مضارعا'; 11825 opens باب المعرب والمبني the same way). It classifies the word that carries the inflection, not the sign the word shows, so it stays ungrouped and comes first, as 'Units of inflection' stands before 'Kinds of inflection' at the root."
+  },
+  {
+   "kind": "group",
+   "heading_en": "Signs of inflection",
+   "heading_ar": "علامات الإعراب",
+   "members": [
+    "irab:32",
+    "irab:54"
+   ],
+   "question_en": "The declinable word by the sign that shows its inflection, classified two ways: by whether that sign is a vowel or a letter, and by whether it is the original sign of the case or mood or a substitute standing in for it",
+   "criterion_en": "both classify the declinable word by its sign of inflection, what appears at its end to show the case or mood, not by which part of speech it is",
+   "criterion_ar": "ما يُقسَّم هنا هو المعرب باعتبار علامة إعرابه لا باعتبار نوع الكلمة: أيُعرَب بالحركات أم بالحروف، وأعلامتُه أصلٌ أم فرعٌ نائب عن الأصل (11371: باب معرفة علامات الإعراب؛ 11825: علامات أصول وعلامات فروع)",
+   "why": "Heading: the books' own chapter name, علامات الإعراب (11371 'باب معرفة علامات الإعراب', under which both members sit; 11825 'ولهذه الأنواع الأربعة علامات أصول… وعلامات فروع'), and 'Signs of inflection' is already the map's English for علامات الإعراب (data/english.json), so the same Arabic keeps the same English. Order inside the group: 'Sign type' first, because 'المعربات قسمان' divides the declinable words themselves and is where Qaṭr al-nadā (11376) and Jāmiʿ al-durūs (3284) begin, whereas original/secondary is a division of the signs applied to the words; the books differ (the Ājurrūmiyya lists the originals and substitutes case by case before its re-sort by vowel and letter, and the Alfiyya knows only the original and the substitute), so the primary division leads and the present order stands."
+  }
+ ],
+ "dependencies": [],
+ "why": "Three classifications, two subjects. 'Part of speech' sorts the word that carries the inflection (the noun and the imperfect verb); 'Sign type' and 'Sign substitution' both sort the declinable word by the sign that shows its inflection, once by whether the sign is a vowel or a letter and once by whether it is the original sign or a substitute. The node's own page already says so ('Two axes: which words, and by what signs'), and the books arrange the matter the same way: the Alfiyya (356), Awḍaḥ al-masālik (11825) and Naḥw Mīr (38149) first say which words are declined and then turn to the signs, and the Ājurrūmiyya (11371) keeps both sign classifications inside one chapter, باب معرفة علامات الإعراب, the signs of each case with their originals and substitutes followed by 'المعربات قسمان: قسم يعرب بالحركات وقسم يعرب بالحروف', which its reader noted is the signs chapter re-sorted by word type. So the node reads 'Part of speech' beside 'Signs of inflection', and under the latter 'Sign type' and 'Sign substitution': the same one-beside-two shape as the root's 'Units of inflection' beside 'Kinds of inflection' (the thing and its carrier). The student gains a real distinction: the two sign rows are two readings of one table, not two more facts about the word, and anyone who asks how the dual or the five verbs are marked finds both answers together. No dependence to report: both parts of speech are declined by vowels or by letters and by original or by secondary signs (the plain imperfect by vowels, the five verbs by the nūn, the weak-ending imperfect by deletion), so neither sign classification belongs beneath a kind of 'Part of speech'; and between the two sign classifications the overlap is only partial (every original sign is a vowel or sukūn, so 'Declined by original signs' falls inside 'Declined by vowels', but the secondary signs are both vowels, kasra for fatḥa in the sound feminine plural and fatḥa for kasra in the diptote, and letters), so 'Sign substitution' crosses 'Sign type' rather than hanging beneath one of its kinds. Headings and kinds of the three classifications are unchanged."
+}

@@ -1,0 +1,628 @@
+{
+ "entries": [
+  {
+   "i": 1,
+   "ar": "اللفظ",
+   "en_old": "Utterance",
+   "en_new": "Utterance",
+   "changed": false,
+   "reason": "Kept: Carter's English for the Ājurrūmiyya's lafẓ and the word the courses use, the genus under which the map divides used and unused utterances; 'word' is taken by الكلمة and 'expression' is looser.",
+   "alternatives": [
+    {"en": "Expression", "src": "EALL; Lane; Ājurrūmiyya classes"},
+    {"en": "Word", "src": "Lane; Wright (lafẓ as a single word); taken in the map by الكلمة"},
+    {"en": "Form (in the pair lafẓ / maʿnā, form and meaning)", "src": "Owens; Versteegh; EALL; the map keeps this sense for the adjective only ('Formal' = اللفظي)"},
+    {"en": "Wording", "src": "descriptive; the map's 'In wording' = في اللفظ"},
+    {"en": "Vocable", "src": "descriptive"},
+    {"en": "What is thrown out (of the mouth), the pronounced sound", "src": "literal"}
+   ]
+  },
+  {
+   "i": 2,
+   "ar": "المستعمل",
+   "en_old": "Meaningful utterance",
+   "en_new": "Used utterance",
+   "changed": true,
+   "reason": "Rules 1 and 2: 'used' is the word's own meaning (استعمل) and Lane's gloss ('used, employed'), and it is Carter's English for Shirbīnī's division, the one scholarly rendering; 'meaningful' renders the commentaries' definition (ما دل على معنى), not the term, and no scholar uses it as the name, so rule 2 falls to the scholarly standard. The map's own criterion already reads 'Utterances by use', and a division by use has kinds named used and unused (rule 4, siblings share one pattern); 'meaningful' then stays free of the neighbouring مفيد, whose course gloss is 'meaningful compound' (rule 5). Not worse for a scholar: Carter's own word. The card carries the gloss: used, put to use in the language and so carrying a meaning (زيد); unused, never put to use (ديز).",
+   "alternatives": [
+    {"en": "Meaningful utterance", "src": "the earlier map name; Ājurrūmiyya classes (gloss of the commentaries' definition ما دل على معنى)"},
+    {"en": "Utterance in use", "src": "Carter (Shirbīnī), the fuller form of 'used utterance'"},
+    {"en": "Employed word", "src": "Lane; literal ('the used, employed one')"},
+    {"en": "Attested word", "src": "descriptive (the lexicographers' sense: a root in use)"},
+    {"en": "Significant utterance", "src": "descriptive"},
+    {"en": "Used (meaningful) utterance", "src": "a reader's English on record for the concept"}
+   ],
+   "follow": [
+    "Meaningful and meaningless utterances -> Used and unused utterances",
+    "Meaningful utterance (القول, the synonym row, entry 4) -> Used utterance",
+    "Utterances by use (meaningful or meaningless) -> Utterances by use (used or unused)",
+    "Meaningful utterances by composition -> Used utterances by composition",
+    "Used (meaningful) utterance (qawl): the utterance that signifies a meaning, the genus of كلام، كلم، كلمة -> Used utterance (qawl): the utterance that signifies a meaning, the genus of كلام، كلم، كلمة"
+   ]
+  },
+  {
+   "i": 3,
+   "ar": "المهمل",
+   "en_old": "Meaningless utterance",
+   "en_new": "Unused utterance",
+   "changed": true,
+   "reason": "Rules 1 and 4: the partner of 'used utterance' (siblings share one pattern), Carter's English for Shirbīnī and Lane's 'disused, neglected', the Arabists' 'unused roots'; 'meaningless' is the gloss of the definition (ما لا يدل على معنى), not the word. The other sense of المهمل (the undotted letter, الحروف المهملة) is a different term and keeps its own English.",
+   "alternatives": [
+    {"en": "Meaningless utterance", "src": "the earlier map name; Ājurrūmiyya classes"},
+    {"en": "Neglected word", "src": "Lane; literal ('the neglected, left-unused one')"},
+    {"en": "Nonsense word (non-word)", "src": "descriptive"},
+    {"en": "Undotted letter", "src": "Wright; Lane (the other sense, الحروف المهملة, opposite of muʿjam: a different term, kept apart)"}
+   ],
+   "follow": [
+    "Meaningful and meaningless utterances -> Used and unused utterances",
+    "Utterances by use (meaningful or meaningless) -> Utterances by use (used or unused)",
+    "Meaningless utterance (not assigned a meaning) -> Unused utterance (not assigned a meaning)"
+   ]
+  },
+  {
+   "i": 4,
+   "ar": "القول",
+   "en_old": "Meaningful utterance",
+   "en_new": "Used utterance",
+   "changed": true,
+   "reason": "Follow of entry 2: القول is the synonym of المستعمل on one node (المستعمل (القول)) and takes its English, as the accepted u-001#4 decision requires (two names of one thing share one English; 'Speech' barred as the courses' and Carter's English of الكلام). Glossary row only, in exact mode, as that decision says: the page names that use 'speech' for ordinary كلام are not compounds of this term and stay.",
+   "alternatives": [
+    {"en": "Meaningful utterance", "src": "the earlier map name (accepted u-001#4); Ājurrūmiyya classes (gloss of the commentaries' 'lafẓ denoting a meaning')"},
+    {"en": "Saying", "src": "Lane; Versteegh; literal"},
+    {"en": "Speech", "src": "Lane; Ājurrūmiyya classes; the map name before u-001#4 (barred: the courses', Carter's and Owens's English of الكلام)"},
+    {"en": "Utterance", "src": "EALL; Versteegh (taken in the map by اللفظ)"},
+    {"en": "Statement", "src": "Versteegh; descriptive"},
+    {"en": "Word, expression", "src": "Lane"}
+   ],
+   "follow": [
+    "Meaningful utterance (glossary row of القول) -> Used utterance"
+   ]
+  },
+  {
+   "i": 5,
+   "ar": "الكلمة",
+   "en_old": "Word",
+   "en_new": "Word",
+   "changed": false,
+   "reason": "Kept: literal and established English coincide (Wright, Ryding, H&N, BCG, EALL, the Madinah course, Lane); 'single word' is the map's المفرد.",
+   "alternatives": [
+    {"en": "Single word", "src": "Ājurrūmiyya classes; translations of Ibn ʿAqīl (taken in the map by المفرد)"},
+    {"en": "Lexical item (lexeme)", "src": "descriptive (linguistic usage)"},
+    {"en": "Term", "src": "descriptive"},
+    {"en": "Saying, statement (the wider, Qurʾānic sense)", "src": "Lane"},
+    {"en": "The word (single utterance: noun, verb, particle)", "src": "a reader's English on record for the concept"}
+   ]
+  },
+  {
+   "i": 6,
+   "ar": "الكلم / نوع الكلمة / أقسام الكلمة",
+   "en_old": "Part of speech",
+   "en_new": "Part of speech",
+   "changed": false,
+   "reason": "Kept: Wright's, H&N's, Thackston's and the EALL's term, and the map's compounds ('Declinable words by part of speech', 'Conditional words by part of speech') depend on it; the Alfiyya's technical الكلم (three or more words) is recorded under the alternatives as 'words (collective)' should that sense ever need its own row.",
+   "alternatives": [
+    {"en": "Word class", "src": "EALL; linguistic usage"},
+    {"en": "Kind of word (type of word)", "src": "Madinah course; Ājurrūmiyya classes"},
+    {"en": "Class of words", "src": "Wright ('three classes of words')"},
+    {"en": "Words (collective, for الكلم)", "src": "Lane; translations of Ibn ʿAqīl; literal; the Alfiyya's own term (a group of three or more words, meaningful or not); a reader's English on record"},
+    {"en": "Division of the word (for أقسام الكلمة)", "src": "literal"}
+   ]
+  },
+  {
+   "i": 7,
+   "ar": "الاسم",
+   "en_old": "Noun",
+   "en_new": "Noun",
+   "changed": false,
+   "reason": "Kept: the universal English (Wright, Ryding, H&N, BCG, EALL, the courses, Carter).",
+   "alternatives": [
+    {"en": "Name", "src": "Lane; literal"},
+    {"en": "Substantive", "src": "Wright (the noun proper as against the adjective)"},
+    {"en": "Nominal", "src": "descriptive (linguistic usage)"},
+    {"en": "Ism", "src": "transliteration (Madinah course; Ājurrūmiyya classes)"}
+   ]
+  },
+  {
+   "i": 8,
+   "ar": "الفعل",
+   "en_old": "Verb",
+   "en_new": "Verb",
+   "changed": false,
+   "reason": "Kept: the universal English.",
+   "alternatives": [
+    {"en": "Action, act, deed", "src": "Lane; literal"},
+    {"en": "Event (Sībawayhi's sense of fiʿl)", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 9,
+   "ar": "الحرف (قسم الكلم) / حرف المعنى",
+   "en_old": "Particle",
+   "en_new": "Particle",
+   "changed": false,
+   "reason": "Kept: the universal English for the third part of speech; 'letter' is reserved for the second sense of الحرف.",
+   "alternatives": [
+    {"en": "Function word", "src": "EALL; linguistic usage"},
+    {"en": "Letter of meaning (حرف المعنى)", "src": "Ājurrūmiyya classes; literal"},
+    {"en": "Ḥarf", "src": "transliteration (Madinah course; Ājurrūmiyya classes)"},
+    {"en": "Edge, extremity", "src": "literal"}
+   ]
+  },
+  {
+   "i": 10,
+   "ar": "الحرف (حرف الهجاء) / حرف المبنى / الحروف",
+   "en_old": "Letter",
+   "en_new": "Letter",
+   "changed": false,
+   "reason": "Kept: the universal English for the letter of the alphabet (Wright, Ryding, H&N, the Madinah course, EALL, Lane); 'consonant' would misname the alif and the long vowels.",
+   "alternatives": [
+    {"en": "Letter of the alphabet", "src": "Lane; descriptive (حرف الهجاء)"},
+    {"en": "Consonant", "src": "Wright; Fischer; Thackston (the twenty-eight letters as consonants)"},
+    {"en": "Structural letter (حرف المبنى)", "src": "descriptive; literal ('letter of building'); a reader's English on record"},
+    {"en": "Radical, root letter (الحرف الأصلي only)", "src": "Wright; descriptive"},
+    {"en": "Phoneme, segment", "src": "descriptive (linguistic usage)"}
+   ]
+  },
+  {
+   "i": 11,
+   "ar": "المفرد (العدد)",
+   "en_old": "Singular",
+   "en_new": "Singular",
+   "changed": false,
+   "reason": "Kept: the universal English for the number opposed to dual and plural.",
+   "alternatives": [
+    {"en": "Singular number", "src": "descriptive"},
+    {"en": "Single", "src": "Lane; literal ('the single, isolated one')"}
+   ]
+  },
+  {
+   "i": 12,
+   "ar": "المفرد (مقابل المركب أو الجملة أو المضاف)",
+   "en_old": "Single word",
+   "en_new": "Single word",
+   "changed": false,
+   "reason": "Kept: Ryding's and the courses' English for the one word that is not a sentence, compound or construct, and rule 5 keeps it apart from 'Singular', the number sense of the same Arabic word.",
+   "alternatives": [
+    {"en": "Single", "src": "Carter (Shirbīnī); Lane; literal"},
+    {"en": "Singular (loose use for the single-word predicate, vocative, numeral)", "src": "Ājurrūmiyya classes; Madinah course (barred: the map's number sense, rule 5)"},
+    {"en": "Simple (as against compound)", "src": "older usage (simple vs compound vocative, numeral); refused by the glossary ('never simple')"},
+    {"en": "Non-compound, non-clausal", "src": "descriptive"},
+    {"en": "Unannexed (as against المضاف)", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 13,
+   "ar": "المركب",
+   "en_old": "Compound",
+   "en_new": "Compound",
+   "changed": false,
+   "reason": "Kept: Wright's, Ryding's, H&N's, the EALL's and Lane's English, carried by the map's 'Compound numeral' and 'Compound proper noun'.",
+   "alternatives": [
+    {"en": "Compounded (utterance)", "src": "Carter (Shirbīnī); translations of Ibn ʿAqīl; literal ('put together, composed')"},
+    {"en": "Composite", "src": "descriptive"},
+    {"en": "Complex", "src": "descriptive"},
+    {"en": "Construction", "src": "descriptive"},
+    {"en": "Compound expression (two or more words)", "src": "a reader's English on record for the concept"}
+   ]
+  },
+  {
+   "i": 14,
+   "ar": "المركب المفيد",
+   "en_old": "Sentence",
+   "en_new": "Sentence",
+   "changed": false,
+   "reason": "Kept: Ryding's and the Madinah course's English for the compound that conveys a complete meaning (الجملة المفيدة), which the map treats as one thing with الجملة and الكلام under one English, the pair 'Sentences and phrases' naming the division.",
+   "alternatives": [
+    {"en": "Informative compound (utterance)", "src": "Carter (Shirbīnī); literal ('the beneficial compound', one conveying a complete meaning)"},
+    {"en": "Meaningful compound (expression)", "src": "Ājurrūmiyya classes; translations of Ibn ʿAqīl"},
+    {"en": "Complete meaningful sentence", "src": "Ājurrūmiyya classes"},
+    {"en": "Useful sentence, meaningful sentence (الجملة المفيدة)", "src": "Madinah course; literal"},
+    {"en": "Statement", "src": "descriptive"},
+    {"en": "Speech (complete, informative utterance)", "src": "a reader's English on record for the concept"}
+   ]
+  },
+  {
+   "i": 15,
+   "ar": "المركب غير المفيد",
+   "en_old": "Phrase",
+   "en_new": "Phrase",
+   "changed": false,
+   "reason": "Kept: Ryding's English for the compound that is not a sentence, reserved by the glossary for this term (شبه الجملة is 'quasi-sentence'); 'prepositional phrase' is ordinary English and names no competing Arabic term.",
+   "alternatives": [
+    {"en": "Non-informative compound", "src": "literal (Carter's wording for المفيد reversed)"},
+    {"en": "Incomplete compound (incomplete expression)", "src": "Ājurrūmiyya classes"},
+    {"en": "Non-meaningful compound", "src": "descriptive; a reader's English on record for the concept"},
+    {"en": "Fragment (non-sentence)", "src": "descriptive"},
+    {"en": "Restrictive compound (المركب التقييدي)", "src": "literal; the commentaries' subtype, not this term"}
+   ]
+  },
+  {
+   "i": 16,
+   "ar": "الجملة / الجمل",
+   "en_old": "Sentence",
+   "en_new": "Sentence",
+   "changed": false,
+   "reason": "Kept: the universal English; the embedded kind is the map's 'clausal' (clausal predicate, clausal adjective, clausal circumstantial accusative), as in Wright, Ryding, BCG and the EALL.",
+   "alternatives": [
+    {"en": "Clause (when embedded: clausal predicate, clausal adjective)", "src": "Wright; Ryding; BCG; EALL; the map's adjective 'clausal'"},
+    {"en": "Proposition", "src": "descriptive (older usage)"},
+    {"en": "Jumla", "src": "transliteration (Ājurrūmiyya classes)"},
+    {"en": "Sum, totality", "src": "Lane; literal ('sum, totality, aggregate')"}
+   ]
+  },
+  {
+   "i": 17,
+   "ar": "الكلام",
+   "en_old": "Sentence",
+   "en_new": "Sentence",
+   "changed": false,
+   "reason": "Kept under rule 6: the glossary's reason stands, الكلام and الجملة being one thing in the map (never siblings; كلام تام = complete sentence) and the compounds الكلام الموجب / غير الموجب needing 'affirmative / non-affirmative sentence', which 'speech' cannot give; 'Speech', the English of every source for the Ājurrūmiyya's term, names the chapter rather than the unit and goes first among the alternatives for the user's choice.",
+   "alternatives": [
+    {"en": "Speech", "src": "Carter (Shirbīnī); Lane; Versteegh; Owens; Ājurrūmiyya classes; translations of Ibn ʿAqīl (the English of every source; a reader's 'Speech (complete, informative utterance)' on record)"},
+    {"en": "Utterance", "src": "Versteegh; descriptive (taken in the map by اللفظ)"},
+    {"en": "Discourse", "src": "EALL; Versteegh"},
+    {"en": "Complete meaningful speech", "src": "Ājurrūmiyya classes"},
+    {"en": "Talk", "src": "Lane; literal ('speech, talking')"}
+   ]
+  },
+  {
+   "i": 18,
+   "ar": "الإعراب",
+   "en_old": "Inflection",
+   "en_new": "Inflection",
+   "changed": false,
+   "reason": "Kept: the panel's binding decision on iʿrāb (Wright's 'inflexion', Ryding, H&N, Fischer, EALL), with 'parse' where the Arabic means the act of analysing and 'declension' barred as the map's 'Full declension' = الصرف.",
+   "alternatives": [
+    {"en": "Desinential inflection", "src": "Carter; Owens; EALL (exact: inflection of the word ending only); Lane's 'desinential syntax'"},
+    {"en": "Declension (of the noun)", "src": "Wright; H&N; Ryding (barred: the map's 'Full declension' = الصرف, and English declension is noun-only)"},
+    {"en": "Case and mood marking", "src": "Ryding; descriptive"},
+    {"en": "Parsing, grammatical analysis (iʿrāb as the exercise)", "src": "Ājurrūmiyya classes; Madinah course; the map's 'How to parse' for كيف تُعرِب"},
+    {"en": "Iʿrāb", "src": "transliteration (Madinah course; Ājurrūmiyya classes)"},
+    {"en": "Making clear, expressing distinctly; speaking proper Arabic", "src": "literal"}
+   ]
+  },
+  {
+   "i": 19,
+   "ar": "البناء",
+   "en_old": "Indeclinability",
+   "en_new": "Indeclinability",
+   "changed": false,
+   "reason": "Kept: the panel's binding decision on bināʾ (Wright, H&N, Lane, translations of Ibn ʿAqīl), with 'fixed ending' for its kinds; the ṣarf sense (word pattern) is the separate row 'Word patterns' = الأبنية.",
+   "alternatives": [
+    {"en": "Invariability", "src": "Ryding; EALL; Carter"},
+    {"en": "Fixedness (fixed ending)", "src": "Ājurrūmiyya classes; descriptive; the map's 'Fixed endings' = أحوال البناء"},
+    {"en": "Being built (on)", "src": "Ājurrūmiyya classes; literal ('building, construction'); refused by the glossary as no English grammatical term"},
+    {"en": "Uninflectedness", "src": "descriptive (BCG's 'uninflected'; Owens)"},
+    {"en": "Form, pattern (the ṣarf sense, بناء الكلمة)", "src": "Wright; Lane; a separate term, the map's 'Word patterns' = الأبنية"}
+   ]
+  },
+  {
+   "i": 20,
+   "ar": "الإعراب والبناء",
+   "en_old": "Inflection and indeclinability",
+   "en_new": "Inflection and indeclinability",
+   "changed": false,
+   "reason": "Kept: the pair of the map's two names, rule 5 keeping the compound in step with entries 18 and 19.",
+   "alternatives": [
+    {"en": "Declinability and indeclinability", "src": "translations of Ibn ʿAqīl; descriptive"},
+    {"en": "Declinable and indeclinable (words)", "src": "Wright; H&N"},
+    {"en": "Variable and invariable (endings)", "src": "Ryding; EALL"},
+    {"en": "Inflected and uninflected", "src": "BCG"},
+    {"en": "Making-clear and building", "src": "literal"}
+   ]
+  },
+  {
+   "i": 21,
+   "ar": "المعرب",
+   "en_old": "Declinable word",
+   "en_new": "Declinable word",
+   "changed": false,
+   "reason": "Kept: Wright's, H&N's and Lane's word, the partner of the reserved 'Indeclinable' (المبني) and already the map's wording for a word of any class ('If it is declinable and the sign is overt'); 'inflected' would break the pair.",
+   "alternatives": [
+    {"en": "Inflected, fully inflected (word)", "src": "Ryding; EALL; a reader's 'Inflected words' on record"},
+    {"en": "Inflectable", "src": "descriptive"},
+    {"en": "Variable", "src": "descriptive"},
+    {"en": "Muʿrab", "src": "transliteration (Ājurrūmiyya classes; Madinah course)"},
+    {"en": "Arabicized (معرَّب)", "src": "Wright; Lane (the other reading of the same letters: a different term)"},
+    {"en": "The made-clear word", "src": "literal"}
+   ]
+  },
+  {
+   "i": 22,
+   "ar": "المبني",
+   "en_old": "Indeclinable word",
+   "en_new": "Indeclinable word",
+   "changed": false,
+   "reason": "Kept: 'indeclinable' is reserved for المبني across the map (the panel's bināʾ decision; 'indeclinable on sukūn'), as in Wright, H&N, Ryding, Lane and the translations of Ibn ʿAqīl.",
+   "alternatives": [
+    {"en": "Invariable", "src": "Ryding; EALL"},
+    {"en": "Uninflected", "src": "BCG; EALL"},
+    {"en": "Built (on …)", "src": "Ājurrūmiyya classes; Madinah course; literal ('the built one'); dropped by the glossary everywhere"},
+    {"en": "Fixed(-ending) word", "src": "descriptive; the map's 'Fixed endings' for أحوال البناء"},
+    {"en": "Mabnī", "src": "transliteration (Ājurrūmiyya classes)"}
+   ]
+  },
+  {
+   "i": 23,
+   "ar": "الاسم المعرب / المتمكن",
+   "en_old": "Declinable noun",
+   "en_new": "Declinable noun",
+   "changed": false,
+   "reason": "Kept: Wright's, H&N's and Lane's English, in step with 'Declinable word'; the glossary's refusal of 'established noun' for المتمكن stands.",
+   "alternatives": [
+    {"en": "Inflected noun (fully inflected noun)", "src": "Ryding"},
+    {"en": "Variable noun", "src": "descriptive"},
+    {"en": "Firmly established noun (المتمكن)", "src": "Lane (mutamakkin = declinable noun); Versteegh; literal; refused by the glossary as unknown to English readers"},
+    {"en": "Case-bearing noun", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 24,
+   "ar": "الاسم المبني / غير المتمكن",
+   "en_old": "Indeclinable noun",
+   "en_new": "Indeclinable noun",
+   "changed": false,
+   "reason": "Kept: the partner of 'Declinable noun' (Wright, H&N, Lane).",
+   "alternatives": [
+    {"en": "Invariable noun", "src": "Ryding; EALL"},
+    {"en": "Uninflected noun", "src": "BCG"},
+    {"en": "Fixed-form noun", "src": "descriptive"},
+    {"en": "Non-established noun (غير المتمكن)", "src": "Lane; literal ('the not-firmly-established noun')"}
+   ]
+  },
+  {
+   "i": 25,
+   "ar": "المنصرف / المتمكن الأمكن",
+   "en_old": "Triptote",
+   "en_new": "Triptote",
+   "changed": false,
+   "reason": "Kept: the universal English (Wright, H&N, Ryding, Fischer, Thackston, EALL, the Madinah course).",
+   "alternatives": [
+    {"en": "Fully declinable noun (fully declined)", "src": "Wright; Ājurrūmiyya classes; a reader's 'Fully declinable (triptote) noun' on record"},
+    {"en": "Perfectly declinable noun", "src": "Lane"},
+    {"en": "Fully inflected noun", "src": "Ryding"},
+    {"en": "Nunated noun (noun taking tanwīn)", "src": "descriptive"},
+    {"en": "Most firmly established noun (المتمكن الأمكن)", "src": "Lane; literal"},
+    {"en": "The one that turns (has ṣarf, takes nunation)", "src": "literal"}
+   ]
+  },
+  {
+   "i": 26,
+   "ar": "غير المنصرف / ما لا ينصرف / الممنوع من الصرف",
+   "en_old": "Diptote",
+   "en_new": "Diptote",
+   "changed": false,
+   "reason": "Kept: the universal English, carried by the map's 'Diptote proper noun', 'Diptote adjective', 'Diptotes by number of causes'.",
+   "alternatives": [
+    {"en": "Imperfectly declinable noun (imperfectly declined)", "src": "Lane; Wright"},
+    {"en": "Noun prevented from full declension (barred from ṣarf)", "src": "Ājurrūmiyya classes; literal"},
+    {"en": "Partially declinable noun", "src": "Ājurrūmiyya classes; descriptive"},
+    {"en": "Non-nunated noun", "src": "descriptive"},
+    {"en": "Semi-declinable noun", "src": "descriptive"},
+    {"en": "Diptote (non-fully-declinable noun)", "src": "a reader's English on record for the concept"},
+    {"en": "What does not turn; the one barred from ṣarf", "src": "literal"}
+   ]
+  },
+  {
+   "i": 27,
+   "ar": "الصرف (التنوين والكسر)",
+   "en_old": "Full declension",
+   "en_new": "Full declension",
+   "changed": false,
+   "reason": "Kept: accepted u-001#27 and named in the panel's ṣarf decision as the map's English for the triptote's صرف (Wright's 'fully declined', Lane's 'perfect declinability'); 'declension' is the English of no other Arabic term, and the science is the separate row 'Morphology'.",
+   "alternatives": [
+    {"en": "Perfect declinability", "src": "Lane"},
+    {"en": "Nunation (tanwīn)", "src": "Ājurrūmiyya classes; the classical equation الصرف = التنوين (taken in the map by التنوين, rule 5)"},
+    {"en": "Triptote declension (triptote inflection)", "src": "descriptive; 'Triptote inflection' the earlier map name, replaced by the family decision ('inflection' = الإعراب)"},
+    {"en": "Full inflection", "src": "descriptive (from Ryding's 'fully inflected'); barred, 'inflection' = الإعراب"},
+    {"en": "Turning, changing", "src": "literal (the tanwīn and kasra that let a noun turn through all three cases)"},
+    {"en": "Morphology (the other sense, علم الصرف)", "src": "Ryding; H&N; Madinah course; Wright's 'etymology'; older 'accidence'; a separate row in the map"}
+   ]
+  },
+  {
+   "i": 28,
+   "ar": "منع الصرف",
+   "en_old": "Diptote status",
+   "en_new": "Diptote status",
+   "changed": false,
+   "reason": "Kept: accepted u-001#28, upheld by both skeptics and the objection; ordinary Arabist English, parallel to 'Proper-noun status' and 'Adjective status', its causes, and apart from 'Inflection of the diptote' (إعراب ما لا ينصرف).",
+   "alternatives": [
+    {"en": "Diptosis", "src": "EALL (the one-word scholarly term); a reader's 'the nine causes of diptosy' on record"},
+    {"en": "Prevention from full declension (from ṣarf)", "src": "Ājurrūmiyya classes; literal ('prevention, withholding of ṣarf')"},
+    {"en": "Imperfect declinability", "src": "Lane"},
+    {"en": "Diptote declension (diptote inflection)", "src": "descriptive; 'Diptote inflection' the earlier map name, replaced by the family decision"},
+    {"en": "Withholding of nunation", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 29,
+   "ar": "العلة (علل منع الصرف)",
+   "en_old": "Cause",
+   "en_new": "Cause",
+   "changed": false,
+   "reason": "Kept: Carter's, Versteegh's, the EALL's and Lane's word for the grammarians' ʿilla, carried by the map's 'Causes of indeclinability', 'Causes of deletion', 'Diptote for a single cause'; حرف العلة (weak letter) is a different sense with its own English.",
+   "alternatives": [
+    {"en": "Reason", "src": "Versteegh; Carter; EALL"},
+    {"en": "Grammatical cause (underlying cause)", "src": "EALL; descriptive"},
+    {"en": "Factor", "src": "descriptive"},
+    {"en": "Ground, motive", "src": "descriptive"},
+    {"en": "Defect, illness, weakness", "src": "Lane; literal"}
+   ]
+  },
+  {
+   "i": 30,
+   "ar": "العلة الواحدة",
+   "en_old": "Single cause",
+   "en_new": "Single cause",
+   "changed": false,
+   "reason": "Kept: the Alfiyya classes' phrase, in step with 'Diptote for a single cause'.",
+   "alternatives": [
+    {"en": "One cause", "src": "translations of Ibn ʿAqīl; literal"},
+    {"en": "Sole cause", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 31,
+   "ar": "العلتان",
+   "en_old": "Two causes",
+   "en_new": "Two causes",
+   "changed": false,
+   "reason": "Kept: literal and in use (translations of Ibn ʿAqīl), in step with 'Diptote for two causes'.",
+   "alternatives": [
+    {"en": "Pair of causes", "src": "descriptive"},
+    {"en": "Double cause", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 32,
+   "ar": "ما يقوم مقام علتين",
+   "en_old": "Cause counting for two",
+   "en_new": "Cause counting for two",
+   "changed": false,
+   "reason": "Kept: the compact form of the literal 'what stands in place of two causes' (rule 4), as clear as the longer renderings and free of collision.",
+   "alternatives": [
+    {"en": "What stands in place of two causes", "src": "translations of Ibn ʿAqīl; literal"},
+    {"en": "Cause equivalent to two causes", "src": "Alfiyya classes; descriptive"},
+    {"en": "Cause that counts as two", "src": "descriptive"},
+    {"en": "Cause doing duty for two", "src": "descriptive"},
+    {"en": "Double-strength cause", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 33,
+   "ar": "المختوم بـ",
+   "en_old": "Ending in",
+   "en_new": "Ending in",
+   "changed": false,
+   "reason": "Kept: Wright's, Ryding's, H&N's and Fischer's phrase, carried by the map's 'Ending in …' names.",
+   "alternatives": [
+    {"en": "Terminating in", "src": "Wright; Lane"},
+    {"en": "With final …", "src": "Fischer; descriptive"},
+    {"en": "Closed with", "src": "descriptive"},
+    {"en": "Sealed, stamped with", "src": "literal"}
+   ]
+  },
+  {
+   "i": 34,
+   "ar": "ألف التأنيث المقصورة",
+   "en_old": "Feminine alif maqṣūra",
+   "en_new": "Shortened feminine alif",
+   "changed": true,
+   "panel": true,
+   "reason": "The panel's binding decision on maqṣūra (rule 1, as the user asked): 'Feminine alif maqṣūra' → 'Shortened feminine alif', the adjective moved next to the noun (ألف التأنيث المقصورة), Wright's and H&N's gloss 'the shortened alif'; same shape as 'Feminine tāʾ' and 'Feminine hamza'. The card carries the gloss: final -ā that takes no hamza, written ا or ى (حبلى، ذكرى، دنيا). 'Shortened feminine alif' was also the map's own name before the u-025#2 family decision put the transliteration in.",
+   "alternatives": [
+    {"en": "Feminine ending -ā / feminine termination -ā (ى)", "src": "Fischer; Ryding; Wright; descriptive (the skeptics' preferred form)"},
+    {"en": "Shortened alif of the feminine", "src": "Wright; Lane; literal ('the shortened alif of feminization')"},
+    {"en": "Short feminine alif", "src": "descriptive"},
+    {"en": "Curtailed feminine alif", "src": "Howell; Lane (literal: cut short)"},
+    {"en": "Feminine alif maqṣūra", "src": "the earlier map name; H&N, Ryding, Thackston, EALL and every course keep the Arabic as the letter's name"}
+   ],
+   "follow": [
+    "Ending in the feminine alif maqṣūra -> Ending in the shortened feminine alif",
+    "Noun ending in the feminine alif maqṣūra -> Noun ending in the shortened feminine alif",
+    "Feminine noun by the feminine alif maqṣūra -> Feminine noun by the shortened feminine alif",
+    "Deletion of the feminine alif maqṣūra in diminutives -> Deletion of the shortened feminine alif in diminutives",
+    "Relative adjective of the feminine alif maqṣūra -> Relative adjective of the shortened feminine alif",
+    "feminine alif maqṣūra, feminine alif mamdūda, or the ultimate plural pattern -> shortened feminine alif, lengthened feminine alif, or the ultimate plural pattern",
+    "Feminine by alif maqṣūra (المؤنث بالألف المقصورة, the sibling row of u-025#2) -> Feminine by the shortened alif"
+   ]
+  },
+  {
+   "i": 35,
+   "ar": "ألف التأنيث الممدودة",
+   "en_old": "Feminine alif mamdūda",
+   "en_new": "Lengthened feminine alif",
+   "changed": true,
+   "panel": true,
+   "reason": "The panel's binding decision on mamdūda: 'Feminine alif mamdūda' → 'Lengthened feminine alif', Wright's gloss 'the lengthened alif' and the partner of 'Shortened feminine alif' (rule 4). The card carries the gloss: the alif stretched into alif + hamza, -āʾ (حمراء، صحراء). The map's name before the u-025#3 family decision was 'Extended feminine alif' (Howell's and Carter's word), recorded among the alternatives.",
+   "alternatives": [
+    {"en": "Feminine ending -āʾ / feminine termination -āʾu (اء)", "src": "Fischer; Ryding; Wright; descriptive (the skeptics' preferred form)"},
+    {"en": "Lengthened alif of the feminine", "src": "Wright; Lane; literal ('the lengthened alif of feminization')"},
+    {"en": "Extended feminine alif", "src": "Howell; Carter; the map's name before the u-025#3 family decision (what beginners call آ, per the glossary)"},
+    {"en": "Long feminine alif (alif plus hamza)", "src": "descriptive"},
+    {"en": "Prolonged feminine alif", "src": "Lane"},
+    {"en": "Feminine alif mamdūda", "src": "the earlier map name; H&N, Ryding, Thackston, EALL keep the Arabic"}
+   ],
+   "follow": [
+    "Ending in the feminine alif mamdūda -> Ending in the lengthened feminine alif",
+    "Ending in the feminine alif mamdūda plus hamza -> Ending in the lengthened feminine alif",
+    "Noun ending in the feminine alif mamdūda -> Noun ending in the lengthened feminine alif",
+    "Feminine noun by the feminine alif mamdūda -> Feminine noun by the lengthened feminine alif",
+    "Feminine alif mamdūda after four letters -> Lengthened feminine alif after four letters",
+    "feminine alif maqṣūra, feminine alif mamdūda, or the ultimate plural pattern -> shortened feminine alif, lengthened feminine alif, or the ultimate plural pattern",
+    "Feminine by alif mamdūda (المؤنث بالألف الممدودة, the sibling row of u-025#3) -> Feminine by the lengthened alif"
+   ]
+  },
+  {
+   "i": 36,
+   "ar": "التأنيث",
+   "en_old": "Feminine gender",
+   "en_new": "Feminine gender",
+   "changed": false,
+   "reason": "Kept: accepted u-001#36 by both skeptics and upheld for the family (Lane's 'feminine gender', Wright's 'feminine by form or meaning'); the diptote cause and the morphology chapter, with the adjective 'feminine' in compounds.",
+   "alternatives": [
+    {"en": "Femininity", "src": "Ājurrūmiyya classes; literal ('making feminine'); a reader's English on record"},
+    {"en": "Feminization", "src": "EALL; descriptive"},
+    {"en": "Feminine marking", "src": "descriptive; the earlier map name, replaced by the family decision"},
+    {"en": "Formation of the feminine (feminine formation)", "src": "Wright"},
+    {"en": "Being feminine (as the diptote cause)", "src": "Ājurrūmiyya classes; descriptive"}
+   ]
+  },
+  {
+   "i": 37,
+   "ar": "صيغة منتهى الجموع",
+   "en_old": "Ultimate plural pattern",
+   "en_new": "Ultimate plural pattern",
+   "changed": false,
+   "reason": "Kept: Wright's 'ultimate plural', the Arabists' name, with 'pattern' because the thing named is a pattern of the plural; 'Patterns other than the ultimate plural pattern' depends on it.",
+   "alternatives": [
+    {"en": "Pattern of the final (furthest) plural", "src": "literal ('the form of the furthest extent of plurals')"},
+    {"en": "mafāʿil / mafāʿīl plural pattern", "src": "Ryding; Thackston; descriptive; a reader's 'Plural on the form mafāʿil or mafāʿīl' on record"},
+    {"en": "Diptote plural pattern", "src": "Madinah course (as the rule); descriptive"},
+    {"en": "Form of the utmost of plurals", "src": "literal"},
+    {"en": "Quadrisyllabic broken plural", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 38,
+   "ar": "الصيغة",
+   "en_old": "Form",
+   "en_new": "Form",
+   "changed": false,
+   "reason": "Kept: Wright's, H&N's, Ryding's and the EALL's word, and the glossary keeps صيغة = form apart from وزن = pattern (rule 5), the capital and numeral marking 'Form IV'.",
+   "alternatives": [
+    {"en": "Pattern", "src": "Ryding; Thackston; Madinah course; EALL (taken in the map by الوزن)"},
+    {"en": "Morphological pattern (word form)", "src": "descriptive"},
+    {"en": "Template", "src": "Ryding; descriptive"},
+    {"en": "Mould, cast", "src": "Lane; literal (a jeweller's casting)"}
+   ]
+  },
+  {
+   "i": 39,
+   "ar": "العلم",
+   "en_old": "Proper noun",
+   "en_new": "Proper noun",
+   "changed": false,
+   "reason": "Kept: the courses' term (Madinah course, Ājurrūmiyya classes) accepted by H&N and Ryding (rule 2), and the base of 'Proper-noun status', 'Diptote proper noun', 'Compound proper noun'.",
+   "alternatives": [
+    {"en": "Proper name", "src": "Wright; Lane; Fischer; Thackston; EALL"},
+    {"en": "Name", "src": "descriptive"},
+    {"en": "Personal name", "src": "Ryding; descriptive"},
+    {"en": "Sign, mark, banner", "src": "Lane; literal (hence a distinguishing name)"}
+   ]
+  },
+  {
+   "i": 40,
+   "ar": "العلمية",
+   "en_old": "Proper-noun status",
+   "en_new": "Proper-noun status",
+   "changed": false,
+   "reason": "Kept: ordinary Arabist English for the abstract of ʿalam as a diptote cause, parallel to 'Adjective status' and 'Diptote status'; the glossary's refusal of 'properness' stands.",
+   "alternatives": [
+    {"en": "Being a proper name (being a proper noun)", "src": "Ājurrūmiyya classes; descriptive"},
+    {"en": "Proper-name quality (proper-noun quality)", "src": "descriptive"},
+    {"en": "Properness (proper-noun-ness)", "src": "literal (nominalization); refused by the glossary as not English usage"},
+    {"en": "Proper-noun character", "src": "descriptive"}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:133",
+  "en": "Formation of the passive",
+  "ar": "بناء الفعل للمجهول",
+  "type": "kind",
+  "page": "How the form is changed from the active: in the perfect, ḍamma on the first and kasra on the penultimate (with the special cases of the hollow verb — إخلاص الكسر، إخلاص الضم، الإشمام — the doubled verb, the verb beginning with the quasi-passive tāʾ or with the connective hamza, افتعل and انفعل with a weak ʿayn); in the imperfect, ḍamma on the first",
+  "rulings": [
+   {
+    "id": "بناء-فعل-معتل-ما-قبل-اخر-للمجهول",
+    "en": "Passive of the weak-penultimate verb",
+    "ar": "بِناءُ الفِعْلِ المعتل ما قبلَ الآخرِ للمجهول",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "إذا كانَ ماضيًا قبلَ آخِرِه أَلِفٌ قلَبْتَها ياءً وكسَرْتَ ما قَبْلَها ... وإذا كانَ مُضارِعًا قَبْلَ آخِرهِ واوٌ أو ياءٌ قَلَبْتَهُما أَلِفًا وضَمَمْتَ أوَّلَ الفِعْلِ",
+    "definition_en": "Perfect with penult alif: alif becomes ya with preceding kasra; imperfect with penult waw/ya: becomes alif with initial damma.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "بناء-ما-قبل-اخره-حرف-عله-للمجهول",
+    "en": "Passive of verbs with a weak penultimate letter",
+    "ar": "بناء ما قبل آخره حرف علة للمجهول",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "إذا أُريدَ بناءُ الماضي الذي قبلَ آخره ألفٌ للمجهول (إن لم يكن سُداسيًّا) تُقلبُ ألفه ياءً، ويُكسَرُ كلُّ متحرَّكٍ قبلَها. وإذا اريدَ بناءُ المضارع الذي قبلَ آخرِه حرفُ مدٍّ للمجهول، يُقلَب حرفُ المدِّ ألفا",
+    "definition_en": "To make passive a perfect whose penultimate is alif (if not six-lettered), the alif becomes ya' and every vowelled letter before it takes kasra; in the imperfect the long vowel before the last letter becomes alif.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "sarf:133",
+  "en": "Tense",
+  "ar": "بناء الماضي والمضارع للمجهول",
+  "question_en": "Formation of the passive by the tense of the verb",
+  "criterion_en": "whether the verb made passive is a perfect or an imperfect, each with its own vowelling rule"
+ },
+ "kinds": [
+  {
+   "id": "sarf:135",
+   "en": "Passive of the perfect",
+   "ar": "بناء الماضي للمجهول",
+   "type": "kind",
+   "page": "Ḍamma on the first letter and kasra on the letter before the last (ضُرِب، أُكرِم); after the quasi-passive tāʾ the second letter also takes ḍamma (تُعُلِّم), after the connective hamza the third (اُنطُلِق); the hollow triliteral: قِيل / بِيع with three dialect",
+   "rulings": [
+    {
+     "id": "listed-كسر",
+     "en": "Kasra",
+     "ar": "الكسر",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-ضم",
+     "en": "Ḍamma",
+     "ar": "الضم",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ما-بس",
+     "en": "Ambiguous vocalization",
+     "ar": "ما ألبس",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "ما ألبس من كسر كخفت وبعت، أو ضم كعقت... فلو قلت: خفت وبعت بالكسر، وعقت بالضم؛ لتوهم أنهن فعل وفاعل، وانعكس المعنى",
+     "definition_en": "A form that causes ambiguity, such as kasra in khiftu and bi'tu or damma in 'uqtu, since it would be taken as active verb plus subject and the meaning reversed.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:136",
+   "en": "Passive of the imperfect",
+   "ar": "بناء المضارع للمجهول",
+   "type": "kind",
+   "page": "Ḍamma on the prefix and fatḥa on the letter before the last (يُضرَب، يُكرَم، يُستخرَج); the hollow verb's ʿayn becomes alif (يُقال، يُباع); the defective's lām becomes alif (يُدعى، يُرمى). No passive imperative.",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 5,
+ "unit": "i-081"
+}

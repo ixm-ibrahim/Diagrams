@@ -1,0 +1,59 @@
+{
+ "id": "sarf:166",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "group",
+   "heading_en": "The noun's letters",
+   "heading_ar": "حروف الاسم",
+   "question_en": "The noun, classified two ways by the letters it is built of: by whether all of them are radicals or some are additional letters (bare or augmented), and by what its last letter is (sound, quasi-sound, or a weak letter, giving the shortened, lengthened and defective nouns)",
+   "criterion_en": "what is classified is the noun's own letters as it stands, before any question of where it comes from or what it denotes: each row sorts nouns by their letters, all of them or the last",
+   "criterion_ar": "ما يُقسَّم هنا هو الاسم باعتبار حروفه في نفسه، لا باعتبار أصله الذي أُخذ منه ولا باعتبار معناه: فينقسم باعتبار حروفه كلها (أصلية كلها أو فيها زائد) وباعتبار حرفه الأخير (صحيح أو شبه صحيح أو معتل)",
+   "members": [
+    "sarf:167",
+    "sarf:247"
+   ],
+   "why": "Both rows look at nothing but the letters: 'Augmentation' counts radicals against additional letters (the bare noun has three to five radicals), 'Final letter' asks what the last letter is. The books treat the two as one subject, the builds (الأبنية): the Shafiya (22391) opens with أبنية الاسم الثلاثي والرباعي والخماسي المجرد and أبنية الاسم المزيد فيه, and in the same preliminaries divides those builds into sound and weak (تقسيم الأبنية إلى صحيح ومعتل; the Wafiya: وانقسم الأصول عند الحل إلى صحيح وإلى معتل), the weak-ending noun of the second row being its لام-weak case (المنقوص); الجديع's تصريف الاسم (121373) likewise runs from أوزان الاسم to المنقوص والمقصور والممدود. Order: augmentation first (11243's التقسيم الأول, the opening chapter of 22391 and 121373), the ending second (11243's التقسيم الرابع)."
+  },
+  {
+   "kind": "group",
+   "heading_en": "Formation from another word",
+   "heading_ar": "أخذ الاسم من غيره",
+   "question_en": "The noun, classified three ways by its being taken from another word: by whether it is taken from another word at all (primitive or derived), by whether it is a base noun or the diminutive made from one, and by whether it is a base noun or the relative adjective made from one",
+   "criterion_en": "what is classified is the noun's formation from another word, not its own letters nor what it denotes: each row sets a source word against a noun taken from it (the derivatives from the verbal noun; the diminutive and the relative adjective from their base noun)",
+   "criterion_ar": "ما يُقسَّم هنا هو الاسم باعتبار أخذه من غيره، لا باعتبار حروفه ولا باعتبار معناه: فكل تقسيم يقابل بين أصلٍ واسمٍ مأخوذ منه (المشتقات من المصدر، والمصغر من المكبر، والمنسوب من المنسوب إليه)",
+   "members": [
+    "sarf:183",
+    "sarf:288",
+    "sarf:299"
+   ],
+   "why": "11243 draws exactly this circle: after listing the ten things derived from the verbal noun (ويشتق من المصدر عشرة أشياء, p. 56) it adds ويلحق بها شيئان: المنسوب والمصغر, so the diminutive and the relative adjective are the two appendices of derivation, not a further pair of unrelated axes. الغلاييني (3284) opens تصريف الأسماء with الجامد والمشتق, defined by 'مأخوذ من' (taken from), and keeps النسبة and التصغير as chapters of that same section. The rows' own kinds name the source word: المنسوب إليه is the word the relative adjective is taken from, المكبر the word the diminutive is taken from, and the non-derived noun is the one taken from nothing. Order: the general question first (11243's التقسيم الثاني, the primary cut), then the two appended processes in the books' chapter order, التصغير before النسب (11243, 22391, 121373; 3284 alone reverses them). The heading says 'formation' rather than 'derivation' so as not to repeat the first member's own name."
+  },
+  {
+   "kind": "group",
+   "heading_en": "What the noun denotes",
+   "heading_ar": "معنى الاسم",
+   "question_en": "The noun, classified two ways by what it denotes: by the gender of what it denotes (masculine or feminine) and by its number (one, two, or three and more)",
+   "criterion_en": "what is classified is a feature of the thing the noun denotes, not the noun's letters nor its formation: each row sorts nouns by the gender or the number of their referent, the two features that agreeing words copy",
+   "criterion_ar": "ما يُقسَّم هنا هو الاسم باعتبار معناه (ما يدل عليه)، لا باعتبار حروفه ولا أخذه من غيره: فينقسم باعتبار جنس مدلوله (مذكر ومؤنث) وباعتبار عدده (مفرد ومثنى وجمع)",
+   "members": [
+    "sarf:232",
+    "sarf:264"
+   ],
+   "why": "11243 defines both rows by what the noun denotes: the true feminine is ما دل على ذات فرج (p. 73) and the figurative feminine (أذن، فأر، شمس) is what the language treats as one; the singular, dual and plural are ما دل على واحد / اثنين / ... (p. 80). A student already knows the pair as the two agreement features: an adjective follows its noun in gender and in number. Two seams, neither fatal: the figurative feminine denotes no female, and the dual and plural are also made from the singular by an addition (ألف ونون), as the diminutive is made from its base; but the number row sorts by the count denoted, not by the making, and 11243 attaches المصغر والمنسوب to the derivatives while never counting the dual or the plural among them, so number stays here and the diminutive and the relative adjective stay in the formation group. Order: gender then number (11243's الثالث and الخامس; in 3284 gender comes under الاسم وأقسامه before the number chapters of تصريف الأسماء)."
+  }
+ ],
+ "dependencies": [
+  {
+   "classification": "sarf:288",
+   "depends_on": "sarf:205",
+   "note": "Partial and reported, not acted on. 11243 (p. 56) lists the ten things derived from the verbal noun and adds ويلحق بها شيئان: المنسوب والمصغر, so the diminutive noun (sarf:290) is an appendix of the derived noun (sarf:205, under 'Derivation' sarf:183), and the user may prefer the diminutive among the derived noun's kinds, or the whole base/diminutive row beneath it. Against the move: every noun, primitive or derived, is either base or diminutive, so the row applies to the whole noun and not to one kind of it; and the diminutive is made from a noun (رجل، رجيل), not from the verbal noun like the derivatives proper, which is why 11243 appends it rather than counting it among the ten. If this row and 'Relation' both moved, the formation group would be left with 'Derivation' alone and must be dissolved, its one member standing ungrouped beside the other two groups. The node's page says 11243 'counts' the two among the derived nouns; the book's own word is يلحق (appends)."
+  },
+  {
+   "classification": "sarf:299",
+   "depends_on": "sarf:205",
+   "note": "Partial and reported, not acted on; the same case as the diminutive. 11243 (p. 56) appends المنسوب to the derivatives (ويلحق بها شيئان: المنسوب والمصغر), so the relative adjective (sarf:301) could sit among the derived noun's kinds (sarf:205). Against the move: the row's other kind, the base of the relative adjective (sarf:300, المنسوب إليه), is any noun whatever, so the row sorts the whole noun and not one kind of it; and the relative adjective is made from a noun by the ياء of relation, not from the verbal noun. The user decides; see the note on sarf:288 for the knock-on effect on the formation group."
+  }
+ ],
+ "why": "Group, in three. Seven rows sit under this node, and read flat they are three different questions shuffled together: two rows ask what letters the noun is built of (bare or augmented; its last letter), three ask whether the noun is taken from another word (primitive or derived; base or diminutive; base or relative adjective), two ask what the noun denotes (gender; number). The books list them flat (11243 opens its noun chapter with وفيه عدة تقاسيم and numbers five, then adds التصغير and النسب as chapters), and none of the cited books states the seven under باعتبار لفظه وباعتبار معناه; but each of the three circles is drawn by a book in its own place: 11243 appends المنسوب والمصغر to the things derived from the verbal noun (ويلحق بها شيئان, p. 56), so the three formation rows are one subject; the Shafiya divides the same أبنية it lists as bare and augmented into sound and weak (تقسيم الأبنية إلى صحيح ومعتل), so the two letter rows are one subject; and 11243 defines gender and number alike by ما دل على, so the two denotation rows are one subject. Each grouping criterion is a short phrase plainly true of every member (letters; taken from another word; a feature of the referent), so the three levels pay for themselves: a student sees at a glance that noun morphology asks three things of a noun, what it is made of, where it comes from, and what it points to, instead of working that out from seven headings. The shape is allowed by rule 2 (three groups of two, three and two; no group of one; no group holding all). An alternative reading was weighed and set aside: 'the noun as it stands' against 'forms made from the noun', after ابن عصفور's definition of تصريف in 8667 (جعل الكلمة على صيغ مختلفة لضروب من المعاني ... التصغير والتكسير), which would put number with the diminutive and the relative adjective, since the dual and plural are also made from the singular. It fails on the number row's own criterion (it sorts by the count denoted, not by the making), on 11243's line (the dual and plural are never appended to the derivatives, the diminutive and relative adjective are), and on gender, which would be left with no natural home: either a group of one or a strained 'as it stands' beside the letter rows. Flat was also weighed: seven distinct criteria are more than a reader holds at once, and the user's rule names a flat list of three or four as the usual right size; here the aspects are clean and book-backed, so flat would hide what the groups say. Order: the letters group first (form first, and 11243's first division), then formation (11243's second), then denotation (11243's third); inside the groups the books' order as given on each group. No classification heading or kind changes. The only dependences found are partial (11243 appending the diminutive and the relative adjective to the derivatives) and are reported for the user, not acted on; the group as proposed stands either way until the user moves both rows, in which case it dissolves. One small correction for the node's page, outside this task: 11243 does not count المصغر والمنسوب among the derived nouns but appends them to the ten (ويلحق بها شيئان)."
+}

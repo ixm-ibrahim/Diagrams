@@ -1,0 +1,25 @@
+{
+ "unit": "i-201",
+ "owner": "nahw:287",
+ "moves": [
+  {
+   "ruling": "جر-مفعول-به-بحرف-جر-زائد",
+   "from": "nahw:287",
+   "to": "nahw:289",
+   "action": "push",
+   "why": "The rule says a redundant preposition may enter upon the direct object, leaving it genitive in form and accusative in position (ما رأيت من أحد). 'Redundant' means the preposition is not the verb's way of reaching its object: the action still falls on the noun directly, which is this division's definition of the explicit kind (3284: المتعدي بنفسه ... ومفعوله يسمى صريحًا). The non-explicit kinds cannot take one: the prepositional-phrase object (nahw:294, مررت بزيد) already carries the preposition the verb needs to reach it, and a clause object (nahw:292, nahw:293) has no form-level case ending for a preposition to change. So the condition the rule states applies to the explicit kind alone; left on the parent, the clause and prepositional kinds would inherit a rule that cannot hold of them."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "Neither kind carries a ruling, so no ruling of a kind presupposes another classification. The direct object's other classification, construction type (nahw:295), cuts across this one rather than containing it: warning, incitement, specification, preoccupation and the vocative take explicit nouns, and the warning construction also takes a clause or a phrase with من (النحو الواضح: المحذر منه إما معطوفًا وإما مجرورًا بمن وإما مصدرًا مؤولًا), so neither division belongs beneath a kind of the other. The owner's rulings on the contest of governors and on quotation with أي and من do not presuppose this split either; they are housed on this page because the books put those chapters here."
+  },
+  {
+   "note": "One check on the single move. 3284 defines this split by how the verb reaches its object (directly: explicit; through a preposition or a clause: non-explicit), while the moved rule comes from النحو التطبيقي (900001), whose own split is الصريح (a word that is a noun with no interpretation needed: proper names, pronouns, demonstratives, relative nouns) against المؤول بالصريح (a clause read as a noun, housed here under nahw:292). Under either book's criterion a noun with a redundant preposition remains an explicit object; it only looks like the prepositional object of nahw:294, since both read 'genitive in form, accusative in position'. The two are mirror images a student should meet side by side: on the explicit object a preposition may be added without changing its status; on the prepositional object the preposition may be removed and the noun becomes an explicit accusative (المنصوب على نزع الخافض, already on nahw:294). Only if the division's criterion were read literally as 'carries a preposition in form' would the rule belong to nahw:290 instead; on neither reading should it stay on nahw:287."
+  },
+  {
+   "note": "The owner's listed ruling الواقع في مثل (the object occurring in a proverb; 2 books, no definition) is one member of the obligatory-omission list from which the construction-type classification (nahw:295) is built (11825's list on the page: الاشتغال، النداء، الأمثال وما جرى مجراها، التحذير، الإغراء), yet that classification's criterion names no proverb kind (122234 would file proverbs under سماعي). It has nothing to do with explicitness and stays on the owner; it is worth knowing that it belongs with that other classification's list when nahw:295 is reviewed."
+  }
+ ],
+ "stays": 14
+}

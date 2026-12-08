@@ -1,0 +1,211 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:331",
+  "en": "Sentences with a syntactic position",
+  "ar": "الجمل التي لها محل من الإعراب",
+  "type": "kind",
+  "page": "A sentence standing where a single word would stand takes that word's position (في محل رفع، نصب، جر، جزم).",
+  "rulings": []
+ },
+ "division": {
+  "id": "irab:331",
+  "en": "Sentence positions",
+  "ar": "مواقع الجملة من الإعراب",
+  "question_en": "Positioned sentences by the position they fill",
+  "criterion_en": "which single-word function the sentence fills"
+ },
+ "kinds": [
+  {
+   "id": "irab:333",
+   "en": "As predicate",
+   "ar": "الواقعة خبراً",
+   "type": "kind",
+   "page": "Of the subject, of كان, of إنّ.",
+   "rulings": [
+    {
+     "id": "listed-اشتمالها-علي-رابط",
+     "en": "Containing a link",
+     "ar": "اشتمالها على رابط",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-الا-تكون-ندائيه",
+     "en": "Not a vocative sentence",
+     "ar": "ألا تكون ندائية",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-الا-تكون-مصدره-بلكن-وبل-وحتي",
+     "en": "Not introduced by lākin, bal or ḥattā",
+     "ar": "ألا تكون مصدرة بلكن وبل وحتى",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:334",
+   "en": "As circumstantial accusative",
+   "ar": "الواقعة حالاً",
+   "type": "kind",
+   "page": "With or without the wāw.",
+   "rulings": [
+    {
+     "id": "ما-يمتنع-اقترانه-بالواو-من-جمل-حاليه",
+     "en": "Clausal circumstantial accusatives that cannot be introduced by wāw",
+     "ar": "ما يمتنع اقترانه بالواو من الجمل الحالية",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فيصير مجموع ما لا يجوز اقترانه بالواو من الحال الواقعة جملة سبعا",
+     "definition_en": "Seven kinds of hal sentence may not be joined by the waw.",
+     "cases": 7,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "شروط-جمله-حاليه",
+     "en": "Conditions of the clausal circumstantial accusative",
+     "ar": "شروط الجملة الحالية",
+     "group": "condition",
+     "books": 3,
+     "definition_ar": "أحدها: كونها خبرية. الثاني: أن تكون غير مصدرة بدليل استقبال. الثالث: أن تكون مرتبطة",
+     "definition_en": "First, that it be declarative; second, that it not begin with a future marker; third, that it be linked.",
+     "cases": 3,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "جمل-بعد-معارف-احوال-وبعد-نكرات-صفات",
+     "en": "Sentences after definites are circumstantial accusatives, after indefinites adjectives",
+     "ar": "الجمل بعد المعارف أحوال وبعد النكرات صفات",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "الجمل بعد المعارف أحوال ، وبعد النكرات صفات",
+     "definition_en": "Clauses following definite nouns are ḥāl; those following indefinite nouns are adjectives.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-رابط",
+     "en": "Link",
+     "ar": "الرابط",
+     "group": "part",
+     "books": 0,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "رابط",
+     "en": "Connector",
+     "ar": "الرابط",
+     "group": "part",
+     "books": 6,
+     "definition_ar": "أن تكون مرتبطة، إما بالواو والضمير، نحو: خرجوا من ديارهم وهم ألوف، أو بالضمير فقط، نحو: اهبطوا بعضكم لبعض عدو، أو بالواو فقط، نحو: لئن أكله الذئب ونحن عصبة",
+     "definition_en": "That it be linked either by waw and a pronoun, by a pronoun alone, or by waw alone.",
+     "cases": 7,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:335",
+   "en": "As direct object",
+   "ar": "الواقعة مفعولاً به",
+   "type": "kind",
+   "page": "مقول القول and the objects of ظن.",
+   "rulings": []
+  },
+  {
+   "id": "irab:336",
+   "en": "As second term of annexation",
+   "ar": "الواقعة مضافاً إليها",
+   "type": "kind",
+   "page": "After إذ، إذا، حيث، لما…",
+   "rulings": []
+  },
+  {
+   "id": "irab:337",
+   "en": "As adjective",
+   "ar": "الواقعة صفةً",
+   "type": "kind",
+   "page": "After an indefinite noun (النعت بالجملة / الجملة الوصفية): in the position of the noun it qualifies; the adjective as a follower (النعت) refers here for the clause.",
+   "rulings": [
+    {
+     "id": "جمل-بعد-نكرات-صفات-وبعد-معارف-احوال",
+     "en": "Sentences after indefinites are adjectives, after definites circumstantial accusatives",
+     "ar": "الجُمَل بعد النكراتِ صفاتٌ ، وبعد المعارفِ أَحْوَالٌ",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "القاعدةُ المشهورَةُ \"الجُمَل بعد النكراتِ صفاتٌ ، وبعد المعارفِ أَحْوَالٌ\"",
+     "definition_en": "The well-known rule: sentences after indefinite nouns are adjectives, and after definite nouns are circumstantial qualifiers.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "جمله-طلبيه-في-نعت",
+     "en": "Request sentence as adjective",
+     "ar": "الجملة الطلبية في النعت",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "لا تقع الجملة الطلبية صفة فلا تقول مررت برجل أضربه وتقع خبرا فإن جاء ما ظاهره أنه نعت فيه بالجملة الطلبية فيخرج على إضمار القول",
+     "definition_en": "A request clause cannot be a na't though it can be a predicate; apparent cases are explained by an implied verb of saying.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:338",
+   "en": "As answer to a jussive condition introduced by fāʾ or idhā of surprise",
+   "ar": "الواقعة جواباً لشرط جازم مقرونة بالفاء أو إذا",
+   "type": "kind",
+   "page": "In the position of jazm.",
+   "rulings": []
+  },
+  {
+   "id": "irab:339",
+   "en": "As follower of a sentence with a syntactic position, or of a single word",
+   "ar": "التابعة لجملة لها محل أو لمفرد",
+   "type": "kind",
+   "page": "By coordination or substitution: 3284 names 'التابعة لجملة لها محل' as the seventh, and the clause coordinated to a single word (جملة تابعة لمفرد: زيد قائم ويضحك) takes the same positional reading; both hold their position by تبعية, which is why the two ids sh",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 10,
+ "unit": "i-055"
+}

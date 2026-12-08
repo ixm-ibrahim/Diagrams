@@ -1,0 +1,4736 @@
+[
+ {
+  "concept_ar": "أحوال الكلم",
+  "concept_en": "States of words (what sarf covers vs what irab covers)",
+  "criterion_ar": "ما ليس بإعراب / ما هو إعراب",
+  "criterion_en": "whether the state is inflection (irab) or not",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "أحوال أبنية الكلم التي ليست بإعراب (التصريف)",
+    "en": "non-inflectional states of word-forms (sarf)"
+   },
+   {
+    "ar": "الإعراب",
+    "en": "inflection (left to nahw)"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "تعريف التصريف",
+  "quote": "علم بأصول يعرف بهَا أَحْوَال أبنية الْكَلم الَّتِي لَيست بإعراب",
+  "science": "meta",
+  "notes": "Definition of التصريف partitions the states of words into inflectional (excluded) and non-inflectional (the subject). الوافية: الصرف علم بأصول مفهم بهن أحوال مباني الكلم."
+ },
+ {
+  "concept_ar": "التصريف (موضوعاته)",
+  "concept_en": "Sarf: top-level organisation of the book",
+  "criterion_ar": "ترتيب الكتاب: الأبنية ثم أحوالها ثم ملحقات",
+  "criterion_en": "the book's chapter order: word-patterns, then their states, then appendices",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الأبنية (الميزان، القلب، الصحيح والمعتل، أبنية الاسم، أبنية الفعل)",
+    "en": "patterns: scale, metathesis, sound/weak, noun and verb patterns"
+   },
+   {
+    "ar": "أحوال الأبنية (من الماضي إلى الحذف)",
+    "en": "states of patterns (past tense through elision)"
+   },
+   {
+    "ar": "مسائل التمرين",
+    "en": "exercise problems"
+   },
+   {
+    "ar": "الخط",
+    "en": "orthography"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "تعريف التصريف",
+  "quote": "وأحوال الْأَبْنِيَة قد تكون للْحَاجة كالماضي والمضارع ... وَقد تكون للاستثقال كتخفيف الْهمزَة والإعلال والإبدال والإدغام والحذف",
+  "science": "meta",
+  "notes": "Inferred from the Outline: h2-h11 patterns, h12-h36 states, h37 exercises, h38 orthography. The Wafiya follows the same order (h41-h74) without الخط."
+ },
+ {
+  "concept_ar": "أحوال الأبنية المحالة على النحو",
+  "concept_en": "States of patterns referred to nahw rather than sarf",
+  "criterion_ar": "ما يُبحث في النحو لا في التصريف",
+  "criterion_en": "which topics the book hands over to syntax",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الأمر",
+    "en": "imperative"
+   },
+   {
+    "ar": "اسم الفاعل",
+    "en": "active participle"
+   },
+   {
+    "ar": "اسم المفعول",
+    "en": "passive participle"
+   },
+   {
+    "ar": "أفعل التفضيل",
+    "en": "elative"
+   },
+   {
+    "ar": "الحذف للترخيم",
+    "en": "elision by tarkhim"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "الأمر",
+  "quote": "الْأَمر كالفاعل وَالْمَفْعُول فِي النَّحْو مثل أفعل التَّفْضِيل",
+  "science": "meta",
+  "notes": "Wafiya only (h54, h73): also والحذف للترخيم فِي النَّحْو زبر. These appear in the list of أحوال للحاجة but get no chapter."
+ },
+ {
+  "concept_ar": "الأبنية",
+  "concept_en": "Word-patterns (by part of speech)",
+  "criterion_ar": "بحسب نوع الكلمة",
+  "criterion_en": "by part of speech (noun or verb)",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الاسم",
+    "en": "noun"
+   },
+   {
+    "ar": "الفعل",
+    "en": "verb"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "أنواع الأبنية",
+  "quote": "وأبنية الِاسْم الْأُصُول ثلاثية ورباعية وخماسية ... وأبنية الْفِعْل ثلاثية ورباعية",
+  "science": "sarf",
+  "notes": "Only noun and verb patterns are treated; the particle is not mentioned. الوافية h42: أنواع الأبنية kinds: الاسم، الفعل."
+ },
+ {
+  "concept_ar": "أبنية الاسم",
+  "concept_en": "Noun patterns",
+  "criterion_ar": "بحسب عدد الحروف الأصول",
+  "criterion_en": "by number of root letters",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "ثلاثية",
+    "en": "triliteral"
+   },
+   {
+    "ar": "رباعية",
+    "en": "quadriliteral"
+   },
+   {
+    "ar": "خماسية",
+    "en": "quinqueliteral"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "أنواع الأبنية",
+  "quote": "وأبنية الِاسْم الْأُصُول ثلاثية ورباعية وخماسية",
+  "science": "sarf",
+  "notes": "الوافية: والاسم أنواع هي الثلاثي ثم الرباعي مع الخماسي."
+ },
+ {
+  "concept_ar": "أبنية الفعل",
+  "concept_en": "Verb patterns",
+  "criterion_ar": "بحسب عدد الحروف الأصول",
+  "criterion_en": "by number of root letters",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "ثلاثية",
+    "en": "triliteral"
+   },
+   {
+    "ar": "رباعية",
+    "en": "quadriliteral"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "أنواع الأبنية",
+  "quote": "وأبنية الْفِعْل ثلاثية ورباعية",
+  "science": "sarf",
+  "notes": "الوافية: والفعل نوعان على السماع هما الثلاثي مع الرباعي (نوعان = exhaustive)."
+ },
+ {
+  "concept_ar": "الأبنية (المجرد والمزيد)",
+  "concept_en": "Patterns: bare vs augmented",
+  "criterion_ar": "باعتبار التجرد عن الزوائد والزيادة",
+  "criterion_en": "whether the word carries augment letters",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "المجرد",
+    "en": "bare"
+   },
+   {
+    "ar": "المزيد فيه",
+    "en": "augmented"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "أبنية الاسم المزيد فيه",
+  "quote": "وللمزيد فِيهِ أبنية كَثِيرَة وَلم يَجِيء فِي الخماسي إِلَّا عضرفوط وخزعبيل وقرطبوس وقبعثرى وخندريس على الْأَكْثَر",
+  "science": "sarf",
+  "notes": "Division runs through the chapter titles (أبنية الاسم الثلاثي المجرد ... المزيد فيه; الماضي: للثلاثي المجرد / وللمزيد فيه; الرباعي المجرد / المزيد فيه). الوافية h48: أبنية الاسم الخماسي kinds: المجرد، المزيد فيه."
+ },
+ {
+  "concept_ar": "الأبنية (الصحيح والمعتل)",
+  "concept_en": "Patterns: sound vs weak",
+  "criterion_ar": "اشتمالها على حرف علة",
+  "criterion_en": "whether the word contains a weak letter",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الصحيح",
+    "en": "sound"
+   },
+   {
+    "ar": "المعتل",
+    "en": "weak"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الصحيح والمعتل",
+  "quote": "وتنقسم إِلَى صَحِيح ومعتل فالمعتل مَا فِيهِ حرف عِلّة وَالصَّحِيح بِخِلَافِهِ",
+  "science": "sarf",
+  "notes": "Wafiya heading: تقسيم الأبنية إلى صحيح ومعتل. The doubled (مضاعف) and hamzated are not listed under المعتل."
+ },
+ {
+  "concept_ar": "المعتل",
+  "concept_en": "Weak word",
+  "criterion_ar": "بحسب موضع حرف العلة من الفاء والعين واللام",
+  "criterion_en": "by which radical(s) is weak",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "المثال",
+    "en": "first-radical weak"
+   },
+   {
+    "ar": "الأجوف / ذو الثلاثة",
+    "en": "middle-radical weak (hollow)"
+   },
+   {
+    "ar": "المنقوص / ذو الأربعة",
+    "en": "final-radical weak"
+   },
+   {
+    "ar": "اللفيف المقرون",
+    "en": "two adjacent weak radicals"
+   },
+   {
+    "ar": "اللفيف المفروق",
+    "en": "first and third weak"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الصحيح والمعتل",
+  "quote": "فالمعتل بِالْفَاءِ مِثَال وبالعين أجوف وَذُو الثَّلَاثَة وباللام مَنْقُوص وَذُو الْأَرْبَعَة وبالفاء وَالْعين أَو بِالْعينِ وَاللَّام لفيف مقرون وبالفاء وَاللَّام لفيف مفروق",
+  "science": "sarf",
+  "notes": "Note the sarf sense of المنقوص (final-weak, any ending) differs from the nahw sense. Same five in الوافية h45."
+ },
+ {
+  "concept_ar": "الاسم الثلاثي المجرد",
+  "concept_en": "Bare triliteral noun",
+  "criterion_ar": "بحسب حركتي الفاء والعين",
+  "criterion_en": "by vowels of first and second radicals",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "فلس",
+    "en": "fa'l"
+   },
+   {
+    "ar": "فرس",
+    "en": "fa'al"
+   },
+   {
+    "ar": "كتف",
+    "en": "fa'il"
+   },
+   {
+    "ar": "عضد",
+    "en": "fa'ul"
+   },
+   {
+    "ar": "حبر",
+    "en": "fi'l"
+   },
+   {
+    "ar": "عنب",
+    "en": "fi'al"
+   },
+   {
+    "ar": "إبل",
+    "en": "fi'il"
+   },
+   {
+    "ar": "قفل",
+    "en": "fu'l"
+   },
+   {
+    "ar": "صرد",
+    "en": "fu'al"
+   },
+   {
+    "ar": "عنق",
+    "en": "fu'ul"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "أبنية الاسم الثلاثي المجرد",
+  "quote": "وللاسم الثلاثي الْمُجَرّد عشرَة أبنية وَالْقِسْمَة تَقْتَضِي اثْنَي عشر سقط مِنْهَا فعل وَفعل استثقالا",
+  "science": "sarf",
+  "notes": "Patterns named by example words. khilaf: الدئل جعل منقولا، والحبك إن ثبت فعلى تداخل اللغتين. الوافية h46 same count (عشرة من جملة اثني عشر)."
+ },
+ {
+  "concept_ar": "الاسم الرباعي المجرد",
+  "concept_en": "Bare quadriliteral noun",
+  "criterion_ar": "بحسب حركات الحروف وسكونها",
+  "criterion_en": "by vowel/sukun arrangement",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "جعفر",
+    "en": "ja'far"
+   },
+   {
+    "ar": "زبرج",
+    "en": "zibrij"
+   },
+   {
+    "ar": "برثن",
+    "en": "burthun"
+   },
+   {
+    "ar": "درهم",
+    "en": "dirham"
+   },
+   {
+    "ar": "قمطر",
+    "en": "qimatr"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "أبنية الاسم الرباعي المجرد",
+  "quote": "وللرباعي الْمُجَرّد خَمْسَة جَعْفَر وزبرج وبرثن وَدِرْهَم وقمطر",
+  "science": "sarf",
+  "notes": "khilaf: زاد الأخفش نحو جخدب؛ جندل وعلبط حملا على باب جنادل وعلابط. الوافية h47 names علقم for جعفر."
+ },
+ {
+  "concept_ar": "الاسم الخماسي المجرد",
+  "concept_en": "Bare quinqueliteral noun",
+  "criterion_ar": "بحسب حركات الحروف وسكونها",
+  "criterion_en": "by vowel/sukun arrangement",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "سفرجل",
+    "en": "safarjal"
+   },
+   {
+    "ar": "قرطعب",
+    "en": "qirta'b"
+   },
+   {
+    "ar": "جحمرش",
+    "en": "jahmarish"
+   },
+   {
+    "ar": "قذعمل",
+    "en": "qudha'mil"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "أبنية الاسم الخماسي المجرد",
+  "quote": "وللخماسي الْمُجَرّد أَرْبَعَة سفرجل وقرطعب وجحمرش وقذعمل",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "الاسم الخماسي المزيد فيه",
+  "concept_en": "Augmented quinqueliteral noun",
+  "criterion_ar": "ما سُمع من أبنيته",
+  "criterion_en": "the attested patterns",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "عضرفوط",
+    "en": "'adrafut"
+   },
+   {
+    "ar": "خزعبيل",
+    "en": "khuza'bil"
+   },
+   {
+    "ar": "قرطبوس",
+    "en": "qirtabus"
+   },
+   {
+    "ar": "قبعثرى",
+    "en": "qaba'thara"
+   },
+   {
+    "ar": "خندريس",
+    "en": "khandaris"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "أبنية الاسم المزيد فيه",
+  "quote": "وللمزيد فِيهِ أبنية كَثِيرَة وَلم يَجِيء فِي الخماسي إِلَّا عضرفوط وخزعبيل وقرطبوس وقبعثرى وخندريس على الْأَكْثَر",
+  "science": "sarf",
+  "notes": "Exhaustive 'على الأكثر'. الوافية h48 lists four and notes خندريس منه عند الأكثر فالنون أصلي لديهم."
+ },
+ {
+  "concept_ar": "ما يوزن به في الميزان الصرفي",
+  "concept_en": "What each letter of a word is weighed by in the scale",
+  "criterion_ar": "بحسب كون الحرف أصلا أو زائدا أو مبدلا أو مكررا",
+  "criterion_en": "whether the letter is radical, augment, substitute or repeated",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الأصول (بالفاء والعين واللام وما زاد بلام ثانية وثالثة)",
+    "en": "radicals: fa, 'ayn, lam, second and third lam"
+   },
+   {
+    "ar": "الزائد (بلفظه)",
+    "en": "augment: by its own letter"
+   },
+   {
+    "ar": "المبدل من تاء الافتعال (بالتاء)",
+    "en": "substitute for the ta of ifti'al: by ta"
+   },
+   {
+    "ar": "المكرر للإلحاق أو لغيره (بما تقدمه)",
+    "en": "repeated letter: by the preceding scale letter"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الميزان الصرفي",
+  "quote": "ويعبر عَنْهَا بِالْفَاءِ وَالْعين وَاللَّام وَمَا زَاد بلام ثَانِيَة وثالثة ويعبر عَن الزَّائِد بِلَفْظِهِ إِلَّا الْمُبدل من تَاء الافتعال فَإِنَّهُ بِالتَّاءِ وَإِلَّا المكرر",
+  "science": "sarf",
+  "notes": "الوافية h43 same four cases."
+ },
+ {
+  "concept_ar": "ما يعرف به القلب",
+  "concept_en": "Means of recognising metathesis",
+  "criterion_ar": "الأدلة على القلب المكاني",
+  "criterion_en": "evidence by which metathesis is known",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الأصل",
+    "en": "the original form"
+   },
+   {
+    "ar": "أمثلة الاشتقاق",
+    "en": "derivational cognates"
+   },
+   {
+    "ar": "الصحة",
+    "en": "soundness of the letter"
+   },
+   {
+    "ar": "قلة الاستعمال",
+    "en": "rarity of use"
+   },
+   {
+    "ar": "أداء تركه إلى همزتين (عند الخليل)",
+    "en": "denial would yield two hamzas (al-Khalil)"
+   },
+   {
+    "ar": "أداء تركه إلى منع الصرف بغير علة",
+    "en": "denial would yield diptosy without cause"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "القلب المكاني",
+  "quote": "وَيعرف الْقلب بِأَصْلِهِ كناء يناء مَعَ النأي وبأمثلة اشتقاقه كالجاه وَالْحَادِي والقسي وبصحته كأيس وبقلة اسْتِعْمَاله كآرام وآدر وبأداء تَركه إِلَى همزتين",
+  "science": "sarf",
+  "notes": "الوافية h44 same six. khilaf on أشياء (لفعاء / أفعال / أفعاء)."
+ },
+ {
+  "concept_ar": "أحوال الأبنية",
+  "concept_en": "States of word-patterns",
+  "criterion_ar": "بحسب الغرض منها",
+  "criterion_en": "by the purpose the state serves",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "ما يكون للحاجة",
+    "en": "for need"
+   },
+   {
+    "ar": "ما يكون للتوسع",
+    "en": "for expansion"
+   },
+   {
+    "ar": "ما يكون للمجانسة",
+    "en": "for assimilation/harmony"
+   },
+   {
+    "ar": "ما يكون للاستثقال",
+    "en": "for lightening heaviness"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "أحوال الأبنية",
+  "quote": "وأحوال الْأَبْنِيَة قد تكون للْحَاجة كالماضي والمضارع ... وَقد تكون للتوسع كالمقصور والممدود وَذي الزِّيَادَة وَقد تكون للمجانسة كالإمالة وَقد تكون للاستثقال",
+  "science": "sarf",
+  "notes": "الوافية h49 phrases it disjunctively: إما لحاجة ... أو سعة ... أو لجناس ... أو دفع ثقل (kinds: الحاجة، السعة، الجناس، دفع الثقل). This four-way partition is the book's spine for all later chapters."
+ },
+ {
+  "concept_ar": "ما يكون للحاجة",
+  "concept_en": "States arising from need",
+  "criterion_ar": "ما ذكره الكتاب تحته",
+  "criterion_en": "the book's list",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الماضي",
+    "en": "past"
+   },
+   {
+    "ar": "المضارع",
+    "en": "present"
+   },
+   {
+    "ar": "الأمر",
+    "en": "imperative"
+   },
+   {
+    "ar": "اسم الفاعل",
+    "en": "active participle"
+   },
+   {
+    "ar": "اسم المفعول",
+    "en": "passive participle"
+   },
+   {
+    "ar": "الصفة المشبهة",
+    "en": "assimilated adjective"
+   },
+   {
+    "ar": "أفعل التفضيل",
+    "en": "elative"
+   },
+   {
+    "ar": "المصدر",
+    "en": "verbal noun"
+   },
+   {
+    "ar": "اسما الزمان والمكان",
+    "en": "nouns of time and place"
+   },
+   {
+    "ar": "الآلة",
+    "en": "instrument"
+   },
+   {
+    "ar": "المصغر",
+    "en": "diminutive"
+   },
+   {
+    "ar": "المنسوب",
+    "en": "relative adjective"
+   },
+   {
+    "ar": "الجمع",
+    "en": "plural"
+   },
+   {
+    "ar": "التقاء الساكنين",
+    "en": "meeting of two sukuns"
+   },
+   {
+    "ar": "الابتداء",
+    "en": "beginning"
+   },
+   {
+    "ar": "الوقف",
+    "en": "pause"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "أحوال الأبنية",
+  "quote": "قد تكون للْحَاجة كالماضي والمضارع وَالْأَمر وَاسم الْفَاعِل وَاسم الْمَفْعُول وَالصّفة المشبهة وَافْعل التَّفْضِيل والمصدر واسمي الزَّمَان وَالْمَكَان والآلة والمصغر والمنسوب وَالْجمع والتقاء الساكنين",
+  "science": "sarf",
+  "notes": "Given with كاف التمثيل, but the list matches the chapter sequence exactly. الوافية h49 same 16 (اسم الزمان and اسم المكان listed separately)."
+ },
+ {
+  "concept_ar": "ما يكون للتوسع",
+  "concept_en": "States arising from expansion",
+  "criterion_ar": "ما ذكره الكتاب تحته",
+  "criterion_en": "the book's list",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "المقصور",
+    "en": "maqsur"
+   },
+   {
+    "ar": "الممدود",
+    "en": "mamdud"
+   },
+   {
+    "ar": "ذو الزيادة",
+    "en": "augmented word"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "أحوال الأبنية",
+  "quote": "وَقد تكون للتوسع كالمقصور والممدود وَذي الزِّيَادَة",
+  "science": "sarf",
+  "notes": "الوافية: السعة kinds: القصر، المد، الزيادة."
+ },
+ {
+  "concept_ar": "ما يكون للمجانسة",
+  "concept_en": "States arising from harmony",
+  "criterion_ar": "ما ذكره الكتاب تحته",
+  "criterion_en": "the book's list",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الإمالة",
+    "en": "imala"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "أحوال الأبنية",
+  "quote": "وَقد تكون للمجانسة كالإمالة",
+  "science": "sarf",
+  "notes": "الوافية: الجناس kinds: الإمالة."
+ },
+ {
+  "concept_ar": "ما يكون للاستثقال",
+  "concept_en": "States arising from heaviness",
+  "criterion_ar": "ما ذكره الكتاب تحته",
+  "criterion_en": "the book's list",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "تخفيف الهمزة",
+    "en": "lightening the hamza"
+   },
+   {
+    "ar": "الإعلال",
+    "en": "i'lal"
+   },
+   {
+    "ar": "الإبدال",
+    "en": "ibdal"
+   },
+   {
+    "ar": "الإدغام",
+    "en": "idgham"
+   },
+   {
+    "ar": "الحذف",
+    "en": "elision"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "أحوال الأبنية",
+  "quote": "وَقد تكون للاستثقال كتخفيف الْهمزَة والإعلال والإبدال والإدغام والحذف",
+  "science": "sarf",
+  "notes": "الوافية: دفع الثقل kinds: same five."
+ },
+ {
+  "concept_ar": "الماضي (الثلاثي)",
+  "concept_en": "Past-tense triliteral verb",
+  "criterion_ar": "باعتبار التجرد والزيادة",
+  "criterion_en": "bare vs augmented",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الماضي الثلاثي المجرد",
+    "en": "bare triliteral past"
+   },
+   {
+    "ar": "الماضي المزيد فيه",
+    "en": "augmented past"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الماضي",
+  "quote": "للثلاثي الْمُجَرّد ثَلَاثَة أبنية فعل وَفعل وَفعل ... وللمزيد فِيهِ خَمْسَة وَعِشْرُونَ",
+  "science": "sarf",
+  "notes": "The quadriliteral verb gets its own chapter (بناء الفعل الرباعي). الوافية h50: أبنية الفعل الماضي kinds: المجرد، المزيد فيه."
+ },
+ {
+  "concept_ar": "الماضي الثلاثي المجرد",
+  "concept_en": "Bare triliteral past",
+  "criterion_ar": "بحسب حركة العين",
+  "criterion_en": "by vowel of the middle radical",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "فَعَلَ",
+    "en": "fa'ala"
+   },
+   {
+    "ar": "فَعِلَ",
+    "en": "fa'ila"
+   },
+   {
+    "ar": "فَعُلَ",
+    "en": "fa'ula"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الماضي",
+  "quote": "للثلاثي الْمُجَرّد ثَلَاثَة أبنية فعل وَفعل وَفعل نَحْو ضربه وَقَتله وَجلسَ وَقعد وشربه وومقه وَفَرح ووثق وكرم",
+  "science": "sarf",
+  "notes": "الوافية h50: أبنية تحصر في ثلاث ... ويلزم الثالث (فَعُلَ is always intransitive)."
+ },
+ {
+  "concept_ar": "الماضي المزيد فيه",
+  "concept_en": "Augmented past (triliteral)",
+  "criterion_ar": "باعتبار الإلحاق بالرباعي وعدمه",
+  "criterion_en": "by attachment (ilhaq) to a quadriliteral pattern or not",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الملحق بدحرج",
+    "en": "attached to dahraja"
+   },
+   {
+    "ar": "الملحق بتدحرج",
+    "en": "attached to tadahraja"
+   },
+   {
+    "ar": "الملحق باحرنجم",
+    "en": "attached to ihranjama"
+   },
+   {
+    "ar": "غير الملحق",
+    "en": "unattached"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الماضي",
+  "quote": "وللمزيد فِيهِ خَمْسَة وَعِشْرُونَ مُلْحق بدحرج ... مُلْحق بتدحرج ... وملحق باحرنجم ... وَغير مُلْحق",
+  "science": "sarf",
+  "notes": "6 + 7 + 2 + 10 patterns = 25. الوافية h50 names the groups by scale: الملحق بفعلل، الملحق بتفعلل، الملحق بافعنلل، غير الملحق. khilaf: استكان افتعل أو استفعل."
+ },
+ {
+  "concept_ar": "الملحق بدحرج",
+  "concept_en": "Patterns attached to dahraja",
+  "criterion_ar": "ما ذكره الكتاب تحته",
+  "criterion_en": "the book's list",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "شملل",
+    "en": "shamlala (fa'lala)"
+   },
+   {
+    "ar": "حوقل",
+    "en": "hawqala (faw'ala)"
+   },
+   {
+    "ar": "بيطر",
+    "en": "baytara (fay'ala)"
+   },
+   {
+    "ar": "جهور",
+    "en": "jahwara (fa'wala)"
+   },
+   {
+    "ar": "قلنس",
+    "en": "qalnasa (fa'nala)"
+   },
+   {
+    "ar": "قلسى",
+    "en": "qalsa (fa'la)"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الماضي",
+  "quote": "مُلْحق بدحرج نَحْو شملل وحوقل وبيطر وجهور وقلنس وقلسى",
+  "science": "sarf",
+  "notes": "Exhaustive as part of the count of twenty-five."
+ },
+ {
+  "concept_ar": "الملحق بتدحرج",
+  "concept_en": "Patterns attached to tadahraja",
+  "criterion_ar": "ما ذكره الكتاب تحته",
+  "criterion_en": "the book's list",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "تجلبب",
+    "en": "tajalbaba"
+   },
+   {
+    "ar": "تجورب",
+    "en": "tajawraba"
+   },
+   {
+    "ar": "تشيطن",
+    "en": "tashaytana"
+   },
+   {
+    "ar": "ترهوك",
+    "en": "tarahwaka"
+   },
+   {
+    "ar": "تمسكن",
+    "en": "tamaskana"
+   },
+   {
+    "ar": "تغافل",
+    "en": "taghafala"
+   },
+   {
+    "ar": "تكلم",
+    "en": "takallama"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الماضي",
+  "quote": "مُلْحق بتدحرج نَحْو تجلبب وتجورب وتشيطن وترهوك وتمسكن وتغافل وَتكلم",
+  "science": "sarf",
+  "notes": "Includes تفاعل and تفعّل among the forms attached to تدحرج."
+ },
+ {
+  "concept_ar": "الملحق باحرنجم",
+  "concept_en": "Patterns attached to ihranjama",
+  "criterion_ar": "ما ذكره الكتاب تحته",
+  "criterion_en": "the book's list",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "اقعنسس",
+    "en": "iq'ansasa"
+   },
+   {
+    "ar": "اسلنقى",
+    "en": "islanqa"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الماضي",
+  "quote": "وملحق باحرنجم نَحْو اقعنسس واسلنقى",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "غير الملحق (من الماضي المزيد فيه)",
+  "concept_en": "Unattached augmented past patterns",
+  "criterion_ar": "ما ذكره الكتاب تحته",
+  "criterion_en": "the book's list",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "أخرج",
+    "en": "af'ala"
+   },
+   {
+    "ar": "جرب",
+    "en": "fa''ala"
+   },
+   {
+    "ar": "قاتل",
+    "en": "fa'ala"
+   },
+   {
+    "ar": "انطلق",
+    "en": "infa'ala"
+   },
+   {
+    "ar": "اقتدر",
+    "en": "ifta'ala"
+   },
+   {
+    "ar": "استخرج",
+    "en": "istaf'ala"
+   },
+   {
+    "ar": "اشهاب",
+    "en": "if'alla"
+   },
+   {
+    "ar": "اشهب",
+    "en": "if'alla"
+   },
+   {
+    "ar": "اغدودن",
+    "en": "if'aw'ala"
+   },
+   {
+    "ar": "اعلوط",
+    "en": "if'awwala"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الماضي",
+  "quote": "وَغير مُلْحق نَحْو أخرج وجرب وَقَاتل وَانْطَلق واقتدر واستخرج واشهاب واشهب واغدودن واعلوط",
+  "science": "sarf",
+  "notes": "The ten unattached forms; with the fifteen attached forms they make the twenty-five."
+ },
+ {
+  "concept_ar": "معاني الصيغ",
+  "concept_en": "Meanings of the verb forms",
+  "criterion_ar": "بحسب الصيغة",
+  "criterion_en": "by verb form",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "فَعَلَ",
+    "en": "fa'ala"
+   },
+   {
+    "ar": "فَعِلَ",
+    "en": "fa'ila"
+   },
+   {
+    "ar": "فَعُلَ",
+    "en": "fa'ula"
+   },
+   {
+    "ar": "أفعل",
+    "en": "af'ala"
+   },
+   {
+    "ar": "فعّل",
+    "en": "fa''ala"
+   },
+   {
+    "ar": "فاعل",
+    "en": "fa'ala III"
+   },
+   {
+    "ar": "تفاعل",
+    "en": "tafa'ala"
+   },
+   {
+    "ar": "تفعّل",
+    "en": "tafa''ala"
+   },
+   {
+    "ar": "انفعل",
+    "en": "infa'ala"
+   },
+   {
+    "ar": "افتعل",
+    "en": "ifta'ala"
+   },
+   {
+    "ar": "استفعل",
+    "en": "istaf'ala"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "معاني الصيغ",
+  "quote": "فَفعل لمعان كَثِيرَة وَبَاب المغالبة يبْنى على فعلته أَفعلهُ بِالضَّمِّ",
+  "science": "sarf",
+  "notes": "In the Shafiya the meanings are given inside الماضي; the Wafiya gives them a chapter معاني الصيغ (h51) with kinds for each form. Forms like افعلّ، افعوعل، افعوّل get no meaning entry."
+ },
+ {
+  "concept_ar": "معاني فَعِلَ",
+  "concept_en": "Meanings of fa'ila",
+  "criterion_ar": "المعاني التي يكثر فيها",
+  "criterion_en": "semantic classes frequent on this form",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "العلل",
+    "en": "illnesses"
+   },
+   {
+    "ar": "الأحزان",
+    "en": "sorrows"
+   },
+   {
+    "ar": "أضدادها",
+    "en": "their opposites"
+   },
+   {
+    "ar": "الألوان",
+    "en": "colours"
+   },
+   {
+    "ar": "العيوب",
+    "en": "defects"
+   },
+   {
+    "ar": "الحلي",
+    "en": "adornments"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "الماضي",
+  "quote": "وَفعل يكثر فِيهِ الْعِلَل وَالْأَحْزَان وأضدادها كسقم وَمرض وبريء وحزن وَفَرح وتجيء الألوان والعيوب والحلي كلهَا عَلَيْهِ",
+  "science": "sarf",
+  "notes": "الوافية kinds: الأحزان، الأضداد، الأسقام، حلى الأبدان، العيوب، الألوان. فَعُلَ has one meaning only (أفعال الطبائع) and is intransitive."
+ },
+ {
+  "concept_ar": "معاني أفعل",
+  "concept_en": "Meanings of af'ala",
+  "criterion_ar": "المعاني التي تأتي لها الصيغة",
+  "criterion_en": "the senses the form carries",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "التعدية",
+    "en": "transitivisation"
+   },
+   {
+    "ar": "التعريض",
+    "en": "exposure"
+   },
+   {
+    "ar": "الصيرورة ذا كذا",
+    "en": "becoming possessed of"
+   },
+   {
+    "ar": "الوجود على صفة",
+    "en": "finding in a state"
+   },
+   {
+    "ar": "السلب",
+    "en": "removal"
+   },
+   {
+    "ar": "بمعنى فعل",
+    "en": "same as fa'ala"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "الماضي",
+  "quote": "وأفعل للتعدية غَالِبا نَحْو أجلسته وللتعريض نَحْو أبعته ولصيرورته ذَا كَذَا نَحْو أغد الْبَعِير ولوجوده على صفة نَحْو أحمدته وأبخلته وللسلب نَحْو أشكيته وَبِمَعْنى فعل",
+  "science": "sarf",
+  "notes": "غالبا marks the first as dominant. الوافية kinds: التعدية، التعريض، صار ذَا كَذَا، الوجدان على وصف، السلب."
+ },
+ {
+  "concept_ar": "معاني فعّل",
+  "concept_en": "Meanings of fa''ala",
+  "criterion_ar": "المعاني التي تأتي لها الصيغة",
+  "criterion_en": "the senses the form carries",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "التكثير",
+    "en": "intensity/plurality"
+   },
+   {
+    "ar": "التعدية",
+    "en": "transitivisation"
+   },
+   {
+    "ar": "السلب",
+    "en": "removal"
+   },
+   {
+    "ar": "بمعنى فعل",
+    "en": "same as fa'ala"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "الماضي",
+  "quote": "وَفعل للتكثير غَالِبا نَحْو غلقت وَقطعت وجولت وطوفت وَمَوْت المَال أَو للتعدية نَحْو فرحته وَمِنْه فسقته وللسلب نَحْو جلدت الْبَعِير وقردته وَبِمَعْنى فعل",
+  "science": "sarf",
+  "notes": "الوافية kinds: التكثير، التعدي، السلب."
+ },
+ {
+  "concept_ar": "معاني فاعل",
+  "concept_en": "Meanings of fa'ala (form III)",
+  "criterion_ar": "المعاني التي تأتي لها الصيغة",
+  "criterion_en": "the senses the form carries",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "المشاركة",
+    "en": "participation"
+   },
+   {
+    "ar": "بمعنى فعّل",
+    "en": "same as fa''ala"
+   },
+   {
+    "ar": "بمعنى فَعَلَ",
+    "en": "same as fa'ala"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "الماضي",
+  "quote": "وفاعل لنسبة أَصله إِلَى أحد الْأَمريْنِ مُتَعَلقا بِالْآخرِ للمشاركة صَرِيحًا فَيَجِيء الْعَكْس ضمنا نَحْو ضاربته وشاركته",
+  "science": "sarf",
+  "notes": "Shafiya gives only المشاركة; the extra two members are the Wafiya's kinds list (h51)."
+ },
+ {
+  "concept_ar": "معاني تفاعل",
+  "concept_en": "Meanings of tafa'ala",
+  "criterion_ar": "المعاني التي تأتي لها الصيغة",
+  "criterion_en": "the senses the form carries",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "المشاركة بين أمرين فصاعدا",
+    "en": "participation of two or more"
+   },
+   {
+    "ar": "إظهار أن أصله حاصل وهو منتف",
+    "en": "feigning a state"
+   },
+   {
+    "ar": "بمعنى فَعَلَ",
+    "en": "same as fa'ala"
+   },
+   {
+    "ar": "مطاوعة فاعل",
+    "en": "reflexive of fa'ala III"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "الماضي",
+  "quote": "وتفاعل لمشاركة أَمريْن فَصَاعِدا فِي اصله صَرِيحًا نَحْو تشاركا ... وليدل على أَن الْفَاعِل أظهر أَن أَصله حَاصِل لَهُ وَهُوَ مُنْتَفٍ نَحْو تجاهل وتغافل",
+  "science": "sarf",
+  "notes": "Last two members from the Wafiya kinds: اشتراك الأمرين، إظهار أمر انتفى، بمعنى فَعَلَ، مطاوعة فاعل."
+ },
+ {
+  "concept_ar": "معاني تفعّل",
+  "concept_en": "Meanings of tafa''ala",
+  "criterion_ar": "المعاني التي تأتي لها الصيغة",
+  "criterion_en": "the senses the form carries",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "مطاوعة فعّل",
+    "en": "reflexive of fa''ala"
+   },
+   {
+    "ar": "التكلف",
+    "en": "affectation"
+   },
+   {
+    "ar": "الاتخاذ",
+    "en": "adoption"
+   },
+   {
+    "ar": "التجنب",
+    "en": "avoidance"
+   },
+   {
+    "ar": "العمل المتكرر في مهلة",
+    "en": "repeated gradual action"
+   },
+   {
+    "ar": "بمعنى استفعل",
+    "en": "same as istaf'ala"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "الماضي",
+  "quote": "وَتفعل لمطاوعة فعل نَحْو كَسرته فتكسر وللتكلف نَحْو تشجع وتحلم وللاتخاذ نَحْو توسد وللتجنب نَحْو تأثم وتحرج وللعمل المتكرر فِي مهلة نَحْو تجرعته وَبِمَعْنى استفعل",
+  "science": "sarf",
+  "notes": "الوافية kinds: المطاوعة، التكلف، الاتخاذ، الاجتناب، العمل المكرر في مهلة، بمعنى الاستفعال."
+ },
+ {
+  "concept_ar": "معاني انفعل",
+  "concept_en": "Meanings of infa'ala",
+  "criterion_ar": "ما يطاوعه",
+  "criterion_en": "which form it is the reflexive of",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "مطاوعة فَعَلَ",
+    "en": "reflexive of fa'ala"
+   },
+   {
+    "ar": "مطاوعة أفعل (قليلا)",
+    "en": "reflexive of af'ala (rare)"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "الماضي",
+  "quote": "وانفعل لَازم مُطَاوع فعل نَحْو كَسرته فانكسر وَقد جَاءَ مُطَاوع افْعَل محو اسفقته فانسفق وأزعجته فانزعج قَلِيلا وَيخْتَص بالعلاج والتأثير",
+  "science": "sarf",
+  "notes": "Restricted to العلاج والتأثير, hence انعدم is an error."
+ },
+ {
+  "concept_ar": "معاني افتعل",
+  "concept_en": "Meanings of ifta'ala",
+  "criterion_ar": "المعاني التي تأتي لها الصيغة",
+  "criterion_en": "the senses the form carries",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "المطاوعة",
+    "en": "reflexive"
+   },
+   {
+    "ar": "الاتخاذ",
+    "en": "adoption"
+   },
+   {
+    "ar": "المفاعلة",
+    "en": "reciprocity"
+   },
+   {
+    "ar": "التصرف",
+    "en": "exertion"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "الماضي",
+  "quote": "وافتعل للمطاوعة غَالِبا نَحْو غممته فَاغْتَمَّ وللاتخاذ نَحْو اشتوى وللمفاعلة نَحْو اجتوروا واختصموا وللتصرف نَحْو اكْتسب",
+  "science": "sarf",
+  "notes": "الوافية kinds: المطاوعة، الاتخاذ، بمعنى تفاعل، التصرف."
+ },
+ {
+  "concept_ar": "معاني استفعل",
+  "concept_en": "Meanings of istaf'ala",
+  "criterion_ar": "المعاني التي تأتي لها الصيغة",
+  "criterion_en": "the senses the form carries",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "السؤال",
+    "en": "requesting"
+   },
+   {
+    "ar": "التحول",
+    "en": "transformation"
+   },
+   {
+    "ar": "بمعنى فعل",
+    "en": "same as fa'ala"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "الماضي",
+  "quote": "واستفعل للسؤال غَالِبا إِمَّا صَرِيحًا نَحْو استكتبته أَو تَقْديرا نَحْو استخرجته وللتحول نَحْو استحجر الطين وَبِمَعْنى فعل نَحْو قر وَاسْتقر",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "السؤال في استفعل",
+  "concept_en": "Requesting sense of istaf'ala",
+  "criterion_ar": "صراحة الطلب أو تقديره",
+  "criterion_en": "explicit vs implied request",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "صريحا",
+    "en": "explicit"
+   },
+   {
+    "ar": "تقديرا",
+    "en": "implied"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الماضي",
+  "quote": "واستفعل للسؤال غَالِبا إِمَّا صَرِيحًا نَحْو استكتبته أَو تَقْديرا نَحْو استخرجته",
+  "science": "sarf",
+  "notes": "إما ... أو. الوافية: السؤال kinds: صريح، غير صريح."
+ },
+ {
+  "concept_ar": "الفعل الرباعي",
+  "concept_en": "Quadriliteral verb",
+  "criterion_ar": "باعتبار التجرد والزيادة",
+  "criterion_en": "bare vs augmented",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الرباعي المجرد (بناء واحد)",
+    "en": "bare, one pattern"
+   },
+   {
+    "ar": "الرباعي المزيد فيه (ثلاثة)",
+    "en": "augmented, three patterns"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "بناء الفعل الرباعي",
+  "quote": "وللرباعي الْمُجَرّد بِنَاء وَاحِد نَحْو دحرجته ودربخ أَي ذل وللمزيد فِيهِ ثَلَاثَة",
+  "science": "sarf",
+  "notes": "الوافية h52: أبنية الفعل الرباعي kinds: الْمُجَرّد، الْمَزِيد فِيهِ."
+ },
+ {
+  "concept_ar": "الفعل الرباعي المزيد فيه",
+  "concept_en": "Augmented quadriliteral verb",
+  "criterion_ar": "أبنيته",
+  "criterion_en": "its patterns",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "تدحرج",
+    "en": "tafa'lala"
+   },
+   {
+    "ar": "احرنجم",
+    "en": "if'anlala"
+   },
+   {
+    "ar": "اقشعر",
+    "en": "if'alalla"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "بناء الفعل الرباعي",
+  "quote": "وللمزيد فِيهِ ثَلَاثَة نَحْو تدحرج واحرنجم واقشعر وَهِي لَازِمَة",
+  "science": "sarf",
+  "notes": "All three are intransitive. الوافية kinds: افعلّ، افعنلل، تفعلل."
+ },
+ {
+  "concept_ar": "المضارع",
+  "concept_en": "Present-tense verb (vowel of its middle radical)",
+  "criterion_ar": "بحسب بناء ماضيه",
+  "criterion_en": "by the pattern of its past tense",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "مضارع فَعَلَ",
+    "en": "of fa'ala"
+   },
+   {
+    "ar": "مضارع فَعِلَ",
+    "en": "of fa'ila"
+   },
+   {
+    "ar": "مضارع فَعُلَ",
+    "en": "of fa'ula"
+   },
+   {
+    "ar": "مضارع غير المجرد",
+    "en": "of the augmented verb"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "المضارع",
+  "quote": "فَإِن يكن مُجَردا على فعل تضم عينه وتكسر مثل حل ... وَإِن يكن مَاض على وزن فعل بِالْكَسْرِ تفتح عينه ... وَإِن يكن غير مُجَرّد مضى فَكسر مَا قبل الْأَخير",
+  "science": "sarf",
+  "notes": "Wafiya h53 kinds. The Shafiya only states المضارع بزيادة حرف المضارعة على الماضي."
+ },
+ {
+  "concept_ar": "حروف المضارعة",
+  "concept_en": "Present-tense prefixes",
+  "criterion_ar": "الحروف التي يبدأ بها المضارع",
+  "criterion_en": "the prefix letters",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الهمزة",
+    "en": "hamza"
+   },
+   {
+    "ar": "التاء",
+    "en": "ta"
+   },
+   {
+    "ar": "الياء",
+    "en": "ya"
+   },
+   {
+    "ar": "النون",
+    "en": "nun"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "المضارع",
+  "quote": "يُزَاد فِي فعل مضارع على ماضيه حرف من أتين أَولا",
+  "science": "sarf",
+  "notes": "Wafiya h53: the mnemonic أتين decoded into its four letters."
+ },
+ {
+  "concept_ar": "مضارع فَعَلَ",
+  "concept_en": "Present of fa'ala",
+  "criterion_ar": "بحسب حركة العين",
+  "criterion_en": "by vowel of the middle radical",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "يفعُل (بالضم)",
+    "en": "yaf'ul"
+   },
+   {
+    "ar": "يفعِل (بالكسر)",
+    "en": "yaf'il"
+   },
+   {
+    "ar": "يفعَل (بالفتح مع حرف الحلق)",
+    "en": "yaf'al with a guttural second or third radical"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "المضارع",
+  "quote": "فَإِن يكن مُجَردا على فعل تضم عينه وتكسر مثل حل وَالْفَتْح جَاءَ فِي حُرُوف الْحلق فِي عين أَو لَام كمنع محق",
+  "science": "sarf",
+  "notes": "Wafiya h53."
+ },
+ {
+  "concept_ar": "الصفة المشبهة",
+  "concept_en": "Assimilated adjective",
+  "criterion_ar": "بحسب بناء الفعل الذي تؤخذ منه",
+  "criterion_en": "by the pattern of the source verb",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "من فَعِلَ (فَعِل غالبا؛ الألوان والعيوب والحلي على أفعل)",
+    "en": "from fa'ila: fa'il, or af'al for colours/defects/adornments"
+   },
+   {
+    "ar": "من فَعُلَ (فعيل غالبا)",
+    "en": "from fa'ula: fa'il mostly"
+   },
+   {
+    "ar": "من فَعَلَ (قليل)",
+    "en": "from fa'ala: rare"
+   },
+   {
+    "ar": "فعلان (من الجميع للجوع والعطش وضدهما)",
+    "en": "fa'lan from all three for hunger/thirst"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الصفة المشبهة",
+  "quote": "من نَحْو فَرح على فَرح غَالِبا ... وَمن الألوان والعيوب والحلي على أفعل وَمن نَحْو كرم على كريم غَالِبا",
+  "science": "sarf",
+  "notes": "الوافية h55 kinds: من فَعِلَ، من فَعُلَ، من فَعَلَ، فعلان."
+ },
+ {
+  "concept_ar": "أوزان الصفة المشبهة من فَعُلَ",
+  "concept_en": "Patterns of the assimilated adjective from fa'ula",
+  "criterion_ar": "ما سمع من أوزانها",
+  "criterion_en": "attested patterns",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "قريب (فعيل)",
+    "en": "fa'il"
+   },
+   {
+    "ar": "جبان (فعال)",
+    "en": "fa'al"
+   },
+   {
+    "ar": "جنب (فُعُل)",
+    "en": "fu'ul"
+   },
+   {
+    "ar": "خشن (فَعِل)",
+    "en": "fa'il"
+   },
+   {
+    "ar": "صعب (فَعْل)",
+    "en": "fa'l"
+   },
+   {
+    "ar": "صلب (فُعْل)",
+    "en": "fu'l"
+   },
+   {
+    "ar": "حسن (فَعَل)",
+    "en": "fa'al"
+   },
+   {
+    "ar": "شجاع (فُعَال)",
+    "en": "fu'al"
+   },
+   {
+    "ar": "وقور (فَعُول)",
+    "en": "fa'ul"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "الصفة المشبهة",
+  "quote": "ويغلب الْقَرِيب من بَاب قرب وَقد أَتَى على جبان وجنب وخشن صَعب وصلب وَحسن مثل شُجَاع ووقور اطْمَأَن",
+  "science": "sarf",
+  "notes": "Wafiya h55 only."
+ },
+ {
+  "concept_ar": "المصدر",
+  "concept_en": "Verbal noun",
+  "criterion_ar": "بحسب نوع الفعل: مجرد ثلاثي أو غيره",
+  "criterion_en": "by verb class: bare triliteral vs augmented/quadriliteral",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "مصدر الثلاثي المجرد (كثير، سماعي)",
+    "en": "of the bare triliteral: many, by hearing"
+   },
+   {
+    "ar": "مصدر المزيد فيه والرباعي (قياس)",
+    "en": "of augmented and quadriliteral verbs: regular"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "المصدر",
+  "quote": "والمزيد فِيهِ والرباعي قِيَاس فنحو أكْرم على إكرام وَنَحْو كرم على تكريم وتكرمة",
+  "science": "sarf",
+  "notes": "الوافية h56 lists eight topic kinds under المصدر."
+ },
+ {
+  "concept_ar": "مصدر فَعَلَ",
+  "concept_en": "Masdar of fa'ala",
+  "criterion_ar": "بحسب معنى الفعل ولزومه وتعديه",
+  "criterion_en": "by the verb's meaning class and transitivity",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "اللازم على فعول",
+    "en": "intransitive: fu'ul"
+   },
+   {
+    "ar": "المتعدي على فعل",
+    "en": "transitive: fa'l"
+   },
+   {
+    "ar": "الصنائع على فعالة",
+    "en": "crafts: fi'ala"
+   },
+   {
+    "ar": "الاضطراب على فعلان",
+    "en": "agitation: fa'alan"
+   },
+   {
+    "ar": "الأصوات (والداء) على فعال",
+    "en": "sounds and disease: fu'al"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "المصدر",
+  "quote": "الْغَالِب فِي فعل اللَّازِم نَحْو ركع على رُكُوع وَفِي الْمُتَعَدِّي نَحْو ضرب على ضرب وَفِي الصَّنَائِع وَنَحْوهَا نَحْو كتب على كِتَابَة وَفِي الِاضْطِرَاب نَحْو خَفق على خفقان وَفِي الْأَصْوَات",
+  "science": "sarf",
+  "notes": "الغالب only. khilaf الفراء: فعلا للحجاز وفعولا لنجد. الوافية kinds: فعول، فعل، فعالة، فعلان، فعال."
+ },
+ {
+  "concept_ar": "مصدر فَعِلَ",
+  "concept_en": "Masdar of fa'ila",
+  "criterion_ar": "بحسب لزومه وتعديه ومعناه",
+  "criterion_en": "by transitivity and meaning class",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "اللازم على فَعَل",
+    "en": "intransitive: fa'al"
+   },
+   {
+    "ar": "المتعدي على فَعْل",
+    "en": "transitive: fa'l"
+   },
+   {
+    "ar": "الألوان والعيوب والحلي على فُعْلة",
+    "en": "colours/defects/adornments: fu'la"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "المصدر",
+  "quote": "وَفعل فِي لَازم من فعلا وَفِي المعدى الْفِعْل مثل جهلا فعلة فِي الألوان والعيوب وَفِي الحلى كبلجة المحبوب",
+  "science": "sarf",
+  "notes": "Wafiya h56 only."
+ },
+ {
+  "concept_ar": "مصدر فَعُلَ",
+  "concept_en": "Masdar of fa'ula",
+  "criterion_ar": "أوزانه",
+  "criterion_en": "its patterns",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "فعالة",
+    "en": "fa'ala"
+   },
+   {
+    "ar": "فعولة",
+    "en": "fu'ula"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "المصدر",
+  "quote": "فعالة فعولة فِي فعلا وَعظم مَعَ كرم قد نقلا",
+  "science": "sarf",
+  "notes": "Wafiya h56 only; عظم and كرم are transmitted exceptions."
+ },
+ {
+  "concept_ar": "أبنية مصدر الثلاثي المجرد",
+  "concept_en": "Patterns of the bare triliteral masdar",
+  "criterion_ar": "ما فشا من أوزانه",
+  "criterion_en": "the common attested patterns",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "قتل",
+    "en": "fa'l"
+   },
+   {
+    "ar": "فسق",
+    "en": "fi'l"
+   },
+   {
+    "ar": "شغل",
+    "en": "fu'l"
+   },
+   {
+    "ar": "رحمة",
+    "en": "fa'la"
+   },
+   {
+    "ar": "محنة",
+    "en": "fi'la"
+   },
+   {
+    "ar": "دهمة",
+    "en": "fu'la"
+   },
+   {
+    "ar": "دعوى",
+    "en": "fa'la (alif)"
+   },
+   {
+    "ar": "ذكرى",
+    "en": "fi'la (alif)"
+   },
+   {
+    "ar": "ليان",
+    "en": "fa'al"
+   },
+   {
+    "ar": "بشرى",
+    "en": "fu'la (alif)"
+   },
+   {
+    "ar": "حرمان",
+    "en": "fi'lan"
+   },
+   {
+    "ar": "غفران",
+    "en": "fu'lan"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "المصدر",
+  "quote": "أبنية الْمصدر فِي الْمُجَرّد من الثلاثي فَشَتْ فلتعدد قتل وَفسق ثمَّ شغل رَحمَه ومحنة من بعْدهَا ودهمه دَعْوَى وذكرى بعْدهَا ليان بشرى وحرمان كَمَا غفران",
+  "science": "sarf",
+  "notes": "Wafiya h56; the file's excerpt ends with 'and so on'."
+ },
+ {
+  "concept_ar": "مصدر المزيد فيه",
+  "concept_en": "Masdar of augmented verbs",
+  "criterion_ar": "بحسب الصيغة",
+  "criterion_en": "by verb form",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "أفعل → إفعال",
+    "en": "af'ala: if'al"
+   },
+   {
+    "ar": "فعّل → تفعيل وتفعلة (وفعّال)",
+    "en": "fa''ala: taf'il, taf'ila, fi''al"
+   },
+   {
+    "ar": "فاعل → فعال ومفاعلة",
+    "en": "fa'ala III: fi'al, mufa'ala"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "المصدر",
+  "quote": "يُقَاس فِي الْمَزِيد والرباعي فنحو أَجمعت على إِجْمَاع فعلت تفعيلا بِهِ وتفعله وَجَاء كَذَّاب مَعَ الْكذَّاب لَهُ والتزموا التعويض فِي الإجازه توصية كَذَاك واستجازه",
+  "science": "sarf",
+  "notes": "Wafiya h56. Compensation (التعويض) obligatory in إجازة، توصية، استجازة."
+ },
+ {
+  "concept_ar": "المصدر الميمي",
+  "concept_en": "Mim-prefixed masdar",
+  "criterion_ar": "بحسب نوع الفعل",
+  "criterion_en": "by verb class",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "من الثلاثي المجرد على مفعل",
+    "en": "from the bare triliteral: maf'al"
+   },
+   {
+    "ar": "من غيره على زنة المفعول",
+    "en": "from other verbs: passive-participle pattern"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "المصدر الميمي",
+  "quote": "وَيَجِيء الْمصدر من الثلاثي الْمُجَرّد أَيْضا على مفعل قِيَاسا مطردا ك مقتل ومضرب ... وَمن غَيره جَاءَ على زنة الْمَفْعُول ك مخرج ومستخرج",
+  "science": "sarf",
+  "notes": "khilaf: مكرم ومعون نادران حتى جعلهما الفراء جمعا."
+ },
+ {
+  "concept_ar": "ما جاء عليه المصدر قليلا",
+  "concept_en": "Rare masdar patterns",
+  "criterion_ar": "درجة القلة",
+  "criterion_en": "degree of rarity",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الميسور والمفتون والمعسور (قليل)",
+    "en": "maysur, maftun, ma'sur: rare"
+   },
+   {
+    "ar": "الكاذبة والعافية والباقية والعاقبة (أقل)",
+    "en": "kadhiba, 'afiya, baqiya, 'aqiba: rarer"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "المصدر",
+  "quote": "وَقل فِي المصادر الميسور وَمثله الْمفْتُون والمعسور أقل من ذَلِك مثل الكاذبه عَافِيَة بَاقِيَة كالعاقبة",
+  "science": "sarf",
+  "notes": "Wafiya h56 only."
+ },
+ {
+  "concept_ar": "اسما المرة والهيئة",
+  "concept_en": "Nouns of single instance and of manner",
+  "criterion_ar": "بحسب الدلالة على المرة أو النوع",
+  "criterion_en": "whether denoting one instance or the manner",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "اسم المرة (فعلة بالفتح)",
+    "en": "noun of instance: fa'la"
+   },
+   {
+    "ar": "اسم الهيئة / النوع (فعلة بالكسر)",
+    "en": "noun of manner: fi'la"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "اسما المرة والهيئة",
+  "quote": "وَمرَّة الْمُجَرّد الثلاثي إِن يخل عَن تَاء لَدَى الإحداث فعلة بِالْفَتْح كَمثل قَتله ونوعه بِالْكَسْرِ نَحْو قَتله",
+  "science": "sarf",
+  "notes": "The Shafiya has only اسم المرة (h19); the Wafiya adds the noun of manner (h57)."
+ },
+ {
+  "concept_ar": "اسم المرة",
+  "concept_en": "Noun of single instance",
+  "criterion_ar": "بحسب نوع الفعل",
+  "criterion_en": "by verb class",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "من الثلاثي المجرد مما لا تاء فيه (فعلة)",
+    "en": "from a bare triliteral whose masdar lacks ta: fa'la"
+   },
+   {
+    "ar": "ما عداه (المصدر المستعمل بزيادة التاء)",
+    "en": "otherwise: the masdar in use plus ta"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "اسم المرة",
+  "quote": "والمرة من الثلاثي الْمُجَرّد مِمَّا لَا تَاء فِيهِ على فعلة نَحْو ضَرْبَة وقتلة وَمَا عداهُ على الْمصدر الْمُسْتَعْمل نَحْو إناخة فَإِن لم تكن تَاء زدتها",
+  "science": "sarf",
+  "notes": "الوافية: اسم المرة kinds: من الثلاثي، من غيره."
+ },
+ {
+  "concept_ar": "أسماء الزمان والمكان",
+  "concept_en": "Nouns of time and place",
+  "criterion_ar": "بحسب حركة عين المضارع واعتلال الفعل وزيادته",
+  "criterion_en": "by vowel of the present's middle radical, weakness, and augmentation",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "من مفتوح العين أو مضمومها والمنقوص: مفعَل",
+    "en": "from yaf'al/yaf'ul and final-weak: maf'al"
+   },
+   {
+    "ar": "من مكسورها والمثال: مفعِل",
+    "en": "from yaf'il and initial-weak: maf'il"
+   },
+   {
+    "ar": "من غير المجرد: صيغة المفعول",
+    "en": "from augmented verbs: passive-participle form"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "أسماء الزمان والمكان",
+  "quote": "أَسمَاء الزَّمَان وَالْمَكَان مِمَّا مضارعه مَفْتُوح الْعين أَو مضمومها وَمن المنقوص على مفعل نَحْو مشرب ومقتل ومرمى وَمن مكسورها والمثال على مفعل نَحْو مضرب وموعد",
+  "science": "sarf",
+  "notes": "Third member from الوافية h58 (واسمهما فِيمَا سوى الْمُجَرّد بِصِيغَة الْمَفْعُول)."
+ },
+ {
+  "concept_ar": "اسم الآلة",
+  "concept_en": "Noun of instrument",
+  "criterion_ar": "أوزانه",
+  "criterion_en": "its patterns",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "مفعل",
+    "en": "mif'al"
+   },
+   {
+    "ar": "مفعال",
+    "en": "mif'al (long)"
+   },
+   {
+    "ar": "مفعلة",
+    "en": "mif'ala"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "اسم الالة",
+  "quote": "الْآلَة على مفعل ومفعال ومفعلة ك المحلب والمفتاح والمكسحة",
+  "science": "sarf",
+  "notes": "الوافية h59 same three."
+ },
+ {
+  "concept_ar": "أبنية المصغر",
+  "concept_en": "Patterns of the diminutive",
+  "criterion_ar": "عدد الحروف",
+  "criterion_en": "by letter count",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "فعيل",
+    "en": "fu'ayl"
+   },
+   {
+    "ar": "فعيعل",
+    "en": "fu'ay'il"
+   },
+   {
+    "ar": "فعيعيل",
+    "en": "fu'ay'il (long)"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "التصغير",
+  "quote": "وَلَا يُزَاد على أَرْبَعَة فَلذَلِك لم يَجِيء فِي غَيرهَا إِلَّا فعيل وفعيعل وفعيعيل",
+  "science": "sarf",
+  "notes": "الوافية h60: فحده فعيل أَو فعيعل ثمَّ فعيعيل."
+ },
+ {
+  "concept_ar": "ما لا يكسر ما بعد ياء التصغير قبله",
+  "concept_en": "Exceptions to kasra after the diminutive ya",
+  "criterion_ar": "ما استثناه الكتاب",
+  "criterion_en": "the book's exception list",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "تاء التأنيث",
+    "en": "feminine ta"
+   },
+   {
+    "ar": "ألفا التأنيث",
+    "en": "the two feminine alifs"
+   },
+   {
+    "ar": "الألف والنون المشبهتان بهما",
+    "en": "alif-nun resembling them"
+   },
+   {
+    "ar": "ألف أفعال جمعا",
+    "en": "alif of the plural af'al"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "التصغير",
+  "quote": "وَيكسر مَا بعْدهَا فِي الْأَرْبَعَة إِلَّا فِي تَاء التَّأْنِيث وَألْفي التَّأْنِيث وَالْألف وَالنُّون المشبهتين بهما وَألف أَفعَال جمعا",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "التصغير (أنواعه)",
+  "concept_en": "Kinds of diminutive",
+  "criterion_ar": "بحسب جريانه على القياس وتمكن الاسم",
+  "criterion_en": "regular vs truncated vs indeclinable vs irregular",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "تصغير المتمكن القياسي",
+    "en": "regular diminutive of declinable nouns"
+   },
+   {
+    "ar": "تصغير الترخيم",
+    "en": "truncated diminutive"
+   },
+   {
+    "ar": "تصغير الإشارة والموصول (غير المتمكن)",
+    "en": "diminutive of demonstratives and relatives"
+   },
+   {
+    "ar": "شواذ التصغير",
+    "en": "irregular diminutives"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "التصغير",
+  "quote": "وتصغير التَّرْخِيم تحذف مِنْهُ كل الزَّوَائِد ثمَّ يصغر ك حميد فِي أَحْمد ... وخولف بِالْإِشَارَةِ والموصول",
+  "science": "sarf",
+  "notes": "Inferred from the chapter's sub-rules; الوافية h60 lists 13 topic kinds under المصغر (including شواذ التصغير، تصغير غير المتمكن)."
+ },
+ {
+  "concept_ar": "ما رفض تصغيره",
+  "concept_en": "What is not diminished",
+  "criterion_ar": "ما رفضه العرب",
+  "criterion_en": "the rejected list",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الضمائر",
+    "en": "pronouns"
+   },
+   {
+    "ar": "أين",
+    "en": "ayna"
+   },
+   {
+    "ar": "متى",
+    "en": "mata"
+   },
+   {
+    "ar": "من",
+    "en": "man"
+   },
+   {
+    "ar": "ما",
+    "en": "ma"
+   },
+   {
+    "ar": "حيث",
+    "en": "haythu"
+   },
+   {
+    "ar": "منذ",
+    "en": "mundhu"
+   },
+   {
+    "ar": "مع",
+    "en": "ma'a"
+   },
+   {
+    "ar": "غير",
+    "en": "ghayr"
+   },
+   {
+    "ar": "حسبك",
+    "en": "hasbuka"
+   },
+   {
+    "ar": "الاسم عاملا عمل الفعل",
+    "en": "a noun governing like a verb"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "التصغير",
+  "quote": "ورفضوا تَصْغِير الضمائر وَنَحْو أَيْن وَمَتى وَمن وَمَا وَحَيْثُ ومنذ وَمَعَ وَغير وحسبك وَالِاسْم عَاملا عمل الْفِعْل",
+  "science": "sarf",
+  "notes": "الوافية h60: الضمائر والظرف واسم الشرط والنظائر."
+ },
+ {
+  "concept_ar": "تصغير جمع الكثرة",
+  "concept_en": "Diminutive of the plural of multitude",
+  "criterion_ar": "طريقا تصغيره",
+  "criterion_en": "the two procedures",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "رده إلى جمع قلته فيصغر",
+    "en": "reduce to its plural of paucity, then diminish"
+   },
+   {
+    "ar": "رده إلى واحده فيصغر ثم يجمع جمع السلامة",
+    "en": "reduce to its singular, diminish, then sound plural"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "التصغير",
+  "quote": "وَيرد جمع الْكَثْرَة لَا اسْم الْجمع إِلَى جمع قلته فيصغر نَحْو غليمة فِي غلْمَان إو إِلَى واحده فيصغر ثمَّ يجمع جمع السَّلامَة",
+  "science": "sarf",
+  "notes": "Presupposes the paucity/multitude distinction and the exclusion of اسم الجمع."
+ },
+ {
+  "concept_ar": "المنسوب إليه",
+  "concept_en": "Base of the nisba (shape of the noun)",
+  "criterion_ar": "بحسب آخر الاسم وبنيته",
+  "criterion_en": "by the noun's ending and structure",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "قياس النسب (ما لا تغيير فيه)",
+    "en": "regular cases"
+   },
+   {
+    "ar": "ما آخره ألف",
+    "en": "ending in alif"
+   },
+   {
+    "ar": "ما آخره ياء",
+    "en": "ending in ya"
+   },
+   {
+    "ar": "ما آخره واو أو ياء ساكن ما قبلها",
+    "en": "ending in waw/ya after sukun"
+   },
+   {
+    "ar": "ما آخره ياء قبلها حرف علة",
+    "en": "ya after a weak letter"
+   },
+   {
+    "ar": "ما آخره ياء مشددة بعد ثلاثة",
+    "en": "doubled ya after three letters"
+   },
+   {
+    "ar": "ما آخره همزة بعد مدة",
+    "en": "hamza after a long vowel"
+   },
+   {
+    "ar": "ما آخره واو أو ياء بعد ألف",
+    "en": "waw/ya after alif"
+   },
+   {
+    "ar": "بنات الحرفين",
+    "en": "biliteral nouns"
+   },
+   {
+    "ar": "المركب",
+    "en": "compounds"
+   },
+   {
+    "ar": "الجمع",
+    "en": "plurals"
+   },
+   {
+    "ar": "النسب بغير ياء",
+    "en": "nisba without ya"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "النسب",
+  "quote": "الْمَنْسُوب الملحق آخِره يَاء مُشَدّدَة لتدل على نسبته إِلَى الْمُجَرّد عَنْهَا وَقِيَاسه حذف تَاء التَّأْنِيث مُطلقًا وَزِيَادَة التَّثْنِيَة وَالْجمع",
+  "science": "sarf",
+  "notes": "Partition taken from the Wafiya's kinds list (h61); the Shafiya treats فعيلة وفعولة, ما كان على حرفين, المركب, المضاف, الجمع, فعّال, فاعل."
+ },
+ {
+  "concept_ar": "ما يحذف للنسب قياسا",
+  "concept_en": "What is regularly dropped before the nisba ya",
+  "criterion_ar": "ما ذكره الكتاب",
+  "criterion_en": "the book's list",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "تاء التأنيث",
+    "en": "feminine ta"
+   },
+   {
+    "ar": "زيادة التثنية والجمع (إلا علما أعرب بالحركات)",
+    "en": "dual and plural endings, unless a proper name declined by vowels"
+   },
+   {
+    "ar": "ياء فعيلة",
+    "en": "ya of fa'ila"
+   },
+   {
+    "ar": "واو فعولة",
+    "en": "waw of fa'ula"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "النسب",
+  "quote": "وَقِيَاسه حذف تَاء التَّأْنِيث مُطلقًا وَزِيَادَة التَّثْنِيَة وَالْجمع إِلَّا علما قد أعرب بالحركات ... وتحذف الْيَاء وَالْوَاو من فعيلة وفعولة",
+  "science": "sarf",
+  "notes": "Conditions for فعيلة/فعولة: صحة العين ونفي التضعيف. khilaf on عدوة (المبرد/سيبويه)."
+ },
+ {
+  "concept_ar": "النسب إلى المضاف",
+  "concept_en": "Nisba of an annexed compound",
+  "criterion_ar": "أي الجزأين هو المقصود",
+  "criterion_en": "which element is primarily intended",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الثاني مقصود أصلا (ابن الزبير → زبيري)",
+    "en": "second term intended: nisba from it"
+   },
+   {
+    "ar": "غيره (عبد مناف → عبدي)",
+    "en": "otherwise: nisba from the first"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "النسب",
+  "quote": "والمضاف إِن كَانَ الثَّانِي مَقْصُودا أصلا كَابْن الزبير وَأبي عَمْرو قيل زبيري وعمري وَإِن كَانَ ك عبد منَاف وامرئ الْقَيْس قيل عَبدِي ومرئي",
+  "science": "sarf",
+  "notes": "Contrast المركب (غير الإضافي) which always takes the nisba from its first part."
+ },
+ {
+  "concept_ar": "النسب إلى ما آخره ألف",
+  "concept_en": "Nisba of nouns ending in alif",
+  "criterion_ar": "بحسب موضع الألف وأصلها",
+  "criterion_en": "by position of the alif and its origin",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "ثالثة (تقلب واوا)",
+    "en": "third: becomes waw"
+   },
+   {
+    "ar": "رابعة منقلبة عن واو أو ياء (تقلب واوا)",
+    "en": "fourth, derived from waw/ya: becomes waw"
+   },
+   {
+    "ar": "غيرهما (تحذف)",
+    "en": "otherwise: deleted"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "النسب",
+  "quote": "ويقلبون الْألف الأخيره ثَالِثَة واوا على الوتيرة كَذَلِك الرَّابِعَة المنقلبه عَن وَاو أَو يَاء من المنتسبه غَيرهمَا يحذف كالحبلي والجمزي والقبعثري",
+  "science": "sarf",
+  "notes": "Wafiya h61 only."
+ },
+ {
+  "concept_ar": "النسب إلى ما آخره همزة بعد مدة",
+  "concept_en": "Nisba of nouns ending in hamza after a long vowel",
+  "criterion_ar": "بحسب أصل الهمزة",
+  "criterion_en": "by the origin of the hamza",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "للتأنيث (تقلب واوا)",
+    "en": "feminine hamza: becomes waw"
+   },
+   {
+    "ar": "أصلية (تثبت على الأكثر)",
+    "en": "radical: mostly retained"
+   },
+   {
+    "ar": "غيرهما (وجهان)",
+    "en": "otherwise: two options"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "النسب",
+  "quote": "والهمز بعد الْمَدّ للمؤنث يقلب للواو لَدَى التحدث وان تكن همزته أصليه تثبت على الْأَكْثَر بالرويه أَو لَا فَوَجْهَانِ كعلباوي أَو ككسائي",
+  "science": "sarf",
+  "notes": "Wafiya h61 only."
+ },
+ {
+  "concept_ar": "النسب بغير ياء",
+  "concept_en": "Nisba without the ya",
+  "criterion_ar": "أوزانه",
+  "criterion_en": "its patterns",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "فعّال (في الحرف)",
+    "en": "fa''al for trades"
+   },
+   {
+    "ar": "فاعل بمعنى ذي كذا",
+    "en": "fa'il meaning possessor of"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "النسب",
+  "quote": "وَكثر مَجِيء فعال فِي الْحَرْف كبتات وعواج وثواب وجمال وَجَاء فَاعل أَيْضا بِمَعْنى ذِي كَذَا ك تامر وَلابْن ودارع ونابل",
+  "science": "sarf",
+  "notes": "الوافية h61: النّسَب بِغَيْر يَاء kinds: فعّال، فاعل بمعنى ذي كذا."
+ },
+ {
+  "concept_ar": "الجمع (تكسير وسلامة)",
+  "concept_en": "Plural: broken vs sound",
+  "criterion_ar": "بحسب تغير بناء الواحد",
+  "criterion_en": "whether the singular's form is broken",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "جمع التكسير",
+    "en": "broken plural"
+   },
+   {
+    "ar": "جمع السلامة / جمع التصحيح",
+    "en": "sound plural"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الجمع",
+  "quote": "والجميع يجمع جمع السَّلامَة للعقلاء الذُّكُور وَأما مؤنثه فبالألف وَالتَّاء لَا غير",
+  "science": "sarf",
+  "notes": "The chapter الجمع treats broken plurals; the Wafiya titles it جمع التكسير (h62). Sound plural appears only as contrast (جمع السلامة / التصحيح)."
+ },
+ {
+  "concept_ar": "جمع السلامة",
+  "concept_en": "Sound plural",
+  "criterion_ar": "بحسب التذكير والتأنيث",
+  "criterion_en": "by gender",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "للعقلاء الذكور (بالواو والنون)",
+    "en": "rational males: waw-nun"
+   },
+   {
+    "ar": "المؤنث (بالألف والتاء)",
+    "en": "feminine: alif-ta"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الجمع",
+  "quote": "والجميع يجمع جمع السَّلامَة للعقلاء الذُّكُور وَأما مؤنثه فبالألف وَالتَّاء لَا غير",
+  "science": "sarf",
+  "notes": "لا غير. الوافية: الصفات المؤنثة فسالم لا غير كالعبلات إلا عبال وكماش وعلج."
+ },
+ {
+  "concept_ar": "الجمع (قلة وكثرة)",
+  "concept_en": "Plural of paucity vs multitude",
+  "criterion_ar": "بحسب العدد المدلول عليه",
+  "criterion_en": "by the number range denoted",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "جمع القلة",
+    "en": "plural of paucity"
+   },
+   {
+    "ar": "جمع الكثرة",
+    "en": "plural of multitude"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الجمع",
+  "quote": "وَيرد جمع الْكَثْرَة لَا اسْم الْجمع إِلَى جمع قلته فيصغر",
+  "science": "sarf",
+  "notes": "Used throughout without definition; الوافية: في حمل الأحمال والحمول لقلة وكثرة، and أعناق في قلة وكثرة."
+ },
+ {
+  "concept_ar": "ما ليس بجمع (على الأصح)",
+  "concept_en": "Collectives that are not plurals",
+  "criterion_ar": "ما يشبه الجمع وليس به",
+  "criterion_en": "plural-like forms that are not plurals",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "ما يميز واحده بالتاء (تمر، حنظل، بطيخ)",
+    "en": "generic collective distinguished by ta"
+   },
+   {
+    "ar": "اسم الجمع (ركب، حلق، جامل، سراة، فرهة، غزي، توأم)",
+    "en": "collective noun"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الجمع",
+  "quote": "وَنَحْو تمر وحنظل وبطيخ مِمَّا يُمَيّز واحده بِالتَّاءِ لَيْسَ بِجمع على الْأَصَح ... وَنَحْو ركب وَحلق وجامل وسراة وفرهة وغزي وتوأم لَيْسَ بِجمع على الْأَصَح",
+  "science": "sarf",
+  "notes": "khilaf: وقيل هو جمع. The first kind is 'غالب في غير المصنوع'."
+ },
+ {
+  "concept_ar": "جمع التكسير (بحسب بناء الواحد)",
+  "concept_en": "Broken plural by the singular's pattern (Shafiya)",
+  "criterion_ar": "بحسب بناء المفرد",
+  "criterion_en": "by the pattern of the singular",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "جمع الثلاثي",
+    "en": "triliteral"
+   },
+   {
+    "ar": "جمع ما زيادته مدة ثالثة",
+    "en": "third-position long vowel"
+   },
+   {
+    "ar": "جمع فاعل",
+    "en": "fa'il"
+   },
+   {
+    "ar": "جمع المؤنث بالألف",
+    "en": "feminine in alif"
+   },
+   {
+    "ar": "جمع أفعل",
+    "en": "af'al"
+   },
+   {
+    "ar": "جمع فعلان",
+    "en": "fa'lan"
+   },
+   {
+    "ar": "جمع فيعل",
+    "en": "fay'il"
+   },
+   {
+    "ar": "جمع الرباعي",
+    "en": "quadriliteral"
+   },
+   {
+    "ar": "تكسير الخماسي",
+    "en": "quinqueliteral"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الجمع",
+  "quote": "الثلاثي الْغَالِب فِي نَحْو فلس على أفلس وفلوس ... مَا زِيَادَته مُدَّة ثَالِثَة الِاسْم نَحْو زمَان على أزمنة غَالِبا ... والرباعي نَحْو جَعْفَر وَغَيره على جعافر قِيَاسا",
+  "science": "sarf",
+  "notes": "The chapter is ordered by singular pattern; within each the book splits الاسم / الصفة."
+ },
+ {
+  "concept_ar": "جمع التكسير (أبواب الوافية)",
+  "concept_en": "Broken plural: the Wafiya's finer partition",
+  "criterion_ar": "بحسب بناء المفرد واسميته أو وصفيته وتذكيره أو تأنيثه",
+  "criterion_en": "by singular pattern crossed with noun/adjective and masculine/feminine",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الثلاثي المذكر اسما",
+    "en": "triliteral masc. noun"
+   },
+   {
+    "ar": "الممتنع",
+    "en": "disallowed patterns"
+   },
+   {
+    "ar": "الثلاثي المؤنث اسما",
+    "en": "triliteral fem. noun"
+   },
+   {
+    "ar": "حكم عين المؤنث اسما",
+    "en": "middle vowel in fem. plurals"
+   },
+   {
+    "ar": "الصفات بالإسكان",
+    "en": "adjectives with sukun"
+   },
+   {
+    "ar": "بنات الحرفين",
+    "en": "biliterals"
+   },
+   {
+    "ar": "الثلاثي المذكر صفة",
+    "en": "triliteral masc. adjective"
+   },
+   {
+    "ar": "الصفات بالتصحيح",
+    "en": "fem. adjectives: sound only"
+   },
+   {
+    "ar": "ما زيادته مدة ثالثة اسما مذكرا",
+    "en": "long-vowel masc. noun"
+   },
+   {
+    "ar": "ذو المدة الثالثة مؤنثا بالتاء",
+    "en": "long-vowel fem. with ta"
+   },
+   {
+    "ar": "ما زيادته مدة ثالثة وصفا مذكرا",
+    "en": "long-vowel masc. adjective"
+   },
+   {
+    "ar": "المؤنث مما زيادته مدة ثالثة صفة",
+    "en": "long-vowel fem. adjective"
+   },
+   {
+    "ar": "فاعل",
+    "en": "fa'il"
+   },
+   {
+    "ar": "فاعلاء",
+    "en": "fa'ila'"
+   },
+   {
+    "ar": "المؤنث بالألف",
+    "en": "feminine in alif"
+   },
+   {
+    "ar": "أفعل",
+    "en": "af'al"
+   },
+   {
+    "ar": "فعلان",
+    "en": "fa'lan"
+   },
+   {
+    "ar": "فيعل",
+    "en": "fay'il"
+   },
+   {
+    "ar": "ما استغني فيه بالتصحيح",
+    "en": "sound plural suffices"
+   },
+   {
+    "ar": "تكسير الرباعي",
+    "en": "quadriliteral"
+   },
+   {
+    "ar": "تكسير الخماسي",
+    "en": "quinqueliteral"
+   },
+   {
+    "ar": "اسم الجمع",
+    "en": "collective"
+   },
+   {
+    "ar": "شواذ التكسير",
+    "en": "irregular"
+   },
+   {
+    "ar": "جمع الجمع",
+    "en": "plural of plural"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "جمع التكسير",
+  "quote": "فِي نَحْو فلس غَالِبا فعول وَافْعل كِلَاهُمَا مَنْقُول فِي بَاب ثوب يغلب الأثواب",
+  "science": "sarf",
+  "notes": "Wafiya h62 kinds list; refines the Shafiya's scheme by crossing اسم/صفة with مذكر/مؤنث."
+ },
+ {
+  "concept_ar": "الثلاثي المذكر اسما (جمعه)",
+  "concept_en": "Plural of triliteral masculine nouns",
+  "criterion_ar": "بحسب بناء الواحد",
+  "criterion_en": "by the singular's pattern",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "فَعْل",
+    "en": "fa'l"
+   },
+   {
+    "ar": "فِعْل",
+    "en": "fi'l"
+   },
+   {
+    "ar": "فُعْل",
+    "en": "fu'l"
+   },
+   {
+    "ar": "فَعَل",
+    "en": "fa'al"
+   },
+   {
+    "ar": "فَعِل",
+    "en": "fa'il"
+   },
+   {
+    "ar": "فَعُل",
+    "en": "fa'ul"
+   },
+   {
+    "ar": "فِعَل",
+    "en": "fi'al"
+   },
+   {
+    "ar": "فُعَل",
+    "en": "fu'al"
+   },
+   {
+    "ar": "فُعُل",
+    "en": "fu'ul"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "جمع التكسير",
+  "quote": "فِي نَحْو فلس غَالِبا فعول وَافْعل كِلَاهُمَا مَنْقُول فِي بَاب ثوب يغلب الأثواب وَفِي سوى سيل أَتَى الثِّيَاب",
+  "science": "sarf",
+  "notes": "Nine of the ten bare triliteral patterns; إبل is placed under فِعَل."
+ },
+ {
+  "concept_ar": "الثلاثي المؤنث اسما (جمعه)",
+  "concept_en": "Plural of triliteral feminine nouns",
+  "criterion_ar": "بحسب بناء الواحد",
+  "criterion_en": "by the singular's pattern",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "فَعْلة",
+    "en": "fa'la"
+   },
+   {
+    "ar": "فِعْلة",
+    "en": "fi'la"
+   },
+   {
+    "ar": "فُعْلة",
+    "en": "fu'la"
+   },
+   {
+    "ar": "فَعَلة",
+    "en": "fa'ala"
+   },
+   {
+    "ar": "فَعِلة وفُعَلة",
+    "en": "fa'ila and fu'ala"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "جمع التكسير",
+  "quote": "فِي قَصْعَة فتحا قصاع قد غلب مَعَ بدر جَاءَ بدور ونوب",
+  "science": "sarf",
+  "notes": "Wafiya h62."
+ },
+ {
+  "concept_ar": "الثلاثي المذكر صفة (جمعه)",
+  "concept_en": "Plural of triliteral masculine adjectives",
+  "criterion_ar": "بحسب بناء الواحد",
+  "criterion_en": "by the singular's pattern",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "فَعْل",
+    "en": "fa'l"
+   },
+   {
+    "ar": "فِعْل وفُعْل",
+    "en": "fi'l and fu'l"
+   },
+   {
+    "ar": "فَعَل",
+    "en": "fa'al"
+   },
+   {
+    "ar": "فَعِل",
+    "en": "fa'il"
+   },
+   {
+    "ar": "فَعُل",
+    "en": "fa'ul"
+   },
+   {
+    "ar": "فُعُل",
+    "en": "fu'ul"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "جمع التكسير",
+  "quote": "فِي نَحْو صَعب غَالِبا صعاب وَالشَّيْخ بالأشياخ يستطاب",
+  "science": "sarf",
+  "notes": "Wafiya h62."
+ },
+ {
+  "concept_ar": "ما زيادته مدة ثالثة اسما مذكرا (جمعه)",
+  "concept_en": "Plural of masculine nouns with a third-position long vowel",
+  "criterion_ar": "بحسب بناء الواحد",
+  "criterion_en": "by the singular's pattern",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "فَعَال",
+    "en": "fa'al"
+   },
+   {
+    "ar": "فِعَال",
+    "en": "fi'al"
+   },
+   {
+    "ar": "فُعَال",
+    "en": "fu'al"
+   },
+   {
+    "ar": "المؤنث منها بغير تاء",
+    "en": "feminine of these without ta"
+   },
+   {
+    "ar": "فعيل",
+    "en": "fa'il"
+   },
+   {
+    "ar": "فعول",
+    "en": "fa'ul"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "جمع التكسير",
+  "quote": "للاسم فِي نَحْو زمَان أزمنه غالبة وَفِي مَكَان أمكنه",
+  "science": "sarf",
+  "notes": "Wafiya h62."
+ },
+ {
+  "concept_ar": "ما زيادته مدة ثالثة وصفا مذكرا (جمعه)",
+  "concept_en": "Plural of masculine adjectives with a third-position long vowel",
+  "criterion_ar": "بحسب بناء الواحد",
+  "criterion_en": "by the singular's pattern",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "فَعَال",
+    "en": "fa'al"
+   },
+   {
+    "ar": "فِعَال",
+    "en": "fi'al"
+   },
+   {
+    "ar": "فُعَال",
+    "en": "fu'al"
+   },
+   {
+    "ar": "فعيل",
+    "en": "fa'il"
+   },
+   {
+    "ar": "فعول",
+    "en": "fa'ul"
+   },
+   {
+    "ar": "فعيل بمعنى مفعول",
+    "en": "fa'il with passive sense"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "جمع التكسير",
+  "quote": "والجبناء فِي جبان يَقع وَيذكر الْجِيَاد ثمَّ الصنع",
+  "science": "sarf",
+  "notes": "فعيل بمعنى مفعول takes فعلى only and no sound plural (Shafiya h24 agrees)."
+ },
+ {
+  "concept_ar": "جمع فاعل",
+  "concept_en": "Plural of fa'il",
+  "criterion_ar": "بحسب الاسمية والوصفية والتذكير والتأنيث",
+  "criterion_en": "noun vs adjective, masculine vs feminine",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "فاعل اسما مذكرا",
+    "en": "masc. noun"
+   },
+   {
+    "ar": "فاعل اسما مؤنثا",
+    "en": "fem. noun"
+   },
+   {
+    "ar": "فاعل وصفا مذكرا",
+    "en": "masc. adjective"
+   },
+   {
+    "ar": "فاعل وصفا مؤنثا",
+    "en": "fem. adjective"
+   },
+   {
+    "ar": "فاعلاء",
+    "en": "fa'ila'"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الجمع",
+  "quote": "فَاعل الِاسْم نَحْو كَاهِل على كواهل وَجَاء حجران وجنان ... الصّفة نَحْو جَاهِل على جهل وجهال غَالِبا",
+  "science": "sarf",
+  "notes": "Shafiya splits الاسم/الصفة; the Wafiya adds مذكر/مؤنث and فاعلاء."
+ },
+ {
+  "concept_ar": "جمع أفعل",
+  "concept_en": "Plural of af'al",
+  "criterion_ar": "بحسب الاسمية والوصفية",
+  "criterion_en": "noun vs adjective",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "أفعل الاسم (على أفاعل)",
+    "en": "noun: afa'il"
+   },
+   {
+    "ar": "أفعل الصفة (على فعلان وفعل)",
+    "en": "adjective: fu'lan, fu'l"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الجمع",
+  "quote": "افْعَل الِاسْم كَيفَ تصرف نَحْو أجدل وإصبع وأحوص على أجادل وأصابع وأحاوص ... وَافْعل الصّفة نَحْو أَحْمَر على حمْرَان وَلَا يُقَال أحمرون لتميزه عَن أفعل التَّفْضِيل",
+  "science": "sarf",
+  "notes": "The adjective takes no sound plural, to keep it distinct from أفعل التفضيل."
+ },
+ {
+  "concept_ar": "جمع فعلان",
+  "concept_en": "Plural of fa'lan",
+  "criterion_ar": "بحسب الاسمية والوصفية",
+  "criterion_en": "noun vs adjective",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "فعلان الاسم (شياطين)",
+    "en": "noun: fa'alin"
+   },
+   {
+    "ar": "فعلان الصفة (غضاب، سكارى)",
+    "en": "adjective: fi'al, fu'ala"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الجمع",
+  "quote": "وَالِاسْم نَحْو شَيْطَان وسرحان وسلطان على شياطين وسراحين وسلاطين ... وَالصّفة نَحْو غَضْبَان على غضاب وسكارى",
+  "science": "sarf",
+  "notes": "الوافية: four adjectives take فُعالى with فَعالى allowed: كسالى، سكارى، عجالى، غيارى."
+ },
+ {
+  "concept_ar": "جمع المؤنث بالألف",
+  "concept_en": "Plural of feminine in alif",
+  "criterion_ar": "بحسب الاسمية والوصفية",
+  "criterion_en": "noun vs adjective",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "اسما (صحراء → صحارى، أنثى → إناث)",
+    "en": "noun"
+   },
+   {
+    "ar": "صفة (عطشى → عطاش، بطحاء → بطاح)",
+    "en": "adjective"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "جمع التكسير",
+  "quote": "اسْم مؤنث بِحرف الْألف رَابِعَة مُخْتَلف التَّصَرُّف فنحو صحراء على صحارى أُنْثَى على الْإِنَاث ... الْوَصْف كالحرمى على الحرامى عطشى على العطاش",
+  "science": "sarf",
+  "notes": "Wafiya h62 splits; the Shafiya gives only the noun examples."
+ },
+ {
+  "concept_ar": "الممتنع من أوزان التكسير",
+  "concept_en": "Disallowed broken-plural patterns",
+  "criterion_ar": "بحسب اعتلال الواحد",
+  "criterion_en": "by the weak letter of the singular",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "أفعل في الأجوف",
+    "en": "af'ul in hollow nouns"
+   },
+   {
+    "ar": "فعال في اليائي (لا الواوي)",
+    "en": "fi'al in ya-hollow nouns"
+   },
+   {
+    "ar": "فعول في الواوي",
+    "en": "fu'ul in waw-hollow nouns"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "جمع التكسير",
+  "quote": "وامتنعوا من أفعل فِي الأجوف وشذ نَحْو أقوس وأسيف وأعرضوا فِي الْيَاء عَن فعال لَا الْوَاو وَالثيَاب للمثال فِي الْوَاو لم يسْتَعْمل الفعول وشذت الفووج لَا الْخُيُول",
+  "science": "sarf",
+  "notes": "Wafiya h62 only."
+ },
+ {
+  "concept_ar": "ما استغني فيه بالتصحيح",
+  "concept_en": "Patterns content with the sound plural",
+  "criterion_ar": "ما ذكره الكتاب",
+  "criterion_en": "the book's list",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "فعّال (حسانون)",
+    "en": "fa''al"
+   },
+   {
+    "ar": "مشبه الأفعال (صديقون، معطون، مكرمون، مرزوقون)",
+    "en": "verb-like forms: participles"
+   },
+   {
+    "ar": "ما سمع تكسيره على مفاعيل ومفاعل (مطافل)",
+    "en": "heard exceptions: mafa'il/mafa'il"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "جمع التكسير",
+  "quote": "واستغن بالتصحيح فِي فعال وَنَحْوه من مشبه الْأَفْعَال كَمثل حسانون صديقونا معطون مكرمون مرزوقونا وبالمفاعيل وبالمفاعل قد وَقع السماع كالمطافل",
+  "science": "sarf",
+  "notes": "Wafiya h62 only."
+ },
+ {
+  "concept_ar": "التقاء الساكنين (المغتفر منه)",
+  "concept_en": "Tolerated meetings of two sukuns",
+  "criterion_ar": "المواضع التي يغتفر فيها",
+  "criterion_en": "the tolerated positions",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "في الوقف مطلقا",
+    "en": "in pause, absolutely"
+   },
+   {
+    "ar": "في المدغم قبله لين في كلمة",
+    "en": "in a geminate preceded by a soft letter within one word"
+   },
+   {
+    "ar": "في نحو ميم وعين مما بني لعدم التركيب وقفا ووصلا",
+    "en": "in letter-names, in pause and connected speech"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "التقاء الساكنين",
+  "quote": "يغْتَفر فِي الْوَقْف مُطلقًا وَفِي المدغم قبله لين فِي كلمة نَحْو خويصة والضالين وتمود الثَّوْب وَفِي نَحْو مِيم وَعين مِمَّا بني لعدم التَّرْكِيب وَقفا ووصلا",
+  "science": "sarf",
+  "notes": "Followed by فإن كان غير ذلك, so the three cases are closed. الوافية h63 kinds: المغتفر منه، حذف أول الساكنين إن كان مدة، تحريك أول الساكنين، الكسر الأصل."
+ },
+ {
+  "concept_ar": "التخلص من التقاء الساكنين",
+  "concept_en": "Resolving a non-tolerated meeting of sukuns",
+  "criterion_ar": "بحسب كون الأول مدة أو لا",
+  "criterion_en": "whether the first sukun is a long vowel",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "حذف الأول إن كان مدة",
+    "en": "drop it if it is a long vowel"
+   },
+   {
+    "ar": "تحريك الأول إن لم يكن مدة",
+    "en": "vowel it otherwise"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "التقاء الساكنين",
+  "quote": "فَإِن كَانَ غير ذَلِك وأولهما مُدَّة حذفت نَحْو خف وَقل وبع ... فَإِن لم يكن مُدَّة حرك نَحْو اذْهَبْ اذْهَبْ",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "حركة التخلص من الساكنين",
+  "concept_en": "Vowel used to resolve two sukuns",
+  "criterion_ar": "الأصل وما خولف فيه لعارض",
+  "criterion_en": "the default and its exceptions",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الكسر (الأصل)",
+    "en": "kasra: default"
+   },
+   {
+    "ar": "الضم (لعارض: ميم الجمع، مذ)",
+    "en": "damma, for a cause: plural mim, mudh"
+   },
+   {
+    "ar": "الفتح (لعارض: الم الله)",
+    "en": "fatha, for a cause: alif-lam-mim Allah"
+   }
+  ],
+  "exhaustive": "no",
+  "heading": "التقاء الساكنين",
+  "quote": "وَالْأَصْل الْكسر فَإِن خُولِفَ فلعارض كوجوب الضَّم فِي مِيم الْجمع ومذ وكاختيار الْفَتْح فِي الم الله",
+  "science": "sarf",
+  "notes": "khilaf: ثعلب on رده."
+ },
+ {
+  "concept_ar": "حركة همزة الوصل",
+  "concept_en": "Vowel of the connective hamza",
+  "criterion_ar": "الأصل وما استثني منه",
+  "criterion_en": "the default and its exceptions",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الكسر (الأصل)",
+    "en": "kasra: default"
+   },
+   {
+    "ar": "الضم (فيما بعد ساكنه ضمة أصلية)",
+    "en": "damma, when an original damma follows the sukun"
+   },
+   {
+    "ar": "الفتح (لام التعريف، ايمن الله)",
+    "en": "fatha: definite article, aymun Allah"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الابتداء",
+  "quote": "ألحق فِي الِابْتِدَاء خَاصَّة همزَة وصل مَكْسُورَة إِلَّا فِيمَا بعد ساكنه ضمة أَصْلِيَّة فَإِنَّهَا تضم نَحْو اقْتُل اعز اعزي بِخِلَاف ارموا وَإِلَّا فِي لَام التَّعْرِيف وايمن الله فَإِنَّهَا تفتح",
+  "science": "sarf",
+  "notes": "الوافية h64: حركة همز الوصل same three."
+ },
+ {
+  "concept_ar": "مواضع همزة الوصل",
+  "concept_en": "Where the connective hamza occurs",
+  "criterion_ar": "ما سمع فيه وما قيس",
+  "criterion_en": "the heard nouns and the regular classes",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "عشرة أسماء",
+    "en": "ten heard nouns"
+   },
+   {
+    "ar": "مصدر ما أربعة في فعله بعد الألف",
+    "en": "masdar of verbs with four letters after the alif"
+   },
+   {
+    "ar": "فعله من أمر أو ماض",
+    "en": "their imperative and perfect"
+   },
+   {
+    "ar": "صيغة الأمر من المجرد",
+    "en": "imperative of the bare verb"
+   },
+   {
+    "ar": "لام التعريف",
+    "en": "definite article"
+   },
+   {
+    "ar": "ميم مفرد (ايم)",
+    "en": "aym"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "باب الابتداء",
+  "quote": "وَذَاكَ فِي عشرَة أَسمَاء سمع وَهَكَذَا فِي كل مصدر عرف أَرْبَعَة فِي فعله بعد الْألف وَفعله من أَمر أَو من ماضي وَصِيغَة الْأَمر من الْمُجَرّد وَلَام تَعْرِيف وَمِيم مُفْرد",
+  "science": "sarf",
+  "notes": "Wafiya h64 only."
+ },
+ {
+  "concept_ar": "الوقف (وجوهه)",
+  "concept_en": "Modes of pause",
+  "criterion_ar": "بحسب ما يفعل بآخر الكلمة",
+  "criterion_en": "by what is done to the word's final letter",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الإسكان المجرد",
+    "en": "plain sukun"
+   },
+   {
+    "ar": "الروم",
+    "en": "rawm"
+   },
+   {
+    "ar": "الإشمام",
+    "en": "ishmam"
+   },
+   {
+    "ar": "إبدال الألف",
+    "en": "substituting alif"
+   },
+   {
+    "ar": "إبدال تاء التأنيث هاء",
+    "en": "ta to ha"
+   },
+   {
+    "ar": "زيادة الألف",
+    "en": "adding alif"
+   },
+   {
+    "ar": "إلحاق هاء السكت",
+    "en": "ha of pause"
+   },
+   {
+    "ar": "حذف الياء",
+    "en": "dropping ya"
+   },
+   {
+    "ar": "إبدال الهمزة حرفا من جنس حركتها",
+    "en": "hamza to a homorganic letter"
+   },
+   {
+    "ar": "التضعيف",
+    "en": "gemination"
+   },
+   {
+    "ar": "نقل الحركة",
+    "en": "vowel transfer"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الوقف",
+  "quote": "قطع الْكَلِمَة عَمَّا بعْدهَا وَفِيه وُجُوه مُخْتَلفَة فِي الْحسن وَالْمحل",
+  "science": "sarf",
+  "notes": "Eleven in the Shafiya's kinds list; the Wafiya (h65) lists nine (omits إبدال تاء التأنيث هاء and إبدال الهمزة). Each mode is tied to a class of final (المتحرك، المضموم، المنصوب المنون ...)."
+ },
+ {
+  "concept_ar": "المقصور",
+  "concept_en": "Maqsur noun",
+  "criterion_ar": "بحسب جريانه على القياس",
+  "criterion_en": "regular vs heard",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "القياسي",
+    "en": "regular (has a sound counterpart with fatha before the last letter)"
+   },
+   {
+    "ar": "السماعي",
+    "en": "heard (no counterpart)"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "المقصور والممدود",
+  "quote": "والقياسي من الْمَقْصُور أَن يكون مَا قبل آخر نَظِيره من الصَّحِيح فَتْحة ... والسماعي نَحْو الْعَصَا والرحى",
+  "science": "sarf",
+  "notes": "الوافية h66: قِيَاس قصر، السماعي."
+ },
+ {
+  "concept_ar": "الممدود",
+  "concept_en": "Mamdud noun",
+  "criterion_ar": "بحسب جريانه على القياس",
+  "criterion_en": "regular vs heard",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "القياسي",
+    "en": "regular (counterpart has alif before the last letter)"
+   },
+   {
+    "ar": "السماعي",
+    "en": "heard"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "المقصور والممدود",
+  "quote": "وَمن الْمَمْدُود أَن يكون مَا قبله الْفَا ... والسماعي نَحْو ... الخفاء والإباء مِمَّا لَيْسَ لَهُ نَظِير يحمل عَلَيْهِ",
+  "science": "sarf",
+  "notes": "الوافية h66: قِيَاس مد، السماعي."
+ },
+ {
+  "concept_ar": "حروف الزيادة",
+  "concept_en": "Letters of augmentation",
+  "criterion_ar": "ما تجمعه سألتمونيها",
+  "criterion_en": "the letters of the mnemonic",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الهمزة",
+    "en": "hamza"
+   },
+   {
+    "ar": "الميم",
+    "en": "mim"
+   },
+   {
+    "ar": "الياء",
+    "en": "ya"
+   },
+   {
+    "ar": "الواو",
+    "en": "waw"
+   },
+   {
+    "ar": "الألف",
+    "en": "alif"
+   },
+   {
+    "ar": "النون",
+    "en": "nun"
+   },
+   {
+    "ar": "التاء",
+    "en": "ta"
+   },
+   {
+    "ar": "السين",
+    "en": "sin"
+   },
+   {
+    "ar": "اللام",
+    "en": "lam"
+   },
+   {
+    "ar": "الهاء",
+    "en": "ha"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "ذو الزيادة",
+  "quote": "حروفها الْيَوْم تنساه أَو سألتمونيها أَو السمان هويت أَي الَّتِي لَا تكون الزِّيَادَة لغير الْإِلْحَاق والتضعيف إِلَّا مِنْهَا",
+  "science": "sarf",
+  "notes": "khilaf: المبرد لا يعد الهاء. The book then gives the conditions of each letter (الهمزة أولا مع ثلاثة أصول، الميم كذلك، الياء مع ثلاثة فصاعدا ...). The Wafiya's kinds list (h67) omits التاء though سألتمونيها contains it."
+ },
+ {
+  "concept_ar": "الزائد (بحسب مصدره)",
+  "concept_en": "Augment letters by source",
+  "criterion_ar": "هل الزائد من حروف سألتمونيها أو غيرها",
+  "criterion_en": "whether the augment is one of the ten letters or not",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "من حروف سألتمونيها (يزاد مطلقا)",
+    "en": "from the ten letters: added freely"
+   },
+   {
+    "ar": "غيرها (بالتضعيف أو الإلحاق فقط)",
+    "en": "other letters: only by gemination or ilhaq"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "باب ذي الزيادة",
+  "quote": "سألتمونيها تزاد مُطلقًا وَغَيرهَا مضعفا أَو مُلْحقًا",
+  "science": "sarf",
+  "notes": "Shafiya: لا تكون الزيادة لغير الإلحاق والتضعيف إلا منها."
+ },
+ {
+  "concept_ar": "الزيادة (بحسب غرضها)",
+  "concept_en": "Augmentation by purpose: attached vs not",
+  "criterion_ar": "هل الزيادة للإلحاق",
+  "criterion_en": "whether added to match a longer pattern",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الملحق",
+    "en": "attached (ilhaq)"
+   },
+   {
+    "ar": "غير الملحق",
+    "en": "unattached"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "ذو الزيادة",
+  "quote": "وَمعنى الْإِلْحَاق أَنَّهَا إِنَّمَا زيدت لغَرَض جعل مِثَال على مِثَال أَزِيد مِنْهُ ليعامل مُعَامَلَته فنحو قردد مُلْحق وَنَحْو مقتل غير مُلْحق",
+  "science": "sarf",
+  "notes": "أفعل، فعّل، فاعل are unattached because their masdars differ."
+ },
+ {
+  "concept_ar": "ما تعرف به الزيادة",
+  "concept_en": "Means of recognising an augment",
+  "criterion_ar": "الأدلة على الزيادة مرتبة",
+  "criterion_en": "the ordered evidence",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الاشتقاق",
+    "en": "derivation"
+   },
+   {
+    "ar": "عدم النظير / الخروج عن الأصول",
+    "en": "absence of a counterpart pattern"
+   },
+   {
+    "ar": "غلبة الزيادة",
+    "en": "prevalence of augmentation"
+   },
+   {
+    "ar": "الترجيح عند التعارض",
+    "en": "preponderance when they conflict"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "ذو الزيادة",
+  "quote": "وتعرف الزِّيَادَة بالاشتقاق وَعدم النظير وَغَلَبَة الزِّيَادَة فِيهِ وَالتَّرْجِيح عِنْد التَّعَارُض",
+  "science": "sarf",
+  "notes": "Ordered as a fallback chain: فإن فقد الاشتقاق ... فإن لم تخرج فبالغلبة ... فإن تعدد الغالب. الوافية h67: الِاشْتِقَاق، الفقد للنظير، غَلَبَة الزِّيَادَة."
+ },
+ {
+  "concept_ar": "سبب الإمالة",
+  "concept_en": "Causes of imala",
+  "criterion_ar": "ما تطلب له المناسبة",
+  "criterion_en": "what harmony is sought with",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الكسرة",
+    "en": "a kasra"
+   },
+   {
+    "ar": "الياء",
+    "en": "a ya"
+   },
+   {
+    "ar": "كون الألف منقلبة عن مكسور",
+    "en": "alif from a kasra-vowelled letter"
+   },
+   {
+    "ar": "كون الألف منقلبة عن ياء",
+    "en": "alif from ya"
+   },
+   {
+    "ar": "كون الألف صائرة ياء مفتوحة",
+    "en": "alif that becomes ya"
+   },
+   {
+    "ar": "الفواصل",
+    "en": "verse/clause ends"
+   },
+   {
+    "ar": "إمالة قبلها",
+    "en": "a preceding imala"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإمالة",
+  "quote": "وسببها قصد الْمُنَاسبَة لكسرة أَو يَاء أَو لكَون الْألف منقلبة عَن مكسور أَو يَاء أَو صائرة يَاء مَفْتُوحَة أَو للفواصل أَو لإمالة قبلهَا على وَجه",
+  "science": "sarf",
+  "notes": "الوافية h68 same causes."
+ },
+ {
+  "concept_ar": "موانع الإمالة",
+  "concept_en": "Blockers of imala",
+  "criterion_ar": "ما يمنع الإمالة",
+  "criterion_en": "what prevents imala",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الاستعلاء (في غير باب خاف وطاب وصغى)",
+    "en": "velarised letters"
+   },
+   {
+    "ar": "الراء غير المكسورة",
+    "en": "non-kasra ra"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإمالة",
+  "quote": "والاستعلاء فِي غير بَاب خَافَ وطاب وصغى مَانع ... وَالرَّاء غير المسكورة إِذا وليت الْألف قبلهَا أَو بعْدهَا منعت منع المستعلية",
+  "science": "sarf",
+  "notes": "الوافية h68: ما يمنع الإمالة kinds: الاستعلاء، الرَّاء. The kasra ra overrides both blockers."
+ },
+ {
+  "concept_ar": "إمالة ما قبل هاء التأنيث",
+  "concept_en": "Imala before the feminine ha (grades)",
+  "criterion_ar": "بحسب الحرف الذي قبل الهاء",
+  "criterion_en": "by the letter before the ha",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "تحسن (نحو رحمة)",
+    "en": "good"
+   },
+   {
+    "ar": "تقبح (في الراء نحو كدرة)",
+    "en": "bad, with ra"
+   },
+   {
+    "ar": "تتوسط (في الاستعلاء نحو حقة)",
+    "en": "middling, with velarised letters"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإمالة",
+  "quote": "وَقد يمال مَا قبل هَاء التَّأْنِيث فِي الْوَقْف وتحسن فِي نَحْو رَحْمَة وتقبح فِي الرَّاء نَحْو كدرة وتتوسط فِي الاستعلاء نَحْو حقة",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "ما يقبل الإمالة",
+  "concept_en": "What admits imala (by part of speech)",
+  "criterion_ar": "بحسب نوع الكلمة وتمكنها",
+  "criterion_en": "by part of speech and declinability",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الأسماء المتمكنة (وما سمي به من الحروف)",
+    "en": "declinable nouns, including particles used as names"
+   },
+   {
+    "ar": "الحروف وغير المتمكن (لا تمال)",
+    "en": "particles and indeclinables: no imala"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإمالة",
+  "quote": "والحروف لَا تمال فَإِن سمي بهَا فكالأسماء وأميل بلَى وَيَا وَلَا فِي إمالا لتضمنها الْجُمْلَة وَغير المتمكن كالحرف",
+  "science": "sarf",
+  "notes": "Exceptions بلى، يا، لا because they stand for a clause."
+ },
+ {
+  "concept_ar": "تخفيف الهمزة",
+  "concept_en": "Lightening of the hamza",
+  "criterion_ar": "طرق التخفيف",
+  "criterion_en": "the modes of lightening",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الإبدال",
+    "en": "substitution"
+   },
+   {
+    "ar": "الحذف",
+    "en": "elision"
+   },
+   {
+    "ar": "بين بين",
+    "en": "bayna bayna"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "تخفيف الهمزة",
+  "quote": "يجمعه الإبدال والحذف وبين بين أي بينها وبين حرف حركتها",
+  "science": "sarf",
+  "notes": "يجمعه = exhaustive. Condition: the hamza is not word-initial. الوافية h69: الْحَذف، الإبدال، بَين بَين."
+ },
+ {
+  "concept_ar": "بين بين",
+  "concept_en": "Bayna bayna",
+  "criterion_ar": "بحسب الحرف الذي تُجعل الهمزة بينه وبينها",
+  "criterion_en": "which vowel-letter the hamza is softened toward",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "بين بين المشهور (بينها وبين حرف حركتها)",
+    "en": "toward the letter of its own vowel"
+   },
+   {
+    "ar": "بين بين البعيد (بينها وبين حرف حركة ما قبلها)",
+    "en": "toward the letter of the preceding vowel"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "تخفيف الهمزة",
+  "quote": "بينها وبين حرف حركتها وقيل أو حرف حركة ما قبلها",
+  "science": "sarf",
+  "notes": "khilaf on مستهزئون وسئل."
+ },
+ {
+  "concept_ar": "الهمزة المخففة (أحوالها)",
+  "concept_en": "The hamza to be lightened, by its state",
+  "criterion_ar": "بحسب حركتها وحركة ما قبلها",
+  "criterion_en": "by its vowel and the preceding letter's vowel",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الساكنة",
+    "en": "quiescent"
+   },
+   {
+    "ar": "المتحركة الساكن ما قبلها",
+    "en": "vowelled after a quiescent letter"
+   },
+   {
+    "ar": "المتحركة المتحرك ما قبلها",
+    "en": "vowelled after a vowelled letter"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "تخفيف الهمزة",
+  "quote": "فالساكنة تبدل بحرف حركة ما قبلها كرأس وبير وسوت ... إن كان ما قبلها ساكن ... وإن تحركت وتحرك ما قبلها",
+  "science": "sarf",
+  "notes": "الوافية h69: والهمز إِمَّا سَاكن ... فَإِن تَلا مَا سكنا ... وَإِن تَلا محرك محركا."
+ },
+ {
+  "concept_ar": "الهمزة المتحركة الساكن ما قبلها",
+  "concept_en": "Vowelled hamza after a quiescent letter",
+  "criterion_ar": "بحسب نوع الساكن قبلها",
+  "criterion_en": "by the kind of preceding quiescent letter",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "واو أو ياء زائدتان لغير الإلحاق (تقلب وتدغم)",
+    "en": "augmentative waw/ya: converted and assimilated"
+   },
+   {
+    "ar": "ألف (بين بين المشهور)",
+    "en": "alif: bayna bayna"
+   },
+   {
+    "ar": "حرف صحيح أو معتل غير ذلك (نقل الحركة والحذف)",
+    "en": "any other sound or weak letter: vowel transfer and elision"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "تخفيف الهمزة",
+  "quote": "إن كان ما قبلها ساكن وهو واو أو ياء زائدتان لغير الإلحاق قلبت إليها وأدغمت فيها وإن كان ألفا فبين بين المشهور وإن كان حرفا صحيحا أو معتلا غير ذلك نقلت حركتها إليه وحذفت",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "الهمزة المتحركة المتحرك ما قبلها (الصور التسع)",
+  "concept_en": "Vowelled hamza after a vowelled letter: the nine cases",
+  "criterion_ar": "حركة الهمزة مع حركة ما قبلها",
+  "criterion_en": "the hamza's vowel crossed with the preceding vowel",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "مفتوحة بعد فتحة",
+    "en": "fatha after fatha"
+   },
+   {
+    "ar": "مفتوحة بعد ضمة",
+    "en": "fatha after damma"
+   },
+   {
+    "ar": "مفتوحة بعد كسرة",
+    "en": "fatha after kasra"
+   },
+   {
+    "ar": "مضمومة بعد فتحة",
+    "en": "damma after fatha"
+   },
+   {
+    "ar": "مضمومة بعد ضمة",
+    "en": "damma after damma"
+   },
+   {
+    "ar": "مضمومة بعد كسرة",
+    "en": "damma after kasra"
+   },
+   {
+    "ar": "مكسورة بعد فتحة",
+    "en": "kasra after fatha"
+   },
+   {
+    "ar": "مكسورة بعد ضمة",
+    "en": "kasra after damma"
+   },
+   {
+    "ar": "مكسورة بعد كسرة",
+    "en": "kasra after kasra"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "باب تخفيف الهمزة",
+  "quote": "وَإِن تَلا محرك محركا فالصور التسع ترى مَفْتُوح أَو مضموم أَو مكسور وَقبلهَا الثَّلَاث",
+  "science": "sarf",
+  "notes": "Wafiya h69; the nine members are the 3x3 product the verse describes, not named individually in the file."
+ },
+ {
+  "concept_ar": "الهمزتان",
+  "concept_en": "Two hamzas",
+  "criterion_ar": "بحسب اجتماعهما في كلمة أو كلمتين",
+  "criterion_en": "whether in one word or two",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "في كلمة",
+    "en": "in one word"
+   },
+   {
+    "ar": "في كلمتين",
+    "en": "in two words"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "تخفيف الهمزة",
+  "quote": "إن سكنت الثانية وجب قلبها كآدم ... وفي كلمتين يجوز تحقيقهما وتخفيفهما وتخفيف إحداهما على قياسها",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "الهمزتان في كلمة",
+  "concept_en": "Two hamzas in one word",
+  "criterion_ar": "بحسب حال الثانية وما قبلها",
+  "criterion_en": "by the state of the second hamza",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الثانية ساكنة (يجب قلبها)",
+    "en": "second quiescent: must change"
+   },
+   {
+    "ar": "متحركة وسكن ما قبلها (تثبت)",
+    "en": "vowelled after a quiescent: stays"
+   },
+   {
+    "ar": "متحركتان (تقلب الثانية ياء أو واوا)",
+    "en": "both vowelled: second becomes ya or waw"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "تخفيف الهمزة",
+  "quote": "إن سكنت الثانية وجب قلبها كآدم وايت وأوتمن ... وإن تحركت وسكن ما قبلها كسأل تثبت وإن تحركت وتحرك ما قبلها فقالوا وجب قلب الثانية ياء إن انكسر ما قبلها أو انكسرت وواوا في غيره",
+  "science": "sarf",
+  "notes": "khilaf: خطايا في التقدير الأصلي منه خلافا للخليل."
+ },
+ {
+  "concept_ar": "الهمزتان في كلمتين",
+  "concept_en": "Two hamzas in two words",
+  "criterion_ar": "وجوه الجواز",
+  "criterion_en": "the permitted treatments",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "تحقيقهما",
+    "en": "both realised"
+   },
+   {
+    "ar": "تخفيفهما",
+    "en": "both lightened"
+   },
+   {
+    "ar": "تخفيف إحداهما على قياسها",
+    "en": "one lightened by its rule"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "تخفيف الهمزة",
+  "quote": "وفي كلمتين يجوز تحقيقهما وتخفيفهما وتخفيف إحداهما على قياسها",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "الإعلال",
+  "concept_en": "I'lal (alteration of weak letters)",
+  "criterion_ar": "أنواع التغيير",
+  "criterion_en": "the kinds of change",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "القلب",
+    "en": "conversion"
+   },
+   {
+    "ar": "الحذف",
+    "en": "elision"
+   },
+   {
+    "ar": "الإسكان",
+    "en": "quiescence"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإعلال",
+  "quote": "تغيير حرف العلة للتخفيف ويجمعه القلب والحذف والإسكان",
+  "science": "sarf",
+  "notes": "يجمعه = exhaustive. الوافية h70 names them الْحَذف، الإبدال، الإسكان."
+ },
+ {
+  "concept_ar": "حروف العلة",
+  "concept_en": "Weak letters",
+  "criterion_ar": "ما يقع فيه الإعلال",
+  "criterion_en": "the letters subject to i'lal",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الألف",
+    "en": "alif"
+   },
+   {
+    "ar": "الواو",
+    "en": "waw"
+   },
+   {
+    "ar": "الياء",
+    "en": "ya"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإعلال",
+  "quote": "وحروفه الألف والواو والياء ولا يكون الألف أصلا في متمكن ولا في فعل ولكن عن واو أو ياء",
+  "science": "sarf",
+  "notes": "الوافية: والأولان الأَصْل (waw and ya are the original ones; alif is always derived)."
+ },
+ {
+  "concept_ar": "الإعلال (بحسب موضع حرف العلة)",
+  "concept_en": "I'lal by position of the weak radical",
+  "criterion_ar": "بحسب كون حرف العلة فاء أو عينا أو لاما",
+  "criterion_en": "whether the weak letter is first, second or third radical",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "إعلال الفاء",
+    "en": "first radical"
+   },
+   {
+    "ar": "إعلال العين",
+    "en": "second radical"
+   },
+   {
+    "ar": "إعلال اللام",
+    "en": "third radical"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإعلال",
+  "quote": "الفاء تقلب الواو همزة لزوما في نحو أواصل ... العين تقلبان ألفا إذا تحركتا ... اللام تقلبان ألفا إذا تحركتا وانفتح ما قبلهما",
+  "science": "sarf",
+  "notes": "الوافية h70: مواقع حُرُوف العلة: فاءين، عينين، لامين (khilaf: لا الواو إلا أول على الأصح)."
+ },
+ {
+  "concept_ar": "لغات باب قيل وبيع",
+  "concept_en": "Dialects in the passive of hollow verbs",
+  "criterion_ar": "ثلاث لغات",
+  "criterion_en": "three dialectal realisations",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الياء",
+    "en": "ya (qila)"
+   },
+   {
+    "ar": "الإشمام",
+    "en": "ishmam"
+   },
+   {
+    "ar": "الواو",
+    "en": "waw (quwla)"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإعلال",
+  "quote": "وفي باب قيل وبيع ثلاث لغات الياء والإشمام والواو فإن اتصل به ما يسكن لامه نحو بعت يا عبد وقلت يا قول فالكسر والإشمام والضم",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "ما يعرف به الإبدال",
+  "concept_en": "Means of recognising substitution",
+  "criterion_ar": "الأدلة على الإبدال",
+  "criterion_en": "the evidence for ibdal",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الاشتقاق",
+    "en": "derivation"
+   },
+   {
+    "ar": "قلة الاستعمال",
+    "en": "rarity of use"
+   },
+   {
+    "ar": "كونه فرعا وهو زائد",
+    "en": "derived form with an augment"
+   },
+   {
+    "ar": "كونه فرعا وهو أصل",
+    "en": "derived form with a radical"
+   },
+   {
+    "ar": "لزوم بناء مجهول",
+    "en": "an otherwise unknown pattern"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإبدال",
+  "quote": "جعل حرف مكان غيره ويعرف باشتقاقه كتراث وأجوه وبقلة استعماله كالثعالي وبكونه فرعا وهو زائد كضويرب وبكونه فرعا وهو أصل كمويه وبلزوم بناء مجهول",
+  "science": "sarf",
+  "notes": "الوافية h71: مَا يعرف بِهِ الْإِبْدَال same five."
+ },
+ {
+  "concept_ar": "حروف الإبدال",
+  "concept_en": "Letters of substitution",
+  "criterion_ar": "ما يجمعه أنصت يوم جد طاه زل",
+  "criterion_en": "the letters of the mnemonic",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الهمزة",
+    "en": "hamza"
+   },
+   {
+    "ar": "الألف",
+    "en": "alif"
+   },
+   {
+    "ar": "الياء",
+    "en": "ya"
+   },
+   {
+    "ar": "الواو",
+    "en": "waw"
+   },
+   {
+    "ar": "الميم",
+    "en": "mim"
+   },
+   {
+    "ar": "النون",
+    "en": "nun"
+   },
+   {
+    "ar": "التاء",
+    "en": "ta"
+   },
+   {
+    "ar": "الهاء",
+    "en": "ha"
+   },
+   {
+    "ar": "اللام",
+    "en": "lam"
+   },
+   {
+    "ar": "الطاء",
+    "en": "ta (emphatic)"
+   },
+   {
+    "ar": "الدال",
+    "en": "dal"
+   },
+   {
+    "ar": "الجيم",
+    "en": "jim"
+   },
+   {
+    "ar": "الصاد",
+    "en": "sad"
+   },
+   {
+    "ar": "الزاي",
+    "en": "zay"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإبدال",
+  "quote": "وحروفه أنصت يوم جد طاه زل",
+  "science": "sarf",
+  "notes": "khilaf: استنجده يوم طال (drops الصاد والزاي, adds السين). The Wafiya's الإبدال kinds list is the same 14 as إبدال الهمزة ... إبدال الزاي."
+ },
+ {
+  "concept_ar": "إبدال الهمزة (مما تبدل)",
+  "concept_en": "Hamza as substitute: its sources",
+  "criterion_ar": "الحروف التي تبدل منها الهمزة",
+  "criterion_en": "letters replaced by hamza",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "حروف اللين",
+    "en": "soft letters"
+   },
+   {
+    "ar": "العين",
+    "en": "'ayn"
+   },
+   {
+    "ar": "الهاء",
+    "en": "ha"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإبدال",
+  "quote": "فالهمزة من حروف اللين والعين والهاء فمن اللين إعلال لازم في نحو كساء ورداء وقائل وبائع وأواصل وجائز في نحو أجوه وأوري",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "إبدال الألف (مما تبدل)",
+  "concept_en": "Alif as substitute: its sources",
+  "criterion_ar": "الحروف التي تبدل منها الألف",
+  "criterion_en": "letters replaced by alif",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "أختاها (الواو والياء)",
+    "en": "waw and ya"
+   },
+   {
+    "ar": "الهمزة",
+    "en": "hamza"
+   },
+   {
+    "ar": "الهاء",
+    "en": "ha"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإبدال",
+  "quote": "والألف من أختيها والهمزة والهاء فمن أختيها لازم في نحو قال وباع وآل على رأي ... ومن الهمزة في نحو رأس ومن الهاء في آل على رأي",
+  "science": "sarf",
+  "notes": "الوافية adds النون لدى الوقف (tanwin to alif)."
+ },
+ {
+  "concept_ar": "إبدال الياء (مما تبدل)",
+  "concept_en": "Ya as substitute: its sources",
+  "criterion_ar": "الحروف التي تبدل منها الياء",
+  "criterion_en": "letters replaced by ya",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "أختاها",
+    "en": "waw and alif"
+   },
+   {
+    "ar": "الهمزة",
+    "en": "hamza"
+   },
+   {
+    "ar": "أحد حرفي المضاعف",
+    "en": "one of two doubled letters"
+   },
+   {
+    "ar": "النون",
+    "en": "nun"
+   },
+   {
+    "ar": "العين",
+    "en": "'ayn"
+   },
+   {
+    "ar": "الباء",
+    "en": "ba"
+   },
+   {
+    "ar": "السين",
+    "en": "sin"
+   },
+   {
+    "ar": "الثاء",
+    "en": "tha"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإبدال",
+  "quote": "والياء من أختيها ومن الهمزة ومن أحد حرفي المضاعف والنون والعين والباء والسين والثاء",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "إبدال الواو (مما تبدل)",
+  "concept_en": "Waw as substitute: its sources",
+  "criterion_ar": "الحروف التي تبدل منها الواو",
+  "criterion_en": "letters replaced by waw",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "أختاها",
+    "en": "ya and alif"
+   },
+   {
+    "ar": "الهمزة",
+    "en": "hamza"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإبدال",
+  "quote": "والواو من أختيها ومن الهمزة فمن أختيها لازم في نحو ضوارب وضويرب ورحوي وعصوي وموقن وطوبى وبوطر وبقوى",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "إبدال الميم (مما تبدل)",
+  "concept_en": "Mim as substitute: its sources",
+  "criterion_ar": "الحروف التي تبدل منها الميم",
+  "criterion_en": "letters replaced by mim",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الواو",
+    "en": "waw"
+   },
+   {
+    "ar": "اللام",
+    "en": "lam"
+   },
+   {
+    "ar": "النون",
+    "en": "nun"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإبدال",
+  "quote": "والميم من الواو واللام والنون فمن الواو لازم في فم وحده وضعيف في لام التعريف وهي طائية ومن النون لازم في نحو عمبر وشمباء",
+  "science": "sarf",
+  "notes": "الوافية adds الباء."
+ },
+ {
+  "concept_ar": "إبدال النون (مما تبدل)",
+  "concept_en": "Nun as substitute: its sources",
+  "criterion_ar": "الحروف التي تبدل منها النون",
+  "criterion_en": "letters replaced by nun",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الواو (شاذ)",
+    "en": "waw, irregular"
+   },
+   {
+    "ar": "اللام (ضعيف)",
+    "en": "lam, weak"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإبدال",
+  "quote": "والنون من الواو واللام شاذ في صنعاني وبهراني وضعيف في لعن",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "إبدال التاء (مما تبدل)",
+  "concept_en": "Ta as substitute: its sources",
+  "criterion_ar": "الحروف التي تبدل منها التاء",
+  "criterion_en": "letters replaced by ta",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الواو",
+    "en": "waw"
+   },
+   {
+    "ar": "الياء",
+    "en": "ya"
+   },
+   {
+    "ar": "السين",
+    "en": "sin"
+   },
+   {
+    "ar": "الباء",
+    "en": "ba"
+   },
+   {
+    "ar": "الصاد",
+    "en": "sad"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإبدال",
+  "quote": "والتاء من الواو والياء والسين والباء والصاد فمن الواو والياء لازم في نحو اتعد واتسر على الأفصح وشاذ في نحو اتلجه وفي طست وحده",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "إبدال الهاء (مما تبدل)",
+  "concept_en": "Ha as substitute: its sources",
+  "criterion_ar": "الحروف التي تبدل منها الهاء",
+  "criterion_en": "letters replaced by ha",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الهمزة",
+    "en": "hamza"
+   },
+   {
+    "ar": "الألف",
+    "en": "alif"
+   },
+   {
+    "ar": "الياء",
+    "en": "ya"
+   },
+   {
+    "ar": "التاء",
+    "en": "ta"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإبدال",
+  "quote": "والهاء من الهمزة والألف والياء والتاء فمن الهمزة مسموع في هرقت وهرحت وهياك ولهنك ... ومن الياء في هذه ومن التاء في باب رحمه وقفا",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "إبدال اللام (مما تبدل)",
+  "concept_en": "Lam as substitute: its sources",
+  "criterion_ar": "الحروف التي تبدل منها اللام",
+  "criterion_en": "letters replaced by lam",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "النون (قليل)",
+    "en": "nun, rare"
+   },
+   {
+    "ar": "الضاد (رديء)",
+    "en": "dad, poor"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإبدال",
+  "quote": "واللام من النون والضاد في أصيلال قليل وفي الطجع رديء",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "إبدال الزاي (مما تبدل)",
+  "concept_en": "Zay as substitute: its sources",
+  "criterion_ar": "الحروف التي تبدل منها الزاي",
+  "criterion_en": "letters replaced by zay",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "السين الساكنة قبل الدال",
+    "en": "quiescent sin before dal"
+   },
+   {
+    "ar": "الصاد الساكنة قبل الدال",
+    "en": "quiescent sad before dal"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإبدال",
+  "quote": "والزاي من السين والصاد الواقعتين قبل الدال ساكنتين نحو يزدل وهكذا فزدي أنه",
+  "science": "sarf",
+  "notes": "الطاء، الدال، الجيم، الصاد each have a single source (التاء، التاء، الياء المشددة، السين) and so are not partitions."
+ },
+ {
+  "concept_ar": "الإدغام",
+  "concept_en": "Assimilation",
+  "criterion_ar": "بحسب تماثل الحرفين أو تقاربهما",
+  "criterion_en": "whether the two letters are identical or proximate",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "المثلان",
+    "en": "two identical letters"
+   },
+   {
+    "ar": "المتقاربان",
+    "en": "two proximate letters"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإدغام",
+  "quote": "أن تأتي بحرفين ساكن فمتحرك من مخرج واحد من غير فصل ويكون في المثلين والمتقاربين",
+  "science": "sarf",
+  "notes": "الوافية h72: إدغام المثلين، إدغام المتقاربين."
+ },
+ {
+  "concept_ar": "إدغام المثلين (حكمه)",
+  "concept_en": "Assimilation of identical letters: its ruling",
+  "criterion_ar": "بحسب الحكم",
+  "criterion_en": "by legal status",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "واجب",
+    "en": "obligatory"
+   },
+   {
+    "ar": "ممتنع",
+    "en": "impossible"
+   },
+   {
+    "ar": "جائز",
+    "en": "optional"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإدغام",
+  "quote": "فالمثلان واجب عند سكون الأول في الهمزتين إلا في نحو سأل والدأث وإلا في الألف لتعذره وإلا في نحو قوول للإلباس ... وعند تحركهما في كلمة ولا إلحاق ولا لبس",
+  "science": "sarf",
+  "notes": "khilaf: الحسن وتميم تدغم في نحو رد ولم يرد."
+ },
+ {
+  "concept_ar": "المتقاربان (وجه التقارب)",
+  "concept_en": "Proximate letters: basis of proximity",
+  "criterion_ar": "في المخرج أو في الصفة",
+  "criterion_en": "point of articulation or a quality",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "التقارب في المخرج",
+    "en": "near in articulation point"
+   },
+   {
+    "ar": "التقارب في صفة تقوم مقامه",
+    "en": "near in a quality standing in for it"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإدغام",
+  "quote": "ونعني بهما ما تقاربا في المخرج أو في صفة تقوم مقامه",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "الحروف (أصلية ومتفرعة)",
+  "concept_en": "Letters: primary vs secondary",
+  "criterion_ar": "بحسب كون الحرف أصليا أو متفرعا",
+  "criterion_en": "whether the letter is a basic or derived sound",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الحروف الأصلية (مخارجها ستة عشر تقريبا)",
+    "en": "primary letters, about sixteen articulation points"
+   },
+   {
+    "ar": "المتفرع",
+    "en": "secondary (derived) letters"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإدغام",
+  "quote": "ومخارج الحروف ستة عشر تقريبا وإلا فلكل مخرج ... ومخرج المتفرع واضح",
+  "science": "sarf",
+  "notes": "الوافية h72 heading: مخارج الْحُرُوف الْأَصْلِيَّة with kinds المتفرع الفصيح، المستهجن."
+ },
+ {
+  "concept_ar": "مخارج الحروف",
+  "concept_en": "Points of articulation",
+  "criterion_ar": "بحسب موضع النطق",
+  "criterion_en": "by place of articulation",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "أقصى الحلق (الهمزة والهاء والألف)",
+    "en": "farthest throat: hamza, ha, alif"
+   },
+   {
+    "ar": "وسط الحلق (العين والحاء)",
+    "en": "mid-throat: 'ayn, ha"
+   },
+   {
+    "ar": "أدنى الحلق (الغين والخاء)",
+    "en": "nearest throat: ghayn, kha"
+   },
+   {
+    "ar": "أقصى اللسان وما فوقه من الحنك (القاف)",
+    "en": "back of tongue and palate: qaf"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإدغام",
+  "quote": "ومخارج الحروف ستة عشر تقريبا وإلا فلكل مخرج فللهمزة والهاء والألف أقصى الحلق وللعين والحاء وسطه وللغين والخاء أدناه وللقاف أقصى اللسان",
+  "science": "sarf",
+  "notes": "The book says sixteen approximately; the file's excerpt stops after the fourth. الوافية: وَالْكل بالتقريب سِتَّة عشر."
+ },
+ {
+  "concept_ar": "المتفرع",
+  "concept_en": "Secondary letters",
+  "criterion_ar": "بحسب الفصاحة",
+  "criterion_en": "eloquent vs disapproved",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الفصيح (ثمانية)",
+    "en": "eloquent, eight"
+   },
+   {
+    "ar": "المستهجنة",
+    "en": "disapproved"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإدغام",
+  "quote": "ومخرج المتفرع واضح والفصيح ثمانية ... وأما الصاد كالسين والطاء كالتاء والظاء كالثاء والفاء كالباء والضاد الضعيفة والكاف كالجيم فمستهجنة",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "المتفرع الفصيح",
+  "concept_en": "Eloquent secondary letters",
+  "criterion_ar": "ما عده الكتاب",
+  "criterion_en": "the book's eight",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "همزة بين بين (ثلاثة)",
+    "en": "three bayna-bayna hamzas"
+   },
+   {
+    "ar": "النون الخفية",
+    "en": "hidden/nasal nun"
+   },
+   {
+    "ar": "ألف الإمالة",
+    "en": "imala alif"
+   },
+   {
+    "ar": "لام التفخيم",
+    "en": "thick lam"
+   },
+   {
+    "ar": "الصاد كالزاي",
+    "en": "sad like zay"
+   },
+   {
+    "ar": "الشين كالجيم",
+    "en": "shin like jim"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإدغام",
+  "quote": "والفصيح ثمانية همزة بين ثلاثة والنون الخفية نحو عندك وألف الإمالة ولام التفخيم والصاد كالزاي والشين كالجيم",
+  "science": "sarf",
+  "notes": "ثمانية: three hamzas plus five others. الوافية h72: النون للغنة."
+ },
+ {
+  "concept_ar": "المستهجنة من المتفرع",
+  "concept_en": "Disapproved secondary letters",
+  "criterion_ar": "ما عده الكتاب",
+  "criterion_en": "the book's list",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الصاد كالسين",
+    "en": "sad like sin"
+   },
+   {
+    "ar": "الطاء كالتاء",
+    "en": "ta like ta"
+   },
+   {
+    "ar": "الظاء كالثاء",
+    "en": "za like tha"
+   },
+   {
+    "ar": "الفاء كالباء",
+    "en": "fa like ba"
+   },
+   {
+    "ar": "الضاد الضعيفة",
+    "en": "weak dad"
+   },
+   {
+    "ar": "الكاف كالجيم",
+    "en": "kaf like jim"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإدغام",
+  "quote": "وأما الصاد كالسين والطاء كالتاء والظاء كالثاء والفاء كالباء والضاد الضعيفة والكاف كالجيم فمستهجنة",
+  "science": "sarf",
+  "notes": "الوافية adds الْجِيم مثل الْكَاف and الْجِيم مثل الشين (seven), and drops الظاء كالثاء."
+ },
+ {
+  "concept_ar": "صفات الحروف",
+  "concept_en": "Qualities of letters",
+  "criterion_ar": "الصفات التي توصف بها الحروف",
+  "criterion_en": "the articulatory qualities",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "المجهورة",
+    "en": "voiced"
+   },
+   {
+    "ar": "المهموسة",
+    "en": "voiceless"
+   },
+   {
+    "ar": "الشديدة",
+    "en": "plosive"
+   },
+   {
+    "ar": "الرخوة",
+    "en": "fricative"
+   },
+   {
+    "ar": "ما بين الشديدة والرخوة",
+    "en": "intermediate"
+   },
+   {
+    "ar": "المطبقة",
+    "en": "emphatic"
+   },
+   {
+    "ar": "المنفتحة",
+    "en": "open"
+   },
+   {
+    "ar": "المستعلية",
+    "en": "raised"
+   },
+   {
+    "ar": "المنخفضة",
+    "en": "lowered"
+   },
+   {
+    "ar": "حروف الذلاقة",
+    "en": "fluent"
+   },
+   {
+    "ar": "المصمتة",
+    "en": "silent"
+   },
+   {
+    "ar": "حروف القلقلة",
+    "en": "qalqala"
+   },
+   {
+    "ar": "حروف الصفير",
+    "en": "sibilant"
+   },
+   {
+    "ar": "اللينة",
+    "en": "soft"
+   },
+   {
+    "ar": "المنحرف",
+    "en": "deflected (lam)"
+   },
+   {
+    "ar": "المكرر",
+    "en": "trilled (ra)"
+   },
+   {
+    "ar": "الهاوي",
+    "en": "hollow (alif)"
+   },
+   {
+    "ar": "المهتوت",
+    "en": "faint (ta)"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الإدغام",
+  "quote": "ومنها المجهورة والمهموسة ومنها الشديدة والرخوة وما بينهما ومنها المطبقة والمنفتحة ومنها المستعلية والمنخفضة ومنها حروف الذلاقة والمصمتة ومنها حروف القلقة والصفير",
+  "science": "sarf",
+  "notes": "ومنها ... ومنها: five binary (or ternary) oppositions followed by seven single-set qualities. الوافية h72 same 18 (ذات الاستعلاء for المستعلية)."
+ },
+ {
+  "concept_ar": "الحروف (الجهر والهمس)",
+  "concept_en": "Letters: voiced vs voiceless",
+  "criterion_ar": "انحصار جري النفس مع تحرك الحرف",
+  "criterion_en": "whether breath flow is confined when the letter is vowelled",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "المجهورة (ما عدا ستشحثك خصفه)",
+    "en": "voiced: all but satashhathuka khasfah"
+   },
+   {
+    "ar": "المهموسة (ستشحثك خصفه)",
+    "en": "voiceless: the ten of the mnemonic"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإدغام",
+  "quote": "فالمجهورة ما ينحصر جري النفس مع تحركه وهي ما عدا حروف ستشحثك خصفه والمهموسة بخلافها",
+  "science": "sarf",
+  "notes": "khilaf: some make ض ظ ذ ز ع غ ي voiceless and ك ت voiced. الوافية mnemonic: فحثه شخص سكت."
+ },
+ {
+  "concept_ar": "الحروف (الشدة والرخاوة)",
+  "concept_en": "Letters: plosive, fricative, intermediate",
+  "criterion_ar": "انحصار جري الصوت عند الإسكان",
+  "criterion_en": "whether sound flow is confined when quiescent",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الشديدة (أجدك قطبت)",
+    "en": "plosive"
+   },
+   {
+    "ar": "الرخوة",
+    "en": "fricative"
+   },
+   {
+    "ar": "ما بينهما (لم يروعنا)",
+    "en": "intermediate"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإدغام",
+  "quote": "والشديدة ما ينحصر جري صوته عند إسكانه في مخرجه فلا يجري ويجمعها أجدك قطبت والرخوة بخلافها وما بينهما ما لا يتم له الانحصار ولا الجري ويجمعها لم يروعنا",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "الحروف (الإطباق والانفتاح)",
+  "concept_en": "Letters: emphatic vs open",
+  "criterion_ar": "انطباق الحنك على المخرج",
+  "criterion_en": "whether the palate closes over the articulation",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "المطبقة (الصاد والضاد والطاء والظاء)",
+    "en": "emphatic: sad, dad, ta, za"
+   },
+   {
+    "ar": "المنفتحة",
+    "en": "open: the rest"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإدغام",
+  "quote": "والمطبقة ما ينطبق على مخرجه الحنك وهي الصاد والضاد والطاء والظاء والمنفتحة بخلافها",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "الحروف (الاستعلاء والانخفاض)",
+  "concept_en": "Letters: raised vs lowered",
+  "criterion_ar": "ارتفاع اللسان إلى الحنك",
+  "criterion_en": "whether the tongue rises to the palate",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "المستعلية (المطبقة والخاء والغين والقاف)",
+    "en": "raised: the emphatics plus kha, ghayn, qaf"
+   },
+   {
+    "ar": "المنخفضة",
+    "en": "lowered: the rest"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإدغام",
+  "quote": "والمستعلية ما يرتفع اللسان بها إلى الحنك وهي المطبقة والخاء والغين والقاف والمنخفضة بخلافها",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "الحروف (الذلاقة والإصمات)",
+  "concept_en": "Letters: fluent vs silent",
+  "criterion_ar": "خلو الرباعي والخماسي عنها",
+  "criterion_en": "whether every quadriliteral/quinqueliteral contains one",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "حروف الذلاقة (مر بنفل)",
+    "en": "fluent: the six of murra binafl"
+   },
+   {
+    "ar": "المصمتة",
+    "en": "silent: the rest"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإدغام",
+  "quote": "وحروف الذلاقة ما لا ينفك رباعي أو خماسي عن شيء منها لسهولتها ويجمعها مر بنفل والمصمتة بخلافها",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "أحوال النون الساكنة",
+  "concept_en": "States of the quiescent nun",
+  "criterion_ar": "بحسب الحرف الذي بعدها",
+  "criterion_en": "by the following letter",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الإدغام في حروف يرملون مع إبقاء الغنة (الواو والياء)",
+    "en": "assimilation with nasality: waw, ya"
+   },
+   {
+    "ar": "الإدغام مع إذهاب الغنة (اللام والراء)",
+    "en": "assimilation without nasality: lam, ra"
+   },
+   {
+    "ar": "القلب ميما قبل الباء",
+    "en": "conversion to mim before ba"
+   },
+   {
+    "ar": "الإخفاء في غير حروف الحلق",
+    "en": "concealment before non-gutturals"
+   },
+   {
+    "ar": "(الإظهار عند حروف الحلق)",
+    "en": "(clear pronunciation before gutturals, implied)"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "فالهاء في الحاء والعين في الحاء والحاء في الهاء والعين بقلبهما حاءين وجاء فمن زحزح عن النار والغين في الخاء والخاء في الغين",
+  "quote": "والنون الساكنة تدغم وجوبا في حروف يرملون والأفصح إبقاء غنتها في الواو والياء وإذهابها في اللام والراء وتقلب ميما قبل الباء وتخفى في غير حروف الحلق فيكون لها خمس أحوال",
+  "science": "sarf",
+  "notes": "فيكون لها خمس أحوال. The fifth state (الإظهار) is implied by the exception of حروف الحلق; it is not named in the file."
+ },
+ {
+  "concept_ar": "اللام (المعرفة وغيرها) في الإدغام",
+  "concept_en": "Lam: definite article vs other lam",
+  "criterion_ar": "بحسب كونها لام التعريف",
+  "criterion_en": "whether it is the article",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "اللام المعرفة (تدغم وجوبا في مثلها وفي ثلاثة عشر)",
+    "en": "article lam: obligatorily into fourteen letters"
+   },
+   {
+    "ar": "غير المعرفة (لازم في بل ران وجائز في البواقي)",
+    "en": "other lam: obligatory in bal rana, optional elsewhere"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "فالهاء في الحاء والعين في الحاء والحاء في الهاء والعين بقلبهما حاءين وجاء فمن زحزح عن النار والغين في الخاء والخاء في الغين",
+  "quote": "واللام المعرفة تدغم وجوبا في مثلها وفي ثلاثة عشر وغير المعرفة لازم في نحو بل ران وجائز في البواقي",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "ما تدغم فيه لام التعريف",
+  "concept_en": "Letters into which the article lam assimilates",
+  "criterion_ar": "ثلاثة عشر حرفا",
+  "criterion_en": "the thirteen letters",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "التاء",
+    "en": "ta"
+   },
+   {
+    "ar": "الثاء",
+    "en": "tha"
+   },
+   {
+    "ar": "الذال",
+    "en": "dhal"
+   },
+   {
+    "ar": "الظاء",
+    "en": "za"
+   },
+   {
+    "ar": "الراء",
+    "en": "ra"
+   },
+   {
+    "ar": "الزاي",
+    "en": "zay"
+   },
+   {
+    "ar": "الدال",
+    "en": "dal"
+   },
+   {
+    "ar": "الطاء",
+    "en": "ta (emphatic)"
+   },
+   {
+    "ar": "الصاد",
+    "en": "sad"
+   },
+   {
+    "ar": "الضاد",
+    "en": "dad"
+   },
+   {
+    "ar": "النون",
+    "en": "nun"
+   },
+   {
+    "ar": "السين",
+    "en": "sin"
+   },
+   {
+    "ar": "الشين",
+    "en": "shin"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "باب الإدغام",
+  "quote": "وَاللَّام ذُو التَّعْرِيف فِي اللَّام وَفِي ... ثَلَاث عشر لَازِما من أحرف ... التَّاء والثاء وذال ظاء ... وَالرَّاء وَالزَّاي ودال طاء ... وَالصَّاد وَالضَّاد كَذَا وَالنُّون ... وَالسِّين والشين",
+  "science": "sarf",
+  "notes": "Letters named in the Wafiya (h72); the Shafiya gives the count only."
+ },
+ {
+  "concept_ar": "تاء الافتعال (إدغامها)",
+  "concept_en": "Ta of ifta'ala in assimilation",
+  "criterion_ar": "بحسب الحرف الذي قبلها",
+  "criterion_en": "by the preceding radical",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "في مثلها (تدغم جوازا)",
+    "en": "into another ta: optional"
+   },
+   {
+    "ar": "بعد حروف الإطباق (تقلب طاء وتدغم وجوبا)",
+    "en": "after emphatics: becomes ta and assimilates"
+   },
+   {
+    "ar": "مع الدال والذال والزاي (تقلب دالا وتدغم وجوبا)",
+    "en": "after dal, dhal, zay: becomes dal and assimilates"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "فالهاء في الحاء والعين في الحاء والحاء في الهاء والعين بقلبهما حاءين وجاء فمن زحزح عن النار والغين في الخاء والخاء في الغين",
+  "quote": "وقد تدغم تاء افتعل في مثلها فيقال قتل وقتل ... وتقلب بعد حروف الإطباق طاء فتدغم فيها وجوبا في اطلب ... وتقلب مع الدال والذال والزاي دالا فتدغم وجوبا في ادان",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "حروف ضوي مشفر",
+  "concept_en": "Letters that do not assimilate into proximate letters",
+  "criterion_ar": "ما لا يدغم لزيادة صفته",
+  "criterion_en": "letters with an extra quality that resist assimilation",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الضاد",
+    "en": "dad"
+   },
+   {
+    "ar": "الواو",
+    "en": "waw"
+   },
+   {
+    "ar": "الياء",
+    "en": "ya"
+   },
+   {
+    "ar": "الميم",
+    "en": "mim"
+   },
+   {
+    "ar": "الشين",
+    "en": "shin"
+   },
+   {
+    "ar": "الفاء",
+    "en": "fa"
+   },
+   {
+    "ar": "الراء",
+    "en": "ra"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الإدغام",
+  "quote": "ولم تدغم حروف ضوي مشفر فيما يقاربها لزيادة صفتها",
+  "science": "sarf",
+  "notes": "Members decoded from the mnemonic ضوي مشفر; the file names only the mnemonic."
+ },
+ {
+  "concept_ar": "الحذف",
+  "concept_en": "Elision",
+  "criterion_ar": "بحسب سببه",
+  "criterion_en": "by its cause",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الحذف الإعلالي",
+    "en": "elision by i'lal"
+   },
+   {
+    "ar": "الحذف الترخيمي",
+    "en": "elision by tarkhim"
+   },
+   {
+    "ar": "غيرهما (في تفعل وتفاعل ونحو مست وأحست وظلت واسطاع)",
+    "en": "other elision, by hearing"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الحذف",
+  "quote": "الحذف الإعلالي والترخيمي تقدم وجاء غيره في تفعل وتفاعل وفي نحو مست وأحست وظلت واسطاع ويسطيع",
+  "science": "sarf",
+  "notes": "الوافية h73: الحذف للإعلال، الحذف للترخيم (the latter referred to nahw). khilaf on استخذ."
+ },
+ {
+  "concept_ar": "الخط (أبوابه)",
+  "concept_en": "Orthography: its topics",
+  "criterion_ar": "بحسب نوع الحكم الكتابي",
+  "criterion_en": "by the kind of spelling rule",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "الهمزة",
+    "en": "writing the hamza"
+   },
+   {
+    "ar": "الوصل",
+    "en": "joining"
+   },
+   {
+    "ar": "الزيادة",
+    "en": "adding letters"
+   },
+   {
+    "ar": "النقص",
+    "en": "omitting letters"
+   },
+   {
+    "ar": "البدل",
+    "en": "replacing letters"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الخط",
+  "quote": "الخط تصوير اللفظ بحروف هجائه إلا أسماء الحروف إذا قصد بها المسمى",
+  "science": "sarf",
+  "notes": "Orthography (الخط) is appended to the sarf book; the Wafiya omits it. Science coded sarf for lack of a better bucket."
+ },
+ {
+  "concept_ar": "الهمزة في الخط",
+  "concept_en": "Hamza in writing",
+  "criterion_ar": "بحسب موضعها من الكلمة",
+  "criterion_en": "by position in the word",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الأول (ألف مطلقا)",
+    "en": "initial: always alif"
+   },
+   {
+    "ar": "الوسط",
+    "en": "medial"
+   },
+   {
+    "ar": "الآخر",
+    "en": "final"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الخط",
+  "quote": "وهو أول ووسط وآخر الأول ألف مطلقا نحو أحد وأحد وإبل والوسط إما ساكن فيكتب بحرف حركة ما قبله مثل يأكل ويؤمن وبئس وإما متحرك قبله ساكن فيكتب بحرف حركته",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "الهمزة الوسطى في الخط",
+  "concept_en": "Medial hamza in writing",
+  "criterion_ar": "بحسب حركتها وحركة ما قبلها",
+  "criterion_en": "by its vowel and the preceding letter's",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "ساكنة (بحرف حركة ما قبلها)",
+    "en": "quiescent: letter of preceding vowel"
+   },
+   {
+    "ar": "متحركة قبلها ساكن (بحرف حركتها)",
+    "en": "vowelled after sukun: letter of its own vowel"
+   },
+   {
+    "ar": "متحركة قبلها متحرك",
+    "en": "vowelled after a vowel (rule not quoted in the file)"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الخط",
+  "quote": "والوسط إما ساكن فيكتب بحرف حركة ما قبله مثل يأكل ويؤمن وبئس وإما متحرك قبله ساكن فيكتب بحرف حركته",
+  "science": "sarf",
+  "notes": "The file's excerpt breaks off before the third case."
+ },
+ {
+  "concept_ar": "الهمزة المتطرفة في الخط",
+  "concept_en": "Final hamza in writing",
+  "criterion_ar": "بحسب الوقف عليها",
+  "criterion_en": "whether it is paused upon",
+  "criterion_inferred": true,
+  "members": [
+   {
+    "ar": "ما يوقف عليه",
+    "en": "paused upon"
+   },
+   {
+    "ar": "الطرف الذي لا يوقف عليه لاتصال غيره (كالوسط)",
+    "en": "not paused upon because of a suffix: treated as medial"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الخط",
+  "quote": "والطرف الذي لا يوقف عليه لاتصال غيره كالوسط نحو جزأك وجزؤك وجزئك",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "ما يتعرف به الياء من الواو (في الخط)",
+  "concept_en": "How ya is told from waw for spelling the alif",
+  "criterion_ar": "الأدلة على أصل الألف",
+  "criterion_en": "the tests for the alif's origin",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "التثنية",
+    "en": "dual"
+   },
+   {
+    "ar": "الجمع",
+    "en": "plural"
+   },
+   {
+    "ar": "المرة",
+    "en": "noun of instance"
+   },
+   {
+    "ar": "النوع",
+    "en": "noun of kind"
+   },
+   {
+    "ar": "رد الفعل إلى نفسك",
+    "en": "first-person verb"
+   },
+   {
+    "ar": "المضارع",
+    "en": "imperfect"
+   },
+   {
+    "ar": "كون الفاء واوا",
+    "en": "first radical is waw"
+   },
+   {
+    "ar": "كون العين واوا",
+    "en": "middle radical is waw"
+   }
+  ],
+  "exhaustive": "unclear",
+  "heading": "الخط",
+  "quote": "بالتثنية نحو فتيان وعصوان وبالجمع نحو الفتيات والقنوات وبالمرة نحو رمية وغزوة وبالنوع نحو رمية وغزوة وبرد الفعل إلى نفسك نحو رميت وغزوت وبالمضارع",
+  "science": "sarf",
+  "notes": ""
+ },
+ {
+  "concept_ar": "البدل في الخط (كتابة الألف)",
+  "concept_en": "Replacement in writing: alif as ya",
+  "criterion_ar": "بحسب رتبة الألف وأصلها",
+  "criterion_en": "by the alif's position and origin",
+  "criterion_inferred": false,
+  "members": [
+   {
+    "ar": "الألف الرابعة فصاعدا (تكتب ياء إلا فيما قبلها ياء)",
+    "en": "fourth or later: written ya unless preceded by ya"
+   },
+   {
+    "ar": "الثالثة عن ياء (تكتب ياء)",
+    "en": "third from ya: ya"
+   },
+   {
+    "ar": "الثالثة عن غير ياء (تكتب ألفا)",
+    "en": "third otherwise: alif"
+   }
+  ],
+  "exhaustive": "yes",
+  "heading": "الخط",
+  "quote": "فإنهم كتبوا كل ألف رابعة فصاعدا في اسم أو فعل ياء إلا فيما قبلها ياء إلا في يحيى وربي علما وأما الثالثة فإن كانت عن ياء كتبت ياء وإلا فالألف",
+  "science": "sarf",
+  "notes": "khilaf on the tanwin-bearing maqsur (المبرد/المازني/سيبويه)."
+ }
+]

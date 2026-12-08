@@ -1,0 +1,58 @@
+{
+ "unit": "v-024",
+ "lens": "consistency",
+ "verdicts": [
+  {
+   "id": "irab:124",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The glossary binds الفضلة / الفضلات to 'Non-essential element' and rejects 'complement' (in English a complement is required), so the text before named the notion against the glossary twice; the text after names the node as the node is named ('Accusative non-essential element', irab:124) and the criterion as its own heading does ('Meaning added to the sentence', kept by p-012 because this row's Arabic criterion, نوع التكملة, differs from the syntax twin's نسبتها إلى الفعل أو الجملة). The syntax twin nahw:283 now reads 'Non-essential elements by relation to the verb or sentence', the same node name with its own criterion, and this row's criterion_en is aligned to 'what the non-essential element adds' in the same pass, so the card names the notion one way. Shape '<kinds> by <criterion>' kept; no fixed name touched."
+  },
+  {
+   "id": "nahw:458",
+   "field": "question_en",
+   "verdict": "amend",
+   "better": "Request performatives by what is requested",
+   "reason": "The criterion half is right: 'by kind' names no criterion, the heading is 'What is requested', and the shape follows 'Specifiers by what they specify'. But the statement still names the node 'Requests' while the node's name on this card is 'Request performative' (the glossary's الإنشاء الطلبي, nahw:458), and the sibling row nahw:468, changed in the same pass, reads 'Non-request performatives by the speaker's purpose', naming its node by its full name; the pass's own rule (irab:124 'Accusative non-essential elements', nahw:255 'Subject terms') is that the statement names the node as the node is named. One card now carries two names for one notion and the two sibling statements differ in shape; the amendment names the node as its sibling's statement does and keeps the heading's words and the shape."
+  },
+  {
+   "id": "irab:316",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The same Arabic classification (أنواع التوابع, heading 'Relation to the word it follows' in both outlines) now carries the same statement in both: p-036 gave the syntax twin nahw:422 'Followers by what they add to their followed word', accepted by its skeptic, and this row takes the same words. 'Followers' is the glossary's التوابع and 'followed word' its المتبوع ('head' and 'antecedent' rejected); the five kinds beneath are the same five in both outlines; shape '<kinds> by <criterion>' kept; no fixed name touched. Outside this unit: this row's criterion_en, 'which kind of follower it is', still states no criterion where the syntax twin's does, and both rows' heading words المتبوع as 'the word it follows' rather than 'followed word'."
+  },
+  {
+   "id": "irab:340",
+   "field": "question_en",
+   "verdict": "amend",
+   "better": "Sentences with no inflectional position by their role",
+   "reason": "'By their role' is right: it takes the heading's words ('Sentence roles', kept by p-011) in the shape of the fixed 'Sentences by their opening pillar'. But 'Unpositioned sentences' names the node a second way. The node is 'Sentence with no inflectional position' by the user's own hand edit (hand_edits.tsv, irab:340, made on the fixed term 'Inflectional position' because 'the Arabic is إعراب, so the English should say so'); its kind irab:349 is 'Follower of a sentence with no inflectional position', the guide step irab:386 is 'A sentence with no inflectional position', and the glossary row for الجمل التي لا محل لها من الإعراب is built on the same words. 'Unpositioned' occurs in no name in the map except this statement, and it drops the very term the user fixed. The pass's own rule (irab:124) is that the statement names the node as the node is named. The sibling irab:331's statement, 'Positioned sentences by the position they fill', carries the same compression and should follow in its own unit ('Sentences with an inflectional position by the position they fill'), or the pair will read two ways."
+  },
+  {
+   "id": "irab:307",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "'Inception' is the glossary's الابتداء (العامل المعنوي) and 'subject' its المبتدأ; 'putting the subject in the nominative' is the rafʿ decision's own phrase for a noun's رفع ('raises the doer' → 'puts the doer in the nominative', glossary note on الرافع لمكتفى به), which p-008, p-024 and p-028 already use for the doer, the deputy doer and the subject, so the kind now names رفع as its row's statement and criterion do in the same pass and as the rest of the map does. Singular, one parenthesis, parallel to its sibling; no fixed name touched."
+  },
+  {
+   "id": "irab:308",
+   "field": "en",
+   "verdict": "amend",
+   "better": "Absence of a subjunctive or jussive governor (putting the imperfect in the indicative)",
+   "reason": "Dropping the calque 'raising' is right, and 'Absence of a subjunctive or jussive governor' is the glossary's exact التجرد من الناصب والجازم. But 'in the nominative' names the imperfect's رفع against the glossary's binding English: the الرفع entry says 'For the verb: indicative'; the المرفوعات note records the rafʿ decision itself, under which the imperfect member 'is \"indicative\", not \"nominative\"'; المضارع المرفوع is 'Imperfect indicative'; and every map name for the verb's رفع says 'indicative' ('Sign of the imperfect's indicative', 'Answer in the indicative after a perfect verb', 'the indicative nūn'), none 'imperfect in the nominative'. The fixed 'Inflectional state' statement names the four states once for noun and verb alike; it is not the map's name for the verb's own state. Inside this very name the two governors are named by mood ('subjunctive or jussive'), so the state the verb is left in is the third mood. The parent row irab:305 (unit v-004) must say the same, 'puts the imperfect in the indicative', as two of its three readers already amended it; its statement 'by the element it puts in the nominative' is then true of only one kind, and those readers' 'Abstract governor by the element it governs', the heading's own word, resolves it."
+  },
+  {
+   "id": "irab:304",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "'Subject' and 'predicate' are the glossary's المبتدأ and الخبر, and the rafʿ decision's own example is this very relation ('Raised by the mubtadaʾ' → 'Put in the nominative by the subject', glossary note on الرافع لمكتفى به); the predicate is a noun or a clause in a noun's position, so 'nominative' is the right state name here. The kind now names رفع as its row's criterion does ('inception (المبتدأ رافع الخبر عند 3284)') and as irab:307 does; the other kinds of this row carry no parenthesis, but the parenthesis stood before the change and names 3284's view that puts the subject in this row at all. No fixed name touched."
+  },
+  {
+   "id": "sarf:405",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The glossary binds المسموع / السماعي to 'Attested' and rejects 'heard'; p-052 and p-053 made 'attested' the morphology outline's one word ('Attested verbal noun', 'Attested shortened noun', 'Attested lengthened noun'), and this was the one criterion still rendering the notion 'heard'. One word swapped, the rest untouched; 'by analogy' for the verb's hamza is the glossary's القياس ('Analogy'; its note: 'القياسي = Regular (formed by analogy)'), so the pair attested / by analogy names the two sources as the map does elsewhere. No fixed name touched. Outside the sweep: the pages of sarf:405 and sarf:409 still say 'ten heard nouns'."
+  }
+ ],
+ "note": "No fixed name was altered by any of the eight changes. Three amendments, all on the consistency ground: nahw:458 should name its node as the node and its sibling's statement are named ('Request performatives'); irab:340 should name its node by the user's hand-edited name on the fixed term 'Inflectional position' ('Sentences with no inflectional position'), with the sibling irab:331 ('Positioned sentences by the position they fill') to follow in its own unit; irab:308 should say 'indicative' for the imperfect's رفع, the glossary's binding word for the verb under the recorded rafʿ decision, which also decides irab:305's criterion in v-004 (two of its three readers amended it the same way) and leaves its statement 'by the element it puts in the nominative' true of only one kind. Follow-ups outside this unit: the inflection row irab:316's criterion_en ('which kind of follower it is') states no criterion; the sarf:405 and sarf:409 pages still say 'heard'."
+}

@@ -1,0 +1,37 @@
+{
+ "unit": "i-109",
+ "owner": "sarf:274",
+ "moves": [
+  {
+   "ruling": "جمع-ممدود",
+   "from": "sarf:276",
+   "to": "sarf:274",
+   "action": "lift",
+   "same_as": "",
+   "why": "Kept after the skeptic's check, and verified in data/concepts.json: the same card (same id, book 3284 only) sits on both kinds and holds one quote from each chapter, heading 42 under جمع المذكر السالم (إن جمعتَ الممدودَ هذا الجمع، فهمزتُه تُعطى حُكمَها في التثنية) and heading 43 under جمع المؤنث السالم (إن كان ما يُرادُ جمعُهُ هذا الجمع ممدودًا، فهمزته تعطى حكمها في التثنية). One rule stated on every kind in near-identical words, and true of both suffixes: the hamza follows its dual treatment whether wāw-nūn (زكرياوون / زكرياؤون) or alif-tāʾ (صحراوات، زكرياوات) is added. It belongs on the sound plural itself, whose page already promises 'how the lengthened noun takes it'. This is the copy to keep; both chapters' quotes remain its evidence."
+  },
+  {
+   "ruling": "جمع-ممدود",
+   "from": "sarf:277",
+   "to": "sarf:274",
+   "action": "lift",
+   "same_as": "جمع-ممدود",
+   "why": "The identical card on the feminine kind (same id, same book, the feminine chapter's wording of the same rule); it folds into the copy kept from sarf:276 on the owner. Nothing is lost: the feminine chapter's quote stays as evidence of the lifted card."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "No sibling classification of the sound plural is presupposed by these rulings. What they do presuppose is classifications of the noun elsewhere in the outline: the kinds' conditions are built on proper noun vs adjective vs verbal noun vs diminutive, rational vs non-rational, and the noun's ending (feminine tāʾ, shortened, lengthened); the two 'Inflection of …' cards and the two 'Appended to …' cards belong to the inflection outline, as the owner's page says."
+  },
+  {
+   "note": "The division is headed 'Grammatical gender', but the kinds' conditions show the criterion is really the suffix and who the plural is of, with rationality counting as much as gender: the alif-tāʾ plural takes adjectives and diminutives of non-rational masculines (صفة المذكر غير العاقل، مصغر المذكر غير العاقل، ابن آوى، ذو القعدة), and the wāw-nūn plural is barred from any female (زينب) and from any non-rational male (واشق، سابق). A heading naming the suffix, or 'rational males vs everything else', would fit the rulings better than gender alone."
+  },
+  {
+   "note": "Dropped on revision: the move of جمع-مقصور from the sound feminine plural (sarf:277) to the sound masculine plural (sarf:276). The skeptic is right, and the data confirms it: in data/concepts.json the card holds two quotes from book 3284 that state two different rules, heading 42 under جمع المذكر السالم (إن جُمع المقصورُ هذا الجمعَ، تحذَفْ ألفُه وتَبقَ الفتحةُ: the alif is dropped and the fatḥa kept, مصطفَوْن) and heading 43 under جمع المؤنث السالم (إن أردت جمعَ المقصور، فألفُهُ تُعطى حُكمَها في التَّثنية أيضًا: the alif is treated as in the dual, حُبلَيات، عصَوات). The unit showed the masculine chapter's quote as the card's best definition on the feminine kind, which is what the first sort read. The card stays on sarf:277 for its feminine content, where design/placements.json kept it; the masculine rule is already stated on sarf:276 by its merged name جمع-مقصور-جمع-مذكر-سالما and by its page. It is not a lift either, since the two rules differ in content. What needs fixing is data, not placement: the quote shown on a kind should be the one whose parent is that kind, and the card could also be attached to sarf:276 with its masculine-chapter quote, or split into two cards. The same best-definition problem affects علم-مؤنث on sarf:277, which shows the diptote chapter's quote (book 3284, heading 61: هند and دَعْد may be barred or declined) instead of the plural-condition quote عَلَمُ المؤنثِ كدَعْد ومَريمَ وفاطمةَ (heading 43); the chooser seems to take the longest quote without regard to the parent it came from."
+  },
+  {
+   "note": "Outside the five actions, but worth a look: two pairs of cards restate each other on the same kind. On sarf:276, قلب-واو-جمع-ياء and جمع-مذكر-سالم-مضاف-الي-ياء-متكلم both describe the plural wāw becoming yāʾ and the ḍamma kasra before the first-person yāʾ (بنيَّ، مسلميَّ / زيديّ), one as the general conversion rule and one as the derivation; on sarf:277, اعراب-جمع-مؤنث-سالم and the pointer اعراب-ما-جمع-بالالف-تاء both say nominative by ḍamma, accusative and genitive by kasra. Each pair could be folded into one card on its kind."
+  }
+ ],
+ "stays": 41
+}

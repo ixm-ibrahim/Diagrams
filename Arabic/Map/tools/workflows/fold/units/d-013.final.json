@@ -1,0 +1,156 @@
+{
+ "divisions": [
+  {
+   "id": "sarf:266",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:268", "en": "Dual of the sound-ending, quasi-sound-ending or defective noun", "changed": true},
+    {"id": "sarf:269", "en": "Dual of the shortened noun", "changed": false},
+    {"id": "sarf:270", "en": "Dual of the lengthened noun", "changed": false},
+    {"id": "sarf:271", "en": "Dual of the noun with a deleted final radical", "changed": true}
+   ],
+   "why": "The four names already show the criterion (what the singular ends in: a sound or quasi-sound letter or the defective yāʾ, the shortened alif, the lengthened alif-hamza, a deleted final radical). Only the two plural names ('... nouns') are brought to the singular shape of 'Dual of the shortened noun'; 'and' becomes 'or' because one noun is sound-ending, quasi-sound-ending or defective, not all three. The skeptic agreed."
+  },
+  {
+   "id": "sarf:272",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:274", "en": "Sound plural", "changed": false},
+    {"id": "sarf:278", "en": "Broken plural", "changed": false}
+   ],
+   "why": "'Sound plural' / 'Broken plural' are the standard terms and the pair itself states the criterion: the singular's form kept sound or broken. The skeptic agreed."
+  },
+  {
+   "id": "sarf:274",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:276", "en": "Sound masculine plural", "changed": false},
+    {"id": "sarf:277", "en": "Sound feminine plural", "changed": false}
+   ],
+   "why": "'Sound masculine plural' / 'Sound feminine plural' are the standard terms and show the criterion (gender) by themselves; the twin nahw:84 already carries the same names. The skeptic agreed."
+  },
+  {
+   "id": "sarf:281",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:283", "en": "Pattern other than the ultimate plural", "changed": true},
+    {"id": "sarf:284", "en": "Ultimate plural pattern", "changed": false}
+   ],
+   "why": "The pair already states the criterion (whether the pattern is the ultimate plural or not). Only the plural head 'Patterns other than the ultimate plural pattern' is brought to the singular of its sibling, dropping the doubled 'pattern'; it still names the list of sixteen patterns short of the ultimate plural. The skeptic agreed."
+  },
+  {
+   "id": "sarf:296",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:297", "en": "Diminutive by truncation", "changed": false},
+    {"id": "sarf:449", "en": "Diminutive without truncation", "changed": false}
+   ],
+   "why": "'Diminutive by truncation' / 'Diminutive without truncation' read in parallel and name the criterion (truncation) outright. The skeptic agreed."
+  },
+  {
+   "id": "sarf:301",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:303", "en": "Relative adjective with the yāʾ of relation", "changed": false},
+    {"id": "sarf:317", "en": "Relative adjective without the yāʾ", "changed": false}
+   ],
+   "why": "'with the yāʾ of relation' / 'without the yāʾ' show the marker of relation, which is the criterion; the standard term stays as head of both. The skeptic agreed."
+  },
+  {
+   "id": "sarf:303",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:305", "en": "Noun unaltered in forming the relative adjective", "changed": true},
+    {"id": "sarf:306", "en": "Noun altered in forming the relative adjective", "changed": true}
+   ],
+   "why": "Objection accepted. I had moved the head from 'Noun' to 'Base' ('Base unaltered / altered in forming the relative adjective'); the glossary (design/glossary.json) gives المنسوب إليه as 'Base of the relative adjective', never bare 'Base', and its notes on ما لا يتغير / ما يتغير عند النسب record that both readers flagged bare 'base(s)' as a word the student could not place without the Arabic (it is also the general word for a stem) and wrote 'nouns' for the plain ما. Rule 2 keeps the glossary's head, so 'Noun' stays; it is accurate (every base of a nisba is a noun) and plainer for the student. The two changes the skeptic allowed stand: singular (rule 3), and 'unaltered' / 'altered' on one stem so the pair reads in parallel like 'Declinable' / 'Indeclinable' and shows the criterion (altered or not in forming the relative adjective). 'Altered' rather than the glossary's 'unchanged / altered' pair because one stem is what rule 1 asks and the parent row 'Changes to the base...' whose repetition 'altered' once avoided is now folded away. Neither string is used elsewhere; the old alternative name 'Noun altered by nisba' belongs to this same concept, so no collision."
+  },
+  {
+   "id": "sarf:306",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:308", "en": "Ending in the feminine tāʾ", "changed": false},
+    {"id": "sarf:309", "en": "Shortened noun (ending in alif)", "changed": true},
+    {"id": "sarf:310", "en": "Defective noun (ending in yāʾ after kasra)", "changed": true},
+    {"id": "sarf:311", "en": "Lengthened noun (ending in hamza after alif)", "changed": true},
+    {"id": "sarf:312", "en": "Containing a doubled yāʾ", "changed": false},
+    {"id": "sarf:313", "en": "faʿīla and fuʿayla", "changed": false},
+    {"id": "sarf:314", "en": "Biliteral and noun with a deleted third radical", "changed": true},
+    {"id": "sarf:315", "en": "Compound", "changed": false},
+    {"id": "sarf:316", "en": "Dual and plural", "changed": false},
+    {"id": "sarf:441", "en": "Ending in wāw or yāʾ after an alif", "changed": false},
+    {"id": "sarf:442", "en": "Ending in wāw or yāʾ after a vowelless letter", "changed": false}
+   ],
+   "why": "Eight of the eleven kinds describe the base by its ending or build ('Ending in the feminine tāʾ', 'Compound', 'Dual and plural'...), which is the criterion; the three 'Relative adjective of the shortened/defective/lengthened noun' were out of step, naming the product instead of the base. They now keep the standard term as head with the ending in parentheses, in step with 'Ending in the feminine tāʾ' and distinct from the plain 'Shortened noun', 'Defective noun', 'Lengthened noun' nodes elsewhere in this outline; the parenthesis also separates the defective noun's yāʾ after kasra from the two 'Ending in wāw or yāʾ' kinds. 'Biliterals and nouns...' is made singular. 'Containing a doubled yāʾ' keeps the Arabic's wording (ما فيه ياء مشددة). 'Compound' is unique within this outline. The skeptic agreed."
+  },
+  {
+   "id": "sarf:318",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:320", "en": "Change in the letters", "changed": true},
+    {"id": "sarf:393", "en": "Change in the pronunciation", "changed": true}
+   ],
+   "why": "'Changes to the letters' / 'Pronunciation phenomena' did not read in parallel (changes beside phenomena, plural beside no number), so the pair did not show the criterion by itself. Both now name a change by where it falls, which is the criterion ('in the letters of the word, or in its pronunciation'), in the singular; the page of sarf:393 itself calls its contents changes that alter the way the word is pronounced. The skeptic agreed."
+  },
+  {
+   "id": "sarf:320",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:322", "en": "Weak-letter change", "changed": false},
+    {"id": "sarf:337", "en": "Letter substitution", "changed": false},
+    {"id": "sarf:356", "en": "Assimilation", "changed": false},
+    {"id": "sarf:376", "en": "Lightening of the hamza", "changed": false},
+    {"id": "sarf:384", "en": "Deletion", "changed": false}
+   ],
+   "why": "The five standard terms each name an operation on the letters, which is the criterion (the books' chapters), as 'Noun / Verb / Particle' do; nothing to add. The skeptic agreed."
+  },
+  {
+   "id": "sarf:330",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:332", "en": "Weak-letter change in the second radical of the verb", "changed": false},
+    {"id": "sarf:333", "en": "Weak-letter change in the second radical of a noun matching a verb pattern or modelled on a verb", "changed": false},
+    {"id": "sarf:334", "en": "Second radical kept sound in a noun neither matching a verb pattern nor modelled on a verb", "changed": false}
+   ],
+   "why": "Each name states its member of the three-way criterion exactly (the verb; a noun matching a verb pattern or modelled on a verb; a noun doing neither, whose second radical is kept sound). The names are long, but no shorter form keeps the distinction accurate, and the third's different head ('kept sound') is the accurate rendering of تصحيح, not a slip. The skeptic agreed."
+  },
+  {
+   "id": "sarf:343",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:345", "en": "Hamza as substitute", "changed": false},
+    {"id": "sarf:346", "en": "Alif as substitute", "changed": false},
+    {"id": "sarf:347", "en": "Yāʾ as substitute", "changed": false},
+    {"id": "sarf:348", "en": "Wāw as substitute", "changed": false},
+    {"id": "sarf:349", "en": "Mīm as substitute", "changed": false},
+    {"id": "sarf:350", "en": "Nūn as substitute", "changed": false},
+    {"id": "sarf:351", "en": "Tāʾ as substitute", "changed": false},
+    {"id": "sarf:352", "en": "Hāʾ as substitute", "changed": false},
+    {"id": "sarf:353", "en": "Ṭāʾ as substitute", "changed": false},
+    {"id": "sarf:354", "en": "Other letter as substitute", "changed": true}
+   ],
+   "why": "The nine 'X as substitute' names show the criterion (which letter is the substitute). The catch-all 'Remaining letters of substitution' was out of step with that shape and plural; 'Other letter as substitute' joins the series and still covers the letters 22391 and 8667 count beyond the nine of هدأت موطيا. The skeptic agreed."
+  },
+  {
+   "id": "sarf:358",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:360", "en": "Non-assimilation of the two letters", "changed": true},
+    {"id": "sarf:361", "en": "Assimilation of the two letters", "changed": true},
+    {"id": "sarf:362", "en": "Concealment of the vowel", "changed": false}
+   ],
+   "why": "'Assimilation' was carried twice in this outline (the chapter sarf:356 and this kind sarf:361), and under a node already called 'Assimilation of identical letters' the bare 'Non-assimilation' / 'Assimilation' did not say what is done to the pair. 'of the two letters' states the treatment (the criterion), keeps the standard terms as heads and makes sarf:361 unique; 'Concealment of the vowel' already names its treatment (what is concealed is the first letter's vowel, not the pair) and stays. The skeptic agreed."
+  },
+  {
+   "id": "sarf:363",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:365", "en": "Assimilation of vowelless nūn and nunation", "changed": false},
+    {"id": "sarf:366", "en": "Assimilation of the lām of the article", "changed": false},
+    {"id": "sarf:367", "en": "Assimilation of the tāʾ of Form VIII", "changed": false},
+    {"id": "sarf:368", "en": "Assimilation of the remaining proximate letters", "changed": false}
+   ],
+   "why": "Each name is 'Assimilation of <the letter assimilated>', which is the criterion, and the four read in parallel. The skeptic agreed."
+  }
+ ]
+}

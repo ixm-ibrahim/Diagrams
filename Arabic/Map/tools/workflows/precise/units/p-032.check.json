@@ -1,0 +1,66 @@
+{
+ "unit": "p-032",
+ "verdicts": [
+  {
+   "id": "nahw:355",
+   "field": "en",
+   "ok": true,
+   "reason": "'shows' is the flagged word; the verb in the books is تبيّن («تبين هيئة صاحبها»), which the parent heading 'The state it describes' and the evidence file (criterion_en 'whose state it describes') already render as 'describes', so the same notion is named the same way; one word swapped, the heading stays a noun phrase parallel to 'Timing of the state'; p-033 proposes the identical change for the same node."
+  },
+  {
+   "id": "nahw:342",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'phrase' stood for شبه الجملة, whose fixed name is 'quasi-sentence' ('phrase' stays only in 'prepositional phrase'; the glossary says the same), and 'a word' stood for المفرد, whose fixed name is 'Single word'; the two swaps make the criterion name the kinds beneath it ('Single-word', 'Clausal', 'Quasi-sentence circumstantial accusative') and match the parent statement's 'a single word, a clause or a quasi-sentence'; nothing else changes."
+  },
+  {
+   "id": "nahw:612",
+   "field": "criterion_en",
+   "ok": false,
+   "reason": "'purpose' is the exact noun for الغرض and replacing 'what it is mentioned for' is right, but the notion already has a house wording: the sibling heading nahw:614's own criterion says 'the purpose of mentioning it', and p-033 proposes renaming that heading 'Purpose of mentioning it'. The same notion must be named the same way, and 'the purpose of mentioning it' is also the smaller change.",
+   "better": "each sorts the circumstantial accusative by the expression that stands as it, not by the state it describes nor by the purpose of mentioning it"
+  },
+  {
+   "id": "nahw:613",
+   "field": "question_en",
+   "ok": false,
+   "reason": "The first swap is right: 'transient or permanent' names the two kinds by their names. The second goes beyond the smallest change: 'a noun bearing a pronoun that refers to the owner' rewrites 'connected to the owner' into the book's definition, whereas the criterion_ar says لما يتعلق به ('what is connected to it'), the sibling row nahw:355's criterion says 'connected to it', and p-033 renders the same notion 'a noun connected to it'. Only 'something' fails the test; replacing it with 'a noun' is the whole fix, keeps the third 'whether' clause as short as its two siblings, and names the notion as p-033 does.",
+   "better": "The classifications of the circumstantial accusative by the state (الهيئة) it describes: whether that state is transient or permanent, whether it holds at the time of its governor or is anticipated for later, and whether it is the owner's own state or that of a noun connected to the owner"
+  },
+  {
+   "id": "nahw:613",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'how long it lasts' sends a student to duration, a scale, while الانتقال والثبوت is the binary transient/permanent (a permanent state is one that does not change, not one that lasts long); 'whether it is transient' names the kind by its own name and keeps the three indirect questions (whether / when / whose) parallel; one phrase swapped, nothing else changes."
+  },
+  {
+   "id": "nahw:349",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'passes' is the everyday verb where the kind's own term exists: the kinds are 'Transient' and 'Permanent circumstantial accusative' (glossary), so 'transient or permanent' names both kinds and makes the pair parallel; one word swapped; consistent with the parent statement."
+  }
+ ],
+ "missed": [
+  {
+   "id": "nahw:612",
+   "field": "question_en",
+   "old": "The classifications of the circumstantial accusative by the expression that stands as it: a single word, a clause or a quasi-sentence; and, for the single word, a derived word or a primitive",
+   "new": "The classifications of the circumstantial accusative by the expression that stands as it: a single word, a clause or a quasi-sentence; and, for the single word, a derived word or a non-derived word",
+   "why": "'primitive' is Wright's word for الجامد, which the glossary rejects as unclear to a beginner; the map's name is 'Non-derived' (glossary: الجامد → 'Non-derived noun', الحال الجامدة → 'Non-derived circumstantial accusative'), and the kind beneath this very row is 'Non-derived circumstantial accusative'; the statement must call the notion what the kind is called. One word swapped; p-053 makes the same replacement for the noun."
+  },
+  {
+   "id": "nahw:352",
+   "field": "criterion_en",
+   "old": "by whether the circumstantial accusative is a derived word or a primitive",
+   "new": "by whether the circumstantial accusative is a derived word or a non-derived word",
+   "why": "Same word as above: 'primitive' is the rejected rendering of الجامد; the kinds of this row are 'Derived circumstantial accusative' and 'Non-derived circumstantial accusative', so the criterion names them as they are named. One word swapped, the pair stays parallel."
+  },
+  {
+   "id": "nahw:338",
+   "field": "criterion_en",
+   "old": "by whether its ending is truncated (the books' term المنادى المرخم)",
+   "new": "by whether its end is truncated (the books' term المنادى المرخم)",
+   "why": "'ending' is the map's technical word for the inflectional ending, and truncation does not delete that: it deletes the end of the word itself, آخر المنادى (its last letter, two letters, or the second element of a mixed compound: يا حارِ from حارث, يا منصُ from منصور), as the kind's own page says ('whose end is dropped'). A student reading 'ending' learns the wrong notion; 'end' is the books' آخر. One word swapped."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "unit": "p-009",
+ "changes": [
+  {
+   "id": "irab:285",
+   "field": "criterion_en",
+   "old": "the verbal noun's state, which grades how readily it governs",
+   "new": "the verbal noun's state, which grades how often it governs",
+   "why": "'readily' only gestures at a tendency (ease? willingness? strength?); the Arabic criterion ranks the three states by how often each is made to govern (المضاف أكثر إعمالًا من المنون، والمنون أكثر من المحلى بأل), and the kind pages say 'most frequent' and 'rarely governs', so the exact word is 'often'. Accepted by the skeptic."
+  },
+  {
+   "id": "irab:298",
+   "field": "question_en",
+   "old": "Annexation by whether it defines or specifies",
+   "new": "Annexation by whether it confers definiteness or specification",
+   "why": "'defines' reads to a student as 'gives a definition'; the notion is التعريف, the annexed noun made definite, and the kind page (irab:300) already says 'definiteness or specification', so 'confers definiteness or specification' names both effects of إفادة التعريف أو التخصيص exactly and keeps the statement's shape. Accepted by the skeptic."
+  },
+  {
+   "id": "irab:298",
+   "field": "criterion_en",
+   "old": "whether the annexed noun is a verb-like adjective annexed to its complement",
+   "new": "whether the annexed noun is a verb-like adjective annexed to its governed word",
+   "why": "Missed word, added on revision: 'complement' is the English-grammar word for what completes a predicate, so it names only the object (ضاربُ زيدٍ) and misses the doer the adjective may be annexed to (حسنُ الوجهِ). The Arabic criterion says معمولها, and the map's glossary fixes المعمول as 'governed word' (Wright, Haywood & Nahmad; the user's own choice of 2026-11-03, with 'element' kept only as an alternative), so the exact term exists and this is a one-word swap. The nahw outline's parallel criterion says 'complement' too and should follow in its own unit."
+  },
+  {
+   "id": "irab:305",
+   "field": "question_en",
+   "old": "Abstract governor by what it raises",
+   "new": "Abstract governor by the element it raises",
+   "why": "Amended to the skeptic's wording. 'what it raises' is of the 'thing' family and leaves the governed element unnamed, but my 'word' was the wrong name: 38149 has inception raise the predicate as well as the subject, and a predicate may be a sentence or quasi-sentence raised in position, not a word. The heading of this row already names the notion 'Element each governs', so the statement uses the heading's own word and the card names the notion one way."
+  },
+  {
+   "id": "irab:305",
+   "field": "criterion_en",
+   "old": "inception raises the subject; freedom from governors raises the imperfect",
+   "new": "inception raises the subject; absence of a subjunctive or jussive governor raises the imperfect",
+   "why": "The skeptic's missed phrase, taken as worded: 'freedom from' is a metaphor for التجرد, and 'governors' is broader than the Arabic التجرد من الناصب والجازم (the subjunctive and jussive governors only). The kind beneath already names the notion exactly, 'Absence of a subjunctive or jussive governor (raising the imperfect)', and the first half of the criterion already matches its kind 'Inception', so the second half now matches its kind too: the same notion named the same way."
+  }
+ ],
+ "note": "Read all six classifications (irab:280, 282, 285, 290, 298, 305) with their kinds and checked the two doubtful wordings against design/glossary.json: 'Relying on a preceding word' (المعتمد) and 'True annexation' / 'False annexation' are glossary entries and stay, as do 'Basis of government' with 'on what ground' (both exact, swapping them would be churn), 'Verb-like noun', 'Which verb-like noun', 'Article and annexation', 'Presence of the article', 'carries the article', 'Element each governs', 'Abstract governor', 'Inception', 'Complete noun', 'Intensive forms' and every other name, statement and criterion; the only inexactness left is a content gap outside this task (irab:282's criterion 'which derived noun or verbal noun governs' does not cover the verbal interjection)."
+}

@@ -1,0 +1,25 @@
+{
+ "unit": "i-192",
+ "owner": "nahw:26",
+ "moves": [
+  {
+   "action": "push",
+   "ruling": "منفصل-جوازا",
+   "from": "nahw:26",
+   "to": "nahw:29",
+   "why": "The condition this ruling states, 'optionally detached' (جائز الانفصال), is met by accusative pronouns alone. The books let a pronoun be either attached or detached only as the predicate of كان (كنته / كنت إياه) or as the second of two object pronouns (سلنيه / سلني إياه، خلتنيه / خلتني إياه), and every such pronoun is an إيا-form. A nominative detached pronoun (أنا، أنت، هو…) is used only where no attached form is possible (subject of a nominal sentence, after إلا, emphasis), so it is never optionally detached and the ruling says nothing about it. The source confirms this: the sentence is the editor's footnote in Ibn ʿAqīl (vol. 1, p. 171, chapter on the relative noun, on eliding the resumptive pronoun), whose examples are all accusative second objects — ما الله موليك (موليكه / موليك إياه), بما آتاهم ربهم (آتاهموه / آتاهم إياه), ومما رزقناهم (رزقناهموه / رزقناهم إياه) — and which points back to 'the two permitted ways' of the pronoun chapter, i.e. the accusative cases above. Its sibling ruling الضمير الواجب الانفصال stays on the owner because its conditions (preceding its governor; restricted to by إلا) hold for both kinds: إياك نعبد and ما قام إلا أنا."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The two rulings on the owner (الضمير الواجب الانفصال, المنفصل جوازا) are two halves of one footnote in Ibn ʿAqīl's chapter on the relative noun, where the question is whether the resumptive pronoun (العائد) of a relative clause may be elided: an obligatorily detached resumptive pronoun may not be elided (جاء الذي إياه ضربت; جاء الذي ما ضربت إلا إياه), an optionally detached one may (ما الله موليك = موليكه / موليك إياه). As the cards stand, the first keeps only the conditions for obligatory detachment and the second keeps only 'may be elided'. The rule they jointly state presupposes the pronoun's role as resumptive pronoun of a relative clause (it belongs with the relative noun's own treatment of eliding the resumptive pronoun) and the stated / elided classification of the pronoun (المذكور / المحذوف), not the case classification here; the 'may be elided' half is not a property of accusative detached pronouns in general but of the optionally detached one when it is a resumptive pronoun."
+  },
+  {
+   "note": "The obligatory / optional split of detachment is itself a classification of the detached pronoun, and it is lopsided across the case classification: 'obligatory' has members in both kinds (ما قام إلا أنا; إياك نعبد), but 'optional' has members only in the accusative kind (كنت إياه، سلني إياه، خلتني إياه). So if the map ever makes 'by whether detachment is obligatory or optional' a classification of the detached pronoun, its optional branch belongs beneath the accusative kind alone; in the books it is really a classification of the accusative pronoun as a whole (attached / detached by choice / detached of necessity), as the pronoun chapter presents it (وصل أو افصل هاء سلنيه وما أشبهه في كنته الخلف انتمى)."
+  },
+  {
+   "note": "Not a dependency, a reading note for the student: the first ruling's condition 'precedes its governor' is realised differently in each kind. An accusative pronoun can stand before its verb as its object (إياك نعبد), whereas a nominative pronoun before the verb is parsed as subject of a nominal sentence (أنا قمت), not as the verb's doer moved forward; the rule still requires the detached form in both, which is why it stays on the owner."
+  }
+ ],
+ "stays": 2
+}

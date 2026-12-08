@@ -1,0 +1,108 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:59",
+  "en": "Weak verb",
+  "ar": "الفعل المعتل",
+  "type": "kind",
+  "page": "ما كان أحد أصوله حرف علة. 22391 uses the terms مثال، أجوف (ذو الثلاثة)، منقوص (ذو الأربعة)، لفيف مقرون، لفيف مفروق; the remaining books الناقص for the final-weak verb. The axis below covers the triliteral; the weak quadriliteral (الرباعي المعتل: وسوس، زلزل-type, 8667) and words with more than one weak radical follow the same positions and are treat",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:59",
+  "en": "Position of the weak letter",
+  "ar": "أقسام الفعل المعتل",
+  "question_en": "The weak verb by position of the weak radical",
+  "criterion_en": "which radical (fāʾ, ʿayn, lām, or two of them) is a weak letter"
+ },
+ "kinds": [
+  {
+   "id": "sarf:61",
+   "en": "First-weak verb",
+   "ar": "المثال",
+   "type": "kind",
+   "page": "Wāw-initial (وعد) or yāʾ-initial (يبس, rare). Its one change, the deletion of the wāw in the imperfect, imperative and verbal noun of فَعَلَ يفعِل (يعد، عِد، عِدة), is stated once as a conjugation fact at حكم المثال (id حذف-فاء-مثال) and once as a rule of weak",
+   "rulings": []
+  },
+  {
+   "id": "sarf:62",
+   "en": "Hollow verb",
+   "ar": "الأجوف",
+   "type": "kind",
+   "page": "Wāw-middle or yāʾ-middle, the ʿayn kept as wāw/yāʾ or changed to alif (قال، باع، خاف، هاب). The ʿayn is dropped before a vowelled subject pronoun and the fāʾ takes the vowel that shows the origin (قُلت، بِعت، خِفت); forms that keep the ʿayn sound (فاعل، تفاعل،",
+   "rulings": [
+    {
+     "id": "حكم-مضارع-اجوف",
+     "en": "Rule for the hollow imperfect",
+     "ar": "حكم مضارع الأجوف",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "أما المضارع من الصيغ التي يجب التصحيح في ماضيها فهو على غرار المضارع من السالم: لا يتغير فيه شيء، وأما المضارع مما يجب فيه الإعلال، فإنه يعتل أيضا، وهو في اعتلاله على ثلاثة أنواع",
+     "definition_en": "The imperfect of patterns whose perfect stays sound is like that of the sound verb, unchanged; the imperfect of those requiring alteration is also altered, in three ways.",
+     "cases": 3,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:63",
+   "en": "Defective verb",
+   "ar": "الناقص",
+   "type": "kind",
+   "page": "Wāw-final or yāʾ-final, the lām kept or changed to alif (دعا، رمى، رضي، سرُو). Five vowel classes; the imperfect's lām follows the vowel before it (يدعو، يرمي، يخشى). With the pronouns: the alif is restored to its origin or changed to yāʾ before تاء/نا/نون الن",
+   "rulings": [
+    {
+     "id": "حكم-ماضي-ناقص-قبل-اتصال-بالضمائر",
+     "en": "Rule for the defective perfect before pronoun attachment",
+     "ar": "حكم ماضي الناقص قبل الاتصال بالضمائر",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "أما ما عدا الثلاثي المجرد فيجب في جميعه قلب اللام ألفا، وذلك لأن اللام في جميعها متحركة الأصل مفتوح ما قبلها، أما الثلاثي المجرد: فإما أن تكون عينه مضمومة، أو مكسورة، أو مفتوحة",
+     "definition_en": "In all but the bare triliteral the final must become alif, since it is originally vowelled and preceded by fatḥa; the bare triliteral is treated by whether its medial has ḍamma, kasra or fatḥa.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "حكم-مضارع-ناقص-قبل-اتصال-بالضمائر",
+     "en": "Rule for the defective imperfect before pronoun attachment",
+     "ar": "حكم مضارع الناقص قبل الاتصال بالضمائر",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "النظر في المضارع يتبع حركة ما قبل الآخر، فإن كانت ضمة صارت اللام واوا، وإن كانت كسرة صارت اللام ياء، وإن كانت الحركة فتحة صارت ألفا",
+     "definition_en": "The imperfect follows the vowel before its last letter: after ḍamma the final becomes wāw, after kasra yāʾ, after fatḥa alif.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مضارع-معتل-لام",
+     "en": "Imperfect of the defective verb",
+     "ar": "مضارع المعتل اللام",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فإنَّ الماضي إن كان على فَعُلَ أتى مضارعه أبدًا على يَفْعُلُ... وإن كان على فَعِل فإنَّه يأتي مضارعه على يَفْعَلُ... فإن كان على فَعَلَ فإنَّ مضارعه، إنْ كان من ذوات الياء، على يَفْعِلُ... وإن كان من ذوات الواو، على يَفْعُلُ",
+     "definition_en": "If the perfect is faʿula its imperfect is always yafʿulu; if faʿila, yafʿalu; if faʿala, yafʿilu for yāʾ-final and yafʿulu for wāw-final verbs.",
+     "cases": 0,
+     "sub_rulings": 4,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:64",
+   "en": "Doubly weak verb",
+   "ar": "اللفيف",
+   "type": "kind",
+   "page": "Two weak radicals. 11243, 3284, 121373 divide it into adjacent and separated; 22391, 10018 and 9904 list the two directly beside المثال، الأجوف، الناقص.",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 4,
+ "unit": "i-142"
+}

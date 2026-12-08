@@ -1,0 +1,98 @@
+{
+ "unit": "v-003",
+ "lens": "student",
+ "verdicts": [
+  {
+   "id": "irab:95",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Building' told me nothing I could look up: in English it names a structure, and I only knew what it meant here by guessing back to the Arabic. 'Indeclinability' is the word this row's heading ('Permanence of indeclinability') and the path ('Causes of indeclinability') already use, so the statement now says what its row says. Same length, one word swapped."
+  },
+  {
+   "id": "irab:95",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'Always built' reads as a calque; 'always indeclinable, or indeclinable only in some circumstances' is plain English and matches the two kinds I see beneath ('Always indeclinable', 'Sometimes indeclinable'). 'In some states' would have sent me to the nominative, accusative and genitive states, which is the wrong reading here: the vocative and the subject of lā are circumstances, not inflectional states. Slightly longer, but it closes a misreading."
+  },
+  {
+   "id": "irab:98",
+   "field": "question_en",
+   "verdict": "amend",
+   "better": "Indeclinable words by their fixed ending (the kinds of fixed ending)",
+   "reason": "The change goes the right way: 'built on' was the calque and 'what' left the ending unnamed. But 'the ending they are fixed on' is strained English (it is the word's ending that is fixed, and 'fixed on' first reads as 'fixated on'), and it strings 'fixed on ... fixed ending' together. 'By their fixed ending' is natural, shorter, keeps the row's heading word, and is the map's own English for أنواع البناء: the glossary entry and english.json both carry 'Indeclinable words by their fixed ending'. The kinds beneath ('Indeclinable on sukūn / fatḥa / kasra / ḍamma') then read as its answers."
+  },
+  {
+   "id": "irab:98",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'sukūn, fatḥa, kasra, ḍamma' are the four names I meet in every English grammar (Wright, Haywood and Nahmad) and the four kinds beneath use exactly them. The old list mixed an English word ('vowellessness') with two verbal nouns ('kasr', 'ḍamm') I had to translate back into the vowels I know. Not a fancier set of words, the same names as the kinds."
+  },
+  {
+   "id": "irab:103",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'The built word' meant nothing to me without the Arabic. 'The indeclinable word' is the term of the path and of both kinds beneath, and the clause now states the contrast plainly: whether an indeclinable word stands in a position a declinable word could fill. One word swapped."
+  },
+  {
+   "id": "irab:216",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Part in government' is loose ('part' could be a component of something); 'role' says exactly what the node's own page says the three are, roles a word holds, one word often holding two. It is also the word the user fixed in 'Role in building the sentence'. Same length."
+  },
+  {
+   "id": "irab:217",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Formal' is not the word I would have guessed for 'spoken', but the kind beneath is already named 'Formal governor' beside 'Abstract governor', and the criterion still spells it out ('a spoken word or an abstract relation'), so the card teaches me the term as I read it. 'Formal / abstract governor' is the pair English books on Arabic grammatical theory use (Owens, Versteegh), so a student does meet it. The real obstacle was the statement naming the kinds one way and the list beneath another."
+  },
+  {
+   "id": "irab:219",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "This node is called 'Formal governor' one line above its own statement; reading 'Spoken governors' under it made me wonder whether those were a different set. The glossary's own note for أقسام العامل اللفظي says this question line should read 'Formal governors by part of speech'."
+  },
+  {
+   "id": "irab:221",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'The word they govern' tells me the sort is by which word takes the government (a noun or the imperfect verb, as the criterion says); 'what they govern' could as easily have meant the effect. Natural English, the same length, and it matches the heading 'Word governed'."
+  },
+  {
+   "id": "irab:223",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'jarr' in a list whose other members are 'accusative' and 'nominative' made me stop to translate; 'genitive' is the term the whole map uses for this state. 'Accusative of the generic noun' misled me outright: this map's 'generic noun' is اسم الجنس (singular and collective generic noun), which is not what lā of absolute negation acts on. 'Accusative of the subject without nunation' is how my English textbooks state its effect, 'nunation' is a term I know from them, and 'subject' is used the same way earlier in the same list for inna."
+  },
+  {
+   "id": "irab:226",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'By originality' I read as 'by how novel they are', which is nonsense for prepositions. 'By redundancy' is the heading's word, and the kinds are 'Original / Redundant / Resembling the redundant', so I now see what the sort is. 'Redundant preposition' is the term I meet in English grammars (Wright's pleonastic or redundant preposition)."
+  },
+  {
+   "id": "irab:230",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "Same as irab:221: 'the word they govern: overt nouns only, or overt nouns and pronouns' reads naturally and names what the list after the colon enumerates, where 'what they govern' only gestured at it."
+  },
+  {
+   "id": "irab:237",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Subjunctive or jazm' paired an English mood name with an Arabic word; 'jussive' is the English name I know, the kinds beneath are 'Subjunctive governors' and 'Jussive governors', and the criterion already said 'jussive'. No jargon added, one transliteration removed."
+  },
+  {
+   "id": "irab:239",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Implied' in this map belongs to taqdīr ('Implied inflection', 'Implied vowels'), and reading 'implied an' I half expected an implied ending. 'Suppressed an' is what the kind beneath says ('Subjunctive by suppressed an') and matches 'Suppressed governor' elsewhere, so one word now carries one notion. 'Suppression' for iḍmār is met in the English works (Wright, Carter)."
+  },
+  {
+   "id": "irab:239",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Same word, same reason as the statement; and 'a suppressed an' reads better than 'an implied an', whose two 'an's sat side by side."
+  }
+ ],
+ "note": "Untouched by the sweep, so no verdict: in 'through suppressed an' and 'a suppressed an governs', the bare 'an' (no italics or diacritic) reads at first glance like the English article. If the viewer can italicise transliterations, this card would gain from it."
+}

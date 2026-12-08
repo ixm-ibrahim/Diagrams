@@ -1,0 +1,48 @@
+{
+ "unit": "p-042",
+ "changes": [
+  {
+   "id": "nahw:537",
+   "field": "question_en",
+   "old": "Non-affirmative sentences by what they carry",
+   "new": "Non-affirmative sentences by the form of non-affirmation they carry",
+   "why": "'what they carry' leaves the sort key unnamed; the row's own heading names it, 'Form of non-affirmation' (negation proper or quasi-negation), so the statement names the same notion the same way, as 'Particles by the part of speech they enter on' (p-025) does. 'carry' stays: the Arabic is ما يشتمل عليه and 'carries' is the criterion's own verb."
+  },
+  {
+   "id": "nahw:537",
+   "field": "criterion_en",
+   "old": "by whether the sentence carries a negation proper or its like",
+   "new": "by whether the sentence carries a negation proper or a quasi-negation",
+   "why": "'its like' only gestures at شبه النفي; the kind beneath this very row is named 'Quasi-negation', the glossary's English for شبه النفي, so the criterion names the kind by its name (the same move as p-008's 'negation or quasi-negation')."
+  },
+  {
+   "id": "nahw:590",
+   "field": "criterion_en",
+   "old": "whether the sentence can be construed as a single word and so occupies a position",
+   "new": "whether the sentence can be construed as a single word and so occupies an inflectional position",
+   "why": "'a position' alone reads as a place in the word order (the glossary records that very misreading for مواقع الجملة); محل من الإعراب is the fixed 'inflectional position', the name of the row and of both kinds beneath it. The inflection-outline twin irab:396 takes the identical wording in p-010."
+  },
+  {
+   "id": "nahw:541",
+   "field": "criterion_en",
+   "old": "by the kind of composition: annexation, explanation, conjunction, mixing, numeral",
+   "new": "by the kind of composition: annexation, clarification, coordination, mixing, numeral",
+   "why": "Two words name kinds by other names than the kinds carry. 'explanation' for البياني: the kind is 'Clarifying compound', and the glossary reserves 'explicative' for عطف البيان and 'explanatory' for التفسير, so 'explanation' points the student at the wrong notion; 'clarification' is the kind's own word. 'conjunction' for العطفي: in the glossary 'conjunction' is حرف العطف, the particle, while the relation العطف is 'coordination' and the kind is 'Coordinative compound'; a grammarian calls the compound a coordination, not a conjunction. 'annexation', 'mixing' and 'numeral' already match their kinds."
+  },
+  {
+   "id": "nahw:544",
+   "field": "question_en",
+   "old": "Annexation by the annexed noun's nature",
+   "new": "Annexation by whether the annexed noun is a governing adjective",
+   "why": "'nature' names no property; the Arabic statement says which one (كون المضاف وصفا عاملا): whether the annexed noun is a governing adjective, the words the criterion beneath already uses. The X-by-Y shape is kept."
+  },
+  {
+   "id": "nahw:544",
+   "field": "criterion_en",
+   "old": "by whether the annexed noun is a governing adjective annexed to its complement",
+   "new": "by whether the annexed noun is a governing adjective annexed to its governed word",
+   "why": "معمولها is 'governed word': the glossary's entry for المعمول (Wright, Haywood & Nahmad), and the glossary rejects 'complement' outright (in English a complement is required). 'complement' also names a different notion in English grammar, so the student would misplace the doer or object the adjective governs. The inflection-outline twin irab:298 (p-009) has the same phrase and should move with it."
+  }
+ ],
+ "note": "Read all six classifications (nahw:537, 590, 541, 544, 547, 551) with their kinds; left as exact: the fixed 'Fragment (incomplete compound)' and 'Inflectional position'; the headings 'Form of non-affirmation' ('form' names the two forms, negation proper and quasi-negation), 'Relation between the parts' and 'Fragments by the relation of their parts' ('parts' is the Arabic's own جزأيه, and the two members differ by kind, so no single technical term stands behind it), 'Genuineness of annexation' (shared with the inflection twin irab:298), 'Implied preposition' with its statement, criterion and the four 'Annexation in the sense of …' kinds, 'Kind of follower' with 'by the follower: adjective, emphasis or substitute' (the glossary's names for النعت, التوكيد, البدل); 'construed as a single word' (تأويله بمفرد), 'composition' (التركيب), 'governing adjective' (وصف عامل), 'negation proper'; and the kind names Negation, Quasi-negation, Sentence with an / with no inflectional position, Annexation / Clarifying / Coordinative / Mixed / Numeral compound, True / False annexation (the glossary's Ryding and Haywood & Nahmad terms), Adjectival / Emphatic / Substitutive compound."
+}

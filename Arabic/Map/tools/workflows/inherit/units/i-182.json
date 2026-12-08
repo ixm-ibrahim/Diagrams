@@ -1,0 +1,263 @@
+{
+ "outline": "syntax",
+ "owner": {
+  "id": "nahw:213",
+  "en": "Particle specific to verbs",
+  "ar": "الحرف المختص بالأفعال",
+  "type": "kind",
+  "page": "They govern the imperfect (9904).",
+  "rulings": [
+   {
+    "id": "حروف-مختصه-بالافعال-مهمله",
+    "en": "Verb-restricted non-governing particles",
+    "ar": "الحروف المختصة بالأفعال المهملة",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "قد والسين وسوف فهي لا تدخل إلا على الأفعال، ومع ذلك، فهي لا تعمل شيئا، وعلة إهمالها، أن كل حرف منها، نزل منزلة الجزء من الفعل",
+    "definition_en": "qad, the sin and sawfa, which attach only to verbs yet govern nothing, since each is treated as a part of the verb.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "حروف-جزم",
+    "en": "Jussive particles",
+    "ar": "حروف الجزم",
+    "group": "property",
+    "books": 2,
+    "definition_ar": "وَيُجْزَمُ الفِعْلُ بِلَمْ فِي النَّفْي واللاَّمِ فِي الأَمْرِ وَلاَ فِي النَّهْيِ وَمِنْ حُرُوفِ الجَزمِ أَيْضًا لمَّا وَمَنْ يَزِدْ فِيهَا يَقُلْ أَلَّما",
+    "definition_en": "The verb takes jazm by lam of negation, the lam of command, la of prohibition, and also lamma, or alamma with an addition.",
+    "cases": 2,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "حروف-نصب",
+    "en": "Verb-restricted particles governing the subjunctive, not the jussive",
+    "ar": "حروف النصب",
+    "group": "property",
+    "books": 2,
+    "definition_ar": "ما عملت النصب، ولم تعمل الجزم، والعلة في ذلك، أن لن الناصبة، أشبهت لا النافية للجنس في معناها، فعملت عملها",
+    "definition_en": "Verb-specific particles that govern the subjunctive rather than the jussive, because lan resembles the generic-negating la in meaning.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "nahw:214",
+  "en": "Meaning",
+  "ar": "أقسام الحروف المختصة بالأفعال",
+  "question_en": "Verb-particles by meaning",
+  "criterion_en": "by meaning"
+ },
+ "kinds": [
+  {
+   "id": "nahw:215",
+   "en": "Conditional particles",
+   "ar": "أحرف الشرط",
+   "type": "kind",
+   "page": "The construction is جملة الشرط. Members: إنْ، إذما، لو، لولا، لوما، أمّا، لمّا. The conditional sentence (الجملة الشرطية) is their home; إنْ is the mother of the family.",
+   "rulings": []
+  },
+  {
+   "id": "nahw:216",
+   "en": "Future particles",
+   "ar": "أحرف الاستقبال",
+   "type": "kind",
+   "page": "Members: السين، سوف.",
+   "rulings": []
+  },
+  {
+   "id": "nahw:217",
+   "en": "Particle of confirmation and expectation",
+   "ar": "حرف التحقيق والتوقع (قد)",
+   "type": "kind",
+   "page": "قد with the past (التحقيق، التقريب) and with the imperfect (التوقع، التقليل، التكثير); it is also counted among أحرف التوكيد and علامات الفعل.",
+   "rulings": []
+  },
+  {
+   "id": "nahw:218",
+   "en": "Verbal-noun particles",
+   "ar": "الأحرف المصدرية",
+   "type": "kind",
+   "page": "أنْ، أنّ، كي، ما، لو: the particles that with their clause are read as a verbal noun; the books also call them الموصول الحرفي (9904: «وعلامته صحة وقوع المصدر موقعه»). Their government (أنْ as a subjunctive governor) is the inflection outline's.",
+   "rulings": [
+    {
+     "id": "عدول-عن-مصدر-صريح-الي-مصدر-مؤول",
+     "en": "Shift from the explicit verbal noun to a clause read as a verbal noun",
+     "ar": "العُدُولِ عن المصدر الصريح إلى المصدر الـمُؤَوَّل",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "هناك عدةُ أمورٍ تَسْتَدْعِي أن يكون المصدرُ مُؤَوَّلًا بالصريحِ وليس صريحًا",
+     "definition_en": "There are several matters that call for the verbal noun to be an interpreted one rather than an explicit one.",
+     "cases": 2,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ان-واقعه-بعد-ظن",
+     "en": "An after ẓanna",
+     "ar": "أن الواقعة بعد ظن",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وإن وقعت بعد ظن ونحوه مما يدل على الرجحان جاز في الفعل بعدها وجهان أحدهما النصب على جعل أن من نواصب المضارع الثاني الرفع على جعل أن مخففة من الثقيلة",
+     "definition_en": "After 'thought' or any verb of probability, the verb may be subjunctive, taking an as a subjunctive particle, or indicative, taking an as lightened from anna.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ذي",
+     "en": "Verbal-noun alladhī",
+     "ar": "الذي",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "nahw:219",
+   "en": "Particles of urging and offering",
+   "ar": "أحرف التحضيض والعرض",
+   "type": "kind",
+   "page": "التحضيض is forceful, العرض gentle (11825). Members: هلا، ألا، لولا، لوما، ألا، أما، لو. Their requests العرض والتحضيض are kinds of الطلب. Some teaching texts of the نحو مير tradition call the same four particles (هلّا، ألا، لولا، لوما) حروف التخصيص; the book i",
+   "rulings": [
+    {
+     "id": "تنديم",
+     "en": "Inducing regret",
+     "ar": "التنديم",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "وإن دخلت على الماضي كانت لجعلِ الفاعلِ يندَمُ على فواتِ الأمر وعلى التّهاون به",
+     "definition_en": "When they enter upon the past they make the agent regret the missed matter and his negligence of it.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "nahw:220",
+   "en": "The two particles of request",
+   "ar": "لام الأمر ولا الناهية (حرفا الطلب)",
+   "type": "kind",
+   "page": "The two particles that turn the imperfect into a command or a prohibition; the requests الأمر والنهي are kinds of الطلب; their jussive effect is the inflection outline's.",
+   "rulings": [
+    {
+     "id": "التماس",
+     "en": "Entreaty",
+     "ar": "الالتماس",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "إن كان الطلب صادرًا من شخص لمن يساويه",
+     "definition_en": "When the request issues from a person to his equal.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "nahw:221",
+   "en": "Negative particles specific to verbs",
+   "ar": "أحرف النفي المختصة بالفعل",
+   "type": "kind",
+   "page": "لم ولمّا (نفي وجزم وقلب) and لن (نفي ونصب واستقبال); their jussive/subjunctive is referred to the inflection outline; the shared negators are under المشترك → أحرف النفي.",
+   "rulings": []
+  },
+  {
+   "id": "nahw:222",
+   "en": "Particle of causation",
+   "ar": "حرف التعليل (كي)",
+   "type": "kind",
+   "page": "3284: «الحرف الموضوع للتعليل هو كي. وقد تأتي اللام وفي ومن للتعليل» (those three are prepositions, linked); كي is also مصدرية.",
+   "rulings": []
+  },
+  {
+   "id": "nahw:223",
+   "en": "The two nūns of emphasis",
+   "ar": "نونا التوكيد",
+   "type": "kind",
+   "page": "The heavy and light nūn that emphasise the imperfect and imperative (a sign of the verb); the building of the verb with them (فعل مؤكد، توكيد الفعل) is referred to the inflection outline.",
+   "rulings": [
+    {
+     "id": "توكيد-فعل-بالنون",
+     "en": "Emphasis of the verb with the nūn",
+     "ar": "توكيد الفعل بالنون",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "تلحق نونا التوكيد فعل الأمر والفعل المضارع المستقبل الدال على طلب والواقع شرطا بعد إن المؤكدة ما أو الواقع جواب قسم مثبتا مستقبلا",
+     "definition_en": "The nuns of emphasis attach to the imperative, to the future imperfect expressing a request, to the verb in a condition after in reinforced by ma, or to an affirmative future oath-complement.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "حكم-اخر-مؤكد",
+     "en": "Rule for the ending of the emphasized verb",
+     "ar": "حكم آخر المؤكد",
+     "group": "rule",
+     "books": 3,
+     "definition_ar": "الفعل المؤكد بالنون يبنى على الفتح إن لم تله ألف الضمير أو ياؤه أو واوه",
+     "definition_en": "The verb emphasized by the nun is built on fatha unless followed by the pronoun alif, ya or waw.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "الف-فاصله",
+     "en": "Separating alif",
+     "ar": "الألف الفاصلة",
+     "group": "rule",
+     "books": 3,
+     "definition_ar": "إذا أكد الفعل المسند إلى نون الإناث بنون التوكيد وجب أن يفصل بين نون الإناث ونون التوكيد بألف كراهية توالي الأمثال",
+     "definition_en": "When a verb attached to the feminine-plural nun is emphasized, an alif must separate the two nuns to avoid a succession of like letters.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "احكام-اخر-فعل-مؤكد",
+     "en": "Rules for the ending of the emphasized verb",
+     "ar": "أحكام آخر الفعل المؤكد",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "أذَا أُكِّد المُضَارِع بِالنُّونِ جَرتْ عَلَيْهِ الأحكام الآتية: أ- تُحذف ضمةُ الرَّفْعِ أوْ نُونه. ب- الْمُسْنَدُ للضَّمِيرِ الْمُسْتَترِ أوْ الاسم الظَّاهِرِ يُفتَح آخرُهُ وتُقلَب أَلِفُ النَّاقِصِ فيهِ ياءً",
+     "definition_en": "When the present verb is emphasized with nūn: the ḍamma or nūn of the indicative is dropped; with a hidden pronoun or overt noun its ending takes fatḥa and a defective alif becomes yāʾ.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "nahw:589",
+   "en": "Vowelless feminine tāʾ",
+   "ar": "تاء التأنيث الساكنة",
+   "type": "kind",
+   "page": "The vowelless tāʾ attached to the end of the perfect verb to mark a feminine doer (قامت، قعدت): a sign of the verb, not the tied tāʾ of nouns.",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 12,
+ "unit": "i-182"
+}

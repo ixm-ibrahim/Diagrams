@@ -1,0 +1,79 @@
+{
+ "unit": "d-011",
+ "divisions": [
+  {
+   "id": "sarf:59",
+   "ok": true,
+   "reason": "Under 'Weak verb' the four kinds now read as a series by the weak letter's place: 'First-weak verb', 'Hollow verb (second-weak)', 'Defective verb (third-weak)', 'Doubly weak verb'. A reader who has never met 'hollow' or 'defective' can still see from the names alone that the kinds are told apart by which letter of the root is weak (first, second, third, or two of them), which is the criterion. The two standard terms stay as the heads and are true (Wright, Haywood and Nahmad: hollow = weak middle radical, قال; defective = weak final radical, دعا), the parenthesis follows rule 2's 'Sentence (complete compound)' pattern, and 'second-weak' / 'third-weak' match the sibling 'First-weak verb' and the panel's recorded phrasing 'with a weak second / third radical' (glossary note on المثال). The two names that already showed the criterion are untouched, and no node elsewhere in the outline is named bare 'Hollow verb' or 'Defective verb' (only the '... with the nominative pronouns' rows), so the names stay unique. No twins. The only unevenness, two of four names carrying a parenthesis, is the price of keeping the standard terms; 'Hollow verb (weak second radical)' would be plainer English but would break the first / second / third series, so the proposal stands."
+  },
+  {
+   "id": "sarf:64",
+   "ok": true,
+   "reason": "'Contiguous doubly weak verb' / 'Separated doubly weak verb' beneath 'Doubly weak verb': the one word that differs says whether the two weak letters sit together or apart, which is exactly the criterion. Glossary names, parallel, singular, nothing changed. No twins."
+  },
+  {
+   "id": "sarf:69",
+   "ok": true,
+   "reason": "'Bare triliteral verb' / 'Bare quadriliteral verb' beneath 'Bare verb': tri- and quadri- show three or four radicals, the criterion. Adding 'verb' to the quadriliteral is right twice over: it makes the pair parallel, and bare 'Bare quadriliteral' is also the noun-side node sarf:171 in this same outline (verified in design/spine-sarf.md), so rule 3's uniqueness required a change; 'Bare quadriliteral verb' is already english.json's name for فعل-رباعي-مجرد. Arabic unchanged. No twins."
+  },
+  {
+   "id": "sarf:71",
+   "ok": true,
+   "reason": "The three kinds are the perfect patterns themselves, faʿala / faʿila / faʿula, and they differ in exactly one place, the middle vowel (a / i / u), which is the criterion; the reader sees what sorts them without any added word. Rule 4: a kind named by its pattern stays. That the vowel is the perfect's is not in the names, but neither is it in 'Form IV' in the user's own example; the card states it. No twins."
+  },
+  {
+   "id": "sarf:73",
+   "ok": true,
+   "reason": "Beneath 'faʿala', 'naṣara class (a–u)' / 'ḍaraba class (a–i)' / 'fataḥa class (a–a)': the first vowel of every pair repeats the parent's a, so the only thing that varies is the second vowel (u / i / a), the imperfect's middle vowel, and the reader sees the kinds told apart by it. The model verbs are the Arabic books' own names for the classes. Vowel pairs checked (naṣara yanṣuru, ḍaraba yaḍribu, fataḥa yaftaḥu). Keep."
+  },
+  {
+   "id": "sarf:78",
+   "ok": true,
+   "reason": "Same as under faʿala: 'fariḥa class (i–a)' / 'ḥasiba class (i–i)' repeat the parent's i and differ only in the second vowel, the criterion. Pairs checked (fariḥa yafraḥu, ḥasiba yaḥsibu). Keep."
+  },
+  {
+   "id": "sarf:84",
+   "ok": false,
+   "reason": "'Augmented triliteral' / 'Augmented quadriliteral' do show the criterion (a triliteral or quadriliteral base) and are parallel with each other, but the proposal contradicts its own decision one row up. Under the one axis 'Augmentation' the reader now sees 'Bare triliteral verb / Bare quadriliteral verb' beside 'Augmented triliteral / Augmented quadriliteral': four cousins in two styles, which rule 1 (siblings read in parallel) and rule 4 (out of step) do not allow once the bare pair has been made uniform. And the reason the proposal gave for adding 'verb' to the bare quadriliteral, uniqueness within the outline (rule 3), holds here just as much: 'Augmented triliteral' and 'Augmented quadriliteral' are word for word the noun-side nodes sarf:175 and sarf:176 (مزيد الثلاثي / مزيد الرباعي) in this same morphology outline (verified in design/spine-sarf.md), where they mean nouns. 'Settled practice' is not a rule of this task; the proposal itself names the fix in its last sentence. Add 'verb' to both; both names already exist in data/english.json (مزيد-ثلاثي, مزيد-رباعي, فعل-رباعي-مزيد-فيه), so the glossary's split for 'Bare triliteral' (verb side 'Bare triliteral verb', noun side 'Bare triliteral') is simply repeated for the augmented pair. sarf:108 is the node of a later division, but rule 5 fixes a node's name only inside its own division; here it is a kind of 'Augmented verb'. Arabic unchanged. No twins.",
+   "better": [
+    {"id": "sarf:86", "en": "Augmented triliteral verb"},
+    {"id": "sarf:108", "en": "Augmented quadriliteral verb"}
+   ]
+  },
+  {
+   "id": "sarf:88",
+   "ok": true,
+   "reason": "Rule 4's own example: Form IV / Form II / Form III beneath 'Augmented by one letter', the criterion being the pattern itself and each Form shown with its Arabic pattern beside it. Numbers checked against the patterns (أَفْعَلَ IV, فَعَّلَ II, فَاعَلَ III). The twins (sarf:92, sarf:98, sarf:110, sarf:112) all name their kinds by the pattern too. Keep."
+  },
+  {
+   "id": "sarf:92",
+   "ok": true,
+   "reason": "Form VII / VIII / IX / V / VI beneath 'Augmented by two letters': Forms under the pattern criterion, rule 4. Numbers checked (انْفَعَلَ VII, افْتَعَلَ VIII, افْعَلَّ IX, تَفَعَّلَ V, تَفَاعَلَ VI). Named like the twins. Keep."
+  },
+  {
+   "id": "sarf:98",
+   "ok": true,
+   "reason": "Form X / XII / XIII / XI beneath 'Augmented by three letters': Forms under the pattern criterion, rule 4, Wright's numbering for the rare forms checked (اسْتَفْعَلَ X, افْعَوْعَلَ XII, افْعَوَّلَ XIII, افْعَالَّ XI). Named like the twins. Keep."
+  },
+  {
+   "id": "sarf:108",
+   "ok": true,
+   "reason": "'Augmented by one letter' / 'Augmented by two letters' beneath 'Augmented quadriliteral' state the criterion itself, the number of added letters, in parallel and in Wright's and Haywood and Nahmad's phrasing. The same two English names stand under the augmented triliteral (sarf:88, sarf:92), so they are not unique in the outline; but there the Arabic is word for word the same (ما زيد فيه حرف واحد / حرفان), the unit itself lists those nodes as twins of these, sarf:88 and sarf:92 cannot be renamed in this unit (their parent sarf:87 is an axis), and renaming only this pair would make twins read unalike, which rule 3 forbids more plainly than it forbids the repeat. The parent row supplies the base. Keep."
+  },
+  {
+   "id": "sarf:110",
+   "ok": true,
+   "reason": "One kind, named by its pattern (tafaʿlala, تَفَعْلَلَ), and the criterion is the pattern itself; the glossary names the quadriliteral forms by pattern rather than Wright's Q.II, and a numeral would tell this reader nothing the pattern does not. Keep."
+  },
+  {
+   "id": "sarf:112",
+   "ok": true,
+   "reason": "'ifʿanlala' / 'ifʿalalla' (افْعَنْلَلَ / افْعَلَلَّ): two patterns named by the pattern, which is the criterion; parallel with each other and with sarf:110. Keep."
+  },
+  {
+   "id": "sarf:116",
+   "ok": true,
+   "reason": "'Confined to the perfect' / 'Confined to the imperative' / 'Confined to the imperfect' beneath 'Non-conjugable verb': each name is the criterion itself, the one form the verb keeps, and the three differ only in that form. Parallel, singular, unique in the outline; the elliptical style without a head noun is the map's own ('Augmented by one letter'). The imperfect kind is named truly for what its page covers (جامع الدروس's third kind, with شذا العرف's denial recorded on the card). Keep."
+  }
+ ]
+}

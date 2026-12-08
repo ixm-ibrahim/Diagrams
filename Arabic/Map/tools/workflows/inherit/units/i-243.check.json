@@ -1,0 +1,18 @@
+{
+ "unit": "i-243",
+ "ok": true,
+ "reason": "Both moves follow from the rulings' own wording. The attached-pronoun rule names النفس and العين and ends by exempting the other emphasis words (فإذا أكدته بغير النفس والعين لم يلزم ذلك), so its condition binds the نفس/عين kind alone and the push is right. The dual rule names words from both kinds (النفس والعين on one side, كلا وكلتا and أجمعان on the other), so it is wholly true only at the parent and the lift is right. I checked the rest for missed moves: the indefinite-noun rule stays at the parent because its prohibition (no benefit, no emphasis) binds both kinds even though its permission can only be met by a word of totality, which the sorter's dependency note records; the redundant-bāʾ rule says نفس and عين 'unlike the other emphasis words', so it is rightly on the نفس/عين kind; the singular, plural and dual-with-نفس-and-عين entries have no text, so nothing can be settled about them. The totality kind carries no rulings, so nothing is repeated on every kind and nothing restates the parent.",
+ "moves": [
+  {
+   "ruling": "توكيد-ضمير-متصل-بالنفس-عين",
+   "ok": true,
+   "reason": "The rule's own words name النفس and العين: an attached nominative pronoun takes them only after a detached pronoun (قوموا أنتم أنفسكم), and the last clause says this is not required with any other emphasis word. The condition therefore holds for the نفس/عين kind alone; the clause about the other words marks the rule's limit, it is not a rule of theirs. Left at the parent it would be inherited by the totality words, for which it is false. The push to nahw:437 is supported."
+  },
+  {
+   "ruling": "توكيد-مثني",
+   "ok": true,
+   "reason": "By its wording the rule spans both kinds: the dual is emphasized by النفس and العين (this kind) and by كلا and كلتا, and on the Basran view by nothing else, so not أجمعان; كلا, كلتا and أجمع are words of totality (nahw:438). A rule that lists which words of each kind emphasize the dual is true only at the node holding both kinds. On the نفس/عين kind half of it is about the sibling's words, and it cannot move to the sibling because it also names نفس and عين, so the parent is the only placement where every clause holds. Nothing merges into it: the narrower 'تأكيد المثنى بـ نفس و عين' has no text, so it stays as the kind's own point. The lift to nahw:435 is supported."
+  }
+ ],
+ "missed": []
+}

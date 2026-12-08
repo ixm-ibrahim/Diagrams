@@ -1,0 +1,87 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:73",
+  "en": "faʿala",
+  "ar": "فَعَلَ",
+  "type": "kind",
+  "page": "Fatḥa on the ʿayn; transitive or intransitive; its imperfect may take ḍamma, kasra or fatḥa (the latter needs a guttural ʿayn or lām); the contest-sense (المغالبة) is built on فعلته أفعُله; its verbal noun فَعْل when transitive, فُعُول when intransitive (with the semantic classes فِعال، فَعَلان، فُعال، فعيل); its adjective فاعل. Its range of meanin",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:73",
+  "en": "Middle-radical vowel in the imperfect",
+  "ar": "أبواب فَعَلَ",
+  "question_en": "faʿala by the vowel of the imperfect ʿayn (the vowel classes)",
+  "criterion_en": "By the vowel of the imperfect's ʿayn (11243: الماضي مع المضارع; 10018; 9904)"
+ },
+ "kinds": [
+  {
+   "id": "sarf:75",
+   "en": "naṣara class (a–u)",
+   "ar": "باب نَصَرَ (فَعَلَ يَفْعُلُ)",
+   "type": "kind",
+   "page": "The first of the three pillars (دعائم الأبواب); the wāw-hollow and wāw-defective verbs belong here (قال يقول، دعا يدعو), as do most transitive doubled verbs (مدّ يمدّ) and the contest-sense.",
+   "rulings": [
+    {
+     "id": "مضارع-فعل-معتل-عين-او-لام-بالواو",
+     "en": "Imperfect of hollow or defective faʿala with wāw",
+     "ar": "مضارع فَعَلَ معتل العين أو اللام بالواو",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فإِن كان مُعتلَّ العين أو اللّام بالواو كان المضارع أبدًا على يَفْعُلُ بضمّ العين",
+     "definition_en": "If its 'ayn or lām is wāw, the imperfect is always yaf'ulu with ḍamma.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:76",
+   "en": "ḍaraba class (a–i)",
+   "ar": "باب ضَرَبَ (فَعَلَ يَفْعِلُ)",
+   "type": "kind",
+   "page": "The yāʾ-hollow and yāʾ-defective verbs (باع يبيع، رمى يرمي), the wāw-initial verbs (وعد يعد) and most intransitive doubled verbs (فرّ يفرّ).",
+   "rulings": []
+  },
+  {
+   "id": "sarf:77",
+   "en": "fataḥa class (a–a)",
+   "ar": "باب فَتَحَ (فَعَلَ يَفْعَلُ)",
+   "type": "kind",
+   "page": "Requires a guttural letter as ʿayn or lām (فتح، منع، سأل); exceptions are memorised (أبى يأبى).",
+   "rulings": [
+    {
+     "id": "مضارع-فعل-حلقي-عين-او-لام",
+     "en": "Imperfect of faʿala with guttural second/third radical",
+     "ar": "مضارع فَعَلَ الحلقي العين أو اللام",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فإِن كان كذلك فإِنَّ مضارعه أبدًا على يَفْعَلُ بفتح العين",
+     "definition_en": "If its lām or 'ayn is a guttural, its imperfect is always yaf'alu with fatḥa.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "حروف-حلق",
+     "en": "Guttural letters",
+     "ar": "حروف الحلق",
+     "group": "condition",
+     "books": 4,
+     "definition_ar": "كل فعل من باب فتح لا بد أن يكون وسطه أو آخره حرف حلق، وحروف الحلق هي: الهمزة، والحاء، والخاء، والعين، والغين، والهاء",
+     "definition_en": "Every verb of the fataha paradigm must have a guttural as its middle or last radical; the gutturals are hamza, ha', kha', 'ayn, ghayn and ha'.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 3,
+ "unit": "i-149"
+}

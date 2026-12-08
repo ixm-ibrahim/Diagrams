@@ -1,0 +1,694 @@
+{
+ "unit": "u-031",
+ "entries": [
+  {
+   "k": "node",
+   "id": "irab:75",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المشترك بين محل النصب والجر",
+   "en": "Pronouns common to the accusative and genitive positions",
+   "parent": {
+    "ar": "مواضع الضمير",
+    "en": "Pronouns by case position"
+   },
+   "beneath": [],
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "irab:76",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المشترك بين المحال الثلاثة (نا)",
+   "en": "Pronoun common to the three positions",
+   "parent": {
+    "ar": "مواضع الضمير",
+    "en": "Pronouns by case position"
+   },
+   "beneath": [],
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "irab:77",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما أشبه الحرف في المعنى",
+   "en": "Nouns resembling the particle in meaning",
+   "parent": {
+    "ar": "أسباب البناء",
+    "en": "Why nouns are indeclinable"
+   },
+   "beneath": [
+    "Nouns resembling an existing or non-existent particle"
+   ],
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "irab:78",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "وجود الحرف المشابَه",
+   "en": "Nouns resembling an existing or non-existent particle",
+   "parent": {
+    "ar": "ما أشبه الحرف في المعنى",
+    "en": "Nouns resembling the particle in meaning"
+   },
+   "beneath": [
+    "Nouns resembling an existing particle",
+    "Resemblance to a non-existent particle (demonstratives)"
+   ],
+   "question_en": "Meaning-resemblance by whether the resembled particle exists",
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "irab:79",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما أشبه حرفاً موجوداً",
+   "en": "Nouns resembling an existing particle",
+   "parent": {
+    "ar": "وجود الحرف المشابَه",
+    "en": "Nouns resembling an existing or non-existent particle"
+   },
+   "beneath": [
+    "Kinds of noun carrying a particle's meaning"
+   ],
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "irab:80",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أقسام المتضمن معنى الحرف",
+   "en": "Kinds of noun carrying a particle's meaning",
+   "parent": {
+    "ar": "ما أشبه حرفاً موجوداً",
+    "en": "Nouns resembling an existing particle"
+   },
+   "beneath": [
+    "Conditional nouns",
+    "Interrogative nouns",
+    "Allusive nouns",
+    "Indeclinable compounds"
+   ],
+   "question_en": "By the particle whose meaning the noun contains",
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "irab:83",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "أسماء الكناية",
+   "en": "Allusive nouns",
+   "parent": {
+    "ar": "أقسام المتضمن معنى الحرف",
+    "en": "Kinds of noun carrying a particle's meaning"
+   },
+   "beneath": [],
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "irab:85",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما أشبه حرفاً غير موجود (أسماء الإشارة)",
+   "en": "Resemblance to a non-existent particle (demonstratives)",
+   "parent": {
+    "ar": "وجود الحرف المشابَه",
+    "en": "Nouns resembling an existing or non-existent particle"
+   },
+   "beneath": [],
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "irab:86",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما أشبه الحرف في الاستعمال",
+   "en": "Resemblance to the particle in use",
+   "parent": {
+    "ar": "أسباب البناء",
+    "en": "Why nouns are indeclinable"
+   },
+   "beneath": [
+    "Verbal interjections and sound-nouns"
+   ],
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "irab:87",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أسماء الأفعال والأصوات",
+   "en": "Verbal interjections and sound-nouns",
+   "parent": {
+    "ar": "ما أشبه الحرف في الاستعمال",
+    "en": "Resemblance to the particle in use"
+   },
+   "beneath": [
+    "Verbal interjections",
+    "Sound-nouns"
+   ],
+   "question_en": "Use-resemblance by resembling a governing or an inert particle",
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "irab:88",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "أسماء الأفعال",
+   "en": "Verbal interjections",
+   "parent": {
+    "ar": "أسماء الأفعال والأصوات",
+    "en": "Verbal interjections and sound-nouns"
+   },
+   "beneath": [],
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "irab:89",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "أسماء الأصوات",
+   "en": "Sound-nouns",
+   "parent": {
+    "ar": "أسماء الأفعال والأصوات",
+    "en": "Verbal interjections and sound-nouns"
+   },
+   "beneath": [],
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "irab:90",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما أشبه الحرف في الافتقار",
+   "en": "Resemblance to the particle in dependence",
+   "parent": {
+    "ar": "أسباب البناء",
+    "en": "Why nouns are indeclinable"
+   },
+   "beneath": [
+    "What the dependent noun needs"
+   ],
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "irab:91",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "ما يُفتقر إليه",
+   "en": "What the dependent noun needs",
+   "parent": {
+    "ar": "ما أشبه الحرف في الافتقار",
+    "en": "Resemblance to the particle in dependence"
+   },
+   "beneath": [
+    "Relative nouns",
+    "Adverbs always annexed to a sentence"
+   ],
+   "question_en": "Dependence-resemblance by what the noun needs",
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "irab:92",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "الأسماء الموصولة",
+   "en": "Relative nouns",
+   "parent": {
+    "ar": "ما يُفتقر إليه",
+    "en": "What the dependent noun needs"
+   },
+   "beneath": [],
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "irab:94",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "سائر المبنيات المسموعة",
+   "en": "The other attested indeclinable words",
+   "parent": {
+    "ar": "أسباب البناء",
+    "en": "Why nouns are indeclinable"
+   },
+   "beneath": [],
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "irab:350",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما أشبه الحرف في اللفظ",
+   "en": "Resemblance to the particle in wording",
+   "parent": {
+    "ar": "أسباب البناء",
+    "en": "Why nouns are indeclinable"
+   },
+   "beneath": [],
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "irab:95",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "البناء اللازم والعارض",
+   "en": "Nouns always or only sometimes indeclinable",
+   "parent": {
+    "ar": "الاسم المبني (غير المتمكن)",
+    "en": "Indeclinable noun"
+   },
+   "beneath": [
+    "Always indeclinable",
+    "Indeclinable in some states"
+   ],
+   "question_en": "Indeclinable noun by permanence of its building",
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "irab:96",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "الملازم للبناء",
+   "en": "Always indeclinable",
+   "parent": {
+    "ar": "البناء اللازم والعارض",
+    "en": "Nouns always or only sometimes indeclinable"
+   },
+   "beneath": [],
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "irab:98",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أنواع البناء",
+   "en": "Indeclinable words by their fixed ending",
+   "parent": {
+    "ar": "المبني",
+    "en": "Indeclinable word"
+   },
+   "beneath": [
+    "Indeclinable on sukūn",
+    "Indeclinable on fatḥa",
+    "Indeclinable on kasra",
+    "Indeclinable on ḍamma"
+   ],
+   "question_en": "Indeclinable words by what they are built on (the kinds of bināʾ)",
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "irab:103",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "محل المبني من الإعراب",
+   "en": "Indeclinable words with or without syntactic position",
+   "parent": {
+    "ar": "المبني",
+    "en": "Indeclinable word"
+   },
+   "beneath": [
+    "Indeclinable word with a syntactic position",
+    "Indeclinable word with no syntactic position"
+   ],
+   "question_en": "Indeclinable words by syntactic position",
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "irab:104",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المبني الذي له محل من الإعراب",
+   "en": "Indeclinable word with a syntactic position",
+   "parent": {
+    "ar": "محل المبني من الإعراب",
+    "en": "Indeclinable words with or without syntactic position"
+   },
+   "beneath": [],
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "irab:105",
+   "outline": "inflection",
+   "type": "list",
+   "ar": "المبني الذي لا محل له من الإعراب",
+   "en": "Indeclinable word with no syntactic position",
+   "parent": {
+    "ar": "محل المبني من الإعراب",
+    "en": "Indeclinable words with or without syntactic position"
+   },
+   "beneath": [],
+   "members": [
+    "the particles",
+    "the imperative",
+    "the perfect not preceded by a jussive conditional",
+    "the verb-nouns",
+    "the sound-nouns"
+   ],
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "irab:216",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "العامل والمعمول",
+   "en": "Governing, governed and inert words",
+   "parent": {
+    "ar": "المفرد",
+    "en": "The single word"
+   },
+   "beneath": [
+    "Governor",
+    "Governed element",
+    "Inert word"
+   ],
+   "question_en": "Words by their part in government: governor, governed, inert",
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "irab:218",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "العامل اللفظي والمعنوي",
+   "en": "Formal and abstract governors",
+   "parent": {
+    "ar": "العامل (المؤثر)",
+    "en": "Governor"
+   },
+   "beneath": [
+    "Formal governor",
+    "Abstract governor"
+   ],
+   "question_en": "Governors by being spoken or abstract",
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "irab:220",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أقسام العامل اللفظي",
+   "en": "Formal governors by part of speech",
+   "parent": {
+    "ar": "العامل اللفظي",
+    "en": "Formal governor"
+   },
+   "beneath": [
+    "Governing particles",
+    "Governing verbs",
+    "Governing nouns"
+   ],
+   "question_en": "Spoken governors by part of speech",
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "irab:222",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "ما تعمل فيه الحروف",
+   "en": "Particles governing nouns or the imperfect verb",
+   "parent": {
+    "ar": "الحروف العاملة",
+    "en": "Governing particles"
+   },
+   "beneath": [
+    "Particles governing nouns",
+    "Particles governing the imperfect"
+   ],
+   "question_en": "Governing particles by what they govern",
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "irab:224",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "عمل الحروف في الأسماء",
+   "en": "Particles by their effect on nouns",
+   "parent": {
+    "ar": "الحروف العاملة في الأسماء",
+    "en": "Particles governing nouns"
+   },
+   "beneath": [
+    "Prepositions",
+    "Verb-like particles (inna and its sisters)",
+    "Laysa-like particles",
+    "Lā of generic negation",
+    "Vocative particles"
+   ],
+   "question_en": "Noun-governing particles by the effect they produce",
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "irab:225",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "حروف الجر",
+   "en": "Prepositions",
+   "parent": {
+    "ar": "عمل الحروف في الأسماء",
+    "en": "Particles by their effect on nouns"
+   },
+   "beneath": [
+    "Original, redundant and quasi-redundant prepositions",
+    "Prepositions by whether they take pronouns"
+   ],
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "irab:226",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "حروف الجر الأصلية والزائدة",
+   "en": "Original, redundant and quasi-redundant prepositions",
+   "parent": {
+    "ar": "حروف الجر",
+    "en": "Prepositions"
+   },
+   "beneath": [
+    "Original preposition",
+    "Redundant preposition",
+    "Quasi-redundant preposition"
+   ],
+   "question_en": "Prepositions by originality",
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "irab:230",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "جر الظاهر والمضمر",
+   "en": "Prepositions by whether they take pronouns",
+   "parent": {
+    "ar": "حروف الجر",
+    "en": "Prepositions"
+   },
+   "beneath": [
+    "Restricted to overt nouns",
+    "Taking overt nouns and pronouns alike"
+   ],
+   "question_en": "Prepositions by what they govern: overt nouns only, or overt nouns and pronouns",
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "irab:233",
+   "outline": "inflection",
+   "type": "list",
+   "ar": "الأحرف المشبهة بالفعل (إن وأخواتها)",
+   "en": "Verb-like particles (inna and its sisters)",
+   "parent": {
+    "ar": "عمل الحروف في الأسماء",
+    "en": "Particles by their effect on nouns"
+   },
+   "beneath": [],
+   "members": [
+    "inna",
+    "anna",
+    "ka-anna",
+    "lākinna",
+    "layta",
+    "laʿalla"
+   ],
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "irab:238",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "النواصب والجوازم",
+   "en": "Subjunctive and jussive governors",
+   "parent": {
+    "ar": "الحروف العاملة في الفعل المضارع",
+    "en": "Particles governing the imperfect"
+   },
+   "beneath": [
+    "Subjunctive governors",
+    "Jussive governors"
+   ],
+   "question_en": "Verb-governing particles by their effect: naṣb or jazm",
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "irab:240",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "الناصب الظاهر والمضمر",
+   "en": "Overt and suppressed subjunctive governors",
+   "parent": {
+    "ar": "نواصب المضارع",
+    "en": "Subjunctive governors"
+   },
+   "beneath": [
+    "Particles governing by themselves",
+    "Subjunctive by suppressed an"
+   ],
+   "question_en": "Subjunctive governors by whether they govern directly or through implied an",
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "irab:242",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "النصب بأن مضمرة",
+   "en": "Subjunctive by suppressed an",
+   "parent": {
+    "ar": "الناصب الظاهر والمضمر",
+    "en": "Overt and suppressed subjunctive governors"
+   },
+   "beneath": [
+    "Optional and obligatory suppression of an"
+   ],
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "irab:243",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "جواز الإضمار ووجوبه",
+   "en": "Optional and obligatory suppression of an",
+   "parent": {
+    "ar": "النصب بأن مضمرة",
+    "en": "Subjunctive by suppressed an"
+   },
+   "beneath": [
+    "Where an is optionally suppressed",
+    "Where an is obligatorily suppressed"
+   ],
+   "question_en": "Concealment of an: optional or obligatory",
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "irab:244",
+   "outline": "inflection",
+   "type": "list",
+   "ar": "ما تضمر أن بعده جوازًا",
+   "en": "Where an is optionally suppressed",
+   "parent": {
+    "ar": "جواز الإضمار ووجوبه",
+    "en": "Optional and obligatory suppression of an"
+   },
+   "beneath": [],
+   "members": [
+    "lām of purpose",
+    "lām of consequence",
+    "conjunctive wāw",
+    "conjunctive fāʾ",
+    "conjunctive thumma",
+    "conjunctive aw"
+   ],
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "irab:245",
+   "outline": "inflection",
+   "type": "list",
+   "ar": "ما تضمر أن بعده وجوبًا",
+   "en": "Where an is obligatorily suppressed",
+   "parent": {
+    "ar": "جواز الإضمار ووجوبه",
+    "en": "Optional and obligatory suppression of an"
+   },
+   "beneath": [],
+   "members": [
+    "lām of denial",
+    "fāʾ of causation",
+    "wāw of accompaniment",
+    "ḥattā",
+    "aw meaning 'until' or 'unless'"
+   ],
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "irab:247",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "جوازم الفعل الواحد والفعلين",
+   "en": "Jussive governors of one or two verbs",
+   "parent": {
+    "ar": "جوازم المضارع",
+    "en": "Jussive governors"
+   },
+   "beneath": [
+    "Governors of one verb",
+    "Particles governing two verbs"
+   ],
+   "question_en": "Jussive governors by how many verbs they govern",
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "irab:249",
+   "outline": "inflection",
+   "type": "list",
+   "ar": "ما يجزم فعلين من الحروف",
+   "en": "Particles governing two verbs",
+   "parent": {
+    "ar": "جوازم الفعل الواحد والفعلين",
+    "en": "Jussive governors of one or two verbs"
+   },
+   "beneath": [],
+   "members": [
+    "in",
+    "idhmā"
+   ],
+   "i": 40
+  }
+ ]
+}

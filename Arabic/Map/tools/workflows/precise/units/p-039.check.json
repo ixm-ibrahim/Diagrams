@@ -1,0 +1,42 @@
+{
+ "unit": "p-039",
+ "verdicts": [
+  {
+   "id": "nahw:498",
+   "field": "question_en",
+   "ok": true,
+   "reason": "question_ar is كان وأخواتها, which the glossary renders 'kāna and its sisters' (the name of the node this row sits under, and 'Kāna and its sisters by whether they need a predicate' is the accepted statement of the iʿrāb twin irab:256 in p-008). 'kāna's sisters' by its letter leaves out kāna, the verb the books cite first for both uses (كان التامة / الناقصة), so the statement named a smaller set than the row classifies. Two words added, the statement keeps its shape, no fixed name touched, not a fancier synonym. The kinds' 'Sisters used both complete and incomplete' / 'Sisters always incomplete' are left: the Arabic ما يأتي / ما يلزم has no family word, and p-038's twin rows use 'the sister' the same way. Caveat for the orchestrator: p-038 left 'kāna's sisters by condition of government' (nahw:490) and 'kāna's sisters by how fully they conjugate' (nahw:494) unchanged; the same notion must be named the same way, so change those two statements with this one or apply none of the three.",
+   "better": ""
+  },
+  {
+   "id": "nahw:501",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "Verified in design/glossary.json: أفعال المقاربة → 'Verbs of proximity' with the note \"'Nearness' rejected as weaker\", and أفعال الشروع → 'Verbs of beginning' with \"'Commencement' and 'inception' rejected; inception is الابتداء\". The three kinds beneath carry exactly those names, so the criterion now names the kinds as they are named; criterion_ar (بحسب ما وضعت للدلالة عليه) is what they are set to signify, and 'signifying' is kept. The iʿrāb twin irab:264 was accepted in p-008.check with the same three nouns in the same order. Two nouns swapped, nothing else altered.",
+   "better": ""
+  },
+  {
+   "id": "nahw:506",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "criterion_ar is باعتبار المعنى: قلبي أو تحويلي; the glossary's one English for أفعال القلوب is 'Verbs of the heart' (likewise 'Conjugable / Non-conjugable / Intransitive verbs of the heart'), the kind beneath this row, and the page itself says the verbs' meanings reside in the heart. 'Mental' is not wrong, but it is a second English for قلبي inside one card, so the student cannot see that the criterion and the kind name one term; the iʿrāb twin irab:270 was accepted in p-008.check on the same ground. The other value keeps its kind's word ('a transformation' for 'Verbs of transformation'), the sentence keeps its shape, and the swap is the smallest that aligns the criterion with the kind.",
+   "better": ""
+  },
+  {
+   "id": "nahw:510",
+   "field": "question_en",
+   "ok": true,
+   "reason": "The row's heading is 'Degree of certainty' and criterion_ar sorts by الدلالة على اليقين أو الرجحان, two degrees; 'by certainty' names only one value and reads as 'by whether certain', while the heading names the axis. Two words added, the statement keeps its shape and its subject (question_ar also says أفعال القلوب), no fixed name or standard term touched, and the statement now names the same notion the same way as its heading.",
+   "better": ""
+  }
+ ],
+ "missed": [
+  {
+   "id": "nahw:509",
+   "field": "criterion_en",
+   "old": "By whether the verb takes two objects or not",
+   "new": "By whether the verb governs two objects or not",
+   "why": "criterion_ar is نصب المفعولين: ما ينصب مفعولين وما لا ينصبهما, the verb's government of two objects. In this one card the heading says 'Government of two objects', the statement 'by whether they govern two objects' and the kinds 'Governing two objects' / 'Not governing two objects'; the criterion alone says 'takes', a second English for the same notion, and 'takes' names only that the verb has two objects, not the government (عمل) that the row sorts by. 'Govern' is the row's own exact word; one word swapped, the rest kept."
+  }
+ ]
+}

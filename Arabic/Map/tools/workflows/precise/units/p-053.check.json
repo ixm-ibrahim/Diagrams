@@ -1,0 +1,61 @@
+{
+ "verdicts": [
+  {
+   "id": "sarf:183",
+   "field": "question_en",
+   "ok": true,
+   "reason": "One word swapped. The glossary (الجامد = 'Non-derived noun') records Wright's 'primitive' as rejected because a beginner learns nothing from it, and the kind beneath this row is named 'Non-derived noun'; the statement now calls the notion what its kind is called, parallel to 'derived'. No standard term touched; 'vs' kept.",
+   "better": ""
+  },
+  {
+   "id": "sarf:183",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "All three swaps exact. 'primitive (non-derived)' → 'non-derived' follows the glossary and leaves the gloss with nothing to say, so dropping it is the smallest consequence. 'is inside' → 'falls under': the relation is class membership, not location, and the inflection outline already says a word 'falls under' a classification. 'noun of meaning' → 'abstract noun': the glossary gives اسم المعنى = 'Abstract noun' and the kind sarf:187 carries that name. 'taken from another word' rightly kept (the definition of derivation; 'take' is itself an exact word), as are the source numbers and mushtaqq.",
+   "better": ""
+  },
+  {
+   "id": "sarf:184",
+   "field": "question_en",
+   "ok": true,
+   "reason": "Same swap as sarf:183: the node this statement belongs to is 'Non-derived noun', and the glossary rejects 'primitive'. One word; the rest of the statement unchanged.",
+   "better": ""
+  },
+  {
+   "id": "sarf:184",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'names' → 'denotes' is exact: the Arabic is دلالته, the row's own statement says 'denoting', and the kind pages say 'denotes an entity' / 'the noun denoting an event'. A noun does not 'name' a meaning; 'denote' is the semantic term (the task's own 'a meaning is signified'). One word, shape kept; not a fancier synonym, since 'names' was loose for the abstract half of the pair.",
+   "better": ""
+  },
+  {
+   "id": "sarf:188",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'What names the event' asks for the event's name; ما يدل على الحدث is 'what denotes the event'. 'runs on its verb' is a calque of جرى على فعله that means nothing in English; the glossary fixes الجاري على الفعل = 'Modelled on the verb', and the sense covers this row: 8667's own examples of الجاري على الفعل are verbal nouns (إفعال، استفعال، انفعال), so the same Arabic phrase takes the same English. Two swaps, same shape, no kind name affected.",
+   "better": ""
+  },
+  {
+   "id": "sarf:188",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "The same calque replaced by the glossary's 'modelled on', so criterion and statement name the notion alike. The shared object 'its verb's letters' reads a little awkwardly after 'is modelled on', but it read the same way after 'runs on'; the proposal does not worsen it and keeping it is the smallest change. Kind names, source numbers and '(a later term)' untouched.",
+   "better": ""
+  },
+  {
+   "id": "sarf:190",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'added' → 'additional' is the glossary's term for الزائد ('Additional letter', 'Additional letters'), and this row's criterion already says 'an additional mīm', so the row named one notion two ways. One word; not churn, since it removes an inconsistency inside the row.",
+   "better": ""
+  },
+  {
+   "id": "sarf:192",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'heard' → 'attested': the glossary rejects 'heard' and makes 'Attested' the one rendering of السماعي, which the sister row's kind 'Attested verbal noun' carries. 'fixed by analogy' → 'formed by analogy': 'fixed' is the map's word for the indeclinable ending ('free to change with the governor or fixed'), so it collides here, and sarf:195's criterion already says 'formed by analogy' for the same القياس. 'longer' rightly kept: غير الثلاثي here means everything beyond the bare triliteral, augmented triliteral included, which 'longer' says and 'non-triliteral' would not.",
+   "better": ""
+  }
+ ],
+ "missed": []
+}

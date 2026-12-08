@@ -1,0 +1,957 @@
+{
+ "unit": "u-036",
+ "entries": [
+  {
+   "k": "node",
+   "id": "nahw:76",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المفرد والمثنى والجمع",
+   "en": "Nouns by number",
+   "parent": {
+    "ar": "الاسم",
+    "en": "Noun"
+   },
+   "beneath": [
+    "Singular",
+    "Dual",
+    "Plural"
+   ],
+   "on_record": [],
+   "question_en": "Nouns by number",
+   "criterion_en": "by number",
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "nahw:79",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحقيقي والملحق به",
+   "en": "True dual and words appended to it",
+   "parent": {
+    "ar": "المثنى",
+    "en": "Dual"
+   },
+   "beneath": [
+    "True dual",
+    "Appended to the dual"
+   ],
+   "on_record": [
+    {
+     "en": "True and what is classed with it",
+     "src": "first review, refused"
+    },
+    {
+     "en": "True duals and words classed with them",
+     "src": "first review, refused"
+    },
+    {
+     "en": "True duals and appended words",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "True sound masculine plurals and appended words",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "True sound feminine plurals and appended words",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "The dual by being a true dual or a word appended to it",
+   "criterion_en": "By whether it is a true dual or a word merely attached to the dual",
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "nahw:83",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "جمع السلامة وجمع التكسير",
+   "en": "Sound and broken plurals",
+   "parent": {
+    "ar": "الجمع",
+    "en": "Plural"
+   },
+   "beneath": [
+    "Sound plural",
+    "Broken plural"
+   ],
+   "on_record": [],
+   "question_en": "Plurals by the singular's shape",
+   "criterion_en": "by whether the singular survives intact",
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "nahw:85",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "جمعا السلامة",
+   "en": "Sound plurals by gender",
+   "parent": {
+    "ar": "الجمع السالم",
+    "en": "Sound plural"
+   },
+   "beneath": [
+    "Sound masculine plural",
+    "Sound feminine plural"
+   ],
+   "on_record": [],
+   "question_en": "Sound plurals by gender",
+   "criterion_en": "by gender",
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "nahw:87",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "شروط جمع المذكر السالم",
+   "en": "Conditions of the sound masculine plural",
+   "parent": {
+    "ar": "جمع المذكر السالم",
+    "en": "Sound masculine plural"
+   },
+   "beneath": [],
+   "on_record": [],
+   "members": [
+    "Proper noun of a rational male, without tāʾ, not compound",
+    "Adjective of a rational male, without tāʾ, that admits it or is an elative",
+    "What is appended to it"
+   ],
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "nahw:89",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "ما يجمع جمع المؤنث السالم",
+   "en": "Nouns that take the sound feminine plural",
+   "parent": {
+    "ar": "جمع المؤنث السالم",
+    "en": "Sound feminine plural"
+   },
+   "beneath": [],
+   "on_record": [],
+   "members": [
+    "Feminine proper noun",
+    "Noun ending in the feminine tāʾ",
+    "Adjective of a non-rational masculine",
+    "Feminine adjective",
+    "Noun ending in the feminine alif mamdūda",
+    "Noun ending in the feminine alif maqṣūra",
+    "Diminutive of a non-rational masculine",
+    "Maṣdar of more than three letters"
+   ],
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "nahw:91",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "جموع القلة والكثرة",
+   "en": "Broken plurals of paucity and multitude",
+   "parent": {
+    "ar": "جمع التكسير",
+    "en": "Broken plural"
+   },
+   "beneath": [
+    "Plural of paucity",
+    "Plural of multitude"
+   ],
+   "on_record": [],
+   "question_en": "Broken plurals by count",
+   "criterion_en": "by the quantity meant",
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "nahw:94",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الجمع وما في معناه",
+   "en": "True plurals and plurals in meaning only",
+   "parent": {
+    "ar": "الجمع",
+    "en": "Plural"
+   },
+   "beneath": [
+    "True plural",
+    "Plural in meaning only"
+   ],
+   "on_record": [],
+   "question_en": "Plurals by being a plural in form or in meaning only",
+   "criterion_en": "by being a true plural with a singular of its own form, or a noun that means a plurality without being a plural",
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "nahw:97",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "اسم الجمع واسم الجنس",
+   "en": "Collective and generic nouns",
+   "parent": {
+    "ar": "ما يدل على معنى الجمع وليس بجمع",
+    "en": "Plural in meaning only"
+   },
+   "beneath": [
+    "Collective noun",
+    "Collective generic noun",
+    "Singular generic noun"
+   ],
+   "on_record": [],
+   "question_en": "By kind",
+   "criterion_en": "by being a collective noun, a generic collective or a singular generic",
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "nahw:101",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الموصوف والصفة",
+   "en": "Nouns as substantives or adjectives",
+   "parent": {
+    "ar": "الاسم",
+    "en": "Noun"
+   },
+   "beneath": [
+    "Substantive",
+    "Adjective"
+   ],
+   "on_record": [],
+   "question_en": "Nouns as substantive or attribute",
+   "criterion_en": "by denoting the thing itself or an attribute of it",
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "nahw:103",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "اسم الذات واسم المعنى",
+   "en": "Concrete and abstract nouns",
+   "parent": {
+    "ar": "الاسم الموصوف",
+    "en": "Substantive"
+   },
+   "beneath": [
+    "Concrete noun",
+    "Abstract noun"
+   ],
+   "on_record": [],
+   "question_en": "Substantives by self-subsistence of the meaning",
+   "criterion_en": "by denoting a thing or a meaning",
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "nahw:106",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المعنى الوجودي والعدمي",
+   "en": "Positive and privative abstract nouns",
+   "parent": {
+    "ar": "اسم المعنى (المصدر)",
+    "en": "Abstract noun"
+   },
+   "beneath": [
+    "Positive abstract noun",
+    "Privative abstract noun"
+   ],
+   "on_record": [
+    {
+     "en": "Abstract nouns of existence and absence",
+     "src": "first review, refused"
+    }
+   ],
+   "question_en": "Abstract nouns by positivity",
+   "criterion_en": "By whether the meaning is a positive or a privative one",
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "nahw:110",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الجامد والمشتق",
+   "en": "Nouns by derivation",
+   "parent": {
+    "ar": "الاسم",
+    "en": "Noun"
+   },
+   "beneath": [
+    "Non-derived noun",
+    "Derived noun"
+   ],
+   "on_record": [],
+   "question_en": "Nouns by derivation",
+   "criterion_en": "by whether the noun is derived from a verb",
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "nahw:113",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المشتق العامل وغير العامل",
+   "en": "Governing and non-governing derivatives",
+   "parent": {
+    "ar": "المشتق",
+    "en": "Derived noun"
+   },
+   "beneath": [
+    "Governing derivative",
+    "Non-governing derivative"
+   ],
+   "on_record": [
+    {
+     "en": "Verb-like and non-verb-like derived nouns",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Derivatives by government",
+   "criterion_en": "by whether it governs like its verb",
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "nahw:115",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام المشتق العامل",
+   "en": "Kinds of governing derivative",
+   "parent": {
+    "ar": "المشتق الجاري مجرى الفعل",
+    "en": "Governing derivative"
+   },
+   "beneath": [
+    "Active participle",
+    "Passive participle",
+    "Assimilated adjective",
+    "Elative"
+   ],
+   "on_record": [
+    {
+     "en": "Kinds of verb-like derived noun",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Governing derivatives by kind",
+   "criterion_en": "by what the descriptive denotes: the doer, the done-to, a lasting quality, or a superiority",
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "nahw:117",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "اسم الفاعل وصيغ المبالغة",
+   "en": "Active participles and intensive forms",
+   "parent": {
+    "ar": "اسم الفاعل",
+    "en": "Active participle"
+   },
+   "beneath": [
+    "Plain active participle",
+    "Intensive forms"
+   ],
+   "on_record": [],
+   "question_en": "Active participles by intensification",
+   "criterion_en": "by whether the form intensifies (9904: ما يصاغ للكثرة)",
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "nahw:123",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أحوال اسم التفضيل",
+   "en": "Elatives: without the article or annexation, with the article, or annexed",
+   "parent": {
+    "ar": "اسم التفضيل",
+    "en": "Elative"
+   },
+   "beneath": [
+    "Elative without the article or annexation",
+    "Elative with the article",
+    "Annexed elative"
+   ],
+   "on_record": [
+    {
+     "en": "Elatives by the article and annexation",
+     "src": "first review, refused"
+    },
+    {
+     "en": "Elatives: bare, with the article, or annexed",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "States of the elative",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "question_en": "Elatives by their state",
+   "criterion_en": "by being without the article or annexation, with the article, or annexed",
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "nahw:124",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "اسم التفضيل المجرد من أل والإضافة",
+   "en": "Elative without the article or annexation",
+   "parent": {
+    "ar": "أحوال اسم التفضيل",
+    "en": "Elatives: without the article or annexation, with the article, or annexed"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "Bare elative",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "The bare elative (without al or annexation)",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "nahw:125",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "اسم التفضيل المقترن بأل",
+   "en": "Elative with the article",
+   "parent": {
+    "ar": "أحوال اسم التفضيل",
+    "en": "Elatives: without the article or annexation, with the article, or annexed"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "nahw:559",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "اسم التفضيل المضاف",
+   "en": "Annexed elative",
+   "parent": {
+    "ar": "أحوال اسم التفضيل",
+    "en": "Elatives: without the article or annexation, with the article, or annexed"
+   },
+   "beneath": [
+    "Elatives annexed to definite or indefinite nouns"
+   ],
+   "on_record": [],
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "nahw:560",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المضاف إليه معرفة أو نكرة",
+   "en": "Elatives annexed to definite or indefinite nouns",
+   "parent": {
+    "ar": "اسم التفضيل المضاف",
+    "en": "Annexed elative"
+   },
+   "beneath": [
+    "Elative annexed to an indefinite",
+    "Elative annexed to a definite"
+   ],
+   "on_record": [],
+   "question_en": "Annexed elatives by the annexed noun",
+   "criterion_en": "whether the elative is annexed to an indefinite or to a definite noun",
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "nahw:126",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "اسم التفضيل المضاف إلى نكرة",
+   "en": "Elative annexed to an indefinite",
+   "parent": {
+    "ar": "المضاف إليه معرفة أو نكرة",
+    "en": "Elatives annexed to definite or indefinite nouns"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "The elative annexed to an indefinite noun",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "nahw:127",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "اسم التفضيل المضاف إلى معرفة",
+   "en": "Elative annexed to a definite",
+   "parent": {
+    "ar": "المضاف إليه معرفة أو نكرة",
+    "en": "Elatives annexed to definite or indefinite nouns"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "The elative annexed to a definite noun",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "nahw:129",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام المشتق غير العامل",
+   "en": "Kinds of non-governing derivative",
+   "parent": {
+    "ar": "المشتق غير الجاري مجرى الفعل",
+    "en": "Non-governing derivative"
+   },
+   "beneath": [
+    "Nouns of time and place",
+    "Noun of instrument"
+   ],
+   "on_record": [
+    {
+     "en": "Nouns of time, place and instrument",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Non-governing derivatives by kind",
+   "criterion_en": "by whether the noun names the time or place of the action or its instrument",
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "nahw:132",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "تضمن الاسم معنى غيره",
+   "en": "Nouns by whether they carry a verb's or particle's meaning",
+   "parent": {
+    "ar": "الاسم",
+    "en": "Noun"
+   },
+   "beneath": [
+    "Pure noun",
+    "Noun standing for a verb",
+    "Noun with a particle's meaning"
+   ],
+   "on_record": [],
+   "question_en": "Nouns by carrying the meaning of a verb or a particle",
+   "criterion_en": "by being a plain noun, standing in for a verb, or carrying a particle's meaning",
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "nahw:135",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أسماء الأفعال والأصوات",
+   "en": "Verbal interjections and nouns of sound",
+   "parent": {
+    "ar": "الاسم النائب عن الفعل",
+    "en": "Noun standing for a verb"
+   },
+   "beneath": [
+    "Verbal interjections",
+    "Nouns of sound"
+   ],
+   "on_record": [
+    {
+     "en": "Verb-nouns and sound-nouns",
+     "src": "first review, refused"
+    },
+    {
+     "en": "Use-resemblance by resembling a governing or an inert particle",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "like a governing particle (verb-nouns) or like an inert particle (sound-nouns)",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "Verbal interjections and sound-nouns",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "By what it stands in for",
+   "criterion_en": "by standing for a verb or for a sound",
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "nahw:136",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "أسماء الأفعال",
+   "en": "Verbal interjections",
+   "parent": {
+    "ar": "أسماء الأفعال والأصوات",
+    "en": "Verbal interjections and nouns of sound"
+   },
+   "beneath": [
+    "Verbal interjections by tense",
+    "Verbal interjections by origin"
+   ],
+   "on_record": [
+    {
+     "en": "Verb-nouns",
+     "src": "first review, refused"
+    },
+    {
+     "en": "Verbal noun (ism al-fi'l)",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "nahw:137",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "زمن اسم الفعل",
+   "en": "Verbal interjections by tense",
+   "parent": {
+    "ar": "أسماء الأفعال",
+    "en": "Verbal interjections"
+   },
+   "beneath": [
+    "Imperative verbal interjection",
+    "Perfect verbal interjection",
+    "Imperfect verbal interjection"
+   ],
+   "on_record": [
+    {
+     "en": "Asmāʾ al-afʿāl by the verb they stand for",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Verbal interjections by the verb they stand for",
+   "criterion_en": "by the tense of the verb it stands for",
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "nahw:141",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المرتجل والمنقول والمعدول",
+   "en": "Verbal interjections by origin",
+   "parent": {
+    "ar": "أسماء الأفعال",
+    "en": "Verbal interjections"
+   },
+   "beneath": [
+    "Coined verbal interjection",
+    "Transferred verbal interjection",
+    "Deviated verbal interjection"
+   ],
+   "on_record": [
+    {
+     "en": "Asmāʾ al-afʿāl by origin",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Verbal interjections by origin",
+   "criterion_en": "by origin: coined, transferred, or deviated (فَعالِ)",
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "nahw:145",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "أسماء الأصوات",
+   "en": "Nouns of sound",
+   "parent": {
+    "ar": "أسماء الأفعال والأصوات",
+    "en": "Verbal interjections and nouns of sound"
+   },
+   "beneath": [
+    "Nouns of sound by use"
+   ],
+   "on_record": [
+    {
+     "en": "Noun of sound",
+     "src": "first review, accepted"
+    },
+    {
+     "en": "Sound-noun",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "Sound-nouns",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "Onomatopoeic / sound nouns",
+     "src": "a reader's English for a concept of this name"
+    },
+    {
+     "en": "sound-nouns (onomatopoeic and animal-call nouns)",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "nahw:146",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام اسم الصوت",
+   "en": "Nouns of sound by use",
+   "parent": {
+    "ar": "أسماء الأصوات",
+    "en": "Nouns of sound"
+   },
+   "beneath": [
+    "Noun of sound addressing the non-rational",
+    "Noun of sound imitating a sound"
+   ],
+   "on_record": [
+    {
+     "en": "Sound-nouns by use",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "Sound-nouns by what they are used for",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Nouns of sound by what they are used for",
+   "criterion_en": "by use: addressing the non-rational or imitating a sound",
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "nahw:150",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام المتضمن معنى الحرف",
+   "en": "Kinds of noun carrying a particle's meaning",
+   "parent": {
+    "ar": "الاسم المتضمن معنى الحرف",
+    "en": "Noun with a particle's meaning"
+   },
+   "beneath": [
+    "Interrogative nouns",
+    "Conditional nouns",
+    "Allusive nouns for speech"
+   ],
+   "on_record": [],
+   "question_en": "Particle-meaning nouns by the particle they carry",
+   "criterion_en": "by the particle meaning carried: interrogation, condition, or allusion to speech",
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "nahw:155",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الماضي والمضارع والأمر",
+   "en": "Verbs by tense",
+   "parent": {
+    "ar": "الفعل",
+    "en": "Verb"
+   },
+   "beneath": [
+    "Perfect verb",
+    "Imperfect verb",
+    "Imperative verb"
+   ],
+   "on_record": [],
+   "question_en": "Verbs by tense",
+   "criterion_en": "by the time it signifies",
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "nahw:159",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المتعدي واللازم",
+   "en": "Verbs by transitivity",
+   "parent": {
+    "ar": "الفعل",
+    "en": "Verb"
+   },
+   "beneath": [
+    "Transitive verb",
+    "Intransitive verb",
+    "Neither transitive nor intransitive",
+    "Sometimes transitive, sometimes intransitive"
+   ],
+   "on_record": [],
+   "question_en": "Verbs by transitivity",
+   "criterion_en": "by whether it reaches an object",
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "nahw:161",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "عدد المفاعيل",
+   "en": "Transitive verbs by number of objects",
+   "parent": {
+    "ar": "الفعل المتعدي",
+    "en": "Transitive verb"
+   },
+   "beneath": [
+    "Singly transitive",
+    "Doubly transitive",
+    "Triply transitive"
+   ],
+   "on_record": [],
+   "question_en": "Transitive verbs by number of objects",
+   "criterion_en": "by how many objects it takes",
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "nahw:164",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "باب ظن وباب أعطى",
+   "en": "Doubly transitive verbs by whether the objects were subject and predicate",
+   "parent": {
+    "ar": "المتعدي إلى مفعولين",
+    "en": "Doubly transitive"
+   },
+   "beneath": [
+    "ẓanna and its sisters",
+    "aʿṭā and its sisters"
+   ],
+   "on_record": [],
+   "question_en": "Doubly transitive verbs by the origin of the two objects",
+   "criterion_en": "by whether the two objects were originally subject and predicate",
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "nahw:168",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المتعدي بنفسه وبغيره",
+   "en": "Directly and prepositionally transitive verbs",
+   "parent": {
+    "ar": "الفعل المتعدي",
+    "en": "Transitive verb"
+   },
+   "beneath": [
+    "Directly transitive",
+    "Prepositionally transitive"
+   ],
+   "on_record": [],
+   "question_en": "Transitive verbs by means of transitivity",
+   "criterion_en": "by reaching the object directly or through a preposition",
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "nahw:172",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المعلوم والمجهول",
+   "en": "Active and passive verbs",
+   "parent": {
+    "ar": "الفعل",
+    "en": "Verb"
+   },
+   "beneath": [
+    "Active verb",
+    "Passive verb"
+   ],
+   "on_record": [
+    {
+     "en": "Governing verbs by voice",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "Verbs by voice",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Active and passive verbs",
+   "criterion_en": "by whether the doer is named",
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "nahw:175",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الجامد والمتصرف",
+   "en": "Conjugable and non-conjugable verbs",
+   "parent": {
+    "ar": "الفعل",
+    "en": "Verb"
+   },
+   "beneath": [
+    "Conjugable verb",
+    "Non-conjugable verb"
+   ],
+   "on_record": [
+    {
+     "en": "Frozen and conjugating verbs",
+     "src": "first review, accepted"
+    },
+    {
+     "en": "Conjugating and non-conjugating verbs",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Verbs by whether they can be conjugated",
+   "criterion_en": "by whether the verb takes more than one form",
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "nahw:177",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "تام التصرف وناقصه",
+   "en": "Fully and partially conjugable verbs",
+   "parent": {
+    "ar": "الفعل المتصرف",
+    "en": "Conjugable verb"
+   },
+   "beneath": [
+    "Fully conjugable verb",
+    "Partially conjugable verb"
+   ],
+   "on_record": [
+    {
+     "en": "Fully and partly conjugating verbs",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Conjugable verbs by how fully they conjugate",
+   "criterion_en": "by how many forms it has",
+   "i": 40
+  }
+ ]
+}

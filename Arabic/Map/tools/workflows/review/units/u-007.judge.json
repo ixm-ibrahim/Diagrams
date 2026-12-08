@@ -1,0 +1,258 @@
+{
+ "changes": [
+  {
+   "i": 3,
+   "ar": "التمييز المحوَّل / المنقول / المحوَّل",
+   "en_old": "Transferred specifier",
+   "en_new": "Converted specifier",
+   "reason": "Rule 4 collision: the map already uses 'Transferred' for المنقول (Transferred proper noun, Transferred verbal interjection), a different term; and the map already renders محوَّل as 'converted' ('Converted from fāʿil'). Both readers name 'converted' as the gloss they meet (student: taught as 'converted from fāʿil, mafʿūl or mubtadaʾ'; scholar: 'the commoner gloss for muḥawwal'). Clearly better for the student, not worse for the scholar, and it removes a collision.",
+   "follow": [
+    "Transferred and untransferred specifiers -> Converted and unconverted specifiers"
+   ]
+  },
+  {
+   "i": 4,
+   "ar": "التمييز غير المحوَّل / غير المحوَّل",
+   "en_old": "Untransferred specifier",
+   "en_new": "Unconverted specifier",
+   "reason": "Follows entry 3; the pair must stay matched ('converted / unconverted').",
+   "follow": [
+    "Transferred and untransferred specifiers -> Converted and unconverted specifiers"
+   ]
+  },
+  {
+   "i": 10,
+   "ar": "المفرغ / الاستثناء المفرغ",
+   "en_old": "Emptied exception",
+   "en_new": "Incomplete exception",
+   "reason": "Rule 1: the Ājurrūmiyya's own wording is 'وإن كان الكلام ناقصاً', so every beginner class and translation teaches this case as 'incomplete' opposite 'complete' (tāmm); الناقص and المفرغ are two names of one construction, and a scholar accepts 'incomplete' as its name because it is Ibn Ājurrūm's term. The note kept the literal 'emptied' only because no standard English was known; 'incomplete' is what the student expects beside 'Complete exception', and the map already renders the tāmm/nāqiṣ pair as complete/incomplete (كان التامة والناقصة). Glossary should say: المفرغ = الناقص, the excepted-from noun is not expressed and the noun after illā takes the case the sentence gives it.",
+   "follow": [
+    "Complete and emptied exceptions -> Complete and incomplete exceptions"
+   ]
+  },
+  {
+   "i": 24,
+   "ar": "معمول الصفة المشبهة",
+   "en_old": "Governed element of the verbal adjective",
+   "en_new": "Governed element of the assimilated adjective",
+   "reason": "Follows entry 25. 'Governed element' for معمول is the map's word for العامل والمعمول (Governor and governed) and is accepted by both readers.",
+   "follow": [
+    "Quasi-direct object (governed element of the verbal adjective) -> Quasi-direct object (governed element of the assimilated adjective)"
+   ]
+  },
+  {
+   "i": 25,
+   "ar": "الصفة المشبهة",
+   "en_old": "Verbal adjective",
+   "en_new": "Assimilated adjective",
+   "reason": "Both readers reject 'verbal adjective': the student reads it as the participles (ism fāʿil / ism mafʿūl), and the scholar notes Wright uses 'verbal adjectives' as the cover term for the participles plus the ṣifa, so the English points at the wrong concept. Rule 1: 'assimilated adjective' is what the student meets in every class and book and is the standard term (Haywood & Nahmad, Badawi–Carter–Gully, Lane). The note's reason for dropping it (clash with 'Assimilated verb' = المثال and 'Assimilation' = الإدغام) is a shared stem, not a shared English, and the standard textbook (Haywood & Nahmad) uses all three side by side; no student takes an adjective for a phonological process. المثال is not renamed here ('assimilated verb' is also what Haywood & Nahmad and Ryding call it); the glossary note should say 'assimilated' = 'likened to the active participle', unrelated to assimilation (idghām).",
+   "follow": [
+    "Forming the verbal adjective -> Forming the assimilated adjective",
+    "Governed element of the verbal adjective -> Governed element of the assimilated adjective",
+    "Quasi-direct object (governed element of the verbal adjective) -> Quasi-direct object (governed element of the assimilated adjective)"
+   ]
+  },
+  {
+   "i": 36,
+   "ar": "فعل الشرط",
+   "en_old": "Protasis",
+   "en_new": "Verb of the condition",
+   "reason": "Rule 1 over rule 2: the student (a Madinah / Ājurrūmiyya learner, like the map's own reader) meets 'the verb of the condition' and had to look 'protasis' up; the scholar lists 'verb of the condition' as an accepted name and adds that strictly فعل الشرط is the verb, not the clause (that is جملة الشرط), so the plain English is also the more exact one. It fits the map's 'X of the Y' style (Predicate of inna, Governor of the specifier) and its existing 'Condition' = الشرط. 'Protasis' stays in the glossary note as the Wright/Haywood & Nahmad name.",
+   "follow": [
+    "Protasis and apodosis -> Verb of the condition and its response"
+   ]
+  },
+  {
+   "i": 37,
+   "ar": "جواب الشرط",
+   "en_old": "Apodosis",
+   "en_new": "Response to the condition",
+   "reason": "Same ground as entry 36, plus rule 4 inside compounds: the note itself admits 'elsewhere الجواب is answer', and the student could not see that جواب الشرط, جواب القسم and جواب الطلب are one word. With الجواب now 'Response' (entry 38), 'response to the condition' is the scholar's own listed name and the shape the map already uses ('Answer to the oath'). 'Apodosis' and Ryding's 'result clause' go in the glossary note.",
+   "follow": [
+    "Protasis and apodosis -> Verb of the condition and its response",
+    "Apodosis of a non-jussive condition, or of a jussive one not joined by fāʾ or idhā -> Response to a non-jussive condition, or to a jussive one not joined by fāʾ or idhā",
+    "As apodosis of a jussive condition joined by fāʾ or idhā -> As response to a jussive condition joined by fāʾ or idhā"
+   ]
+  },
+  {
+   "i": 38,
+   "ar": "الجواب",
+   "en_old": "Answer",
+   "en_new": "Response",
+   "reason": "The scholar marks 'answer' nonstandard: in English it means a reply to a question, whereas الجواب is the clause that follows and depends on a condition, oath, lawlā, ammā or request; 'response' is the word the scholar calls safer and the student says is taught alongside 'answer'. 'Response' is not used for any other Arabic term in the map. أحرف الجواب stays 'Answer particles': there the word really is a reply (naʿam, balā, lā) and the two terms cannot be confused.",
+   "follow": [
+    "Answer to the oath -> Response to the oath",
+    "Answer to a request -> Response to a request",
+    "Jussive in answer to a request -> Jussive in response to a request",
+    "5.4 The condition and the oath, and their answers -> 5.4 The condition and the oath, and their responses"
+   ]
+  },
+  {
+   "i": 39,
+   "ar": "جواب الطلب",
+   "en_old": "Answer to a request",
+   "en_new": "Response to a request",
+   "reason": "The scholar marks the current English wrong: 'answer to a request' reads as a reply, whereas جواب الطلب is the jussive verb stating the consequence of a command, prohibition or wish (اجتهدْ تنجحْ). 'Response to a request' is the scholar's first alternative and the student lists it as known; it follows entry 38. Glossary gloss: the jussive that states what follows from the request.",
+   "follow": [
+    "Jussive in answer to a request -> Jussive in response to a request"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "i": 1,
+   "en": "Specifier of a relation",
+   "reason": "Scholar: acceptable, no fixed English label exists for this subtype. The map's pair is 'Specifier of an entity' (تمييز الذات) / 'Specifier of a relation' (تمييز النسبة), and 'Specifier' is the map's word for التمييز (Ryding), which the student recognised. 'Specifier of a sentence' would break the pair with 'Relation' (entry 2, nine uses). The student's gap ('a relation between what?') is a gloss, not a name: the glossary should say 'the relation of predicate to subject that the specifier clears up, e.g. طاب محمدٌ نفسًا'."
+  },
+  {
+   "i": 2,
+   "en": "Relation",
+   "reason": "Scholar: acceptable and right for the tamyīz sense (Owens 'relation'). 'Attribution' (Carter) is no more self-explanatory as a bare word and would sit oddly next to the map's 'Predication' (الإسناد) and 'Attributes of the letters'. Keep, with the glossary gloss from entry 1 so the bare word is anchored."
+  },
+  {
+   "i": 5,
+   "en": "Excepted noun",
+   "reason": "Known to the student; standard (Ryding, Badawi–Carter–Gully)."
+  },
+  {
+   "i": 6,
+   "en": "Exception",
+   "reason": "Standard everywhere."
+  },
+  {
+   "i": 7,
+   "en": "Excepted-from noun",
+   "reason": "Known to the student; scholar: unambiguous and now common in translations (Ryding, BCG)."
+  },
+  {
+   "i": 8,
+   "en": "illā",
+   "reason": "Particle; transliteration is the norm."
+  },
+  {
+   "i": 9,
+   "en": "Complete exception",
+   "reason": "Known to the student (Ājurrūmiyya 'complete'); scholar: acceptable. Now pairs with 'Incomplete exception' (entry 10)."
+  },
+  {
+   "i": 11,
+   "en": "Complete sentence",
+   "reason": "Student: fine. The scholar's objection is that الكلام should be 'speech/statement', not 'sentence'; but the map renders الكلام as 'Sentence' throughout (Sentence = الكلام, Affirmative sentence = الكلام الموجب, Exception from a complete affirmative sentence), so 'Complete sentence' follows rule 4, and reopening الكلام is a map-wide decision outside this unit. The glossary should carry the scholar's gloss: in the exception chapter 'complete' means the excepted-from noun is expressed."
+  },
+  {
+   "i": 12,
+   "en": "Affirmative",
+   "reason": "Standard (Wright, Ryding); known."
+  },
+  {
+   "i": 13,
+   "en": "Non-affirmative",
+   "reason": "Standard (BCG, Ibn ʿAqīl translations); 'negative' alone is too narrow, as both readers say."
+  },
+  {
+   "i": 14,
+   "en": "Repetition of illā",
+   "reason": "Known; standard."
+  },
+  {
+   "i": 15,
+   "en": "A single illā",
+   "reason": "Clear beside 'Repetition of illā'; both readers accept."
+  },
+  {
+   "i": 16,
+   "en": "For emphasis",
+   "reason": "Standard (Ryding); known."
+  },
+  {
+   "i": 17,
+   "en": "Not for emphasis",
+   "reason": "Clear; both readers accept."
+  },
+  {
+   "i": 18,
+   "en": "ghayr and siwā",
+   "reason": "Particles; transliteration is the norm."
+  },
+  {
+   "i": 19,
+   "en": "khalā, ʿadā and ḥāshā",
+   "reason": "Particles; transliteration is the norm."
+  },
+  {
+   "i": 20,
+   "en": "laysa and lā yakūnu",
+   "reason": "Words with no English name; transliteration is the norm."
+  },
+  {
+   "i": 21,
+   "en": "lā siyyamā",
+   "reason": "Particle; transliteration (Wright, Lane)."
+  },
+  {
+   "i": 22,
+   "en": "bayda",
+   "reason": "Particle; transliteration (Wright, Lane)."
+  },
+  {
+   "i": 23,
+   "en": "Quasi-direct object",
+   "reason": "Scholar: clear and parallel to 'quasi-annexed'. 'Quasi-' is the map's single rendering of شبه / الشبيه / المشبه everywhere (Quasi-sentence, Quasi-negation, Quasi-verbal noun, Quasi-redundant preposition, Quasi-annexed), so the student learns it once; 'noun resembling the direct object' is the gloss, and the student's half-Arabic 'resembling the mafʿūl bihi' is not an English name. Nothing else in the map could be mistaken for it: the absolute object is 'Absolute object'."
+  },
+  {
+   "i": 26,
+   "en": "Annexed noun",
+   "reason": "Known; standard (BCG, Ryding)."
+  },
+  {
+   "i": 27,
+   "en": "Second term of annexation",
+   "reason": "Scholar: acceptable (Ryding). The student's 'annexed-to noun' differs from 'Annexed noun' by two letters and the map already uses 'annexed to' of the first noun ('Noun annexed to a definite', 'Annexed to the first-person yāʾ'), so 'annexed-to noun' would name the second noun with the very phrase that describes the first: a confusion rule 4 forbids. 'Possessor' is wrong for non-possessive annexation (ضاربُ زيدٍ) and would collide with the possessive sense. 'Second term' cannot be mistaken for the first noun; the glossary should define the pair together once, as the scholar asks."
+  },
+  {
+   "i": 28,
+   "en": "Annexation",
+   "reason": "Standard (Ryding, BCG); known."
+  },
+  {
+   "i": 29,
+   "en": "Quasi-annexed",
+   "reason": "Scholar: good, consistent with 'quasi-direct object'; student can guess it beside 'annexed'. Same 'quasi-' convention as entry 23. Glossary gloss: a noun that governs what follows it without being in annexation (طالعًا جبلًا)."
+  },
+  {
+   "i": 30,
+   "en": "Annexed noun of lā",
+   "reason": "Built from known parts; 'noun of' matches the map's 'Noun of inna' convention."
+  },
+  {
+   "i": 31,
+   "en": "Quasi-annexed noun of lā",
+   "reason": "Follows entries 29 and 30."
+  },
+  {
+   "i": 32,
+   "en": "Single-word noun of lā",
+   "reason": "Student: a helpful gloss; scholar: acceptable. 'Single-word' is the map's fixed rendering of المفرد in this sense (Single-word predicate, Single-word vocative, Single-word adjective), and here too المفرد means one word as against an annexed or quasi-annexed phrase. The scholar's caution (a dual or plural noun also counts) belongs in the glossary gloss."
+  },
+  {
+   "i": 33,
+   "en": "Genitive by a preposition",
+   "reason": "Standard; known."
+  },
+  {
+   "i": 34,
+   "en": "Genitive by annexation",
+   "reason": "Standard; known."
+  },
+  {
+   "i": 35,
+   "en": "Single-verb jussive governor",
+   "reason": "Scholar: acceptable. 'Governor' is the map's word for العامل everywhere (Governor, Jussive governor = الجازم, Subjunctive governor, Governor of the specifier), so the student meets it once and the phrase then reads itself; its partner 'Governors of two verbs' stands beside it. 'Particle' would be wrong, since the jāzims of two verbs include nouns."
+  },
+  {
+   "i": 40,
+   "en": "Request",
+   "reason": "Standard (Carter); known to the student, who only wants a hint that it is the broad category. That is a gloss: the glossary should say ṭalab covers command, prohibition, question, wish and offer. The map's 'Request performative' and 'Request words' depend on it."
+  }
+ ]
+}

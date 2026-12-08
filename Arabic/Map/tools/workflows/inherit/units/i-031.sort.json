@@ -1,0 +1,14 @@
+{
+ "unit": "i-031",
+ "owner": "irab:242",
+ "moves": [],
+ "dependencies": [
+  {
+   "note": "No cross-classification dependency: irab:242 (Subjunctive by suppressed an) has only this one division (irab:243, optional vs obligatory suppression), so none of the kinds' rulings presupposes a sibling classification. Each kind is a list of particles, and each kind's rulings attach to one member of its list rather than to the kind as a whole: 'Non-explicit noun' (irab:244) is the condition for coordinating a verb onto a pure noun (the conjunctive الواو، الفاء، ثم، أو), 'Options for the verb after the wāw' (irab:245) is about واو المعية after a prohibition, and the pointer 'Differences between ilā and ḥattā' (irab:245) is about حتى. None of them holds for the other kind, so none lifts, and none is worded about the other kind, so none moves."
+  },
+  {
+   "note": "Aside, not a dependency: the owner carries two rulings with the same content in two books' words, 'شذوذ-حذف-ان' (the fuller one: it adds that the eloquent usage is raf' once an is omitted) and 'حذف-ان-شذوذا' (deleting an and governing the subjunctive outside the listed positions is anomalous and no model). Both rightly sit on irab:242, since 'the positions mentioned' are the positions of both kinds together; neither pushes down. They are counted as stays because a merge in this check is defined kind-to-parent, but a same-node merge of 'حذف-ان-شذوذا' into 'شذوذ-حذف-ان' would be sound if a later pass handles same-node restatements."
+  }
+ ],
+ "stays": 5
+}

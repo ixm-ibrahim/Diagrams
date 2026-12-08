@@ -1,0 +1,97 @@
+{
+ "unit": "v-023",
+ "lens": "reader",
+ "verdicts": [
+  {
+   "id": "nahw:578",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "'Identify the two pillars' tells me what I actually do in this step (decide which word is the subject of the predication and which the predicate); 'find' only says to look. It is the same verb Step 1 uses, so the guide now reads as one voice, and it is plain English, not a fancier synonym."
+  },
+  {
+   "id": "nahw:579",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "'The rest' left me asking 'the rest of what?'; 'the remaining words' names what I am sorting into the three classes. One word longer, but the step is now self-explaining without reading Step 2 first."
+  },
+  {
+   "id": "sarf:192",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "'Source verb length' told me nothing I could act on (length in what: letters, radicals, syllables?). 'Number of letters in the source verb' is the actual test (three letters versus more), and it is what keeps me from wrongly counting an augmented verb like أكرم as triliteral because it has three radicals. Longer, but every added word carries the notion."
+  },
+  {
+   "id": "sarf:224",
+   "field": "division_en",
+   "verdict": "keep",
+   "reason": "Same heading as sarf:192 on a sibling card; 'Its kinds, sorted by: Number of letters in the source verb' reads naturally and tells me the test directly. The four cards that sort by this test should wear one name."
+  },
+  {
+   "id": "sarf:288",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The kind right under this row is called 'Non-diminutive noun', so a criterion that says 'the base noun' sent me looking for a kind that is not there. The new wording names the kind as the card names it; 'base' is also used elsewhere in the map for the noun a relative adjective is built from, so dropping it here removes a false link."
+  },
+  {
+   "id": "irab:290",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Participle' alone could be the passive participle, which also governs; 'active participle' is the node I am standing on and the name its two kinds carry. One exact word added, no jargon."
+  },
+  {
+   "id": "nahw:490",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'kāna's sisters' reads as the sisters without kāna, but kāna itself is among the verbs sorted here (it governs unconditionally). 'kāna and its sisters' is the name every English grammar uses and the name of the node this row belongs to."
+  },
+  {
+   "id": "nahw:494",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "Same correction as nahw:490 on a sibling row: the group includes kāna, and the three rows of one node should name their subject the same way. 'How fully they conjugate' stays, and it is clear."
+  },
+  {
+   "id": "nahw:492",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "'Its like' made me ask 'like what?'; 'quasi-negation' names a category I can look up (prohibition, supplication, rhetorical question) and follows the map's own 'quasi-' for شبه, which I already meet in 'quasi-sentence' and 'quasi-exception'. The sister criteria of this row and the inflection twin already say it, so reverting would leave one kind out of step. Note that the glossary still carries the long phrase as 'Preceded by a negation or its like'; that entry needs updating if this stands."
+  },
+  {
+   "id": "irab:161",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Tool of exception' is a word-for-word rendering that puzzled me (a tool?); 'exception word' is plain English for illā, ghayr, khalā and the rest, and it matches the heading 'Exception word used' directly above it."
+  },
+  {
+   "id": "irab:161",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Same swap as the statement; 'which exception word makes the exception' repeats the word 'exception', but the repetition is the term itself and reads clearly. 'Tool' would have left me guessing."
+  },
+  {
+   "id": "nahw:392",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Exception by its tool' was opaque without the Arabic; 'Exception by its exception word' is heavier on the ear but unmistakable, and it is the same term the heading, the kinds and the inflection twin use. The repetition is tolerable because it is the name of the category, not filler."
+  },
+  {
+   "id": "nahw:392",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'By the part of speech of the exception word' tells me exactly what the four kinds below are sorted by (particle, noun, verb or preposition); 'tool' did not. One term swapped, nothing else moved."
+  },
+  {
+   "id": "nahw:398",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The node is 'Function word' and its kinds are 'Interrogative words', 'Conditional words' and so on, so 'Tools by meaning' was the one line on the card that spoke another language. 'Function words by meaning' is the term I meet in English grammars and the card's own name."
+  },
+  {
+   "id": "nahw:403",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Conditional words' is the node's name and the head of both kinds beneath ('Jussive / Non-jussive conditional words'); 'conditional tools' matched nothing on the card. The rest of the line is unchanged."
+  }
+ ],
+ "note": "Every change in this unit survives the reader's lens: each replaces a calque ('tool'), a gesture ('find', 'the rest', 'its like', 'length', 'base') or an under-specified genus ('participle', 'kāna's sisters') with the name the card's own kinds already wear, and none introduces a word a student of the Alfiyya would not understand in English. Three things outside my verdicts for the orchestrator: (1) glossary.json still binds 'تقدم نفي أو شبهه / ما يعمل بشرط تقدم نفي أو شبهه' to 'Preceded by a negation or its like' while 'شبه النفي' binds to 'Quasi-negation'; if nahw:492 and irab:262 stand, the first entry should be updated to match. (2) In the context shown, nahw:398's criterion_en still reads 'by what the tool brings: interrogation, ...'; check that another unit covers it. (3) Page texts still say 'exception tool' (irab:161 page) and 'tools' (nahw:398, nahw:393, nahw:418 pages); pages are outside the sweep, but a student will meet both words on one card."
+}

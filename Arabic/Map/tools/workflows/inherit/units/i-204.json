@@ -1,0 +1,145 @@
+{
+ "outline": "syntax",
+ "owner": {
+  "id": "nahw:30",
+  "en": "Concealed pronoun",
+  "ar": "الضمير المستتر",
+  "type": "kind",
+  "page": "The pronoun with no form, estimated in the verb or verb-like noun.",
+  "rulings": [
+   {
+    "id": "اختصاص-استتار-بضمير-رفع",
+    "en": "Concealment specific to the nominative pronoun",
+    "ar": "اختصاص الاسْتِتَار بضمير الرَّفع",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "يَخْتَصُّ الاسْتِتَار بضمير الرَّفع ، فَكُلُّ ضَمِيرٍ مُسْتَترٍ في محل رفع",
+    "definition_en": "Hiddenness is restricted to the nominative pronoun, so every hidden pronoun is in the nominative position.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ضمير-مستتر-في-فعل-ماضي",
+    "en": "Concealed pronoun in the perfect verb",
+    "ar": "الضمير المستتر في الفعل الماضي",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "الضمير المستتر في الفعل الماضي تقديره هو أو هي",
+    "definition_en": "The hidden pronoun in the past verb is implied as huwa or hiya.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ضمير-مستتر-في-مضارع",
+    "en": "Concealed pronoun in the imperfect verb",
+    "ar": "الضمير المستتر في المضارع",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "الضمير المستتر في المضارع يختلف تقديره باختلاف حروف المضارعة",
+    "definition_en": "The hidden pronoun in the imperfect verb is implied differently according to the imperfect prefix letters.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ضمير-مستتر-في-فعل-امر",
+    "en": "Concealed pronoun in the imperative verb",
+    "ar": "الضمير المستتر في فعل الأمر",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "الضمير المستتر في فعل الأمر تقديره \"أنت\" دائما",
+    "definition_en": "The hidden pronoun in the imperative verb is always implied as anta.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ضمير-مستتر-لا-يقع-مفعولا-به",
+    "en": "Concealed pronoun never a direct object",
+    "ar": "الضمير المستتر لا يقع مفعولًا به",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "أما الضمير الـمُسْتَتِر فلا يقع مفعولًا به ، لأن كل ضمير مُسْتَتِر في محل رفع",
+    "definition_en": "The concealed pronoun does not occur as direct object, since every concealed pronoun is in nominative position.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "nahw:30",
+  "en": "Necessity of concealment",
+  "ar": "المستتر وجوباً وجوازاً",
+  "question_en": "Concealed pronouns by necessity",
+  "criterion_en": "by whether an overt noun could replace it"
+ },
+ "kinds": [
+  {
+   "id": "nahw:32",
+   "en": "Obligatorily concealed pronoun",
+   "ar": "الضمير المستتر وجوباً",
+   "type": "kind",
+   "page": "Positions: أمر الواحد، مضارع المتكلم والمخاطب، اسم فعل الأمر والمضارع، أفعل التفضيل، أفعال الاستثناء، فعل التعجب، المصدر النائب عن فعله.",
+   "rulings": [
+    {
+     "id": "مواضع-ضمير-مستتر-وجوبا",
+     "en": "Where the pronoun is obligatorily concealed",
+     "ar": "مواضع الضمير المُسْتَتِر وجوبًا",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يكون الضمير مستَترًا وجوبًا إذا كان تقديره : (أَنَا ، نَحْنُ ، أَنْتَ) بلا شروط ، (هُوَ ، هِيَ) في تَعَجُّبٍ ، أو استثناءٍ",
+     "definition_en": "The pronoun is obligatorily hidden when its implied value is ana, nahnu, anta unconditionally, or huwa, hiya in wonder or exception.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "nahw:33",
+   "en": "Optionally concealed pronoun",
+   "ar": "الضمير المستتر جوازاً",
+   "type": "kind",
+   "page": "Positions: الماضي والمضارع للغائب، اسم الفعل الماضي، اسم الفاعل والمفعول والصفة المشبهة.",
+   "rulings": [
+    {
+     "id": "مواضع-ضمير-مستتر-جوازا",
+     "en": "Where the pronoun is optionally concealed",
+     "ar": "مواضع الضمير المُسْتَتِر جَوَازًا",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يكون الضمير مُسْتَترًا جوازًا إذا كان تقديره : (هُوَ ، هِيَ) في غير تَعَجُّبٍ ولا استثناءٍ",
+     "definition_en": "The pronoun is optionally hidden when its implied value is huwa or hiya outside wonder and exception.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ضمير-مستتر-في-مشتقات",
+     "en": "Concealed pronoun in derivatives",
+     "ar": "الضمير المستتر في المشتقات",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "اسم الفاعل، وغيره من المشتقات الـمُتَحَمِّلَةِ ضميرًا مُسْتَتِرًا يجب أَنْ يَكُونَ الضمير فيها للغائبِ ، ويعود على الغائب",
+     "definition_en": "In the active participle and other derived nouns bearing a hidden pronoun, the pronoun must be third person and refer to a third person.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 8,
+ "unit": "i-204"
+}

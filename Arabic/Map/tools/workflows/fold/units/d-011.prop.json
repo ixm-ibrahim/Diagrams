@@ -1,0 +1,141 @@
+{
+ "unit": "d-011",
+ "divisions": [
+  {
+   "id": "sarf:59",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:61", "en": "First-weak verb", "changed": false},
+    {"id": "sarf:62", "en": "Hollow verb (second-weak)", "changed": true},
+    {"id": "sarf:63", "en": "Defective verb (third-weak)", "changed": true},
+    {"id": "sarf:64", "en": "Doubly weak verb", "changed": false}
+   ],
+   "why": "The criterion is which radical is weak (fāʾ, ʿayn, lām, or two of them). 'First-weak verb' and 'Doubly weak verb' already say so, but 'Hollow verb' and 'Defective verb' are the standard terms (Wright, Haywood & Nahmad) and show no position: a student who has not yet learnt them cannot tell from the names that the hollow verb has a weak ʿayn and the defective verb a weak lām, and 'defective' says nothing about where. Rule 2: the standard term stays as the head and the criterion is added in parenthesis, so the four read as a series by radical: first-weak / second-weak / third-weak / doubly weak. 'Second' and 'third' follow the ordinal of the sibling 'First-weak verb' and the panel's wording for معتل العين / اللام ('with a weak second / third radical'); 'final-weak' was not used because the map's 'Weak-ending word' note already has to keep 'final-weak' (root radical) apart from 'weak-ending' (last letter). Accurate: the hollow verb is weak in the ʿayn (قال، باع), the defective in the lām (دعا، رمى). The glossary's earlier 'Hollow and Defective stay' was a term decision under the old classification row 'Position of the weak letter'; with that row folded away, the position has to be visible in the names. Other map names that use the bare terms ('Hollow verb with the nominative pronouns', 'Defective noun') are untouched."
+  },
+  {
+   "id": "sarf:64",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:66", "en": "Contiguous doubly weak verb", "changed": false},
+    {"id": "sarf:67", "en": "Separated doubly weak verb", "changed": false}
+   ],
+   "why": "'Contiguous' and 'Separated' name exactly the criterion (whether the two weak radicals are adjacent, ʿayn and lām, or separated by the ʿayn, fāʾ and lām); beneath 'Doubly weak verb' a student sees at once that the kinds are told apart by whether the two weak letters sit together. Glossary names; parallel; nothing to add."
+  },
+  {
+   "id": "sarf:69",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:71", "en": "Bare triliteral verb", "changed": false},
+    {"id": "sarf:83", "en": "Bare quadriliteral verb", "changed": true}
+   ],
+   "why": "'Triliteral' / 'quadriliteral' already show the criterion (three or four radicals), but the pair is out of step: 'Bare triliteral verb' beside 'Bare quadriliteral'. Rule 4 (out of step with its sibling) and rule 3 (unique within the outline: the bare 'Bare quadriliteral' is also the name of the noun-side node sarf:171 under 'Bare noun') both point the same way, so 'verb' is added to the quadriliteral rather than dropped from the triliteral (dropping it would create a new duplicate with sarf:170 'Bare triliteral', and sarf:71 is a reviewed node of this unit). 'Bare quadriliteral verb' is already the map's English for the concept فعل-رباعي-مجرد in english.json. The Arabic stays الرباعي المجرد."
+  },
+  {
+   "id": "sarf:71",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:73", "en": "faʿala", "changed": false},
+    {"id": "sarf:78", "en": "faʿila", "changed": false},
+    {"id": "sarf:82", "en": "faʿula", "changed": false}
+   ],
+   "why": "The kinds are the three perfect patterns themselves, and they differ visibly in the one thing the criterion names, the vowel of the ʿayn (a / i / u); every student knows فَعَلَ-shaped names as the perfect. Rule 4: patterns named by the pattern change nothing. Adding 'perfect' would say what the pattern already shows."
+  },
+  {
+   "id": "sarf:73",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:75", "en": "naṣara class (a–u)", "changed": false},
+    {"id": "sarf:76", "en": "ḍaraba class (a–i)", "changed": false},
+    {"id": "sarf:77", "en": "fataḥa class (a–a)", "changed": false}
+   ],
+   "why": "Beneath 'faʿala' the first vowel of each pair is fixed (a), so the only thing that varies in the three names is the second vowel, the imperfect's ʿayn (u / i / a): the criterion is visible from the labels, as the glossary note for 'Vowel classes of faʿala' already relies on ('its children ... say so'). The model-verb head is the English books' way of naming the classes; keep."
+  },
+  {
+   "id": "sarf:78",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:80", "en": "fariḥa class (i–a)", "changed": false},
+    {"id": "sarf:81", "en": "ḥasiba class (i–i)", "changed": false}
+   ],
+   "why": "Same as faʿala: under 'faʿila' the first vowel (i) is fixed and the pair labels differ only in the imperfect vowel (a / i), which is the criterion. Glossary names; keep."
+  },
+  {
+   "id": "sarf:84",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:86", "en": "Augmented triliteral", "changed": false},
+    {"id": "sarf:108", "en": "Augmented quadriliteral", "changed": false}
+   ],
+   "why": "'Triliteral' / 'quadriliteral' show the criterion (whether the base is triliteral or quadriliteral); the pair is parallel and both are the glossary's head terms for الثلاثي المزيد فيه and الرباعي المزيد فيه. The same English also names the noun-side nodes sarf:175 / sarf:176 (مزيد الثلاثي / مزيد الرباعي), but that is the map's settled practice for same-Arabic nodes under different parents (as with 'Augmented by one letter' three times over), and the parent 'Augmented verb' supplies 'verb'; rule 4 gives no ground to change names that already show the criterion. If the panel later wants the four verb-side cousins uniform with 'Bare triliteral verb' / 'Bare quadriliteral verb', the forms would be 'Augmented triliteral verb' / 'Augmented quadriliteral verb' (both already in english.json)."
+  },
+  {
+   "id": "sarf:88",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:89", "en": "Form IV", "changed": false},
+    {"id": "sarf:90", "en": "Form II", "changed": false},
+    {"id": "sarf:91", "en": "Form III", "changed": false}
+   ],
+   "why": "The criterion is the pattern itself and the kinds are the Forms, each shown with its Arabic pattern beside it; rule 4's own example (Form IV / Form II / Form III under the pattern). Keep."
+  },
+  {
+   "id": "sarf:92",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:93", "en": "Form VII", "changed": false},
+    {"id": "sarf:94", "en": "Form VIII", "changed": false},
+    {"id": "sarf:95", "en": "Form IX", "changed": false},
+    {"id": "sarf:96", "en": "Form V", "changed": false},
+    {"id": "sarf:97", "en": "Form VI", "changed": false}
+   ],
+   "why": "Forms under the pattern criterion, as in sarf:88; rule 4. Keep."
+  },
+  {
+   "id": "sarf:98",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:99", "en": "Form X", "changed": false},
+    {"id": "sarf:100", "en": "Form XII", "changed": false},
+    {"id": "sarf:101", "en": "Form XIII", "changed": false},
+    {"id": "sarf:102", "en": "Form XI", "changed": false}
+   ],
+   "why": "Forms under the pattern criterion (Wright's numbering for the rare forms, per the glossary); rule 4. Keep."
+  },
+  {
+   "id": "sarf:108",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:110", "en": "Augmented by one letter", "changed": false},
+    {"id": "sarf:112", "en": "Augmented by two letters", "changed": false}
+   ],
+   "why": "Beneath 'Augmented quadriliteral', 'Augmented by one letter' / 'Augmented by two letters' state the criterion itself (the number of added letters) in parallel; Wright's and Haywood & Nahmad's phrasing, kept by u-024#6/#7. The same English stands at sarf:88 / sarf:92 under the augmented triliteral because the Arabic (ما زيد فيه حرف واحد / حرفان) is the same there, and the glossary deliberately gave one English to both; the parent supplies the base. Keep."
+  },
+  {
+   "id": "sarf:110",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:111", "en": "tafaʿlala", "changed": false}
+   ],
+   "why": "One kind, the pattern itself (تَفَعْلَلَ), named by its pattern as the glossary names the quadriliteral forms (rule 3 there: by pattern, not Wright's Q.II); the criterion 'the pattern itself' is the name. Keep."
+  },
+  {
+   "id": "sarf:112",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:113", "en": "ifʿanlala", "changed": false},
+    {"id": "sarf:114", "en": "ifʿalalla", "changed": false}
+   ],
+   "why": "The two patterns named by the pattern, which is the criterion; parallel and the glossary's names. Keep."
+  },
+  {
+   "id": "sarf:116",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:118", "en": "Confined to the perfect", "changed": false},
+    {"id": "sarf:119", "en": "Confined to the imperative", "changed": false},
+    {"id": "sarf:430", "en": "Confined to the imperfect", "changed": false}
+   ],
+   "why": "The criterion is the one form the verb keeps, and each name says exactly that (confined to the perfect / imperative / imperfect); beneath 'Non-conjugable verb' they read as one sentence each. Parallel, glossary names, unique. Keep."
+  }
+ ]
+}

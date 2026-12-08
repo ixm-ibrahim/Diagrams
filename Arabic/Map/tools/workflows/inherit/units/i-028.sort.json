@@ -1,0 +1,42 @@
+{
+ "unit": "i-028",
+ "owner": "irab:225",
+ "moves": [
+  {
+   "ruling": "زياده-ما-بعد-من-وعن-باء",
+   "from": "irab:225",
+   "to": "irab:232",
+   "action": "push",
+   "why": "Its wording names min, ʿan and the bāʾ only. All three are among 'the rest' (الباقي) that govern overt nouns and pronouns alike: 356's seven specific to overt nouns (مذ، منذ، حتى، الكاف، الواو، رب، التاء) exclude them. Nothing in the overt-only kind takes a redundant mā that leaves its government intact, so left on Prepositions the rule would be inherited by a kind where it is false."
+  },
+  {
+   "ruling": "ما-زائده-بعد-رب-و-كاف",
+   "from": "irab:225",
+   "to": "irab:231",
+   "action": "push",
+   "why": "Its wording names rubba and the kāf only, and both are in 356's seven specific to overt nouns. The rule (mā usually blocks them from governing, rarely leaves their government, and they then enter upon clauses) is true of no preposition in the shared kind."
+  },
+  {
+   "ruling": "زياده-ما-بعد-كاف-ورب",
+   "from": "irab:225",
+   "to": "irab:231",
+   "action": "push",
+   "why": "Same two prepositions, rubba and the kāf, both in the overt-only seven; same content as ما-زائده-بعد-رب-و-كاف in another book's words, so it travels with it. The two restate each other on one node, which this check does not fold; they remain two entries on the overt-only kind."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The three redundant-mā rulings are rules of single prepositions (rubba and the kāf; min, ʿan and the bāʾ), not of either group as such; the overt/pronoun axis merely happens to separate the two sets. They are pushed because the books' own lists put each named preposition in exactly one kind, but if the twenty prepositions ever become nodes of their own (the owner page refers their meanings to syntax, معاني الحروف), each ruling belongs on that preposition's card and these pushes should give way. The same reading keeps حذف-حرف-جر on the owner: its verse opens with rubba but generalises to other elided prepositions (بسوى رب), though its rubba case alone is specific to the overt-only kind."
+  },
+  {
+   "note": "The 'rest' kind holds the three anomalous prepositions (matā of Hudhayl, laʿalla of ʿUqayl, kay) by elimination only: the books attest them with overt nouns, and kay governs only mā and an-clauses; none is attested with a pronoun. The overt/pronoun division therefore presupposes the standard-versus-anomalous distinction that الأحرف الشاذة draws on the owner, and strictly it would sit beneath the standard seventeen of that distinction. For that reason the anomalous ruling was left on the owner rather than pushed to the shared kind."
+  },
+  {
+   "note": "The two inventory properties on the owner (five prepositions whose form is shared with a noun; three anomalous) are themselves partitions of the same list by other criteria. The homonymous five straddle both kinds here (the kāf, mudh and mundhu are overt-only; ʿan and ʿalā are shared), so that classification crosses this one and neither can nest under the other."
+  },
+  {
+   "note": "The 'Verb' ruling (فعل, 16 books, 23 cases, 9 sub-rulings) is not a ruling about prepositions or about either kind; it looks like the mutaʿallaq relation (the verb a prepositional phrase attaches to) carried in as a whole card. It is outside this check and was left in place."
+  }
+ ],
+ "stays": 10
+}

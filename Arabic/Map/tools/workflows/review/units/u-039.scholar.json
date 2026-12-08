@@ -1,0 +1,461 @@
+{
+ "entries": [
+  {
+   "i": 1,
+   "ar": "أنواع التمييز",
+   "en": "Specifiers of an entity and of a relation",
+   "verdict": "acceptable",
+   "names": [
+    "Kinds of specification (tamyīz)",
+    "Specification of an entity (tamyīz al-dhāt / al-mufrad) and specification of a relation (tamyīz al-nisba / al-jumla)",
+    "Specification of a single word vs. specification of a sentence"
+   ],
+   "comment": "The parent term التمييز is standardly 'specification' or 'the accusative of specification' (Wright II §44, Haywood & Nahmad, Ryding). 'Specifier' for the element itself is Carter's and BCG's usage and is acceptable, but it collides with 'specifier' as a generative-syntax position; keep 'specified noun' for المميَّز so the two are not confused. 'Entity' for ذات is a fair rendering (Carter also uses 'essence'); 'relation' for نسبة is the usual rendering (Carter, Owens: 'relation/attribution')."
+  },
+  {
+   "i": 2,
+   "ar": "أقسام تمييز الذات",
+   "en": "Kinds of entity specifier",
+   "verdict": "acceptable",
+   "names": [
+    "Kinds of specification of an entity (tamyīz al-dhāt)",
+    "Kinds of single-word specification (tamyīz al-mufrad)"
+   ],
+   "comment": "'Entity specifier' compresses the Arabic genitive awkwardly; 'specifier of an entity' (the form the parent uses) reads better and keeps the map consistent. Among the children, 'Specifier of a measure' is the standard notion (Wright: specification after measures of capacity, weight and extent)."
+  },
+  {
+   "i": 3,
+   "ar": "العدد (تمييز العدد)",
+   "en": "The numeral and its specifier",
+   "verdict": "acceptable",
+   "names": [
+    "Numeral specification / specification of number (tamyīz al-ʿadad)",
+    "The counted noun after a numeral (maʿdūd) (Wright, Ryding)"
+   ],
+   "comment": "Fine. English grammars usually call the specifier after a numeral 'the counted noun' (Wright II §44, Ryding ch. 15), which the map could add as a gloss."
+  },
+  {
+   "i": 4,
+   "ar": "العدد الصريح والمبهم",
+   "en": "Explicit and allusive numerals",
+   "verdict": "nonstandard",
+   "names": [
+    "Explicit and vague numerals (ṣarīḥ / mubham)",
+    "Explicit and indefinite numerals",
+    "Cardinal numerals vs. the numeral kināyāt (kam, ka-ayyin, kadhā)"
+   ],
+   "comment": "مبهم is standardly 'vague' (Wright, Carter) or 'indefinite'; 'allusive' translates كناية (the child كنايات العدد), not مبهم, so the axis label does not match its own Arabic. The pairing is defensible only if the child keeps 'Allusive nouns of number' (Lane: kināya 'allusion'); otherwise rename the axis 'Explicit and vague numerals'. 'Explicit numeral' is fine."
+  },
+  {
+   "i": 5,
+   "ar": "أقسام العدد الصريح",
+   "en": "Kinds of explicit numeral",
+   "verdict": "acceptable",
+   "names": [
+    "Kinds of explicit numeral",
+    "Classes of cardinal numeral: simple (1–10), compound (11–19), tens (20–90), conjoined (21–99) (Wright I §318ff)"
+   ],
+   "comment": "The axis is fine; the children drift from the usual terms: 'Single-word numeral' for المفرد is normally 'simple numeral'; 'Decades' for العقود is 'the tens' in Wright and Ryding; 'Compound numeral' is Wright's term and is standard; 'Coordinated numeral' for المعطوف is usually 'conjoined numeral' or 'numerals joined by wa-'."
+  },
+  {
+   "i": 6,
+   "ar": "تمييز ما أجري مجرى المقادير",
+   "en": "Specifier of words treated as measures",
+   "verdict": "acceptable",
+   "names": [
+    "Specification of what is treated like a measure (mā ujriya majrā l-maqādīr)",
+    "Specifier after quasi-measures (mithl, ghayr, qadr rāḥa ...)"
+   ],
+   "comment": "No fixed English term exists; the wording is faithful. Note that it sits beside 'Specifier of what resembles a measure' (ما أشبه المقادير), which in the sources (Ibn ʿAqīl vs. Ibn Hishām) is a near-synonym; a reader cannot tell the two apart from the English alone, so each needs an example in its note."
+  },
+  {
+   "i": 7,
+   "ar": "تمييز ما كان فرعاً للتمييز",
+   "en": "Specifier of a branch of itself",
+   "verdict": "nonstandard",
+   "names": [
+    "Specification of material (the specified noun is made from the specifier: khātamun ḥadīdan, bābun sājan)",
+    "Specifier of what is a derivative (farʿ) of the specifier",
+    "Specification of a product by its material (Wright II §44: 'a ring of iron')"
+   ],
+   "comment": "Literally faithful but opaque: 'of itself' reads as if the specifier branches from itself. The sense is that the noun specified is a product or derivative of its specifier (a ring of iron, a door of teak); English grammars simply call this specification of material. Rename to 'Specifier of the material a thing is made of' or similar."
+  },
+  {
+   "i": 8,
+   "ar": "التمييز المحوَّل وغير المحوَّل",
+   "en": "Transferred and untransferred specifiers",
+   "verdict": "acceptable",
+   "names": [
+    "Converted and non-converted specification (tamyīz muḥawwal / ghayr muḥawwal)",
+    "Transformed specifier (from the agent, the object or the subject) vs. non-transformed",
+    "Transferred specifier"
+   ],
+   "comment": "'Converted' (ṭāba Zaydun nafsan converted from ṭābat nafsu Zaydin) is the commoner rendering, but 'transferred' is in use and is fine. 'Untransferred' is a coinage; 'non-transferred' reads more naturally. No collision."
+  },
+  {
+   "i": 9,
+   "ar": "الاستثناء المتصل والمنقطع",
+   "en": "Connected and disconnected exceptions",
+   "verdict": "standard",
+   "names": [
+    "Connected and disconnected exception (muttaṣil / munqaṭiʿ)",
+    "Continuous and discontinuous exception",
+    "Exception of the same kind and of a different kind (Wright II §44, Haywood & Nahmad)"
+   ],
+   "comment": "Both 'connected/disconnected' and 'continuous/discontinuous' are current in English treatments and in the translations of al-Ājurrūmiyya; no collision."
+  },
+  {
+   "i": 10,
+   "ar": "الاستثناء التام والمفرغ",
+   "en": "Complete and emptied exceptions",
+   "verdict": "acceptable",
+   "names": [
+    "Complete and emptied exception (tāmm / mufarragh)",
+    "Full and 'evacuated' exception",
+    "Complete and incomplete (nāqiṣ) exception"
+   ],
+   "comment": "'Emptied' is the literal and most frequent rendering (the preceding governor is 'emptied' so as to govern the word after illā); 'void' and 'evacuated' also occur. It is opaque to a learner without a note saying the excepted-from term is omitted. Some grammars call the pair complete/incomplete, which the map could add as a gloss."
+  },
+  {
+   "i": 11,
+   "ar": "الاستثناء الموجب وغير الموجب",
+   "en": "Exceptions from affirmative and non-affirmative sentences",
+   "verdict": "standard",
+   "names": [
+    "Affirmative and non-affirmative exception (mūjab / ghayr mūjab)",
+    "Exception after an affirmative vs. a negative, prohibitive or interrogative sentence (Wright II §44)"
+   ],
+   "comment": "The expansion 'from ... sentences' is clearer than the bare Arabic and matches Wright's description. 'Non-affirmative' rightly covers negation, prohibition and interrogation, not negation alone."
+  },
+  {
+   "i": 12,
+   "ar": "الاستثناء بإلا وغيرها",
+   "en": "Exception with illā and with other words",
+   "verdict": "acceptable",
+   "names": [
+    "Exception with illā and with the other exceptive words (adawāt al-istithnāʾ)",
+    "Exception by illā and by other particles of exception (Wright)"
+   ],
+   "comment": "'Words' rather than 'particles' is the right choice here, since ghayr and siwā are nouns and khalā, ʿadā and ḥāshā can be verbs. This tree and nahw:413 (Exception words by part of speech) list the same four groups, which can look like duplication to a reader."
+  },
+  {
+   "i": 13,
+   "ar": "المستثنى بغير وسوى",
+   "en": "Exception with ghayr and siwā",
+   "verdict": "acceptable",
+   "names": [
+    "The noun excepted by ghayr and siwā (al-mustathnā bi-ghayr wa-siwā)",
+    "Exception with ghayr and siwā"
+   ],
+   "comment": "The Arabic names the excepted term (المستثنى), the English names the operation. Harmless here, but wherever المستثنى stands alone it should be 'the excepted (noun)' (Wright: 'the excepted'), not 'exception', so that المستثنى and الاستثناء stay distinct."
+  },
+  {
+   "i": 14,
+   "ar": "المستثنى بخلا وعدا وحاشا",
+   "en": "Exception with khalā, ʿadā and ḥāshā",
+   "verdict": "acceptable",
+   "names": [
+    "The noun excepted by khalā, ʿadā and ḥāshā",
+    "Exception with khalā, ʿadā and ḥāshā"
+   ],
+   "comment": "Same remark as the ghayr/siwā entry: المستثنى is 'the excepted noun'. The transliterations are correct."
+  },
+  {
+   "i": 15,
+   "ar": "المستثنى بليس ولا يكون",
+   "en": "Exception with laysa and lā yakūnu",
+   "verdict": "acceptable",
+   "names": [
+    "The noun excepted by laysa and lā yakūnu",
+    "Exception with laysa and lā yakūnu"
+   ],
+   "comment": "Same remark on المستثنى. Fine otherwise."
+  },
+  {
+   "i": 16,
+   "ar": "أقسام الأدوات",
+   "en": "Function words by meaning",
+   "verdict": "acceptable",
+   "names": [
+    "Kinds of function word (adāt) by meaning",
+    "Particles, in the broad sense, by meaning (Wright, Haywood & Nahmad)",
+    "Instruments / tools (adawāt) (Carter)"
+   ],
+   "comment": "أداة has no settled English. Wright and Haywood & Nahmad say 'particles', which collides with حرف; Carter uses 'instrument' or 'tool'; modern writers use 'function word'. 'Function word' is the clearest non-colliding choice, though Ryding also uses 'function word' loosely for حروف, so a one-line note that أداة includes nouns such as man and matā helps. The question_en 'Tools by meaning' should be aligned to 'Function words by meaning'."
+  },
+  {
+   "i": 17,
+   "ar": "معاني أدوات الاستفهام",
+   "en": "Meanings of the interrogative words",
+   "verdict": "acceptable",
+   "names": [
+    "Meanings of the interrogative words (adawāt al-istifhām)",
+    "Interrogative particles and pronouns (Wright II §170ff, Ryding)"
+   ],
+   "comment": "Fine. The members use the standard glosses: 'rational beings' for العاقل and 'non-rational' for غير العاقل (Wright, Ryding)."
+  },
+  {
+   "i": 18,
+   "ar": "الجازمة وغير الجازمة",
+   "en": "Jussive and non-jussive conditional words",
+   "verdict": "acceptable",
+   "names": [
+    "Conditional words that govern the jussive and those that do not (jāzima / ghayr jāzima)",
+    "Jussive and non-jussive conditionals (Haywood & Nahmad, Ryding)",
+    "Conditional particles requiring the jussive (Wright II §13ff)"
+   ],
+   "comment": "Strictly 'jussive' names the verb mood (Wright, Ryding), so 'jussive conditional word' is shorthand, but it is widely used and understood. No collision."
+  },
+  {
+   "i": 19,
+   "ar": "أدوات الشرط الجازمة (كلم المجازاة)",
+   "en": "Jussive conditional words",
+   "verdict": "acceptable",
+   "names": [
+    "Conditional words governing the jussive",
+    "Conditional particles requiring the jussive (Wright)",
+    "Jussive conditionals"
+   ],
+   "comment": "The bracketed كلم المجازاة (Sībawayhi's 'words of requital') has no English rendering in the map; it is fine to drop. The member list is the usual one; Wright's fuller list adds ayy, annā, ḥaythumā and kayfamā."
+  },
+  {
+   "i": 20,
+   "ar": "أدوات الشرط غير الجازمة",
+   "en": "Non-jussive conditional words",
+   "verdict": "acceptable",
+   "names": [
+    "Conditional words not governing the jussive",
+    "Non-jussive conditionals (law, lawlā, lawmā, lammā, kullamā, idhā, ammā)"
+   ],
+   "comment": "Fine. The inclusion of ammā follows the sources, which call it a particle of detailing and condition."
+  },
+  {
+   "i": 21,
+   "ar": "حروف الشرط وأسماؤه",
+   "en": "Conditional words by part of speech",
+   "verdict": "acceptable",
+   "names": [
+    "Conditional particles and conditional nouns (ḥurūf al-sharṭ wa-asmāʾuhu)",
+    "Conditional words by word class"
+   ],
+   "comment": "Fine. The child 'Vague noun with a conditional meaning' for الاسم المبهم uses Wright's 'vague', which is the right term and should be used for مبهم elsewhere too (see entry 4)."
+  },
+  {
+   "i": 22,
+   "ar": "الحرف من أدوات الشرط",
+   "en": "Conditional particle",
+   "verdict": "standard",
+   "names": [
+    "Conditional particle (ḥarf sharṭ): in, idh-mā (Wright, Ryding, BCG)"
+   ],
+   "comment": "Standard; no collision."
+  },
+  {
+   "i": 23,
+   "ar": "ظرف الزمان المتضمن معنى الشرط",
+   "en": "Adverb of time with conditional meaning",
+   "verdict": "standard",
+   "names": [
+    "Adverb of time implying a condition (ẓarf zamān mutaḍammin maʿnā l-sharṭ)",
+    "Adverb of time / noun of time with conditional sense (Wright, Ryding)",
+    "Temporal locative with conditional meaning (Carter)"
+   ],
+   "comment": "'Adverb of time' is Wright's and Ryding's term for ظرف الزمان; keep it consistent wherever ظرف appears."
+  },
+  {
+   "i": 24,
+   "ar": "ظرف المكان المتضمن معنى الشرط",
+   "en": "Adverb of place with conditional meaning",
+   "verdict": "standard",
+   "names": [
+    "Adverb of place implying a condition (ẓarf makān mutaḍammin maʿnā l-sharṭ)",
+    "Adverb of place / noun of place with conditional sense (Wright, Ryding)",
+    "Spatial locative with conditional meaning (Carter)"
+   ],
+   "comment": "Standard; same remark as the adverb of time."
+  },
+  {
+   "i": 25,
+   "ar": "أقسام أدوات الاستثناء",
+   "en": "Exception words by part of speech",
+   "verdict": "acceptable",
+   "names": [
+    "Exceptive words (adawāt al-istithnāʾ) by word class",
+    "Particles of exception (Wright): particle, noun, verb, verb-or-particle"
+   ],
+   "comment": "'Exceptive' is the usual adjective (Wright: 'exceptive particles'); 'exception words' is clear and rightly avoids calling ghayr and siwā 'particles'. See entry 12: this list and nahw:392 cover the same four groups from two angles."
+  },
+  {
+   "i": 26,
+   "ar": "التابع والمتبوع",
+   "en": "Words by whether they follow another's inflection",
+   "verdict": "acceptable",
+   "names": [
+    "The follower and the followed (tābiʿ / matbūʿ)",
+    "The appositive and its antecedent (Wright II §135: 'appositives')",
+    "Dependent and head (modern linguistic usage)"
+   ],
+   "comment": "The paraphrase is fine. On the children: 'Follower' for التابع is the literal, widely used rendering (Lane, Owens, Carter); Wright's 'appositive' is the older standard. 'Head' for المتبوع collides with the linguistic 'head' of a phrase (the head noun of an annexation, the modified noun) and with any other use of 'head' in the map; 'the followed' or 'antecedent' is safer."
+  },
+  {
+   "i": 27,
+   "ar": "أنواع التوابع",
+   "en": "The five kinds of follower",
+   "verdict": "acceptable",
+   "names": [
+    "The five followers / appositives (tawābiʿ): adjective, corroborative, permutative, explicative apposition, connective (Wright II §135ff)",
+    "Kinds of follower: adjective (naʿt), emphasis (tawkīd), explicative apposition (ʿaṭf bayān), coordination (ʿaṭf nasaq), substitute (badal)"
+   ],
+   "comment": "On the children: 'Adjective' for النعت is standard (Wright, Ryding: 'attributive adjective'), but الصفة as a word class is also 'adjective', a collision the map should handle by saying 'attributive adjective' or 'qualifier' for النعت where both appear. 'Emphasis' for التوكيد (Wright: 'corroboration') is fine; 'Substitute' for البدل (Wright: 'permutative'; Ryding, BCG: 'substitution'/'apposition') is fine; 'Explicative apposition' is Wright's term and standard; 'Coordination' for عطف النسق is fine."
+  },
+  {
+   "i": 28,
+   "ar": "النعت الحقيقي والسببي",
+   "en": "Adjectives by what they describe",
+   "verdict": "acceptable",
+   "names": [
+    "True and causal adjective (naʿt ḥaqīqī / sababī)",
+    "Direct and indirect attributive adjective",
+    "Real and causative qualifier"
+   ],
+   "comment": "The paraphrase states the criterion correctly. The children 'True adjective' and 'Causal adjective' are the usual literal renderings; 'direct/indirect' also occurs. No collision."
+  },
+  {
+   "i": 29,
+   "ar": "النعت المفرد والجملة وشبهها",
+   "en": "Adjectives by form",
+   "verdict": "acceptable",
+   "names": [
+    "Adjective as a single word, as a clause, or as a quasi-sentence (mufrad / jumla / shibh jumla)",
+    "Single-word, sentential and prepositional-or-adverbial adjectives (Ryding)"
+   ],
+   "comment": "Fine. 'Quasi-sentence' for شبه الجملة follows Carter and BCG; Ryding says 'prepositional phrase or adverbial'. 'Clausal adjective' for النعت الجملة is fine (Wright: a whole sentence may serve as an adjective)."
+  },
+  {
+   "i": 30,
+   "ar": "التوكيد اللفظي والمعنوي",
+   "en": "Emphasis by repetition or by set words",
+   "verdict": "acceptable",
+   "names": [
+    "Verbal and semantic emphasis (tawkīd lafẓī / maʿnawī)",
+    "Corroboration by repetition and by corroborative words (Wright II §... 'verbal' and 'ideal' corroboration)",
+    "Literal and abstract emphasis (Haywood & Nahmad)"
+   ],
+   "comment": "The paraphrase is clearer than the children. 'Formal emphasis' for اللفظي is ambiguous ('formal' suggests register); 'verbal emphasis' or 'emphasis by repetition' is the usual term. 'Semantic emphasis' for المعنوي is fine."
+  },
+  {
+   "i": 31,
+   "ar": "ألفاظ التوكيد المعنوي",
+   "en": "Semantic emphasis by the misreading it removes",
+   "verdict": "acceptable",
+   "names": [
+    "Words of semantic emphasis (nafs, ʿayn; kull, jamīʿ, ʿāmma, kilā, kiltā)",
+    "Emphasis removing the suspicion of figurative use (majāz) vs. of non-comprehensiveness (ʿadam al-shumūl)"
+   ],
+   "comment": "The Arabic lists the words; the map reframes them by function, which is defensible. 'Misreading' is loose; the sources say دفع توهم, 'removing the suspicion/doubt', so 'the doubt it removes' is closer."
+  },
+  {
+   "i": 32,
+   "ar": "أقسام البدل",
+   "en": "Kinds of substitute",
+   "verdict": "acceptable",
+   "names": [
+    "Kinds of substitution / substitute (badal) (Ryding, BCG)",
+    "Kinds of permutative (Wright II §136)",
+    "Kinds of apposition (badal) (Haywood & Nahmad)"
+   ],
+   "comment": "'Substitute' is the current rendering; Wright's 'permutative' is the older one. Children: 'Whole-for-whole substitute' (بدل الكل من الكل / المطابق) is fine (Wright: permutative of the whole); 'Part-for-whole' standard; 'Substitute of inclusion' for بدل الاشتمال standard (Wright: permutative of comprehension); 'Divergent substitute' for المباين acceptable; 'Substitute of detailing' and 'Whole-for-part substitute' are rare categories but faithfully rendered."
+  },
+  {
+   "i": 33,
+   "ar": "أقسام البدل المباين",
+   "en": "Kinds of divergent substitute",
+   "verdict": "acceptable",
+   "names": [
+    "Kinds of divergent substitute (badal mubāyin): of retraction (iḍrāb / badāʾ), of error (ghalaṭ), of forgetting (nisyān)",
+    "Permutative of error / correction (Wright)"
+   ],
+   "comment": "'Divergent' for المباين is a fair rendering ('disparate', 'contrasting' also occur). Children are correctly named."
+  },
+  {
+   "i": 34,
+   "ar": "المركب المفيد وغير المفيد",
+   "en": "Sentences and phrases",
+   "verdict": "acceptable",
+   "names": [
+    "Informative and non-informative compounds (murakkab mufīd / ghayr mufīd)",
+    "Complete and incomplete compounds",
+    "Sentence vs. phrase"
+   ],
+   "comment": "The English names the two results (sentence, phrase) rather than the criterion (إفادة, conveying a complete sense), which is acceptable since the question_en carries the criterion. 'Phrase' for المركب غير المفيد is slightly broader than the Arabic but is what English grammars use."
+  },
+  {
+   "i": 35,
+   "ar": "الخبر والإنشاء",
+   "en": "Declarative and performative sentences",
+   "verdict": "standard",
+   "names": [
+    "Informative (khabar) and performative (inshāʾ) sentences",
+    "Declarative and performative sentences",
+    "Statement and non-statement"
+   ],
+   "comment": "Good choice: 'declarative' sidesteps the collision of خبر with 'predicate', which is the standard English for خبر المبتدأ (Wright: 'enunciative'). 'Performative' for إنشاء is the accepted rendering in balāgha studies."
+  },
+  {
+   "i": 36,
+   "ar": "الإنشاء الطلبي وغير الطلبي",
+   "en": "Request and non-request performatives",
+   "verdict": "acceptable",
+   "names": [
+    "Requestive and non-requestive performatives (inshāʾ ṭalabī / ghayr ṭalabī)",
+    "Demand and non-demand performatives"
+   ],
+   "comment": "'Request' is the standard gloss of طلب in balāgha; 'requestive' is the usual adjective. The question_en uses 'demand'; pick one word and keep it."
+  },
+  {
+   "i": 37,
+   "ar": "أنواع الطلب",
+   "en": "Kinds of request",
+   "verdict": "acceptable",
+   "names": [
+    "Kinds of request (ṭalab): command, prohibition, question, offer, incitement, wish",
+    "Kinds of requestive performative"
+   ],
+   "comment": "Children: 'Command' and 'Prohibition' standard; 'Interrogation' for الاستفهام is Wright's word; 'Offering' for العرض is fine ('offer' is simpler); 'Urging' for التحضيض is fine (Wright: 'incitement', also 'exhortation'); 'Wish' for التمني standard."
+  },
+  {
+   "i": 38,
+   "ar": "أنواع الإنشاء غير الطلبي",
+   "en": "Kinds of non-request performative",
+   "verdict": "acceptable",
+   "names": [
+    "Kinds of non-requestive performative: wonder (taʿajjub), praise and blame (madḥ wa-dhamm), oath (qasam), contract formulas (ʿuqūd)"
+   ],
+   "comment": "Children: 'Wonder' for التعجب matches Wright's 'verbs of wonder' ('exclamation' also occurs); 'Praise and blame' and 'Oath' standard; 'Contracts' for العقود is bare, 'contract formulas' (biʿtu, qabiltu) says what is meant."
+  },
+  {
+   "i": 39,
+   "ar": "صور فاعل نعم وبئس",
+   "en": "Forms of the agent of niʿma and biʾsa",
+   "verdict": "standard",
+   "names": [
+    "Forms of the agent (fāʿil) of niʿma and biʾsa (Wright II §... 'the agent')",
+    "Forms of the subject of the verbs of praise and blame (Ryding, Haywood & Nahmad)",
+    "Forms of the agent of the verbs of praise and blame"
+   ],
+   "comment": "'Agent' is the standard scholarly English for الفاعل (Wright, Howell, Carter, Owens, BCG, Lane); 'doer' is a learner's gloss and 'subject' (Ryding, Haywood & Nahmad) collides with المبتدأ, whose standard English is 'subject' of the nominal sentence (Wright: 'inchoative'). Keep 'agent' and gloss it once as 'the doer, fāʿil'."
+  },
+  {
+   "i": 40,
+   "ar": "فاعل نعم وبئس المقترن بأل",
+   "en": "Agent with the article",
+   "verdict": "acceptable",
+   "names": [
+    "Agent bearing the definite article (al-)",
+    "Agent defined by al-",
+    "Agent prefixed with the article"
+   ],
+   "comment": "Fine; adding 'definite' ('Agent with the definite article') helps a reader who knows 'article' only from English. Sibling labels are sound: 'annexed' is Wright's term for مضاف, 'concealed pronoun' is Wright's for الضمير المستتر."
+  }
+ ]
+}

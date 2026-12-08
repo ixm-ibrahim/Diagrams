@@ -1,0 +1,75 @@
+{
+ "unit": "d-004",
+ "divisions": [
+  {
+   "id": "irab:122",
+   "ok": true,
+   "reason": "Under 'Accusative' the four names each name a position that takes the case: a non-essential element, a word an abrogator governs, the imperfect verb in its subjunctive mood, a follower of an accusative word; a newcomer reads 'by which word is accusative' off them. 'Imperfect subjunctive' is the glossary's term (Wright, Haywood and Nahmad) and sits under the 'Case and mood' axis, so nothing need be added to it. The two singulars are right by the map's singular rule (the plural head 'Words made accusative by an abrogator' still stands in design/glossary.json line 740 and in the nominative sibling irab:113; both should follow). The heads are not grammatically parallel, but forcing them to one pattern would rename standard terms that were already clear."
+  },
+  {
+   "id": "irab:124",
+   "ok": true,
+   "reason": "'Object', 'Circumstantial accusative', 'Specifier', 'Excepted noun', 'Noun resembling the direct object (governed word of the assimilated adjective)' are the standard names of the five complements, and as with Noun / Verb / Particle the criterion (what each adds) is the role itself. 'Object' now matches the syntax twin nahw:285. The long parenthesis on irab:177 mirrors the Arabic alias and is the only thing that tells a newcomer what noun it is, so leaving it is right even though it runs past six words."
+  },
+  {
+   "id": "irab:126",
+   "ok": true,
+   "reason": "One head 'object' with the relation as qualifier (direct, absolute, of purpose, adverbial, of accompaniment): the criterion is read off the names, all are standard, and they are the syntax twin's names (nahw:285). Keep."
+  },
+  {
+   "id": "irab:128",
+   "ok": true,
+   "reason": "Read directly under 'Direct object', 'With its governor stated / optionally suppressed / obligatorily suppressed' complete the node's name and state the criterion outright; they are parallel, 'suppressed' is the map's settled word for the governor's إضمار (glossary note on irab:132), and the parenthesis is the Arabic's own alias. Keep."
+  },
+  {
+   "id": "irab:132",
+   "ok": true,
+   "reason": "The kinds are the constructions themselves (vocative, incitement and warning, particularization, proverbial or proverb-like phrase), the standard chapter names; a newcomer sees 'which construction' as plainly as Noun / Verb / Particle. 'Particularization' is the glossary's term. Keep."
+  },
+  {
+   "id": "irab:137",
+   "ok": true,
+   "reason": "Adding 'vocative' is right: beside 'Annexed vocative' and 'Vocative resembling the annexed', bare 'Unintended indefinite' read as a class of noun rather than a form of the vocative, so the form criterion showed from two names of three. 'Unintended indefinite vocative' is also the books' own English (3284, 11371, 11825). The unit lists no twin, but the same Arabic kind stands in the syntax outline as nahw:330 'Unintended indefinite' beside nahw:329 'Intended indefinite' under 'Form and definiteness'; both should take 'vocative' so the pair reads alike there, and the glossary head (design/glossary.json line 2777) should follow."
+  },
+  {
+   "id": "irab:401",
+   "ok": true,
+   "reason": "'Vocative annexed to the first-person yāʾ' / 'Vocative annexed to another noun' are parallel and name what the vocative is annexed to, which is the criterion. Keep."
+  },
+  {
+   "id": "irab:148",
+   "ok": true,
+   "reason": "'Versatile adverb' / 'Non-versatile adverb': one shared word, so versatility is read off the pair; both are glossary entries. Keep."
+  },
+  {
+   "id": "irab:154",
+   "ok": true,
+   "reason": "'Specifier of an entity' / 'Specifier of a relation' name what is specified, the criterion itself, and match the syntax twin nahw:361. Keep."
+  },
+  {
+   "id": "irab:157",
+   "ok": true,
+   "reason": "'Transferred specifier' / 'Untransferred specifier' show the criterion in one shared word and match the syntax twin nahw:378. Keep."
+  },
+  {
+   "id": "irab:161",
+   "ok": true,
+   "reason": "'Excepted noun after <tool>' shows the criterion for the four true exceptions. The two appended kinds needed the fix they got: 'Noun after lā siyyamā (quasi-exception)' keeps 'noun after' rather than 'excepted noun' because that noun is not an excepted noun (it is annexed-to, predicate or specifier), and 'Bayda (quasi-exception meaning ghayr)' tells a newcomer what the bare word is and why it sits at the end of the list; 'Quasi-exception' is the map's term for شبه الاستثناء. The dropped 'The' was right: it is not a counted set like 'The two objects'."
+  },
+  {
+   "id": "irab:178",
+   "ok": true,
+   "reason": "Each name states the abrogator and what it makes accusative (predicate of kāna / of kāda / of the laysa-like particles, noun of inna / of lā of absolute negation, the two objects of ẓanna), so 'which abrogator' is read off the names and all are standard. 'The two objects of ẓanna and its sisters' keeps its article on purpose: the glossary names every counted set that way ('The six nouns', 'The five verbs', 'The two objects of ẓanna'), unlike the stray 'The' removed under the excepted noun. Keep."
+  },
+  {
+   "id": "irab:184",
+   "ok": true,
+   "reason": "The structure (annexed / resembling the annexed / single-word) was visible, and the added '(indeclinable)' completes the ruling tags the first two already carried, so a newcomer now sees both what sorts the kinds and what the sorting decides (accusative versus built), which is how the criterion is stated. 'Indeclinable' is the map's word for مبني ('Indeclinable vocative', 'Indeclinable noun'), 'Single-word noun of lā' is the glossary head, and the Arabic is untouched."
+  },
+  {
+   "id": "irab:192",
+   "ok": true,
+   "reason": "'Genitive by a preposition', 'Genitive by annexation (second term of annexation)', 'Follower of a genitive word' each name what causes the genitive, the criterion; the first two are glossary heads and the third matches 'Follower of an accusative word'. Keep."
+  }
+ ]
+}

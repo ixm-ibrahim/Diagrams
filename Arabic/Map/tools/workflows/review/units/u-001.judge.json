@@ -1,0 +1,81 @@
+{
+ "changes": [
+  {
+   "i": 4,
+   "ar": "القول",
+   "en_old": "Speech",
+   "en_new": "Meaningful utterance",
+   "reason": "Both readers report that 'speech' is the English of الكلام in every English Ajurrumiyya and Qatr course and in Carter and Owens, so a student reading 'Speech' here takes the wrong Arabic term, and with الكلام = 'Sentence' the map looks swapped. The note itself says القول is a synonym of المستعمل in the outline, and the map has one node for both: 'المستعمل (القول) — Meaningful utterance'. Both readers list 'meaningful utterance' (Ibn Hisham: لفظ دال على معنى) as a name of القول. Giving two synonyms one English is the map's own practice for 'الكلام (الجملة) — Sentence', so rule 4 is not broken: the two Arabic terms name one thing. 'Saying', the student's literal gloss, rejected as a label: alone it reads as a proverb or a quotation. 'Statement' rejected: English textbooks use it for the declarative (الخبر) against question and command, while قول covers performatives too. No displayed compound uses 'speech' for القول; 'Clause quoted by qala' already transliterates the verb.",
+   "follow": []
+  },
+  {
+   "i": 27,
+   "ar": "الصرف (التنوين والكسر)",
+   "en_old": "Triptote inflection",
+   "en_new": "Full declension",
+   "reason": "'Inflection' is the map's word for الإعراب, so 'triptote inflection' reads as 'how a triptote is inflected' (its damma, fatha, kasra), a different topic, and the student read it exactly so; the Arabic names the tanwin-and-kasra that a noun is granted or barred from. 'Full declension' is Wright's wording ('fully declined' nouns), is listed first by the scholar and named by the student (whose own gloss of triptote is 'fully declinable noun'), and the map's classification label already says 'Declinable noun by full declinability (sarf)'. The compounds become plain English and match Wright's description of diptotes being 'fully declined' in poetry. 'Nunation' rejected: it is the English of التنوين and the Arabic here includes the kasra. The note's reasons (nunation plus kasra; the science is 'morphology') stand and are unaffected.",
+   "follow": [
+    "Triptote inflection of diptotes by poetic necessity -> Full declension of diptotes by poetic necessity",
+    "Triptote inflection of diptotes for harmony -> Full declension of diptotes for harmony",
+    "Triptote inflection of what is made indefinite -> Full declension of what is made indefinite",
+    "Triptote inflection of the diptote -> Full declension of the diptote"
+   ]
+  },
+  {
+   "i": 28,
+   "ar": "منع الصرف",
+   "en_old": "Diptote inflection",
+   "en_new": "Diptote status",
+   "reason": "Same misreading as entry 27: 'diptote inflection' reads as 'how a diptote is inflected' (fatha standing for kasra), which is a real topic elsewhere in the map ('Declined by substitute signs'); the Arabic names the state of being barred from full declension. 'Diptote status' is listed by both readers, parallels the map's own 'Proper-noun status' for العلمية (the other abstract in the same chapter), and gives 'causes of diptote status', which is the student's own wording for علل منع الصرف. 'Diptote declension' (scholar) rejected for the same misreading as 'inflection'; 'prevention of full declension' (the literal sense) rejected as too heavy inside compounds. The note's gloss becomes 'علل منع الصرف = causes of diptote status'; the displayed heading 'Diptotes by number of causes' is unaffected.",
+   "follow": [
+    "Diptote inflection of a triptote by poetic license -> Diptote status given to a triptote by poetic license"
+   ]
+  },
+  {
+   "i": 36,
+   "ar": "التأنيث",
+   "en_old": "Feminine marking",
+   "en_new": "Feminine gender",
+   "reason": "The standalone concept (id تانيث) is the diptote cause: its parents in the books are ما لا ينصرف, أسباب منع الصرف and العلل التسع, and its definition (book 121373) lists three kinds, a noun feminine by a final alif, a proper noun carrying the feminine ta', and a feminine proper noun used for a female (زينب, سعاد), which carries no marking at all. 'Feminine marking' therefore misdescribes the cause, as the scholar says (nonstandard), and the concept's own English in concepts.json was 'femininity'. 'Feminine gender' is the plain grammatical term, is what Wright's diptote table means by 'feminine', is listed by both readers, and matches the map's 'Nouns by gender' (المذكر والمؤنث). 'Femininity', the course gloss both readers list first, rejected only because in plain English it names a quality of persons; the note should record it as the gloss students hear. The compounds keep the adjective as the note says (feminine ta', feminine alif, feminine hamza, feminine proper noun, signs of the feminine). Where التأنيث is the act of making a word feminine, 'Feminine marking of the verb' (تأنيث الفعل) and 'Feminine marking by alif' (التأنيث بالألف), it is a second sense, to be split in the glossary as المفرد and الحرف are, and keeps 'feminine marking'; 'feminine gender of the verb' would be wrong, since verbs agree and have no gender.",
+   "follow": []
+  }
+ ],
+ "kept": [
+  {"i": 1, "en": "Utterance", "reason": "Both readers: standard (Carter, Owens). 'Expression' is the only rival and adds nothing; 'form' is avoided because it is الصيغة."},
+  {"i": 2, "en": "Meaningful utterance", "reason": "Student known, scholar acceptable. The collision both fear ('meaningful' = المفيد) does not arise in the map: المفيد is never rendered 'meaningful' (المركب المفيد is 'Sentence', its classification says 'by completeness of sense'). 'Used utterance' is a gloss teachers give in passing, not a name a student can read alone. Now shared with its synonym القول, which the map treats as the same node."},
+  {"i": 3, "en": "Meaningless utterance", "reason": "Both readers accept it. The scholar's other senses of مهمل (الحرف المهمل = non-operative particle, الحروف المهملة = undotted letters) are other Arabic terms and must not inherit 'meaningless'; that is a check for their own entries."},
+  {"i": 5, "en": "Word", "reason": "Standard everywhere."},
+  {"i": 6, "en": "Part of speech", "reason": "Standard for أقسام الكلمة (Wright, Haywood & Nahmad). The الكلم of this entry occurs only inside ما يُعرب / يُبنى من الكلم ('Declinable / indeclinable words by part of speech'), where the English fits. The map has no node for الكلم in the Alfiyya sense (a string of three or more words); if one appears it needs its own entry ('three or more words'), not this one, as both readers warn."},
+  {"i": 7, "en": "Noun", "reason": "Standard; every learner knows the Arabic class is wider than the English one."},
+  {"i": 8, "en": "Verb", "reason": "Standard."},
+  {"i": 9, "en": "Particle", "reason": "Standard (Wright, Ryding, Carter, BCG)."},
+  {"i": 10, "en": "Letter", "reason": "Standard; 'structural letter' for حرف المبنى is only needed where it is set against حرف المعنى, which the map does not label."},
+  {"i": 11, "en": "Singular", "reason": "Standard."},
+  {"i": 12, "en": "Single word", "reason": "Both readers accept it, and it is the literature's word for the vocative and for the noun of la as well (Wright, Haywood & Nahmad: 'a single noun, not in construct'). 'Unannexed', which both readers offer for those chapters, is true of the quasi-annexed too, so it cannot separate the three kinds the map lists ('Single, annexed and quasi-annexed noun of la'). The note's 'never simple' is overstated (Wright has simple and compound numerals), but 'simple' stays rejected because English grammar also uses it for 'simple sentence' and 'simple tense'."},
+  {"i": 13, "en": "Compound", "reason": "Standard (Wright); serves all the compound kinds the map lists."},
+  {"i": 14, "en": "Sentence", "reason": "In the map المركب المفيد, الكلام and الجملة name one node, 'الكلام (الجملة) — Sentence', the مفيد kind under 'Sentences and phrases'; one English for one node is the map's convention, not a collision. 'Meaningful compound' names the definiens, so the reader would see a definition where the map shows a thing; the student recognises both. The scholar's circularity worry concerns prose definitions, which the node text gives in Arabic (اللفظ المركب المفيد بالوضع)."},
+  {"i": 15, "en": "Phrase", "reason": "Both readers accept it (Ryding and BCG call these strings phrases). 'Prepositional phrase' for الجار والمجرور stays in the map as a kind of phrase, exactly as in English teaching, so the clash the student fears does not arise; شبه الجملة ('quasi-sentence') is another entry's question."},
+  {"i": 16, "en": "Sentence", "reason": "Standard, and 'clause' / 'clausal' is the standard English for an embedded جملة (scholar), an adjective the student says can be worked out; 'sentence predicate' is ambiguous English and 'sentential' is rarer. Rule 6: the word 'agent' in this entry's note reads 'doer', and the compound 'Clausal agent' (الفاعل المؤول) becomes 'Clausal doer' in its own entry. One flag for that entry's judge: there 'clausal' renders المؤول (a clause read as a verbal noun), not الجملة, and the map's reader found 'clausal agent' opaque, so that entry should say what the thing is."},
+  {"i": 17, "en": "Sentence", "reason": "Both readers' real objection is the swap with القول, which is now removed (القول is no longer 'speech'). 'Speech' is not adopted for الكلام because the map's node is 'الكلام (الجملة)', one node whose kinds are 'Nominal sentence', 'Verbal sentence', 'Conditional sentence' and whose compounds are 'Complete sentence', 'Affirmative sentence', 'Exception from a complete affirmative sentence': 'speech' would head a list of sentence kinds with a word that fits none of them, and the scholar calls 'sentence' defensible. The kalam / jumla distinction of the Mughni lives in the node text. The note should add that 'speech' is the Ajurrumiyya rendering, so a student who searches for it finds this entry."},
+  {"i": 18, "en": "Inflection", "reason": "Standard cover term for case and mood (scholar); the student has met it. The second sense is already rendered 'parse' in the map ('How to parse a word or a sentence')."},
+  {"i": 19, "en": "Indeclinability", "reason": "Standard (from Wright's 'indeclinable'); the sarf sense بناء = pattern is kept apart by entry 38's note."},
+  {"i": 20, "en": "Inflection and indeclinability", "reason": "Consistent with 18 and 19; both readers fine."},
+  {"i": 21, "en": "Declinable word", "reason": "Student standard, scholar acceptable. 'Declinable' is also what English Ajurrumiyya classes say of the imperfect verb ('Declinable imperfect verb' is in the map), and the parsing steps 2.1 and 2.2 and 'Declinable and indeclinable words' rest on it. 'Inflected word' would gain precision for the verb at the cost of the word the student knows; not clearly better."},
+  {"i": 22, "en": "Indeclinable word", "reason": "Standard; 'indeclinable on sukun' accepted by both readers."},
+  {"i": 23, "en": "Declinable noun", "reason": "Standard; المتمكن coincides with it in the manuals, as the scholar says."},
+  {"i": 24, "en": "Indeclinable noun", "reason": "Standard (Wright)."},
+  {"i": 25, "en": "Triptote", "reason": "Wright's term; universal."},
+  {"i": 26, "en": "Diptote", "reason": "Wright's term; universal."},
+  {"i": 29, "en": "Cause", "reason": "Standard (Carter, Versteegh, Owens); the student knows 'the two causes'. حرف العلة and الإعلال are other entries and are never 'cause'."},
+  {"i": 30, "en": "Single cause", "reason": "Both readers fine."},
+  {"i": 31, "en": "Two causes", "reason": "Both readers fine."},
+  {"i": 32, "en": "Cause counting for two", "reason": "No fixed English exists; both readers understand it in the diptote context. 'Standing in the place of two' is the literal gloss, not a better label; the map's displayed heading is 'Single-cause diptotes by their cause' in any case."},
+  {"i": 33, "en": "Ending in", "reason": "Both readers fine."},
+  {"i": 34, "en": "Shortened feminine alif", "reason": "Standard pair with 'extended' (Haywood & Nahmad); both readers accept it."},
+  {"i": 35, "en": "Extended feminine alif", "reason": "Standard; 'extended' is the commonest of the rivals."},
+  {"i": 37, "en": "Ultimate plural pattern", "reason": "Student known, scholar acceptable. Keep the English, but the note's attribution to Wright is unconfirmed (Wright names the forms فعالل and فعاليل without a fixed name): it should read 'the phrase of the English translations of the manuals'. 'Pattern' answers the beginner's confusion with جمع الجمع."},
+  {"i": 38, "en": "Form", "reason": "Wright's word for sigha; the house split (form / pattern) is harmless, as the scholar says, and a glossary line stating it would help the student."},
+  {"i": 39, "en": "Proper noun", "reason": "Standard (Ryding); Wright's 'proper name' is a mere variant."},
+  {"i": 40, "en": "Proper-noun status", "reason": "Both readers accept it; no one-word English exists; 'properness' rightly rejected. Entry 28 now follows the same 'status' device."}
+ ]
+}

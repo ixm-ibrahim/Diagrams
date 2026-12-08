@@ -1,0 +1,26 @@
+{
+ "unit": "i-169",
+ "owner": "nahw:154",
+ "moves": [
+  {
+   "ruling": "تعديه-فعل-بالهمز-تضعيف",
+   "from": "nahw:160",
+   "to": "nahw:154",
+   "action": "lift",
+   "same_as": "",
+   "why": "Its own wording is a rule of the triliteral verb in general that then branches by kind: adding a hamza or doubling the second radical makes the verb transitive to one object if it was intransitive, and to two if it was originally transitive to one. Half of it is about the intransitive kind and half about the transitive kind, so neither kind can hold it alone; each inherits its branch from the Verb. It is also the augmentation pointer (التعدية as a meaning of أفعل and فعّل), which belongs beside the other morphology pointers already on the Verb card (أوزان الفعل, معاني صيغ الزوائد, ألقاب الفعل); the intransitive page itself defers hamza/doubling to morphology and keeps only the preposition rule. No restatement on another kind merges into it: the intransitive's تعديه-فعل-لازم is a different book's list of three means (including the preposition) without the degree rule, so it stays as a separate ruling."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The kind nahw:561 (neither transitive nor intransitive) is كان وأخواتها, that is, the deficient verbs of the complete/deficient classification that the owner's ruling افعال-تامه ('complete verbs indicate both the event and the time together') presupposes. Transitivity, reaching an object or not, is a contrast among complete verbs only, so this classification belongs beneath the complete kind of the complete/deficient classification, and nahw:561 is really that other classification's deficient kind rather than a third kind here."
+  },
+  {
+   "note": "The transitive kind's rulings presuppose the active/passive classification of the verb: نصب-فعل-متعدي-مفعوله holds as stated for the active voice and says itself that in the passive the object becomes the deputy subject and is nominative, and the sign علامه-فعل-متعدي (the hāʾ of the direct object attaches) is likewise a test on the active verb."
+  },
+  {
+   "note": "The intransitive's ضوابط and the transitivization rulings presuppose morphology's classifications of the verb by composition (the owner's ألقاب الفعل): أفعال السجايا, ما دل على نظافة أو دنس and ما دل على عرض are bare triliterals of the فَعُلَ / فَعِلَ type; ما كان على وزن افعلل and افعنلل are two augmented patterns; مطاوع المتعدي إلى واحد presupposes the muṭāwaʿa pairing of verbs; and the hamza/doubling rule (with the first two means of تعديه-فعل-لازم) applies only to the bare triliteral verb, since a verb already augmented cannot take the hamza or the doubling again."
+  }
+ ],
+ "stays": 23
+}

@@ -1,0 +1,43 @@
+{
+ "unit": "i-043",
+ "owner": "irab:285",
+ "moves": [
+  {
+   "ruling": "اضافه-مصدر-الي-فاعله",
+   "from": "irab:285",
+   "to": "irab:287",
+   "action": "push",
+   "why": "Its wording names the annexed state (إضافة المصدر إلى فاعله): the verbal noun is usually annexed to its doer, and the object then follows. The nunated verbal noun and the one with al are, by the division's own criterion, not annexed, so neither can be annexed to its doer; the rule holds for the annexed verbal noun alone. The annexed kind already lists Ibn ʿAqīl's 'annexation of the verbal noun to the doer' as a member row; this is Awḍaḥ al-Masālik's statement of its frequency and order, and belongs beside it."
+  },
+  {
+   "ruling": "اضافه-مصدر-الي-مفعوله",
+   "from": "irab:285",
+   "to": "irab:287",
+   "action": "push",
+   "why": "'Its reverse is rare' (ويقل عكسه) is the counterpart of the previous ruling: annexing the verbal noun to its object with the doer following. Annexation to the object is a state only the annexed verbal noun can be in, so the rule and its dispute (restricted to poetry, or not) belong to that kind, beside the annexed kind's member row 'annexation of the verbal noun to the object'."
+  },
+  {
+   "ruling": "اتباع-مجرور-بالمصدر-علي-لفظ-او-محل",
+   "from": "irab:285",
+   "to": "irab:287",
+   "action": "push",
+   "why": "The ruling states its own condition: 'when the verbal noun is annexed to its doer' (إذا أضيف المصدر إلى الفاعل), the doer is genitive in form and nominative in position, so its follower may agree with either; likewise the object. Only the annexed verbal noun has a complement in the genitive. The nunated verbal noun and the one with al raise their doer and put their object in the accusative, so there is no genitive-by-form, nominative-by-position word whose follower could choose. The condition applies to the annexed kind alone."
+  },
+  {
+   "ruling": "تابع-مصدر",
+   "from": "irab:285",
+   "to": "irab:287",
+   "action": "push",
+   "why": "'The follower of the noun made genitive [by the verbal noun]' (تابع المجرور بالمصدر) presupposes a word the verbal noun has put in the genitive, which happens only through annexation; so, like the previous ruling, it holds for the annexed verbal noun alone. It restates that ruling in Awḍaḥ al-Masālik's words (the tree already marks it 'same as'), but this check merges a kind's ruling into the parent's, not two rulings of one node, and the two carry different disputes (356 allows both agreements, genitive first; the other records that following the position is the Kufan view, which Sībawayh and the majority reject). Both are pushed and kept side by side on the annexed kind; folding them is the user's call."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "This classification, and all four rulings pushed here, are stated of the verbal noun proper (المصدر) and presuppose that it governs: the owner's page gives the condition (replaceable by أن والفعل or ما والفعل) and the division is headed 'states of the governing verbal noun' (أحوال المصدر العامل). The owner node is 'Verbal noun and quasi-verbal noun' (المصدر واسم المصدر), and the quasi-verbal noun gets its government only by the books' 'likewise' (356: ولاسم مصدر عمل); the three kinds cite books 356, 10018 and 121373 for the verbal noun only. So if the node were ever divided by which noun governs (verbal noun / quasi-verbal noun), this classification by state would belong beneath the verbal-noun kind, and the quasi-verbal noun would inherit the three states only by that 'likewise'; and if it were divided into governing and non-governing verbal noun (a verbal noun that cannot be replaced by أن والفعل, such as the one confirming its own verb, has no state of government at all), the classification would belong beneath the governing kind."
+  },
+  {
+   "note": "The annexed verbal noun (irab:287) already carries three member rows from Ibn ʿAqīl that are a classification of their own, by what the verbal noun is annexed to: its doer, its object, or an adverb. The two Awḍaḥ al-Masālik rulings pushed down (annexation to its doer is frequent, with the object following; the reverse is rare) are each true of one member of that classification, not of all three, so the push stops at irab:287 only because those rows are not nodes of this unit. If the user turns them into a division of the annexed verbal noun, 'annexation to its doer' goes down to the annexed-to-doer kind and 'annexation to its object' to the annexed-to-object kind, while the two follower rulings stay on irab:287, since the follower may agree with form or position whether the genitive word is the doer (nominative in position), the object (accusative in position) or the adverb."
+  }
+ ],
+ "stays": 1
+}

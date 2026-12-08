@@ -1,0 +1,130 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:113",
+  "en": "Words made nominative by an abrogator",
+  "ar": "مرفوعات النواسخ",
+  "type": "kind",
+  "page": "The elements an abrogator raises: the subject of كان وأخواتها and of what is treated like it, and the predicate of إن وأخواتها and of لا النافية للجنس (11371: اسم كان وأخواتها وخبر إن وأخواتها among the seven; 96770 adds اسم أفعال المقاربة واسم ما حمل على ليس). Mirrors منصوبات النواسخ on the accusative side.",
+  "rulings": []
+ },
+ "division": {
+  "id": "irab:113",
+  "en": "Governing abrogator",
+  "ar": "مرفوع كل ناسخ",
+  "question_en": "Words made nominative by an abrogator, by which abrogator governs them",
+  "criterion_en": "noun of kāna, noun of kāda, noun of the laysa-like particles, predicate of inna, predicate of generic lā"
+ },
+ "kinds": [
+  {
+   "id": "irab:115",
+   "en": "Noun of kāna and its sisters",
+   "ar": "اسم كان وأخواتها",
+   "type": "kind",
+   "page": "The subject raised by the defective verbs (11371: واسم كان وأخواتها); its predicate is accusative (منصوبات النواسخ).",
+   "rulings": [
+    {
+     "id": "شروط-اسم-كان",
+     "en": "Conditions on the noun of kāna",
+     "ar": "شروط اسم كان",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "يشترط في الاسم الذي يراد إدخال كان عليه خمسة شروط",
+     "definition_en": "Five conditions are required in the noun on which kāna is to be introduced.",
+     "cases": 5,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:116",
+   "en": "Noun of kāda and its sisters",
+   "ar": "اسم كاد وأخواتها",
+   "type": "kind",
+   "page": "The subject raised by the verbs of proximity, hope and commencement (96770: اسم أفعال المقاربة); its predicate is an imperfect clause.",
+   "rulings": []
+  },
+  {
+   "id": "irab:117",
+   "en": "Noun of the laysa-like particles",
+   "ar": "اسم ما ولا ولات وإن المشبهات بليس",
+   "type": "kind",
+   "page": "The subject raised by ما ولا ولات وإن working like ليس (96770: اسم ما حمل على ليس); 11371 lists only اسم كان.",
+   "rulings": []
+  },
+  {
+   "id": "irab:118",
+   "en": "Predicate of inna and its sisters",
+   "ar": "خبر إن وأخواتها",
+   "type": "kind",
+   "page": "The predicate raised by the verb-like particles (11371: وخبر إن وأخواتها).",
+   "rulings": [
+    {
+     "id": "حذف-خبر-هذه-احرف",
+     "en": "Deletion of the predicate of the verb-like particles",
+     "ar": "حذف خبر هذه الأحرف",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يجوز حذف خبرِ هذه الاحرفِ. وذلك على ضربينِ جائز وواجب",
+     "definition_en": "The predicate of these particles may be omitted; this is of two kinds, permissible and obligatory.",
+     "cases": 2,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تقدم-خبر-هذه-احرف",
+     "en": "Fronting the predicate of the verb-like particles",
+     "ar": "تقدم خبر هذه الأحرف",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "لا يجوزُ تقدُّمُ خبرِ هذه الاحرف عليها، ولا على اسمها",
+     "definition_en": "The predicate of these particles may not precede them, nor their noun.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تقدم-معمول-خبر",
+     "en": "Fronting the predicate's governed word",
+     "ar": "تقدم معمول الخبر",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "اما معمولُ الخبرِ، فيجوزُ أن يتقدَّم على الاسم، ان كان ظرفًا أو مجرورًا بحرف جرٍّ... ويجبُ تقديمُ معمولِ الخبر، إن كان ظرفًا أو مجرورًا، في موضعين",
+     "definition_en": "The predicate's dependent may precede the noun if it is an adverbial or governed by a preposition; it must precede it in two positions.",
+     "cases": 2,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:119",
+   "en": "Predicate of lā of absolute negation",
+   "ar": "خبر لا النافية للجنس",
+   "type": "kind",
+   "page": "The predicate of لا النافية للجنس, raised, and often omitted (حذف خبر لا النافية للجنس).",
+   "rulings": [
+    {
+     "id": "كون-عام-2",
+     "en": "General existence",
+     "ar": "الكون العام",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "من الكلمات التي تدُلُّ على وجودٍ أو كونٍ مُطلقَينِ، فلا يُفهَمُ منها حَدَثٌ خاصٌّ أو فعلٌ معيَّنٌ، ككائنٍ، أو موجود، أو حاصلٍ",
+     "definition_en": "Words indicating absolute existence or being, from which no specific event or particular act is understood, such as 'being', 'existing', 'occurring'.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 5,
+ "unit": "i-003"
+}

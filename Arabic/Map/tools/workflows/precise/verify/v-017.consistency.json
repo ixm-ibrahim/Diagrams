@@ -1,0 +1,98 @@
+{
+ "unit": "v-017",
+ "lens": "consistency",
+ "verdicts": [
+  {
+   "id": "nahw:468",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "Glossary: الإنشاء غير الطلبي = 'Non-request performative', الطلب = 'Request', الإنشاء الطلبي = 'Request performative'; the parent row nahw:456 now reads 'Performatives by whether they are requests' (p-041) and its kind nahw:458 'Requests by what is requested' (unify), so 'Non-request' is the one name of the notion across the family and 'non-demanding' was a second one. 'the speaker's purpose' takes the row's own heading ('Speaker's purpose') and its criterion ('by purpose: ...'), and the statement keeps the '<kinds> by <criterion>' shape."
+  },
+  {
+   "id": "nahw:535",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Glossary: شبه النفي = 'Quasi-negation', the name of the kind nahw:540 beneath 'Non-affirmative sentence'; the same Arabic was unified to 'negation or quasi-negation' in both outlines (irab:262 in p-008, nahw:492 in unify) and in nahw:537 below, so the notion now carries one name wherever a classification names it. النفي stays 'negation' as in the glossary and the kind nahw:539."
+  },
+  {
+   "id": "nahw:537",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The statement names the sort key with the row's own heading, 'Form of non-affirmation', and keeps the '<kinds> by <criterion>' shape; 'Non-affirmative sentence' is the glossary's English of الكلام غير الموجب and 'carry' is the criterion's own verb for ما يشتمل عليه, so no notion is renamed."
+  },
+  {
+   "id": "nahw:537",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'Quasi-negation' is the glossary's binding English of شبه النفي and the name of the kind nahw:540 directly beneath this row; it matches nahw:535 in this unit and the unified kind name 'Preceded by a negation or quasi-negation' (irab:262, nahw:492), so one Arabic term has one rendering. 'negation proper' for النفي keeps the contrast the old text had and still names the kind 'Negation'."
+  },
+  {
+   "id": "nahw:590",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "المحل من الإعراب = 'Inflectional position' is a fixed name and the glossary's entry (the user's choice of 2026-11-04); the row's heading and both kinds ('Sentence with an inflectional position', 'Sentence with no inflectional position') use it, and the inflection-outline twin irab:396 takes the identical wording in p-010, so the two outlines read alike. The glossary records that bare 'position' misreads as word order (مواقع الجملة), which is what the old text invited."
+  },
+  {
+   "id": "nahw:541",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Glossary: المركب البياني = 'Clarifying compound' (with 'explicative' reserved for عطف البيان and 'explanatory'/'Explanation' for التفسير), المركب العطفي = 'Coordinative compound', العطف = 'Coordination', while 'Conjunction' is the glossary's English of حرف العطف, the particle. 'explanation' and 'conjunction' therefore named two other notions; 'clarification' and 'coordination' are the kinds' own words, and the five members keep one shape with the five 'X compound' kinds (annexation, clarification, coordination, mixing, numeral)."
+  },
+  {
+   "id": "nahw:544",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The Arabic statement itself names the criterion (كون المضاف وصفا عاملا); الوصف = 'Adjective' in the glossary, المضاف = 'Annexed noun', and 'governing' is the map's adjective for العامل ('Governing derivative', 'Governing nouns', 'Governing verbal noun'), so 'governing adjective' is built from the map's own words, and the criterion beneath already used it. The '<kinds> by <criterion>' shape is kept. (Outside this unit: the inflection twin irab:298 still says 'verb-like adjective' for the same notion in its criterion; worth aligning later, but it is not this change's doing.)"
+  },
+  {
+   "id": "nahw:544",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Glossary: المعمول = 'Governed word' (Wright, Haywood & Nahmad; the user's own question of 2026-11-03), and the glossary's note rejects 'complement' ('in English a complement is required'); 'complement' is besides the map's word for the accusative complements (الفضلة: 'Complements by kind', 'Accusative complements by kind of complement'), so the old text pointed at a different notion. The twin irab:298 made the same one-word swap in p-009, so both outlines now render معمولها alike."
+  },
+  {
+   "id": "sarf:1",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'for a cause other than meaning' is the phrase the row's own criterion already used for لغير معنى, so statement and criterion now name the division the same way; the kind beneath is the glossary's 'Changes of form without change of meaning', and the glossary's note on that entry rejects the calque 'not for a meaning', so no binding name is contradicted. 'for the sake of the letters' named nothing the kinds or the glossary name. The statement keeps its shape ('Morphological change by its purpose: ..., or ...')."
+  },
+  {
+   "id": "sarf:5",
+   "field": "criterion_en",
+   "verdict": "amend",
+   "better": "By what is examined: the word's letters (radical/additional, sound/weak), the Arabic letters by point of articulation and characteristic, or the word's scale",
+   "reason": "'point of articulation' is right (glossary: مخارج الحروف = 'Points of articulation'; the kind sarf:37). But the same unit's changes to sarf:35 render صفة of a letter as 'characteristic', the glossary's decided English of صفات الحروف ('Characteristics of the letters', the kind sarf:38, whose note says 'characteristics' collides with nothing in the map), while this field keeps 'attribute' for the same Arabic word (مخرجا وصفة). Two classification fields of one unit would then render one Arabic word two ways; the one-word swap puts this criterion in step with sarf:35 and the kind name."
+  },
+  {
+   "id": "sarf:13",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The glossary's family note on مواضع fixes a letter's slot in the word as 'position' ('Positions of the additional letter', 'Positions of the weak letters') and rejects 'places' (مكان); the morphology outline already says 'Position of the weak letter' (sarf:328, sarf:59), so 'positions of augmentation' for مواضع زيادة كل حرف is the map's own word. 'proceed letter by letter' renders يذكران ... على حدة without renaming any notion."
+  },
+  {
+   "id": "sarf:25",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'to make pronunciation possible' is the map's name of the concept (data/english.json زياده-للامكان: 'Augmentation to make pronunciation possible'); 'to enlarge the word' is the panel's binding collision fix recorded in the glossary ('Augmentation to lengthen the word' -> 'Augmentation to enlarge the word', so that 'lengthen-' is left to مدّ alone), so the old 'to lengthen the word' rendered تكثير with the word of المد ('for lengthening' two items earlier). 'to make a vowel evident' has no binding name to contradict, and the only other renderings ('to show the vowel', 'Augmentation to show a vowel') carry the verb the sweep exists to remove. Follow needed outside this field: the member names on sarf:28 ('to make the form possible', 'to show the vowel', 'to lengthen the word') and english.json ('Augmentation to show a vowel', 'Augmentation to lengthen the word') must take these same three phrases so each purpose has one name."
+  },
+  {
+   "id": "sarf:35",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "Glossary: مخارج الحروف = 'Points of articulation' and صفات الحروف = 'Characteristics of the letters' (the decided term, both readers independently), which are the names of the two kinds sarf:37 and sarf:38 beneath this row; the statement now names both notions by their names, in step with the criterion below, and keeps its shape ('The letters by what is examined: ..., ..., or ...')."
+  },
+  {
+   "id": "sarf:35",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "One word, same shape: 'its characteristic' names صفته by the glossary's and the kind's word ('Characteristics of the letters'), matching the question line changed above; 'attribute' is used in the map for other notions (nahw:101 substantive/attribute) and was the only rendering of this Arabic that differed from the kind name."
+  },
+  {
+   "id": "sarf:40",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "No glossary term or sibling name renders 'how the scale shows it' otherwise ('Morphological scale' and 'weighed word' are untouched), so 'represents' renames no notion; the statement's shape, which was not of the '<kinds> by <criterion>' form before either, is unchanged, and the four kinds beneath keep their parallel ('Weighing words with ...')."
+  }
+ ],
+ "note": "No fixed name was altered: every change in the unit sits in a question_en or criterion_en field, and 'Affirmation', 'Inflectional position', 'Fragment (incomplete compound)' and the path names stay as given. Cross-outline twins checked in precise_changes.tsv: irab:396 (p-010) and nahw:590 are identical; irab:298 (p-009) and nahw:544 both take 'governed word'; nahw:456/458 (p-041, unify) use 'request' with nahw:468; irab:262 (p-008) and nahw:492 (unify) use 'quasi-negation' with nahw:535/537. Pre-existing two-way renderings seen but not caused by this unit, for the parent: irab:298 'verb-like adjective' beside nahw:544 'governing adjective' for وصف عامل; english.json 'Augmentation for prolongation' (زياده-للمد) beside the criterion's unchanged 'for lengthening'; sarf:28's members and page, and english.json, still carry 'make the form possible', 'show a/the vowel' and 'lengthen the word' for the three purposes the sarf:25 criterion now names otherwise (sarf:28's page also glosses الإمكان as the rhyme alif, not the connective hamza the sweep's reason cites; a point for the grammarian lens)."
+}

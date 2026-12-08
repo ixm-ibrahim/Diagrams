@@ -1,0 +1,39 @@
+{
+ "unit": "i-015",
+ "owner": "irab:157",
+ "moves": [
+  {
+   "ruling": "تمييز-ما-بعد-اسم-تفضيل",
+   "from": "irab:157",
+   "to": "irab:159",
+   "action": "push",
+   "why": "Its condition is a single environment, the elative, and the specifier that stands there is a transferred one: the transferred kind's own page lists it (from the subject: أنا أكثرُ منك مالاً), and the rule's content, accusative obligatorily and never by من, is exactly the transferred kind's rule (accusative only, no jarr by من). An untransferred specifier never follows the elative, so on the parent this rule would be inherited by a kind it is never true of. The same-genus half (jarr by annexation to أفعل) is the case where the word is not a specifier at all, so it does not pull the ruling back up."
+  },
+  {
+   "ruling": "مواضع-كثره-تمييز-نسبه",
+   "from": "irab:157",
+   "to": "irab:159",
+   "action": "push",
+   "why": "Every environment it lists yields a transferred specifier: after the elative the specifier is transferred from the subject (the transferred page's own example أنا أكثرُ منك مالاً), and after حسُن، ساء، كبُر، ازداد it is the doer in meaning (حسُن زيدٌ خلقاً ← حسُن خلقُه), the same construction as the owner's own example طاب زيدٌ نفساً, which Ibn Mālik names الفاعل في المعنى and bars from من. An untransferred specifier (امتلأ الإناءُ ماءً، لله درُّه فارساً) never stands in these positions, so left on the parent it hands the untransferred kind a frequency claim that is false of it. Its two cases go with it."
+  },
+  {
+   "ruling": "مميز-نسبه-واقع-بعد-ما-يفيد-تعجب",
+   "from": "irab:157",
+   "to": "irab:160",
+   "action": "push",
+   "why": "Its condition is a single environment, the expression of wonder, and the specifier there is the untransferred kind: the untransferred page's own example لله درُّه فارساً is one of this ruling's three examples, and none of أكرم به أباً، ما أشجعه رجلاً، لله درُّه فارساً can be read back as a doer, object or subject of its sentence. It is a member-listing of the untransferred kind, not of the whole node, and the transferred kind never occurs after a wonder expression."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "No re-nesting is needed. The only classification these rulings lean on is the one above this node: ruling 1 (حكم التمييز إذا كان المميز ملحوظا) names this node through the parent's cut of التمييز by whether the specified is stated (ملفوظ) or implied (ملحوظ), equating تمييز النسبة with the implied-specified kind. It is this node's basic rule (accusative) and is true of both kinds; the untransferred kind's admissible من is an addition to it, not an exception, so it stays."
+  },
+  {
+   "note": "Rulings 2 to 5 group the specifier by its environment (after the elative, after حسُن/ساء/كبُر/ازداد, after an expression of wonder, after كفى). That grouping is not a sibling classification node here, and it cross-cuts the transfer cut rather than nesting under one of its kinds: the elative and those verbs give transferred specifiers, the wonder expressions give untransferred ones. That is why the three environment rulings are pushed down rather than reported as a dependency."
+  },
+  {
+   "note": "Ruling 5 (الوصف بعد الفعل كفى) stays on the node: its content is whether the word is a specifier at all (tamyīz or ḥāl), and neither its wording nor the kinds' pages place كفى under a kind. The books group كفى بزيدٍ رجلاً with the wonder expressions, so if the user takes that grouping it would follow ruling 4 down to irab:160."
+  }
+ ],
+ "stays": 2
+}

@@ -1,0 +1,39 @@
+{
+ "unit": "i-007",
+ "owner": "irab:128",
+ "moves": [
+  {
+   "ruling": "تقديم-مفعول-به-وتاخيره",
+   "from": "irab:128",
+   "to": "irab:130",
+   "action": "push",
+   "why": "A rule about where the object stands in the sequence verb, subject, object: after both by default, reversed with the subject, or fronted before both, each permitted, obligatory or forbidden. That sequence exists only when the verb is stated. In the two suppressed-governor kinds (زيداً in answer to من رأيت؟; the vocative, warning, specification and proverb objects) there is no verb in the utterance to stand before or after, so the condition the ruling states applies to the governor-stated kind alone."
+  },
+  {
+   "ruling": "تقدم-مفعول-علي-فعل",
+   "from": "irab:128",
+   "to": "irab:130",
+   "action": "push",
+   "why": "Fronting the object on the verb, obligatory in some cases (interrogative, conditional, إياك نعبد) and optional in others, presupposes a stated verb to be fronted on. The one case of a noun before a verb with a suppressed governor, الاشتغال (زيداً ضربتُه), is the suppressed kind's own topic and not this rule: the stated verb there is not the noun's governor. So the condition applies only where the governor is stated."
+  },
+  {
+   "ruling": "انفصال-مفعول-من-فعل",
+   "from": "irab:128",
+   "to": "irab:130",
+   "action": "push",
+   "why": "The default of coming after the subject, separated from the verb, and the permission to precede the subject, are positions in the sequence verb, subject, object; that sequence exists only when the governor is stated. An object whose verb is suppressed has neither a verb to be separated from nor a stated subject to follow."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "Two of the owner's rulings, 'Non-explicit direct object' (مجرور لفظاً بحرف الجر، منصوب محلاً) and 'Direct object governed by a redundant preposition', presuppose a different classification of the direct object: by its form, explicit (صريح, accusative in form) against non-explicit (غير صريح, genitive in form by a preposition, accusative in position). That split is not the stated/suppressed split: مررتُ بزيدٍ is non-explicit with its governor stated, while the objects whose governor is suppressed (the answer زيداً, the noun of الاشتغال, the vocative and its fellows) are all explicit. Yet the governor-stated kind (irab:130) is aliased المفعول به الصريح, which runs the two criteria together. Properly the stated/suppressed division belongs beneath the explicit kind of a form classification, and the two genitive-in-form rulings would be the non-explicit kind's."
+  },
+  {
+   "note": "'Rules of the direct object' (the four rules) carries this division inside it: its third rule, 'its verb may be omitted given evidence', is the optionally-suppressed kind's criterion, and its fourth, the default of following the verb and the subject, is the general form of the three order rulings pushed down to the governor-stated kind. It was left on the owner as one general statement, since splitting a book's list is not the sorter's call; the user may prefer to keep it as the parent's summary and let the detailed order rulings sit on irab:130."
+  },
+  {
+   "note": "'Deletion of the object' is in practice also a governor-stated rule: when both the object and its verb go, nothing of the structure is left, and the vocative, warning, specification and proverb objects cannot be dropped. Its wording states no such condition (it conditions only on a purpose, formal or semantic), so it was left on the owner; the user may wish to push it to irab:130 with the order rulings."
+  }
+ ],
+ "stays": 5
+}

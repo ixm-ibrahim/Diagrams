@@ -1,0 +1,39 @@
+{
+ "unit": "i-183",
+ "owner": "nahw:213",
+ "moves": [
+  {
+   "ruling": "حروف-مختصه-بالافعال-مهمله",
+   "from": "nahw:213",
+   "to": "nahw:596",
+   "action": "push",
+   "why": "Its wording names قد، السين، سوف and says they attach only to verbs yet govern nothing, because each is treated as a part of the verb. That is true of the non-governing kind alone and false of the subjunctive and jussive particles, which do govern. It covers only three of the kind's members (not the particles of urging and offering the kind's page also lists), but it holds for no other kind, so it belongs on this one."
+  },
+  {
+   "ruling": "حروف-جزم",
+   "from": "nahw:213",
+   "to": "nahw:595",
+   "action": "push",
+   "why": "It states which particles make the verb jussive (لم for negation, لام الأمر, لا الناهية, and لمّا / ألمّا): the jussive kind's own content, true of no subjunctive or non-governing particle. Its two cases go with it. It lists only the one-verb jussives, not إنْ and إذما, which the kind's page also counts; it still holds for this kind alone."
+  },
+  {
+   "ruling": "حروف-نصب",
+   "from": "nahw:213",
+   "to": "nahw:594",
+   "action": "push",
+   "why": "Its subject is the verb-specific particles that govern the subjunctive and not the jussive, which is the subjunctive kind itself; the reason it gives (لن resembles لا النافية للجنس in meaning, so it does its work) concerns لن in particular and holds for no jussive or non-governing particle."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "No nesting dependency. The owner's other classification, by meaning (nahw:214), cross-cuts this one rather than containing it: each Government kind draws members from several meaning kinds (the jussive kind from the negative particles لم، لمّا, the two particles of request, and the conditional إنْ، إذما; the subjunctive kind from the negative لن, the verbal-noun particles أنْ، كي and the particle of causation; the non-governing kind from the future particles, قد and the particles of urging and offering), and a meaning kind such as the negative particles splits across two Government kinds (لم، لمّا jussive, لن subjunctive). So neither classification belongs beneath one kind of the other."
+  },
+  {
+   "note": "After the push, the subjunctive kind's one ruling (حروف-نصب) explains لن's government by its meaning, likening it to لا النافية للجنس; it reaches into the meaning classification (لن is a negative particle, nahw:221) for its reason. This is a cross-reference, not a sign that the Government division sits beneath the negative particles."
+  },
+  {
+   "note": "The Government division presupposes that the particle enters on the imperfect (the owner's page: they govern the imperfect). The meaning division also holds particles that enter on the perfect (قد with the past, the vowelless feminine tāʾ nahw:589, the particles of urging with the past in التنديم); these fall under 'governs nothing' only by default, since the subjunctive and jussive are not available to them."
+  }
+ ],
+ "stays": 0
+}

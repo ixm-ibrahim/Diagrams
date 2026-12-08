@@ -1,0 +1,23 @@
+{
+ "unit": "i-030",
+ "owner": "irab:239",
+ "moves": [
+  {
+   "ruling": "حذف-ان-شذوذا",
+   "from": "irab:242",
+   "to": "irab:242",
+   "action": "merge",
+   "same_as": "شذوذ-حذف-ان",
+   "why": "Both entries state the same rule in two books' words: deleting an and keeping the verb subjunctive outside the listed positions is irregular (شاذ) and not a model for analogy. شذوذ-حذف-ان is the fuller wording (it adds that the eloquent usage after such a deletion is the indicative), so it is the one to keep and this entry folds into it. Both sit on the same kind, so this is a duplicate on one card rather than a parent-kind restatement; it does not rise to the owner because it is about implied an only and says nothing about the particles that govern by themselves."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The three rulings on Particles governing by themselves (irab:241) are each about one particle: two about أن (its government with the condition about verbs of knowing, and أن after ظن) and one about إذن (its three conditions). None is true of the four particles together, so each belongs one level further down, under the particle it names, if the map gives أن, لن, كي and إذن nodes of their own; while irab:241 is a list with no particle nodes beneath it, they stay on the list card."
+  },
+  {
+   "note": "The two أن rulings (عمل-ان, ان-واقعه-بعد-ظن) presuppose the classification of أن into the subjunctive أن (المصدرية الناصبة) and أن lightened from أنّ (المخففة من الثقيلة): the condition 'not preceded by a verb of knowing' and the two readings after ظن are exactly the boundary between those two kinds. They only make sense for the subjunctive أن, so wherever the map classifies أن (in the particles outline), these rulings describe that one kind of it."
+  }
+ ],
+ "stays": 4
+}

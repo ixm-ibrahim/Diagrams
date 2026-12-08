@@ -1,0 +1,230 @@
+{
+ "outline": "syntax",
+ "owner": {
+  "id": "nahw:160",
+  "en": "Transitive verb",
+  "ar": "الفعل المتعدي",
+  "type": "kind",
+  "page": "The verb that reaches its object by itself; its sign (اتصال هاء غير المصدر).",
+  "rulings": [
+   {
+    "id": "نصب-فعل-متعدي-مفعوله",
+    "en": "Transitive verb governing its object in the accusative",
+    "ar": "نصب الفعل المتعدي مفعوله",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "شأن الفعل المتعدي أن ينصب مفعوله إن لم ينب عن فاعله فإن ناب عنه وجب رفعه",
+    "definition_en": "The transitive verb puts its object in the accusative unless it substitutes for the agent, in which case it must be nominative.",
+    "cases": 0,
+    "sub_rulings": 1,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "اسباب-لزوم-فعل-متعدي",
+    "en": "Causes of a transitive verb becoming intransitive",
+    "ar": "أسباب لزوم الفعل المتعدِّي",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "وأسباب لزوم الفعل المتعدِّي أصالةً خمسةٌ",
+    "definition_en": "The causes of an originally transitive verb becoming intransitive are five.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "تعديه-فعل-بالهمز-تضعيف",
+    "en": "Making a verb transitive by hamza and doubling",
+    "ar": "تعدية الفعل بالهمز والتضعيف",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "إذا زيد في أول الفعل الثُّلاثِي هَمْزَةٌ أو ضُعِّف ثانيه، تعدَّى لواحد إِنْ كان لازمًا، وتعدَّى لاثنين إن كان أصْله متعديا لواحد.",
+    "definition_en": "If a hamza is added at the start of a triliteral verb or its second radical is doubled, it becomes transitive to one object if it was intransitive, and to two if it was originally transitive to one.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "علامه-فعل-متعدي",
+    "en": "Sign of the transitive verb",
+    "ar": "علامة الفعل المتعدي",
+    "group": "property",
+    "books": 1,
+    "definition_ar": "أن تتصل به هاء تعود على غير المصدر وهي هاء المفعول به",
+    "definition_en": "That a hāʾ referring to something other than the verbal noun attaches to it, namely the hāʾ of the direct object.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "nahw:161",
+  "en": "Number of objects",
+  "ar": "عدد المفاعيل",
+  "question_en": "Transitive verbs by number of objects",
+  "criterion_en": "by how many objects it takes"
+ },
+ "kinds": [
+  {
+   "id": "nahw:162",
+   "en": "Singly transitive",
+   "ar": "المتعدي إلى مفعول واحد",
+   "type": "kind",
+   "page": "The transitive verb that takes one object (ضرب، كتب).",
+   "rulings": []
+  },
+  {
+   "id": "nahw:163",
+   "en": "Doubly transitive",
+   "ar": "المتعدي إلى مفعولين",
+   "type": "kind",
+   "page": "Verbs taking two objects. Two families: ما أصل مفعوليه مبتدأ وخبر (ظن وأخواتها: see the abrogators, النواسخ, their one home) and ما ليس أصل مفعوليه مبتدأ وخبرا (أعطى وأخواتها: أعطى، كسا، منح، سأل، ألبس، علّم), whose members and rules live on this page.",
+   "rulings": []
+  },
+  {
+   "id": "nahw:167",
+   "en": "Triply transitive",
+   "ar": "المتعدي إلى ثلاثة مفاعيل",
+   "type": "kind",
+   "page": "أعلم وأرى and what carries their meaning; the second and third objects relate as subject and predicate. Members: أعلم، أرى، أنبأ، نبّأ، أخبر، خبّر، حدّث.",
+   "rulings": [
+    {
+     "id": "الغاء-تعليق-في-باب-اعلم-واري",
+     "en": "Cancellation and suspension with aʿlama and arā",
+     "ar": "الإلغاء والتعليق في باب أعلم وأرى",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "ومن الإلغاء والتعليق ما كان لهما، خلافا لمن منع من الإلغاء والتعليق مطلقا، ولمن منعهما في المبني للفاعل",
+     "definition_en": "The second and third objects admit the same ilghā’ and ta‘līq as the two objects of ẓanna",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "حذف-ثاني-ثالث-اختصارا",
+     "en": "Deletion of second and third objects for brevity",
+     "ar": "حذف الثاني والثالث اختصارا",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وللثاني والثالث من جواز حذف أحدهما اختصارا ومنعه اقتصارا",
+     "definition_en": "The second and third object may be omitted for brevity (with evidence), but not by mere restriction",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "حذف-مفعول-اول-اقتصار-عليه",
+     "en": "Deleting the first object or restricting to it",
+     "ar": "حذف المفعول الأول والاقتصار عليه",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "ويجوز عند الأكثرين حذف الأول، كـ: أعلمت كبشك سمينا، والاقتصار عليه، كـ: أعلمت زيدا",
+     "definition_en": "Most grammarians allow omitting the first object, or mentioning it alone",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اري-واعلم-منقولتان-من-متعدي-لواحد",
+     "en": "Arā and aʿlama transferred from singly transitive verbs",
+     "ar": "أرى وأعلم المنقولتان من المتعدي لواحد",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وإذا كانت أرى وأعلم منقولتين من المتعدي لواحد تعدتا لاثنين، وحكمهما حكم مفعولي كسا، في الحذف لدليل وغيره، وفي منع الإلغاء والتعليق",
+     "definition_en": "When arā and a‘lama come from single-object verbs they take two objects, governed like the objects of kasā: omissible with or without evidence, no ilghā’ or ta‘līq",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "صوغ-فعل-للمفعول",
+     "en": "Formation of the passive",
+     "ar": "صوغ الفعل للمفعول",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "صوغ الفعل للمفعول يجعله قاصرا عن مفعول كان متعديا إليه قبل الصوغ؛ فالمتعدي إلى ثلاثة صار متعديا إلى اثنين، أما دخول همزة النقل على الفعل فبالعكس",
+     "definition_en": "Passivizing a verb reduces its objects by one, while the causative hamza increases them by one",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "نقل-اخوات-راي-وعلم-قلبيه-بالهمزه",
+     "en": "Causative hamza with other verbs of the heart",
+     "ar": "نقل أخوات رأى وعلم القلبية بالهمزة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "لا يجوز أن يعامل أخوات رأى وعلم القلبية معاملتهما في النقل إلى الثلاثة بالهمزة",
+     "definition_en": "The other cognitive verbs may not be made triply transitive with the hamza as ra’ā and ‘alima are",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "همزه-نقل",
+     "en": "Transitivizing hamza (causative hamza)",
+     "ar": "همزة النقل",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "تصير ما كان فاعلا مفعولا فإن كان الفعل قبل دخولها لازما صار بعد دخولها متعديا إلى واحد وإن كان متعديا إلى واحد صار بعد دخولها متعديا إلى اثنين وإن كان متعديا إلى اثنين صار متعديا إلى ثلاثة",
+     "definition_en": "It turns the former subject into an object: an intransitive verb becomes transitive to one, a one-object verb to two, a two-object verb to three.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مفعول-اول",
+     "en": "First object",
+     "ar": "المفعول الأول",
+     "group": "part",
+     "books": 1,
+     "definition_ar": "وهو الذي كان فاعلا قبل دخول الهمزة",
+     "definition_en": "The one that was the subject before the hamza entered.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مفعول-ثاني",
+     "en": "Second object",
+     "ar": "المفعول الثاني",
+     "group": "part",
+     "books": 1,
+     "definition_ar": "يثبت للمفعول الثاني والمفعول الثالث من مفاعيل أعلم وأرى ما ثبت لمفعولي علم ورأى من كونهما مبتدأ وخبرا في الأصل ومن جواز الإلغاء والتعليق بالنسبة إليهما ومن جواز حذفهما أو حذف أحدهما إذا دل على ذلك دليل",
+     "definition_en": "The second and third objects of a'lama and araa have what the two objects of 'alima and ra'aa have: originally subject and predicate, allowing ilgha' and ta'liq, and omission of both or one when evidence indicates it.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مفعول-ثالث",
+     "en": "Third object",
+     "ar": "المفعول الثالث",
+     "group": "part",
+     "books": 1,
+     "definition_ar": "يثبت للمفعول الثاني والمفعول الثالث من مفاعيل أعلم وأرى ما ثبت لمفعولي علم ورأى من كونهما مبتدأ وخبرا في الأصل ومن جواز الإلغاء والتعليق بالنسبة إليهما ومن جواز حذفهما أو حذف أحدهما إذا دل على ذلك دليل",
+     "definition_en": "The second and third objects of a'lama and araa have what the two objects of 'alima and ra'aa have: originally subject and predicate, allowing ilgha' and ta'liq, and omission of both or one when evidence indicates it.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 14,
+ "unit": "i-172"
+}

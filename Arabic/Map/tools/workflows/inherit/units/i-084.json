@@ -1,0 +1,130 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:141",
+  "en": "Can sometimes be emphasized (the imperfect)",
+  "ar": "ما يؤكد أحيانا (المضارع)",
+  "type": "kind",
+  "page": "المضارع: emphasised obligatorily, nearly so, often, rarely, or not at all according to what precedes it (the axis below, 11825); the ending of the emphasised verb by the pronoun attached (صحيح الآخر، معتل الآخر; مسند إلى الواحد، ألف الاثنين، واو الجماعة، ياء المخاطبة، نون النسوة) is on the page of توكيد الفعل بالنون.",
+  "rulings": [
+   {
+    "id": "جائز-توكيد",
+    "en": "Optional emphasis of the imperfect",
+    "ar": "جائز التوكيد",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "الْمُضَارِعُ يجُوزُ تَوْكِيدُهُ إذَا كانَ مَسْبُوقًا بإنِ المُدْغَمَةِ في مَا، أوْ بأَدَاةِ طلب",
+    "definition_en": "The present verb may be emphasized when preceded by the conditional in assimilated into mā, or by a particle of request.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "sarf:141",
+  "en": "Obligation and frequency of emphasis",
+  "ar": "أحوال توكيد المضارع",
+  "question_en": "Emphasising the imperfect by obligation and frequency",
+  "criterion_en": "By obligation and frequency: obligatory (the future affirmative oath complement), near-obligatory (after conditional immā), frequent (after a request), rare (after negative lā, extra mā), impossible (11825)"
+ },
+ "kinds": [
+  {
+   "id": "sarf:143",
+   "en": "Obligatory emphasis",
+   "ar": "التوكيد الواجب",
+   "type": "kind",
+   "page": "In the complement of an oath that is affirmative, future and not separated from its lām (والله لأفعلنّ).",
+   "rulings": []
+  },
+  {
+   "id": "sarf:144",
+   "en": "Near-obligatory emphasis",
+   "ar": "القريب من الواجب",
+   "type": "kind",
+   "page": "After إمّا (إن الشرطية مع ما الزائدة): إمّا تخافنّ.",
+   "rulings": [
+    {
+     "id": "listed-ان-مدغمه-في-ما",
+     "en": "Conditional in assimilated into redundant mā",
+     "ar": "إن المدغمة في ما",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:145",
+   "en": "Frequent emphasis",
+   "ar": "التوكيد الكثير",
+   "type": "kind",
+   "page": "After a request (the imperative, prohibition, interrogation, wish, offer): لا تفعلنّ، هل تفعلنّ.",
+   "rulings": [
+    {
+     "id": "طلب-2",
+     "en": "Verb expressing a request",
+     "ar": "الطلب",
+     "group": "part",
+     "books": 6,
+     "definition_ar": "ويشمل ثمانية أنواع ، هي : الأمر ، النَّهْي ، التَّمَنِّي ، الاستفهام ، الدعاء ، العَرْض ، التَّحْضِيض ، التَّرَجِّي",
+     "definition_en": "It comprises eight kinds: command, prohibition, wish, question, supplication, gentle offer, urging, and hope.",
+     "cases": 8,
+     "sub_rulings": 2,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ادوات-طلب",
+     "en": "Request words",
+     "ar": "أدوات الطلب",
+     "group": "part",
+     "books": 1,
+     "definition_ar": "وهي \"لامُ الأمر\" و\"لا\" الناهيةُ، وأَدوات الإستفهام والتَّمنّي والتّرجي والعَرْضِ والتّحضيض.",
+     "definition_en": "They are the lām of command, the prohibitive lā, and the particles of interrogation, wish, hope, gentle offer and urging.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "اداه-طلب",
+     "en": "Request word",
+     "ar": "أداة الطلب",
+     "group": "part",
+     "books": 1,
+     "definition_ar": "أي: حقيقي؛ وهو: الأمر والنهي، والدعاء، والعرض، والتحضيض، والتمني، والاستفهام",
+     "definition_en": "That is, a real request: command, prohibition, supplication, offer, incitement, wish and interrogation.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:146",
+   "en": "Rare emphasis",
+   "ar": "التوكيد القليل",
+   "type": "kind",
+   "page": "After negative لا, after extra ما without إن, after the conditional إن without ما, after لم in rare usage.",
+   "rulings": []
+  },
+  {
+   "id": "sarf:147",
+   "en": "Impermissible emphasis",
+   "ar": "التوكيد الممتنع",
+   "type": "kind",
+   "page": "The present-tense imperfect, the imperfect after the negative لا in a non-request, the imperfect separated from the oath lām by قد، سوف, or in a non-affirmative oath.",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 5,
+ "unit": "i-084"
+}

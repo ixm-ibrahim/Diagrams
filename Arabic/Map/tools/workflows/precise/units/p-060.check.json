@@ -1,0 +1,54 @@
+{
+ "unit": "p-060",
+ "verdicts": [
+  {
+   "id": "sarf:455",
+   "field": "question_en",
+   "ok": false,
+   "reason": "Three of the four swaps are right: 'two ways' is the listed vague 'ways' and 'in two respects' the listed exact word (the same swap the p-049 skeptic accepted, so the multi-classification statements stay alike); 'merger' is an everyday word for الإدغام, whose glossary headword is 'Assimilation'; 'to begin with' stands for 'by origin' (أصلاً), already the map's phrase (p-004, p-018, p-021, p-052 and the Minor assimilation page); 'moved' stands for 'transferred', the map's word for النقل ('Vowel transfer'). But 'elided' is not this map's word for حذف حركته: the glossary fixes الحذف as 'Deletion' ('deletion replaced throughout'; 'Weak-letter change by deletion', 'Deletion at the meeting of two vowelless letters') and lists 'Elision' only among the rejected alternatives, so the same notion must read 'deleted' here, as it already does in p-049 ('deleted and replaced'). One word of the proposal changed, the rest kept.",
+   "better": "Assimilation classified in two respects by the pair of letters it joins, as they stand before the assimilation: whether the two are identical or merely proximate, and whether the first was vowelless by origin or carried a vowel that had to be deleted or transferred"
+  },
+  {
+   "id": "sarf:455",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'merger' and 'merge' are everyday words for الإدغام, whose glossary headword is 'Assimilation'; the statement, this criterion and the sibling row 'Ruling on assimilation' now name the process alike. Two words swapped, nothing else touched, no fixed name or standard term replaced."
+  },
+  {
+   "id": "sarf:358",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'what is done with them' only gestures where the row's own heading names the notion exactly ('Treatment of the two letters', ما يجري عليهما), and 'with' misstates the relation, since articulation, assimilation and concealment are done to the pair; 'by the treatment they undergo' keeps the statement's shape ('Two identical letters by …') and names the notion as the heading does. Smallest change that works."
+  },
+  {
+   "id": "sarf:358",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'happens' is the listed vague word; 'treatment' is the heading's own word for ما يجري على المثلين, so heading, statement and criterion now name the notion alike. The list of the three treatments and the source number are untouched."
+  },
+  {
+   "id": "sarf:373",
+   "field": "criterion_en",
+   "ok": false,
+   "reason": "'to begin with' → 'by origin' is right (the heading says 'Original vowelling', the Minor assimilation page 'vowelless by origin', and the source سكون الأول من الأصل). 'silenced' does need replacing: it is a metaphor, not the map's term (ساكن is 'Vowelless', التسكين 'Removing the vowel'), and the source names the two processes exactly: بحذف حركته وإما بنقل حركته. But the process of حذف is 'deletion' in this map (glossary headword, 'deletion replaced throughout', 'Elision' rejected), so the exact pair is 'deleted or transferred', not 'elided or transferred'. One word of the proposal changed, the rest kept; the Major assimilation page, which keeps 'silenced', is a page and does not change.",
+   "better": "whether the first of the two letters was vowelless by origin (minor) or both were vowelled and the vowel of the first was deleted or transferred (major)"
+  }
+ ],
+ "missed": [
+  {
+   "id": "sarf:455",
+   "field": "criterion_en",
+   "old": "both sort assimilation by the two letters it joins, as they stand before the merger (their likeness to each other; the first letter's original vowelling), not by the ruling on whether they merge",
+   "new": "both sort assimilation by the two letters it joins, as they stand before the assimilation (their similarity to each other; the first letter's original vowelling), not by the ruling on whether they assimilate",
+   "why": "The parenthesis points the student to the two rows beneath and already quotes the second row's heading ('Original vowelling of the first letter') word for word, but renders the first ('Similarity of the two letters') with the everyday 'likeness', so the same notion is named two ways on one card; 'similarity' is the heading's own word for تماثل الحرفين أو تقاربهما. One word swapped. The new text also carries the proposer's approved swaps 'assimilation' and 'assimilate'."
+  },
+  {
+   "id": "sarf:363",
+   "field": "criterion_en",
+   "old": "by which letter undergoes the assimilation: the vowelless nūn, the article lām, the tāʾ of iftiʿāl, or other letters (the books' chapter order)",
+   "new": "by which letter undergoes the assimilation: the vowelless nūn, the article lām, the tāʾ of iftiʿāl, or the remaining proximate letters (the books' chapter order)",
+   "why": "'other letters' gestures (other than which, and which letters?) where the exact set exists: the Arabic is سائر الحروف, the kind beneath is 'Assimilation of the remaining proximate letters' (سائر المتقاربين), and the criterion lists the four kinds in order, so the fourth is now named as its kind is; 'other' alone lets a student read it as any letters, when identical letters are classified on the sister row. Only that item changes; the three transliterated items stay."
+  }
+ ],
+ "note": "Read all six classifications of p-060. Checked the proposal's words against the glossary (design/glossary.json): الإدغام = Assimilation, النقل = Vowel transfer, التسكين = Removing the vowel, الساكن = Vowelless, الحذف = Deletion (headword; 'Elision' only among the alternatives), and 'by origin' against its uses in p-004, p-018, p-021, p-052. Kept as exact, with the proposer: every heading and division, every kind name, the statements of sarf:357, sarf:363, sarf:369 and sarf:373, and the criteria of sarf:357 and sarf:369. 'joins' (the pair of letters it joins) and 'as they stand' were weighed and left: neither misleads, and no smaller exact swap exists. 'full articulation' in sarf:358's criterion beside the kind 'Non-assimilation of the two letters' is two exact names for الإظهار, not a vague word, so it is not listed."
+}

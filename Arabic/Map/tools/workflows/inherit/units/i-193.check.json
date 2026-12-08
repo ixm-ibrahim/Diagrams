@@ -1,0 +1,28 @@
+{
+ "unit": "i-193",
+ "ok": false,
+ "reason": "Three of the four pushes to the direct-object kind (nahw:603) hold: the first-object rule, the كسا second-object rule and the أرى fragment each concern only the direct objects of a verb that takes two or three objects, and no verbal noun, adverb or prepositional phrase can be the deputy while direct objects are present. The first push does not hold. The definition of نيابه-مفعول-عند-تعدي-فعل-لاكثر-من-مفعول says 'ويجوز إقامة المفاعيل مقام الفاعل إلا الثاني من باب علمت والثالث من باب أعلمت والمفعول له والمفعول معه': the permission is for the objects (المفاعيل) at large, and two of its four exceptions, the object of purpose and the object of accompaniment, are not direct objects at all. By its own wording it ranges over the direct object, the verbal noun (المفعول المطلق) and the adverb (المفعول فيه) and bars the rest, so it is the owner's statement of what may and may not deputize, beside ما-لا-يجوز-انابته-عن-فاعل, and should stay on nahw:262. No lifts or merges were missed: the three kinds' conditions share the words مختص and متصرف but differ in content and the direct object has no such condition. The sorter's three dependency notes are sound.",
+ "moves": [
+  {
+   "ruling": "نيابه-مفعول-عند-تعدي-فعل-لاكثر-من-مفعول",
+   "ok": false,
+   "reason": "The sorter reads it as a rule about which of several direct objects deputizes, but the definition's permission is for the objects in general ('ويجوز إقامة المفاعيل مقام الفاعل') and two of the four exceptions it lists, المفعول له and المفعول معه, are not direct objects; a rule confined to direct objects would have no reason to exclude them. So by its wording the ruling covers the direct object, the verbal noun (المفعول المطلق) and the adverb (المفعول فيه) and bars the object of purpose and the object of accompaniment: it is the owner's rule about what deputizes, overlapping ما-لا-يجوز-انابته-عن-فاعل, not a rule of the direct-object kind alone. Only its clause on the second object of علم and the third of أعلم is direct-object specific, and that clause is not the whole ruling. The wording does not settle the push in the sorter's favour; it stays on nahw:262. If its three cases are the three multi-object classes, they may be cited from the direct-object kind, but the ruling itself does not move."
+  },
+  {
+   "ruling": "انابه-اول-في-متعدي-لمفعولين",
+   "ok": true,
+   "reason": "Its wording names the first object of a doubly transitive verb as the deputy ('أنيب الأول عن الفاعل') and keeps the second accusative. The deputy it describes is a direct object, and by the owner's precedence rule نيابه-غير-مفعول-به-مع-وجوده nothing else deputizes while direct objects are present, so the rule is true of the direct-object kind alone and of no other. It is rightly kept apart from the كسا rule and the several-objects rule, whose content differs."
+  },
+  {
+   "ruling": "نيابه-ثاني-من-باب-كسا",
+   "ok": true,
+   "reason": "The second object of a كسا-class verb is a direct object; the ruling states when it, rather than the first, may deputize (when no ambiguity results). Nothing in it concerns the verbal noun, the adverb or the prepositional phrase. Rightly not merged with the first-object rule, since it adds the no-ambiguity condition and licenses what that rule's default withholds."
+  },
+  {
+   "ruling": "باب-اري",
+   "ok": true,
+   "reason": "The fragment states only a condition, 'or when the verb takes three objects, like أرى and its sisters', without its consequence; but whatever the consequence, the three objects of أرى are direct objects, so a ruling under the deputy doer with this condition can concern no kind but the direct object. The push is supported. It should sit beside the first-object rule as its continuation, not be merged into it: the two are worded differently (لمفعولين against إلى ثلاثة مفاعيل) and come from separate books."
+  }
+ ],
+ "missed": []
+}

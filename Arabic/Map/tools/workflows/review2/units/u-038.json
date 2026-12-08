@@ -1,0 +1,848 @@
+{
+ "unit": "u-038",
+ "entries": [
+  {
+   "k": "node",
+   "id": "nahw:308",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أحوال المفعول له",
+   "en": "Objects of purpose: without the article or annexation, with the article, or annexed",
+   "parent": {
+    "ar": "المفعول له",
+    "en": "Object of purpose"
+   },
+   "beneath": [
+    "Object of purpose without the article or annexation",
+    "Object of purpose with the article",
+    "Annexed object of purpose"
+   ],
+   "on_record": [
+    {
+     "en": "Objects of purpose by the article and annexation",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Objects of purpose by bareness, the article and annexation",
+   "criterion_en": "By whether the maṣdar is without the article or annexation, carries the article, or is annexed",
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "nahw:309",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المفعول له المجرد من أل والإضافة",
+   "en": "Object of purpose without the article or annexation",
+   "parent": {
+    "ar": "أحوال المفعول له",
+    "en": "Objects of purpose: without the article or annexation, with the article, or annexed"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "Bare object of purpose",
+     "src": "family decision replaced it"
+    }
+   ],
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "nahw:310",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المفعول له المقترن بأل",
+   "en": "Object of purpose with the article",
+   "parent": {
+    "ar": "أحوال المفعول له",
+    "en": "Objects of purpose: without the article or annexation, with the article, or annexed"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "nahw:311",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المفعول له المضاف",
+   "en": "Annexed object of purpose",
+   "parent": {
+    "ar": "أحوال المفعول له",
+    "en": "Objects of purpose: without the article or annexation, with the article, or annexed"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "nahw:312",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المفعول فيه (الظرف)",
+   "en": "Adverbial object (adverb of time or place)",
+   "parent": {
+    "ar": "المفاعيل الخمسة",
+    "en": "The five kinds of object"
+   },
+   "beneath": [
+    "Adverbs of time and of place",
+    "Versatile and non-versatile adverbs"
+   ],
+   "on_record": [],
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "nahw:313",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "ظرف الزمان والمكان",
+   "en": "Adverbs of time and of place",
+   "parent": {
+    "ar": "المفعول فيه (الظرف)",
+    "en": "Adverbial object (adverb of time or place)"
+   },
+   "beneath": [
+    "Adverb of time",
+    "Adverb of place"
+   ],
+   "on_record": [],
+   "question_en": "Adverbs by time and place",
+   "criterion_en": "by time or place",
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "nahw:315",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "ظرف الزمان المبهم والمختص",
+   "en": "Vague and specific adverbs of time",
+   "parent": {
+    "ar": "ظرف الزمان",
+    "en": "Adverb of time"
+   },
+   "beneath": [
+    "Vague adverb of time",
+    "Specific adverb of time"
+   ],
+   "on_record": [],
+   "question_en": "Time-adverbs by vagueness",
+   "criterion_en": "By being vague or specified (timed)",
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "nahw:316",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ظرف الزمان المبهم",
+   "en": "Vague adverb of time",
+   "parent": {
+    "ar": "ظرف الزمان المبهم والمختص",
+    "en": "Vague and specific adverbs of time"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "Vague adverbial of time",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "nahw:317",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ظرف الزمان المختص (المؤقت)",
+   "en": "Specific adverb of time",
+   "parent": {
+    "ar": "ظرف الزمان المبهم والمختص",
+    "en": "Vague and specific adverbs of time"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "nahw:319",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "ظرف المكان المبهم والمحدود",
+   "en": "Vague and bounded adverbs of place",
+   "parent": {
+    "ar": "ظرف المكان",
+    "en": "Adverb of place"
+   },
+   "beneath": [
+    "Vague adverb of place",
+    "Bounded adverb of place"
+   ],
+   "on_record": [],
+   "question_en": "Place-adverbs by vagueness",
+   "criterion_en": "by whether the place has bounds",
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "nahw:320",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ظرف المكان المبهم",
+   "en": "Vague adverb of place",
+   "parent": {
+    "ar": "ظرف المكان المبهم والمحدود",
+    "en": "Vague and bounded adverbs of place"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "Vague adverbial of place",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "nahw:321",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ظرف المكان المختص (المحدود)",
+   "en": "Bounded adverb of place",
+   "parent": {
+    "ar": "ظرف المكان المبهم والمحدود",
+    "en": "Vague and bounded adverbs of place"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "nahw:322",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الظرف المتصرف وغير المتصرف",
+   "en": "Versatile and non-versatile adverbs",
+   "parent": {
+    "ar": "المفعول فيه (الظرف)",
+    "en": "Adverbial object (adverb of time or place)"
+   },
+   "beneath": [
+    "Versatile adverb",
+    "Non-versatile adverb"
+   ],
+   "on_record": [
+    {
+     "en": "Flexible and inflexible adverbs",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Adverbs by versatility",
+   "criterion_en": "by whether it leaves adverbial use",
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "nahw:327",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام المنادى",
+   "en": "Vocatives by form and definiteness",
+   "parent": {
+    "ar": "المنادى",
+    "en": "Vocative"
+   },
+   "beneath": [
+    "Single-word definite vocative",
+    "Intended indefinite",
+    "Unintended indefinite",
+    "Annexed vocative",
+    "Vocative resembling the annexed"
+   ],
+   "on_record": [],
+   "question_en": "Vocatives by kind",
+   "criterion_en": "by being single or annexed, then definite or intended",
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "nahw:333",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أغراض النداء",
+   "en": "Vocatives by purpose",
+   "parent": {
+    "ar": "المنادى",
+    "en": "Vocative"
+   },
+   "beneath": [
+    "Pure vocative",
+    "Vocative of appeal for help",
+    "Vocative of lament",
+    "Vocative of wonder"
+   ],
+   "on_record": [],
+   "question_en": "Vocatives by the purpose of the call",
+   "criterion_en": "by whether the call is plain or made for help, lament or wonder",
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "nahw:338",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الترخيم",
+   "en": "Vocatives by truncation",
+   "parent": {
+    "ar": "المنادى",
+    "en": "Vocative"
+   },
+   "beneath": [
+    "Truncated vocative",
+    "Non-truncated vocative"
+   ],
+   "on_record": [
+    {
+     "en": "Truncation",
+     "src": "first review, refused"
+    },
+    {
+     "en": "Apocopation",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "Vocatives by clipping of the ending (apocopation)",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "Apocopation of the vocative",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "Apocopation (tarkhīm)",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "question_en": "Vocatives by truncation",
+   "criterion_en": "by whether its ending is truncated (the books' term المنادى المرخم)",
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "nahw:342",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحال المفردة والجملة وشبهها",
+   "en": "Circumstantial accusatives by form",
+   "parent": {
+    "ar": "الحال",
+    "en": "Circumstantial accusative"
+   },
+   "beneath": [
+    "Single-word circumstantial accusative",
+    "Clausal circumstantial accusative",
+    "Quasi-sentence circumstantial accusative"
+   ],
+   "on_record": [],
+   "question_en": "Ḥāl by form",
+   "criterion_en": "by whether the ḥāl is a word, a clause or a phrase",
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "nahw:346",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحال المؤسسة والمؤكدة",
+   "en": "Informative and emphatic circumstantial accusatives",
+   "parent": {
+    "ar": "الحال",
+    "en": "Circumstantial accusative"
+   },
+   "beneath": [
+    "Informative circumstantial accusative",
+    "Emphatic circumstantial accusative"
+   ],
+   "on_record": [],
+   "question_en": "Ḥāl by what it adds",
+   "criterion_en": "by whether its meaning would be understood without it",
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "nahw:349",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحال المنتقلة والثابتة",
+   "en": "Transient and permanent circumstantial accusatives",
+   "parent": {
+    "ar": "الحال",
+    "en": "Circumstantial accusative"
+   },
+   "beneath": [
+    "Transient circumstantial accusative",
+    "Permanent circumstantial accusative"
+   ],
+   "on_record": [],
+   "question_en": "Ḥāl by transience",
+   "criterion_en": "by whether the state passes or is permanent",
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "nahw:352",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحال المشتقة والجامدة",
+   "en": "Derived and non-derived circumstantial accusatives",
+   "parent": {
+    "ar": "الحال",
+    "en": "Circumstantial accusative"
+   },
+   "beneath": [
+    "Derived circumstantial accusative",
+    "Non-derived circumstantial accusative"
+   ],
+   "on_record": [],
+   "question_en": "Ḥāl by derivation",
+   "criterion_en": "by whether the ḥāl is a derived word or a primitive",
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "nahw:355",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحال الحقيقية والسببية",
+   "en": "Circumstantial accusatives by whose state they show",
+   "parent": {
+    "ar": "الحال",
+    "en": "Circumstantial accusative"
+   },
+   "beneath": [
+    "True circumstantial accusative",
+    "Causal circumstantial accusative"
+   ],
+   "on_record": [],
+   "question_en": "Ḥāl by whose state it shows",
+   "criterion_en": "by showing the state of its owner or of something connected to it",
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "nahw:358",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحال المقصودة والموطئة",
+   "en": "Circumstantial accusatives by intent",
+   "parent": {
+    "ar": "الحال",
+    "en": "Circumstantial accusative"
+   },
+   "beneath": [
+    "Circumstantial accusative intended for its own sake",
+    "Preparatory circumstantial accusative"
+   ],
+   "on_record": [],
+   "question_en": "Ḥāl by intent",
+   "criterion_en": "by being intended for itself or as a preparation for what follows",
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "nahw:568",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحال باعتبار زمانها",
+   "en": "Circumstantial accusatives by time",
+   "parent": {
+    "ar": "الحال",
+    "en": "Circumstantial accusative"
+   },
+   "beneath": [
+    "Concurrent circumstantial accusative",
+    "Anticipated circumstantial accusative"
+   ],
+   "on_record": [],
+   "question_en": "Ḥāl by time",
+   "criterion_en": "whether the state holds at the time of its governor or is anticipated for later",
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "nahw:362",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أنواع التمييز",
+   "en": "Specifiers of an entity and of a relation",
+   "parent": {
+    "ar": "التمييز",
+    "en": "Specifier"
+   },
+   "beneath": [
+    "Specifier of an entity",
+    "Specifier of a relation"
+   ],
+   "on_record": [],
+   "question_en": "Specifiers by what they clarify",
+   "criterion_en": "by clarifying a word or a predication",
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "nahw:364",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام تمييز الذات",
+   "en": "Kinds of specifier of an entity",
+   "parent": {
+    "ar": "تمييز الذات (المفرد)",
+    "en": "Specifier of an entity"
+   },
+   "beneath": [
+    "The numeral and its specifier",
+    "Specifier of a measure",
+    "Specifier of what resembles a measure",
+    "Specifier of what is treated as a measure",
+    "Specifier of what is made of a material"
+   ],
+   "on_record": [],
+   "question_en": "Specifiers of a word by the kind of word specified",
+   "criterion_en": "by the specified word: a numeral, a measure, what resembles a measure, what is treated like a measure, or what is made of a material",
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "nahw:365",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "العدد (تمييز العدد)",
+   "en": "The numeral and its specifier",
+   "parent": {
+    "ar": "أقسام تمييز الذات",
+    "en": "Kinds of specifier of an entity"
+   },
+   "beneath": [
+    "Explicit and vague numerals"
+   ],
+   "on_record": [],
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "nahw:366",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "العدد الصريح والمبهم",
+   "en": "Explicit and vague numerals",
+   "parent": {
+    "ar": "العدد (تمييز العدد)",
+    "en": "The numeral and its specifier"
+   },
+   "beneath": [
+    "Explicit numeral",
+    "Allusive nouns of number"
+   ],
+   "on_record": [],
+   "question_en": "Numerals by being explicit or allusive",
+   "criterion_en": "by stating the number explicitly or alluding to it (كم، كأين، كذا)",
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "nahw:368",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام العدد الصريح",
+   "en": "Kinds of explicit numeral",
+   "parent": {
+    "ar": "العدد الصريح",
+    "en": "Explicit numeral"
+   },
+   "beneath": [
+    "Single-word numeral",
+    "Compound numeral",
+    "Tens",
+    "Coordinated numeral"
+   ],
+   "on_record": [],
+   "question_en": "Numerals by composition",
+   "criterion_en": "by how the numeral is built",
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "nahw:379",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "التمييز المحوَّل وغير المحوَّل",
+   "en": "Transferred and untransferred specifiers",
+   "parent": {
+    "ar": "تمييز النسبة (الجملة)",
+    "en": "Specifier of a relation"
+   },
+   "beneath": [
+    "Transferred specifier",
+    "Untransferred specifier"
+   ],
+   "on_record": [],
+   "question_en": "Specifiers of a predication by transfer",
+   "criterion_en": "by whether the specifier was transferred from a doer, object or subject, or not",
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "nahw:383",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الاستثناء المتصل والمنقطع",
+   "en": "Connected and disconnected exceptions",
+   "parent": {
+    "ar": "الاستثناء (المستثنى)",
+    "en": "Exception"
+   },
+   "beneath": [
+    "Connected exception",
+    "Disconnected exception"
+   ],
+   "on_record": [],
+   "question_en": "Exception by kind-membership",
+   "criterion_en": "by whether the excepted belongs to the whole",
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "nahw:386",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الاستثناء التام والمفرغ",
+   "en": "Complete and incomplete exceptions",
+   "parent": {
+    "ar": "الاستثناء (المستثنى)",
+    "en": "Exception"
+   },
+   "beneath": [
+    "Complete exception",
+    "Incomplete exception"
+   ],
+   "on_record": [
+    {
+     "en": "Complete and emptied exceptions",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Exception by completeness",
+   "criterion_en": "by whether the whole is mentioned",
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "nahw:389",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الاستثناء الموجب وغير الموجب",
+   "en": "Exceptions from affirmative and non-affirmative sentences",
+   "parent": {
+    "ar": "الاستثناء (المستثنى)",
+    "en": "Exception"
+   },
+   "beneath": [
+    "Exception from an affirmative sentence",
+    "Exception from a non-affirmative sentence"
+   ],
+   "on_record": [],
+   "question_en": "Exception by affirmation",
+   "criterion_en": "by whether the sentence is affirmative",
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "nahw:392",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الاستثناء بإلا وغيرها",
+   "en": "Exception with illā and with other words",
+   "parent": {
+    "ar": "الاستثناء (المستثنى)",
+    "en": "Exception"
+   },
+   "beneath": [
+    "Excepted noun after illā",
+    "Excepted noun after ghayr and siwā",
+    "Excepted noun after khalā, ʿadā and ḥāshā",
+    "Excepted noun after laysa and lā yakūnu"
+   ],
+   "on_record": [],
+   "question_en": "Exception by its tool",
+   "criterion_en": "by the part of speech of the tool",
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "nahw:394",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المستثنى بغير وسوى",
+   "en": "Excepted noun after ghayr and siwā",
+   "parent": {
+    "ar": "الاستثناء بإلا وغيرها",
+    "en": "Exception with illā and with other words"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "Exception with ghayr and siwā",
+     "src": "family decision replaced it"
+    }
+   ],
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "nahw:395",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المستثنى بخلا وعدا وحاشا",
+   "en": "Excepted noun after khalā, ʿadā and ḥāshā",
+   "parent": {
+    "ar": "الاستثناء بإلا وغيرها",
+    "en": "Exception with illā and with other words"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "Exception with khalā, ʿadā and ḥāshā",
+     "src": "family decision replaced it"
+    }
+   ],
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "nahw:396",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المستثنى بليس ولا يكون",
+   "en": "Excepted noun after laysa and lā yakūnu",
+   "parent": {
+    "ar": "الاستثناء بإلا وغيرها",
+    "en": "Exception with illā and with other words"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "Exception with laysa and lā yakūnu",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "Exception with laysa and la yakun",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "nahw:399",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام الأدوات",
+   "en": "Function words by meaning",
+   "parent": {
+    "ar": "الأداة",
+    "en": "Function word"
+   },
+   "beneath": [
+    "Interrogative words",
+    "Conditional words",
+    "Negation words",
+    "Exception words",
+    "Vocative words",
+    "Request words"
+   ],
+   "on_record": [],
+   "question_en": "Tools by meaning",
+   "criterion_en": "by what the tool brings: interrogation, condition, negation, exception, calling, request",
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "nahw:401",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "معاني أدوات الاستفهام",
+   "en": "Meanings of the interrogative words",
+   "parent": {
+    "ar": "أدوات الاستفهام",
+    "en": "Interrogative words"
+   },
+   "beneath": [],
+   "on_record": [],
+   "members": [
+    "the content of the sentence",
+    "rational beings",
+    "non-rational",
+    "time",
+    "place",
+    "state",
+    "number",
+    "any of the above"
+   ],
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "nahw:403",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الجازمة وغير الجازمة",
+   "en": "Jussive and non-jussive conditional words",
+   "parent": {
+    "ar": "أدوات الشرط",
+    "en": "Conditional words"
+   },
+   "beneath": [
+    "Jussive conditional words",
+    "Non-jussive conditional words"
+   ],
+   "on_record": [],
+   "question_en": "Conditional tools by governing the jussive",
+   "criterion_en": "by whether they put the two verbs in the jussive",
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "nahw:404",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "أدوات الشرط الجازمة (كلم المجازاة)",
+   "en": "Jussive conditional words",
+   "parent": {
+    "ar": "الجازمة وغير الجازمة",
+    "en": "Jussive and non-jussive conditional words"
+   },
+   "beneath": [],
+   "on_record": [],
+   "members": [
+    "in",
+    "idh mā",
+    "man",
+    "mā",
+    "mahmā",
+    "matā",
+    "ayyāna",
+    "ayna"
+   ],
+   "i": 40
+  }
+ ]
+}

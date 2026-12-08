@@ -1,0 +1,121 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:393",
+  "en": "Pronunciation phenomena",
+  "ar": "ما يعرض للكلمة في النطق",
+  "type": "kind",
+  "page": "Changes that alter no letter of the word's build but the way it is pronounced: inclination (22391: للمجانسة), the meeting of two vowelless letters, the onset of the word (the connective hamza), and pause (22391: للحاجة; 11243 lists همزة الوصل، التقاء الساكنين، الإمالة among أحكام تعم الاسم والفعل). No index concept carries this grouping name (ids: ",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:393",
+  "en": "What happens in pronunciation",
+  "ar": "عوارض النطق",
+  "question_en": "The pronunciation phenomenon by its kind",
+  "criterion_en": "By the kind of phenomenon: inclination, two vowelless letters, onset (the connective hamza), pause; two vowelless letters can arise in connected speech and in pause alike"
+ },
+ "kinds": [
+  {
+   "id": "sarf:395",
+   "en": "Inclination",
+   "ar": "الإمالة",
+   "type": "kind",
+   "page": "Inclining the fatḥa toward the kasra and the alif toward the yāʾ; 22391's heading ما يكون للمجانسة holds this one phenomenon (id ما-يكون-للمجانسه carried here). الإمالة: inclining the fatḥa toward the kasra and the alif toward the yāʾ (also called الكسر، البطح",
+   "rulings": [
+    {
+     "id": "راء",
+     "en": "rāʾ",
+     "ar": "الراء",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "وَالرَّاء غير المسكورة إِذا وليت الْألف قبلهَا أَو بعْدهَا منعت منع المستعلية وتغلب المسكورة بعْدهَا المستعلية وَغير الْمَكْسُورَة فيمال طارد وغارم",
+     "definition_en": "A non-kasra ra adjacent to the alif, before or after, blocks like a velarised letter; a kasra ra after it overrides both the velarised and the non-kasra ra, so tarid and gharim take imala.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:399",
+   "en": "Meeting of two vowelless letters",
+   "ar": "التقاء الساكنين",
+   "type": "kind",
+   "page": "Two vowelless letters may meet only in pause, in a doubled letter preceded by a soft letter in one word (خويصّة، الضالّين), and in letter-names (ميم، عين); otherwise it must be resolved by dropping the first if it is a long vowel (قُل، بِع، لم يخف) or vowellin",
+   "rulings": []
+  },
+  {
+   "id": "sarf:403",
+   "en": "Beginning the word (hamza of connection)",
+   "ar": "الابتداء (همزة الوصل)",
+   "type": "kind",
+   "page": "Arabic does not begin with a vowelless letter; where the first radical would be vowelless a hamza is prefixed in onset and dropped in connected speech. The opposite of الوقف (22391 pairs الابتداء with الوقف and التقاء الساكنين under ما يكون للحاجة).",
+   "rulings": []
+  },
+  {
+   "id": "sarf:411",
+   "en": "Pause",
+   "ar": "الوقف",
+   "type": "kind",
+   "page": "قطع الكلمة عما بعدها. Classified by its cause (11243: اختياري، اضطراري، اختباري) and by the ending of the word paused on (10018, 3284, 22391). Instances beside the kinds below are on this page: the pronominal hāʾ loses its lengthening (ضربهْ), a final hamza, t",
+   "rulings": [
+    {
+     "id": "قاعده-عامه-في-وقف",
+     "en": "General rule of pause",
+     "ar": "القاعدة العامة في الوقف",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا كان آخِرُ الكلمَةِ سَاكِنًا بَقيَ عَلَى سُكونِهِ، وَإِنْ كانَ مُتَحَرِّكًا سُكِّنَ، وهذِهِ هِيَ القاعدة العامة في الْوَقْفِ",
+     "definition_en": "If the word's end is vowelless it stays so; if voweled, it is made vowelless; this is the general rule of pause.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "صله-هاء-ضمير",
+     "en": "Extension vowel of the pronoun hāʾ",
+     "ar": "صِلَة هاء الضمير",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "حرف مد يجانسها، وهي الواوُ أو الياءُ.",
+     "definition_en": "A long vowel matching the hāʾ, namely wāw or yāʾ.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اعطاء-وصل-حكم-وقف",
+     "en": "Treating connection as pause",
+     "ar": "إعطاء الوصل حكم الوقف",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "وقد يُجرى الوصل مُجرى الوقف في الكلام، وبابُه الشعر، ومنه قوله تعالى: كِتَابِيَهْ إِنِّي بإثبات هاء السكت في الوصل",
+     "definition_en": "Junction may be treated like pause, chiefly in poetry, as when the hāʾ of silence is kept in junction.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "وصل-درج-كلام",
+     "en": "Connected speech",
+     "ar": "الوصل (دَرْج الكلام)",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 5,
+ "unit": "i-129"
+}

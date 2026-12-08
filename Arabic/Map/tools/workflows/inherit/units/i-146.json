@@ -1,0 +1,91 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:7",
+  "en": "Word structure",
+  "ar": "بنية الكلمة",
+  "type": "kind",
+  "page": "The word regarded as a build of letters: which of its letters are radicals and which additional letters (and why a letter is added), which are weak and which sound, and whether the word as a whole is bare or augmented. 8667 calls knowing the radicals and additional letters the first task of morphology; the scale that records them is the sibling con",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:29",
+  "en": "Soundness of the letter",
+  "ar": "الحروف الصحيحة والمعتلة",
+  "question_en": "The letters of a word by sound vs weak",
+  "criterion_en": "whether the letter is a weak letter or a sound letter"
+ },
+ "kinds": [
+  {
+   "id": "sarf:30",
+   "en": "Weak letters",
+   "ar": "حروف العلة",
+   "type": "list",
+   "page": "The three letters that undergo weak-letter change (حروف العلة: الألف والواو والياء; wāw and yāʾ are the original ones, the alif is always derived). The books distinguish three terms by the vowel before the letter: حرف العلة (the letter as such, id حروف-عله / ح",
+   "rulings": [
+    {
+     "id": "حرف-عله-مضعف-لاما",
+     "en": "Doubled weak third radical",
+     "ar": "حرف العلة المضعَّف لامًا",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "حرفَ العِلَّة إذا كان لامًَا ثمَّ ضُعِّف فإنَّ اللام الأُولى تجري مَجرى العين، والثانية مَجرى اللام",
+     "definition_en": "When a weak letter is the third radical and is then geminated, the first lam behaves like a second radical and the second like a third radical.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مواقع-حروف-عله",
+     "en": "Positions of the weak letters",
+     "ar": "مواقع حُرُوف العلة",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "فَأَيْنَ فِي وعد وَيسر وردا عينين فِي قَول وَبيع وجدا لامين فِي الْغَزْو وَرمي الْقَوْم",
+     "definition_en": "They occur as first radicals in wa'd and yusr, as second in qawl and bay', as third in ghazw and ramy.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "واو-ساكنه",
+     "en": "Vowelless wāw",
+     "ar": "الواو الساكنة",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "فإن كانت ساكنة فلا يكون ما قبلها أبدًا إِلَّا متحرِّكًا -ولا يكون ساكنًا إِلَّا أن يكون الساكن ألفًا",
+     "definition_en": "If it is quiescent, what precedes it is always vowelled; it is never quiescent unless that quiescent letter is an alif.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "واو-متحركه",
+     "en": "Vowelled wāw",
+     "ar": "الواو المتحركة",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "وإن كانت متحرِّكة فلا يخلو من أن تكون طرفًا أو غير طرف",
+     "definition_en": "If it is vowelled, it is necessarily either final or non-final.",
+     "cases": 2,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:31",
+   "en": "Sound letters",
+   "ar": "الحروف الصحيحة",
+   "type": "kind",
+   "page": "All letters other than alif, wāw and yāʾ (8667). The hamza and the doubled letter are sound letters but get their own treatment (المهموز، المضعف؛ تخفيف الهمزة، الإدغام). No index concept exists for the sound letters as a class; the id new-حروف-صحيحه is created",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 4,
+ "unit": "i-146"
+}

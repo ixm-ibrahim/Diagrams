@@ -1,0 +1,653 @@
+{
+ "unit": "u-033",
+ "entries": [
+  {
+   "k": "node",
+   "id": "irab:117",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "اسم ما ولا ولات وإن المشبهات بليس",
+   "en": "Noun of the laysa-like particles",
+   "parent": {
+    "ar": "مرفوع كل ناسخ",
+    "en": "The nominative of each abrogator"
+   },
+   "beneath": [],
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "irab:118",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "خبر إن وأخواتها",
+   "en": "Predicate of inna and its sisters",
+   "parent": {
+    "ar": "مرفوع كل ناسخ",
+    "en": "The nominative of each abrogator"
+   },
+   "beneath": [],
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "irab:119",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "خبر لا النافية للجنس",
+   "en": "Predicate of lā of generic negation",
+   "parent": {
+    "ar": "مرفوع كل ناسخ",
+    "en": "The nominative of each abrogator"
+   },
+   "beneath": [],
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "irab:121",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "التابع للمرفوع",
+   "en": "Follower of a nominative",
+   "parent": {
+    "ar": "المرفوعات",
+    "en": "Positions of the nominative"
+   },
+   "beneath": [],
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "irab:123",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "المنصوبات",
+   "en": "Positions of the accusative",
+   "parent": {
+    "ar": "النصب",
+    "en": "Accusative"
+   },
+   "beneath": [
+    "Accusative non-essential elements",
+    "Accusatives of the abrogators",
+    "Imperfect in the subjunctive",
+    "Follower of an accusative"
+   ],
+   "question_en": "Accusative by the position that takes it (al-manṣūbāt)",
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "irab:124",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "الفضلات المنصوبة",
+   "en": "Accusative non-essential elements",
+   "parent": {
+    "ar": "المنصوبات",
+    "en": "Positions of the accusative"
+   },
+   "beneath": [
+    "Kinds of non-essential element"
+   ],
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "irab:125",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أنواع الفضلات",
+   "en": "Kinds of non-essential element",
+   "parent": {
+    "ar": "الفضلات المنصوبة",
+    "en": "Accusative non-essential elements"
+   },
+   "beneath": [
+    "Objects",
+    "Circumstantial accusative",
+    "Specifier",
+    "Excepted noun",
+    "Quasi-direct object (governed element of the verbal adjective)"
+   ],
+   "question_en": "Accusative complements by kind of complement",
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "irab:126",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المفعولات",
+   "en": "Objects",
+   "parent": {
+    "ar": "أنواع الفضلات",
+    "en": "Kinds of non-essential element"
+   },
+   "beneath": [
+    "The five kinds of object"
+   ],
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "irab:127",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "المفاعيل الخمسة",
+   "en": "The five kinds of object",
+   "parent": {
+    "ar": "المفعولات",
+    "en": "Objects"
+   },
+   "beneath": [
+    "Direct object",
+    "Absolute object (cognate accusative)",
+    "Object of purpose",
+    "Adverbial object (adverb of time or place)",
+    "Object of accompaniment"
+   ],
+   "question_en": "Objects by their relation to the action",
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "irab:129",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "ذكر العامل وإضماره",
+   "en": "Stating or suppressing the direct object's governor",
+   "parent": {
+    "ar": "المفعول به",
+    "en": "Direct object"
+   },
+   "beneath": [
+    "With its governor stated (explicit direct object)",
+    "With its governor optionally suppressed",
+    "With its governor obligatorily suppressed"
+   ],
+   "question_en": "Direct object by whether its governor is stated or suppressed",
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "irab:130",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما ذُكر عامله (المفعول به الصريح)",
+   "en": "With its governor stated (explicit direct object)",
+   "parent": {
+    "ar": "ذكر العامل وإضماره",
+    "en": "Stating or suppressing the direct object's governor"
+   },
+   "beneath": [],
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "irab:131",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما أُضمر عامله جوازاً",
+   "en": "With its governor optionally suppressed",
+   "parent": {
+    "ar": "ذكر العامل وإضماره",
+    "en": "Stating or suppressing the direct object's governor"
+   },
+   "beneath": [],
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "irab:132",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما أُضمر عامله وجوباً",
+   "en": "With its governor obligatorily suppressed",
+   "parent": {
+    "ar": "ذكر العامل وإضماره",
+    "en": "Stating or suppressing the direct object's governor"
+   },
+   "beneath": [
+    "Where the governor must be suppressed"
+   ],
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "irab:133",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "مواضع الإضمار الواجب",
+   "en": "Where the governor must be suppressed",
+   "parent": {
+    "ar": "ما أُضمر عامله وجوباً",
+    "en": "With its governor obligatorily suppressed"
+   },
+   "beneath": [
+    "Vocative",
+    "Incitement and warning",
+    "Particularization",
+    "Proverbial or proverb-like phrase"
+   ],
+   "question_en": "Obligatorily suppressed governors by their chapter",
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "irab:135",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "إعراب المنادى",
+   "en": "Indeclinable and accusative vocatives",
+   "parent": {
+    "ar": "المنادى",
+    "en": "Vocative"
+   },
+   "beneath": [
+    "Indeclinable vocative",
+    "Accusative vocative"
+   ],
+   "question_en": "Vocative by its case ruling",
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "irab:138",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "فروع النداء",
+   "en": "Special kinds of vocative",
+   "parent": {
+    "ar": "المنادى",
+    "en": "Vocative"
+   },
+   "beneath": [
+    "Vocative of appeal",
+    "Vocative of lament",
+    "Apocopated vocative",
+    "Vocative annexed to the first-person yāʾ",
+    "Vocative of wonder"
+   ],
+   "question_en": "Vocative by the branch of the call it enters",
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "irab:143",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "الإغراء والتحذير",
+   "en": "Incitement and warning",
+   "parent": {
+    "ar": "مواضع الإضمار الواجب",
+    "en": "Where the governor must be suppressed"
+   },
+   "beneath": [],
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "irab:145",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما جرى مثلاً أو كالمثل",
+   "en": "Proverbial or proverb-like phrase",
+   "parent": {
+    "ar": "مواضع الإضمار الواجب",
+    "en": "Where the governor must be suppressed"
+   },
+   "beneath": [],
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "irab:146",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المفعول المطلق",
+   "en": "Absolute object (cognate accusative)",
+   "parent": {
+    "ar": "المفاعيل الخمسة",
+    "en": "The five kinds of object"
+   },
+   "beneath": [],
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "irab:148",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المفعول فيه (الظرف)",
+   "en": "Adverbial object (adverb of time or place)",
+   "parent": {
+    "ar": "المفاعيل الخمسة",
+    "en": "The five kinds of object"
+   },
+   "beneath": [
+    "Flexible and inflexible adverbs"
+   ],
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "irab:149",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "الظرف المتصرف وغير المتصرف",
+   "en": "Flexible and inflexible adverbs",
+   "parent": {
+    "ar": "المفعول فيه (الظرف)",
+    "en": "Adverbial object (adverb of time or place)"
+   },
+   "beneath": [
+    "Flexible adverb",
+    "Inflexible adverb"
+   ],
+   "question_en": "Adverb by flexibility",
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "irab:155",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أنواع التمييز",
+   "en": "Specifiers of an entity and of a relation",
+   "parent": {
+    "ar": "التمييز",
+    "en": "Specifier"
+   },
+   "beneath": [
+    "Specifier of an entity",
+    "Specifier of a relation"
+   ],
+   "question_en": "Specifier by what it clarifies: a noun or a relation",
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "irab:158",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "التمييز المحوَّل وغير المحوَّل",
+   "en": "Transferred and untransferred specifiers",
+   "parent": {
+    "ar": "تمييز النسبة (الجملة)",
+    "en": "Specifier of a relation"
+   },
+   "beneath": [
+    "Transferred specifier",
+    "Untransferred specifier"
+   ],
+   "question_en": "Specifier of a relation by transformation",
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "irab:162",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "الاستثناء بإلا وغيرها",
+   "en": "Exception with illā and with other words",
+   "parent": {
+    "ar": "المستثنى",
+    "en": "Excepted noun"
+   },
+   "beneath": [
+    "Exception with illā",
+    "Exception with ghayr and siwā",
+    "Exception with khalā, ʿadā and ḥāshā",
+    "Exception with laysa and lā yakūnu",
+    "The noun after lā siyyamā",
+    "Bayda"
+   ],
+   "question_en": "Excepted noun by its tool of exception",
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "irab:164",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "الاستثناء التام والمفرغ",
+   "en": "Complete and emptied exceptions",
+   "parent": {
+    "ar": "المستثنى بإلا",
+    "en": "Exception with illā"
+   },
+   "beneath": [
+    "Exception from a complete affirmative sentence",
+    "Exception from a complete non-affirmative sentence",
+    "Emptied exception"
+   ],
+   "question_en": "Excepted by illā, by the state of the sentence",
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "irab:165",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "من كلام تام موجب",
+   "en": "Exception from a complete affirmative sentence",
+   "parent": {
+    "ar": "الاستثناء التام والمفرغ",
+    "en": "Complete and emptied exceptions"
+   },
+   "beneath": [],
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "irab:166",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "من كلام تام غير موجب",
+   "en": "Exception from a complete non-affirmative sentence",
+   "parent": {
+    "ar": "الاستثناء التام والمفرغ",
+    "en": "Complete and emptied exceptions"
+   },
+   "beneath": [],
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "irab:168",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "تكرار إلا",
+   "en": "Exception with single or repeated illā",
+   "parent": {
+    "ar": "المستثنى بإلا",
+    "en": "Exception with illā"
+   },
+   "beneath": [
+    "Exception with a single illā",
+    "Repeated illā for emphasis",
+    "Repeated illā not for emphasis"
+   ],
+   "question_en": "Excepted by illā, by repetition of illā",
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "irab:169",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما استُثني بإلا غير مكررة",
+   "en": "Exception with a single illā",
+   "parent": {
+    "ar": "تكرار إلا",
+    "en": "Exception with single or repeated illā"
+   },
+   "beneath": [],
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "irab:170",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما تكررت فيه إلا للتوكيد",
+   "en": "Repeated illā for emphasis",
+   "parent": {
+    "ar": "تكرار إلا",
+    "en": "Exception with single or repeated illā"
+   },
+   "beneath": [],
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "irab:171",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما تكررت فيه إلا لغير التوكيد",
+   "en": "Repeated illā not for emphasis",
+   "parent": {
+    "ar": "تكرار إلا",
+    "en": "Exception with single or repeated illā"
+   },
+   "beneath": [],
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "irab:172",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المستثنى بغير وسوى",
+   "en": "Exception with ghayr and siwā",
+   "parent": {
+    "ar": "الاستثناء بإلا وغيرها",
+    "en": "Exception with illā and with other words"
+   },
+   "beneath": [],
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "irab:173",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المستثنى بخلا وعدا وحاشا",
+   "en": "Exception with khalā, ʿadā and ḥāshā",
+   "parent": {
+    "ar": "الاستثناء بإلا وغيرها",
+    "en": "Exception with illā and with other words"
+   },
+   "beneath": [],
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "irab:174",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المستثنى بليس ولا يكون",
+   "en": "Exception with laysa and lā yakūnu",
+   "parent": {
+    "ar": "الاستثناء بإلا وغيرها",
+    "en": "Exception with illā and with other words"
+   },
+   "beneath": [],
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "irab:175",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "الاسم الواقع بعد لا سيما",
+   "en": "The noun after lā siyyamā",
+   "parent": {
+    "ar": "الاستثناء بإلا وغيرها",
+    "en": "Exception with illā and with other words"
+   },
+   "beneath": [],
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "irab:177",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المشبه بالمفعول به (معمول الصفة المشبهة)",
+   "en": "Quasi-direct object (governed element of the verbal adjective)",
+   "parent": {
+    "ar": "أنواع الفضلات",
+    "en": "Kinds of non-essential element"
+   },
+   "beneath": [],
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "irab:179",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "منصوب كل ناسخ",
+   "en": "The accusative of each abrogator",
+   "parent": {
+    "ar": "منصوبات النواسخ",
+    "en": "Accusatives of the abrogators"
+   },
+   "beneath": [
+    "Predicate of kāna and its sisters",
+    "Predicate of kāda and its sisters",
+    "Predicate of the laysa-like particles",
+    "Noun of inna and its sisters",
+    "Noun of lā of generic negation",
+    "Objects of ẓanna and its sisters"
+   ],
+   "question_en": "Accusatives of the abrogators by which abrogator governs them",
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "irab:180",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "خبر كان وأخواتها",
+   "en": "Predicate of kāna and its sisters",
+   "parent": {
+    "ar": "منصوب كل ناسخ",
+    "en": "The accusative of each abrogator"
+   },
+   "beneath": [],
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "irab:181",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "خبر كاد وأخواتها",
+   "en": "Predicate of kāda and its sisters",
+   "parent": {
+    "ar": "منصوب كل ناسخ",
+    "en": "The accusative of each abrogator"
+   },
+   "beneath": [],
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "irab:182",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "خبر ما ولا ولات وإن المشبهات بليس",
+   "en": "Predicate of the laysa-like particles",
+   "parent": {
+    "ar": "منصوب كل ناسخ",
+    "en": "The accusative of each abrogator"
+   },
+   "beneath": [],
+   "i": 40
+  }
+ ]
+}

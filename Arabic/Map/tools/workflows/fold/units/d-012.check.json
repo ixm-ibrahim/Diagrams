@@ -1,0 +1,88 @@
+{
+ "unit": "d-012",
+ "divisions": [
+  {
+   "id": "sarf:120",
+   "ok": true,
+   "reason": "Under 'Conjugable verb', 'Fully conjugable verb' / 'Partially conjugable verb' tell a student at once that the kinds are sorted by how fully the verb conjugates; the two read in parallel, keep the standard rendering of تام التصرف / ناقص التصرف, and now match the twin nahw:176 word for word (checked in spine-nahw.json: 'Fully conjugable verb', 'Partially conjugable verb'). Adding the head 'verb' is the only change and it is needed for the twin."
+  },
+  {
+   "id": "sarf:130",
+   "ok": true,
+   "reason": "Under 'Rules of the verb', the four kinds are now four operations in one nominal shape: 'Formation of the imperfect and imperative' / 'Formation of the passive' / 'Emphasis of the verb with the nūn' / 'Attachment of the nominative pronouns'; a student sees they are sorted by what is done to the verb. The full page of sarf:132 (spine-sarf.json) forms the imperfect from the perfect and the imperative from the imperfect and nothing else, so the five-word name is true to the page and drops only the ten-word gerund. Neither new name occurs elsewhere in the outline. The two kept names were already clear."
+  },
+  {
+   "id": "sarf:133",
+   "ok": true,
+   "reason": "Under 'Formation of the passive', 'Passive of the perfect' / 'Passive of the imperfect' show the criterion (the tense of the verb made passive) from the names alone, read in parallel, and keep the standard terms. Nothing to change."
+  },
+  {
+   "id": "sarf:141",
+   "ok": true,
+   "reason": "Obligatory / Near-obligatory / Frequent / Rare / Impermissible emphasis read in parallel and together show the scale the kinds sit on (how far the emphasis is required and how often it occurs); each is the usual rendering of الواجب، القريب من الواجب، الكثير، القليل، الممتنع, singular and unique. Keep is right."
+  },
+  {
+   "id": "sarf:151",
+   "ok": true,
+   "reason": "Under 'Attachment of the nominative pronouns', six names of the shape '<soundness class> verb with the nominative pronouns' show that the kinds are sorted by the verb's soundness class, and the suffix keeps them distinct from the soundness kinds elsewhere. The one change, plural 'verbs' to the singular 'Fully sound or hamzated verb', is required by the map's singular rule, and 'or' is right (a verb is one or the other). Nine words is over the guide, but 'fully sound' cannot be shortened to 'sound' (the map's 'sound' verb also covers the doubled and hamzated), so the length is the price of accuracy."
+  },
+  {
+   "id": "sarf:159",
+   "ok": true,
+   "reason": "Under 'Meanings of the verb patterns', 'Meanings of the bare patterns' / 'Meanings of the augmented forms' show the criterion (bare or augmented) from the names alone. The noun differs ('patterns' / 'forms'), but so does the Arabic (أبنية المجرد / صيغ الزوائد), and 'forms' is how the map names Form II, Form IV, so a student will not take the two for different things. 'Meanings of the augmented patterns' would be strictly parallel and is also attested (أبنية الأفعال المزيدة), but nothing here is unclear, so keep stands."
+  },
+  {
+   "id": "sarf:162",
+   "ok": true,
+   "reason": "Under 'Meanings of the augmented forms', 'Quasi-passive' / 'Remaining meanings of augmentation' read as the one meaning singled out and all the rest, which is exactly the two-way split by meaning the division makes; 'Quasi-passive' is Wright's term for المطاوعة and is the only node of that name in the outline (checked). Keep is right."
+  },
+  {
+   "id": "sarf:168",
+   "ok": true,
+   "reason": "Under 'Bare noun', 'Bare triliteral noun' / 'Bare quadriliteral noun' / 'Bare quinqueliteral noun' / 'Noun of fewer than three letters' show the criterion (how many radicals) from the names alone. The head 'noun' is needed: spine-sarf.json has the verb's sarf:83 as 'Bare quadriliteral' too, so the bare name was not unique, and the verb's triliteral is 'Bare triliteral verb', which the new names parallel. 'Noun of fewer than three letters' is the books' ما نقص عن ثلاثة أحرف, already carries the head and states its count, so keeping it is right even though its word order differs."
+  },
+  {
+   "id": "sarf:184",
+   "ok": true,
+   "reason": "Under 'Non-derived noun', 'Concrete noun' / 'Abstract noun' show the criterion (an entity or a meaning) from the names alone, read in parallel, and match the twin nahw:102 exactly (checked in spine-nahw.json). Keep is right."
+  },
+  {
+   "id": "sarf:205",
+   "ok": false,
+   "reason": "The six names are the standard names of the derivatives and the list itself shows the criterion (each is named for what it is coined to denote), and the one change, the singular 'Noun of time or place', is right: one such word names a time or a place, and the plural was the only plural kind in the map. But the rule that the same Arabic kind is named alike in every outline is not met: the syntax outline has nahw:130 'Nouns of time and place' with the identical Arabic اسما الزمان والمكان (under Non-governing derivative, spine-nahw.json), and the proposal leaves it plural, so the two outlines would diverge. The names below are the proposal's, plus the syntax twin renamed alike.",
+   "better": [
+    {"id": "sarf:207", "en": "Active participle"},
+    {"id": "sarf:214", "en": "Passive participle"},
+    {"id": "sarf:218", "en": "Assimilated adjective"},
+    {"id": "sarf:223", "en": "Elative"},
+    {"id": "sarf:224", "en": "Noun of time or place"},
+    {"id": "sarf:231", "en": "Noun of instrument"},
+    {"id": "nahw:130", "en": "Noun of time or place"}
+   ]
+  },
+  {
+   "id": "sarf:214",
+   "ok": true,
+   "reason": "Under 'Passive participle', 'Passive participle of the triliteral' / 'Passive participle of the non-triliteral' show the criterion (the length of the source verb) from the names alone, read in parallel, and carry the head. Keep is right."
+  },
+  {
+   "id": "sarf:218",
+   "ok": true,
+   "reason": "Under 'Assimilated adjective', 'From faʿila (fariḥa class)' / 'From faʿula (karuma class)' / 'From faʿala (rare)' show the criterion (the pattern of the source verb) from the names alone. The third parenthesis is not of the same sort as the other two, but it is the books' own note (قليل), and the faʿala class has no single model verb to put there (its imperfect splits it into the naṣara, ḍaraba and fataḥa classes), so forcing '(... class)' would state something the books do not. The Arabic names are the same fragments, so no head is lost. Keep is right."
+  },
+  {
+   "id": "sarf:224",
+   "ok": false,
+   "reason": "Under 'Noun of time or place', 'From the triliteral' / 'From the non-triliteral' do show the criterion, but they are the only kinds under 'Derived noun' divided by the source verb that drop their head: the siblings read 'Active participle of the triliteral' (sarf:209) and 'Passive participle of the triliteral' (sarf:216) in spine-sarf.json, so a student browsing the three derivatives meets the same division in two shapes. The Arabic of sarf:226 carries the head (اسما الزمان والمكان من الثلاثي), and sarf:226 is itself a node with a division beneath it, so its card is now titled by a fragment above 'mafʿal' / 'mafʿil'. Eight words is over the guide, but the proposal itself took nine for sarf:153 when accuracy needed it; 'from' rather than the siblings' 'of' because 'Noun of time or place of the triliteral' stacks three 'of's and can be read as 'the place of the triliteral'.",
+   "better": [
+    {"id": "sarf:226", "en": "Noun of time or place from the triliteral"},
+    {"id": "sarf:230", "en": "Noun of time or place from the non-triliteral"}
+   ]
+  },
+  {
+   "id": "sarf:226",
+   "ok": true,
+   "reason": "The kinds are the two patterns themselves, told apart visibly by the vowel of the ʿayn (mafʿal / mafʿil), as Form II / Form IV are under the pattern; the condition that picks each belongs on the card, since any six-word parenthesis misstates it (مَوضع from يَضَعُ takes mafʿil although its imperfect has a, مَرمى takes mafʿal whatever its imperfect). The second 'mafʿal' in spine-sarf.json (line 6027) is a list item on the maqṣūr page, not a node, so the node name is unique. Keep is right."
+  }
+ ]
+}

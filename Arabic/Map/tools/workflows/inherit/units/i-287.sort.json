@@ -1,0 +1,31 @@
+{
+ "unit": "i-287",
+ "owner": "nahw:84",
+ "moves": [
+  {
+   "ruling": "جمع-ممدود",
+   "from": "nahw:86",
+   "to": "nahw:84",
+   "action": "lift",
+   "same_as": "",
+   "why": "Stated on both kinds with the same content: the hamza of a mamdud noun is given its ruling as in the dual (book 3284 says it once under the masculine chapter, heading 42, and once under the feminine chapter, heading 43, in near-identical words). It holds for every sound plural, so it belongs on Sound plural; this placement is the one kept."
+  },
+  {
+   "ruling": "جمع-ممدود",
+   "from": "nahw:88",
+   "to": "nahw:84",
+   "action": "lift",
+   "same_as": "جمع-ممدود",
+   "why": "The same ruling restated on the feminine kind (3284 heading 43, identical wording); it merges into the lifted entry on Sound plural."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "No classification dependency found. The division by gender is the sound plural's own classification, and no kind's rulings presuppose another classification of nahw:84 or a kind of a sibling classification. The forming rules on both kinds are ordered by the singular's ending (sound or quasi-sound, mamdud, maqsur, manqus, ending in ta); that is the noun's own classification by its ending, not a classification of the sound plural, so nothing here belongs beneath another division."
+  },
+  {
+   "note": "جمع-مقصور on Sound feminine plural (nahw:88) stays, but its displayed wording is wrong for the card: the definition shown (alif dropped and the fatha kept, as in مصطفَوْن) is 3284's masculine-chapter evidence (heading 42), while the same concept also carries the feminine-chapter evidence (heading 43: the alif is given its ruling as in the dual, as in حبليات and عصوات), which is the rule that belongs on this kind. The two rules differ, so it is neither lifted nor moved; the masculine content is already carried on nahw:86 by جمع-منقوص-مقصور-جمعا-سالما. The card should show the heading-43 definition."
+  }
+ ],
+ "stays": 16
+}

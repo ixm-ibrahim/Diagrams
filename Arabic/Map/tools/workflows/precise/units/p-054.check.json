@@ -1,0 +1,35 @@
+{
+ "verdicts": [
+  {
+   "id": "sarf:205",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "Two single-word swaps, both exact. 'coined' is this map's English for وضع (english.json: 'Words coined for generality' = الألفاظ التي وضعت للعموم, 'proper noun coined with the article'; p-004's check keeps 'ought to have been coined but was not' for حقه أن يوضع because 'coined' is the map's word for وضع), so in a criterion whose Arabic is ما اشتق له it was not merely the everyday word but the wrong technical one: it said the derivative is coined (original assignment, الوضع) where the books say it is derived (الاشتقاق), and the map's word for اشتق is 'derived' ('Derivation', 'Derived noun', the glossary's 'Derivatives' for المشتقات, sarf:183's 'by whether the noun is derived from a verb'). 'derived for' is the plain reading of اشتق له and mirrors the Arabic's own repetition (المشتق … ما اشتق له). 'excess' for للزيادة (the elative: لموصوف بزيادة على غيره, 'two share a quality and one exceeds' on its page) reads as 'too much' and, two rows below 'Intensification' and 'Intensive forms' (المبالغة), as the intensive meaning; 'superiority' names the elative's notion exactly and is already the map's word for it: the parallel criterion of nahw:114 ('the doer, the done-to, a permanent quality, or a superiority') and the alternative name 'Noun of superiority'. The six-item list and its order stay, no standard term or fixed name is touched, the field keeps its shape, and the 'old' text matches the unit (line 103) and spine-sarf.json. The same field still carries 'a fixed quality', listed under missed with a 'new' that folds these two swaps in, so the revision can keep one change for the field whose 'old' is the spine's current text.",
+   "better": ""
+  }
+ ],
+ "missed": [
+  {
+   "id": "sarf:205",
+   "field": "criterion_en",
+   "old": "by what the derivative is coined for: the doer, the patient, a fixed quality, excess, the time and place, the instrument",
+   "new": "by what the derivative is derived for: the doer, the patient, a permanent quality, superiority, the time and place, the instrument",
+   "why": "'fixed' is the everyday word for الثبوت, what the assimilated adjective denotes (على معنى الثبوت on its own page). The map's one word for ثابت / لازم is 'permanent': the glossary's 'Permanent indeclinability' (البناء اللازم) and 'Permanent circumstantial accusative' (الحال الثابتة), the syntax outline's page for the assimilated adjective ('Permanent quality'), the names 'Adjective of permanent quality' and 'Transient rather than permanent quality'; it is Wright's word for the quality this adjective expresses; and p-022's accepted change moved the parallel criterion of nahw:114 from 'a lasting quality' to 'a permanent quality', so the two outlines should name the one notion alike. 'fixed' also pulls toward مبني in this map (the glossary's note on the non-conjugable verb; p-053 removed 'fixed by analogy' for the same reason). One word swapped; the 'new' text includes the proposer's two accepted swaps ('derived', 'superiority') so that the field has a single final change; 'the patient', 'the doer', 'the time and place' and 'the instrument' are untouched."
+  },
+  {
+   "id": "sarf:208",
+   "field": "en",
+   "old": "Source verb length",
+   "new": "Number of letters in the source verb",
+   "why": "This is the row heading on the active participle's card (the axis's name). 'length' is a figure that does not say what is measured, the same failure as 'place': a student can take it for the root's radicals, which is wrong for the augmented triliteral (مُكرِم from أكرم has three radicals yet falls on the 'non-triliteral' side). The division is by the verb's number of letters (الثلاثي has three, غير الثلاثي four to six), and the map already names this notion 'Number of letters in the noun' (sarf:291, عدد أحرف الاسم), so the heading takes that form. The heading stays a natural noun phrase beside 'Source verb pattern', the criterion's 'bare triliteral … or a longer verb' then reads as length in letters, and the kinds 'of the triliteral' / 'of the non-triliteral' are untouched. p-055 proposes the identical wording for the same heading on sarf:224; sarf:192 (p-053, 'Source verb length' kept there) carries it too, so the unifier should move all four together."
+  },
+  {
+   "id": "sarf:214",
+   "field": "division_en",
+   "old": "Source verb length",
+   "new": "Number of letters in the source verb",
+   "why": "The same datum on the passive participle's card: its division (the card says 'Its kinds, sorted by: <division>') and the division shown on its kind entry under sarf:205. Same reasons as sarf:208, and the same Arabic criterion (باعتبار فعله: من الثلاثي وغيره) must be headed alike on the active participle, the passive participle (sarf:214), the noun of time or place (sarf:224, p-055) and the verbal noun (sarf:192, p-053)."
+  }
+ ],
+ "note": "Re-read every English field of the six classifications (sarf:199, 446, 205, 208, 211, 214) after judging the proposal. Kept as exact: 'Meaning added to the event' with 'by what it adds to the (bare) event' (دلالته الزائدة على الحدث; the row names the notion one way throughout), 'nothing, a single occurrence (number), a manner (kind)' (العدد، النوع; 'kind' is the map's word for نوع), 'Verbal noun marking neither single occurrence nor manner', 'Noun of single occurrence', 'Noun of manner' (glossary); 'Positivity of meaning' and 'Abstract nouns by positivity' (built on the glossary's 'Positive meaning' / 'Privative meaning', with the kinds beneath naming both poles), 'a positive or a privative one' ('one' is a pro-form for 'meaning' in the same clause, not a vague noun), 'Positive abstract noun', 'Privative abstract noun' (glossary); 'Derived noun', 'Meaning denoted' (the same heading as nahw:114), 'The derivatives by what each denotes', 'the doer', 'the time and place', 'the instrument', and the six standard kinds (Active participle, Passive participle, Assimilated adjective, Elative, Noun of time or place, Noun of instrument); 'The active / passive participle by its verb' (باعتبار فعله), 'formed from' (صوغ), 'bare triliteral', 'a longer verb' (exact beside 'bare triliteral', kept in p-053 and p-055 too), 'of the triliteral' / 'of the non-triliteral' (the books' من الثلاثي / من غير الثلاثي, the pair p-055 keeps for the noun of time or place); 'Intensification' and 'by intensification' (المبالغة), 'conversion for intensity' and 'converted from it' (التحويل), 'plain fāʿil' and 'Plain active participle' (glossary; 'bare' is reserved for المجرد من الزيادة), 'Intensive forms', '3284 counts them a separate derivative' (يعدها). 'the patient' is exact (the standard term) and so not listed, but the parallel criterion nahw:114 says 'the done-to' for the same من وقع عليه; which of the two the map keeps is a naming choice for the unifier, not a precision matter. 'Source verb pattern' (sarf:218's division, seen here only on the kind entry) is p-055's and was kept there. Nothing in this unit is named 'Case and mood' or 'Inflectional state', so the user's late question about 'Signs of inflection' does not act on p-054."
+}

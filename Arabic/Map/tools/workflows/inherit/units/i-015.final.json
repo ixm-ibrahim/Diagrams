@@ -1,0 +1,31 @@
+{
+ "unit": "i-015",
+ "owner": "irab:157",
+ "moves": [
+  {
+   "ruling": "مميز-نسبه-واقع-بعد-ما-يفيد-تعجب",
+   "from": "irab:157",
+   "to": "irab:160",
+   "action": "push",
+   "why": "Kept; the skeptic confirms it. The ruling's whole content is its three examples (أكرم به أباً، ما أشجعه رجلاً، لله درُّه فارساً), and the books put them on the untransferred side of this very cut: the untransferred kind's own page cites لله درُّه فارساً; Ibn Hishām, whose Awḍaḥ the entry comes from, lists it in Shudhūr (6969, 1/335) as the fourth sort, غير محوَّل كقول العرب لله دره فارساً وحسبك به ناصراً; and al-Taṣrīḥ (9985, 1/623), glossing this passage, calls all three تمييز لبيان جنس المتعجب منه المبهم في النسبة, a specifier of the genus of the thing wondered at, which cannot be read back as a doer, object or subject of its sentence. No book gives a wonder-expression specifier that reads back as a term, so the listing is true of the untransferred kind alone; left on the parent it would hand the transferred kind a membership it never has."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "Two pushes from the first sort are dropped because the skeptic is right. Both sent an elative ruling down to the transferred kind on my claim that an untransferred specifier never follows the elative. The ruling's own book refutes that: جامع الدروس (3284, 3/116) continues the same passage with 'إلا إذا كان أفعل مضافاً لغير التمييز فيجب نصب التمييز حينئذ لتعذر الإضافة مرتين، نحو أنت أفضل الناس رجلاً', and Ibn ʿAqīl (9904, 2/290) gives the same case, his editor stating outright that this accusative specifier is 'غير فاعل في المعنى' (not the doer in meaning), so it is transferred from no term. Al-Ghalāyīnī also places the elative note after both kinds, as a note on the specifier of a relation as a whole. So the elative is a position where both kinds occur: تمييز ما بعد اسم التفضيل (the rule for what follows the elative, cut by genus) and مواضع كثرة تمييز النسبة (the frequency note, whose first environment is the elative and whose subject is the parent concept itself) stay on irab:157, the frequency note with its two cases."
+  },
+  {
+   "note": "No re-nesting is needed. The only classification these rulings lean on is the one above this node: حكم التمييز إذا كان المميز ملحوظا names this node through the parent's cut of التمييز by whether the specified is stated (ملفوظ) or implied (ملحوظ), equating تمييز النسبة with the implied-specified kind. It is this node's basic rule (accusative) and true of both kinds; the untransferred kind's admissible من is an addition to it, not an exception, so it stays."
+  },
+  {
+   "note": "Rulings 2 to 5 group the specifier by its environment (after the elative, after حسُن/ساء/كبُر/ازداد, after an expression of wonder, after كفى). That grouping is not a sibling classification node here, and it cross-cuts the transfer cut rather than nesting under one of its kinds: the elative hosts both kinds (أنت أعلى منزلاً is the doer in meaning and transferred; أنت أفضل الناس رجلاً is not the doer in meaning and transferred from nothing), the four verbs give transferred specifiers (the doer in meaning, as in the node's own طاب زيدٌ نفساً), and the wonder expressions give untransferred ones. That is why only the wonder listing goes down and the two elative rulings stay."
+  },
+  {
+   "note": "الوصف بعد الفعل كفى stays on the node: its content is whether the word is a specifier at all (tamyīz or ḥāl), and its wording names no kind. For the user: if it is read as a specifier of a relation, the books put it on the untransferred side, since Shudhūr (6969, 1/335) lists the sister construction حسبك به ناصراً under غير محوَّل beside لله دره فارساً, and al-Taṣrīḥ groups the كفى-type with the wonder meaning; so if the user takes that reading, this ruling would follow the wonder listing down to irab:160. The wording does not settle it, so it is left."
+  },
+  {
+   "note": "A note for the user on whether the wonder listing belongs on this node at all: al-Taṣrīḥ (9985, 1/623) and Ibn ʿAqīl's editor (9904, 2/291) hold that لله دره فارساً is a specifier of a relation only when the pronoun's referent is known; with an unknown referent the word is a specifier of a single word (مميز الاسم), which would place that example under the sibling kind of the parent's cut (specifier of a word) rather than here. The push neither settles nor worsens that dispute."
+  }
+ ],
+ "stays": 4
+}

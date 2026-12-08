@@ -1,0 +1,265 @@
+{
+ "changes": [
+  {
+   "i": 1,
+   "ar": "نائب الفاعل",
+   "en_old": "Deputy agent",
+   "en_new": "Deputy doer",
+   "reason": "Rule 6: الفاعل is Doer, so its deputy is the deputy doer. The student's 'deputy' half already works; 'agent' is the half they had to translate back. The scholar's objection (no source says 'deputy doer') is answered by rule 6 and by the fact that the compound is compositional: once Doer is fixed, Deputy doer is the only consistent form. 'Subject of the passive verb' rejected: it collides with Subject = المبتدأ. The ~100 other الفاعل compounds in data/english.json (Agent of niʿma and biʾsa, Clausal agent, Pronoun agent, Tāʾ of the agent, Rules of the agent, Agent in meaning, ...) change with الفاعل under rule 6 in its own unit; listed here are only the نائب الفاعل family and the lines that name the agent in the deputy chapter.",
+   "follow": [
+    "As deputy agent -> As deputy doer",
+    "Rules of the deputy agent -> Rules of the deputy doer",
+    "Explicit deputy agent -> Explicit deputy doer",
+    "Accusative of what is not the deputy agent -> Accusative of what is not the deputy doer",
+    "Passive verb predicated of the deputy agent -> Passive verb predicated of the deputy doer",
+    "Agent or deputy agent standing for the predicate -> Doer or deputy doer standing for the predicate",
+    "Conditions for a prepositional phrase as deputy agent -> Conditions for a prepositional phrase as deputy doer",
+    "Anna-clause as deputy agent -> Anna-clause as deputy doer",
+    "What deputizes for the agent -> What deputizes for the doer",
+    "What may not deputize for the agent -> What may not deputize for the doer",
+    "Bringing in something to deputize for the agent -> Bringing in something to deputize for the doer",
+    "Objects standing in for the agent -> Objects standing in for the doer",
+    "Verb whose agent is unnamed -> Verb whose doer is unnamed",
+    "5.1 The verb and its agent, the subject and its predicate -> 5.1 The verb and its doer, the subject and its predicate"
+   ]
+  },
+  {
+   "i": 5,
+   "ar": "مرفوعات النواسخ",
+   "en_old": "Nominatives of the abrogators",
+   "en_new": "Nominative elements of the abrogators",
+   "reason": "The scholar accepted 'nominatives' only on condition that the map uses the same pattern for المرفوعات / المنصوبات generally; it does not: the map renders المرفوعات as 'Nominative elements', المنصوبات as 'Accusative elements', الفضلات المنصوبة as 'Accusative non-essential elements'. One pattern for the -āt plurals (rule 4) gives 'Nominative elements of the abrogators', and it answers the student, who was never taught 'nominatives' as a plural noun: 'elements put in the nominative' is what the phrase means (the map's own definition line for the sibling node reads 'what is put in the accusative by the abrogators'). 'Nouns put in the nominative' (scholar) rejected because خبر إن may be a clause; 'nominative dependents' rejected because 'dependent' is rejected for تابع. 0 uses, so the change is free.",
+   "follow": [
+    "The nominative of each abrogator -> The nominative element of each abrogator"
+   ]
+  },
+  {
+   "i": 6,
+   "ar": "منصوبات النواسخ",
+   "en_old": "Accusatives of the abrogators",
+   "en_new": "Accusative elements of the abrogators",
+   "reason": "Same as entry 5: aligns with the map's 'Accusative elements' (المنصوبات) and removes the plural noun 'accusatives' the student had not met. The one concept using it (المنصوب بالنواسخ, whose source definition is 'what is put in the accusative by kāna and inna and their sisters') is described exactly by 'accusative elements'.",
+   "follow": [
+    "The accusative of each abrogator -> The accusative element of each abrogator"
+   ]
+  },
+  {
+   "i": 18,
+   "ar": "لا النافية للجنس",
+   "en_old": "lā of generic negation",
+   "en_new": "lā of absolute negation",
+   "reason": "Rule 1 is met by 'lā of absolute negation' and not by the current term: it is the name the student meets (Madinah, Ājurrūmiyya and Qaṭr classes) and a scholar accepts it as the name of this لا (the scholar lists it first, from Wright and Haywood & Nahmad). The student had never met 'generic negation' and read 'generic' as 'ordinary'; the note's reason ('generic keeps الجنس') is a literalness argument, which rule 1 outranks, and the 'lā of ...' pattern parallel to 'lā of prohibition' and 'lām of command' is preserved. Collision check: 'absolute' elsewhere only in 'Absolute object' (المفعول المطلق), a different compound; 'lā of pure negation (non-conjunctive)' is the non-coordinating لا under coordination and its gloss keeps it apart. Keep 'generic negation' and 'lā of categorical negation' (Ryding) as search aliases on the glossary entry. Also fixes the stray capital 'Lā' on one concept.",
+   "follow": [
+    "Noun of lā of generic negation -> Noun of lā of absolute negation",
+    "Predicate of lā of generic negation -> Predicate of lā of absolute negation",
+    "Conditions of government of lā of generic negation -> Conditions of government of lā of absolute negation",
+    "Conditions for lā of generic negation to govern -> Conditions for lā of absolute negation to govern",
+    "Government of lā of generic negation -> Government of lā of absolute negation",
+    "Not explicitly a lā of generic negation -> Not explicitly a lā of absolute negation",
+    "Lā of generic negation -> lā of absolute negation"
+   ]
+  },
+  {
+   "i": 33,
+   "ar": "المتبوع / الأصل (في المتبوع)",
+   "en_old": "Head",
+   "en_new": "Followed word",
+   "reason": "The map's own reader found 'Head' misleading (it sent them to ṣadr al-kalām or a heading) and nobody taught it for المتبوع; the name students meet is 'the followed (matbūʿ)', which is also Carter's 'the followed word' (rule 1, scholar-accepted). The scholar's acceptance of 'head' came with two warnings: Ryding uses 'head noun' for المضاف, and in coordination the معطوف عليه is a coordinate, not a head, yet the map applies 'Head of coordination' to exactly that case. 'Followed word' is unambiguous, pairs with 'Follower' (the map already has 'Words by whether they follow another's inflection' for التابع والمتبوع), and the source definition is 'the predecessor is called the followed'. 'Antecedent' stays rejected (it is the English for مرجع الضمير / the noun a relative clause refers to). 'Inna at the head of a relative clause' is English 'head' = beginning, not المتبوع, and stays.",
+   "follow": [
+    "Head of coordination -> Followed word in coordination",
+    "Elision of the head of a coordination -> Elision of the followed word in a coordination",
+    "Fronting the coordinated word before its head -> Fronting the coordinated word before the followed word",
+    "Agreement of the explicative apposition with its head -> Agreement of the explicative apposition with its followed word",
+    "Head and annexed adjective with article, follower without -> Followed word and annexed adjective with article, follower without",
+    "Single-word definite declinable follower of a vocative head -> Single-word definite declinable follower of a vocative"
+   ]
+  },
+  {
+   "i": 34,
+   "ar": "التابع للمرفوع / للمنصوب / للمجرور",
+   "en_old": "Follower of a nominative / an accusative / a genitive",
+   "en_new": "Follower of a nominative word / an accusative word / a genitive word",
+   "reason": "Both readers, independently, asked for the same one-word addition: the student because a bare 'a nominative' sounds like a case rather than a word, the scholar because 'word' makes it clear the case belongs to the followed word. Adding 'word' is plain English (rule 3), costs nothing (0 uses of the combined entry), and matches the parsing guide's 'A nominative noun' (الاسم المرفوع). 'Nominative follower of the noun of lā' (رفع التابع لاسم لا) is a different term and stays.",
+   "follow": [
+    "Follower of a nominative -> Follower of a nominative word",
+    "Follower of an accusative -> Follower of an accusative word",
+    "Follower of a genitive -> Follower of a genitive word",
+    "Anna-clause as follower of a nominative -> Anna-clause as follower of a nominative word",
+    "Anna-clause as follower of an accusative -> Anna-clause as follower of an accusative word",
+    "Anna-clause as follower of a genitive -> Anna-clause as follower of a genitive word"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "i": 2,
+   "en": "Subject",
+   "reason": "Student known, scholar standard. The student's snag (teachers also call الفاعل 'subject') is removed by rule 6: الفاعل is Doer, اسم كان is Noun of kāna, so in this map 'Subject' means المبتدأ and nothing else. 'Subject term' (المسند إليه) is the broader role that covers both and is a distinct string. Adding '(of the nominal sentence)' to 147 uses would clutter every compound (Bare subject, Adjective as subject) for a collision that no longer exists; put the gloss on the glossary entry."
+  },
+  {
+   "i": 3,
+   "en": "Predicate",
+   "reason": "Standard for both. The scholar's worry (المسند also rendered 'predicate') does not arise: المسند is 'Predicate term', المسند إليه 'Subject term'."
+  },
+  {
+   "i": 4,
+   "en": "Abrogator",
+   "reason": "Student known from Ājurrūmiyya classes; scholar: defensible and widely used. The Qurʾanic-naskh echo is the Arabic word's own (ناسخ), so the student who knows naskh gets the metaphor; 'canceller' would also force renaming the whole family (abrogating verbs, abrogating particles, abrogated nominal sentence, Noun of an abrogator, ...) for no gain in recognition. Add the scholar's one-line gloss to the glossary entry: a word that overrides the subject-predicate case marking."
+  },
+  {
+   "i": 7,
+   "en": "kāna and its sisters",
+   "reason": "Universal. The scholar's hamza note (ʾinna vs inna) is a map-wide transliteration convention (inna, anna, lākinna all written without hamza) and not a term choice for this unit."
+  },
+  {
+   "i": 8,
+   "en": "Noun of kāna",
+   "reason": "Standard for both; 'subject of kāna' rejected because Subject is المبتدأ. Glossary entry may note the Western alias."
+  },
+  {
+   "i": 9,
+   "en": "Predicate of kāna",
+   "reason": "Standard for both."
+  },
+  {
+   "i": 10,
+   "en": "kāda and its sisters",
+   "reason": "Known and standard; the scholar agrees it is the safer cover name since the chapter also holds verbs of hope and inception."
+  },
+  {
+   "i": 11,
+   "en": "Noun of kāda",
+   "reason": "Standard, parallel to Noun of kāna."
+  },
+  {
+   "i": 12,
+   "en": "Predicate of kāda",
+   "reason": "Standard, parallel to Predicate of kāna."
+  },
+  {
+   "i": 13,
+   "en": "laysa-like particles",
+   "reason": "The student's 'particles resembling laysa' is the same words in a longer order and they said the short form 'reads right at once'; the scholar finds it defensible and notes the parallel with the map's 'Verb-like particles' (الأحرف المشبهة بالفعل) and 'Verb-like noun'. One pattern for المشبه بـ across the map (rule 4) beats a wordier variant that adds no recognition."
+  },
+  {
+   "i": 14,
+   "en": "laysa",
+   "reason": "Always left in Arabic; both readers agree."
+  },
+  {
+   "i": 15,
+   "en": "inna and its sisters",
+   "reason": "Universal. Hamza convention is map-wide (see entry 7); the in / inna distinction is carried by the final -na."
+  },
+  {
+   "i": 16,
+   "en": "Noun of inna",
+   "reason": "Standard for both."
+  },
+  {
+   "i": 17,
+   "en": "Predicate of inna",
+   "reason": "Standard for both."
+  },
+  {
+   "i": 19,
+   "en": "Noun of lā",
+   "reason": "Standard for both."
+  },
+  {
+   "i": 20,
+   "en": "Predicate of lā",
+   "reason": "Standard for both."
+  },
+  {
+   "i": 21,
+   "en": "ẓanna and its sisters",
+   "reason": "Universal. The scholar's 'verbs of the heart' is already the map's term for أفعال القلوب (Verbs of the heart taking one object)."
+  },
+  {
+   "i": 22,
+   "en": "The two objects of ẓanna",
+   "reason": "Exactly how it is said in class; standard for the scholar."
+  },
+  {
+   "i": 23,
+   "en": "Imperfect in the indicative",
+   "reason": "Student recognised it; scholar standard. The student's 'present tense marfūʿ' would require renaming المضارع, which the map renders 'Imperfect verb' in some thirty compounds outside this unit (Wright, Haywood & Nahmad and the Ājurrūmiyya translations' word); consistency with that choice decides it here."
+  },
+  {
+   "i": 24,
+   "en": "Imperfect in the subjunctive",
+   "reason": "Same as 23."
+  },
+  {
+   "i": 25,
+   "en": "Imperfect in the jussive",
+   "reason": "Same as 23."
+  },
+  {
+   "i": 26,
+   "en": "Free of a subjunctive or jussive governor",
+   "reason": "A definition rendered as a label; the student could read it and the scholar says it reads well. The student's 'free from any nāṣib or jāzim' keeps two transliterations that have English (rule 3), and the map renders العامل as 'governor' everywhere (Governor, Abstract governor, Jussive governor, Contest of governors), so 'subjunctive or jussive governor' is the only consistent wording."
+  },
+  {
+   "i": 27,
+   "en": "Absence of a subjunctive or jussive governor",
+   "reason": "Same as 26; 'absence' is the natural English for التجرد here and the scholar accepts it. The map already has 'Abstract governor' (العامل المعنوي) for it to sit under."
+  },
+  {
+   "i": 28,
+   "en": "Subjunctive governor",
+   "reason": "The student found it readable; the scholar accepts it. 'Subjunctive particle' (Wright, Ryding) rejected because it breaks the pair with 'Jussive governor', which cannot become 'jussive particle': the جوازم of two verbs include conditional nouns and adverbs (من، ما، متى، أين), which is why the map separately has 'Particles governing two verbs' (ما يجزم فعلين من الحروف). One word for عامل throughout (governor, never operator or regent), as the scholar asks."
+  },
+  {
+   "i": 29,
+   "en": "Accusative governor",
+   "reason": "Student: new but not misleading; scholar: fine. Compositional from 'accusative' and 'governor', consistent with 'Subjunctive governor' and 'Governor of the specifier'; 0 direct uses."
+  },
+  {
+   "i": 30,
+   "en": "Jussive governor",
+   "reason": "See 28: 'jussive particle' would be false for the noun and adverb jawāzim of two verbs; 'governor' is the map's word for عامل and the student reads it."
+  },
+  {
+   "i": 31,
+   "en": "Follower",
+   "reason": "The student uses it themselves; the scholar accepts it and endorses the note's rejection of 'appositive' (fits البدل and عطف البيان, not adjectives, emphasis or conjunction) and of 'dependent' (every non-head word in dependency grammar). Add the scholar's first-use gloss to the glossary entry: a word that takes its case from the word before it."
+  },
+  {
+   "i": 32,
+   "en": "Followers",
+   "reason": "Standard; plural of 31."
+  },
+  {
+   "i": 35,
+   "en": "Essential element",
+   "reason": "Student recognises it beside 'non-essential'; scholar: the usual gloss among historians of the tradition (Owens, Versteegh, Carter). The note's rejections of 'core element' and 'pillar' stand; 'the two pillars of the predication' in the parsing guide renders ركني الإسناد, a different phrase."
+  },
+  {
+   "i": 36,
+   "en": "Non-essential element",
+   "reason": "Student: clear when paired with 'essential element'; scholar: what Owens uses alongside 'dispensable', and the note's rejections of 'complement' and 'adjunct' are confirmed. 'Extra / surplus element' (student, Carter's literal) rejected as informal, per the note. One stray to fix outside this unit: the parsing-guide line 'Step 3: the rest: complement, tool or follower?' renders فضلة as 'complement', the very word the note rejects; it should read 'non-essential element, tool or follower'."
+  },
+  {
+   "i": 37,
+   "en": "Essential and non-essential elements",
+   "reason": "Clear as a pair; follows 35 and 36."
+  },
+  {
+   "i": 38,
+   "en": "Object",
+   "reason": "Student known as the cover term for the five mafāʿīl; scholar accepts with a check. Checked in data/english.json: bare 'Object' is only the glossary head; the concepts say 'Objects' (المفعولات, المفاعيل), and المفعول به is 'Direct object' in every one of its compounds (Explicit direct object, Direct object preceding the doer, As direct object), so no bare 'object' stands for المفعول به. Where a compound says 'object' alone (Fronted object referring forward to the doer), the Arabic itself says مفعول and the English reading is the direct object in any case. Add the scholar's gloss to the glossary entry: object in the Arabic sense, the five accusative complements of the verb."
+  },
+  {
+   "i": 39,
+   "en": "The five objects",
+   "reason": "Standard fixed phrase in the translations; student known."
+  },
+  {
+   "i": 40,
+   "en": "Direct object",
+   "reason": "Standard in every source; both readers agree. The nuance that the second object of أعطى is also مفعول به in Arabic is a note for the glossary, not a reason to change."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "unit": "i-037",
+ "owner": "irab:26",
+ "moves": [
+  {
+   "ruling": "عارض-وصفيه",
+   "from": "irab:26",
+   "to": "irab:28",
+   "action": "push",
+   "why": "Its wording names the kind: 'إذا كان استعمال الاسم على وزن أفعل صفة ليس بأصل وإنما هو عارض كأربع فألغه'. The condition it states (a noun on the pattern afʿal used incidentally as an adjective, like أربع in مررت بنسوة أربع, keeps its nunation) is stated for the afʿal pattern alone, its only example is on afʿal, and the books give it under the afʿal line (ووصف أصلي ووزن أفعلا ... وألغين عارض الوصفية كأربع), not under فعلان or the deviated adjective. It holds for one kind, so it goes down to that kind."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "No dependency on another classification: irab:26 (Diptote adjective) owns only this classification (it is itself a kind of the cause classification in i-013), and its three kinds here carry no rulings of their own, so nothing presupposes a sibling classification."
+  },
+  {
+   "note": "Not a dependency, but worth the user's eye: the condition 'adjective whose feminine is faʿlā or faʿlāʾ' (وصف-ذي-مؤنثه-علي-وزن-فعلي-او-فعلاء) holds for two of the three kinds, not one: فعلاء is the feminine of the afʿal adjective (أحمر / حمراء) and فعلى the feminine of the faʿlān adjective (سكران / سكرى), while the deviated adjective (مثنى، ثلاث، أُخَر) has no such feminine. A push goes to one kind only, so it stays on the owner; made exact by hand it would split into an afʿal half (feminine فعلاء, not with tāʾ) and a faʿlān half (feminine فعلى, not فعلانة)."
+  },
+  {
+   "note": "Not a dependency: 'incidental nominality is disregarded' (عارض-اسميه) stays on the owner because its wording is general (فيما هو صفة في الأصل, whatever is originally an adjective), although its only example (أدهم for the shackle) and its place in the books (the same line as عارض الوصفية, under the afʿal pattern) belong to the afʿal kind. The wording does not settle it, so it was left."
+  }
+ ],
+ "stays": 2
+}

@@ -1,0 +1,23 @@
+{
+ "unit": "i-046",
+ "owner": "irab:3",
+ "moves": [
+  {
+   "ruling": "مقصور-ممدود",
+   "from": "irab:3",
+   "to": "irab:5",
+   "action": "push",
+   "same_as": "",
+   "why": "Alfiyya's chapter المقصور والممدود (book 356) treats two shapes of a noun's ending: the shortened noun with a fixed final alif (الفتى، العصا) and the lengthened noun with a hamza after an added alif (صحراء، كساء). The books define both as nouns (الاسم المقصور، الاسم الممدود), the ruling's own name says 'nouns', and no imperfect verb is ever called maqṣūr or mamdūd (a verb ending in alif is معتل الآخر). So the topic holds for the declinable noun alone and does not fit the declinable imperfect verb; it goes down to irab:5."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The two rulings on the declinable imperfect verb (how the imperfect is formed from the perfect, and the prefixes أ ن ي ت) are true of every imperfect verb, built ones included (يفعلْنَ with the feminine nūn, يفعلَنَّ with the nūn of emphasis), so they do not depend on the verb being declinable. They stay on this kind only because the node above, the declinable word, also covers nouns, where they are false; they are really rulings of 'imperfect verb' as a part of speech, which is why both are pointers to the verb's own card in another outline. Nothing in them presupposes the declinable word's other classification by signs."
+  },
+  {
+   "note": "The shortened-and-lengthened topic, once on the declinable noun, touches the declinable word's other classification (whether the inflection shows): the shortened noun is the stock case of inflection implied in all three cases, while the lengthened noun shows its inflection on the hamza. The topic itself is about the noun's shape, so it belongs on the noun under part of speech; its consequence for the signs was already housed under implied inflection in the placement pass, so no second placement is needed."
+  }
+ ],
+ "stays": 2
+}

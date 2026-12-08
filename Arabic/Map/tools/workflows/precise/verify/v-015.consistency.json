@@ -1,0 +1,100 @@
+{
+ "unit": "v-015",
+ "lens": "consistency",
+ "verdicts": [
+  {
+   "id": "nahw:386",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "Glossary: المستثنى منه = 'Excepted-from noun'; 'the whole' was a second name for that notion, found nowhere in the glossary. The bare 'the excepted-from' is the form the whole exception family of the syntax outline uses for it: the sister row 'Membership in the excepted-from' (nahw:383), the parent's statement and criterion (nahw:615, 'by mention of the excepted-from'), and the two kinds' pages beneath this very row ('The excepted-from is mentioned' / 'is not mentioned'), paired with the bare 'the excepted' for المستثنى on the same cards. So the row now names the notion as its kinds and siblings do; short noun phrase kept; no fixed name touched. Whether the family should carry the glossary's head noun ('excepted-from noun', as english.json's concept names do) is a family-wide choice, noted below, not a fault of this change."
+  },
+  {
+   "id": "nahw:386",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Same notion, same name as the row's heading and the kinds' pages ('The excepted-from is mentioned'), rendering criterion_ar باعتبار ذكر المستثنى منه; the 'by whether … is mentioned' shape is kept. One Arabic term, one English on the card."
+  },
+  {
+   "id": "nahw:398",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Glossary: الأداة = 'Function word' with 'tool' rejected, and 'Function word' is the node's own name, so 'the function word' is the one name; النداء = 'Vocative' (the construction), and the kind beneath is 'Vocative words', so 'the vocative' stands in the list beside the glossary names of its five sisters (Interrogation, Condition, Negation, Exception, Request), where 'calling' was a second name. 'conveys' renders تفيده, which no glossary term binds. The unify pass brings the statement 'Tools by meaning' to 'Function words by meaning', so both fields of the card will name the node alike. List shape kept; no fixed name touched."
+  },
+  {
+   "id": "nahw:403",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Glossary: الجزم = 'Jussive', الجازمة / غير الجازمة = 'Jussive' / 'Non-jussive', and 'make … jussive' is the verb implied by the glossary family 'Jussive governor(s) of one / two verbs'; the kinds beneath are 'Jussive conditional words' and 'Non-jussive conditional words'. 'by whether they …' shape kept. The statement's 'Conditional tools' is moved to 'Conditional words' by the unify pass, so the card will carry one name for أدوات الشرط."
+  },
+  {
+   "id": "nahw:406",
+   "field": "question_en",
+   "verdict": "amend",
+   "better": "Conditional words by part of speech",
+   "reason": "'words' is right: the glossary binds أدوات الشرط to 'Conditional words' (الأداة = 'Function word', 'tool' rejected), the node's heading and parent say so. But the criterion the statement names, نوع الكلمة (question_ar: أدوات الشرط باعتبار نوع الكلمة), is bound by the glossary to 'Part of speech' ('الكلم / نوع الكلمة / أقسام الكلمة' = 'Part of speech'), and that is the name every other classification by this criterion carries in the map: 'by the part of speech of the tool' (the exception-by-its-tool row), 'by the part of speech of the first of its two pillars' (the fixed 'Opening pillar'), 'Abrogator's part of speech', and the division 'Part of speech' of the sister function-word node nahw:412. 'word class' occurs in the map only on this card and nahw:412's, so it is a second name for one glossary notion. The '<kinds> by <criterion>' shape is kept. If accepted, the card's criterion_en ('by word class: particle, vague noun, time adverb, place adverb'), which the sweep did not touch, must move with it to 'by part of speech: …', or the two fields of one card will disagree."
+  },
+  {
+   "id": "nahw:412",
+   "field": "question_en",
+   "verdict": "amend",
+   "better": "Exception words by part of speech",
+   "reason": "'words' is right: the glossary binds أدوات الاستثناء to 'Exception words', the node's own name, and the unify pass returns the inflection twin to 'Exception word used' for the same reason. But this is a folded node whose division_en is 'Part of speech', and the folded statement reads '<kinds> by <division>', so the statement should name the division as the card's own heading and the glossary (نوع الكلمة = 'Part of speech') do; 'by word class' in the statement beside 'Part of speech' in the division is one notion under two names on one card, and 'word class' appears nowhere else in the map but nahw:406. Shape kept. If accepted, its criterion_en ('by word class: particle, noun, verb, or verb-or-preposition') should move with it to 'by part of speech: …'."
+  },
+  {
+   "id": "nahw:422",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Follower' and 'followed word' are the glossary's pair for التابع and المتبوع; the statement now restates the card's own criterion in the criterion's words ('what the follower adds to its followed word'), so the two fields name the relation alike, where 'by kind' named nothing. '<kinds> by <criterion>' shape kept; the five glossary kind names untouched. 'add' for يفيده في متبوعه is the criterion's existing verb; it is not the same construction as تفيده من استفهام on nahw:398 ('conveys' a meaning), so the two are not one Arabic word rendered two ways. Outside the sweep: the row's division 'Relation to the word it follows' names المتبوع other than the glossary's 'Followed word' (see the note)."
+  },
+  {
+   "id": "nahw:425",
+   "field": "criterion_en",
+   "verdict": "amend",
+   "better": "by describing the followed word or a noun connected to it",
+   "reason": "'a noun' is right and parallel to 'the followed word' (المتبوع, glossary). But the relation ما يتعلق به is named 'connected' everywhere else the map names the causal (السببي) kind: the kind beneath this very row, 'Causal adjective' ('Describes something connected to its followed word and carrying a pronoun referring to it'), the causal circumstantial accusative's criterion ('of something connected to it'), and nahw:613's statement after the sweep ('that of a noun connected to the owner'); it is also the books' own word for the bond (Ibn Hishām: متصلاً بضمير المنعوت). 'linked' is the map's word for ربط ('Where the answer is linked with fāʾ'), so keeping it here leaves one notion under two names across the two causal cards and one English for two Arabic notions. One word; the phrase 'a noun connected to' then reads the same on nahw:425 and nahw:613; shape kept."
+  },
+  {
+   "id": "nahw:428",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Glossary and the user's fixed term: شبه الجملة = 'Quasi-sentence', with 'phrase' kept only inside 'prepositional phrase'; the list now names the three kinds as they are named beneath ('Single-word adjective', 'Clausal adjective', 'Quasi-sentence adjective') and as the predicate's and circumstantial accusative's sister lists do ('Quasi-sentence predicate', 'Quasi-sentence circumstantial accusative'). 'a single word' (المفرد = 'Single word') and 'a clause' (الجملة as a kind of adjective = 'clausal') are the glossary's. Shape kept."
+  },
+  {
+   "id": "nahw:435",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Abstract emphasis' is the glossary's name for التوكيد المعنوي and is untouched; 'the misreading it removes' is the card's own criterion and its heading 'Misreading removed' (توهم), and the glossary notes of the two kinds beneath ('Removing the possibility of a figurative / partial reading') cite this parent as '… by the misreading it removes'. One name for التوهم on the card; '<kinds> by <criterion>' shape kept."
+  },
+  {
+   "id": "nahw:441",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "No glossary entry binds المبدل منه; 'the replaced word' is the name the card itself gives it in its heading ('Relation to the replaced word') and the divergent card in its heading ('Intent behind the replaced word'), so the criterion now uses the card's one English name where 'what it replaces' was a paraphrase; 'substitute' (البدل, glossary) and 'relates' stay; shape kept. Not a refutation, but a split for one hand decision: the same card's statement ('Substitutes by relation to the followed word', for علاقته بالمبدل منه), its five kinds' pages ('the followed word') and the concept card hung on this node (english.json مبدل-منه = 'Substituted-for noun') name the same word two other ways; see the note."
+  },
+  {
+   "id": "nahw:446",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Same name as this card's heading 'Intent behind the replaced word' and as nahw:441's criterion, so المبدل منه carries one English across the two substitute cards; 'intended' is the heading's own 'Intent' (قصد, no glossary entry); the kinds 'Substitute of retraction / error / forgetting' are the glossary's and untouched. 'the first' in the kinds' pages is ordinal prose ('turns from the first to the second'), not a name of the notion, so the criterion does not break with them. 'by whether …' shape kept."
+  },
+  {
+   "id": "nahw:451",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "One verb swapped for حصول … للسامع, which no glossary term binds; 'statement' and 'request' (الطلب = 'Request') stay, and the fixed kind names 'Sentence (complete compound)' and 'Fragment (incomplete compound)' and the fixed 'Compound' are untouched. Shape kept."
+  },
+  {
+   "id": "nahw:616",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'pillar' is the fixed name's own word ('Opening pillar') and the fixed model statement reads 'Sentences by their opening pillar: a noun, a verb, or an adverbial', so the parenthesis matches it; 'a conditional word' is the glossary's أدوات الشرط = 'Conditional words' in the singular, the name of the syntax kind nahw:402 and of the unify pass's 'Conditional words by governing the jussive', with 'tool' rejected for الأداة; it is also exact, since the conditional words are nouns and particles alike. The fixed heading 'Structure of the sentence' and the fixed kinds 'Opening pillar' and 'Conditionality' are untouched; the classification-of-classifications shape is kept."
+  },
+  {
+   "id": "nahw:616",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "المعنى = 'Meaning' (glossary) and the fixed sister axis is 'Meaning of the sentence', so 'its meaning' names that axis by its name; المحل من الإعراب = 'Inflectional position' (glossary, the user's fixed term), with 'in a larger sentence' keeping the sense of محلها. 'by its parts, what it is composed of' rightly stays: ركن is 'pillar', but the condition and its answer are not pillars in the map's sense. Shape kept."
+  }
+ ],
+ "note": "No fixed name is altered by any change in this unit, and no two changes render one Arabic term two ways (الأداة / أدوات → 'function word', 'conditional words', 'exception words', 'a conditional word', all glossary; المستثنى منه → 'the excepted-from' twice; المبدل منه → 'the replaced word' twice; المتبوع → 'followed word' twice; أفاد appears as 'conveys' and 'add', but in two constructions, تفيده من استفهام and يفيده في متبوعه). Out-of-unit splits found while checking, for a hand decision: (1) المبدل منه has three Englishes on the Substitute page: 'replaced word' (the two headings, now the two sweep criteria), 'followed word' (nahw:441's statement and its five kinds' pages), and 'Substituted-for noun' (english.json مبدل-منه, hung at nahw:441); 'Substituted-for' pairs with 'Substitute' as 'Excepted-from noun' pairs with 'Excepted noun', but 'word' is the accurate head noun (verbs and sentences are substituted for too), so whichever is chosen, the headings, the statement, the pages and the concept card should move together. (2) If the two 'part of speech' amends are accepted, the criteria of nahw:406 and nahw:412 ('by word class: …') must change with them. (3) nahw:422's division 'Relation to the word it follows' names المتبوع other than the glossary's 'Followed word'. (4) The exception family says the bare 'the excepted-from' (nahw:383, 386, 615 and the kinds' pages) where the glossary and english.json's concept names say 'excepted-from noun'; a family-wide choice. (5) nahw:451 keeps 'statement' for خبر, where the glossary's term for الخبر opposite الإنشاء is 'Declarative' (its own gloss being 'the statement'); left alone as prose. (6) Pages, outside the sweep, still say 'tool' for الأداة (e.g. nahw:532's 'begins with a tool then a verb', the conditional sentence's 'tied by a conditional tool')."
+}

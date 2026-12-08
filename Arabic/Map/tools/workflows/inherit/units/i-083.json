@@ -1,0 +1,105 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:137",
+  "en": "Emphasis of the verb with the nūn",
+  "ar": "توكيد الفعل بالنون",
+  "type": "kind",
+  "page": "The heavy nūn (المشددة) and the light nūn (الخفيفة, 9904), the separating alif (الألف الفاصلة before the nūn of women), the ending of the emphasised verb by its attached pronoun (the final vowel of the sound verb; the weak final returns or drops; the dual alif, plural wāw and feminine yāʾ with and without their vowel), deletion of the light nūn bef",
+  "rulings": [
+   {
+    "id": "اصل-اول",
+    "en": "First principle",
+    "ar": "الأصل الأول",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "أن آخر المؤكد يفتح؛ ويستثنى من ذلك أن يكون مسندا إلى ضمير ذي لين؛ فإنه يحرك آخره -حينئذ- بحركة تجانس ذلك اللين",
+    "definition_en": "The final letter of the emphasized verb takes fatḥa, except when attached to a soft-letter pronoun, in which case it takes the vowel matching that soft letter.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "اصل-ثاني",
+    "en": "Second principle",
+    "ar": "الأصل الثاني",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "أن ذلك اللين يجب حذفه؛ إن كان ياء أو واوا؛ ويستثنى من ذلك أن يكون آخر الفعل ألفا؛ فإنك تحذف آخر الفعل، وتثبت الواو مضمومة، والياء مكسورة",
+    "definition_en": "That soft letter must be deleted if it is yāʾ or wāw, except when the verb ends in alif: then the verb's final letter is deleted and the wāw kept with ḍamma, the yāʾ with kasra.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "معتل-اخر",
+    "en": "Weak-ending word",
+    "ar": "معتل الآخر",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "وهو يشمل الناقص، واللفيف بنوعيه، ثم المعتل إما أن يكون معتلا بالألف، أو بالواو، أو بالياء",
+    "definition_en": "This includes the defective verb and both kinds of doubly-weak verb; it is weak by alif, wāw or yāʾ.",
+    "cases": 1,
+    "sub_rulings": 2,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "الف-فارقه",
+    "en": "Separating alif",
+    "ar": "الألف الفارقة",
+    "group": "part",
+    "books": 1,
+    "definition_ar": "ألف فارقة بين النونين: نون النسوة، ونون التوكيد الثقيلة",
+    "definition_en": "An alif separating the two nūns: the feminine plural nūn and the heavy emphatic nūn.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "sarf:148",
+  "en": "Doubling of the nūn",
+  "ar": "النون الثقيلة والخفيفة",
+  "question_en": "The nūn of emphasis by doubling",
+  "criterion_en": "Heavy (doubled) or light (vowelless) (9904)"
+ },
+ "kinds": [
+  {
+   "id": "sarf:149",
+   "en": "Heavy nūn",
+   "ar": "نون التوكيد الثقيلة (المشددة)",
+   "type": "kind",
+   "page": "The doubled nūn, vowelled with fatḥa (with the dual alif and the nūn of women, kasra); the general one.",
+   "rulings": []
+  },
+  {
+   "id": "sarf:150",
+   "en": "Light nūn",
+   "ar": "نون التوكيد الخفيفة",
+   "type": "kind",
+   "page": "The vowelless nūn; does not follow the dual alif or the nūn of women; deleted when a vowelless letter follows (لا تضربَن الرجلَ → لا تضربِ الرجل), becomes alif in pause after a fatḥa (اضربَنْ → اضربا) and is replaced by the lost letter after wāw and yāʾ.",
+   "rulings": [
+    {
+     "id": "امتناع-وقوع-خفيفه-بعد-الف",
+     "en": "Light nūn impermissible after alif",
+     "ar": "امتناع وقوع الخفيفة بعد الألف",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "أنها لا تقع بعد الألف؛ نحو: \"قُومَا\"، و\"اقعدا\"؛ لئلا يلتقي ساكنان",
+     "definition_en": "It does not occur after alif, so that two quiescent letters do not meet.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 5,
+ "unit": "i-083"
+}

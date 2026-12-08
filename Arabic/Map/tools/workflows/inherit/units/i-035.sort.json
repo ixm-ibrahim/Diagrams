@@ -1,0 +1,113 @@
+{
+ "unit": "i-035",
+ "owner": "irab:255",
+ "moves": [
+  {
+   "ruling": "احكام-اسم-كان-وخبرها-في-تقديم-تاخير",
+   "from": "irab:255",
+   "to": "irab:257",
+   "action": "push",
+   "why": "Its wording names the kind: the noun by default follows الفعل الناقص, then the predicate. An order of noun and predicate exists only where the verb has a predicate; complete كان has a doer only and redundant كان governs nothing."
+  },
+  {
+   "ruling": "ايلاء-كان-معمول-خبرها",
+   "from": "irab:255",
+   "to": "irab:257",
+   "action": "push",
+   "why": "A rule about what may stand between the verb and 'the governed word of its predicate'. Only the defective verb has a predicate; it is not true of the complete (no predicate) or the redundant (no government)."
+  },
+  {
+   "ruling": "معمول-خبر",
+   "from": "irab:255",
+   "to": "irab:257",
+   "action": "push",
+   "why": "The Alfiyya's line for the same rule (the predicate's governed word does not follow the operator unless it is an adverb or a prepositional phrase); it presupposes a predicate, so it is the defective verb's. It says the same as ايلاء-كان-معمول-خبرها and moves with it."
+  },
+  {
+   "ruling": "زياده-باء-في-خبر-كان-وليس",
+   "from": "irab:255",
+   "to": "irab:257",
+   "action": "push",
+   "why": "Redundant bāʾ 'in their predicates': ليس is always defective, and the كان meant is the one with a predicate. The complete and redundant kinds have no predicate to carry the bāʾ."
+  },
+  {
+   "ruling": "دخول-حرف-جر-زائد-علي-خبر-ناسخ-منفي",
+   "from": "irab:255",
+   "to": "irab:257",
+   "action": "push",
+   "why": "Concerns 'the negated predicate of the abrogator'; an abrogator with a predicate is the defective verb. (Its own wording makes it general to all the nawāsikh, which is a placement question above this unit.)"
+  },
+  {
+   "ruling": "ان-تحذف-مع-اسمها-ويبقي-خبر",
+   "from": "irab:255",
+   "to": "irab:257",
+   "action": "push",
+   "why": "Deletion of كان 'with its noun, the predicate remaining' (إن خيراً فخير) presupposes a noun and a predicate; only the defective verb has both."
+  },
+  {
+   "ruling": "ان-تحذف-مع-خبرها-ويبقي-اسم",
+   "from": "irab:255",
+   "to": "irab:257",
+   "action": "push",
+   "why": "Deletion of كان 'with its predicate, the noun remaining' presupposes a noun and a predicate; only the defective verb has both."
+  },
+  {
+   "ruling": "ان-تحذف-وحدها",
+   "from": "irab:255",
+   "to": "irab:257",
+   "action": "push",
+   "why": "كان dropped alone 'its noun and predicate remaining' (أمّا أنت برّاً فاقترب) is the defective verb's structure; the complete and redundant kinds have no such pair to leave behind."
+  },
+  {
+   "ruling": "حذف-كان-واسمها-وخبرها-تعويض-عنها-بما",
+   "from": "irab:255",
+   "to": "irab:257",
+   "action": "push",
+   "why": "'كان, its noun and its predicate' deleted together with ما as compensation (افعل هذا إمّا لا) presupposes a noun and a predicate, i.e. the defective verb."
+  },
+  {
+   "ruling": "حذف-كان-واسمها-وخبرها-بلا-عوض",
+   "from": "irab:255",
+   "to": "irab:257",
+   "action": "push",
+   "why": "'كان, its noun and its predicate' deleted without compensation presupposes a noun and a predicate, i.e. the defective verb."
+  },
+  {
+   "ruling": "حذف-كان-مع-معموليها",
+   "from": "irab:255",
+   "to": "irab:257",
+   "action": "push",
+   "why": "'Its two governed words' are the noun and the predicate, so this is the defective verb's; it says the same as حذف-كان-واسمها-وخبرها-تعويض-عنها-بما (deletion after إن in افعل هذا إمّا لا) and moves with it."
+  },
+  {
+   "ruling": "تعويض-ما-عن-كان-بعد-ان",
+   "from": "irab:255",
+   "to": "irab:257",
+   "action": "push",
+   "why": "كان dropped after أن المصدرية with ما in its place, 'its noun and predicate remaining': the defective verb's structure. It says the same as ان-تحذف-وحدها and moves with it."
+  },
+  {
+   "ruling": "حذف-كان-مع-اسمها-وبقاء-خبرها",
+   "from": "irab:255",
+   "to": "irab:257",
+   "action": "push",
+   "why": "كان and its noun dropped, the predicate kept: presupposes a noun and a predicate. It says the same as ان-تحذف-مع-اسمها-ويبقي-خبر and moves with it."
+  },
+  {
+   "ruling": "غير-ماضي",
+   "from": "irab:255",
+   "to": "irab:257",
+   "action": "push",
+   "why": "The government its non-perfect forms share with the perfect is, by its own examples (يكون زيدٌ قائماً، كونوا قوّامين، زيدٌ كائنٌ أخاك), raising a noun and making a predicate accusative: the defective verb's. Redundant كان governs nothing and is confined to the perfect, and the complete verb's forms govern only as any verb's do. The empty topic listed-ما-تصرف-منها probably heads the same section, but it has no wording to go by, so it stays."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "Nearly the whole chapter presupposes the defective kind. Everything the books say about the noun and the predicate, their order, what may stand between the verb and the predicate's governed word, the redundant bāʾ, and the deletion of كان exists only where the verb has a noun and a predicate, which by the division's own criterion is الناقصة; التامة keeps a doer only and الزائدة governs nothing. So this classification is really 'the subject of the chapter against two departures from it', and after the pushes the owner keeps only what is true of the verbs as words: which of them conjugate, the sense of صار, and the pointer rulings. If you would rather keep كان وأخواتها as the defective verb by default, the alternative is to show التامة and الزائدة as exceptions that do not inherit rather than as kinds; under the inheritance principle as stated, the pushes are what it requires."
+  },
+  {
+   "note": "The sibling classification of the same node, 'under what condition it governs' (unconditionally; only after negation or its like for زال وأخواتها; only after ما المصدرية الظرفية for دام), presupposes the government of a noun and a predicate, i.e. the defective kind. It belongs beneath الناقصة, not beside this classification; the same goes for the government itself (رفع الاسم ونصب الخبر), which the owner's page lists first but which only the defective verb has."
+  }
+ ],
+ "stays": 9
+}

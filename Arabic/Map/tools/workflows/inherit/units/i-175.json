@@ -1,0 +1,152 @@
+{
+ "outline": "syntax",
+ "owner": {
+  "id": "nahw:181",
+  "en": "Particle",
+  "ar": "الحرف",
+  "type": "kind",
+  "page": "ما دل على معنى في غيره; its sign is accepting none of the noun's or verb's signs. The books classify it by what it enters on (stated), by whether it governs (stated), and by meaning (3284's 31 kinds, 122234, 38149); here the meaning-families are placed under the اختصاص kinds, which is the designer's arrangement of the books' own assignments. The gr",
+  "rulings": [
+   {
+    "id": "حرف-مبني",
+    "en": "Letter",
+    "ar": "حرف المبنى",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "ما كان من بنية الكلمة",
+    "definition_en": "What belongs to the structure of the word.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "حروف-عامله",
+    "en": "Governing particles",
+    "ar": "الحروف العاملة",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "وفيه فصلان",
+    "definition_en": "Two sections: particles governing the noun and those governing the imperfect.",
+    "cases": 4,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "حروف-غير-عامله",
+    "en": "Non-governing particles",
+    "ar": "الحروف غير العاملة",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "",
+    "definition_en": "",
+    "cases": 3,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "حرف-عامل",
+    "en": "Governing particle",
+    "ar": "الحرف العامل",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "ما يحدث إعرابًا (أي تغيرًا) في آخر غيره من الكلمات",
+    "definition_en": "What produces inflection (a change) at the end of other words.",
+    "cases": 4,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "غير-عامل",
+    "en": "Idle particle",
+    "ar": "غير العامل",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "ما لا يحدث إعرابًا في آخر غيره من الكلمات، كهل وهلا ونعم ولولا، وغيرها",
+    "definition_en": "What produces no inflection at the end of other words, like hal, halla, na'am, lawla, and others.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "nahw:181",
+  "en": "Restriction to nouns or verbs",
+  "ar": "الحرف المختص والمشترك",
+  "question_en": "Particles by what they enter on",
+  "criterion_en": "by whether it precedes nouns, verbs or both"
+ },
+ "kinds": [
+  {
+   "id": "nahw:183",
+   "en": "Particle specific to nouns",
+   "ar": "الحرف المختص بالأسماء",
+   "type": "kind",
+   "page": "They govern nouns (9904).",
+   "rulings": []
+  },
+  {
+   "id": "nahw:213",
+   "en": "Particle specific to verbs",
+   "ar": "الحرف المختص بالأفعال",
+   "type": "kind",
+   "page": "They govern the imperfect (9904).",
+   "rulings": [
+    {
+     "id": "حروف-مختصه-بالافعال-مهمله",
+     "en": "Verb-restricted non-governing particles",
+     "ar": "الحروف المختصة بالأفعال المهملة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "قد والسين وسوف فهي لا تدخل إلا على الأفعال، ومع ذلك، فهي لا تعمل شيئا، وعلة إهمالها، أن كل حرف منها، نزل منزلة الجزء من الفعل",
+     "definition_en": "qad, the sin and sawfa, which attach only to verbs yet govern nothing, since each is treated as a part of the verb.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "حروف-جزم",
+     "en": "Jussive particles",
+     "ar": "حروف الجزم",
+     "group": "property",
+     "books": 2,
+     "definition_ar": "وَيُجْزَمُ الفِعْلُ بِلَمْ فِي النَّفْي واللاَّمِ فِي الأَمْرِ وَلاَ فِي النَّهْيِ وَمِنْ حُرُوفِ الجَزمِ أَيْضًا لمَّا وَمَنْ يَزِدْ فِيهَا يَقُلْ أَلَّما",
+     "definition_en": "The verb takes jazm by lam of negation, the lam of command, la of prohibition, and also lamma, or alamma with an addition.",
+     "cases": 2,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "حروف-نصب",
+     "en": "Verb-restricted particles governing the subjunctive, not the jussive",
+     "ar": "حروف النصب",
+     "group": "property",
+     "books": 2,
+     "definition_ar": "ما عملت النصب، ولم تعمل الجزم، والعلة في ذلك، أن لن الناصبة، أشبهت لا النافية للجنس في معناها، فعملت عملها",
+     "definition_en": "Verb-specific particles that govern the subjunctive rather than the jussive, because lan resembles the generic-negating la in meaning.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "nahw:224",
+   "en": "Particle common to nouns and verbs",
+   "ar": "الحرف المشترك بين الأسماء والأفعال",
+   "type": "kind",
+   "page": "They do not govern (9904).",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 8,
+ "unit": "i-175"
+}

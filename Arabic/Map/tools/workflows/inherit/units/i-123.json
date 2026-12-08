@@ -1,0 +1,92 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:356",
+  "en": "Assimilation",
+  "ar": "الإدغام",
+  "type": "kind",
+  "page": "أن تأتي بحرفين ساكن فمتحرك من مخرج واحد من غير فصل. Only in two identical or two proximate letters. Its rulings (obligatory, optional, impermissible) and its undoing (الفك، الإظهار) are set out under إدغام المثلين; 3284 adds الإدغام الصغير (first originally vowelless) vs الكبير (both vowelled, the first silenced or its vowel transferred). الإخفاء i",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:357",
+  "en": "Similarity of the two letters",
+  "ar": "إدغام المثلين والمتقاربين",
+  "question_en": "Assimilation by the two letters",
+  "criterion_en": "whether the two letters are identical or merely proximate"
+ },
+ "kinds": [
+  {
+   "id": "sarf:358",
+   "en": "Assimilation of identical letters",
+   "ar": "إدغام المثلين",
+   "type": "kind",
+   "page": "Two identical letters, the first vowelless, pronounced as one doubled letter. In a verb (رَدَّ ← ردد), in a noun (only on a verb pattern: طبّ، not سُرُر), across two words (اجعل لك), and with the second vowelless (jussive/imperative: Ḥijāz separates, Tamīm ass",
+   "rulings": [
+    {
+     "id": "تسكين-اول-من-مثلين",
+     "en": "Removing the vowel of the first of two identical letters",
+     "ar": "تسكين الأول من المثلين",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "سكَّنته بحذف الحركة منه -إن كان ما قبله متحرِّكًا أو ساكنًا هو حرف مدٍّ ولين- أو بنقلها إلى ما قبله، إن كان ساكنًا غير حرف مدٍّ ولين. وحينئذ تدغم؛ لأنَّ النيَّة بالحركة أن تكونَ بعد الحرف، فتجيءَ فاصلة بين المِثلين.",
+     "definition_en": "You unvowel it by deleting its vowel (if the preceding letter is vowelled or is a long vowel) or by transferring the vowel to a preceding unvowelled non-long-vowel letter, then assimilate; because the vowel is conceived as following the let",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:363",
+   "en": "Assimilation of proximate letters",
+   "ar": "إدغام المتقاربين",
+   "type": "kind",
+   "page": "Letters near in articulation point or in a quality assimilate by converting the first into the second (القياس قلب الأول إلى الثاني لا العكس); permitted across two words, not within one word except افتعل، تفاعل، تفعّل (8667). Letters that resist it: ضوي مشفر (ḍ",
+   "rulings": [
+    {
+     "id": "طريق-ادغام-متقاربين",
+     "en": "Method of proximate assimilation",
+     "ar": "طَرِيق إدغام المتقاربين",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فِي المتقاربين حَيْثُ يدغم ... لَا بُد من قلب بِهِ يَنْتَظِم ... وَالْأول الْقيَاس إِن لم يعرض ... أَمر",
+     "definition_en": "In near letters, where assimilated, a conversion is necessary; converting the first is the rule unless something intervenes.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تاء-استفعل",
+     "en": "Tāʾ of Form X",
+     "ar": "تاء استَفعَلَ",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "الذي منع من ذلك أنَّهم لو أدغموا لاحتاجوا إلى تحريك السين ... فكرهوا أن يحرِّكوا حرفًا لم تدخله الحركة في موضع؛ لأنَّ السين لا تُزاد في الفعل إِلَّا ساكنة",
+     "definition_en": "What prevents assimilating it is that they would have to vocalize the sīn, and they dislike vocalizing a letter never vocalized, since the sīn is added to the verb only sākin.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "سكون-ثاني-من-متقاربين",
+     "en": "Vowelless second of two proximate letters",
+     "ar": "سكون الثاني من المتقاربين",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "فإن كان الثاني من المتقاربين ساكنًا بُيِّنا ولم يجزِ الإدغام",
+     "definition_en": "If the second of the two near letters is sākin, both are pronounced clearly and assimilation is not allowed.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 4,
+ "unit": "i-123"
+}

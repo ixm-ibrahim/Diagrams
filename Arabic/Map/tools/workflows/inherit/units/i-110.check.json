@@ -1,0 +1,35 @@
+{
+ "unit": "i-110",
+ "ok": false,
+ "reason": "The four pushes stand, but on the division's pages rather than on the rulings' own words, and the same test reaches a fifth ruling the sorter left. None of the four rulings names paucity or multitude; what settles each is that every pattern it assigns is hung beneath plurals of multitude (the sixteen patterns on sarf:283, the ultimate plural on sarf:284, whose page already cites this very book, 22391, for the classes of singular each pattern serves), while the four paucity patterns are triliteral by their own entries (أفعال is defined as the plural of every triliteral noun; أفعُل، أفعلة، فِعْلة likewise), so a bare quadriliteral, أفعل or فعلان can never meet them. I accept that as 'the condition it states applies to that kind alone', with the caveat that the division's own criterion lets a multitude pattern stand in for paucity by usage (قراطيس serves for three to ten because nothing else exists); that standing-in is the division's rule, not these rulings' content, so it does not keep them on the owner. The sort is incomplete: جمع فاعل names كواهل (فواعل), حجران، جنان (فُعلان، فِعلان), جهل، جهال (فُعَّل، فُعّال), and its elided middle and five sub-rulings add only كواثب، قواصع، روائض، حوائض (فواعل), فسقة، حذقة (فَعَلة) and دعاة (فُعَلة), every one on sarf:283 or sarf:284 and no أفعال anywhere; by the sorter's own test it goes to multitude with the other four, and the sorter's second dependency note misdescribes it as assigning patterns of both quantities. The sorter's tally for أفعل صفة is also off (الأفضلين is a sound plural, not a multitude pattern), though the push survives on the adjective's own assignment. Rulings rightly left on the owner: the three triliteral entries and المؤنث بالألف carry no definition in the unit (in the data their cases mix أفعُل/أفعال with multitude patterns, and the alif-feminine adjective case ends in the sound plural حباريات), ما زيادته مدة ثالثة (أزمنة of paucity beside غزلان), فيعل (أموات beside جياد; the topic فيعل is already marked same_as the rule), the condition on which nouns are broken, the verb-gender pointer (true of both kinds), the sound-plural rule for feminine adjectives (about choosing the sound plural over breaking, with multitude exceptions عبال، كماش), the irregular plurals (a general claim about hearing whose examples happen to be ultimate plurals), and the three compound pointers (they define compounds and say nothing about plurals or quantity; they look misplaced on this node, but no move of this check applies). The quinqueliteral ruling is the one borderline: its only possible plural is an ultimate plural (sarf:284's page says the quinqueliteral drops its fifth letter), so the sorter's test reaches it too, but it names no pattern and is a judgment on whether a quinqueliteral may be broken at all, the complement of the owner's condition on which nouns are broken, so leaving it beside that condition is defensible; the user may prefer to send it after the quadriliteral for consistency. Dependencies: both notes are sound in substance. The quantity division does presuppose a split by the singular's root length (paucity patterns are triliteral, bare or augmented like زمان and فاعل; four- and five-radical singulars have only the ultimate plural), and the by-singular rulings are a crossing classification of the same node. One more worth stating for the user: three owner rulings mention sound plurals (الصفات بالتصحيح; لم يصحح جمعه and الأفضلين in أفعل صفة; حباريات in المؤنث بالألف), and two of the division's books (122234, 38149) count the sound plurals among plurals of paucity, so under those books the paucity kind reaches outside the broken plural and those clauses read as paucity statements, while under the rest they fall outside the owner altogether.",
+ "moves": [
+  {
+   "ruling": "تكسير-رباعي",
+   "ok": true,
+   "reason": "Supported. The condition is the bare quadriliteral, and every pattern the ruling names is hung under the ultimate plural (sarf:284) beneath multitude: فعالل itself, فعاليل in قراطيس, and the tāʾ-suffixed جواربة، جعافرة, which sarf:284's page records as the tāʾ for nisba and foreign words. The paucity kind's four patterns are triliteral by their own entries, so no plural of paucity can meet the condition. The ruling's words never say 'multitude'; the push rests on the division's pages, which is enough here. That قراطيس also serves for three to ten is the division's standing-in rule, not this ruling's content."
+  },
+  {
+   "ruling": "افعل-اسما",
+   "ok": true,
+   "reason": "Supported. Nominal أفعل is assigned أفاعل (أجادل), an ultimate plural on sarf:284, and the aside on حوص for الأحوص is فُعْل, on sarf:283; no paucity pattern is named and none fits nominal أفعل. The push again rests on where the division hangs these patterns rather than on the ruling's wording, which names no quantity."
+  },
+  {
+   "ruling": "افعل-صفه",
+   "ok": true,
+   "reason": "Supported, but the sorter's reasoning is inexact. The adjective's own assignment is فُعْلان and فُعْل (حمران، حمر), both on sarf:283, so the subject of the ruling has multitude patterns only. The sorter's claim that all the patterns are multitude overlooks الأفضلين, a sound masculine plural, which two of the division's books count among plurals of paucity, and the clause لم يصحح جمعه, which is about the sound plural too. Neither clause makes the ruling hold for paucity: the first denies the adjective a sound plural, and the elative is named only as the contrast that explains the denial, not as the ruling's subject. So the push stands on the adjective's assignment; the user should know the ruling carries a sound-plural remark down with it."
+  },
+  {
+   "ruling": "جمع-فعلان",
+   "ok": true,
+   "reason": "Supported. The noun's شياطين، سراحين، سلاطين are فعاليل (sarf:284); the adjective's غضاب is فِعال (sarf:283) and سكارى is فَعالى/فُعالى (sarf:284); the two sub-rulings (فعلان اسما: شياطين، سلاطين; فعلان صفة: غضاب، سكارى، كسالى، عجالى، غيارى) name the same patterns and go with it. No paucity pattern appears, and none fits فعلان. As with the others, the kind is read off the division's pages, not the ruling's words."
+  }
+ ],
+ "missed": [
+  {
+   "ruling": "جمع-فاعل",
+   "action": "push",
+   "to": "sarf:281",
+   "why": "Meets the sorter's own test for the four pushes. Its visible wording assigns فاعل the patterns of كواهل (فواعل, sarf:284), حجران and جنان (فُعلان، فِعلان, sarf:283), and جهل، جهال (فُعَّل، فُعّال, sarf:283); the elided middle and the five sub-rulings add only كواثب and قواصع (فاعلاء treated like the tāʾ noun, فواعل), روائض، حوائض (فواعل), فسقة، حذقة (فَعَلة) and دعاة (فُعَلة), every one hung beneath multitude; no أفعال or other paucity pattern occurs anywhere in it. The sorter's second dependency note counts it among the by-singular rulings that assign patterns of both quantities, which is true of زمان and فيعل but not of فاعل. The test cannot cut between it and the four pushed rulings: either it goes with them, with its five sub-rulings, or they stay with it."
+  }
+ ]
+}

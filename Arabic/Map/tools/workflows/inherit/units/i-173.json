@@ -1,0 +1,105 @@
+{
+ "outline": "syntax",
+ "owner": {
+  "id": "nahw:160",
+  "en": "Transitive verb",
+  "ar": "الفعل المتعدي",
+  "type": "kind",
+  "page": "The verb that reaches its object by itself; its sign (اتصال هاء غير المصدر).",
+  "rulings": [
+   {
+    "id": "نصب-فعل-متعدي-مفعوله",
+    "en": "Transitive verb governing its object in the accusative",
+    "ar": "نصب الفعل المتعدي مفعوله",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "شأن الفعل المتعدي أن ينصب مفعوله إن لم ينب عن فاعله فإن ناب عنه وجب رفعه",
+    "definition_en": "The transitive verb puts its object in the accusative unless it substitutes for the agent, in which case it must be nominative.",
+    "cases": 0,
+    "sub_rulings": 1,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "اسباب-لزوم-فعل-متعدي",
+    "en": "Causes of a transitive verb becoming intransitive",
+    "ar": "أسباب لزوم الفعل المتعدِّي",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "وأسباب لزوم الفعل المتعدِّي أصالةً خمسةٌ",
+    "definition_en": "The causes of an originally transitive verb becoming intransitive are five.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "تعديه-فعل-بالهمز-تضعيف",
+    "en": "Making a verb transitive by hamza and doubling",
+    "ar": "تعدية الفعل بالهمز والتضعيف",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "إذا زيد في أول الفعل الثُّلاثِي هَمْزَةٌ أو ضُعِّف ثانيه، تعدَّى لواحد إِنْ كان لازمًا، وتعدَّى لاثنين إن كان أصْله متعديا لواحد.",
+    "definition_en": "If a hamza is added at the start of a triliteral verb or its second radical is doubled, it becomes transitive to one object if it was intransitive, and to two if it was originally transitive to one.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "علامه-فعل-متعدي",
+    "en": "Sign of the transitive verb",
+    "ar": "علامة الفعل المتعدي",
+    "group": "property",
+    "books": 1,
+    "definition_ar": "أن تتصل به هاء تعود على غير المصدر وهي هاء المفعول به",
+    "definition_en": "That a hāʾ referring to something other than the verbal noun attaches to it, namely the hāʾ of the direct object.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "nahw:168",
+  "en": "Means of reaching the object",
+  "ar": "المتعدي بنفسه وبغيره",
+  "question_en": "Transitive verbs by means of transitivity",
+  "criterion_en": "by reaching the object directly or through a preposition"
+ },
+ "kinds": [
+  {
+   "id": "nahw:169",
+   "en": "Directly transitive",
+   "ar": "المتعدي بنفسه",
+   "type": "kind",
+   "page": "Reaches its object without a preposition; its object is المفعول به الصريح (3284).",
+   "rulings": []
+  },
+  {
+   "id": "nahw:170",
+   "en": "Prepositionally transitive",
+   "ar": "المتعدي بغيره",
+   "type": "kind",
+   "page": "Reaches its object through a preposition (مررت بزيد); its object is المفعول به غير الصريح (3284).",
+   "rulings": [
+    {
+     "id": "سقوط-حرف-جر-من-متعدي-بواسطه",
+     "en": "Dropping the preposition from a prepositionally transitive verb",
+     "ar": "سقوط حرف الجر من المتعدي بواسطة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا سقط حرفُ الجرِّ بعد المتعدي بواسطة، نصبت المجرورَ. وسُقوطُ الجار بعد الفعل اللازم سماعيٌّ لا يُقاسُ عليه، إلا في أَنْ وأَنَّ، فهو جائزٌ قياسًا إذا أمنَ اللَّبْسُ",
+     "definition_en": "When the preposition is dropped after an indirectly transitive verb, the governed noun takes the accusative; this is heard-only, except before an and anna, where it is regular if no ambiguity results.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 5,
+ "unit": "i-173"
+}

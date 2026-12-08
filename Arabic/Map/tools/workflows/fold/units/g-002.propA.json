@@ -1,0 +1,32 @@
+{
+ "id": "irab:61",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "group",
+   "heading_en": "The built word in itself",
+   "heading_ar": "المبني في نفسه",
+   "question_en": "The indeclinable word by what it is in itself, apart from any sentence: which part of speech it is and which ending it is fixed on",
+   "criterion_en": "a property the word carries by itself and keeps in every sentence: its class and its fixed ending, both settled by transmission, not by the governor",
+   "criterion_ar": "ما يثبت للمبني في نفسه قبل التركيب ولا يتغير به: نوعه من الكلم وما بُني عليه",
+   "members": [
+    "irab:62",
+    "irab:98"
+   ],
+   "why": "The books' own chapter on building holds exactly these two divisions and in this order: first what is built (المبنيات: all particles, the perfect, the imperative, the imperfect with a nūn, some nouns), then the kinds of building (أنواع البناء: sukūn, fatḥ, kasr, ḍamm). So 356/9904 (وكل حرف مستحق للبنا ... ومنه ذو فتح وذو كسر وضم), 11825 p.63 (built nouns, built verbs, والحروف كلها مبنية, then أنواع البناء أربعة), 3284 p.19 (والمبنيات هي جميع الحروف ... then أنواع البناء), 10018 pp.94–97 (المبني والمعرب then أنواع البناء), 38149 (فصل في أقسام المبني). Both are facts about the word taken alone: 3284 says the fixed ending is known only by transmission (تتوقف معرفة ما تبنى عليه الأسماء والحروف على السماع), and by definition it holds في جميع التراكيب. Neither needs a sentence to be stated."
+  },
+  {
+   "kind": "single",
+   "id": "irab:103",
+   "why": "The built word in the sentence. Whether it stands in a position a declinable word could fill is read off its place under a governor, and the books treat it apart from building, as the positional side of inflection: 10018 p.120 الإعراب المحلي (مبنية على الفتح في محل رفع), 3284 p.28 (فإن وقع أحد المبنيات موقع مرفوع ... يسمى إعرابه إعرابا محليا), 121373. It stays ungrouped because a group of one is forbidden; it is the counterpart of the group beside it."
+  }
+ ],
+ "dependencies": [
+  {
+   "classification": "irab:103",
+   "depends_on": "irab:62",
+   "note": "Partial, so the structure is left alone: the division by syntactic position is live only under the built noun (irab:69) and the built verb (irab:64); a built particle (irab:63) never has a position (3284 p.28: الحروف ... لا محل لها من الإعراب; 10018's الإعراب المحلي examples are nouns and the imperfect with a nūn). Within the verb it is live too: the built imperfect and the perfect after a jussive conditional have a position, the imperative and the ordinary perfect do not. Because it spans two of the three kinds it arguably stays at the root; the user decides."
+  }
+ ],
+ "why": "Grouped as one group of two beside one ungrouped classification, the shape of the user's own example at the inflection root. The three rows classify the built word under two aspects, not three: Part of speech (which words are built) and Fixed ending (on what they are built) describe the word in itself, settled before it enters any sentence and holding in every sentence; Having a syntactic position describes the word in the sentence, settled only by its place under a governor. The books arrange them the same way: every cited book treats ما يبنى and أنواع البناء together in the chapter المعرب والمبني, and the maḥall elsewhere, as الإعراب المحلي (10018 p.120, 3284 p.28) or among the things that have a position (121373); the map's own page for Word declinability already names the third row المبني باعتبار محله. The student gains the distinction that carries the parsing of every built word, مبني على الفتح في محل رفع: the first half is the word in itself (its class tells whether it is built at all, the fixed ending tells on what), the second half is its position, which changes from sentence to sentence while the fixed ending never does. A flat list of three would show the position as a third property of the same standing as the fixed ending, which is exactly what students confuse. The one alternative considered, a thing/carrier split ({Part of speech, Having a syntactic position} as the built word beside Fixed ending as the building itself), was rejected: the node is the built word, not building, so all three rows classify المبني and the carrier reading has no footing; and no book puts the maḥall in the building chapter. Order: part of speech before fixed ending as in every book, and the group before the single because the books treat building before positional inflection and the primary classification comes first. Headings and kinds of the three classifications are unchanged. A distribution fact that is not a dependency: 11825 p.63 notes that kasr and ḍamm never enter the verb (only the particle and the noun), while sukūn and fatḥ enter all three kinds."
+}

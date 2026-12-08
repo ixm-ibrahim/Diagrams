@@ -1,0 +1,50 @@
+{
+ "id": "nahw:453",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "group",
+   "heading_en": "Structure of the sentence",
+   "heading_ar": "أصل الجملة (تركيبها)",
+   "members": [
+    "nahw:481",
+    "nahw:532"
+   ],
+   "question_en": "The sentence by its build, classified two ways: by the part it opens with (a noun, a verb, an adverbial) and by whether it is built of a condition and its answer",
+   "criterion_en": "both sort the sentence by what it is composed of (its opening part; a condition with its answer), not by what the speaker does with its content or by where the sentence stands in a larger construction",
+   "criterion_ar": "ما يُقسَّم هنا هو الجملة باعتبار ما تتركب منه لا باعتبار معناها ولا محلها: أيكون صدرها اسمًا أم فعلًا أم ظرفًا، وأتتركب من شرط وجزاء أم لا (38149: أصل الجملة على أربعة أوجه: اسمية وفعلية وظرفية وشرطية، كل واحدة معرَّفة بما تتركب منه؛ 3284: الجملة الفعلية ما تألفت من الفعل والفاعل، والاسمية ما كانت مؤلفة من المبتدأ والخبر)",
+   "why": "Heading: Naḥw Mīr's own name for this division, أصل الجملة ('اعلم أن أصل الجملة على أربعة أوجه: اسمية، وفعلية، وظرفية، وشرطية', 38149 p. 39), glossed تركيبها because the book defines each of the four by what it is composed of (المبتدأ والخبر / الفعل وفاعله / الظرف والمظروف / الشرط والجزاء). Those four kinds are exactly the kinds of the two members put together, so in the books the two classifications are one division of the sentence by its build, which the map states as two criteria. Jāmiʿ al-durūs (3284 p. 284) defines the nominal and verbal sentence the same way ('ما تألفت من الفعل والفاعل', 'ما كانت مؤلفة من المبتدأ والخبر'). Order inside: 'Sentence opening' first, because nominal and verbal lead every list (3284, 10018, 11825, 121373 and 38149's own count) and the conditional comes fourth in the one book that counts it; 'Conditionality' second."
+  },
+  {
+   "kind": "group",
+   "heading_en": "Meaning of the sentence",
+   "heading_ar": "معنى الجملة",
+   "members": [
+    "nahw:454",
+    "nahw:535"
+   ],
+   "question_en": "The sentence by what the speaker does with its content, classified two ways: by whether the content is asserted, so that the speaker can be true or false, and by whether it is affirmed or carries a negation, a prohibition or a question",
+   "criterion_en": "both sort the sentence by the speaker's stance toward its content (asserting or performing; affirming or not), whatever its build and wherever it stands",
+   "criterion_ar": "ما يُقسَّم هنا هو الجملة باعتبار معناها لا باعتبار تركيبها ولا محلها: أيصح أن يوصف قائلها بالصدق أو الكذب (38149: الجملة الخبرية ما يتصف قائلها بالصدق أو الكذب)، وأهي موجبة أم غير موجبة (38149: الكلام الموجب ما ليس فيه نفي أو نهي أو استفهام؛ 9904: إما أن يكون الكلام موجبًا أو غير موجب)",
+   "why": "Heading: a plain phrase, since the cited books state these two divisions by their definitions rather than under a chapter name: Naḥw Mīr defines the declarative sentence by whether its speaker can be true or false (38149 p. 7) and the affirmative sentence by the absence of negation, prohibition and question (p. 38), and Ibn ʿAqīl invokes 'موجبًا أو غير موجب' as the condition of the exceptive rulings (9904, الاستثناء). Both are questions about the content, not the build: a negated statement (ما قام زيد) and a prohibition (لا تقم) are both non-affirmative though one is declarative and the other performative, and a nominal sentence can be any of the four. Order inside: 'Capacity for truth or falsehood' first, since Naḥw Mīr makes it the sentence's first division ('فالجملة على قسمين: خبرية وإنشائية') and the affirmative cut is stated only where a ruling needs it; 'Affirmation' second."
+  },
+  {
+   "kind": "single",
+   "id": "nahw:590",
+   "why": "The sentence's syntactic position is the one classification here that looks outward: it sorts the sentence by whether it stands where a single word could stand in a larger construction ('إن صح تأويلها بمفرد كان لها محل من الإعراب', 3284 p. 285; 'تنقسم الجمل من حيث محلها من الإعراب وعدمه', 121373 p. 26 n.), not by what the sentence is built of or what it means; Naḥw Mīr likewise sets 'صفة الجملة', the sentence described by its relation to the speech around it, apart from 'أصل الجملة'. It is the only classification of that aspect, and a group of one is forbidden, so it stays ungrouped. It comes last because every book that lists it puts it after the kinds of sentence (3284 items 3 and 4 after 1 and 2; 121373 and 38149 in a note after the kinds)."
+  }
+ ],
+ "dependencies": [
+  {
+   "classification": "nahw:532",
+   "depends_on": "nahw:530",
+   "note": "On the view of Ibn Hishām (Mughnī: الشرطية من قبيل الفعلية) and of the editor of Naḥw Mīr ('والشرطية من أنواع الجمل الفعلية', 38149 p. 39 n.), the conditional sentence is a kind of verbal sentence, since a verb follows the conditional particle; on that view 'Conditionality' divides only the verbal sentence and would belong beneath 'Verbal sentence'. Zamakhsharī and Naḥw Mīr's own text count it instead as a fourth coordinate kind, and the map's criterion (whether the content is made to depend on a condition) follows that reading, so it is reported, not moved."
+  },
+  {
+   "classification": "nahw:481",
+   "depends_on": "nahw:455",
+   "note": "Apparent only. Naḥw Mīr alone places the nominal/verbal division beneath the declarative sentence ('الجملة الخبرية ... وهي نوعان: ما كان جزءه الأول اسمًا ... وما كان جزءه الأول فعلًا', 38149 p. 7). This is one book's order of exposition, not a dependence: performative sentences are nominal or verbal too (أنت حرٌّ; اضربْ), and every other cited book applies the division to all sentences. Reported for completeness; no move advised."
+  }
+ ],
+ "why": "Five classifications, three subjects. 'Sentence opening' and 'Conditionality' both sort the sentence by what it is built of: Naḥw Mīr counts the conditional sentence with the nominal, verbal and adverbial as the four 'أصل الجملة', each defined by its parts (38149 p. 39), and Jāmiʿ al-durūs defines the nominal and verbal sentence by their parts too (3284 p. 284), so the two rows are one division in the books that the map states as two criteria. 'Capacity for truth or falsehood' and 'Affirmation' both sort the sentence by what the speaker does with its content: the declarative sentence is the one whose speaker can be true or false (38149 p. 7) and the affirmative sentence the one with no negation, prohibition or question in it (38149 p. 38; 9904 الاستثناء); the books state both by meaning and use both as conditions of rulings. 'Syntactic position' alone sorts the sentence by where it stands, by whether a single word could stand in its place (3284 p. 285), which al-Jadīʿ states as a division 'من حيث محلها من الإعراب' (121373 p. 26 n.) and which Naḥw Mīr keeps apart from the kinds as the sentence's 'صفة'. So the node reads 'Structure of the sentence' (opening; conditionality), then 'Meaning of the sentence' (truth or falsehood; affirmation), then 'Syntactic position' ungrouped: two groups of two beside one single, which pays for the added level. The student gains the three questions one asks of any sentence, how it is built, what it does, and where it stands, and sees that the conditional row is of a piece with nominal/verbal (where the books put it) and the affirmation row of a piece with declarative/performative, which a flat list of five hides. Order: the books list the kinds by build first and إعراب الجمل after them, and the rule puts form before meaning, so structure, meaning, position; inside each group the primary division leads. Two dependences reported and left alone: the conditional sentence as a kind of verbal sentence (Ibn Hishām, the Naḥw Mīr editor), and Naḥw Mīr's placing of nominal/verbal beneath the declarative, which is an order of exposition rather than a true dependence. Headings and kinds of the five classifications are unchanged."
+}

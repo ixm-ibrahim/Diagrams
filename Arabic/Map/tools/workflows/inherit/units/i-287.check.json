@@ -1,0 +1,18 @@
+{
+ "unit": "i-287",
+ "ok": true,
+ "reason": "Both moves hold. جمع-ممدود is one concept (جامع الدروس العربية, 3284) stated in both chapters of the book: heading 42 under جمع المذكر السالم (إن جمعتَ الممدودَ هذا الجمع، فهمزتُه تُعطى حُكمَها في التثنية) and heading 43 under جمع المؤنث السالم (إن كان ما يُرادُ جمعُهُ هذا الجمع ممدودًا، فهمزته تعطى حكمها في التثنية). The rule itself (the hamza follows its dual ruling) is word-for-word the same, names neither gender, and is stated on both of the division's two kinds, which is the lift criterion exactly; النحو الواضح (heading 197, in جمع-ممدود-بالواو-نون) states it jointly for both kinds (إنْ صَحَّ جَمْعُ الاسْمِ الْمَمْدُودِ جمع مذكر سالما أو جمع مؤنث سالما، عُومل في الجمْع مُعاملتَه في التثنية). It is not a trivial truth but a forming rule. Nothing was missed: every other ruling is gender-specific by its content. The inflection rulings differ (waw/ya vs damma/kasra); جمع-صحيح-اخر-وشبهه names the masculine; جمع-منقوص-مقصور-جمعا-سالما says جمعًا سالمًا but its content (damma before the plural waw, kasra before the ya) is the masculine's alone, the feminine treating the defective and shortened as in the dual (3284 heading 43; النحو الواضح heading 197), so it is rightly not lifted; the plural waw, the nun and the four conditions are masculine-only; dropping the ta, the vowelless-second-radical rule, the appended words and the list of nouns are feminine-only; the owner's ما-جري-علي-فعل (participles take the sound plural, not the broken) names no gender and its book hangs it on الجمع, so it is not a push. The sorter's note on جمع-مقصور is confirmed from the evidence: the concept carries heading 42 (alif dropped, fatha remains, the masculine مصطفَوْن rule) and heading 43 (alif given its dual ruling, the feminine حبليات rule); the placement note on nahw:88 shows the card was placed there for the حبليات rule, yet the displayed definition is the heading-42 text. A move to nahw:86 would strand the feminine rule and duplicate what جمع-منقوص-مقصور-جمعا-سالما already says there, and a lift fails because the two rules differ, so stay is right; the fix is to show the heading-43 definition, which is a definition choice, not a move. Both dependency notes stand: gender is the only classification of nahw:84, and the forming rules are ordered by the singular's ending, a classification of the noun, not of the sound plural.",
+ "moves": [
+  {
+   "ruling": "جمع-ممدود",
+   "ok": true,
+   "reason": "Lift from nahw:86 to nahw:84 supported. The concept's own evidence shows the same rule under both chapters of 3284 (heading 42 masculine, heading 43 feminine): the hamza of a mamdud is given its ruling as in the dual. The rule names no gender, is stated on both kinds of the division in near-identical words, and النحو الواضح states it for the masculine and feminine plural in one sentence. Keeping this placement as the surviving entry is fine; both placements are the same concept id, so which one is 'kept' changes nothing."
+  },
+  {
+   "ruling": "جمع-ممدود",
+   "ok": true,
+   "reason": "Lift-and-merge from nahw:88 into the lifted entry supported. It is the same concept id with the same definition (heading 43's wording is the one the unit shows for both placements); folding the second placement into the one on nahw:84 removes a duplicate, not a distinct ruling. The sorter's 'identical wording' slightly overstates it (the protasis differs: إن جمعتَ الممدودَ vs إن كان ما يُرادُ جمعُهُ ممدودًا) but the rule stated is the same."
+  }
+ ],
+ "missed": []
+}

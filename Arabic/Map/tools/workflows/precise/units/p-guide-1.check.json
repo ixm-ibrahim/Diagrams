@@ -1,0 +1,56 @@
+{
+ "verdicts": [
+  {
+   "id": "irab:358",
+   "field": "en",
+   "ok": true,
+   "reason": "'show' is on the list of words that fail the test; 'appears' is one of the listed exact words and is the literal verb of the Arabic step name itself (ما الذي يظهر على آخرها). The question keeps its shape and its open 'what', which is right, because the answers are a building vowel (2.1), an overt sign (2.2) or nothing, the sign being implied (2.3); one verb swapped, 'the ending' kept, the 'Step 2:' prefix kept, no fixed name or standard term touched, and the 'old' text matches the unit. 'carries' (accepted in p-001 for the irab:394 criterion) would also be exact, but this step asks what is visible, so 'appears' is the closer word.",
+   "better": ""
+  },
+  {
+   "id": "irab:362",
+   "field": "en",
+   "ok": true,
+   "reason": "'find' is on the list; 'identify' names the result the step wants (which word, or which abstract governor, gives the case or mood), covers 3.3, where nothing can be located in the wording (الابتداء، التجرد), and is the verb this guide already uses in Step 1 ('identify the part of speech'), so the two steps read in parallel. One word, the 'Step 3:' prefix kept. The user's fixed 'How to find each word's role in the sentence' is another guide's title and is not touched.",
+   "better": ""
+  },
+  {
+   "id": "irab:387",
+   "field": "en",
+   "ok": false,
+   "reason": "'Clause read as a verbal noun' is not a vague rendering but the glossary's accepted name of المصدر المؤول (design/glossary.json: accepted u-015#8, both skeptics clean; its note records 'interpreted maṣdar' only as a classroom gloss to mention). The same wording carries a dozen names in data/english.json (Doer / Subject / Object that is a clause read as a verbal noun; Clause read as a verbal noun after a verbal-noun particle; Annexed to a clause read as a verbal noun) and its sibling 'Clause read as a single word', whose glossary note says that taʾwīl is deliberately 'a re-reading'. Renaming the guide's step alone would name the same Arabic kind two ways, and 'interpreted' is the map's word for a different taʾwīl (مؤول بالمشتق, 'Non-derived noun interpreted as derived'). The feared collision with قراءة does not arise: 7.6 uses 'reading' as a noun, and the step carries the Arabic in brackets. Keep the current wording.",
+   "better": ""
+  },
+  {
+   "id": "irab:389",
+   "field": "en",
+   "ok": true,
+   "reason": "'drop' is the map's own word for a letter or vowel falling away (ṣarf spine: 'drops in some', 'dropped with its vowel transferred', 'the initial hamza ... drops'), so in a parsing step it reads as elision; 'reject' is the exact act for an inadmissible parsing (the books' مردود، لا يجوز), is what the page describes (a reading that fails either test is disqualified), and pairs with 7.2's 'Prefer', so the siblings read as one sequence of moves. One word, the imperative kept, nothing standard replaced.",
+   "better": ""
+  },
+  {
+   "id": "irab:390",
+   "field": "en",
+   "ok": true,
+   "reason": "Among the step names 'reading' stood for two notions: وجه (7.2, 7.5) and قراءة (7.6, 'the reading you recite'). Step 7's own name already calls وجه 'parsing' ('more than one parsing'), so 'parsings' names the same notion the same way and leaves 'reading' to قراءة. One word; the gloss after the colon keeps its shape.",
+   "better": ""
+  },
+  {
+   "id": "irab:393",
+   "field": "en",
+   "ok": true,
+   "reason": "الوجهين are the two parsings, the notion Step 7 and 7.2 name 'parsing'; 'both parsings' keeps that name, and 'readings' would send the student to the Qurʾānic readings that 7.6 treats as a separate matter. One word, the imperative kept.",
+   "better": ""
+  }
+ ],
+ "missed": [
+  {
+   "id": "irab:383",
+   "field": "en",
+   "old": "5.5 When to assume a deleted word, where, and how much",
+   "new": "5.5 When to supply a deleted word, where, and how much",
+   "why": "يُقدَّر is التقدير, the parser's act of supplying the deleted word and stating it (تقديره كذا); 'assume' names only a supposition and lets a student think the deleted word is guessed. 'supply' is the standard English (Wright: 'must be supplied') and the verb this guide already uses for the same notion in its pages ('Supply a deleted word only where ...', 'the supplied word', 'supply as little as possible' in 5.5; 'a governor is supplied only where ...' in Step 3; 'supplied from the stated words' in 7.2), so the step name then names the notion the way the guide does. One word; 'where, and how much' and the Arabic untouched."
+  }
+ ],
+ "note": "Re-read the guide title (fixed) and all 43 step names against the test. Checked against the glossary and english.json and left as exact: 'what they attach to' (5.2) is the map's own name of المتعلَّق ('What the prepositional phrase attaches to', 'Deletion of what the prepositional phrase attaches to'); 'formal governor' (3.3) is the glossary's العامل اللفظي beside 'abstract governor'; 'returning pronoun' (عائد), 'contextual indicator' (قرينة), 'excepted noun', 'substitute', 'specifier', 'object of purpose', 'object of accompaniment', 'circumstantial accusative', 'coordinated', 'answer', 'adverb', 'in the position of', 'quasi-sentence' and 'inflectional position' all match their map names; 'parallels' (7.3) renders نظير ذلك الموضع, a parallel passage, not the ṣarf 'analogue'; 'the default and the apparent' (الأصل والظاهر), 'what wins when ... tie' (the page's own 'tie-breakers'), 'the ambiguities a student meets most', 'its clause' (صلته), 'explain the choice of construction', 'arrangement' (النظم) and 'figurative use' (المجاز) are exact or the guide's settled gloss, and 'declinable / indeclinable / overt / implied / governor / follower / doer / subject / predicate' are standard terms. Two things outside the test: the pages of 388, 389, 390 and 393 still say 'reading' for وجه and 'drop' for 7.1's move, so after the step names change the pages no longer share their word (pages are out of scope here, flagged for whoever edits them); and nothing in this unit is named 'Case and mood' or 'Inflectional state', so the user's late question about 'signs of inflection' does not act on p-guide-1."
+}

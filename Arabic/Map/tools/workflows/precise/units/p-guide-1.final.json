@@ -1,0 +1,48 @@
+{
+ "unit": "p-guide-1",
+ "changes": [
+  {
+   "id": "irab:358",
+   "field": "en",
+   "old": "Step 2: declinable or indeclinable, and what does the ending show?",
+   "new": "Step 2: declinable or indeclinable, and what appears on the ending?",
+   "why": "'show' fails the test; 'appears' is the exact word (the sign appears, is overt) and the literal verb of the Arabic step name itself (ما الذي يظهر على آخرها). The open 'what' stays because the answers are a building vowel (2.1), an overt sign (2.2) or nothing, the sign being implied (2.3). One verb swapped, 'the ending' and the 'Step 2:' prefix kept; accepted by the skeptic."
+  },
+  {
+   "id": "irab:362",
+   "field": "en",
+   "old": "Step 3: find the governor",
+   "new": "Step 3: identify the governor",
+   "why": "'find' fails the test; 'identify' names the result the step wants (which word, or which abstract governor, gives the case or mood), covers 3.3, where the governor (الابتداء، التجرد) cannot be located in the wording, and is the verb Step 1 already uses ('identify the part of speech'), so the two steps read in parallel. The user's fixed 'How to find each word's role in the sentence' is another guide's title and is untouched; accepted by the skeptic."
+  },
+  {
+   "id": "irab:383",
+   "field": "en",
+   "old": "5.5 When to assume a deleted word, where, and how much",
+   "new": "5.5 When to supply a deleted word, where, and how much",
+   "why": "Added from the skeptic's missed list, rightly: يُقدَّر is التقدير, the parser's act of supplying the deleted word and stating it (تقديره كذا); 'assume' names only a supposition and lets a student think the deleted word is guessed. 'supply' is the standard English (Wright: 'must be supplied') and the verb this guide's own 5.5 page uses for the notion ('Supply a deleted word only where …', 'the supplied word', 'supply as little as possible'); 'understood' is not free, being the map's name of ملحوظ. One word; 'where, and how much' and the Arabic untouched."
+  },
+  {
+   "id": "irab:389",
+   "field": "en",
+   "old": "7.1 Drop what contradicts the meaning or the technical rules of grammar, or what is unattested",
+   "new": "7.1 Reject what contradicts the meaning or the technical rules of grammar, or what is unattested",
+   "why": "'drop' is the map's own word for a letter or vowel falling away (ṣarf spine: 'drops in some', 'dropped with its vowel transferred'), so in a parsing step it reads as elision; 'reject' is the exact act for an inadmissible parsing (the books' مردود، لا يجوز), is what the page describes, and pairs with 7.2's 'Prefer', so the siblings read as one sequence of moves. One word, the imperative kept; accepted by the skeptic."
+  },
+  {
+   "id": "irab:390",
+   "field": "en",
+   "old": "7.2 Prefer the default and the apparent: what wins when readings tie",
+   "new": "7.2 Prefer the default and the apparent: what wins when parsings tie",
+   "why": "Among the step names 'reading' stood for two notions, وجه (7.2, 7.5) and قراءة (7.6, 'the reading you recite'). Step 7's own name already calls وجه 'parsing' ('more than one parsing'), so 'parsings' names the same notion the same way and leaves 'reading' to قراءة. One word; the gloss after the colon keeps its shape; accepted by the skeptic."
+  },
+  {
+   "id": "irab:393",
+   "field": "en",
+   "old": "7.5 Otherwise record both readings",
+   "new": "7.5 Otherwise record both parsings",
+   "why": "الوجهين are the two parsings, the notion Step 7 and 7.2 name 'parsing'; 'both parsings' keeps that name, and 'readings' would send the student to the Qurʾānic readings that 7.6 treats as a separate matter. One word, the imperative kept; accepted by the skeptic."
+  }
+ ],
+ "note": "Final for p-guide-1 after the skeptic's check. Dropped irab:387 ('read as' → 'interpreted'): the skeptic is right that 'Clause read as a verbal noun' is the glossary's accepted name of المصدر المؤول (design/glossary.json, with 'Clause read as a single word' beside it) carrying some twenty names in data/english.json, while 'interpreted' is the map's word for the other taʾwīl (مؤول بالمشتق, 'Non-derived noun interpreted as derived'), so renaming the step alone would name one Arabic kind two ways; and 7.6 uses 'reading' as a noun with the Arabic in brackets, so the collision I feared does not arise. Added irab:383 ('assume' → 'supply') from the skeptic's missed list, verified against the 5.5 page and the glossary. The guide title (fixed) and the other 37 step names are left as they are: they use standard terms (noun, verb, particle, declinable, indeclinable, overt, implied, governor, follower, doer, subject, predicate, substitute, specifier, excepted noun, object of purpose, object of accompaniment, circumstantial accusative, quasi-sentence, inflectional position, 'in the position of') or the map's settled names ('what they attach to' for المتعلَّق, 'formal governor' for العامل اللفظي beside 'abstract governor', 'returning pronoun' for العائد, 'contextual indicator' for القرينة, 'answer' for الجواب, 'reading' for قراءة in 7.6, 'arrangement' for النظم, 'figurative use' for المجاز), and 'position' in Step 4 and 4.5 is on the list of exact words. Out of scope but flagged for whoever edits pages: the pages of 388, 389, 390 and 393 still say 'reading' for وجه and 'drop' for 7.1's move, and the 4.4 page says 'assumed' for a hidden ناصب, so after these step names change those pages no longer share their word. Nothing in this unit is named 'Case and mood' or 'Inflectional state', so the user's late question about 'signs of inflection' does not act on p-guide-1; its only trace here, 'case or mood' in the Step 3 page, is a page and stays."
+}

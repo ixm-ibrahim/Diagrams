@@ -1,0 +1,259 @@
+{
+ "unit": "u-043",
+ "entries": [
+  {
+   "k": "node",
+   "id": "sarf:331",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "إعلال عين الفعل والاسم",
+   "en": "Weak-letter change in the second radical of verbs and nouns",
+   "parent": {
+    "ar": "إعلال العين",
+    "en": "Weak-letter change in the second radical"
+   },
+   "beneath": [
+    "Weak-letter change in the second radical of the verb",
+    "Weak-letter change in the second radical of a noun matching a verb pattern or modelled on a verb",
+    "Second radical kept sound in a noun neither matching a verb pattern nor modelled on a verb"
+   ],
+   "on_record": [],
+   "question_en": "Alteration of the ʿayn by the kind of word and whether it runs on the verb",
+   "criterion_en": "By whether the hollow word is a verb, a noun on a verb pattern or running on the verb (weakened by analogy with the verb), or a noun on no verb pattern and not running on it (kept sound, with listed exceptions) (8667)",
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "sarf:338",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "إبدال الصحيح والمعتل",
+   "en": "Substitution of sound and weak letters",
+   "parent": {
+    "ar": "الإبدال",
+    "en": "Letter substitution"
+   },
+   "beneath": [
+    "Sound letter for sound letter",
+    "Sound letter for weak letter",
+    "Weak letter for sound letter"
+   ],
+   "on_record": [],
+   "question_en": "Substitution by the soundness of the two letters",
+   "criterion_en": "By the soundness of the two letters: sound for sound, sound for weak, weak for sound (121373, 3284); weak for weak is iʿlāl by conversion and is treated there",
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "sarf:357",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "إدغام المثلين والمتقاربين",
+   "en": "Assimilation of identical and proximate letters",
+   "parent": {
+    "ar": "الإدغام",
+    "en": "Assimilation"
+   },
+   "beneath": [
+    "Assimilation of identical letters",
+    "Assimilation of proximate letters"
+   ],
+   "on_record": [],
+   "question_en": "Assimilation by the two letters",
+   "criterion_en": "whether the two letters are identical or merely proximate",
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "sarf:362",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "الإخفاء (إخفاء الحركة)",
+   "en": "Concealment of the vowel",
+   "parent": {
+    "ar": "ما يجري على المثلين",
+    "en": "Treatment of identical letters"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "Concealment / vowel reduction (ikhfa')",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "sarf:373",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الإدغام الصغير والكبير",
+   "en": "Minor and major assimilation",
+   "parent": {
+    "ar": "الإدغام",
+    "en": "Assimilation"
+   },
+   "beneath": [
+    "Minor assimilation",
+    "Major assimilation"
+   ],
+   "on_record": [
+    {
+     "en": "Assimilation by whether the first letter was quiescent",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Assimilation by whether the first letter was vowelless",
+   "criterion_en": "whether the first of the two letters was vowelless to begin with (minor) or both were vowelled and the first was silenced or its vowel transferred (major)",
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "sarf:381",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "اجتماع الهمزتين",
+   "en": "Two hamzas meeting in one word or in two",
+   "parent": {
+    "ar": "تخفيف الهمزة",
+    "en": "Lightening of the hamza"
+   },
+   "beneath": [
+    "Two hamzas in one word",
+    "Two hamzas in two words"
+   ],
+   "on_record": [],
+   "question_en": "Two hamzas by where they meet",
+   "criterion_en": "whether the two hamzas meet in one word or in two",
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "sarf:390",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "العوض عن المحذوف",
+   "en": "Deletion with and without compensation",
+   "parent": {
+    "ar": "الحذف",
+    "en": "Deletion"
+   },
+   "beneath": [
+    "Uncompensated deletion",
+    "Compensated deletion"
+   ],
+   "on_record": [
+    {
+     "en": "Elision with and without compensation",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "Compensation for elision",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Deletion by whether the deleted letter is compensated",
+   "criterion_en": "By whether the deleted letter is made up for: deletion without compensation, and deletion compensated by a letter or tanwīn (inferred; the books mention the compensation at each deletion: the tāʾ of عِدة and استقامة, the tanwīn of جوارٍ, the hamza of ابن and اسم)",
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "sarf:394",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "عوارض النطق",
+   "en": "Kinds of pronunciation phenomena",
+   "parent": {
+    "ar": "ما يعرض للكلمة في النطق",
+    "en": "Pronunciation phenomena"
+   },
+   "beneath": [
+    "imāla",
+    "Meeting of two vowelless letters",
+    "Beginning the word (hamza of connection)",
+    "Pause"
+   ],
+   "on_record": [
+    {
+     "en": "Kinds of pronunciation change",
+     "src": "first review, accepted"
+    }
+   ],
+   "question_en": "The pronunciation phenomenon by its kind",
+   "criterion_en": "By the kind of phenomenon: imāla, two vowelless letters, onset (the connective hamza), pause; two vowelless letters can arise in connected speech and in pause alike",
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "sarf:403",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "الابتداء (همزة الوصل)",
+   "en": "Beginning the word (hamza of connection)",
+   "parent": {
+    "ar": "عوارض النطق",
+    "en": "Kinds of pronunciation phenomena"
+   },
+   "beneath": [
+    "Hamza of connection and hamza of disjunction"
+   ],
+   "on_record": [
+    {
+     "en": "Starting speech on a word (hamza of connection)",
+     "src": "first review, refused"
+    }
+   ],
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "sarf:404",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "همزتا الوصل والقطع",
+   "en": "Hamza of connection and hamza of disjunction",
+   "parent": {
+    "ar": "الابتداء (همزة الوصل)",
+    "en": "Beginning the word (hamza of connection)"
+   },
+   "beneath": [
+    "Hamza of connection",
+    "Hamza of disjunction"
+   ],
+   "on_record": [],
+   "question_en": "Initial hamza by whether it drops in connected speech",
+   "criterion_en": "whether the initial hamza stays in connected speech (قطع) or drops (وصل)",
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "sarf:415",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أوجه الوقف",
+   "en": "Ways of pausing on a vowelled ending",
+   "parent": {
+    "ar": "الوقف على المتحرك",
+    "en": "Pause on a vowelled ending"
+   },
+   "beneath": [
+    "Removing the vowel",
+    "rawm",
+    "ishmām",
+    "Doubling",
+    "Vowel transfer",
+    "Adding the hāʾ of silence"
+   ],
+   "on_record": [
+    {
+     "en": "Ways of pausing",
+     "src": "first review, accepted"
+    }
+   ],
+   "question_en": "Ways of pausing on a vowelled ending",
+   "criterion_en": "by what is done with the final vowel: dropped, faintly sounded, shown by the lips, replaced by doubling the consonant, or moved onto the previous consonant",
+   "i": 11
+  }
+ ]
+}

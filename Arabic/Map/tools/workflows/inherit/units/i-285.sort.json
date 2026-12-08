@@ -1,0 +1,48 @@
+{
+ "unit": "i-285",
+ "owner": "nahw:82",
+ "moves": [
+  {
+   "ruling": "صفات-بالاسكان",
+   "from": "nahw:90",
+   "to": "nahw:84",
+   "action": "move",
+   "why": "This is the sound feminine plural's rule, not a broken-plural rule: it fixes the vowel of the second radical of a فَعْلَة word before the ending ـات (a geminate keeps its sukūn; an adjective keeps its sukūn, as ضَخْمات; لَجَبات and رَبَعات took fatḥa because they were felt as nouns). Its examples لَجَبات and رَبَعات are sound plurals in ـات, and nothing in it concerns breaking the singular's form. Within the sound plural it belongs to the feminine kind."
+  },
+  {
+   "ruling": "ما-استغني-فيه-بالتصحيح",
+   "from": "nahw:90",
+   "to": "nahw:84",
+   "action": "move",
+   "why": "Its heading and its rule are about the sound plural: 'suffice with the sound plural (التصحيح) in فعّال and other verb-like forms', with حسّانون، صدّيقون، معطون، مكرمون، مرزوقون as examples; the closing clause (مفاعيل and مفاعل heard in such words, like مطافل) is the exception to that rule. The sound plural already carries the general form of this rule (ما جرى على الفعل: verb-like forms take the sound plural and are not broken), so the two belong together. They are not merged: this one is the detailed statement with examples and the exception, the other the general one."
+  },
+  {
+   "ruling": "جمع-مركبات",
+   "from": "nahw:90",
+   "to": "nahw:82",
+   "action": "lift",
+   "same_as": "",
+   "why": "A rule for the plural of compounds as such, not for the broken plural: by its own wording an ابن-compound for rational beings takes the sound masculine plural or the broken plural, and a ذو-compound takes the sound masculine plural only. It gives the answer for both kinds of this division, so it sits with the Plural's own 'plural of proper nouns', which is the same type of rule (how a class of words is pluralized). No restatement on the other kind to merge."
+  },
+  {
+   "ruling": "بنات-حرفين",
+   "from": "nahw:90",
+   "to": "nahw:82",
+   "action": "lift",
+   "same_as": "",
+   "why": "By its wording it lists the plurals of biliteral nouns across every kind of this division: sound masculine (سنون، قلون، ثبون), sound feminine (سنوات، ثبات، عضوات، هنات) and broken (آم for أمة, which the text itself singles out as the one broken plural: عند تكسير الأمة). It is a rule for how biliteral nouns are pluralized, true of the plural as a whole, so it belongs on Plural beside the plural of proper nouns and of compounds; left on the broken plural it files seven sound plurals under the wrong kind. No restatement on the other kind to merge."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The two standing-in rulings on the broken plural (النيابة وضعًا, النيابة استعمالًا) presuppose the paucity-or-multitude split (جمع القلة / جمع الكثرة), which the broken plural's page keeps beneath nahw:90. The Plural page records that two books (38149, 122234) count the two sound plurals among the plurals of paucity, which would make paucity-or-multitude a classification of the whole Plural, a sibling of this one. Even under that reading these two rulings would make sense for the broken kind only, since they speak of 'the two patterns' (البناءان) and the sound plural has no patterns; so if the paucity-or-multitude cut is ever raised to nahw:82, these rulings should stay with the broken plural and not rise with it."
+  },
+  {
+   "note": "The sound plural's own division is by gender. Of the rulings moved to nahw:84, الصفات بالإسكان is the sound feminine plural's rule alone (the vowel of the second radical of فَعْلَة before ـات), so the pass over nahw:84's gender division should push it down to the feminine kind. The two rulings lifted to Plural (جمع المركبات: ذو takes only the sound masculine plural; بنات الحرفين: سنون beside سنوات) also name a gendered sound plural, but each names the broken plural too, so they stop at Plural."
+  },
+  {
+   "note": "The rulings that decide which plural a word takes (ما جرى على الفعل and ما استغني فيه بالتصحيح on the sound plural; تكسير الأسماء والصفات and the pattern headings اسمًا مذكرًا / وصفًا مذكرًا / الثلاثي المؤنث اسمًا on the broken plural) all presuppose classifications of the singular noun, not of the plural: noun versus adjective, gender, letter count (three, four or five letters) and the verb-likeness of participles. Those are classifications of another node, so they do not move this division, but a student needs them before this division's rulings can be applied."
+  }
+ ],
+ "stays": 20
+}

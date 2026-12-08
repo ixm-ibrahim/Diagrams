@@ -1,0 +1,231 @@
+{
+ "changes": [
+  {
+   "i": 2,
+   "ar": "٤.٢.٢ مصدر أم ظرف أم حال أم مفعول لأجله؟",
+   "en_old": "4.2.2 Absolute object, adverb, circumstantial accusative or object of purpose?",
+   "en_new": "4.2.2 Verbal noun (absolute object), adverb, circumstantial accusative or object of purpose?",
+   "reason": "Rule 4: the Arabic on the page says مصدر, whose English everywhere in the map is 'verbal noun'; the heading showed only its function, 'absolute object', so both readers saw a term that is not in the Arabic and had to work out why 4.2.1 and 4.2.2 both say 'absolute object'. Showing the word and its function together ('verbal noun (absolute object)', the scholar's own wording) keeps one Arabic to one English and tells the student what the question is about. 'Adverb' stays: the glossary fixes الظرف = adverb (its children 'adverb of time' and 'adverb of place' give the scope), and both readers recognised it.",
+   "follow": []
+  },
+  {
+   "i": 4,
+   "ar": "٤.٢.٤ المنصوب بعد الواو: معطوف أم مفعول معه؟",
+   "en_old": "4.2.4 An accusative after wāw: coordinated or object of accompaniment?",
+   "en_new": "4.2.4 An accusative after wāw: coordinated noun or object of accompaniment?",
+   "reason": "Rule 4: the map's English for المعطوف is 'coordinated noun' (data/english.json) and for العطف 'coordination'; the heading used the bare adjective, which the scholar called elliptical and which sent the student to 'conjoined' first. The full term is what the rest of the map says; 'conjoined' is not adopted because the glossary already changed it to 'coordinated' to match 'coordination'.",
+   "follow": []
+  },
+  {
+   "i": 9,
+   "ar": "الخطوة ٥: أكمل ما تطلبه الكلمة",
+   "en_old": "Step 5: close what the word demands",
+   "en_new": "Step 5: complete what the word requires",
+   "reason": "Rule 3 (plain English): 'close' is not what أكمل means and the student read it as shutting something; both readers independently proposed 'complete what the word requires', which says what the step does (every governing word has dependents that must be supplied) and needs no Arabic to be understood.",
+   "follow": []
+  },
+  {
+   "i": 10,
+   "ar": "٥.١ الفعل وفاعله، والمبتدأ وخبره",
+   "en_old": "5.1 The verb and its agent, the subject and its predicate",
+   "en_new": "5.1 The verb and its doer, the subject and its predicate",
+   "reason": "Rule 6: الفاعل = doer is decided. The student had to pause at 'agent' and work it out from the Arabic; 'doer' is the name of the Ājurrūmiyya classes and the map's own reader. The scholar's worry that 'subject' would collide with المبتدأ does not arise, since 'doer' is not 'subject'. Every compound built on 'agent' follows (the 16 names below, plus the 118 concept names in data/english.json that contain 'agent', which the word-mode replacement covers).",
+   "follow": [
+    "Agent -> Doer",
+    "Deputy agent -> Deputy doer",
+    "Agent annexed to an article-bearing noun -> Doer annexed to an article-bearing noun",
+    "Agent of niʿma and biʾsa -> Doer of niʿma and biʾsa",
+    "Agent with the article -> Doer with the article",
+    "Agents by form -> Doers by form",
+    "Clausal agent -> Clausal doer",
+    "Concealed-pronoun agent explained by a specifier -> Concealed-pronoun doer explained by a specifier",
+    "Explicit-noun agent -> Explicit-noun doer",
+    "Forms of the agent of niʿma and biʾsa -> Forms of the doer of niʿma and biʾsa",
+    "Pronoun agent -> Pronoun doer",
+    "Raising a sufficient agent -> Raising a sufficient doer",
+    "Subjects completed by a predicate or an agent -> Subjects completed by a predicate or a doer",
+    "The word mā as agent -> The word mā as doer",
+    "Verb whose agent is unnamed -> Verb whose doer is unnamed",
+    "What deputizes for the agent -> What deputizes for the doer",
+    "Indicator of the agent -> Indicator of the doer",
+    "tāʾ of the agent -> tāʾ of the doer"
+   ]
+  },
+  {
+   "i": 12,
+   "ar": "٥.٣ الموصول وصلته وعائده",
+   "en_old": "5.3 The relative, its clause and its returning pronoun",
+   "en_new": "5.3 The relative noun, its clause and its returning pronoun",
+   "reason": "Rule 4: the map's English for الموصول is 'relative noun' (glossary, 22 concept names, and 'relative particle' for الموصول الحرفي); the heading alone said 'the relative', which both readers called bare. 'Relative pronoun' is not adopted even though it is Wright's and Ryding's term, because in this map الاسم الموصول sits beside 'Pronoun' (الضمير) as a different kind of definite noun, and a 'relative pronoun' that is not under 'Pronoun' would confuse the student; the Ājurrūmiyya classes say 'relative noun' for the same reason. 'Returning pronoun' stays (see the next change).",
+   "follow": []
+  },
+  {
+   "i": 12,
+   "ar": "العائد",
+   "en_old": "Resumptive pronoun",
+   "en_new": "Returning pronoun",
+   "reason": "Rule 4: العائد has two English names in the map, 'returning pronoun' (this heading and one concept name) and 'resumptive pronoun' (eight concept names); one must go. Rule 1 decides for 'returning pronoun': it is the name the student's Qaṭr class used, a scholar accepts it as a rendering (the scholar marked it acceptable, a literal rendering found in translations), and 'resumptive' is already the map's English for a different Arabic term, الاستئنافية = 'resumptive sentence', so 'resumptive pronoun' would make a beginner think the two are related. 'Resumptive pronoun' remains the term a scholar would use in linguistics, but the map is read by students first, and the Arabic beside the English keeps the scholar informed.",
+   "follow": [
+    "Resumptive pronoun -> Returning pronoun",
+    "Elision of the resumptive pronoun -> Elision of the returning pronoun",
+    "Elision of the genitive resumptive pronoun -> Elision of the genitive returning pronoun",
+    "Elision of the nominative resumptive pronoun -> Elision of the nominative returning pronoun",
+    "Elision of the accusative resumptive pronoun -> Elision of the accusative returning pronoun",
+    "Elision of the prepositionally governed resumptive pronoun -> Elision of the prepositionally governed returning pronoun",
+    "Cases barring elision of the genitive resumptive pronoun -> Cases barring elision of the genitive returning pronoun",
+    "Resumptive pronoun made genitive by annexation -> Returning pronoun made genitive by annexation",
+    "Resumptive pronoun made genitive by a preposition -> Returning pronoun made genitive by a preposition"
+   ]
+  },
+  {
+   "i": 14,
+   "ar": "٥.٥ متى يُقدَّر محذوف، وأين، وكم",
+   "en_old": "5.5 When to assume a deleted word, where, and how much",
+   "en_new": "5.5 When to assume an elided word, where, and how much",
+   "reason": "Rule 4: the map's English for الحذف / المحذوف is 'elision' / 'elided' in every other name (Elision, Noun with an elided letter, With its governor elided, Compensated elision); 'deleted' appeared only here, and the student said 'omitted' or 'elided' is what they would say. 'Assume' stays: the student called it a reasonable rendering of يُقدَّر, and 'how much' is right for كم (the question is how much may be elided), as the scholar confirmed.",
+   "follow": []
+  },
+  {
+   "i": 16,
+   "ar": "٦.١ الجملة التي لها محل",
+   "en_old": "6.1 A sentence with a position",
+   "en_new": "6.1 A sentence with a syntactic position",
+   "reason": "Rule 4: the map's English for المحل is 'syntactic position' (glossary; 'Sentences with a syntactic position', 'Indeclinable word with a syntactic position', 'With a syntactic position'); the heading dropped the adjective and both readers found the bare 'position' terse, the scholar asking for something to signal the technical sense. 'Sentence' stays rather than 'clause' because the glossary fixes الجملة = sentence, with 'clausal' only inside compounds.",
+   "follow": []
+  },
+  {
+   "i": 17,
+   "ar": "٦.٢ الجملة التي لا محل لها",
+   "en_old": "6.2 A sentence with no position",
+   "en_new": "6.2 A sentence with no syntactic position",
+   "reason": "Same as 6.1: المحل = 'syntactic position' everywhere else in the map ('Sentences with no syntactic position', 'With no syntactic position'); the heading should say what the glossary says.",
+   "follow": []
+  },
+  {
+   "i": 20,
+   "ar": "٧.١ أسقِط ما يخالف المعنى أو الصناعة أو ما لم يثبت",
+   "en_old": "7.1 Drop what fails the meaning, the rules of the art, or needs an unattested rule",
+   "en_new": "7.1 Drop what contradicts the meaning or the technical rules of grammar, or what is unattested",
+   "reason": "Rule 3: 'the rules of the art' stopped the student, who knows الصناعة as 'the technical rules of grammar' (the scholar lists the same gloss beside Carter's 'craft'); the map already renders صناعي as 'grammatical' ('Grammatical obstacle' for مانع صناعي), so 'the technical rules of grammar' is consistent and plain. 'Needs an unattested rule' expanded ما لم يثبت beyond the Arabic and the student had to check it; 'what is unattested' is the scholar's closer rendering. 'Contradicts' is what يخالف means; 'fails' was odd English.",
+   "follow": []
+  },
+  {
+   "i": 22,
+   "ar": "٧.٣ احتكم إلى النظير والقرينة",
+   "en_old": "7.3 Let parallels and evidence from outside the word decide",
+   "en_new": "7.3 Let parallels and contextual indicators decide",
+   "reason": "Rule 1 and 2: 'contextual indicator' is the name the student knows for القرينة and the standard term (Carter); 'evidence from outside the word' was a paraphrase under which the student could not tell that qarīna was meant. The map's concept names already use 'indicator' for القرينة ('Formal indicator', 'Semantic indicator', 'Indicator of the doer'), so the heading now agrees with them; the one concept that said 'contextual evidence' follows.",
+   "follow": [
+    "Agent with its verb elided on contextual evidence -> Doer with its verb elided on a contextual indicator"
+   ]
+  },
+  {
+   "i": 33,
+   "ar": "مواضع الضمير المتصل",
+   "en_old": "Attached pronouns by the cases they can take",
+   "en_new": "Attached pronouns by the positions they can fill",
+   "reason": "Accuracy, at no cost to the student: attached pronouns are indeclinable and fill a syntactic position (محل) rather than taking a case, as the scholar noted; the map's own question for this axis already says 'the position they can fill' and its children are named 'nominative position' and 'positions', so the label now matches them.",
+   "follow": []
+  },
+  {
+   "i": 34,
+   "ar": "تاء الفاعل",
+   "en_old": "tāʾ of the agent",
+   "en_new": "tāʾ of the doer",
+   "reason": "Rule 6: inside compounds الفاعل is 'doer', and the student knows this pronoun as 'tāʾ of the doer' (tāʾ al-fāʿil). The concept name follows.",
+   "follow": [
+    "Tāʾ of the agent -> Tāʾ of the doer"
+   ]
+  },
+  {
+   "i": 34,
+   "ar": "ألف الاثنين",
+   "en_old": "alif of the dual",
+   "en_new": "Dual alif",
+   "reason": "Rule 4: the map names ألف الاثنين 'dual alif' in five concept names ('Dual alif', 'Emphasized verb with the dual alif', 'Defective imperfect ending in alif with dual alif and feminine plural nūn'); the member list was the only place saying 'alif of the dual'. Both are standard; one Arabic, one English, and the overlay's descriptive style (dual alif, plural wāw, feminine plural nūn, first-person yāʾ) is already the set the rest of the map uses.",
+   "follow": []
+  },
+  {
+   "i": 34,
+   "ar": "واو الجماعة",
+   "en_old": "wāw of the plural",
+   "en_new": "Plural wāw",
+   "reason": "Rule 4: the map names واو الجماعة 'plural wāw' in seven concept names ('Plural wāw', 'Emphasized verb with the plural wāw', 'Weak-letter elision before plural wāw and second-person feminine yāʾ'); the member list alone said 'wāw of the plural'. Same style as the other members after this change.",
+   "follow": []
+  },
+  {
+   "i": 34,
+   "ar": "نون النسوة",
+   "en_old": "nūn of the women",
+   "en_new": "Feminine plural nūn",
+   "reason": "Rule 4: the glossary fixes نون النسوة = 'feminine plural nūn' and seven concept names use it ('Imperfect attached to the feminine plural nūn', 'Emphasized verb with the feminine plural nūn'); the member list alone said 'nūn of the women', the literal name. The student also found 'nūn of the feminine plural' clearer, and the scholar accepts both.",
+   "follow": []
+  },
+  {
+   "i": 34,
+   "ar": "ياء المخاطبة",
+   "en_old": "yāʾ of the addressed woman",
+   "en_new": "Second-person feminine yāʾ",
+   "reason": "Rule 4: the map names ياء المخاطبة 'second-person feminine yāʾ' in its concept names ('Second-person feminine yāʾ', 'Emphasized verb with the second-person feminine yāʾ'), and المخاطب = 'second person' in the glossary; the member list alone said 'yāʾ of the addressed woman'. The student has met 'yāʾ of the second-person feminine' and the scholar gives the descriptive name as the alternative.",
+   "follow": []
+  },
+  {
+   "i": 35,
+   "ar": "ياء المتكلم",
+   "en_old": "yāʾ of the speaker",
+   "en_new": "First-person yāʾ",
+   "reason": "Rule 4: the glossary fixes ياء المتكلم = 'first-person yāʾ' and 22 concept names use it ('Vocative annexed to the first-person yāʾ', 'Noun annexed to the first-person yāʾ'); the member list alone said 'yāʾ of the speaker'. The student offered 'first-person yāʾ' as the clearer name.",
+   "follow": []
+  },
+  {
+   "i": 35,
+   "ar": "كاف الخطاب",
+   "en_old": "kāf of address",
+   "en_new": "Second-person kāf",
+   "reason": "Rule 4: كاف الخطاب has two English names in the concept overlay, 'Kāf of address' (two names) and 'Second-person kāf' (two names); with its siblings in this list named 'first-person yāʾ' and 'third-person hāʾ', and المخاطب = 'second person' in the glossary, 'second-person kāf' is the one that fits the set, and it is the name the student offered. No collision: 'The kāf' (الكاف العاملة) and 'The second-person tāʾ' are different letters.",
+   "follow": [
+    "Kāf of address -> Second-person kāf",
+    "Kāf of address in the demonstrative -> Second-person kāf in the demonstrative"
+   ]
+  },
+  {
+   "i": 35,
+   "ar": "هاء الغائب",
+   "en_old": "hāʾ of the absent",
+   "en_new": "Third-person hāʾ",
+   "reason": "Rule 4: the map names هاء الغائب 'third-person hāʾ' in its concept names, and الغائب = 'third person' in the glossary; the member list alone said 'hāʾ of the absent'. 'Third-person hāʾ' is the name the student offered as clearer.",
+   "follow": []
+  }
+ ],
+ "kept": [
+  {"i": 1, "en": "4.2.1 Direct object or absolute object?", "reason": "Both readers: standard. 'Absolute object' is the name of the Madinah and Ājurrūmiyya classes and of Wright and Carter; 'cognate accusative' names only the sub-type that shares the verb's root, which the map keeps separately as 'cognate absolute object'."},
+  {"i": 3, "en": "4.2.3 Circumstantial accusative (حال) or specifier (تمييز)?", "reason": "Both readers understood it. The student meets 'tamyīz' and 'specification' more often, but 'specification' names the construction, not the word, and will not compound ('specifier of the numeral', 'governor of the specifier', 'transferred specifier' are the map's 20-odd names built on it); the scholar accepts 'specifier' and the design notes fixed it. The Arabic in brackets stays, as the scholar asked."},
+  {"i": 5, "en": "4.2.5 The excepted noun after a negative: substitute or accusative of exception?", "reason": "Both readers: standard. 'Substitute' is Madinah's name and the modern scholarly one; 'apposition' blurs البدل with عطف البيان and 'permutative' is Wright's old term."},
+  {"i": 6, "en": "4.3 A genitive noun", "reason": "Standard for both."},
+  {"i": 7, "en": "4.4 The imperfect verb", "reason": "The glossary fixes المضارع = imperfect verb; the student knows both 'present tense' and 'imperfect', and the scholar says 'imperfect' is the term of the classical-grammar literature."},
+  {"i": 8, "en": "4.5 An indeclinable word, and a sentence: 'in the position of'", "reason": "Standard for both; 'indeclinable' is the map's fixed English for المبني and 'in the position of' the usual rendering of في محل."},
+  {"i": 11, "en": "5.2 The adverb and the prepositional phrase, and what they attach to", "reason": "Both readers understood it. 'Adverb' is the glossary's English for الظرف (note: adverb of time or place; المفعول فيه is the function); no shorter standard English exists for المتعلَّق, as the scholar says, and 'what they attach to' is the plain gloss the student could follow."},
+  {"i": 13, "en": "5.4 The condition and the oath, and their answers", "reason": "'Answer' is what the student's teachers say and the glossary's English for الجواب; 'apodosis' is kept for جواب الشرط alone, and this heading's جوابهما covers the condition's and the oath's answer in one word, which the scholar calls defensible."},
+  {"i": 15, "en": "Step 6: then parse the sentences and quasi-sentences", "reason": "Both readers know 'quasi-sentence' for شبه الجملة and 'parse' for أعرِب; the glossary fixes both."},
+  {"i": 18, "en": "6.3 A clause read as a verbal noun (المصدر المؤول)", "reason": "Both readers accept it; the map's term for المصدر المؤول is 'clausal verbal noun' and the heading describes exactly that (the glossary note: 'a clause read as a noun'). The student's 'interpreted maṣdar' is a transliteration-based name rule 3 excludes, and the Arabic in brackets settles it for them."},
+  {"i": 19, "en": "Step 7: when the word admits more than one parsing", "reason": "Both readers: clear; 'parsing' is the right English for وجه in a step about iʿrāb."},
+  {"i": 21, "en": "7.2 Prefer the default and the apparent: what wins when readings tie", "reason": "Both readers accept 'default' for الأصل and 'apparent' for الظاهر; the tag after the colon is the map's own explanation, not a term."},
+  {"i": 23, "en": "7.4 The ambiguities a student meets most", "reason": "A paraphrase both readers found fine."},
+  {"i": 24, "en": "7.5 Otherwise record both readings", "reason": "Clear to both; 'readings' is already the word 7.2 uses for الأوجه, so it is consistent within Step 7."},
+  {"i": 25, "en": "Meaningful and meaningless utterances", "reason": "The student was taught the pair as 'used (meaningful) / unused (meaningless)' and recognised it; the scholar notes 'used / unused' is the literal term and 'meaningful / meaningless' the explanation. Rule 3 favours the English that says what the thing is."},
+  {"i": 26, "en": "Words and compounds", "reason": "'Compound' is the name the student was taught for المركب and the scholar says 'word' is right for المفرد on this axis; the children 'Sentence' and 'Phrase' under 'Compound' show at once that it covers phrases and sentences, not compound words."},
+  {"i": 27, "en": "Parts of speech", "reason": "Standard for both."},
+  {"i": 28, "en": "Nouns by definiteness", "reason": "A criterion label; the children 'Indefinite noun' and 'Definite noun' carry the standard terms."},
+  {"i": 29, "en": "Kinds of definite noun", "reason": "Standard for both. Among the children, 'relative noun' is kept for the reason given at 5.3 (it sits beside 'Pronoun', so 'relative pronoun' would mislead), and 'noun made definite by the article' and 'noun annexed to a definite' are the standard descriptions the scholar confirms."},
+  {"i": 30, "en": "Pronouns by person", "reason": "Standard for both."},
+  {"i": 31, "en": "Overt and concealed pronouns", "reason": "Wright's and Carter's pair, and the student recognised it from translations. 'Hidden' is the classroom name for المستتر, but the student had no trouble, 'concealed' compounds the same way ('obligatorily concealed pronoun'), and 'overt' is the map's word for الظاهر as well (overt noun, overt inflection), so the pair is consistent across the map; not clearly better for the student, so rule 5 keeps it."},
+  {"i": 32, "en": "Attached and detached pronouns", "reason": "Standard for both; Madinah's names."},
+  {"i": 34, "en": "Restricted to the nominative position", "reason": "The heading is standard for both. Its members change (listed under changes): 'tāʾ of the doer' by rule 6, and the other four to the names the glossary and the concept overlay already use for the same Arabic."},
+  {"i": 35, "en": "Common to the accusative and genitive", "reason": "The heading is standard for both. Its members change (listed under changes) to the person-named forms the glossary and the concept overlay already use: first-person yāʾ, second-person kāf, third-person hāʾ."},
+  {"i": 36, "en": "Common to the three positions", "reason": "Standard for both; the member nā is right."},
+  {"i": 37, "en": "Detached pronouns by case", "reason": "A criterion label; the children carry the standard terms."},
+  {"i": 38, "en": "Detached nominative pronouns", "reason": "Standard for both. Content note for the map, not a naming matter: the member list stops at هو and omits هي، هما، هم، هن."},
+  {"i": 39, "en": "Detached accusative pronouns", "reason": "Standard for both. Content note: the member list stops at إياه and omits إياها، إياهما، إياهم، إياهن."},
+  {"i": 40, "en": "Obligatorily and optionally concealed pronouns", "reason": "Standard for both; the student's Qaṭr class used 'obligatorily / optionally', and 'concealed' is kept for the reason at 31."}
+ ]
+}

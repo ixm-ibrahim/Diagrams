@@ -1,0 +1,100 @@
+{
+ "unit": "v-011",
+ "lens": "consistency",
+ "verdicts": [
+  {
+   "id": "nahw:223",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'nūn' is the glossary's English of النون (a lowercase transliteration) and the word the two kinds beneath carry ('Heavy nūn', 'Light nūn'); the criterion now names the notion as the kinds and the heading ('The two nūns of emphasis') do. Shape unchanged, no fixed name touched."
+  },
+  {
+   "id": "nahw:593",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "العمل = 'Government' in the glossary; it is this row's own heading and the word of its third option ('no government'), and the statement now matches nahw:611's 'Verbs by their government'. The '<kinds> by <criterion>: options' shape is kept."
+  },
+  {
+   "id": "nahw:227",
+   "field": "question_en",
+   "verdict": "amend",
+   "better": "Conjunctions by what they make the coordinated word share",
+   "reason": "Setting the agent right is correct, but the name chosen for المعطوف is not the map's. The glossary binds العدد المعطوف to 'Coordinated numeral' with the note that 'Conjoined' was changed to match العطف = coordination, and data/english.json names the same word 'Coordinated word without the article', 'Fronting the coordinated word before the followed word' and 'Separation between the conjunction and its coordinated word'. 'The conjoined' occurs nowhere in the map but this row's criterion (amended alongside), so the statement should take the bound name rather than spread a second one."
+  },
+  {
+   "id": "nahw:227",
+   "field": "criterion_en",
+   "verdict": "amend",
+   "better": "by whether the coordinated word shares the ruling as well as the inflection",
+   "reason": "'inflection' for اللفظ is right: it is what the glossary entry for التشريك في اللفظ والحكم prescribes and what both kinds say ('Sharing inflection and ruling', 'Sharing inflection only'). But the field keeps 'the conjoined' for المعطوف, which the glossary and the overlay render 'coordinated word' (see the statement above); amended together with the statement so that one Arabic word carries one name in the row and the glossary's."
+  },
+  {
+   "id": "nahw:230",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'conjunction' is the glossary's حرف العطف and the word of this row's heading ('Each conjunction and its meanings') and criterion; the same fix as nahw:193 ('each preposition's meanings') and nahw:241, so the three 'one by one' statements keep one shape."
+  },
+  {
+   "id": "nahw:241",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'particle' is the heading's word ('Each particle and its meanings') and the glossary's الحرف; parallel with nahw:193 and nahw:230, the shape unchanged."
+  },
+  {
+   "id": "nahw:607",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'in two respects' is the one formula the unify pass fixed for all twelve 'classified N ways' statements (irab:406, nahw:611 among them), so this statement now reads as its twins. 'role' is the user's fixed word for موقعها من الإسناد ('Role in building the sentence', the heading of nahw:252, the very row this statement introduces, and 'each word's role in the sentence'), and 'position' rightly stays with المحل ('Inflectional position'). No fixed name altered."
+  },
+  {
+   "id": "nahw:607",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The same single swap as the statement: 'role' names موقعها من الإسناد as the fixed heading of nahw:252 and the statement above name it; 'standing' for the Arabic's wider موقعها وعلاقتها is untouched, and the three kinds in the parenthesis are the glossary's names."
+  },
+  {
+   "id": "nahw:252",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'role' is this row's own fixed heading word ('Role in building the sentence') and now the parent row's; one word swapped, the '<kinds> by <criterion>' shape kept."
+  },
+  {
+   "id": "nahw:252",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The three kinds are now named as the glossary binds them and as they stand beneath the row (العمدة = Essential element, 'pillar' rejected; الفضلة = Non-essential element, 'complement' rejected; الأداة = Function word, 'tool' rejected), and the two pillars as nahw:253's kinds are named (المسند = Predicate term, المسند إليه = Subject term), in the Arabic's order; it also matches the parent statement's parenthesis at nahw:607."
+  },
+  {
+   "id": "nahw:253",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "العمدة = 'Essential element' in the glossary, with 'pillar' recorded as rejected; in the map 'pillar' is ركن (the fixed 'Opening pillar'). The statement now pluralizes its node as its sisters do ('Doers by form', 'Non-essential elements by relation to the verb or sentence')."
+  },
+  {
+   "id": "nahw:255",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "يرفعه = 'makes it nominative', the active voice of the map's 'Words made nominative by an abrogator' (مرفوعات النواسخ) and the glossary's الرفع = Nominative; 'rank' is the map's رتبة (رتبة الفاعل والمفعول on the Doer page), so the old word named a different notion."
+  },
+  {
+   "id": "nahw:255",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Subject term' is the glossary's المسند إليه and the node's own name; 'Predicated-of' named the one notion a second way. 'by governing construction' takes the row's own heading words, as 'Doers by form' and 'Essential elements by side of predication' do, under the sweep's ruling that 'by kind' names no criterion; 'construction' for الباب is already the map's ('Constructions of the direct object')."
+  },
+  {
+   "id": "nahw:257",
+   "field": "criterion_en",
+   "verdict": "amend",
+   "better": "by whether the doer is an explicit noun, a pronoun, or a clause read as a verbal noun",
+   "reason": "'explicit noun' (الصريح = Explicit; الظاهر = Overt noun) and 'verbal noun' are right. But the kind beneath is 'Doer that is a clause read as a verbal noun', the glossary binds المؤول and المصدر المؤول to 'Clause read as a verbal noun', and the unify pass withdrew p-030's 'interpreted as' for nahw:290, 292 and 293 precisely because 'interpreted' is the map's word for the other taʾwīl (مؤول بالمشتق, 'Non-derived noun interpreted as derived'). The criterion should carry the kind's own name, so that one Arabic kind has one name in the row."
+  },
+  {
+   "id": "nahw:262",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'deputizes for the doer' is the glossary's ما ينوب عن الفاعل ('What deputizes for the doer'), this row's heading, and, by p-028's companion change, its criterion too ('which element deputizes for the doer when the verb is passive'); 'which element' is the criterion's own opening. The statement's singular shape ('The deputy doer by …') is as it was."
+  }
+ ],
+ "note": "No fixed name was altered: every change in this unit sits in a question_en or criterion_en field, and the fixed headings in the contexts ('Role in building the sentence', 'How words act in a sentence') read unchanged. The two nahw:227 amendments go together: المعطوف = 'coordinated word' in the glossary (note on العدد المعطوف) and in three overlay names, and 'the conjoined' exists nowhere else. The nahw:257 amendment follows the unify pass's own ruling on 'read as'. Outside the sweep's fields, the kind pages of nahw:228 and nahw:229 still say 'the followed word's case' and nahw:262's page 'stand as deputy doer'; pages were not in scope, but they carry the old words."
+}

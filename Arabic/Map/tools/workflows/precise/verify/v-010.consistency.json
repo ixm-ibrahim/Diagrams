@@ -1,0 +1,102 @@
+{
+ "unit": "v-010",
+ "lens": "consistency",
+ "verdicts": [
+  {
+   "id": "nahw:559",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The glossary binds المضاف إليه = 'Second term of annexation' and المضاف = 'Annexed noun', so 'the annexed noun' named the elative itself, a different notion; the text after uses the binding term and keeps the '<kinds> by <criterion>' shape. (The row's heading and division, 'Definiteness of the following noun', still render المضاف إليه as 'the following noun'; that is outside this unit's changes.)"
+  },
+  {
+   "id": "nahw:128",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The statement now carries the row's own heading 'Meaning denoted' word for word, and the sister row nahw:114 is settled as 'Governing derivatives by the meaning denoted' (p-022), so the two derivative rows name the criterion alike; 'Non-governing derivative' is the glossary's المشتق غير العامل; shape unchanged."
+  },
+  {
+   "id": "nahw:610",
+   "field": "question_en",
+   "verdict": "amend",
+   "better": "The verb by its tense forms, classified in two respects: by the time its form signifies (tense), and by whether it has all the tense forms or is confined to one (conjugability)",
+   "reason": "'Classified in two respects' is right: it is the wording settled for the verbatim twin sarf:456 (p-045) and for irab:406 (unify), and the fixed name 'The verb by its tense forms' is untouched. But after the criterion change on this same node (يلزم واحدة = 'it is confined to one'), the card renders one notion two ways: 'frozen in one' in the statement, 'confined to one' in the criterion. The map's English for الملازم is 'Confined to' (glossary: 'Confined to the perfect / imperative / imperfect'; sarf:116 'The one form it is confined to'), and the glossary's الجامد (الفعل) entry rejects 'frozen' as 'a second vocabulary'. One word swapped; the twin sarf:456 must take the same wording so the two outlines stay alike."
+  },
+  {
+   "id": "nahw:610",
+   "field": "criterion_en",
+   "verdict": "amend",
+   "better": "the tense forms of the verb: which of them its form is (perfect, imperfect, imperative), and whether all of them are formed from it or it is confined to one (conjugable, non-conjugable)",
+   "reason": "'It is confined to one' is right (glossary الملازم = 'Confined to'; same words settled on sarf:456 and sarf:116 in p-045). But the parenthetical '(conjugable, frozen)' is the label pair for (المتصرف والجامد), and the glossary binds الجامد (الفعل) = 'Non-conjugable verb', saying outright that 'frozen' is 'the classroom gloss, not the label' and that 'Frozen verb' was overridden; the kind beneath this very axis (nahw:175 Conjugability > nahw:180) is named 'Non-conjugable verb'. The text after therefore still names a notion against the glossary and against the kind's own name. One label swapped; the twin sarf:456 (p-045) must take the same."
+  },
+  {
+   "id": "nahw:611",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Classified in two respects' is the formula settled for the twin sarf:452 (p-049) and for irab:406 (unify); 'government' is the glossary's العمل and 'inflection' its الإعراب; 'Verbs by their government' matches the row's heading 'The verb's government'; the row names 'transitivity' and 'voice' are the kinds' own names and the glosses 'reaches an object', 'doer', 'deputy' are the map's. Shape unchanged."
+  },
+  {
+   "id": "nahw:611",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'Tense' for زمانه is the word of the fixed sibling 'The verb by its tense forms', of the kind 'Tense' (nahw:155) and of the twin's settled criterion on sarf:452 ('its own letters or tense'); 'form' is the glossary's الصيغة; 'makes an object accusative' and 'puts in the nominative' are the wording settled for the inflection twin irab:277 (p-008) and the glossary's rafʿ decision (الرافع لمكتفى به: 'raises the doer' → 'puts the doer in the nominative'), while 'raises' was the calque the glossary drops; 'deputy' is the glossary's نائب الفاعل. One Arabic, one English across the three outlines."
+  },
+  {
+   "id": "nahw:163",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The statement now carries the row's heading 'Original role of the two objects' word for word, and 'originally subject and predicate' in the criterion names the same notion; 'Doubly transitive' is the glossary's المتعدي إلى مفعولين; shape unchanged."
+  },
+  {
+   "id": "nahw:168",
+   "field": "question_en",
+   "verdict": "amend",
+   "better": "Transitive verbs by their means of reaching the object",
+   "reason": "'Their' is right and gives the statement the shape of the fixed 'Sentences by their opening pillar'. But the statement still names the sort key (طريق التعدي) 'means of transitivity' while the row's own heading names it 'Means of reaching the object' and its criterion 'by reaching the object directly or through a preposition': one row, two names for its criterion. The sweep's own practice in this unit is to give the statement the heading's words (nahw:128 'by the meaning denoted', nahw:163 'by the original role of the two objects'), and 'reaches an object' is already the map's gloss of يتعدى in nahw:611's statement. Same shape, the heading's phrase in the criterion slot."
+  },
+  {
+   "id": "nahw:181",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Part of speech' is the glossary's binding English for نوع الكلمة / أقسام الكلمة, and the kinds beneath are sorted by exactly that (specific to nouns, to verbs, common to both); shape unchanged. (The row's heading 'Restriction to nouns or verbs' keeps 'restriction', which the glossary's الحرف المختص entry withdrew from المختص in favour of 'specific'; outside this unit's changes.)"
+  },
+  {
+   "id": "nahw:183",
+   "field": "question_en",
+   "verdict": "amend",
+   "better": "Particles specific to nouns by meaning",
+   "reason": "The change goes the right way ('noun-particle' named no relation), but 'Noun-specific' is not the map's name for المختص بالأسماء. The glossary's 'Specific to' entry orders that phrase carried 'into every compound whose Arabic is مختص / يختص / خاص بـ' ('Function words specific to nouns / to verbs'), الحرف المختص is 'Specific particle', and english.json has 'Particle specific to nouns', 'Function words specific to nouns', 'Specific to overt nouns' and no '-specific' form at all. The node in the context is 'Particle specific to nouns', and every other statement in this unit opens with the node's own name pluralized (Annexed elatives, Non-governing derivatives, Doubly transitive verbs, Transitive verbs). The spine runs such phrases straight into 'by' with no comma ('Nouns with the article by the article's meaning in them', 'Specifiers of a word by the kind of word specified'). Its pair nahw:214 is amended the same way below; nahw:593 (p-026) should follow."
+  },
+  {
+   "id": "nahw:186",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The inflection twin irab:230 is settled with the same swap (p-006: 'Prepositions by the word they govern: overt nouns only, or overt nouns and pronouns'), so the one classification reads alike in both outlines; 'word' is right because the kinds contrast overt nouns with pronouns, and it is the glossary's word in 'Governed word' (المعمول). Shape unchanged."
+  },
+  {
+   "id": "nahw:186",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'Overt nouns' is the glossary's الظاهر (مقابل المضمر) and the word of the kinds beneath ('Taking overt nouns and pronouns alike', 'Specific to overt nouns'); the twin's criterion on irab:230 names the same two members. One notion, one name."
+  },
+  {
+   "id": "nahw:189",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Redundancy' is the row's own heading, the abstract of the glossary's الزائد = 'Redundant' (حرف الجر الزائد = 'Redundant preposition', the kind beneath), and the inflection twin irab:226 is settled with the same swap (p-006), so statement, heading, kinds and twin now share one word; shape unchanged."
+  },
+  {
+   "id": "nahw:193",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Each preposition's meanings' names the member as the heading ('Each preposition and its meanings') and the criterion ('by the individual preposition') already do; this list-type statement's shape is unchanged."
+  },
+  {
+   "id": "nahw:214",
+   "field": "question_en",
+   "verdict": "amend",
+   "better": "Particles specific to verbs by meaning",
+   "reason": "Same ground as nahw:183: the glossary binds the phrase 'specific to' for every مختص compound and english.json names the node 'Particle specific to verbs' (also 'Function words specific to verbs'); the compound 'Verb-specific' appears in no binding name. The statement should open with the node's own name pluralized, as the unit's other statements do. The sister row nahw:593 (p-026, 'Verb-specific particles by their government of the verb: subjunctive, jussive, or no government') should read 'Particles specific to verbs by their government of the verb: ...' so the rows under nahw:213 stay alike."
+  }
+ ],
+ "note": "No fixed name was altered; 'The verb by its tense forms' stands in both nahw:610 texts and in the amended ones. Follow-ups outside this unit that the amendments need: sarf:456 (p-045) takes 'is confined to one' in its statement and '(conjugable, non-conjugable)' in its criterion, so the twins stay verbatim; nahw:593 (p-026) takes 'Particles specific to verbs by their government of the verb: subjunctive, jussive, or no government'. Pre-existing wordings seen in the context, not changed by the sweep and not verdicts here: nahw:559's heading and division 'Definiteness of the following noun' render المضاف إليه as 'the following noun' against the glossary's 'second term of annexation'; nahw:181's heading 'Restriction to nouns or verbs' keeps 'restriction', which the glossary reserves for الحصر / القصر and replaces with 'specific' for المختص; sarf:116's settled criterion (p-045) says 'fixed in the perfect, fixed in the imperative' beside its division 'The one form it is confined to', two words for الملازم on one card; irab:230's criterion keeps 'pronouns too' while nahw:186's now says 'pronouns as well as overt nouns'."
+}

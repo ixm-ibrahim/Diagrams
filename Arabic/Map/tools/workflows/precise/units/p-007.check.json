@@ -1,0 +1,70 @@
+{
+ "verdicts": [
+  {
+   "id": "irab:237",
+   "field": "question_en",
+   "ok": true,
+   "reason": "The glossary renders الجزم as 'Jussive', and this statement is the only English field in the whole map that says 'jazm'; the card's own criterion already reads 'subjunctive or jussive' and its kinds are 'Subjunctive governors' and 'Jussive governors'. 'Jussive' is the English of the same standard term, not a fancier synonym, and the pair now names the two states in parallel. One-word swap, nothing else touched."
+  },
+  {
+   "id": "irab:239",
+   "field": "question_en",
+   "ok": true,
+   "reason": "Glossary: 'أن مضمرة / النصب بأن مضمرة = Suppressed an / subjunctive by suppressed an' and 'الإضمار = Suppression'. The node beneath is 'Subjunctive by suppressed an', its division 'Necessity of suppression', its kinds 'optionally / obligatorily suppressed'; 'implied' is the map's word for المقدر ('Implied inflection'), so one notion now has one name. Smallest swap."
+  },
+  {
+   "id": "irab:239",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "Same notion as the statement and the kind beneath, named alike per the glossary ('Suppressed an'); the article is adjusted correctly ('a suppressed an') and nothing else changes."
+  },
+  {
+   "id": "irab:242",
+   "field": "question_en",
+   "ok": true,
+   "reason": "The glossary reserves 'Concealment' for الإخفاء, and the map uses 'concealed' for the pronoun المستتر ('Concealed pronoun', 'Necessity of concealment'), so 'Concealment of an' collided with two other notions. إضمار is 'Suppression', which this card's node, division and both kinds already use. Smallest swap."
+  },
+  {
+   "id": "irab:242",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "Same as the statement: مضمرة = suppressed (glossary), and the kinds beneath say 'optionally / obligatorily suppressed'. One word swapped."
+  },
+  {
+   "id": "irab:244",
+   "field": "en",
+   "ok": false,
+   "better": "",
+   "reason": "'Where ...' is not an everyday gesture here but the glossary's decided heading shape for مواضع ('المواضع = Where ...: a heading shape, not a name'; 'cases', 'instances', 'places', 'positions' rejected), and the node irab:133 'Where the governor must be suppressed' (مواضع الإضمار الواجب) was kept unchanged under rule 4 as 'the family's shape'. These two lists are the an-suppression counterparts of that node, so the family must keep one shape. 'Particles after which' is also less exact for the coordinators: after و، ف، ثم، أو an is suppressed only when the verb is coordinated to a pure noun, so the context, not the particle alone, is the condition, which 'Where' covers. And it is not the smallest change: one word becomes a four-word relative construction and the name grows to seven words."
+  },
+  {
+   "id": "irab:245",
+   "field": "en",
+   "ok": false,
+   "better": "",
+   "reason": "Same as its sibling: 'Where ...' is the glossary's shape for مواضع and the shape of irab:133 'Where the governor must be suppressed'; changing these two alone would leave the one family of suppression lists in two shapes, and the change is larger than a word swap. Keep the current wording."
+  },
+  {
+   "id": "irab:251",
+   "field": "criterion_en",
+   "ok": false,
+   "better": "whether the verb enters the subject–predicate and abrogates their ruling",
+   "reason": "The verb is right: ينسخ حكمهما is 'abrogates', the statement says 'abrogate', and 'changes their case' is false for the subject, which stays nominative under kāna. But the noun should be 'ruling': the glossary gives 'الحكم (في العطف) = Ruling' for the naḥw ḥukm and keeps 'Rule' for the ṣarf ḥukm (حكم المضعف), and the map's English fields follow it ('Sharing inflection and ruling', 'by whether the conjoined shares the ruling as well as the case', 'by its case ruling'). 'Rule' reads as a grammar rule (قاعدة), a different notion; the page's 'abrogating its rule' is page prose outside this task. One word further, same shape."
+  },
+  {
+   "id": "irab:253",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "The panel's rafʿ decision (glossary note on nahw:267) drops the calque 'raising' ('raises the doer' → 'puts the doer in the nominative'), the user's standard phrase is 'made nominative', and the glossary has 'Words made nominative by an abrogator'. Within this criterion 'makes subject nominative' is parallel to 'makes predicate accusative' and 'makes both accusative', and the kind's page beneath already says 'Verbs that make the subject nominative'. 'Nominative' is right here because the raised word is the noun of the verb, not the imperfect (whose rafʿ is 'indicative')."
+  }
+ ],
+ "missed": [
+  {
+   "id": "irab:253",
+   "field": "criterion_en",
+   "old": "raises subject and makes predicate accusative; raises subject and takes a verbal predicate; makes both accusative",
+   "new": "makes subject nominative and makes predicate accusative; makes subject nominative and takes an imperfect as predicate; makes both accusative",
+   "why": "'Verbal' names only the broad class (any verbal sentence, a perfect included), while the books restrict kāda's predicate to an imperfect: the Arabic criterion says وخبره مضارع and quotes the Alfiyya 'ندر غير مضارع لهذين خبر', and the pages on this very card say 'takes an imperfect clause as predicate' (irab:253) and 'whose predicate is an imperfect clause' (irab:264). So the student learns a gesture at the restriction, not the restriction. 'Takes an imperfect as predicate' is the literal of خبره مضارع, keeps the clause's shape, and introduces no new term. The 'new' text includes the accepted change on this field (raises → makes nominative) so that 'old' matches the unit as it stands."
+  }
+ ]
+}

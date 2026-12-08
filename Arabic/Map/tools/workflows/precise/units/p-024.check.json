@@ -1,0 +1,29 @@
+{
+ "unit": "p-024",
+ "verdicts": [
+  {
+   "id": "nahw:611",
+   "field": "question_en",
+   "ok": true,
+   "reason": "Both swaps hold. 'What the verb does to its doer and its object' is the plain-words gloss the page note records, and it is a gesture: what the verb does is govern them, and the books define that government by the inflection it brings (38149: الفعل المعروف يرفع الفاعل ... والمتعدي ينصب المفعول به; the standard definition of الإعراب as أثر يجلبه العامل), so 'the inflection the verb assigns to its doer and its object' names the notion. 'Assign' is on the task's exact list and already in the map's idiom (inflection outline: 'assigned to the word's position'), and the gloss agrees with the rafʿ/naṣb decisions that say 'nominative' and 'accusative' for الرفع and النصب, and with 'makes an object accusative' in the criterion beneath. 'Classified two ways' → 'classified by two criteria': 'ways' is a listed vague word, and each row of the map is a classification with a criterion. Nothing else touched: 'reaches an object' is the map's rendering of التعدي on nahw:159 and on the ṣarf twin, 'its doer is named' is the books' سُمّي فاعله, 'a deputy stands in for it' is the map's نائب الفاعل. Note for the orchestrator: the formula 'classified N ways' stands in twelve statements across the three outlines and this run is split, 'by N criteria' (p-002, p-023, p-024, p-027, p-034) against 'in N respects' (p-011, p-045, p-046, p-049, p-051, p-052, p-060); both are exact, 'in N respects' being the task's own listed replacement for 'ways' and the literal of باعتبار; settle one rendering for all twelve and let this statement follow it.",
+   "better": ""
+  },
+  {
+   "id": "nahw:611",
+   "field": "criterion_en",
+   "ok": false,
+   "reason": "The two proposed swaps are right and are carried into 'better' unchanged: زمانه → 'tense' is the map's own name for this very Arabic (فعل-باعتبار-زمانه = 'The verb by its tense', english.json) and the word of the fixed sibling 'The verb by its tense forms'; 'sets an object' is a calque of ينصب (english_alts keeps 'set-up' only as a set-aside literal) that a student cannot read النصب out of, and 'makes an object accusative' is the task's standard phrase and the map's own wording on this statement's inflection twin (spine-irab: 'active (raises the doer, makes the object accusative) or passive (raises the deputy doer)'). Not ok as the final text because it keeps 'raises its named doer' and calls it exact: design/glossary.json (الرافع لمكتفى به) records the panel's rafʿ decision dropping that calque from the pages in these very words, 'raises the doer' → 'puts the doer in the nominative' (Wright: 'governs in the nominative'), and notes that 'raises' in the inflection pages belongs to the same sweep; no English grammar uses 'raise' for رفع, where it names subject raising, so a student learns no case from it. The p-008 check has already applied the decision to irab:277, the twin of this statement, and flagged this unit for the same alignment; the same notion must be worded alike in both outlines. 'Better' keeps everything else of the proposal and swaps only that phrase, fronting 'in the nominative' so that the disjunction 'its named doer or a deputy standing in for a doer left unnamed' stays readable; 'puts ... in the nominative' is the decision's wording, not the vague 'put' of the list (if the orchestrator prefers the task's other standard phrase, 'makes nominative', irab:277 must change with it). 'A deputy standing in for a doer left unnamed' (نائب الفاعل، ما لم يُسمَّ فاعله) is exact and stays.",
+   "better": "a property the verb has through the words it governs, its doer and its object, not through its own tense or form: whether it makes an object accusative, and whether it puts in the nominative its named doer or a deputy standing in for a doer left unnamed"
+  }
+ ],
+ "missed": [
+  {
+   "id": "nahw:163",
+   "field": "question_en",
+   "old": "Doubly transitive verbs by the origin of the two objects",
+   "new": "Doubly transitive verbs by the original role of the two objects",
+   "why": "'Origin' alone leaves unsaid what the two objects originated as; the row's own heading names the notion 'Original role of the two objects' and its criterion says 'originally subject and predicate', so the statement must name the same notion the same way. أصل المفعولين is their original role (مبتدأ وخبر before the verb entered), not an origin of any other kind, which 'origin' lets a student wonder about. One word swapped into the heading's own phrase; the sentence keeps its shape and nothing else changes."
+  }
+ ],
+ "note": "Read all six classifications (nahw:175, 176, 611, 159, 161, 163) with every English name, statement, criterion, heading and kind name, and checked the proposals against design/glossary.json, design/spine-irab.json, design/spine-sarf.json, data/english.json and data/english_alts.json. Left as exact, agreeing with the proposer: Conjugability, 'whether they can be conjugated', 'takes more than one form', Conjugable / Non-conjugable verb, Completeness of conjugation, 'how fully they conjugate', 'how many forms it has', Fully / Partially conjugable verb, Transitivity, 'whether it reaches an object' (the map's rendering of التعدي here and on the ṣarf twin), Transitive / Intransitive verb, 'Neither transitive nor intransitive', 'Sometimes transitive, sometimes intransitive' (تارة ... أخرى), Number of objects, 'how many objects it takes', Singly / Doubly / Triply transitive, Original role of the two objects, 'originally subject and predicate', and the Ẓanna / Aʿṭā kind names. Only the English fields are concerned; the Arabic and the pages stay."
+}

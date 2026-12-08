@@ -1,0 +1,106 @@
+{
+ "unit": "g-001",
+ "node": {
+  "id": "irab:3",
+  "outline": "inflection",
+  "path": "Inflection and indeclinability > Units of inflection > Single word > Word declinability",
+  "node": {
+   "id": "irab:3",
+   "en": "Declinable word",
+   "ar": "المعرب",
+   "type": "kind",
+   "page": "The word whose ending changes with the governor (38149: ما تختلف حركة آخره باختلاف العوامل; 10018). Its members are the declinable noun — which the books call المتمكن — and the imperfect verb; the name المتمكن is not used of the verb, so it stays on the noun's node. Two axes: which words, and by what signs. Whether its inflection shows (11825: ما يظهر إعرابه وما لا يظهر) is the root axis الإعراب باعتبار ظهوره."
+  },
+  "above": {
+   "id": "irab:2",
+   "en": "Word declinability",
+   "ar": "المعرب والمبني",
+   "type": "axis",
+   "page": "Stated in every book. The third class proposed in review ('grammatically caseless') is a property of some built words (المبني باعتبار محله) and of sentences (الجملة باعتبار محلها), as the books treat it."
+  },
+  "classifications": [
+   {
+    "id": "irab:4",
+    "en": "Part of speech",
+    "ar": "ما يُعرب من الكلم",
+    "question_en": "Declinable words by part of speech",
+    "criterion_en": "which parts of speech are declined: the established noun and the imperfect verb",
+    "books": [
+     356,
+     3284,
+     10018,
+     11825,
+     38149,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "irab:5",
+      "en": "Declinable noun",
+      "ar": "الاسم المعرب (المتمكن)"
+     },
+     {
+      "id": "irab:31",
+      "en": "Declinable imperfect verb",
+      "ar": "الفعل المضارع المعرب"
+     }
+    ]
+   },
+   {
+    "id": "irab:32",
+    "en": "Sign type (vowel or letter)",
+    "ar": "المعرب بالحركات والحروف",
+    "question_en": "Declinable words by what marks their inflection",
+    "criterion_en": "vowels or letters as the signs",
+    "books": [
+     3284,
+     11371,
+     11825,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "irab:33",
+      "en": "Declined by vowels",
+      "ar": "المعرب بالحركات"
+     },
+     {
+      "id": "irab:42",
+      "en": "Declined by letters",
+      "ar": "المعرب بالحروف"
+     }
+    ]
+   },
+   {
+    "id": "irab:54",
+    "en": "Sign substitution",
+    "ar": "العلامات الأصلية والفرعية",
+    "question_en": "Declinable words by their sign: original or secondary",
+    "criterion_en": "whether the sign is the original vowel/sukūn of the kind or a secondary sign standing in for it",
+    "books": [
+     356,
+     3284,
+     10018,
+     11371,
+     11376,
+     11825,
+     96770,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "irab:55",
+      "en": "Declined by original signs",
+      "ar": "المعرب بالعلامات الأصلية (الأصول)"
+     },
+     {
+      "id": "irab:56",
+      "en": "Declined by secondary signs",
+      "ar": "المعرب بالعلامات الفرعية (النائبة)"
+     }
+    ]
+   }
+  ],
+  "note": ""
+ }
+}

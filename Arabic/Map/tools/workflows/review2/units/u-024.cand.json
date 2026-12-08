@@ -1,0 +1,515 @@
+{
+ "entries": [
+  {
+   "i": 1,
+   "ar": "الاسم المجرد",
+   "candidates": [
+    {"en": "Bare noun", "src": "literal (mujarrad = stripped bare); the usual course gloss (Madinah course, FCA)"},
+    {"en": "Unaugmented noun", "src": "descriptive (standard Western gloss, paired with 'augmented')"},
+    {"en": "Noun with no additional letters", "src": "course gloss (how Madinah/FCA explain mujarrad)"},
+    {"en": "Simple noun", "src": "descriptive (cf. H&N's 'simple' form of the verb for the mujarrad verb)"},
+    {"en": "Mujarrad noun", "src": "transliteration (Madinah course, FCA, Arabic Tutor)"},
+    {"en": "Stripped noun", "src": "literal"}
+   ],
+   "literal": "the stripped (bare) noun",
+   "note": "Wright's 'primitive noun' renders الجامد (underived), not المجرد; keep them apart."
+  },
+  {
+   "i": 2,
+   "ar": "الاسم المزيد فيه",
+   "candidates": [
+    {"en": "Augmented noun", "src": "descriptive (standard Western gloss of mazīd; cf. Lane's 'augmentative letter')"},
+    {"en": "Noun with additional letters", "src": "course gloss (Madinah/FCA-type: 'with extra/additional letters')"},
+    {"en": "Mazīd fīhi noun", "src": "transliteration (Madinah course, FCA, Arabic Tutor)"},
+    {"en": "Increased noun", "src": "literal (cf. Thackston's 'increased forms' of the verb)"},
+    {"en": "Noun with servile letters", "src": "descriptive (Wright's 'servile letters' for حروف الزيادة)"}
+   ],
+   "literal": "the noun with (letters) added in it",
+   "note": "'Derived noun' is the English of المشتق and H&N's 'derived forms' are the mazīd verbs; avoid for the noun."
+  },
+  {
+   "i": 3,
+   "ar": "ما نقص عن ثلاثة أحرف",
+   "candidates": [
+    {"en": "Noun of fewer than three letters", "src": "descriptive (plain reading of the Arabic)"},
+    {"en": "Biliteral noun", "src": "descriptive (common Western term for يد، دم; the map's English of الثنائي)"},
+    {"en": "Noun short of three letters", "src": "literal"},
+    {"en": "Noun with fewer than three radicals", "src": "descriptive"},
+    {"en": "Two-letter noun", "src": "descriptive (course-style)"},
+    {"en": "Noun that has lost a radical", "src": "descriptive (Wright-style 'has lost its third radical', of أب، أخ)"}
+   ],
+   "literal": "what falls short of three letters"
+  },
+  {
+   "i": 4,
+   "ar": "المحذوف منه",
+   "candidates": [
+    {"en": "Noun with a deleted radical", "src": "descriptive"},
+    {"en": "Noun with an elided radical", "src": "descriptive ('elided' is the usual Western verb for حُذف)"},
+    {"en": "Noun that has lost a radical", "src": "descriptive (Wright-style)"},
+    {"en": "Noun with a suppressed radical", "src": "descriptive (Lane's verb 'suppressed')"},
+    {"en": "Noun with a dropped letter", "src": "descriptive (course-style)"},
+    {"en": "Truncated noun", "src": "descriptive"}
+   ],
+   "literal": "that from which (a letter) has been deleted"
+  },
+  {
+   "i": 5,
+   "ar": "عدد الزوائد",
+   "candidates": [
+    {"en": "Number of additional letters", "src": "course gloss ('additional/extra letters' for زوائد)"},
+    {"en": "Number of augments", "src": "descriptive"},
+    {"en": "Number of servile letters", "src": "Wright ('servile letters' = حروف الزيادة)"},
+    {"en": "Number of augmentative letters", "src": "Lane ('augmentative' for a زائد letter)"},
+    {"en": "Number of added letters", "src": "descriptive"},
+    {"en": "Number of affixes", "src": "descriptive (linguistics)"}
+   ],
+   "literal": "the number of the additions (added letters)"
+  },
+  {
+   "i": 6,
+   "ar": "المزيد فيه حرف واحد",
+   "candidates": [
+    {"en": "Augmented by one letter", "src": "descriptive ('augmented' is the standard gloss)"},
+    {"en": "With one additional letter", "src": "course gloss"},
+    {"en": "With one augment", "src": "descriptive"},
+    {"en": "With one servile letter", "src": "descriptive (Wright's 'servile letter')"},
+    {"en": "With one augmentative letter", "src": "descriptive (Lane's 'augmentative')"},
+    {"en": "Increased by one letter", "src": "literal"}
+   ],
+   "literal": "that in which one letter has been added"
+  },
+  {
+   "i": 7,
+   "ar": "المزيد فيه حرفان",
+   "candidates": [
+    {"en": "Augmented by two letters", "src": "descriptive ('augmented' is the standard gloss)"},
+    {"en": "With two additional letters", "src": "course gloss"},
+    {"en": "With two augments", "src": "descriptive"},
+    {"en": "With two servile letters", "src": "descriptive (Wright's 'servile letter')"},
+    {"en": "With two augmentative letters", "src": "descriptive (Lane's 'augmentative')"},
+    {"en": "Increased by two letters", "src": "literal"}
+   ],
+   "literal": "that in which two letters have been added"
+  },
+  {
+   "i": 8,
+   "ar": "المزيد فيه ثلاثة أحرف",
+   "candidates": [
+    {"en": "Augmented by three letters", "src": "descriptive ('augmented' is the standard gloss)"},
+    {"en": "With three additional letters", "src": "course gloss"},
+    {"en": "With three augments", "src": "descriptive"},
+    {"en": "With three servile letters", "src": "descriptive (Wright's 'servile letter')"},
+    {"en": "With three augmentative letters", "src": "descriptive (Lane's 'augmentative')"},
+    {"en": "Increased by three letters", "src": "literal"}
+   ],
+   "literal": "that in which three letters have been added"
+  },
+  {
+   "i": 9,
+   "ar": "المزيد فيه أربعة أحرف",
+   "candidates": [
+    {"en": "Augmented by four letters", "src": "descriptive ('augmented' is the standard gloss)"},
+    {"en": "With four additional letters", "src": "course gloss"},
+    {"en": "With four augments", "src": "descriptive"},
+    {"en": "With four servile letters", "src": "descriptive (Wright's 'servile letter')"},
+    {"en": "With four augmentative letters", "src": "descriptive (Lane's 'augmentative')"},
+    {"en": "Increased by four letters", "src": "literal"}
+   ],
+   "literal": "that in which four letters have been added"
+  },
+  {
+   "i": 10,
+   "ar": "ما يقوم مقام المصدر",
+   "candidates": [
+    {"en": "Equivalents of the verbal noun", "src": "descriptive"},
+    {"en": "What stands in place of the verbal noun", "src": "literal"},
+    {"en": "Substitutes for the verbal noun", "src": "Ājurrūmiyya/Alfiyya classes (their English for the naḥw النائب عن المصدر)"},
+    {"en": "Words that function as the verbal noun", "src": "descriptive"},
+    {"en": "What takes the place of the maṣdar", "src": "course gloss (descriptive)"},
+    {"en": "Verbal-noun equivalents", "src": "descriptive"}
+   ],
+   "literal": "what stands in the place of the verbal noun",
+   "note": "English names of المصدر itself, relevant to every compound below: 'verbal noun' (H&N, Ryding, BCG, Carter, Alhawary); 'infinitive' / Lane's 'inf. n.' (Lane; Wright beside nomen verbi); 'noun of action', 'nomen verbi' (Wright); 'gerund' (descriptive gloss in some textbooks: a gerund is one use of the maṣdar, not the category); 'maṣdar' (Madinah course, FCA, Arabic Tutor)."
+  },
+  {
+   "i": 11,
+   "ar": "المصدر الميمي",
+   "candidates": [
+    {"en": "Verbal noun with (prefixed) mīm", "src": "descriptive"},
+    {"en": "Mīmī maṣdar (maṣdar mīmī)", "src": "transliteration (ṣarf courses in English)"},
+    {"en": "Mīm-maṣdar (mīm-verbal noun)", "src": "descriptive"},
+    {"en": "Verbal noun of the form mafʿal", "src": "descriptive (Wright-style: nomen verbi of the form مَفْعَل)"},
+    {"en": "m-prefixed verbal noun", "src": "descriptive (linguistics)"}
+   ],
+   "literal": "the mīmic verbal noun (the verbal noun of the mīm)",
+   "note": "'Mimic masdar' (on record) could not be placed in any source."
+  },
+  {
+   "i": 12,
+   "ar": "المصدر غير الميمي",
+   "candidates": [
+    {"en": "Verbal noun without mīm", "src": "descriptive"},
+    {"en": "Non-mīmī maṣdar", "src": "transliteration (ṣarf courses in English)"},
+    {"en": "Ordinary (original) verbal noun", "src": "descriptive (some courses: al-maṣdar al-aṣlī)"},
+    {"en": "Plain verbal noun", "src": "descriptive"}
+   ],
+   "literal": "the non-mīmic verbal noun"
+  },
+  {
+   "i": 13,
+   "ar": "مصدر الثلاثي المجرد",
+   "candidates": [
+    {"en": "Verbal noun of Form I", "src": "Ryding, H&N, BCG, Alhawary (Form I = the bare triliteral)"},
+    {"en": "Verbal noun of the bare triliteral", "src": "literal"},
+    {"en": "Nomen verbi of the ground-form", "src": "Wright ('nomen verbi'; 'ground-form' for Form I)"},
+    {"en": "Maṣdar of the thulāthī mujarrad", "src": "transliteration (Madinah course, FCA, Arabic Tutor)"},
+    {"en": "Verbal noun of the simple triliteral verb", "src": "descriptive (H&N 'simple')"},
+    {"en": "Verbal noun of the unaugmented triliteral", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 14,
+   "ar": "مصدر غير الثلاثي",
+   "candidates": [
+    {"en": "Verbal nouns of the derived forms", "src": "Wright, H&N ('derived forms' = Forms II–X)"},
+    {"en": "Verbal nouns of Forms II–X (and the quadriliterals)", "src": "Ryding, BCG"},
+    {"en": "Verbal noun of the non-triliteral", "src": "literal"},
+    {"en": "Maṣdar of the non-thulāthī", "src": "transliteration (courses)"},
+    {"en": "Verbal noun of augmented and quadriliteral verbs", "src": "descriptive"},
+    {"en": "Verbal noun of verbs beyond Form I", "src": "descriptive"}
+   ],
+   "note": "The Arabic covers the augmented triliteral and the quadriliteral, i.e. everything but the bare triliteral."
+  },
+  {
+   "i": 15,
+   "ar": "القياسي",
+   "candidates": [
+    {"en": "Regular", "src": "courses (the common gloss, paired with 'irregular' for السماعي/الشاذ)"},
+    {"en": "Analogical", "src": "Carter, Owens, Versteegh, EALL (qiyās = analogy)"},
+    {"en": "According to analogy (by analogy)", "src": "Wright, Lane ('agreeably with analogy')"},
+    {"en": "Predictable", "src": "Ryding (of the derived-form verbal nouns)"},
+    {"en": "By rule (rule-governed)", "src": "descriptive (Lane also glosses qiyās 'rule')"},
+    {"en": "Standard", "src": "descriptive"}
+   ],
+   "literal": "the analogical (formed by analogy)"
+  },
+  {
+   "i": 16,
+   "ar": "الشاذ",
+   "candidates": [
+    {"en": "Irregular", "src": "H&N, courses; Wright"},
+    {"en": "Anomalous", "src": "Wright, Lane, Owens"},
+    {"en": "Deviant", "src": "EALL, Versteegh"},
+    {"en": "Contrary to analogy (to rule)", "src": "Lane ('contr. to analogy')"},
+    {"en": "Exceptional", "src": "descriptive"},
+    {"en": "Aberrant", "src": "descriptive"}
+   ],
+   "literal": "the deviating one (what departs from the rule)"
+  },
+  {
+   "i": 17,
+   "ar": "المصدر القياسي",
+   "candidates": [
+    {"en": "Regular verbal noun", "src": "courses (the common gloss)"},
+    {"en": "Analogical verbal noun", "src": "descriptive (Carter/Owens 'analogical')"},
+    {"en": "Predictable verbal noun", "src": "Ryding"},
+    {"en": "Verbal noun formed by rule", "src": "descriptive"},
+    {"en": "Qiyāsī maṣdar", "src": "transliteration (courses)"}
+   ],
+   "literal": "the analogical verbal noun"
+  },
+  {
+   "i": 18,
+   "ar": "المصدر السماعي",
+   "candidates": [
+    {"en": "Irregular verbal noun", "src": "courses (the common gloss)"},
+    {"en": "Unpredictable verbal noun", "src": "Ryding (Form I verbal nouns 'not predictable')"},
+    {"en": "Attested verbal noun", "src": "descriptive (samāʿ = attested usage in Versteegh/Owens)"},
+    {"en": "Samāʿī maṣdar", "src": "transliteration (courses)"},
+    {"en": "Verbal noun learnt from usage (the dictionary)", "src": "course gloss (descriptive)"},
+    {"en": "Heard (transmitted) verbal noun", "src": "literal"}
+   ],
+   "literal": "the heard verbal noun (known by hearing/transmission)"
+  },
+  {
+   "i": 19,
+   "ar": "المرة",
+   "candidates": [
+    {"en": "Single occurrence", "src": "descriptive"},
+    {"en": "Instance", "src": "Ryding ('instance noun')"},
+    {"en": "A single act", "src": "Wright (gloss of nomen vicis)"},
+    {"en": "Once", "src": "literal (course gloss 'noun of once')"},
+    {"en": "One time", "src": "literal"}
+   ],
+   "literal": "the (one) time"
+  },
+  {
+   "i": 20,
+   "ar": "الهيئة",
+   "candidates": [
+    {"en": "Manner", "src": "descriptive (courses: 'noun of manner')"},
+    {"en": "State", "src": "literal (Lane: state, condition, form)"},
+    {"en": "Kind (species)", "src": "Wright (nomen speciei, for the synonym اسم النوع)"},
+    {"en": "Form (shape)", "src": "literal"},
+    {"en": "Mode", "src": "descriptive"}
+   ],
+   "literal": "the state (form, manner, fashion)"
+  },
+  {
+   "i": 21,
+   "ar": "اسم المرة",
+   "candidates": [
+    {"en": "Instance noun", "src": "Ryding"},
+    {"en": "Noun of single occurrence", "src": "descriptive (courses)"},
+    {"en": "Nomen vicis", "src": "Wright, Fischer"},
+    {"en": "Noun of a single act", "src": "Wright (gloss)"},
+    {"en": "Infinitive noun of unity", "src": "Lane ('inf. n. un.')"},
+    {"en": "Ism al-marra (noun of once)", "src": "transliteration (ṣarf courses)"}
+   ],
+   "literal": "the noun of the (one) time",
+   "note": "'Noun of unity' is the English of اسم الوحدة (Wright, H&N); keep it apart."
+  },
+  {
+   "i": 22,
+   "ar": "اسم الهيئة",
+   "candidates": [
+    {"en": "Noun of manner", "src": "descriptive (courses)"},
+    {"en": "Nomen speciei", "src": "Wright, Fischer (for the synonym اسم النوع)"},
+    {"en": "Noun of state", "src": "literal (courses)"},
+    {"en": "Noun of kind", "src": "literal of اسم النوع (Wright's nomen speciei)"},
+    {"en": "Ism al-hayʾa", "src": "transliteration (ṣarf courses)"},
+    {"en": "Noun of the manner of the action", "src": "descriptive"}
+   ],
+   "literal": "the noun of the state (form, manner)"
+  },
+  {
+   "i": 23,
+   "ar": "المصدر غير المبين للمرة والهيئة",
+   "candidates": [
+    {"en": "Verbal noun marking neither occurrence nor manner", "src": "descriptive"},
+    {"en": "Verbal noun indicating neither instance nor manner", "src": "descriptive (Ryding's 'instance')"},
+    {"en": "Plain verbal noun (not an instance or manner noun)", "src": "descriptive"}
+   ],
+   "literal": "the verbal noun that does not make clear the single time or the state"
+  },
+  {
+   "i": 24,
+   "ar": "المصدر الصناعي",
+   "candidates": [
+    {"en": "Artificial verbal noun", "src": "courses; literal (ṣināʿī = artificial, manufactured)"},
+    {"en": "Abstraction noun", "src": "Ryding ('abstraction nouns: -iyya')"},
+    {"en": "Abstract noun (in -iyya)", "src": "Wright (nomina abstracta in ـِيَّة), Holes"},
+    {"en": "Maṣdar ṣināʿī", "src": "transliteration (courses)"},
+    {"en": "Manufactured verbal noun", "src": "literal"},
+    {"en": "Secondary (derived) verbal noun", "src": "descriptive"}
+   ],
+   "literal": "the manufactured (artificial) verbal noun"
+  },
+  {
+   "i": 25,
+   "ar": "أسماء بمعنى المصدر على فاعل ومفعول",
+   "candidates": [
+    {"en": "Nouns on the patterns fāʿil and mafʿūl with verbal-noun meaning", "src": "literal"},
+    {"en": "Participles used as verbal nouns", "src": "descriptive (Wright-style: فاعل/مفعول forms used as nomina verbi)"},
+    {"en": "Participial forms with the sense of a verbal noun", "src": "descriptive"},
+    {"en": "fāʿil- and mafʿūl-pattern verbal nouns", "src": "descriptive"},
+    {"en": "Nouns of the forms fāʿil and mafʿūl used as maṣdars", "src": "descriptive"}
+   ],
+   "literal": "nouns with the meaning of the verbal noun on (the patterns) fāʿil and mafʿūl"
+  },
+  {
+   "i": 26,
+   "ar": "صوغ",
+   "candidates": [
+    {"en": "Formation", "src": "Wright, H&N, Ryding ('formation of …' headings)"},
+    {"en": "Forming", "src": "descriptive"},
+    {"en": "Derivation", "src": "courses (descriptive; strictly the English of اشتقاق)"},
+    {"en": "Moulding (casting)", "src": "literal (Lane: ṣāgha 'he fashioned, moulded')"},
+    {"en": "Construction", "src": "descriptive"}
+   ],
+   "literal": "moulding, casting (fashioning)"
+  },
+  {
+   "i": 27,
+   "ar": "صوغ اسم الفاعل",
+   "candidates": [
+    {"en": "Formation of the active participle", "src": "Wright, H&N"},
+    {"en": "Formation of the nomen agentis", "src": "Wright"},
+    {"en": "Forming the active participle", "src": "descriptive"},
+    {"en": "Derivation of the active participle", "src": "courses"},
+    {"en": "Formation of the agent noun", "src": "descriptive (linguistics' 'agent noun')"},
+    {"en": "How the ism al-fāʿil is formed", "src": "course phrasing (transliteration)"}
+   ],
+   "literal": "moulding of the noun of the doer"
+  },
+  {
+   "i": 28,
+   "ar": "اسم الفاعل من الثلاثي",
+   "candidates": [
+    {"en": "Active participle of the triliteral", "src": "descriptive"},
+    {"en": "Form I active participle", "src": "Ryding, H&N, BCG"},
+    {"en": "Nomen agentis of the ground-form", "src": "Wright"},
+    {"en": "Active participle of the simple (triliteral) verb", "src": "descriptive (H&N 'simple')"},
+    {"en": "Ism al-fāʿil of the thulāthī", "src": "transliteration (courses)"},
+    {"en": "Active participle of the triliteral verb", "src": "descriptive"}
+   ],
+   "literal": "the noun of the doer from the triliteral"
+  },
+  {
+   "i": 29,
+   "ar": "اسم الفاعل من غير الثلاثي",
+   "candidates": [
+    {"en": "Active participle of the derived forms", "src": "Wright, H&N"},
+    {"en": "Active participles of Forms II–X", "src": "Ryding, BCG"},
+    {"en": "Active participle of the non-triliteral", "src": "literal"},
+    {"en": "Nomen agentis of the derived forms", "src": "Wright"},
+    {"en": "Active participle of non-triliteral verbs", "src": "descriptive"},
+    {"en": "Ism al-fāʿil of the non-thulāthī", "src": "transliteration (courses)"}
+   ],
+   "literal": "the noun of the doer from the non-triliteral"
+  },
+  {
+   "i": 30,
+   "ar": "فاعل (الوزن)",
+   "candidates": [
+    {"en": "fāʿil", "src": "Wright, H&N, Ryding (the pattern cited by transliteration)"},
+    {"en": "the form fāʿil", "src": "Wright ('of the form فاعل')"},
+    {"en": "the measure fāʿil", "src": "Lane ('of the measure فاعل')"},
+    {"en": "the pattern fāʿil", "src": "Ryding, BCG"},
+    {"en": "the scale fāʿil", "src": "ṣarf courses in English (wazn = scale)"},
+    {"en": "CāCiC", "src": "descriptive (linguistics' C-notation)"}
+   ],
+   "literal": "(the pattern) 'doer'",
+   "note": "'Form', 'measure', 'pattern' and 'scale' are the renderings of وزن; the pattern name itself is never translated."
+  },
+  {
+   "i": 31,
+   "ar": "مفعول (الوزن)",
+   "candidates": [
+    {"en": "mafʿūl", "src": "Wright, H&N, Ryding (the pattern cited by transliteration)"},
+    {"en": "the form mafʿūl", "src": "Wright ('of the form مفعول')"},
+    {"en": "the measure mafʿūl", "src": "Lane ('of the measure مفعول')"},
+    {"en": "the pattern mafʿūl", "src": "Ryding, BCG"},
+    {"en": "the scale mafʿūl", "src": "ṣarf courses in English (wazn = scale)"},
+    {"en": "maCCūC", "src": "descriptive (linguistics' C-notation)"}
+   ],
+   "literal": "(the pattern) 'done-to'"
+  },
+  {
+   "i": 32,
+   "ar": "المحوّلة عن فاعل",
+   "candidates": [
+    {"en": "Converted from fāʿil", "src": "descriptive"},
+    {"en": "Transformed from fāʿil", "src": "descriptive"},
+    {"en": "Altered (changed) from fāʿil", "src": "literal (Lane-style 'altered from')"},
+    {"en": "Derived from fāʿil", "src": "descriptive"},
+    {"en": "Intensive forms of the active participle", "src": "Wright ('forms of intensity' of the nomen agentis: what this heading covers)"},
+    {"en": "Modified fāʿil patterns", "src": "descriptive"}
+   ],
+   "literal": "those transferred (changed over) from fāʿil"
+  },
+  {
+   "i": 33,
+   "ar": "اسم المفعول من الثلاثي",
+   "candidates": [
+    {"en": "Passive participle of the triliteral", "src": "descriptive"},
+    {"en": "Form I passive participle", "src": "Ryding, H&N, BCG"},
+    {"en": "Nomen patientis of the ground-form", "src": "Wright"},
+    {"en": "Passive participle of the simple (triliteral) verb", "src": "descriptive (H&N 'simple')"},
+    {"en": "Ism al-mafʿūl of the thulāthī", "src": "transliteration (courses)"},
+    {"en": "Passive participle of the triliteral verb", "src": "descriptive"}
+   ],
+   "literal": "the noun of the one-done-to from the triliteral"
+  },
+  {
+   "i": 34,
+   "ar": "اسم المفعول من غير الثلاثي",
+   "candidates": [
+    {"en": "Passive participle of the derived forms", "src": "Wright, H&N"},
+    {"en": "Passive participles of Forms II–X", "src": "Ryding, BCG"},
+    {"en": "Passive participle of the non-triliteral", "src": "literal"},
+    {"en": "Nomen patientis of the derived forms", "src": "Wright"},
+    {"en": "Passive participle of non-triliteral verbs", "src": "descriptive"},
+    {"en": "Ism al-mafʿūl of the non-thulāthī", "src": "transliteration (courses)"}
+   ],
+   "literal": "the noun of the one-done-to from the non-triliteral"
+  },
+  {
+   "i": 35,
+   "ar": "مَفْعَل",
+   "candidates": [
+    {"en": "mafʿal", "src": "Wright, H&N, Ryding (the pattern cited by transliteration)"},
+    {"en": "the form mafʿal", "src": "Wright"},
+    {"en": "the measure mafʿal", "src": "Lane"},
+    {"en": "the pattern mafʿal", "src": "Ryding, BCG"},
+    {"en": "the scale mafʿal", "src": "ṣarf courses in English"},
+    {"en": "maCCaC", "src": "descriptive (linguistics' C-notation)"}
+   ],
+   "note": "The on-record alternatives naming mifʿal, mafʿil, mafʿul or mafʿall are other patterns, not confirmed for this one."
+  },
+  {
+   "i": 36,
+   "ar": "مَفْعِل",
+   "candidates": [
+    {"en": "mafʿil", "src": "Wright, H&N, Ryding (the pattern cited by transliteration)"},
+    {"en": "the form mafʿil", "src": "Wright"},
+    {"en": "the measure mafʿil", "src": "Lane"},
+    {"en": "the pattern mafʿil", "src": "Ryding, BCG"},
+    {"en": "the scale mafʿil", "src": "ṣarf courses in English"},
+    {"en": "maCCiC", "src": "descriptive (linguistics' C-notation)"}
+   ],
+   "note": "The on-record alternatives naming mifʿal, mafʿal, mafʿul or mafʿall are other patterns, not confirmed for this one."
+  },
+  {
+   "i": 37,
+   "ar": "من الثلاثي",
+   "candidates": [
+    {"en": "From the triliteral", "src": "literal"},
+    {"en": "From Form I", "src": "Ryding, H&N, BCG"},
+    {"en": "From the ground-form", "src": "Wright"},
+    {"en": "From the simple (triliteral) verb", "src": "descriptive (H&N 'simple')"},
+    {"en": "From the thulāthī", "src": "transliteration (courses)"},
+    {"en": "From the three-letter verb", "src": "course gloss"}
+   ]
+  },
+  {
+   "i": 38,
+   "ar": "من غير الثلاثي",
+   "candidates": [
+    {"en": "From the non-triliteral", "src": "literal"},
+    {"en": "From the derived forms", "src": "Wright, H&N"},
+    {"en": "From Forms II–X (and the quadriliterals)", "src": "Ryding, BCG"},
+    {"en": "From verbs other than the triliteral", "src": "descriptive"},
+    {"en": "From the non-thulāthī", "src": "transliteration (courses)"}
+   ]
+  },
+  {
+   "i": 39,
+   "ar": "علامات التأنيث",
+   "candidates": [
+    {"en": "Feminine markers", "src": "Ryding, BCG"},
+    {"en": "Feminine terminations (endings)", "src": "Wright, H&N"},
+    {"en": "Signs of the feminine (gender)", "src": "literal (Lane-style 'sign of the fem. gender')"},
+    {"en": "Feminine suffixes", "src": "descriptive (linguistics)"},
+    {"en": "Signs of femininity", "src": "literal"},
+    {"en": "Indicators of the feminine", "src": "descriptive"}
+   ],
+   "literal": "the signs of feminization (making feminine)"
+  },
+  {
+   "i": 40,
+   "ar": "تاء التأنيث",
+   "candidates": [
+    {"en": "Feminine tāʾ", "src": "courses; descriptive"},
+    {"en": "tāʾ marbūṭa", "src": "Ryding, H&N, Abu-Chacra (the nominal feminine tāʾ only)"},
+    {"en": "Feminine ending tāʾ", "src": "Wright ('feminine termination')"},
+    {"en": "Feminine marker tāʾ", "src": "Ryding"},
+    {"en": "tāʾ al-taʾnīth", "src": "transliteration (courses, EALL)"},
+    {"en": "tāʾ of feminization", "src": "literal"}
+   ],
+   "literal": "the tāʾ of feminization",
+   "note": "Covers both the nominal ة and the verbal suffix ـتْ (تاء التأنيث الساكنة); 'tāʾ marbūṭa' names only the former, so the on-record 'feminine marking of the verb' is that second use."
+  }
+ ]
+}

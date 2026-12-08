@@ -1,0 +1,32 @@
+{
+ "id": "sarf:7",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "group",
+   "members": [
+    "sarf:8",
+    "sarf:29"
+   ],
+   "heading_en": "Letters of the word",
+   "heading_ar": "حروف الكلمة",
+   "question_en": "The letters of a word taken one by one: each letter as radical or additional, and as weak or sound",
+   "criterion_en": "each member sorts the single letters of the word, not the word as a whole",
+   "criterion_ar": "ما يُقسَّم فيه الحرفُ الواحد من حروف الكلمة، لا الكلمةُ بجملتها",
+   "why": "Root membership (radical / additional) and soundness (weak / sound) are both properties of one letter, and the books treat them as the preliminary knowledge of the word's letters on which the word-level divisions rest: Ibn Usfur (8667, p. 33) says the builds are mostly 'مبني على معرفة الزائد من الأصلي', so the letters of augmentation must be set out first; al-Minhaj (121373, p. 146) gives the scale's use as 'معرفة أصول الكلمة وتمييزها من زوائدها' and lists the letters of augmentation before the verb's builds; Ghalayini (3284, p. 52) states the sound / weak division 'باعتبار قوة أحرفه وضعفها', by the letters. 'حروف الكلمة' is the books' own phrase for this stratum ('أحرف الكلمة', 3284 p. 54; 'أصول الكلمة ... زوائدها', 121373 p. 146). Inside the group: root membership first (8667 calls it the first task; the scale, augmentation and even the word's soundness, which is judged by its radicals, 3284 p. 52, all rest on it), then soundness."
+  },
+  {
+   "kind": "single",
+   "id": "sarf:32",
+   "why": "Bare vs augmented is a property of the whole word ('ما كانت جميع حروفه أصلية' vs 'ما زيد فيه حرف', 11243 p. 21; 3284 p. 54), not of a letter, so it is the one classification of the word as a whole here. It stands after the letter group because it is read off the letters. A group of one is not allowed, so it stays ungrouped."
+  }
+ ],
+ "dependencies": [
+  {
+   "classification": "sarf:32",
+   "depends_on": "sarf:8",
+   "note": "Definitional, not a placement dependence: a word is augmented exactly when one of its letters is an additional letter (11243 p. 21; 3284 p. 54), so Augmentation is read off Root membership. But it applies to every word, not to one kind of letter, so it does not belong beneath 'Additional letter'. No move proposed; the order (root membership before augmentation) records the link."
+  }
+ ],
+ "why": "Grouped. Two of the three classifications sort the letter (radical / additional; weak / sound) and one sorts the word as a whole (bare / augmented): the same part / whole split as the inflection example, where 'Units of inflection' stands beside 'Kinds of inflection'. The node's own page already states the matter in that order ('which of its letters are radicals ..., which are weak and which sound, and whether the word as a whole is bare or augmented'), and the books keep the letter-level knowledge as the preliminary on which the builds rest (8667 p. 33; 121373 p. 146); Hamlawi (11243) treats the letters of augmentation in the chapter common to noun and verb (r122) while classifying bare / augmented for the verb (r18) and for the noun (r53) separately. One group of two beside one ungrouped classification satisfies rule 2, and the grouping criterion (letter vs whole word) is self-evident for each member. Order: the letters before the whole word (prerequisite first, as 8667 and 121373 have it), and root membership before soundness (the primary classification; the scale and augmentation rest on it). Headings and kinds of the three classifications are untouched."
+}

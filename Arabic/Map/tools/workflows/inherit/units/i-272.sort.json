@@ -1,0 +1,45 @@
+{
+ "unit": "i-272",
+ "owner": "nahw:57",
+ "moves": [
+  {
+   "ruling": "مراعاه-لفظ",
+   "from": "nahw:57",
+   "to": "nahw:60",
+   "action": "push",
+   "why": "Its wording states the condition of the common relative alone: a relative whose form is masculine singular while its meaning is dual, plural or feminine, 'such as من and ما'. A specific relative (الذي، التي، اللذان، الذين…) changes form with number and gender, so the mismatch between form and meaning that this rule rests on never arises for it; the specific kind must not inherit it."
+  },
+  {
+   "ruling": "مراعاه-معني",
+   "from": "nahw:57",
+   "to": "nahw:60",
+   "action": "push",
+   "why": "The other half of the same passage as مراعاة اللفظ (the two options it allows). Agreement with the meaning is only possible where the relative's form does not carry number and gender, which is the common relative (من، ما، أل، ذو، أيّ) by this division's own criterion; it is never a question for the specific relative."
+  },
+  {
+   "ruling": "صفه-صريحه",
+   "from": "nahw:57",
+   "to": "nahw:60",
+   "action": "push",
+   "why": "The pure adjective is a relative clause 'specific to أل' by its own wording (وتختص بالألف واللام). أل الموصولة is housed under the common relative pronoun, and no specific relative (الذي and its forms) ever takes a pure adjective as its clause, so this condition is true of one kind only (through its member أل) and the specific kind must not inherit it."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The owner's page classifies the relative clause by its form (sentence, quasi-sentence, pure adjective). Its third kind, the pure adjective, is the clause of أل alone, so that kind belongs beneath the common relative pronoun (strictly beneath أل), while the sentence and quasi-sentence clauses hold for both kinds. The pushed condition الصفة الصريحة is the same fact seen from the ruling side; the quasi-sentence rulings (التام, متعلق شبه الجملة في الصلة) rightly stay on the owner."
+  },
+  {
+   "note": "مراعاة اللفظ and مراعاة المعنى are rules of the returning pronoun (العائد): which form it takes when the relative is من or ما. They presuppose exactly this division's criterion (one form for every number and gender), so they only make sense for the common kind; if the returning pronoun has a classification or node of its own, these two would sit under its agreement rules, scoped to the common relative."
+  },
+  {
+   "note": "مَن لغير العاقل presupposes a split of the common relatives by referent (من for the rational, ما for the non-rational). That split exists only among the common forms; the specific relatives take rational and non-rational referents alike, so it is a classification inside the common kind, not a sibling classification of the owner."
+  },
+  {
+   "note": "ذات and ذوات report Ṭayyiʾ forms of ذو that do change with number and gender, which is the criterion that defines the specific kind here. The books nonetheless keep them under ذو الطائية among the common relatives, with the invariant use as primary, so they were left on the common kind rather than moved."
+  },
+  {
+   "note": "Two owner rulings name members of one kind inside a general statement and were left where they are: حذف العائد (its fourth case, the head of the clause of أيّ, concerns a common relative) and إعراب الأسماء الموصولة (its exception, اللذان and اللتان, names two specific forms). Each is one rule with a case or an exception, not a ruling of that kind."
+  }
+ ],
+ "stays": 14
+}

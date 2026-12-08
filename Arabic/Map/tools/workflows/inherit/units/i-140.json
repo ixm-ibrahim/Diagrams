@@ -1,0 +1,65 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:48",
+  "en": "Kinds of the verb",
+  "ar": "أقسام الفعل",
+  "type": "kind",
+  "page": "The verb classified by the criteria of 11243 (time; soundness; bare/augmented with the vowel classes, the forms and their meanings; frozen/conjugable; transitivity as a formal matter; voice) with 3284's parallel divisions; 11243's seventh division (مؤكد / غير مؤكد) is housed with the operation توكيد الفعل بالنون. No index concept carries this group",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:127",
+  "en": "Voice",
+  "ar": "المعلوم والمجهول",
+  "question_en": "The verb by voice",
+  "criterion_en": "whether the doer is expressed (active) or deleted and replaced (passive)"
+ },
+ "kinds": [
+  {
+   "id": "sarf:128",
+   "en": "Active verb",
+   "ar": "المبني للفاعل (المعلوم)",
+   "type": "kind",
+   "page": "The base form of the verb with its doer expressed; all the patterns above are given in the active.",
+   "rulings": []
+  },
+  {
+   "id": "sarf:129",
+   "en": "Passive verb",
+   "ar": "المبني للمفعول (المجهول)",
+   "type": "kind",
+   "page": "فعل ما لم يسمّ فاعله: the doer is deleted and the object (or a verbal noun, adverb or prepositional phrase) stands in its place. Verbs fixed in the passive (عُني، زُهي، جُنّ); its subject (نائب الفاعل) is in the syntax outline. How the form is changed from the",
+   "rulings": [
+    {
+     "id": "نائب-فاعل",
+     "en": "Deputy doer",
+     "ar": "نائب الفاعل",
+     "group": "part",
+     "books": 13,
+     "definition_ar": "وهو الاسم المرفوعُ، الذي لم يُذكَر معه فاعلُهُ. فإن كان الفعل ماضيا: ضُمَّ أوَّلُهُ وكُسِرَ ما قبل آخِرِه، واِن كان مضارعا: ضُمَّ أولُهُ وفُتِحَ ما قبل آخره. وهو على قسمين: ظاهِرٌ، ومُضمَر",
+     "definition_en": "The nominative noun whose agent is not mentioned with it; if the verb is past its first letter takes damma and the penultimate kasra, if imperfect its first takes damma and penultimate fatha; two kinds: overt and pronominal.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "باب-عني",
+     "en": "ʿuniya class",
+     "ar": "باب عُنِيَ",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "ورد فى اللغة عدة أفعال على صورة المبني للمجهول ... وهذه الأفعال لا تنفك عن صورة المبنيَّ للمجهول، ما دامت لازمة، والوصف منها على مفعول",
+     "definition_en": "Several verbs occur in passive form and never leave it while intransitive; their participle is on maf'ul.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 2,
+ "unit": "i-140"
+}

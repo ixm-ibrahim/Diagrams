@@ -1,0 +1,97 @@
+{
+ "unit": "v-022",
+ "lens": "accuracy (grammarian)",
+ "note": "All fifteen changes stand under the accuracy lens; the two that carry grammatical content were checked against the cited books themselves. Jāmiʿ al-durūs (3284, p98) defines the minor assimilation as ما كان أول المثلين فيه ساكناً من الأصل and the major as ما كان الحرفان فيه متحركين، فأُسكن أولهما بحذف حركته أو بنقلها إلى ما قبلها, which is exactly what sarf:373 now says. Shadhā al-ʿarf (11243, p156-157) has اضطراري عند قطع النفس and defines الاستثباتي as ما وقع في الاستثبات، والسؤال المقصود به تعيين مبهم، نحو مَنُو وأيُّون, so 'verification' is right and the old 'affirmation' named the wrong notion. One flag outside my lens: change 7 (sarf:414 question_en, 'Modes of pausing') contradicts the glossary's recorded decision for أوجه الوقف, which binds 'Ways of pausing' and notes that 'Modes' was set aside as only a formal synonym; both words are accurate renderings of أوجه, so I keep the change, but the glossary entry and the node now disagree and one of them must be brought into line.",
+ "verdicts": [
+  {
+   "id": "sarf:373",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Matches the book cited in the Arabic criterion: Jāmiʿ al-durūs (3284, p98) says the minor assimilation is ما كان أول المثلين فيه ساكناً من الأصل ('vowelless by origin') and the major is ما كان الحرفان فيه متحركين، فأُسكن أولهما بحذف حركته أو بنقلها إلى ما قبلها ('the vowel of the first was deleted or transferred'). The text after names the two processes the book names; the text before ('silenced') named only the result, so the change gains accuracy, and 'deleted' is the map's one word for الحذف."
+  },
+  {
+   "id": "sarf:377",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "تخفيف الهمزة بالحذف is the hamza deleted with its vowel transferred to the preceding vowelless sound letter (مسألة → مسَلة); 'deleted' names the process by the kind's own name, 'Lightening by deletion' (the glossary's الحذف = Deletion). Nothing else in the criterion changes, and the other two kinds (الإبدال، بين بين) are still described accurately."
+  },
+  {
+   "id": "sarf:385",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The Arabic criterion reads إعلالي، أو ترخيمي، أو لالتقاء الساكنين، أو اعتباطاً; 'truncation' is the glossary's binding English for الترخيم, and the cause of the third deletion is the meeting of the two vowelless letters (يقول → لم يقل), not the letters themselves, so 'the meeting of two vowelless letters' states the cause the books state. Both swaps make the criterion more accurate, not less."
+  },
+  {
+   "id": "sarf:390",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "التعويض عن المحذوف is compensation (العِوَض); 'compensated' is the exact term and the glossary's binding English, and the two kinds beneath are 'Uncompensated deletion' and 'Compensated deletion'. 'made up for' said the same thing loosely. The examples (the tāʾ of عِدة and استقامة, the nunation of جوارٍ, the hamza of ابن and اسم) are untouched and correct."
+  },
+  {
+   "id": "sarf:393",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The Arabic lists الإمالة، التقاء الساكنين، الابتداء (همزة الوصل)، الوقف and says التقاء الساكنين يعرض في درج الكلام وفي الوقف; what arises (يعرض) is the meeting, so 'the meeting of two vowelless letters' is the accurate subject at both places. الابتداء here is beginning speech with a word (the opposite of الوقف), which is why the hamza of connection belongs to it; 'onset' is the phonological term for a syllable-initial consonant and so pointed at a different notion, while 'beginning the word' is the glossary's binding English for الابتداء (الصرف) and 'the hamza of connection' its binding English for همزة الوصل."
+  },
+  {
+   "id": "sarf:412",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The parenthesis renders the map's note on the Shāfiya (22391: وجوه الوقف بحسب ما يفعل بآخر الكلمة); 'the treatment of the ending' is an exact rendering of ما يفعل بآخر الكلمة and uses 'ending' for آخر الكلمة as the rest of the criterion does. The six kinds listed (vowelless, vowelled, nunated, feminine tāʾ, defective, shortened) are unchanged and match the Arabic."
+  },
+  {
+   "id": "sarf:414",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "أوجه الوقف على المتحرك are the manners of pausing on a vowelled ending (Jāmiʿ al-durūs 3284, p129: لك في الوقف على المتحرك خمسة أوجه); 'modes' renders أوجه accurately, as 'ways' did, and the node's own page already says 'Five modes'. No accuracy fault. Note for whoever keeps the glossary: its entry for أوجه الوقف binds 'Ways of pausing' and records that 'Modes' was set aside as only a formal synonym, so the node and the glossary now disagree; that is a consistency matter, not an accuracy one."
+  },
+  {
+   "id": "sarf:414",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Each of the five treatments still matches its mode: التسكين drops the vowel; الروم sounds it faintly; الإشمام is ضم الشفتين بعد الإسكان إشارة إلى الضمة, so 'indicated by lip-rounding' is the literal إشارة and names the kind 'Lip-rounding'; التضعيف doubles the final consonant; النقل is نقل حركة الآخر إلى الساكن قبله, so 'transferred onto the previous consonant' names the kind 'Vowel transfer'. 'the treatment of the final vowel' renders ما يفعل بالحركة الأخيرة exactly. Nothing is now said that the books do not say."
+  },
+  {
+   "id": "sarf:426",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Both swaps are confirmed by Shadhā al-ʿarf (11243), the book the criterion cites. p157: الاستثباتي is ما وقع في الاستثبات، والسؤال المقصود به تعيين مبهم، نحو مَنُو وأيُّون (the questioner asks the speaker to pin down what he said), so it is a pause of verification, not of affirmation; 'affirmation' also collides with the map's fixed name for الإثبات. p156: أو اضطراري عند قطع النفس, so the compelled pause is the one forced when the breath runs out, and 'compelled (running out of breath)' states the book's cause where '(breath)' only gestured at it. 'denial, recollection, chant' and 'testing' are untouched and correct."
+  },
+  {
+   "id": "irab:358",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "The step's Arabic is وما الذي يظهر على آخرها; 'what appears on the ending?' is its literal rendering, and ظهور العلامة is the notion the three sub-steps divide (a building vowel in 2.1, an overt sign in 2.2, no appearing sign because it is implied in 2.3). 'show' was vaguer and the user's own complaint names it. The 'Step 2:' prefix and 'declinable or indeclinable' are kept."
+  },
+  {
+   "id": "irab:362",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "ابحث عن العامل asks the parser to establish which governor gives the word its case or mood; 'identify the governor' states that result and holds for 3.3 too, where the governor is abstract (الابتداء، التجرد) and cannot be located in the wording but must still be identified. Every inflected word has a governor, so the verb presumes nothing the books deny. Step 1 already uses 'identify', and the user's fixed guide title 'How to find each word's role in the sentence' is not touched."
+  },
+  {
+   "id": "irab:383",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "يُقدَّر محذوف is التقدير, the parser's supplying of the deleted word and stating it (تقديره كذا); 'supply' is the standard English for this (Wright: 'to be supplied') and the verb the step's own page uses ('Supply a deleted word only where the structure leaves a slot empty'). 'assume' made التقدير a supposition rather than an act governed by rules (where, and how much), which is what the step teaches. 'where, and how much' and the Arabic are untouched."
+  },
+  {
+   "id": "irab:389",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "أسقِط ما يخالف المعنى أو الصناعة أو ما لم يثبت is the exclusion of an inadmissible parsing, what the books call مردود or لا يجوز; 'reject' names that act exactly, while 'drop' is the map's own verb for a letter or vowel falling away and so read as elision in a parsing step. The three grounds (meaning, the technical rules of grammar, attestation) are rendered unchanged and correctly."
+  },
+  {
+   "id": "irab:390",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "The tie is between أوجه الإعراب, the admissible parsings of the word, which Step 7's own name already calls 'parsing' (إذا احتملت الكلمة أكثر من وجه); 'parsings' names that notion and leaves 'reading' to القراءة of 7.6, where it means the Qurʾānic reading recited. The rule itself, قدِّم الأصل والظاهر, is untouched."
+  },
+  {
+   "id": "irab:393",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "الوجهين are the two admissible parsings (وجها الإعراب), the same notion 7 and 7.2 name 'parsing'; 'record both parsings' says what فاذكر الوجهين says, and 'readings' would have sent the student to the Qurʾānic readings of 7.6, a different notion. The imperative and the numbering are kept."
+  }
+ ]
+}

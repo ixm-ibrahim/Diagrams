@@ -1,0 +1,620 @@
+{
+ "entries": [
+  {
+   "i": 1,
+   "ar": "العلم المفرد",
+   "en_old": "Single-word proper noun",
+   "en_new": "Single-word proper noun",
+   "changed": false,
+   "reason": "Rules 4, 5 and 6: المفرد is 'single-word' in a family of seven map names (Single-word adjective, predicate, numeral, noun of lā, circumstantial accusative, definite vocative; 'Single word' = المفرد against المركب), the word says outright that مفرد here means one word and not singular, and 'simple' (the Alfiyya classes) would break the family with no gain in exactness.",
+   "alternatives": [
+    {"en": "Simple proper noun", "src": "Alfiyya classes; on record"},
+    {"en": "Simple proper name", "src": "descriptive (Wright's 'proper name' for العلم)"},
+    {"en": "Single proper noun", "src": "literal (misreadable as 'singular')"},
+    {"en": "Non-compound proper noun", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 2,
+   "ar": "العلم المركب",
+   "en_old": "Compound proper noun",
+   "en_new": "Compound proper noun",
+   "changed": false,
+   "reason": "Rule 5: 'Compound' = المركب is the map's word (Compound, Compound numeral, Kinds of compound proper noun) and 'proper noun' = العلم the courses' word, where Wright says 'proper name'.",
+   "alternatives": [
+    {"en": "Compound proper name", "src": "Wright"},
+    {"en": "Compound name", "src": "descriptive"},
+    {"en": "Multi-word proper noun", "src": "descriptive"},
+    {"en": "Composite proper noun", "src": "literal (the compounded proper noun)"}
+   ]
+  },
+  {
+   "i": 3,
+   "ar": "العلم المركب الإضافي",
+   "en_old": "Annexation compound proper noun",
+   "en_new": "Annexation compound proper noun",
+   "changed": false,
+   "reason": "Rules 4 and 5: the map's name for المركب الإضافي is 'Annexation compound' (beside Mixed, Adjectival, Coordinative, Emphatic, Numeral and Substitutive compound), and the proper-noun kind adds 'proper noun' to it as its two siblings do; 'annexed compound' would say the compound is itself annexed, which it is not (عبد الله is a compound made by annexation).",
+   "alternatives": [
+    {"en": "Annexed compound proper noun", "src": "Alfiyya classes"},
+    {"en": "Iḍāfa compound proper noun", "src": "Alfiyya classes (transliterated)"},
+    {"en": "Genitive compound proper name", "src": "descriptive (Wright's vocabulary: construct state plus genitive)"},
+    {"en": "Possessive compound proper noun", "src": "descriptive"},
+    {"en": "Construct-phrase proper noun", "src": "descriptive (Ryding's 'construct phrase')"},
+    {"en": "The proper noun compounded by annexation", "src": "literal"}
+   ]
+  },
+  {
+   "i": 4,
+   "ar": "العلم المركب المزجي",
+   "en_old": "Mixed compound proper noun",
+   "en_new": "Mixed compound proper noun",
+   "changed": false,
+   "reason": "Rules 5 and 6: the family decision rendered المزجي 'mixed' ('Mixed compound' = المركب المزجي), replacing 'fused', and this name is that compound plus 'proper noun'; the spine nahw:46 still shows the old 'Fused compound proper noun' and must take the glossary's name under the u-002#11 follow line, with the card gloss 'two words run together into one name (بعلبك، حضرموت، سيبويه)'.",
+   "alternatives": [
+    {"en": "Fused compound proper noun", "src": "earlier map name (spine nahw:46 still carries it); descriptive; on record"},
+    {"en": "Blended compound proper noun", "src": "literal"},
+    {"en": "Welded compound proper noun", "src": "descriptive"},
+    {"en": "Mazjī compound proper noun", "src": "Alfiyya classes (transliterated)"},
+    {"en": "The proper noun compounded by blending", "src": "literal"}
+   ],
+   "follow": [
+    "spine nahw:46 (spine-nahw.json line 1052): Fused compound proper noun -> Mixed compound proper noun (pending from u-002#11, not a new change)"
+   ]
+  },
+  {
+   "i": 5,
+   "ar": "العلم المركب الإسنادي",
+   "en_old": "Predicative compound proper noun",
+   "en_new": "Predicative compound proper noun",
+   "changed": false,
+   "reason": "Rules 5 and 6: 'Predication' = الإسناد is the map's word, so 'predicative' names the Arabic criterion (a subject–predicate link frozen as a name: تأبط شرا، جاد الحق), while 'clausal' is taken by الجملة (Clausal adjective, Clausal predicate, Clausal circumstantial accusative) and was refused for that reason, and 'sentential' names what the student sees without the map's own stem.",
+   "alternatives": [
+    {"en": "Sentential compound proper noun", "src": "Alfiyya classes"},
+    {"en": "Clausal compound proper noun", "src": "first review, refused ('clausal' = الجملة in the map)"},
+    {"en": "Compound proper noun of sentence origin", "src": "descriptive; on record"},
+    {"en": "Proper noun that is a sentence", "src": "descriptive"},
+    {"en": "Isnādī compound proper noun", "src": "Alfiyya classes (transliterated)"},
+    {"en": "The proper noun compounded by predication", "src": "literal"}
+   ]
+  },
+  {
+   "i": 6,
+   "ar": "الكنية",
+   "en_old": "Kunya",
+   "en_new": "Kunya",
+   "changed": false,
+   "reason": "Rule 1 as the panel applied it to tajwīd: a name that English scholarship keeps as a name (the Encyclopaedia of Islam and the EALL head their entries 'kunya' and gloss it), because its one English word, 'teknonym', is an anthropologist's term rarer and more opaque to a reader than the Arabic, and narrower where the books extend the kunya to ابن and بنت (Ghalāyīnī), while every other candidate is a description; the card carries the gloss 'a name of the form abū X / umm X (a teknonym)', and the on-record 'patronymic' is dropped from the gloss as a misnomer (a patronymic names the father, ابن فلان).",
+   "alternatives": [
+    {"en": "Teknonym", "src": "EALL; Encyclopaedia of Islam (the one exact English word: a name taken from one's child; narrower than the books' ابن/بنت extension)"},
+    {"en": "Agnomen", "src": "Wehr (misleading: the Roman agnomen is an epithet, the laqab)"},
+    {"en": "Surname of the abū/umm type", "src": "Lane ('surname')"},
+    {"en": "Parental by-name", "src": "descriptive"},
+    {"en": "Patronymic", "src": "on record (a misnomer: a patronymic names the father)"},
+    {"en": "The allusive name, by-name", "src": "literal"}
+   ]
+  },
+  {
+   "i": 7,
+   "ar": "اللقب",
+   "en_old": "Epithet",
+   "en_new": "Epithet",
+   "changed": false,
+   "reason": "Rule 2: 'epithet' is the one English word that covers both the praise and the blame the books define the laqab by (ما أشعر بمدح أو ذم: الرشيد، الجاحظ), where 'title' fits only praise and 'nickname' only blame, and the map's triad 'given name, kunya or epithet' is built on it.",
+   "alternatives": [
+    {"en": "Nickname", "src": "Alfiyya classes; Wehr (the blame side)"},
+    {"en": "Title", "src": "Alfiyya classes; Wehr (the praise side)"},
+    {"en": "Honorific title", "src": "EALL; Encyclopaedia of Islam (for laqabs of praise)"},
+    {"en": "Cognomen", "src": "descriptive (older orientalist usage)"},
+    {"en": "Laqab", "src": "EALL; Encyclopaedia of Islam; Alfiyya classes (kept as a name)"},
+    {"en": "The by-name that conveys praise or blame", "src": "literal"}
+   ]
+  },
+  {
+   "i": 8,
+   "ar": "المشار إليه",
+   "en_old": "Thing pointed to",
+   "en_new": "Thing pointed to",
+   "changed": false,
+   "reason": "Rule 1: the literal translation, which the Alfiyya classes also use, and which cannot be confused with what a pronoun or a relative refers to, as the linguist's 'referent' can (the map has no 'referent'; the relative's is its 'returning pronoun').",
+   "alternatives": [
+    {"en": "Referent", "src": "Ryding (what a demonstrative refers to); linguistics"},
+    {"en": "Object pointed to", "src": "descriptive"},
+    {"en": "That which is indicated", "src": "literal"},
+    {"en": "Demonstratum", "src": "descriptive (Latinate)"}
+   ]
+  },
+  {
+   "i": 9,
+   "ar": "مراتب المشار إليه",
+   "en_old": "Degrees of distance",
+   "en_new": "Degrees of distance",
+   "changed": false,
+   "reason": "Rule 4: the plainest heading for the three ranks (قريب، متوسط، بعيد), compact and clear under the demonstrative node, where 'of the thing pointed to' adds nothing; the criterion heading 'Demonstratives by distance' for the same Arabic is the map's question form, not a second name.",
+   "alternatives": [
+    {"en": "Degrees of distance of the referent", "src": "descriptive; on record"},
+    {"en": "Degrees of proximity", "src": "descriptive"},
+    {"en": "Degrees of deixis (proximal, medial, distal)", "src": "EALL; linguistics"},
+    {"en": "Levels of remoteness", "src": "descriptive"},
+    {"en": "Ranks of the thing pointed to", "src": "literal"}
+   ]
+  },
+  {
+   "i": 10,
+   "ar": "إشارة القريب",
+   "en_old": "Near demonstrative",
+   "en_new": "Near demonstrative",
+   "changed": false,
+   "reason": "Rules 2 and 4: the course books' plain near/far pair (with 'middle' between) for the three ranks, the triad sharing one pattern, where 'proximal/medial/distal' is the linguists' and 'demonstrative of proximity' Ryding's.",
+   "alternatives": [
+    {"en": "Demonstrative of proximity", "src": "Ryding"},
+    {"en": "Proximal demonstrative", "src": "EALL; linguistics"},
+    {"en": "Demonstrative for a near object", "src": "descriptive (the course-book explanation of هذا)"},
+    {"en": "Near deixis", "src": "linguistics"},
+    {"en": "Pointing to the near one", "src": "literal"}
+   ]
+  },
+  {
+   "i": 11,
+   "ar": "إشارة المتوسط",
+   "en_old": "Middle demonstrative",
+   "en_new": "Middle demonstrative",
+   "changed": false,
+   "reason": "Rule 4: the middle term of the near/middle/far triad, which no Western grammar names (ذاك is treated as a variant of the far form), so the plain word keeps the pattern; 'medial' belongs with 'proximal/distal'.",
+   "alternatives": [
+    {"en": "Medial demonstrative", "src": "EALL; linguistics"},
+    {"en": "Intermediate demonstrative", "src": "descriptive"},
+    {"en": "Demonstrative of middle distance", "src": "descriptive"},
+    {"en": "Pointing to the intermediate one", "src": "literal"}
+   ]
+  },
+  {
+   "i": 12,
+   "ar": "إشارة البعيد",
+   "en_old": "Far demonstrative",
+   "en_new": "Far demonstrative",
+   "changed": false,
+   "reason": "Rules 2 and 4: the pair of 'Near demonstrative' in the course books' plain words, one pattern across the triad.",
+   "alternatives": [
+    {"en": "Demonstrative of distance", "src": "Ryding"},
+    {"en": "Distal demonstrative", "src": "EALL; linguistics"},
+    {"en": "Remote demonstrative", "src": "descriptive"},
+    {"en": "Demonstrative for a distant object", "src": "descriptive (the course-book explanation of ذلك)"},
+    {"en": "Pointing to the far one", "src": "literal"}
+   ]
+  },
+  {
+   "i": 13,
+   "ar": "الموصول الخاص (النص)",
+   "en_old": "Specific relative pronoun",
+   "en_new": "Specific relative pronoun",
+   "changed": false,
+   "reason": "Rule 6: accepted in the first review with 'relative pronoun' the decided head word, 'specific' being the map's word for the خصّ family (Specific particle, Specific to, Specific and common relative pronouns), and the class having no Western name (Wright and the courses call الذي simply the relative pronoun and give مَن and ما apart); the card says 'each form fixed to one gender and number: الذي، التي، اللذان، الذين'.",
+   "alternatives": [
+    {"en": "Particular relative pronoun", "src": "literal"},
+    {"en": "Explicit relative pronoun", "src": "literal (النص)"},
+    {"en": "Definite relative pronoun (the الذي set)", "src": "descriptive (how MSA grammars set الذي apart from مَن and ما)"},
+    {"en": "Relative pronoun marked for gender and number", "src": "descriptive"},
+    {"en": "Specific relative noun", "src": "earlier map name (replaced by the family decision)"}
+   ]
+  },
+  {
+   "i": 14,
+   "ar": "الموصول المشترك",
+   "en_old": "Common relative pronoun",
+   "en_new": "Common relative pronoun",
+   "changed": false,
+   "reason": "Rule 5: المشترك is 'common (to)' throughout the map (Particle common to nouns and verbs, Pronoun common to the three positions, Common to the accusative and genitive), so the relative keeps the family's adjective; 'shared', which says why one form serves all genders and numbers and cannot be misread as 'frequent' or 'ordinary', stands first among the alternatives should the المشترك family move to it, and the card says 'one form for all genders and numbers: مَن، ما، أيّ، ذو'.",
+   "alternatives": [
+    {"en": "Shared relative pronoun", "src": "literal (the clearer word, if the المشترك family moves to 'shared')"},
+    {"en": "General relative pronoun", "src": "descriptive"},
+    {"en": "Indefinite relative pronoun (مَن، ما)", "src": "descriptive (the Western grammars' label for مَن and ما)"},
+    {"en": "Invariable relative pronoun", "src": "descriptive"},
+    {"en": "Common relative noun", "src": "earlier map name (replaced by the family decision)"}
+   ]
+  },
+  {
+   "i": 15,
+   "ar": "المعرف بأل",
+   "en_old": "Noun made definite by the article",
+   "en_new": "Noun made definite by the article",
+   "changed": false,
+   "reason": "Rules 4 and 5: 'made definite by' is the map's rendering of المعرف بـ ('Made definite' = المعرف, 'Noun made definite by the vocative') and 'the article' its name for أل, so the two المعرف بـ definites share one pattern in the list of definites; the on-record 'active participle prefixed with al' and 'the maṣdar bearing the definite article' are the participle and verbal-noun chapters' uses of the slug (اسم الفاعل المعرف بأل، المصدر المعرف بأل), not names for the node.",
+   "alternatives": [
+    {"en": "Noun with the definite article", "src": "descriptive (the course books' phrase; the compact form, and the pattern of the map's own children 'Noun with the article of familiarity', 'Noun with the generic article')"},
+    {"en": "Noun with alif and lām", "src": "Ājurrūmiyya translations (الاسم الذي فيه الألف واللام)"},
+    {"en": "Noun determined by the article", "src": "descriptive (Lane's 'determinate' for معرفة)"},
+    {"en": "Noun made definite by the definite article", "src": "on record"},
+    {"en": "al-prefixed noun", "src": "descriptive"},
+    {"en": "That which is made definite by al", "src": "literal"}
+   ]
+  },
+  {
+   "i": 16,
+   "ar": "أل العهدية",
+   "en_old": "Article of familiarity",
+   "en_new": "Article of familiarity",
+   "changed": false,
+   "reason": "Rule 6, the panel's ʿahd decision: the map's name, on which its kinds hang ('Familiarity by prior mention / in the mind / by presence'), where 'anaphoric' fits only the first kind and the dictionary sense of عهد here is acquaintance, not covenant.",
+   "alternatives": [
+    {"en": "al- of prior reference", "src": "Alfiyya classes"},
+    {"en": "Anaphoric article", "src": "EALL; linguistics (the ذكري kind only)"},
+    {"en": "Known-reference article", "src": "courses (the panel's first alternative for ʿahd)"},
+    {"en": "Article of acquaintance", "src": "literal"},
+    {"en": "al- of prior acquaintance", "src": "descriptive; on record"},
+    {"en": "Particularizing article", "src": "descriptive (its contrast with the generic article)"}
+   ]
+  },
+  {
+   "i": 17,
+   "ar": "أل الجنسية",
+   "en_old": "Generic article",
+   "en_new": "Generic article",
+   "changed": false,
+   "reason": "Rules 2 and 5: fixed English in the Western grammars (Ryding's generic sense of the article) and the map's جنس family (Generic noun, Generic proper noun).",
+   "alternatives": [
+    {"en": "Generic al-", "src": "Alfiyya classes; on record"},
+    {"en": "Article of genus", "src": "literal"},
+    {"en": "Generic definite article", "src": "descriptive"},
+    {"en": "al- of the species", "src": "literal"},
+    {"en": "Class article", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 18,
+   "ar": "المضاف إلى معرفة",
+   "en_old": "Annexed to a definite",
+   "en_new": "Noun annexed to a definite",
+   "changed": true,
+   "panel": false,
+   "reason": "Rule 5 first: the map already carries two Englishes for this one Arabic ('Annexed to a definite' and 'Noun annexed to a definite' both stand for المضاف إلى معرفة in the English list), so one must go; rule 4 picks the one with the head noun, because the node is a member of the list of definites whose siblings all have one (Pronoun, Proper noun, Demonstrative, Relative pronoun, Noun made definite by the article, Noun made definite by the vocative), the Alfiyya and Ājurrūmiyya classes say 'noun annexed to a definite noun', and 'a definite' as a noun is the map's own usage (Elative annexed to a definite, Intended indefinite); the on-record 'elative annexed to a definite noun' is the elative chapter's use of the slug and keeps the map's 'Elative annexed to a definite'.",
+   "alternatives": [
+    {"en": "Annexed to a definite", "src": "earlier map name; literal"},
+    {"en": "Noun annexed to a definite noun", "src": "Ājurrūmiyya classes; Alfiyya classes"},
+    {"en": "Noun in construct with a definite noun", "src": "descriptive (Wright, Haywood & Nahmad 'construct state')"},
+    {"en": "Definite construct (first term)", "src": "descriptive (Ryding's 'construct phrase')"},
+    {"en": "Definite by annexation", "src": "Alfiyya classes (المعرف بالإضافة: the same noun named by its result)"},
+    {"en": "The annexed to a definite", "src": "literal"}
+   ],
+   "follow": [
+    "Annexed to a definite -> Noun annexed to a definite (every name and page use; the glossary row المضاف إلى معرفة and its english.json slug; the list's second English 'Noun annexed to a definite' stays as the one name)",
+    "Annexed to an indefinite -> Noun annexed to an indefinite (the pair, entry 19)"
+   ]
+  },
+  {
+   "i": 19,
+   "ar": "المضاف إلى نكرة",
+   "en_old": "Annexed to an indefinite",
+   "en_new": "Noun annexed to an indefinite",
+   "changed": true,
+   "panel": false,
+   "reason": "Rule 4: the pair of entry 18, which the Alfiyya classes name 'noun annexed to an indefinite noun', takes the head noun with it so that the two share one pattern ('an indefinite' as a noun is the map's: Intended indefinite, Unintended indefinite); the on-record 'elative annexed to an indefinite noun' is the elative chapter's use of the slug and keeps the map's 'Elative annexed to an indefinite'; the card says 'the annexed noun stays indefinite but is narrowed: كتابُ رجلٍ'.",
+   "alternatives": [
+    {"en": "Annexed to an indefinite", "src": "earlier map name; literal"},
+    {"en": "Noun annexed to an indefinite noun", "src": "Alfiyya classes"},
+    {"en": "Noun in construct with an indefinite noun", "src": "descriptive"},
+    {"en": "Indefinite construct (first term)", "src": "descriptive (Ryding's 'construct phrase')"},
+    {"en": "Specified by annexation", "src": "descriptive (المخصص بالإضافة: the same noun named by its result)"},
+    {"en": "The annexed to an indefinite", "src": "literal"}
+   ],
+   "follow": [
+    "Annexed to an indefinite -> Noun annexed to an indefinite (every name and page use; the glossary row المضاف إلى نكرة and its english.json slug)"
+   ]
+  },
+  {
+   "i": 20,
+   "ar": "المعرف بالنداء",
+   "en_old": "Noun made definite by the vocative",
+   "en_new": "Noun made definite by the vocative",
+   "changed": false,
+   "reason": "Rule 4: the pattern of 'Noun made definite by the article' with the map's 'vocative' (النداء), the seventh definite of the Alfiyya-based lists (يا رجلُ said to one man), which the vocative chapter names from its other side 'Intended indefinite'.",
+   "alternatives": [
+    {"en": "Noun made definite by vocative", "src": "descriptive; on record"},
+    {"en": "Vocative-definite noun", "src": "descriptive"},
+    {"en": "Intended indefinite (نكرة مقصودة)", "src": "the vocative chapter's name for the same noun (the map's)"},
+    {"en": "Noun definite by address", "src": "literal"},
+    {"en": "Noun determined by being addressed", "src": "descriptive"},
+    {"en": "That which is made definite by the call", "src": "literal"}
+   ]
+  },
+  {
+   "i": 21,
+   "ar": "المؤنث الحقيقي",
+   "en_old": "True feminine",
+   "en_new": "True feminine",
+   "changed": false,
+   "reason": "Rule 5: الحقيقي is 'true' across the map (True dual, True plural, True adjective, True circumstantial accusative, True sound masculine plural), the glossary rejected 'real' and 'natural' for that consistency, and the card says 'a female living being: امرأة، ناقة، فاطمة'.",
+   "alternatives": [
+    {"en": "Real feminine", "src": "Alfiyya classes; literal; on record"},
+    {"en": "Natural feminine", "src": "descriptive (Ryding, EALL 'natural gender')"},
+    {"en": "Feminine by sex", "src": "descriptive"},
+    {"en": "Feminine by nature", "src": "descriptive"},
+    {"en": "Genuine feminine", "src": "literal"}
+   ]
+  },
+  {
+   "i": 22,
+   "ar": "المؤنث المجازي",
+   "en_old": "Figurative feminine",
+   "en_new": "Figurative feminine",
+   "changed": false,
+   "reason": "Rule 5: المجازي is 'figurative' in the map (entry 26) and the glossary rejected 'grammatical feminine' because the form/meaning cut is a separate axis; the card explains it as 'feminine by convention, without a female: شمس، دار، عين'.",
+   "alternatives": [
+    {"en": "Metaphorical feminine", "src": "literal"},
+    {"en": "Grammatical feminine", "src": "descriptive (Ryding, EALL 'grammatical gender'); rejected by the glossary"},
+    {"en": "Feminine by convention", "src": "descriptive"},
+    {"en": "Conventional feminine", "src": "descriptive"},
+    {"en": "Feminine by usage", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 23,
+   "ar": "المؤنث اللفظي",
+   "en_old": "Feminine in form",
+   "en_new": "Feminine in form",
+   "changed": false,
+   "reason": "Rule 6: settled in the first review against the scholar's objection as Wright's 'feminine by form' with the preposition of the map's own 'Feminine in form and meaning', serving the one slug's ṣarf sense (the marker without the meaning: طلحة) and naḥw sense (any marked noun: فاطمة too), and the panel's lafẓī decision cites it as the model.",
+   "alternatives": [
+    {"en": "Feminine by form", "src": "Wright"},
+    {"en": "Formally feminine", "src": "descriptive; on record"},
+    {"en": "Morphologically feminine", "src": "EALL; linguistics"},
+    {"en": "Feminine by termination", "src": "descriptive (the form is a feminine ending)"},
+    {"en": "Formal feminine", "src": "earlier map name (read as register by the readers)"},
+    {"en": "Feminine in form only", "src": "first review, refused"},
+    {"en": "The feminine in wording", "src": "literal"}
+   ]
+  },
+  {
+   "i": 24,
+   "ar": "المؤنث المعنوي",
+   "en_old": "Feminine in meaning",
+   "en_new": "Feminine in meaning",
+   "changed": false,
+   "reason": "Rules 4 and 6: accepted with its 'only' removed so that the triad shares one pattern, as Wright's 'feminine by signification' carries no 'only'; the card says 'has the meaning without a marker: زينب، شمس، هند'.",
+   "alternatives": [
+    {"en": "Feminine by signification", "src": "Wright"},
+    {"en": "Feminine by meaning", "src": "literal"},
+    {"en": "Semantically feminine", "src": "descriptive; on record"},
+    {"en": "Unmarked feminine", "src": "linguistics (no feminine marker)"},
+    {"en": "Semantic feminine", "src": "earlier map name (replaced by the family decision)"},
+    {"en": "Feminine in meaning only", "src": "first review, accepted and then adjusted"}
+   ]
+  },
+  {
+   "i": 25,
+   "ar": "المؤنث اللفظي المعنوي",
+   "en_old": "Feminine in form and meaning",
+   "en_new": "Feminine in form and meaning",
+   "changed": false,
+   "reason": "Rule 4: the map's pattern that the other two members of the ṣarf triad follow (فاطمة، ناقة: a female with a feminine ending).",
+   "alternatives": [
+    {"en": "Feminine by form and signification", "src": "descriptive (Wright's two labels joined)"},
+    {"en": "Formally and semantically feminine", "src": "descriptive"},
+    {"en": "Marked true feminine", "src": "descriptive"},
+    {"en": "Feminine both in form and in meaning", "src": "literal"}
+   ]
+  },
+  {
+   "i": 26,
+   "ar": "المجازي",
+   "en_old": "Figurative",
+   "en_new": "Figurative",
+   "changed": false,
+   "reason": "Rules 1, 2 and 5: the living English for مجازي (Lane's 'tropical' is obsolete), the stem of 'Figurative feminine' and of 'Removing the possibility of a figurative reading' (ما يرفع توهم المجاز), and no collision with the panel's 'Science of figurative expression' (علم البيان), as the panel found; in the gender nodes the cards explain it as 'by convention'.",
+   "alternatives": [
+    {"en": "Metaphorical", "src": "Wehr; literal"},
+    {"en": "Tropical", "src": "Lane (his mark for every مجاز sense; obsolete)"},
+    {"en": "Non-literal", "src": "descriptive"},
+    {"en": "Conventional", "src": "descriptive (in the gender context)"},
+    {"en": "Grammatical", "src": "descriptive (in the gender context: Ryding's 'grammatical gender')"}
+   ]
+  },
+  {
+   "i": 27,
+   "ar": "المثنى الحقيقي",
+   "en_old": "True dual",
+   "en_new": "True dual",
+   "changed": false,
+   "reason": "Rule 5: the الحقيقي family's word, set against 'Appended to the dual' as the map's 'True dual and words appended to it' does.",
+   "alternatives": [
+    {"en": "Real dual", "src": "literal"},
+    {"en": "Proper dual", "src": "descriptive"},
+    {"en": "Genuine dual", "src": "descriptive"},
+    {"en": "Dual proper (as against words inflected like it)", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 28,
+   "ar": "الملحق",
+   "en_old": "Appended",
+   "en_new": "Appended",
+   "changed": false,
+   "reason": "Rule 6, the panel's ilḥāq decision: 'appended' is the stem fixed for الملحق in seventeen names and for the process 'appending to a pattern', and 'attached' is barred as the map's المتصل (Attached pronoun); the card says 'takes a class's endings without meeting its definition: اثنان with the dual, عشرون with the sound plural, جلبب with the quadriliteral'.",
+   "alternatives": [
+    {"en": "Attached / Attached form", "src": "Wehr; literal; on record (barred: 'attached' = المتصل in the map)"},
+    {"en": "Adjoined", "src": "literal"},
+    {"en": "Assimilated (to a class)", "src": "descriptive (barred: 'assimilation' = الإدغام)"},
+    {"en": "Inflected like / treated as", "src": "descriptive (how Wright and Haywood & Nahmad phrase it)"},
+    {"en": "Quasi- (quasi-dual, quasi-plural)", "src": "descriptive ('quasi-' = شبه in the map)"}
+   ]
+  },
+  {
+   "i": 29,
+   "ar": "الملحق بالمثنى",
+   "en_old": "Appended to the dual",
+   "en_new": "Appended to the dual",
+   "changed": false,
+   "reason": "Follows entry 28 and the map's seventeen 'Appended to' names (اثنان، اثنتان، كلا، كلتا).",
+   "alternatives": [
+    {"en": "Words appended to the dual", "src": "descriptive; on record"},
+    {"en": "Attached to the dual", "src": "literal (barred stem)"},
+    {"en": "Words inflected like the dual", "src": "descriptive (how Wright lists اثنان، كلا)"},
+    {"en": "Pseudo-dual", "src": "linguistics; descriptive"},
+    {"en": "Quasi-dual", "src": "descriptive ('quasi-' = شبه in the map)"}
+   ]
+  },
+  {
+   "i": 30,
+   "ar": "جمع القلة",
+   "en_old": "Plural of paucity",
+   "en_new": "Plural of paucity",
+   "changed": false,
+   "reason": "Rule 2: Wright, Lane ('pl. of pauc.'), Fischer and the EALL; as fixed as English gets for an Arabic term.",
+   "alternatives": [
+    {"en": "Paucal plural", "src": "EALL; linguistics"},
+    {"en": "Plural of fewness", "src": "literal"},
+    {"en": "Plural of a small number", "src": "descriptive"},
+    {"en": "Paucity plural", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 31,
+   "ar": "جمع الكثرة",
+   "en_old": "Plural of multitude",
+   "en_new": "Plural of multitude",
+   "changed": false,
+   "reason": "Rule 2: Wright's and Lane's pair with 'plural of paucity' ('pl. of mult.'), exactly as the map has it.",
+   "alternatives": [
+    {"en": "Plural of abundance", "src": "literal; some modern grammars"},
+    {"en": "Plural of multiplicity", "src": "literal"},
+    {"en": "Plural of a large number", "src": "descriptive"},
+    {"en": "Plural of plenty", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 32,
+   "ar": "الجمع الحقيقي",
+   "en_old": "True plural",
+   "en_new": "True plural",
+   "changed": false,
+   "reason": "Rule 5: the الحقيقي family's word, set against the collectives in 'True plurals and plurals in meaning only' (a plural with a singular of its own letters).",
+   "alternatives": [
+    {"en": "Real plural", "src": "literal"},
+    {"en": "Proper plural", "src": "descriptive"},
+    {"en": "Genuine plural", "src": "descriptive"},
+    {"en": "Plural proper (as against the collectives)", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 33,
+   "ar": "ما يدل على معنى الجمع وليس بجمع",
+   "en_old": "Plural in meaning only",
+   "en_new": "Plural in meaning only",
+   "changed": false,
+   "reason": "Rule 4: the compact rendering of a descriptive heading, whose 'only' is what وليس بجمع says (unlike the 'only' entry 24 gave up, which the Arabic did not have), already carried by 'True plurals and plurals in meaning only' (الجمع وما في معناه); Wright's 'collectives' is barred because 'collective noun' = اسم الجمع.",
+   "alternatives": [
+    {"en": "Plural in meaning but not in form", "src": "descriptive (the exact rendering of وليس بجمع)"},
+    {"en": "Collectives", "src": "descriptive (Wright's 'collective nouns' are this class; barred: 'collective noun' = اسم الجمع in the map)"},
+    {"en": "Non-plural with plural meaning", "src": "descriptive"},
+    {"en": "Semantically plural noun", "src": "descriptive"},
+    {"en": "What denotes the sense of the plural without being a plural", "src": "literal"}
+   ]
+  },
+  {
+   "i": 34,
+   "ar": "اسم الجمع",
+   "en_old": "Collective noun",
+   "en_new": "Collective noun",
+   "changed": false,
+   "reason": "Rules 2 and 6: the Alfiyya classes' name, and Wright's, Ryding's and Haywood & Nahmad's for the class in general, for قوم، رهط، إبل (plural in meaning, no singular of its own letters), with the شجر kind kept apart as 'Collective generic noun'; because the Western grammars more often mean the شجر kind by 'collective noun', the card must say 'no unit noun: قوم، إبل، نساء (Lane: quasi-plural noun)'.",
+   "alternatives": [
+    {"en": "Quasi-plural noun", "src": "Lane ('quasi-pl. n.' for اسم جمع; 'quasi-' = شبه in the map)"},
+    {"en": "Noun of plurality", "src": "literal; EALL"},
+    {"en": "Plural-noun", "src": "literal"},
+    {"en": "Group noun", "src": "descriptive"},
+    {"en": "Collective with no singular of its own form", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 35,
+   "ar": "اسم الجنس",
+   "en_old": "Generic noun",
+   "en_new": "Generic noun",
+   "changed": false,
+   "reason": "Rule 5: one English that serves both uses (against العلم, and as the parent of the collective and singular kinds) and matches 'Generic article' and 'Generic proper noun'; 'common noun' fits the first use only.",
+   "alternatives": [
+    {"en": "Common noun", "src": "descriptive (the Western term, as the opposite of the proper noun only)"},
+    {"en": "Nomen generis", "src": "Wright; Fischer (Latin, used for the collective kind, entry 36)"},
+    {"en": "Noun of genus", "src": "literal"},
+    {"en": "Class noun", "src": "descriptive"},
+    {"en": "Species noun", "src": "literal (جنس = genus, species)"}
+   ]
+  },
+  {
+   "i": 36,
+   "ar": "اسم الجنس الجمعي",
+   "en_old": "Collective generic noun",
+   "en_new": "Collective generic noun",
+   "changed": false,
+   "reason": "Rule 4: the Arabic head is اسم الجنس, so the adjective-first form (a generic noun that is collective) shares one pattern with 'Singular generic noun' and keeps the node under 'Generic noun', whereas the on-record 'generic collective noun' would file it under 'Collective noun' (اسم الجمع), which it is not; the card says 'with a unit noun by ة or ي: شجر، تمر، عرب; what Wright, Ryding and Haywood & Nahmad call the collective noun (nomen generis)'.",
+   "alternatives": [
+    {"en": "Generic collective noun", "src": "Alfiyya classes; descriptive; on record"},
+    {"en": "Collective noun", "src": "Wright; Ryding; Haywood & Nahmad (for شجر، تمر; barred: the map's اسم الجمع)"},
+    {"en": "Nomen generis", "src": "Wright; Fischer (Latin, paired with nomen unitatis for the unit noun)"},
+    {"en": "Collective with a unit noun", "src": "descriptive"},
+    {"en": "Collective genus noun", "src": "literal"}
+   ]
+  },
+  {
+   "i": 37,
+   "ar": "اسم الجنس الإفرادي",
+   "en_old": "Singular generic noun",
+   "en_new": "Singular generic noun",
+   "changed": false,
+   "reason": "Rules 4 and 6: the literal pair of 'Collective generic noun' under 'Generic noun', with 'individual' refused in the first review; 'mass noun' is the exact English notion but not a translation and would break the pattern, so it heads the alternatives and the card says 'fits the one and the many alike: ماء، لبن، ذهب (the linguists' mass noun), not singular in number'.",
+   "alternatives": [
+    {"en": "Mass noun", "src": "linguistics; EALL (for ماء، ذهب، لبن)"},
+    {"en": "Individual generic noun", "src": "literal; first review, refused"},
+    {"en": "Uncountable generic noun", "src": "descriptive"},
+    {"en": "Non-collective generic noun", "src": "descriptive"},
+    {"en": "Generic noun of the one-and-many kind", "src": "descriptive"},
+    {"en": "The singular (individual) generic noun", "src": "literal"}
+   ]
+  },
+  {
+   "i": 38,
+   "ar": "الموصوف / الاسم الموصوف",
+   "en_old": "Substantive",
+   "en_new": "Substantive",
+   "changed": false,
+   "reason": "Rules 2 and 5: Wright's and Fischer's established equivalent for the word class set against the adjective ('Nouns as substantives or adjectives' = الموصوف والصفة), while the head of an adjective phrase (المنعوت) is the adjective chapter's 'qualified noun', so the two senses stay apart; the on-record 'qualified absolute object' is the absolute-object chapter's use of the slug.",
+   "alternatives": [
+    {"en": "Qualified noun", "src": "Alfiyya classes; descriptive; on record (the adjective chapter's المنعوت)"},
+    {"en": "Head noun", "src": "Ryding; linguistics"},
+    {"en": "Modified noun", "src": "descriptive"},
+    {"en": "Described noun", "src": "literal"},
+    {"en": "Noun qualified by an adjective", "src": "descriptive"}
+   ]
+  },
+  {
+   "i": 39,
+   "ar": "اسم الذات / اسم العين",
+   "en_old": "Concrete noun",
+   "en_new": "Concrete noun",
+   "changed": false,
+   "reason": "Rule 2: the ordinary English the student already knows, the pair of 'Abstract noun' ('Concrete and abstract nouns' = اسم الذات واسم المعنى), with 'Entity' = الذات kept for the specifier.",
+   "alternatives": [
+    {"en": "Noun of entity", "src": "literal; on record"},
+    {"en": "Noun of substance", "src": "Lane (عين 'a substance', as against معنى)"},
+    {"en": "Noun of essence", "src": "literal (ذات)"},
+    {"en": "Substance noun", "src": "descriptive"},
+    {"en": "Noun of a self-subsisting thing", "src": "descriptive (the books' definition: ما قام بنفسه)"}
+   ]
+  },
+  {
+   "i": 40,
+   "ar": "اسم المعنى",
+   "en_old": "Abstract noun",
+   "en_new": "Abstract noun",
+   "changed": false,
+   "reason": "Rule 2: Ryding, Haywood & Nahmad and the Alfiyya classes, the pair of 'Concrete noun' ('Positive and privative abstract nouns' follow it); Haywood & Nahmad's narrower use of the term for the -ية nouns (the map's artificial verbal noun) goes on the card.",
+   "alternatives": [
+    {"en": "Noun of meaning", "src": "literal"},
+    {"en": "Noun of accident", "src": "descriptive (the philosophers' pair substance/accident)"},
+    {"en": "Noun of a notion", "src": "descriptive"},
+    {"en": "Attribute noun", "src": "descriptive"},
+    {"en": "Non-concrete noun", "src": "descriptive"}
+   ]
+  }
+ ]
+}

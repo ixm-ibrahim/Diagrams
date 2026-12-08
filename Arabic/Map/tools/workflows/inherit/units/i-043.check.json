@@ -1,0 +1,28 @@
+{
+ "unit": "i-043",
+ "ok": true,
+ "reason": "All four pushes are supported by the wording. Each ruling either says 'annexed' outright (يضاف المصدر إلى فاعله; إذا أضيف المصدر إلى الفاعل) or presupposes a noun that the verbal noun has put in the genitive (تابع المجرور بالمصدر), which only annexation produces. The nunated verbal noun and the one with al are, by the division's own criterion, not annexed: they raise their doer and make their object accusative, so none of the four rulings could be inherited by them truthfully, and the highest node where each is true of everything beneath is the annexed kind (irab:287). Leaving المصدر الميمي on the owner is right: it is a verbal noun by form (an augmentative mim), which can be annexed, nunated or with al alike, so it belongs to no one state. The three kinds carry no rulings of their own, so no lift, merge or move was possible here, and nothing is missed. I checked the sorter's side claims against trees/irab.md: irab:287 does already carry Ibn Aqil's three member rows (annexed to the doer, to the object, to the adverb, lines 2654-2663); تابع-مصدر is marked 'same as' اتباع-مجرور-بالمصدر-علي-لفظ-او-محل in design/rulings.json; and the two follower rulings do carry different dispute lines (2678 and 2682), which the unit file hides because its 'cases' count is 0 for both. Two notes for the user. First, the 'same as' link between the two follower rulings should travel with them so both end up on irab:287 together. Second, on the sorter's second dependency: if Ibn Aqil's member rows ever become a division of the annexed verbal noun, the two Awdah rulings ('to the doer is frequent, with the object after; the reverse is rare') compare the members of that division with each other, so they could as well stay on irab:287 as the statement of that division rather than go down one to each member; that is a choice for then, not an error now. The first dependency (the whole classification presupposes a verbal noun that governs, and the quasi-verbal noun gets its government only by the Alfiyya's 'ولاسم مصدر عمل') is sound.",
+ "moves": [
+  {
+   "ruling": "اضافه-مصدر-الي-فاعله",
+   "ok": true,
+   "reason": "Supported. 'ويكثر أن يضاف المصدر إلى فاعله، ثم يأتي مفعوله' describes a verbal noun that is annexed: annexed to its doer, with its object coming after. Only the annexed verbal noun (irab:287) is annexed; the nunated one and the one with al are not annexed by the division's own criterion, so inherited by them the ruling would be false. In Awdah al-Masalik this sentence follows the listing of the three states and opens the detail on annexation (to the doer, or the reverse), so it is a statement about the annexed state, not a count of how often the verbal noun takes that state (which the kind's page already records from 10018). The tree confirms the sorter's side claim: irab:287 already carries Ibn Aqil's member row إضافة المصدر إلى الفاعل, so this Awdah statement of frequency and order lands beside it."
+  },
+  {
+   "ruling": "اضافه-مصدر-الي-مفعوله",
+   "ok": true,
+   "reason": "Supported. 'ويقل عكسه' is elliptical, but the ruling's own name (إضافة المصدر إلى مفعوله) and its gloss fix the content: annexing the verbal noun to its object with the doer following is rare. That is again a state only an annexed verbal noun can be in. It must travel with the previous ruling, whose 'reverse' it is, and the sorter sends both to the same kind. Its dispute (restricted to poetry, or not: 'وقيل: يختص بالشعر، ورد بالحديث وحج البيت من استطاع إليه سبيلا') goes with it and sits beside the related dispute already on irab:287's member row إضافة المصدر إلى المفعول."
+  },
+  {
+   "ruling": "اتباع-مجرور-بالمصدر-علي-لفظ-او-محل",
+   "ok": true,
+   "reason": "Supported by the ruling's own condition: 'إذا أضيف المصدر إلى الفاعل' (when the verbal noun is annexed to its doer), the doer is genitive in form and nominative in position, so its follower may agree with either. A nunated verbal noun or one with al raises its doer and makes its object accusative; under them there is no word genitive in form and nominative (or accusative) in position for a follower to choose over. The condition picks out the annexed kind alone."
+  },
+  {
+   "ruling": "تابع-مصدر",
+   "ok": true,
+   "reason": "Supported. The quoted Arabic says only 'تابع المجرور', but the ruling's name (تابع المجرور بالمصدر) and the passage it continues in Awdah al-Masalik (directly after 'ويكثر أن يضاف ... ويقل عكسه') make 'المجرور' the noun the verbal noun has put in the genitive, which only annexation does; a genitive after a nunated verbal noun would be by a preposition, not by the verbal noun. So the presupposition holds for irab:287 alone. The sorter was also right not to fold it into the previous ruling here: this check's merge is for a kind's restatement of the parent's ruling, and these two sit on the same node; besides, the tree gives them different disputes (the Alfiyya's 'ومن راعى في الاتباع المحل فحسن', both allowed, against the note that following the position is the Kufan view which Sibawayh and the majority reject), and the Arabic of the previous ruling covers the doer case only while this one covers nominative and accusative. The 'same as' link in rulings.json should move with them."
+  }
+ ],
+ "missed": []
+}

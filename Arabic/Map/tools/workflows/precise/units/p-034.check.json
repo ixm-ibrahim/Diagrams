@@ -1,0 +1,68 @@
+{
+ "unit": "p-034",
+ "verdicts": [
+  {
+   "id": "nahw:363",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'Specifier of an entity' is the glossary's one name for تمييز الذات / تمييز المفرد and the kind's name in both outlines; 'a word' rendered the second Arabic name (المفرد), so the card named its own kind two ways and 'word' stood in one statement for both the kind and the specified word. One word swapped; the statement keeps its 'Xs by criterion' shape, parallel to 'Numerals by composition' and 'Specifiers of a relation by transfer'."
+  },
+  {
+   "id": "nahw:363",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'treated as' is what ما أجري مجرى المقادير means (given the treatment of a measure) and is the wording of the kind beneath, 'Specifier of what is treated as a measure'; 'treated like' states resemblance, which is the class before it (ما يشبه المقدار). One word swapped, nothing else moved."
+  },
+  {
+   "id": "nahw:367",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "In this map 'built' renders مبني ('Indeclinable words by what they are built on', 'built on fatḥa' on the compound numeral's own page), and the compound numeral is indeed built on fatḥa, so 'how the numeral is built' could be read as its indeclinability. التركيب is composition, the word of the heading 'Numeral composition', the statement 'Numerals by composition' and the kind 'Compound numeral'. Smallest swap; the sentence keeps its shape."
+  },
+  {
+   "id": "nahw:378",
+   "field": "division_en",
+   "ok": false,
+   "reason": "'part' should go, but 'element' splits the outlines. The same Arabic classification (التمييز المحوَّل وغير المحوَّل) on the inflection outline, irab:157 in unit p-013, has already been judged ok to become 'Transfer from a term of the sentence', and that verdict names nahw:378 as the twin that must move with it so the outlines stay alike. 'term' is the map's word for a constituent of a predication or an annexation ('a doer, object, subject or other term' in irab:157's criterion, 'Subject term', 'Second term of annexation'), and the heading stays a natural noun phrase. Unit p-033 proposes 'element' for this same node and, applying first, would block this one; the judge should set both to the same text or one classification will carry two names.",
+   "better": "Transfer from a term of the sentence"
+  },
+  {
+   "id": "nahw:378",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'Specifier of a relation' is the glossary's name for تمييز النسبة / تمييز الجملة (النسبة في التمييز = 'Relation') and the kind's name in both outlines; 'predication' (الإسناد) named the notion a second way on its own card, and the inflection outline's twin statement (irab:157) was judged to read 'Specifier of a relation by transfer'. One word swapped; 'by transfer' matches the kinds 'Transferred specifier' and 'Untransferred specifier'."
+  },
+  {
+   "id": "nahw:615",
+   "field": "question_en",
+   "ok": true,
+   "reason": "Four swaps, each the smallest and each exact. 'by three criteria': the rows beneath are three classifications, each with its own باعتبار, and 'classified by N criteria' is the rendering already accepted for the same phrase in p-002, p-023, p-024 and p-027. 'the excepted-from' for المستثنى منه, twice: the glossary's 'Excepted-from noun', shortened as 'the excepted' is for المستثنى in this same sentence, and the form accepted in p-035 for the sister row; 'the whole it is taken from' only glossed it. 'determine': in this map 'fix / fixed' is the word for an ending that does not change ('fixed endings', 'stays fixed'), so 'the three fix the case' could be read as making it invariable; 'determine' is the exact verb for criteria that settle a case. 'which follow its rule': in the map's fields 'follow' names the follower relation ('the word it follows', 'through what it follows'), and bare 'follow it' also reads as 'come after illā'; ghayr and siwā take the ruling of the noun excepted by illā (يُعربان إعراب المستثنى بإلا), which 'follow its rule' states. No fixed name touched; same sentence shape."
+  },
+  {
+   "id": "nahw:615",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'pillar' is the map's word for ركن ('Opening pillar', 'the first of its two pillars', 'the two pillars of the predication') and the Arabic here is ركنه الثالث; the books count three أركان of the exception (the excepted, the excepted-from, the tool), so a grammarian would not call it wrong. 'function word' is the glossary's fixed English for الأداة, with 'tool' rejected. 'the excepted-from' twice, as in the statement above and in the rows beneath. Nothing else in the sentence moved."
+  },
+  {
+   "id": "nahw:383",
+   "field": "en",
+   "ok": true,
+   "reason": "'the whole' glosses المستثنى منه; 'the excepted-from' is the exact term, already used on the kind pages of this row ('what it is excepted from') and accepted in p-035 for the sister heading 'Mention of the excepted-from', so the two rows now read in parallel and the same notion is named the same way. For this axis node 'en' is its heading and its entry in the parent's kinds list, so one change covers both. One word swapped."
+  },
+  {
+   "id": "nahw:383",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "Same swap as the heading (criterion_ar: كون المستثنى من جنس المستثنى منه); 'belongs to' stays and the sentence keeps its shape."
+  },
+  {
+   "id": "nahw:386",
+   "field": "en",
+   "ok": true,
+   "reason": "Identical to the change already accepted in unit p-035 for this node (same old, same new); repeated here only so the kinds list under 'Kinds of exception' reads in parallel with 'Membership in the excepted-from'. The apply script skips a duplicate whose text already matches, so there is no conflict."
+  }
+ ],
+ "missed": [],
+ "note": "Second pass over every English field of the six classifications found no further vague word: 'Kind of word specified' and 'by the specified word' name المميَّز exactly; 'what is made of a material' is the plain English of ما كان فرعاً للتمييز (a material, not one of the vague uses of 'made'); 'Numeral explicitness', 'explicit or allusive' and 'stating the number explicitly or alluding to it' render الصراحة والكناية; 'Single-word numeral', 'Compound numeral', 'Tens (numeral with the sound-plural ending)' and 'Coordinated numeral' are exact; 'transferred from a doer, object or subject, or not' is exact; 'Kinds of exception' is in the fixed 'Kinds of …' form; 'Sentence affirmation' is built on the fixed 'Affirmation'; 'Exception by kind-membership' states من جنس (its page: 'of the kind of what it is excepted from') and swapping 'kind' for 'genus' would be churn; 'Connected exception' and 'Disconnected exception' are glossary names; 'Specifier of an entity', 'Specifier of a relation', 'Transferred specifier', 'Untransferred specifier', 'Explicit numeral' and 'Allusive nouns of number' are glossary names. The Arabic and the pages are untouched."
+}

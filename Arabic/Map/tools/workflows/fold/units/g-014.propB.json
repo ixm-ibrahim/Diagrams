@@ -1,0 +1,26 @@
+{
+ "id": "sarf:7",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "group",
+   "members": [
+    "sarf:8",
+    "sarf:29"
+   ],
+   "heading_en": "The letters of the word",
+   "heading_ar": "حروف الكلمة",
+   "question_en": "The letters a word is built of, classified two ways, letter by letter: by whether each is a radical or an additional letter, and by whether it is a sound or a weak letter",
+   "criterion_en": "what is classified is the single letter the word is built of, not the word as a whole: each row sorts a word's letters one by one",
+   "criterion_ar": "ما يُقسَّم هنا هو الحرف الواحد من حروف الكلمة لا الكلمة بجملتها: فينقسم باعتبار أصالته وزيادته (الأصول والزوائد) وباعتبار صحته واعتلاله (الحروف الصحيحة والمعتلة)",
+   "why": "Both members sort the single letter of the word and nothing else, and the books treat the two together as the first thing to settle about a word: 8667 says most of morphology rests on telling the additional letter from the radical (أكثره مبني على معرفة الزائد من الأصلي), opens its first part with باب تبيين الحروف الزوائد 'because what follows is built on it', and later pairs the two letter questions in one chapter title, أحكام حروف العلة والزوائد; 11243's scale matches the radicals to ف ع ل and spells the additional letter out, and it defines the sound and the weak verb by the letters (ما خلت أصوله من أحرف العلة), that is, by the two letter rows read together. No book names the pair under one heading, so the Arabic is a plain phrase, حروف الكلمة, the books' own term for the letters a word is made of (فاء الكلمة وعينها ولامها). If the user prefers the map's أقسام pattern (أقسام الإعراب), 'Kinds of letter in the word' / أقسام حروف الكلمة serves instead; a bare 'Kinds of letter' is avoided because the alphabet's classification by articulation and attribute sits beside this node under Preliminaries and would be confused with it. Order inside the group follows the books and keeps the present order: radical or additional first (8667 begins with it; 22391 and 11243 open with the scale, which rests on it), then sound or weak (22391's الصحيح والمعتل and 11243's التقسيم الثاني come after the scale)."
+  },
+  {
+   "kind": "single",
+   "id": "sarf:32",
+   "why": "Sorts the word as a whole, not its letters, by whether any of them is an additional letter; the other two rows share no criterion with it, so it stays on its own (never a group of one). It comes after the letter group because it is built on it: its own criterion says a word is augmented exactly when some letter of it is additional, and every book settles the letters before the bare and augmented patterns (8667: the additional letters first, then أبنية الأسماء and أبنية الأفعال with their مجرد and مزيد; 11243: the scale and the sound/weak cut, then التقسيم الثالث بحسب التجرد والزيادة; 22391: الميزان and الصحيح والمعتل, then the أبنية of المجرد and المزيد فيه; 3284: الصحيح والمعتل, then المجرد والمزيد فيه). The node's page runs in the same order."
+  }
+ ],
+ "dependencies": [],
+ "why": "Grouped, in the shape of the user's own root example: a group of two beside one classification left on its own. Two of the three rows sort each letter of the word (is it a radical or an additional letter; is it sound or weak) and the third sorts the word as a whole (is it bare or augmented). The node's page says exactly this: 'which of its letters are radicals and which additional letters, which are weak and which sound, and whether the word as a whole is bare or augmented'. A flat list of three distinct criteria is often right, but here it hides the two levels: left flat, 'Augmentation' reads as a third property on the same footing as the two letter rows, when it is the word-level outcome of the first (a word is augmented when one of its letters is additional, bare when none is). The group shows the part-and-whole shape at a glance, and its criterion, 'what is sorted is the single letter, not the whole word', is a short phrase plainly true of each member, so the extra level pays for itself. The flat alternative is defensible on the ground that the two letter headings already say 'of the letter'; the gain is modest, but it is the same gain the root example bought (there: the inflection itself beside the unit that carries it; here: the letter beside the word it builds). Order: the letter group first, then Augmentation, which is the books' order (8667, 11243, 22391, 3284) and the page's. The three classifications' own headings and kinds are untouched. No rule-4 dependency to report: each of the three applies to every word or to every letter. The tie between Augmentation and Root membership is definitional, not a placement: Augmentation cannot sit beneath 'Additional letter' (a bare word has none) nor beneath 'Radical letter' (every word has those), so it is noted here and not under dependencies. Soundness cuts across root membership rather than belonging beneath one of its kinds: the ten letters of augmentation include all three weak letters (the alif of فاعل, the waw of مفعول, the ya of فعيل), so a weak letter may be radical or additional, and 8667 treats حروف العلة والزوائد in one chapter without subordinating either."
+}

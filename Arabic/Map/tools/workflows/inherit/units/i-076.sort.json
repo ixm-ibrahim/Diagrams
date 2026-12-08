@@ -1,0 +1,42 @@
+{
+ "unit": "i-076",
+ "owner": "sarf:10",
+ "moves": [
+  {
+   "ruling": "منع-زياده-بلا-قيد",
+   "from": "sarf:10",
+   "to": "sarf:13",
+   "action": "push",
+   "why": "The 'condition' (قيد) the verse refers to is the set of per-letter conditions under which each of the ten letters of augmentation is judged additional (alif, wāw and yāʾ beside three radicals; hamza and mīm before three radicals; nūn final after alif; tāʾ of the feminine, the imperfect and استفعال; hāʾ of pause; lām of the demonstrative), and the verse closes that list. A repeated radical has no such condition, and the example حظلت concerns the nūn of حنظل, one of the ten. True of the ten-letter kind only."
+  },
+  {
+   "ruling": "حكم-بالاصاله-عند-انتفاء-قيد-زياده",
+   "from": "sarf:10",
+   "to": "sarf:13",
+   "action": "push",
+   "why": "Its wording names the kind: 'if one of the ten letters of augmentation (حروف الزيادة العشرة) occurs without the condition for its augmentation, judge it radical unless clear evidence shows it additional'. It is the prose of the verse منع-زياده-بلا-قيد (same content, another book), so the two go down together."
+  },
+  {
+   "ruling": "لزوم-حرف-زياده-بناء",
+   "from": "sarf:10",
+   "to": "sarf:13",
+   "action": "push",
+   "why": "This evidence works only inside the ten-letter framework: the proof is that a slot of the pattern always holds 'one of the letters of augmentation' (حرف من حروف الزيادة) and never 'a letter that cannot be augmentative' (الحروف التي لا تحتمل الزيادة), as the alif of فاعل. Under doubling no letter is incapable of augmentation (any letter may be repeated, as the dāl of قردد), so the contrast the proof rests on does not exist. The other evidences on the owner (derivation, morphological variation, frequency, constancy, carrying a meaning, the analogue, departure from the analogue, entering the wider class, prevalence, preponderance) all apply to a repeated letter as well and stay; the owner's list ruling still names this evidence among the nine."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The purpose classification of the same node (sarf:25: for a meaning / for appending to a pattern / for neither) crosses this one instead of sitting above or below it. Doubling serves both appending (قردد on جعفر, جلبب on دحرج) and meaning (the doubled ʿayn of فعّل); the ten letters likewise serve both (the alif of أرطى appends, the imperfect prefixes carry meaning). So neither classification belongs beneath a kind of the other. Two statements reach across anyway: the owner's غلبه-زياده judges doubling beside three radicals additional 'للإلحاق وغيره' (for appending or otherwise), and the ten-letter kind's boundary as 22391 states it (لا تكون الزيادة لغير الإلحاق والتضعيف إلا منها) is drawn by excluding appending and doubling, so that kind's definition presupposes the purpose classification."
+  },
+  {
+   "note": "Two of the owner's evidences only make sense for one kind of that sibling classification: كون-زياده-لمعني and كون-حرف-دالا-علي-معني (a letter that gives a meaning by its presence is thereby additional) can identify only augmentation for a meaning (sarf:26); they say nothing about a letter added for appending or for the five other purposes. They are evidences for telling an additional letter from a radical, which is why they sit on the owner and stay here, but the sorter of the purpose unit (i-077) should weigh them."
+  },
+  {
+   "note": "The doubling kind's three class rulings (باب-ددن, باب-سلس-وقلق, رباعي-مكرر-فاء-عين) describe repeated letters that are all radical: they mark where repetition is not augmentation, so they presuppose the division above this node (sarf:8, radical versus additional) and describe the radical letter (sarf:9) as much as this kind. They stay because they set the limits of doubling."
+  },
+  {
+   "note": "The ten-letter kind's rulings presuppose a breakdown of the ten letters one by one, each with its own conditions of augmentation as the Alfiyya gives them: واو-الف is the wāw-and-alif entry of that breakdown, and the two pushed 'condition absent' rulings are its closing rule, true of all ten letters. If sarf:13 is later divided by letter, واو-الف would go to the wāw and alif kinds while the two condition rulings stay on sarf:13. Likewise the owner's rules on initial augmentation (زياده-في-اول-بنات-اربعه-فصاعدا, اجتماع-زيادتين-في-اول-كلمه) and واو-الف's 'except initially' presuppose the positions of augmentation (listed here as four properties, not as a classification) and the count of radicals of the bare word (triliteral / quadriliteral), which are classifications of other nodes."
+  }
+ ],
+ "stays": 31
+}

@@ -1,0 +1,38 @@
+{
+ "unit": "i-237",
+ "ok": false,
+ "reason": "Five of the six moves hold. The three pushes send one book's parsing rules, cut by what the word denotes, to the only kind whose members can meet the stated condition: by the division's own criterion a particle denotes nothing and has no syntactic position, a time adverb denotes a time and a place adverb denotes a place, so 'denotes an entity', 'denotes an event' and 'denotes a state' are met only by the vague nouns (من، ما، مهما، أي and كيفما, all on nahw:408); on the other kinds those rules are true only vacuously. The two 'case' entries on the vague-noun kind are the entity ruling's two cases in another book's words, so they merge. The merge of من وما ومهما does not hold: its core two-way parse matches, but it adds a claim the kept entry never makes (وجملة الشرط خبره, the condition clause is the subject's predicate, a point the books dispute) and is scoped to three named words rather than to whatever denotes an entity, so it is not the same ruling and should stay on nahw:408 beside the pushed entity ruling. Nothing was missed: the particle and the two adverb kinds carry no rulings, so no lift is possible, and the six owner rulings left in place are worded for every jussive tool (noun after the tool, the tool before لم, future time, all must head the sentence) or are the division's own statement (particle / vague noun / time adverb / place adverb; all are nouns except إن). The sorter's dependency notes are sound: the denotation cut is a different criterion from word class (أي alone answers to all four denotations, which is why 'denoting time or place' straddles nahw:408, 409 and 410 and stays on the owner), and the division's member lists cover only the thirteen jussive tools, so this classification belongs beneath a jussive kind of the owner's jussive / non-jussive cut unless لو، لولا، لوما، لمّا، كلما، إذا، أما are added to the kinds.",
+ "moves": [
+  {
+   "ruling": "اداه-شرط-داله-علي-ذات",
+   "ok": true,
+   "reason": "Push to nahw:408 is supported. The condition 'إنْ دَلَّتْ عَلَى ذَاتٍ' is met only by a word that names a thing: the division's own criterion makes the other kinds a particle (إن، إذ ما: no meaning of its own, no syntactic position), a time adverb (متى، أيان: denotes a time) and a place adverb (أين، أنى، حيثما: denotes a place), so none of them can ever denote an entity, and the words that do (من، ما، مهما, أي annexed to an entity noun) are all on nahw:408. On the three other kinds the rule is true only vacuously, so the kind is the highest node where it holds. The wording does not name the kind; the push rests on the member lists as the map draws them (أي on 408), which the kinds' pages confirm. The two nested cases (subject in nominative position; object in accusative position) go with it."
+  },
+  {
+   "ruling": "اداه-شرط-داله-علي-حدث",
+   "ok": true,
+   "reason": "Push to nahw:408 is supported. 'إن دلت الأداة على حدث' means the tool stands for the verb's own action and is its absolute object (ما تفعلْ أفعلْ; أيَّ سيرٍ تسرْ أسرْ): only ما، مهما and أي annexed to a verbal noun do this, and all are on nahw:408. A particle denotes nothing and an adverb denotes a time or a place, never the event, so the condition picks out this kind alone."
+  },
+  {
+   "ruling": "اداه-شرط-داله-علي-حال",
+   "ok": true,
+   "reason": "Push to nahw:408 is supported on this map's lists. The state-denoting tools are كيفما (كيفما تجلسْ أجلسْ: circumstantial) and أي annexed to a state noun (أيَّ حالٍ تكنْ أكنْ: predicate of the defective verb), and the map lists both under the vague-noun kind (من وما ومهما وأي وكيفما). No particle, time adverb or place adverb denotes a state. Caveat: the push holds only while كيفما stays listed on nahw:408; some books give كيفما its own heading, and if the list changes the ruling must be re-placed."
+  },
+  {
+   "ruling": "حاله-اولي",
+   "ok": true,
+   "reason": "Merge into the entity ruling is supported: it is that ruling's object case in another book's words. Same condition (فعل الشرط متعديًا لم يستوف مفعوله ... واقعًا على اسم الشرط = متعديًا واقعًا على معناها) and same result (مفعول به, accusative position). 'Fronted' (مقدَّمًا) adds no rule: the owner's 'all must head the sentence' already puts the tool before its verb. The entry states no 'denotes an entity' precondition, but it must presuppose one, since read of كيفما or متى the rule would be false; the kept entry, which states the precondition and both cases, is the fuller wording."
+  },
+  {
+   "ruling": "حاله-ثانيه",
+   "ok": true,
+   "reason": "Merge into the entity ruling is supported: it is that ruling's subject case. Same three conditions (لازمًا، أو متعديًا قد استوفى مفعوله، أو ناقصًا = لازمًا أو ناقصًا أو متعديًا واقعًا على أجنبي منها; a verb that has already taken its object is one acting on something other than the tool) and same result (مبتدأ, nominative position). One rule in two books' words, not a rule and a detail."
+  },
+  {
+   "ruling": "من-وما-ومهما",
+   "ok": false,
+   "reason": "Not the same ruling. The core two-way parse does match the entity ruling (object in accusative position when the condition verb needs an object; subject in nominative position when it is intransitive or has its object satisfied), but the entry says something the kept entry never says: 'وجملة الشرط خبره', that the condition clause is the subject's predicate, a question the books answer three ways (the condition clause, the answer, or both), and a point a student parsing من يقمْ أقمْ معه needs. It is also scoped to three named words, not to whatever denotes an entity: it is silent on أي and on the defective verb, which the kept entry covers, so each entry says something the other does not. A restatement cannot add a ruling of its own; folding it would hide the predicate claim behind the other book's wording. Leave it on nahw:408 beside the pushed entity ruling, as two books' treatments of the same words."
+  }
+ ],
+ "missed": []
+}

@@ -1,0 +1,71 @@
+{
+ "unit": "p-028",
+ "verdicts": [
+  {
+   "id": "nahw:255",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "يرفعه is 'makes it nominative': the active voice of 'made nominative', the user's standard phrase and the map's (three uses, e.g. 'Word made nominative by an abrogator'). 'Rank' renders رتبة, the order of doer and object (the Doer page's رتبة الفاعل والمفعول), so the old wording was wrong, not merely vague. Heading 'Governing construction' and the rest of the sentence untouched; smallest change."
+  },
+  {
+   "id": "nahw:255",
+   "field": "question_en",
+   "ok": true,
+   "reason": "The glossary fixes المسند إليه = 'Subject term' ('covers agent and subject; subject alone is المبتدأ'), the name of this node and of its entry under Essential element; 'Predicated-of' as a bare noun names the same notion a second way (its only use in the units). 'Subject terms by kind' renders نوعه and follows the shape of 'Doers by form' and 'Subjects by what completes the sentence'."
+  },
+  {
+   "id": "nahw:257",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "criterion_ar says اسما صريحا, and the glossary fixes الصريح = 'Explicit' and الظاهر (مقابل المضمر) = 'Overt noun', so 'overt noun' was the wrong term here (and an overt pronoun exists, ضمير بارز, so 'overt noun' against 'pronoun' was inexact); 'explicit noun' is the kind's own word ('Explicit-noun doer'). المؤول is interpreted as a مصدر (المصدر المؤول), which the kind and its page call 'verbal noun'; 'a noun' only gestured. Two swaps, both needed; 'interpreted' itself is untouched."
+  },
+  {
+   "id": "nahw:261",
+   "field": "en",
+   "ok": false,
+   "reason": "'Doer that is a clause read as a verbal noun' is the glossary's fixed name for الفاعل المؤول (entry overriding u-016#6, covering spine node nahw:261), and 'read as' is the map's chosen English for التأويل in every name of the family: المؤول = 'Clause read as a verbal noun', الجملة المؤولة بمفرد = 'Clause read as a single word', guide step '6.3 A clause read as a verbal noun (المصدر المؤول)', and the glossary note 'a clause read as a noun'. Swapping the word in this one kind breaks 'the same Arabic kind named alike in every outline' and replaces a fixed name; if the family is ever to say 'interpreted', that is a glossary decision, not this unit's. 'Interpreted' stays in the criterion sentence and the page, where it already was.",
+   "better": ""
+  },
+  {
+   "id": "nahw:262",
+   "field": "question_en",
+   "ok": true,
+   "reason": "ينوب عن الفاعل is 'deputizes for the doer', the verb of the heading 'What deputizes for the doer' (the map's wording, three uses); 'stands as deputy' is a periphrasis with the everyday 'stands' and occurs only in this unit. 'Which element' says what is asked and is the criterion's own opening ('which element ... when the verb is passive'), so heading, statement and criterion now name the notion alike. No fixed name touched; sentence shape kept."
+  },
+  {
+   "id": "nahw:262",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "Same swap as the statement: 'stands as deputy' → 'deputizes for the doer', the heading's verb for ينوب عن الفاعل; the list of elements and the Alfiyya line are untouched. Smallest change; the notion is named the same way in heading, statement and criterion."
+  },
+  {
+   "id": "nahw:265",
+   "field": "question_en",
+   "ok": true,
+   "reason": "ما يتم به الكلام: the books say the speech (الكلام، الفائدة) is completed, not the subject; 'completes them' put the completion on the subject. 'What completes the sentence' is the heading's own wording and the criterion's ('the sentence is completed by'); the map's 'sentence' covers الكلام (fixed 'Sentence (complete compound)'). One phrase swapped, shape kept."
+  },
+  {
+   "id": "nahw:265",
+   "field": "criterion_en",
+   "ok": false,
+   "reason": "'Place' has to go, but the map already has a wording for فاعل سد مسد الخبر: 'stands in for the predicate', accepted by both skeptics in u-016#10 and recorded in the glossary note on المبتدأ الوصف as 'the map's wording for يسدّ مسدّ الخبر', and used on the page of this very kind (nahw:267: 'whose doer stands in for the predicate'). 'Stands in the predicate's position' is a third wording for the same notion, and beside the fixed 'Inflectional position' (محل من الإعراب) it invites reading as the predicate's inflectional position, which the doer of أقائمٌ الزيدان does not take; it fills the predicate's role in completing the sentence. The change below is the same size and names the notion as the map does.",
+   "better": "by whether the sentence is completed by a predicate or by a doer that stands in for the predicate"
+  },
+  {
+   "id": "nahw:268",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'One' as a vague noun is on the user's list; كونه اسما لناسخ is 'being the noun of an abrogator', the glossary's and the kind's own name ('Noun of an abrogator'). Word swap only; 'bare of' (مجرد) kept."
+  }
+ ],
+ "missed": [
+  {
+   "id": "nahw:253",
+   "field": "question_en",
+   "old": "Pillars by side of predication",
+   "new": "Essential elements by side of predication",
+   "why": "question_ar is العمدة باعتبار طرفي الإسناد: the statement's subject is العمدة, which the glossary fixes as 'Essential element' and for which it records 'pillar' as rejected; in the map 'pillar' is the English of ركن/صدر (the fixed 'Opening pillar', 'the first of its two pillars'). The node itself is 'Essential element', and every other statement in the unit pluralizes its node ('Doers by form', 'Subject terms by kind', 'Subjects by what completes the sentence'), so the statement should name the kinds the way the node does. The proposer kept 'Pillars' because the page says ركن الكلام, but that is the reason the two are called عمدة, not the map's name for them."
+  }
+ ],
+ "note": "Checked against design/glossary.json and the other precise units. Not listed as missed, deliberately: 'Adjective as subject' (المبتدأ الوصف), which the proposer flagged, is the glossary's fixed name ('descriptive subject' rejected; الوصف is one of the three Arabic terms the glossary serves with 'adjective'), so the page's 'descriptive' is the loose word, not the name. 'Side of the predication' (طرف), 'Essential element', 'Governing construction', 'inception', 'Form', 'interpreted' in the criterion, 'has entered' (دخول) and 'bare of' (مجرد) are exact and stay."
+}

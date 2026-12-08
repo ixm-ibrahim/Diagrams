@@ -1,0 +1,39 @@
+{
+ "unit": "i-163",
+ "owner": "nahw:13",
+ "moves": [
+  {
+   "ruling": "اتصال-ضمير-وانفصاله",
+   "from": "nahw:13",
+   "to": "nahw:19",
+   "action": "push",
+   "same_as": "وصل-ضمير-وفصله",
+   "why": "The rule chooses between the attached and the detached forms (قمت, never قام أنا). Only an overt pronoun faces that choice: attached and detached are the two kinds of the overt pronoun, and a concealed pronoun has no form to attach or detach. The overt kind already carries the same rule from another book as وصل-ضمير-وفصله (wherever the attached form is possible the detached is not allowed; where it is impossible the detached is required), so fold the pushed entry into it as one ruling, keeping the fuller wording (the pushed entry names the two cases where attachment is impossible: the pronoun preceding its operator or following إلا) and both entries' sub-rulings."
+  },
+  {
+   "ruling": "تقديم-اخص",
+   "from": "nahw:13",
+   "to": "nahw:19",
+   "action": "push",
+   "why": "Its condition is two accusative pronouns that are both attached (فإن كانا متصلين). Attached pronouns are a kind of the overt pronoun, and a concealed pronoun is never accusative (the concealed kind's own rulings say every concealed pronoun is nominative), so the rule can only ever apply to overt pronouns. The property it rests on, الأخص (speaker more specific than addressee, addressee than absent), holds for every pronoun and stays on the pronoun page."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The concealed kind's rulings اختصاص-استتار-بضمير-رفع and ضمير-مستتر-لا-يقع-مفعولا-به say that every concealed pronoun is nominative. So this classification presupposes the by-case classification of the pronoun (nominative / accusative / genitive): the concealed kind lies wholly beneath the nominative kind, while the overt kind spans all three cases. The page says the by-case split is drawn inside المتصل and المنفصل, i.e. beneath the overt kind; the concealed kind's two rulings are the other half of that same fact."
+  },
+  {
+   "note": "The three rulings on the concealed pronoun by its host (perfect verb: هو or هي; imperfect: varies with the prefix letter; imperative: always أنت) read as a classification of the concealed pronoun by the word it is hidden in, and each fixes the person of the hidden pronoun, so they lean on the by-person classification (speaker / addressee / absent) of the same node."
+  },
+  {
+   "note": "ضمير-محذوف on the overt kind is a division statement rather than a rule: the overt pronoun divides into stated and elided, and the elided differs from the concealed in that it can be pronounced. That is a second classification of the overt pronoun (by elision), parallel to attached / detached, and its criterion is the one this very division uses (whether the pronoun can be pronounced)."
+  },
+  {
+   "note": "Left in place but worth knowing: the six نون الوقاية rulings and شروط-ضمير-فصل presuppose an overt pronoun. The nūn of protection stands before the attached first-person yāʾ (ياء المتكلم), and the pronoun of separation takes the form of a detached nominative pronoun, so the concealed pronoun inherits these only vacuously. They are topics the page carries by design and their wording names the governor (verb, verbal interjection, particle, annexed noun), not a kind of pronoun, so they were not pushed. listed-ثاني-متحدي-رتبه has no definition; by its title it is a position of obligatory detachment (the second of two pronouns of the same rank: أعطيتك إياك), and if that is its content it belongs with the attachment rule on the overt kind."
+  },
+  {
+   "note": "The five عود الضمير rulings (four listed kinds of reference plus the forward reference in wording and rank) concern the antecedent of a third-person pronoun, so they lean on the by-person classification (only ضمير الغائب has a مرجع). A third-person pronoun may be overt (هو, ـه) or concealed (in قام), so they rightly stay on the pronoun page."
+  }
+ ],
+ "stays": 22
+}

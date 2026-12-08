@@ -1,0 +1,116 @@
+{
+ "unit": "u-044",
+ "entries": [
+  {
+   "k": "node",
+   "id": "sarf:402",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "ما يجب التخلص منه",
+   "en": "Meeting that must be resolved",
+   "parent": {
+    "ar": "حكم التقاء الساكنين",
+    "en": "When two quiescents may and may not meet"
+   },
+   "beneath": [],
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "sarf:403",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "الابتداء (همزة الوصل)",
+   "en": "Beginning the word (hamza of connection)",
+   "parent": {
+    "ar": "عوارض النطق",
+    "en": "Kinds of pronunciation phenomena"
+   },
+   "beneath": [
+    "Hamza of connection and hamza of disjunction"
+   ],
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "sarf:404",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "همزتا الوصل والقطع",
+   "en": "Hamza of connection and hamza of disjunction",
+   "parent": {
+    "ar": "الابتداء (همزة الوصل)",
+    "en": "Beginning the word (hamza of connection)"
+   },
+   "beneath": [
+    "Hamza of connection",
+    "Hamza of disjunction"
+   ],
+   "question_en": "Initial hamza by whether it drops in connected speech",
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "sarf:406",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "مواضع همزة الوصل",
+   "en": "Where the hamza of connection occurs",
+   "parent": {
+    "ar": "همزة الوصل",
+    "en": "Hamza of connection"
+   },
+   "beneath": [
+    "In the particle",
+    "In the verb",
+    "In the noun"
+   ],
+   "question_en": "Where the connective hamza occurs, by part of speech",
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "sarf:412",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الوقف على أواخر الكلم",
+   "en": "Pause on each kind of word ending",
+   "parent": {
+    "ar": "الوقف",
+    "en": "Pause"
+   },
+   "beneath": [
+    "Pause on a quiescent ending",
+    "Pause on a vowelled ending",
+    "Pause on a nunated word",
+    "Pause on the feminine tāʾ",
+    "Pause on the defective noun",
+    "Pause on the shortened noun"
+   ],
+   "question_en": "Pause by the ending of the word paused on",
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "sarf:415",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أوجه الوقف",
+   "en": "Ways of pausing on a vowelled ending",
+   "parent": {
+    "ar": "الوقف على المتحرك",
+    "en": "Pause on a vowelled ending"
+   },
+   "beneath": [
+    "Quiescence",
+    "rawm",
+    "ishmām",
+    "Gemination",
+    "Vowel transfer",
+    "Adding the hāʾ of silence"
+   ],
+   "question_en": "Ways of pausing on a vowelled ending",
+   "i": 6
+  }
+ ]
+}

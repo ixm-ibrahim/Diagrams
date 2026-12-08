@@ -1,0 +1,33 @@
+{
+ "unit": "g-003",
+ "id": "nahw:6",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "single",
+   "id": "nahw:7",
+   "why": "The word in itself: classified by what it signifies before it enters any sentence (a meaning of its own or not, tied to time or not). It is the books' first and universal division of the word (all 13 books cite it; الغلاييني's مقدمة §٢ الكلمة وأقسامها, الجديع's المقدمات النحوية > الكلمة), so it stands first and alone. Wrapping it in a one-member group 'The word in itself' would add a level that explains nothing (rule 2); left ungrouped beside the group, the contrast is already visible."
+  },
+  {
+   "kind": "group",
+   "heading_en": "The word in the sentence",
+   "heading_ar": "الكلمة الإعرابية (الكلمة في الجملة)",
+   "question_en": "The word in the sentence, classified two ways: by its place in the predication, and by whether its inflection is its own or taken from the word before it",
+   "criterion_en": "what is classified is the word by its relation to the other words of the sentence it enters, not by what it signifies in itself: by its place in the predication (essential element, non-essential element, function word) and by whether it takes its inflection in its own right or as a follower of the word before it (followed word, follower)",
+   "criterion_ar": "ما يُقسَّم هنا هو الكلمة باعتبار موقعها من الجملة وعلاقتها بما حولها، لا باعتبار معناها في نفسها: فتنقسم باعتبار موقعها من الإسناد (عمدة وفضلة وأداة) وباعتبار إعرابها أصالةً أو تبعاً لما قبلها (متبوع وتابع)",
+   "members": [
+    "nahw:252",
+    "nahw:420"
+   ],
+   "why": "Both rows ask where the word stands among the words around it, which is a different question from what it signifies: 'Role in building the sentence' places it in the predication, and 'Inflectional dependence' asks whether its inflection is its own or taken from the word before it (the books' definition of التابع, ما يتبع ما قبله في الإعراب, is a relation to a neighbouring word). The books draw the same line. الغلاييني's مقدمة treats الكلمة وأقسامها (§٢) and then, apart from it, الخلاصة الإعرابية (§٥), which opens: الكلمة الإعرابية أربعة أقسام: مسند ومسند إليه وفضلة وأداة, the same word looked at again by its place in the sentence; that term is the Arabic heading, glossed by the plain phrase. الجديع's المنهاج المختصر gives الكلمة (اسم، فعل، حرف) among the preliminaries and then builds the syntax itself on the word's place in the sentence: العمد، الفضلات، العوامل، التوابع, the followers a sibling chapter of the pillars and the complements. Order inside the group: role first, dependence second, because a follower follows a word that already has a role, and الجديع's chapters run العمد، الفضلات … التوابع. If the user prefers a plain heading to الغلاييني's term, الكلمة في الجملة alone (or الكلمة باعتبار موقعها من الجملة) says the same."
+  }
+ ],
+ "dependencies": [
+  {
+   "classification": "nahw:420",
+   "depends_on": "nahw:252",
+   "note": "Partial, so no move is proposed; reported for the user to decide. A follower takes its inflection from the word before it, and that word is an essential or a non-essential element; a function word is built and has no inflection to pass on or to take (3284 on الأداة: حكمها أنها ثابتة الآخر على حالة واحدة لأنها مبنية). So 'Inflectional dependence' covers two of the three kinds of 'Role in building the sentence', not one, and belongs beneath neither. The same holds against 'Part of speech': followed and follower words are nouns and verbs, not particles (عطف الحرف على الحرف being the rare exception), again two kinds of three."
+  }
+ ],
+ "why": "Group. The three classifications split by the aspect of the word they look at: one classifies the word in itself (what it signifies: a meaning of its own or not, tied to time or not), two classify it by its relations inside the sentence (its place in the predication; whether its inflection is its own or its neighbour's). That is the 'word in itself / word in the sentence' line, and the books draw it themselves: الغلاييني's مقدمة has الكلمة وأقسامها (§٢) and, separately, الخلاصة الإعرابية (§٥) opening الكلمة الإعرابية أربعة أقسام: مسند ومسند إليه وفضلة وأداة; الجديع's المنهاج المختصر has الكلمة (اسم، فعل، حرف) in المقدمات النحوية and then runs the syntax chapters by the word's sentence place: العمد، الفضلات، العوامل، التوابع. The shape is the one rule 2 allows and the inflection root already uses: one group of two beside one classification left alone (a one-member 'The word in itself' group is barred, and a single group of all three would be the flat list renamed). What the student gains at a glance: the first row is the word before any sentence, the brown group is the word once it stands among others. This also answers the note on the unit: 'Types of words' would name all three rows at once, since each of them sorts words into types, whereas 'Part of speech' names only the first, the word by what it signifies; the group heading now says what the other two have in common, so the aspect is labelled rather than left for the reader to infer. Flat was weighed and rejected: three criteria of two different aspects, read as a flat list, hide that the second and third are one question (where does the word stand?) asked at two levels. Order: the word in itself first (the books' order; meaning before use; the primary classification), then the group, and inside it role before dependence. No headings or kinds change. The only dependence found is partial and is reported, not acted on. One correction for the node's page, outside this task: الغلاييني's الكلمة الإعرابية lists مسند، مسند إليه، فضلة، أداة (the first two together being العمدة); the follower is not in his list, and the follower row rests on the books' definition of التابع and on الجديع's chapter التوابع."
+}

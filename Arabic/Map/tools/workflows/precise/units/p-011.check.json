@@ -1,0 +1,34 @@
+{
+ "unit": "p-011",
+ "verdicts": [
+  {
+   "id": "irab:331",
+   "field": "criterion_en",
+   "ok": false,
+   "reason": "'function' is already exact: the task's own list gives 'position, role, function' as the exact words a vague 'place' stands for, so this swaps one exact word for another, which is churn, not precision. The heading ('Sentence positions') and the statement ('by the position they fill') already carry 'position'; the criterion adds what the position consists in, the function a single word would serve (predicate, object, adjective…), which is the books' test for a positioned sentence (تأويلها بمفرد). 'single-word position' also reads less clearly than 'single-word function'. Keep the current wording.",
+   "better": ""
+  },
+  {
+   "id": "irab:404",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'ways' is on the fail list and 'respect' is its exact word; باعتبار نوعه وباعتبار موضع أثره is 'in respect of its state and in respect of the locus of its effect', so 'classified in two respects' is what the books mean. Smallest change (ways → in … respects), the sentence keeps its shape, no fixed name touched, and units p-045, p-049, p-051 and p-060 make the same swap, so the map's 'classified in two respects' statements stay aligned.",
+   "better": ""
+  },
+  {
+   "id": "irab:106",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'put' is on the fail list with 'assign' as its exact word; the governor's effect at the ending (أثر العامل في آخر الكلمة, 3284; الأحوال التي تعتري أواخر الكلمات, 10018) is the state it assigns, and no grammarian would call 'the state the governor assigns to the ending' wrong. Only the verb and its preposition change; the four states, the noun/verb split and the signs clause are untouched.",
+   "better": ""
+  },
+  {
+   "id": "irab:113",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "design/glossary.json binds لا النافية للجنس to 'lā of absolute negation' (note: the student read 'generic' as 'ordinary'), and the kind beneath this very row, irab:119, is already 'Predicate of lā of absolute negation'; the criterion named the same particle a second way. Naming it as the glossary and the kind do is the smallest change, no standard term is lost ('generic negation' stays a glossary alias), and the other four items of the list are untouched.",
+   "better": ""
+  }
+ ],
+ "missed": []
+}

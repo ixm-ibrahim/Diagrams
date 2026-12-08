@@ -1,0 +1,63 @@
+{
+ "unit": "p-012",
+ "changes": [
+  {
+   "id": "irab:122",
+   "field": "criterion_en",
+   "old": "accusative complements of the verb and its like; what an abrogator makes accusative of an originally essential element; the subjunctive imperfect; the follower",
+   "new": "accusative complements of the verb and the verb-like noun; what an abrogator makes accusative of an originally essential element; the subjunctive imperfect; the follower",
+   "why": "Amended to the skeptic's wording. 'its like' only gestures at شبهه, and my 'what resembles it' gestured just as vaguely while breaking the map's pattern for أو شبهه; the notion has a name: design/glossary.json fixes ما يعمل عمل الفعل / شبه الفعل as 'Verb-like noun', and this unit's own card for irab:124 already says 'the verb or the verb-like noun makes accusative'. One term swapped, the rest of the criterion keeps its shape."
+  },
+  {
+   "id": "irab:124",
+   "field": "criterion_en",
+   "old": "what the complement adds: the action's objects, a state, a specification, an exclusion, or a quasi-object",
+   "new": "what the complement adds: the action's objects, a state, a specification, an exception, or a noun resembling the direct object",
+   "why": "Amended to the skeptic's wording, with the missed swap added. 'quasi-object' is inexact ('Object' names all five المفعولات in this unit), but 'quasi-direct object' is rejected by the glossary note for المشبه بالمفعول به (heard as a kind of direct object, which it is precisely not, its verb being intransitive); the glossary fixes 'Noun resembling the direct object', the name of the kind beneath this row (irab:177). 'exclusion' is a second English for الاستثناء, which the glossary fixes as 'Exception' and this row's own kind names as 'Excepted noun' with the division 'Exception word used'; the same notion is named the same way."
+  },
+  {
+   "id": "irab:126",
+   "field": "criterion_en",
+   "old": "what the object is to the action: its patient, the action itself, its cause, its time or place, its companion",
+   "new": "the object's relation to the action: its patient, the action itself, its cause, its time or place, its companion",
+   "why": "Added from the skeptic's missed list. 'what the object is to the action' is the 'what it is' gesture; the notion asked for is the object's relation (نسبة) to the action, which this row's statement already names ('Objects by their relation to the action') and its heading calls 'Relation to the verb'. The five relations after the colon keep their words ('its time or place' is المفعول فيه, ظرف الزمان والمكان, where 'place' is exact)."
+  },
+  {
+   "id": "irab:132",
+   "field": "question_en",
+   "old": "Obligatorily suppressed governors by their construction",
+   "new": "Direct objects with an obligatorily suppressed governor by their construction",
+   "why": "Kept, approved by the skeptic. question_ar is ما أُضمر عامله وجوباً باعتبار بابه, whose subject is the direct object whose governor is suppressed (irab:132 is a kind of Direct object), and the kinds beneath (vocative, incitement and warning, particularization, proverbs) are objects, not governors; a grammarian would call the old subject wrong. The 'X by Y' shape stays and 'construction' matches the heading 'Construction type'."
+  },
+  {
+   "id": "irab:132",
+   "field": "criterion_en",
+   "old": "vocative, warning and incitement, specification, proverbs",
+   "new": "vocative, warning and incitement, particularization, proverbs",
+   "why": "Kept, approved by the skeptic. 'specification' names التمييز elsewhere in this unit ('a specification' in irab:124, 'Specifier' irab:154); the glossary fixes الاختصاص as 'Particularization' and records 'Specification' as rejected for that very closeness, and the kind beneath this row is 'Particularization' (irab:144). One word swapped, the Arabic order of the list kept."
+  },
+  {
+   "id": "irab:145",
+   "field": "en",
+   "old": "Proverbial or proverb-like phrase",
+   "new": "Proverbial or proverb-like expression",
+   "why": "Kept, approved by the skeptic. The user's decision keeps 'phrase' only in 'prepositional phrase'; ما جرى مثلاً أو كالمثل (أهلاً وسهلاً، الكلابَ على البقر) is a fixed saying, which 'expression' names without claiming a grammatical unit. The name stays singular and parallel to 'Vocative', 'Incitement and warning', 'Particularization'. The glossary row for المثل / ما جرى مثلاً أو كالمثل still reads 'proverb-like phrase' and needs the same swap, which is outside this unit's fields."
+  },
+  {
+   "id": "irab:135",
+   "field": "question_en",
+   "old": "Vocative by its case ruling",
+   "new": "Vocative by its inflectional ruling",
+   "why": "Kept, approved by the skeptic. question_ar is حكمه الإعرابي, and 'inflectional' is the user's fixed rendering of إعرابي ('Inflectional state', 'Inflectional position'); 'case' misleads because both kinds are accusative (the built vocative في محل نصب, the declined one overtly), so the ruling that divides them is built versus declined, which the heading already calls 'Vocative declinability'. One word swapped, the sentence keeps its shape."
+  }
+ ],
+ "dropped": [
+  {
+   "id": "irab:122",
+   "field": "question_en",
+   "proposed": "Accusative by the position that takes it (accusative words)",
+   "why": "The skeptic is right: design/glossary.json fixes المنصوبات as 'Accusative nouns' by a binding panel decision whose note records that 'words' was weighed and rejected (the subjunctive imperfect housed here is 'subjunctive', not 'accusative', under the naṣb decision, and stands as the recorded extra member on the card). The parenthetical glosses المنصوبات with the glossary's own term, and a fixed name is not replaced."
+  }
+ ],
+ "note": "Read all six classifications (irab:122, 124, 126, 128, 132, 135) with their kinds, the proposal, the skeptic's check, and the glossary rows for المنصوبات, شبه الفعل, المشبه بالمفعول به, الاستثناء, الاختصاص and المثل; left as exact the headings 'Accusative positions', 'Meaning added to the sentence', 'Relation to the verb', 'Suppression of the governor', 'Construction type' and 'Vocative declinability', the statements of irab:122 (its parenthetical being the glossary's fixed term), 124, 126 and 128, the criteria of irab:128 and 135, every kind name (Accusative non-essential element, Word made accusative by an abrogator, Imperfect subjunctive, Follower of an accusative word, Object, Circumstantial accusative, Specifier, Excepted noun, Noun resembling the direct object, Direct, Absolute, Purpose, Adverbial and Accompaniment objects, the three governor-stated/suppressed kinds, Vocative, Incitement and warning, Particularization, Indeclinable vocative, Accusative vocative), the free relative 'what an abrogator makes accusative of an originally essential element' in irab:122 and 'what the complement adds' in irab:124 (not the 'what it is' gesture), and the divisions whose classifications sit in other units ('Governing abrogator', 'What is specified', 'Exception word used', 'Versatility', 'Accusative vocative form')."
+}

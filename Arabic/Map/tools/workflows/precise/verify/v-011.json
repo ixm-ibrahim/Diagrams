@@ -1,0 +1,813 @@
+{
+ "unit": "v-011",
+ "changes": [
+  {
+   "id": "nahw:223",
+   "ar": "نونا التوكيد",
+   "field": "criterion_en",
+   "before": "which of the two nūns: the heavy (doubled) one, or the light (single, vowelless) one",
+   "after": "which of the two nūns: the heavy (doubled) nūn, or the light (single, vowelless) nūn",
+   "why": "'one' used as a vague noun twice; the noun it stands for is 'nūn', which the sister criterion of the same shape names outright ('which of the two particles: the kāf, or ka-anna')",
+   "units": [
+    "p-026"
+   ],
+   "context": {
+    "id": "nahw:223",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > Types of words > Particle > Particle specific to verbs > Meaning",
+    "node": {
+     "id": "nahw:223",
+     "en": "The two nūns of emphasis",
+     "ar": "نونا التوكيد",
+     "type": "kind",
+     "page": "The heavy and light nūn that emphasise the imperfect and imperative (a sign of the verb); the building of the verb with them (فعل مؤكد، توكيد الفعل) is referred to the inflection outline.",
+     "division_en": "Doubling of the nūn"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Doubling of the nūn",
+     "ar": "النون الثقيلة والخفيفة",
+     "question_en": "The two nūns of emphasis, one by one",
+     "question_ar": null,
+     "criterion_en": "which of the two nūns: the heavy (doubled) one, or the light (single, vowelless) one",
+     "criterion_ar": "الثقيلة المشددة، أو الخفيفة الساكنة"
+    },
+    "kinds": [
+     {
+      "id": "nahw:599",
+      "en": "Heavy nūn",
+      "ar": "نون التوكيد الثقيلة",
+      "page": "The doubled nūn, vowelled with fatḥa (3284: ثقيلة مفتوحة); its twin in the morphology outline carries the rules of its f"
+     },
+     {
+      "id": "nahw:600",
+      "en": "Light nūn",
+      "ar": "نون التوكيد الخفيفة",
+      "page": "The single vowelless nūn (3284: خفيفة ساكنة); its twin in the morphology outline carries the rules of its form."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:593",
+   "ar": "الحرف المختص بالأفعال باعتبار عمله",
+   "field": "question_en",
+   "before": "Verb-specific particles by what they do to the verb: subjunctive, jussive, or no government",
+   "after": "Verb-specific particles by their government of the verb: subjunctive, jussive, or no government",
+   "why": "'what they do to the verb' gestures at the notion; the exact term is government (عمله في الفعل), which the row's own heading ('Government') and the third option ('no government') already use",
+   "units": [
+    "p-026"
+   ],
+   "context": {
+    "id": "nahw:593",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > Types of words > Particle > Particle specific to verbs",
+    "node": {
+     "id": "nahw:593",
+     "en": "Government",
+     "ar": "الحرف المختص بالأفعال باعتبار عمله",
+     "type": "axis",
+     "page": ""
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Government",
+     "ar": "الحرف المختص بالأفعال باعتبار عمله",
+     "question_en": "Verb-specific particles by what they do to the verb: subjunctive, jussive, or no government",
+     "question_ar": "الحرف المختص بالأفعال باعتبار عمله في الفعل",
+     "criterion_en": "whether the particle makes the imperfect subjunctive (أنْ، لن، كي، إذن), makes it jussive (لم، لمّا، لام الأمر، لا الناهية، إنْ), or governs nothing (قد، السين، سوف، the particles of urging)",
+     "criterion_ar": "ما ينصب المضارع (أنْ، لن، كي، إذن)، وما يجزمه (لم، لمّا، لام الأمر، لا الناهية، إنْ)، وما لا يعمل فيه (قد، السين، سوف، أحرف التحضيض)"
+    },
+    "kinds": [
+     {
+      "id": "nahw:594",
+      "en": "Subjunctive particles",
+      "ar": "أحرف نصب المضارع",
+      "page": "The particles that make the imperfect verb subjunctive: أنْ، لن، كي، إذن (and أنْ suppressed after other words); their g"
+     },
+     {
+      "id": "nahw:595",
+      "en": "Jussive particles",
+      "ar": "أحرف جزم المضارع",
+      "page": "The particles that make the imperfect verb jussive: لم، لمّا، لام الأمر، لا الناهية for one verb, إنْ and إذما for two; "
+     },
+     {
+      "id": "nahw:596",
+      "en": "Non-governing verb-specific particle",
+      "ar": "الحرف المختص بالفعل غير العامل",
+      "page": "A particle that enters only on verbs without changing their ending: قد, the future particles السين and سوف, the particle"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:227",
+   "ar": "التشريك في اللفظ والحكم",
+   "field": "question_en",
+   "before": "Conjunctions by what they share",
+   "after": "Conjunctions by what they make the conjoined share",
+   "why": "The conjunction itself shares nothing: التشريك is causative, the conjunction makes the conjoined (المعطوف) share with the word before it, which is what 9904's «ما يشرك المعطوف مع المعطوف عليه», this row's own criterion ('whether the conjoined shares …') and its kind pages ('make the follower share') say. 'share' kept; only the agent is set right, and 'the conjoined' is the criterion's own word for المعطوف. Accepted by the skeptic.",
+   "units": [
+    "p-027"
+   ],
+   "context": {
+    "id": "nahw:227",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > Types of words > Particle > Particle common to nouns and verbs > Conjunctions",
+    "node": {
+     "id": "nahw:227",
+     "en": "Scope of sharing",
+     "ar": "التشريك في اللفظ والحكم",
+     "type": "axis",
+     "page": "9904: «ما يشرك المعطوف مع المعطوف عليه مطلقا … وما يشرك لفظا فقط»; إمّا is added to the first list with the dispute over whether it is a conjunction at all."
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Scope of sharing",
+     "ar": "التشريك في اللفظ والحكم",
+     "question_en": "Conjunctions by what they share",
+     "question_ar": "حروف العطف باعتبار التشريك في اللفظ والحكم",
+     "criterion_en": "by whether the conjoined shares the ruling as well as the case",
+     "criterion_ar": "باعتبار التشريك في اللفظ والحكم"
+    },
+    "kinds": [
+     {
+      "id": "nahw:228",
+      "en": "Sharing inflection and ruling",
+      "ar": "ما يشرك لفظا وحكما",
+      "page": "Conjunctions that make the follower share the followed word's case and its ruling (9904, 356, 11825)."
+     },
+     {
+      "id": "nahw:229",
+      "en": "Sharing inflection only",
+      "ar": "ما يشرك لفظا فقط",
+      "page": "Conjunctions that make the follower share the followed word's case only (9904, 356, 11825)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:227",
+   "ar": "التشريك في اللفظ والحكم",
+   "field": "criterion_en",
+   "before": "by whether the conjoined shares the ruling as well as the case",
+   "after": "by whether the conjoined shares the ruling as well as the inflection",
+   "why": "اللفظ here is the inflectional form, and a conjoined verb shares a mood, not a case (لم يقم ويقعدْ: the second verb takes the jussive through the wāw), so 'case' is the narrower term. The two kinds beneath already say 'Sharing inflection and ruling' and 'Sharing inflection only'; the criterion now names the notion as they do. Accepted by the skeptic (example corrected as the skeptic noted).",
+   "units": [
+    "p-027"
+   ],
+   "context": {
+    "id": "nahw:227",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > Types of words > Particle > Particle common to nouns and verbs > Conjunctions",
+    "node": {
+     "id": "nahw:227",
+     "en": "Scope of sharing",
+     "ar": "التشريك في اللفظ والحكم",
+     "type": "axis",
+     "page": "9904: «ما يشرك المعطوف مع المعطوف عليه مطلقا … وما يشرك لفظا فقط»; إمّا is added to the first list with the dispute over whether it is a conjunction at all."
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Scope of sharing",
+     "ar": "التشريك في اللفظ والحكم",
+     "question_en": "Conjunctions by what they share",
+     "question_ar": "حروف العطف باعتبار التشريك في اللفظ والحكم",
+     "criterion_en": "by whether the conjoined shares the ruling as well as the case",
+     "criterion_ar": "باعتبار التشريك في اللفظ والحكم"
+    },
+    "kinds": [
+     {
+      "id": "nahw:228",
+      "en": "Sharing inflection and ruling",
+      "ar": "ما يشرك لفظا وحكما",
+      "page": "Conjunctions that make the follower share the followed word's case and its ruling (9904, 356, 11825)."
+     },
+     {
+      "id": "nahw:229",
+      "en": "Sharing inflection only",
+      "ar": "ما يشرك لفظا فقط",
+      "page": "Conjunctions that make the follower share the followed word's case only (9904, 356, 11825)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:230",
+   "ar": "معاني حروف العطف",
+   "field": "question_en",
+   "before": "Conjunctions one by one, with each one's meanings",
+   "after": "Conjunctions one by one, with each conjunction's meanings",
+   "why": "'one' used as a vague noun; it stands for the conjunction, which the heading ('Each conjunction and its meanings') and the criterion ('by the individual conjunction') name outright. The same fix the preposition statement of unit p-026 received. 'one by one' stays: an idiom for individually, not a vague noun. Accepted by the skeptic.",
+   "units": [
+    "p-027"
+   ],
+   "context": {
+    "id": "nahw:230",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > Types of words > Particle > Particle common to nouns and verbs > Conjunctions",
+    "node": {
+     "id": "nahw:230",
+     "en": "Each conjunction and its meanings",
+     "ar": "معاني حروف العطف",
+     "type": "axis",
+     "page": "11376 lists nine conjunctions each with its meaning (الواو لمطلق الجمع، الفاء للترتيب والتعقيب، ثم للترتيب والتراخي، حتى للغاية …); the per-particle ids sit on the two lists of the sibling axis."
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Each conjunction and its meanings",
+     "ar": "معاني حروف العطف",
+     "question_en": "Conjunctions one by one, with each one's meanings",
+     "question_ar": "حروف العطف باعتبار لفظ الحرف ومعانيه",
+     "criterion_en": "by the individual conjunction and the meaning the books give it",
+     "criterion_ar": "باعتبار أفراد حروف العطف ومعنى كل حرف"
+    },
+    "kinds": [
+     {
+      "id": "nahw:231",
+      "en": "The wāw",
+      "ar": "الواو",
+      "page": "مطلق الجمع (no order, no delay). When the wāw is نص في المعية (كل رجل وضيعته) it still conjoins, and the subject's predi"
+     },
+     {
+      "id": "nahw:232",
+      "en": "The fāʾ",
+      "ar": "الفاء",
+      "page": "الترتيب والتعقيب; فاء الفصيحة discloses an deleted clause."
+     },
+     {
+      "id": "nahw:233",
+      "en": "Thumma",
+      "ar": "ثم",
+      "page": "الترتيب والتراخي."
+     },
+     {
+      "id": "nahw:234",
+      "en": "Ḥattā",
+      "ar": "حتى",
+      "page": "الغاية; the follower is a part of the followed word."
+     },
+     {
+      "id": "nahw:235",
+      "en": "Am",
+      "ar": "أم",
+      "page": "المتصلة (after همزة التسوية or the hamza asking for specification) and المنقطعة (الإضراب)."
+     },
+     {
+      "id": "nahw:236",
+      "en": "aw",
+      "ar": "أو",
+      "page": "Its meanings (six in 11825): الشك، الإبهام، التخيير، الإباحة، التقسيم، الإضراب."
+     },
+     {
+      "id": "nahw:237",
+      "en": "bal",
+      "ar": "بل",
+      "page": "الإضراب."
+     },
+     {
+      "id": "nahw:238",
+      "en": "lā",
+      "ar": "لا",
+      "page": "نفي الحكم عن المعطوف."
+     },
+     {
+      "id": "nahw:239",
+      "en": "lākin",
+      "ar": "لكن",
+      "page": "الاستدراك after a negation."
+     },
+     {
+      "id": "nahw:564",
+      "en": "immā",
+      "ar": "إمّا",
+      "page": "The second إمّا (إمّا زيدٌ وإمّا عمرو), like أو in meaning: choice, permission, doubt, vagueness. Most grammarians count"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:241",
+   "ar": "أحرف النفي المشتركة",
+   "field": "question_en",
+   "before": "Negative particles common to nouns and verbs, one by one, with each one's meanings",
+   "after": "Negative particles common to nouns and verbs, one by one, with each particle's meanings",
+   "why": "'one' used as a vague noun; it stands for the particle, which the heading ('Each particle and its meanings') and the criterion ('By the individual particle') name outright. Same pattern as nahw:230 and unit p-026. 'one by one' stays. Accepted by the skeptic.",
+   "units": [
+    "p-027"
+   ],
+   "context": {
+    "id": "nahw:241",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > Types of words > Particle > Particle common to nouns and verbs",
+    "node": {
+     "id": "nahw:241",
+     "en": "Negative particles common to nouns and verbs",
+     "ar": "أحرف النفي المشتركة",
+     "type": "kind",
+     "page": "ما، لا، إنْ، لات enter on both noun and verb (3284's أحرف النفي as one family: id احرف-نفي here); each has its page below; the same four, when they govern like ليس, are المشبهات بليس under النواسخ. The verb-only negators لم، لمّا، لن are under المختص بالأفعال.",
+     "division_en": "Each particle and its meanings"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Each particle and its meanings",
+     "ar": "معاني أحرف النفي",
+     "question_en": "Negative particles common to nouns and verbs, one by one, with each one's meanings",
+     "question_ar": "أحرف النفي المشتركة باعتبار لفظ الحرف ومعانيه",
+     "criterion_en": "By the individual particle and its meanings",
+     "criterion_ar": "باعتبار أفراد أحرف النفي المشتركة ومعنى كل حرف"
+    },
+    "kinds": [
+     {
+      "id": "nahw:243",
+      "en": "Negative mā",
+      "ar": "ما النافية",
+      "page": "ما as a negator of past and present, on nouns and verbs; when it governs like ليس it is المشبهات بليس (ref); also the مع"
+     },
+     {
+      "id": "nahw:244",
+      "en": "Negative lā",
+      "ar": "لا النافية",
+      "page": "لا negating the verb (future, or past when repeated) and the noun; when it governs like ليس or negates the genus it is u"
+     },
+     {
+      "id": "nahw:245",
+      "en": "Negative in",
+      "ar": "إنْ النافية",
+      "page": "إنْ as a negator (إن الكافرون إلا في غرور); its government like ليس is under المشبهات بليس."
+     },
+     {
+      "id": "nahw:246",
+      "en": "Negative lāta",
+      "ar": "لات",
+      "page": "لات negating time-nouns (ولات حين مناص); always governs like ليس with one of its two nouns omitted."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:607",
+   "ar": "الكلمة الإعرابية (الكلمة في الجملة)",
+   "field": "question_en",
+   "before": "The word in the sentence it enters, classified two ways: by its place in the predication, and by whether its inflection is its own or taken from the word before it",
+   "after": "The word in the sentence it enters, classified in two respects: by its role in the predication, and by whether its inflection is its own or taken from the word before it",
+   "why": "Two vague words. 'ways': each row of the map is a classification with a criterion, so the word is classified by two criteria (the rendering units p-002 and p-024 chose for the same phrase). 'place': موقعها من الإسناد (pillar, complement, tool) is the classification the user fixed as 'Role in building the sentence', the very heading of the row nahw:252 this statement introduces, and the user rendered 'a word's place in the sentence' as 'each word's role in the sentence'; so the exact word is 'role'. My proposal's 'position' is withdrawn, as the skeptic objected: the user assigned 'position' to محل من الإعراب ('Inflectional position'), a different notion, and 'position in the predication' would name one notion two ways within the same rows. || Same formula as irab:406: one rendering of 'classified N ways' across the map. p-027's 'role' swaps stand.",
+   "units": [
+    "p-027",
+    "unify"
+   ],
+   "context": {
+    "id": "nahw:607",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word",
+    "node": {
+     "id": "nahw:607",
+     "en": "How words act in a sentence",
+     "ar": "الكلمة الإعرابية (الكلمة في الجملة)",
+     "type": "axis",
+     "page": "Both members hold of a word only once it stands among other words: alone, a word is a noun, a verb or a particle, but it is neither a pillar nor a follower. 'Role in building the sentence' places it in the predication; 'Inflectional dependence' asks whether its inflection is its own or its neighbour's (الجديع, p. 136: التابع هو الكلمة التي تتبع غيرها في إعرا"
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "How words act in a sentence",
+     "ar": "الكلمة الإعرابية (الكلمة في الجملة)",
+     "question_en": "The word in the sentence it enters, classified two ways: by its place in the predication, and by whether its inflection is its own or taken from the word before it",
+     "question_ar": "",
+     "criterion_en": "what is classified is the word by its standing among the other words of the sentence it enters, not by what it signifies in itself: by its place in the predication (essential element, non-essential element, function word) and by whether it takes its inflection in its own right or as a follower of the word before it (followed word, follower)",
+     "criterion_ar": "ما يُقسَّم هنا هو الكلمة باعتبار موقعها من الجملة التي تدخلها وعلاقتها بما حولها، لا باعتبار معناها في نفسها: فتنقسم باعتبار موقعها من الإسناد (عمدة وفضلة وأداة)، وباعتبار إعرابها أصالةً أو تبعًا لما قبلها (متبوع وتابع)"
+    },
+    "kinds": [
+     {
+      "id": "nahw:252",
+      "en": "Role in building the sentence",
+      "ar": "العمدة والفضلة والأداة",
+      "page": "3284: «الكلمة الإعرابية أربعة أقسام مسند، ومسند إليه، وفضلة وأداة» and «ويسمى كل منهما عمدة، لأنه ركن الكلام»; 121373 or"
+     },
+     {
+      "id": "nahw:420",
+      "en": "Inflectional dependence",
+      "ar": "التابع والمتبوع",
+      "page": "Inferred from the books' definition of التابع («ما يتبع ما قبله في الإعراب»); the books treat التوابع as a separate باب "
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:607",
+   "ar": "الكلمة الإعرابية (الكلمة في الجملة)",
+   "field": "criterion_en",
+   "before": "what is classified is the word by its standing among the other words of the sentence it enters, not by what it signifies in itself: by its place in the predication (essential element, non-essential element, function word) and by whether it takes its inflection in its own right or as a follower of the word before it (followed word, follower)",
+   "after": "what is classified is the word by its standing among the other words of the sentence it enters, not by what it signifies in itself: by its role in the predication (essential element, non-essential element, function word) and by whether it takes its inflection in its own right or as a follower of the word before it (followed word, follower)",
+   "why": "'place' → 'role' (موقعها من الإسناد), the user's fixed word for this classification ('Role in building the sentence', 'each word's role in the sentence'), named the same way as in the statement above and in the row nahw:252 beneath; 'position' withdrawn for the reason given on the statement (reserved for محل من الإعراب). 'standing' stays as the umbrella for the Arabic's two words, موقعها وعلاقتها بما حولها.",
+   "units": [
+    "p-027"
+   ],
+   "context": {
+    "id": "nahw:607",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word",
+    "node": {
+     "id": "nahw:607",
+     "en": "How words act in a sentence",
+     "ar": "الكلمة الإعرابية (الكلمة في الجملة)",
+     "type": "axis",
+     "page": "Both members hold of a word only once it stands among other words: alone, a word is a noun, a verb or a particle, but it is neither a pillar nor a follower. 'Role in building the sentence' places it in the predication; 'Inflectional dependence' asks whether its inflection is its own or its neighbour's (الجديع, p. 136: التابع هو الكلمة التي تتبع غيرها في إعرا"
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "How words act in a sentence",
+     "ar": "الكلمة الإعرابية (الكلمة في الجملة)",
+     "question_en": "The word in the sentence it enters, classified two ways: by its place in the predication, and by whether its inflection is its own or taken from the word before it",
+     "question_ar": "",
+     "criterion_en": "what is classified is the word by its standing among the other words of the sentence it enters, not by what it signifies in itself: by its place in the predication (essential element, non-essential element, function word) and by whether it takes its inflection in its own right or as a follower of the word before it (followed word, follower)",
+     "criterion_ar": "ما يُقسَّم هنا هو الكلمة باعتبار موقعها من الجملة التي تدخلها وعلاقتها بما حولها، لا باعتبار معناها في نفسها: فتنقسم باعتبار موقعها من الإسناد (عمدة وفضلة وأداة)، وباعتبار إعرابها أصالةً أو تبعًا لما قبلها (متبوع وتابع)"
+    },
+    "kinds": [
+     {
+      "id": "nahw:252",
+      "en": "Role in building the sentence",
+      "ar": "العمدة والفضلة والأداة",
+      "page": "3284: «الكلمة الإعرابية أربعة أقسام مسند، ومسند إليه، وفضلة وأداة» and «ويسمى كل منهما عمدة، لأنه ركن الكلام»; 121373 or"
+     },
+     {
+      "id": "nahw:420",
+      "en": "Inflectional dependence",
+      "ar": "التابع والمتبوع",
+      "page": "Inferred from the books' definition of التابع («ما يتبع ما قبله في الإعراب»); the books treat التوابع as a separate باب "
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:252",
+   "ar": "العمدة والفضلة والأداة",
+   "field": "question_en",
+   "before": "Words by their place in predication",
+   "after": "Words by their role in predication",
+   "why": "'place' is the vague word; موقعها من الإسناد is the word's role in the predication, named as this row's own fixed heading 'Role in building the sentence' names it and as the parent row nahw:607 now does. 'position' withdrawn (the user's word for محل من الإعراب). One word swapped, the rest kept.",
+   "units": [
+    "p-027"
+   ],
+   "context": {
+    "id": "nahw:252",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence",
+    "node": {
+     "id": "nahw:252",
+     "en": "Role in building the sentence",
+     "ar": "العمدة والفضلة والأداة",
+     "type": "axis",
+     "page": "3284: «الكلمة الإعرابية أربعة أقسام مسند، ومسند إليه، وفضلة وأداة» and «ويسمى كل منهما عمدة، لأنه ركن الكلام»; 121373 orders its chapters العمد / الفضلات. The follower (التابع) is not a place in the predication (a تابع of a مسند إليه shares its standing), so the books' باب التوابع is hung on a second axis beside this one."
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Role in building the sentence",
+     "ar": "العمدة والفضلة والأداة",
+     "question_en": "Words by their place in predication",
+     "question_ar": "الكلمة باعتبار موقعها من الإسناد",
+     "criterion_en": "by its place in the predication: pillar (predicate or predicated-of), complement, or connective tool",
+     "criterion_ar": "باعتبار موقعها من الإسناد: عمدة (مسند أو مسند إليه) أو فضلة أو أداة"
+    },
+    "kinds": [
+     {
+      "id": "nahw:253",
+      "en": "Essential element",
+      "ar": "العمدة",
+      "page": "The two pillars of speech, المسند and المسند إليه (3284: «ويسمى كل منهما عمدة، لأنه ركن الكلام. فلا يستغنى عنه بحال من ا"
+     },
+     {
+      "id": "nahw:283",
+      "en": "Non-essential element",
+      "ar": "الفضلة",
+      "page": "3284: «الفضلة هي اسم يذكر لتتميم معنى الجملة، وليس أحد ركنيها … وحكمها أنها منصوبة دائما حيثما وقعت» (restricted to the "
+     },
+     {
+      "id": "nahw:398",
+      "en": "Function word",
+      "ar": "الأداة",
+      "page": "3284's fourth part of الكلمة الإعرابية: «الأداة كلمة تكون رابطة بين جزءي الجملة، أو بينهما وبين الفضلة، أو بين جملتين». "
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:252",
+   "ar": "العمدة والفضلة والأداة",
+   "field": "criterion_en",
+   "before": "by its place in the predication: pillar (predicate or predicated-of), complement, or connective tool",
+   "after": "by its role in the predication: essential element (predicate term or subject term), non-essential element, or function word",
+   "why": "'place' → 'role' (موقعها من الإسناد), as in this row's fixed heading, its statement and the parent row; 'position' withdrawn. 'pillar', 'complement' and 'connective tool' stay: they are the map's own words for عمدة, فضلة and أداة (p-012 'Accusative complements', p-035 'Exception by its tool', p-036 'a pillar's or a complement's place'). || p-027 kept 'pillar', 'complement' and 'connective tool' as the map's words for عمدة, فضلة and أداة, but the later finals applied the glossary against each: p-028 changed 'Pillars by side of predication' to 'Essential elements …' ('pillar' rejected for العمدة; 'pillar' is ركن) and 'Predicated-of' to 'Subject term' (the glossary's المسند إليه, المسند being 'Predicate term'), p-029 changed 'Complements by kind' to 'Non-essential elements …' ('complement' rejected: in English a complement is required), and p-034 and p-036 replaced 'tool' by 'function word' / 'words'. The criterion now names the three kinds beneath it as they are named (Essential element, Non-essential element, Function word) and the two pillars as nahw:253's kinds are named; the parent statement nahw:607 (p-027) already says '(essential element, non-essential element, function word)'.",
+   "units": [
+    "p-027",
+    "unify"
+   ],
+   "context": {
+    "id": "nahw:252",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence",
+    "node": {
+     "id": "nahw:252",
+     "en": "Role in building the sentence",
+     "ar": "العمدة والفضلة والأداة",
+     "type": "axis",
+     "page": "3284: «الكلمة الإعرابية أربعة أقسام مسند، ومسند إليه، وفضلة وأداة» and «ويسمى كل منهما عمدة، لأنه ركن الكلام»; 121373 orders its chapters العمد / الفضلات. The follower (التابع) is not a place in the predication (a تابع of a مسند إليه shares its standing), so the books' باب التوابع is hung on a second axis beside this one."
+    },
+    "row": "classification row",
+    "heading": {
+     "en": "Role in building the sentence",
+     "ar": "العمدة والفضلة والأداة",
+     "question_en": "Words by their place in predication",
+     "question_ar": "الكلمة باعتبار موقعها من الإسناد",
+     "criterion_en": "by its place in the predication: pillar (predicate or predicated-of), complement, or connective tool",
+     "criterion_ar": "باعتبار موقعها من الإسناد: عمدة (مسند أو مسند إليه) أو فضلة أو أداة"
+    },
+    "kinds": [
+     {
+      "id": "nahw:253",
+      "en": "Essential element",
+      "ar": "العمدة",
+      "page": "The two pillars of speech, المسند and المسند إليه (3284: «ويسمى كل منهما عمدة، لأنه ركن الكلام. فلا يستغنى عنه بحال من ا"
+     },
+     {
+      "id": "nahw:283",
+      "en": "Non-essential element",
+      "ar": "الفضلة",
+      "page": "3284: «الفضلة هي اسم يذكر لتتميم معنى الجملة، وليس أحد ركنيها … وحكمها أنها منصوبة دائما حيثما وقعت» (restricted to the "
+     },
+     {
+      "id": "nahw:398",
+      "en": "Function word",
+      "ar": "الأداة",
+      "page": "3284's fourth part of الكلمة الإعرابية: «الأداة كلمة تكون رابطة بين جزءي الجملة، أو بينهما وبين الفضلة، أو بين جملتين». "
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:253",
+   "ar": "العمدة",
+   "field": "question_en",
+   "before": "Pillars by side of predication",
+   "after": "Essential elements by side of predication",
+   "why": "Added on the skeptic's finding. question_ar is العمدة باعتبار طرفي الإسناد: its subject is العمدة, whose glossary name is 'Essential element', with 'pillar' recorded as rejected; in the map 'pillar' is the English of ركن (the fixed 'Opening pillar', 'the first of its two pillars'), and the page's ركن الكلام is the reason the two are called عمدة, not their name. The statement now pluralizes its node as its sisters do ('Doers by form', 'Subject terms by kind', and p-029's 'Non-essential elements by relation to the verb or sentence').",
+   "units": [
+    "p-028"
+   ],
+   "context": {
+    "id": "nahw:253",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence",
+    "node": {
+     "id": "nahw:253",
+     "en": "Essential element",
+     "ar": "العمدة",
+     "type": "kind",
+     "page": "The two pillars of speech, المسند and المسند إليه (3284: «ويسمى كل منهما عمدة، لأنه ركن الكلام. فلا يستغنى عنه بحال من الأحوال»; 121373's chapter العمد).",
+     "division_en": "Side of the predication"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Side of the predication",
+     "ar": "المسند والمسند إليه",
+     "question_en": "Pillars by side of predication",
+     "question_ar": "العمدة باعتبار طرفي الإسناد",
+     "criterion_en": "by which side of the predication it is",
+     "criterion_ar": "باعتبار كونه مسندا إليه أو مسندا"
+    },
+    "kinds": [
+     {
+      "id": "nahw:255",
+      "en": "Subject term",
+      "ar": "المسند إليه",
+      "page": "The part spoken about; 3284's seven kinds are the kinds here."
+     },
+     {
+      "id": "nahw:271",
+      "en": "Predicate term",
+      "ar": "المسند",
+      "page": "The part said about the other; 3284's six kinds."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:255",
+   "ar": "المسند إليه",
+   "field": "criterion_en",
+   "before": "by the construction that gives it its rank: the verb (doer, deputy doer) or inception (subject)",
+   "after": "by the construction that makes it nominative: the verb (doer, deputy doer) or inception (subject)",
+   "why": "الباب الذي يرفعه: يرفعه is 'makes it nominative', the active voice of the standard phrase 'made nominative' (رفع), which the map already uses ('Word made nominative by an abrogator'). 'Rank' renders رتبة, the order of doer and object (رتبة الفاعل والمفعول on the Doer page), so the old word was wrong, not only vague. Skeptic accepted.",
+   "units": [
+    "p-028"
+   ],
+   "context": {
+    "id": "nahw:255",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Essential element",
+    "node": {
+     "id": "nahw:255",
+     "en": "Subject term",
+     "ar": "المسند إليه",
+     "type": "kind",
+     "page": "The part spoken about; 3284's seven kinds are the kinds here.",
+     "division_en": "Governing construction"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Governing construction",
+     "ar": "أقسام المسند إليه",
+     "question_en": "Predicated-of by kind",
+     "question_ar": "المسند إليه باعتبار نوعه",
+     "criterion_en": "by the construction that gives it its rank: the verb (doer, deputy doer) or inception (subject)",
+     "criterion_ar": "باعتبار الباب الذي يرفعه: الفعل (الفاعل ونائبه) أو الابتداء (المبتدأ)"
+    },
+    "kinds": [
+     {
+      "id": "nahw:257",
+      "en": "Doer",
+      "ar": "الفاعل",
+      "page": "What the verb (or its like) is predicated of; its rules (التأخير عن المسند، لا بد منه، توحيد الفعل، تأنيث الفعل له), ترت"
+     },
+     {
+      "id": "nahw:262",
+      "en": "Deputy doer",
+      "ar": "نائب الفاعل",
+      "page": "What may replace the doer (المفعول به، الظرف، المصدر، الجار والمجرور) and in what order. The books' list of what may sta"
+     },
+     {
+      "id": "nahw:264",
+      "en": "Subject",
+      "ar": "المبتدأ",
+      "page": "The noun stripped of overt governors that the sentence is about; مسوغات الابتداء بالنكرة, its rules, التقديم والتأخير, ا"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:255",
+   "ar": "المسند إليه",
+   "field": "question_en",
+   "before": "Predicated-of by kind",
+   "after": "Subject terms by governing construction",
+   "why": "المسند إليه is 'Subject term', the glossary's name, the node's own name and its name under Essential element; 'Predicated-of' as a bare noun names the same notion a second way and only gestures at it (its only use in the units). 'By kind' renders نوعه; the shape follows 'Doers by form'. Skeptic accepted. || p-028's new statement kept 'by kind', which the finals of p-022, p-023, p-029, p-031 and p-036 ruled names no criterion (every classification sorts into kinds) and replaced with each row's heading words ('Objects by relation to the verb', 'Vocatives by form and definiteness', 'Governing derivatives by the meaning denoted'); p-029 flagged this row to move in step. This row's heading is 'Governing construction' and its criterion 'by the construction that makes it nominative', so the statement takes the heading's words; p-028's 'Subject terms' stands.",
+   "units": [
+    "p-028",
+    "unify"
+   ],
+   "context": {
+    "id": "nahw:255",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Essential element",
+    "node": {
+     "id": "nahw:255",
+     "en": "Subject term",
+     "ar": "المسند إليه",
+     "type": "kind",
+     "page": "The part spoken about; 3284's seven kinds are the kinds here.",
+     "division_en": "Governing construction"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Governing construction",
+     "ar": "أقسام المسند إليه",
+     "question_en": "Predicated-of by kind",
+     "question_ar": "المسند إليه باعتبار نوعه",
+     "criterion_en": "by the construction that gives it its rank: the verb (doer, deputy doer) or inception (subject)",
+     "criterion_ar": "باعتبار الباب الذي يرفعه: الفعل (الفاعل ونائبه) أو الابتداء (المبتدأ)"
+    },
+    "kinds": [
+     {
+      "id": "nahw:257",
+      "en": "Doer",
+      "ar": "الفاعل",
+      "page": "What the verb (or its like) is predicated of; its rules (التأخير عن المسند، لا بد منه، توحيد الفعل، تأنيث الفعل له), ترت"
+     },
+     {
+      "id": "nahw:262",
+      "en": "Deputy doer",
+      "ar": "نائب الفاعل",
+      "page": "What may replace the doer (المفعول به، الظرف، المصدر، الجار والمجرور) and in what order. The books' list of what may sta"
+     },
+     {
+      "id": "nahw:264",
+      "en": "Subject",
+      "ar": "المبتدأ",
+      "page": "The noun stripped of overt governors that the sentence is about; مسوغات الابتداء بالنكرة, its rules, التقديم والتأخير, ا"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:257",
+   "ar": "الفاعل",
+   "field": "criterion_en",
+   "before": "by whether the doer is an overt noun, a pronoun, or a clause interpreted as a noun",
+   "after": "by whether the doer is an explicit noun, a pronoun, or a clause interpreted as a verbal noun",
+   "why": "criterion_ar says اسما صريحا: the glossary fixes الصريح = 'explicit' and الظاهر = 'overt', so 'overt noun' was the wrong term (and inexact against 'pronoun', since an overt pronoun, ضمير بارز, exists); 'explicit noun' is the kind's own word ('Explicit-noun doer'). المؤول is interpreted as a مصدر (المصدر المؤول), which the kind and its page call 'verbal noun'; 'a noun' only gestured at it. Skeptic accepted.",
+   "units": [
+    "p-028"
+   ],
+   "context": {
+    "id": "nahw:257",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Essential element > Subject term",
+    "node": {
+     "id": "nahw:257",
+     "en": "Doer",
+     "ar": "الفاعل",
+     "type": "kind",
+     "page": "What the verb (or its like) is predicated of; its rules (التأخير عن المسند، لا بد منه، توحيد الفعل، تأنيث الفعل له), ترتيب الفاعل والمفعول; the nominative is the inflection outline's. Page section أحكام الفاعل: رتبة الفاعل والمفعول (the doer follows its verb; when the object must come between them, e.g. when the doer carries a pronoun referring to the object",
+     "division_en": "Form"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Form",
+     "ar": "أقسام الفاعل",
+     "question_en": "Doers by form",
+     "question_ar": "الفاعل باعتبار الظهور والإضمار والتأويل",
+     "criterion_en": "by whether the doer is an overt noun, a pronoun, or a clause interpreted as a noun",
+     "criterion_ar": "باعتبار كونه اسما صريحا أو ضميرا أو مؤولا"
+    },
+    "kinds": [
+     {
+      "id": "nahw:259",
+      "en": "Explicit-noun doer",
+      "ar": "الفاعل الاسم الصريح",
+      "page": "An explicit noun as doer (قام زيدٌ)."
+     },
+     {
+      "id": "nahw:260",
+      "en": "Pronoun doer",
+      "ar": "الفاعل الضمير",
+      "page": "The doer that is a pronoun, overt (تاء الفاعل، ألف الاثنين، واو الجماعة، نون النسوة، ياء المخاطبة, 11371's twelve forms)"
+     },
+     {
+      "id": "nahw:261",
+      "en": "Doer that is a clause read as a verbal noun",
+      "ar": "الفاعل المؤول",
+      "page": "أنْ أو أنّ وما بعدها interpreted as a verbal noun in doer position (يسرني أن تقوم)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:262",
+   "ar": "نائب الفاعل",
+   "field": "question_en",
+   "before": "The deputy doer by what stands as deputy",
+   "after": "The deputy doer by which element deputizes for the doer",
+   "why": "'stands as deputy' is a periphrasis of ينوب عن الفاعل with the everyday 'stands'; 'deputizes for the doer' is the heading's own verb ('What deputizes for the doer', the map's wording), and 'which element' says what is asked, the criterion's own opening. Heading, statement and criterion now name the notion alike. Skeptic accepted.",
+   "units": [
+    "p-028"
+   ],
+   "context": {
+    "id": "nahw:262",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Single word > How words act in a sentence > Role in building the sentence > Essential element > Subject term",
+    "node": {
+     "id": "nahw:262",
+     "en": "Deputy doer",
+     "ar": "نائب الفاعل",
+     "type": "kind",
+     "page": "What may replace the doer (المفعول به، الظرف، المصدر، الجار والمجرور) and in what order. The books' list of what may stand as deputy doer when the verb is passive (Alfiyya: «وقابل من ظرف أو من مصدر أو حرف جر بنيابة حري»): the direct object first, then the verbal noun, the adverb and the prepositional phrase, each under its conditions (مختص، متصرف).",
+     "division_en": "What deputizes for the doer"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "What deputizes for the doer",
+     "ar": "ما ينوب عن الفاعل",
+     "question_en": "The deputy doer by what stands as deputy",
+     "question_ar": null,
+     "criterion_en": "which element stands as deputy when the verb is passive: the direct object, the verbal noun, the adverb, or the prepositional phrase (Alfiyya: وقابل من ظرف أو من مصدر أو حرف جر بنيابة حري)",
+     "criterion_ar": "المفعول به، أو المصدر، أو الظرف، أو الجار والمجرور"
+    },
+    "kinds": [
+     {
+      "id": "nahw:603",
+      "en": "Direct object as deputy doer",
+      "ar": "المفعول به نائباً عن الفاعل",
+      "page": "The first choice when the verb has one: it takes the doer's place and its nominative (3284, 11825)."
+     },
+     {
+      "id": "nahw:604",
+      "en": "Verbal noun as deputy doer",
+      "ar": "المصدر نائباً عن الفاعل",
+      "page": "On condition that it is specific (مختص) and versatile (متصرف): سِيرَ سيرٌ حسنٌ (3284, 11825)."
+     },
+     {
+      "id": "nahw:605",
+      "en": "Adverb as deputy doer",
+      "ar": "الظرف نائباً عن الفاعل",
+      "page": "On condition that it is specific and versatile: صِيمَ يومُ الخميس (3284, 11825)."
+     },
+     {
+      "id": "nahw:606",
+      "en": "Prepositional phrase as deputy doer",
+      "ar": "الجار والمجرور نائباً عن الفاعل",
+      "page": "The phrase stands in the deputy doer's position: مُرَّ بزيدٍ; its conditions on its page (3284, 11825)."
+     }
+    ]
+   }
+  }
+ ]
+}

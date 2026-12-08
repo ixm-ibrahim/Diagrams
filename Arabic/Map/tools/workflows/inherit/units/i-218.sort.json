@@ -1,0 +1,47 @@
+{
+ "unit": "i-218",
+ "owner": "nahw:341",
+ "moves": [
+  {
+   "ruling": "وجوب-واو-حال",
+   "from": "nahw:341",
+   "to": "nahw:344",
+   "action": "push",
+   "why": "The wāw of the ḥāl is the linker that introduces the ḥāl clause; its three obligatory cases (nominal clause, past clause, clause without a pronoun) are all clause types. A single-word or quasi-sentence ḥāl never takes واو الحال, so the condition applies to the clausal kind alone."
+  },
+  {
+   "ruling": "امتناع-واو-حال",
+   "from": "nahw:341",
+   "to": "nahw:344",
+   "action": "push",
+   "why": "Every one of its seven cases is a sentence type (clause after a conjunction, confirming clause, past after إلا, past with أو, imperfect negated by لا or ما, affirmative imperfect). It is the rule of the ḥāl clause; the clausal kind already carries Ibn ʿAqīl's statement of the same seven cases."
+  },
+  {
+   "ruling": "جواز-واو-حال-وتركها",
+   "from": "nahw:341",
+   "to": "nahw:344",
+   "action": "push",
+   "why": "Its wording names the kind: \"يجوز أن تقترن الجملة بواو الحال\". Only the clause can take or drop the wāw."
+  },
+  {
+   "ruling": "ما-يمتنع-اقترانه-بالواو-من-جمل-حاليه",
+   "from": "nahw:344",
+   "to": "nahw:344",
+   "same_as": "امتناع-واو-حال",
+   "action": "merge",
+   "why": "Same content in another book's words: the seven ḥāl clauses that may not be joined by the wāw (7 cases, 1 book) restates امتناع-واو-حال, which lists the same seven cases by name (7 cases, 2 books). The fuller entry is kept and is pushed to nahw:344 in this same sort, so the merged ruling ends up on the node it already sat on."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The linker rulings presuppose the form division. The wāw rulings now on the clausal kind, together with its own 'link' (الرابط), 'the wāw and the pronoun' and the third condition of the ḥāl clause (أن تكون مرتبطة), only make sense for a ḥāl that is a clause: a single word has no linker. So any classification of the owner by its linker (wāw alone, pronoun alone, both) belongs beneath nahw:344, not on nahw:341, although the owner's page lists الرابط وواو الحال among its own topics."
+  },
+  {
+   "note": "The owner's conditions 'derived rather than non-derived' (listed-ان-تكون-مشتقه-لا-جامده, listed-مشتق) and 'indefinite rather than definite' (تنكير-حال, listed-ان-تكون-نكره-لا-معرفه) describe a single word: derivedness and definiteness are properties of a noun, and the books say a clause or quasi-sentence satisfies them only by interpretation (في تأويل المشتق / النكرة). The owner's derived-vs-non-derived axis (الاشتقاق والجمود) therefore in fact sorts the single-word ḥāl (the non-derived cases 'يدا بيد', 'كرّ أسدا', 'خاتمك حديدا' are all single words) and would belong beneath nahw:343; I left the conditions on the owner because their wording names no kind."
+  },
+  {
+   "note": "The wāw rulings on the clausal kind (the seven forbidden cases, the three obligatory cases, and ذات-واو-بعدها-مضارع) sort the ḥāl clause by its own type: nominal or verbal, past or imperfect, affirmative or negated. That is a classification of nahw:344 itself (the clause by its predicate and polarity) which the kind does not yet show; its page points the clause's position to the inflection outline, but these cases hang on the clause's type, not its position."
+  }
+ ],
+ "stays": 38
+}

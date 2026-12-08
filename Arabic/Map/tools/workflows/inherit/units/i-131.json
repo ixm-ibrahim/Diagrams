@@ -1,0 +1,91 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:399",
+  "en": "Meeting of two vowelless letters",
+  "ar": "التقاء الساكنين",
+  "type": "kind",
+  "page": "Two vowelless letters may meet only in pause, in a doubled letter preceded by a soft letter in one word (خويصّة، الضالّين), and in letter-names (ميم، عين); otherwise it must be resolved by dropping the first if it is a long vowel (قُل، بِع، لم يخف) or vowelling it, with kasra by default, ḍamma for a cause (plural mīm, مذ) and fatḥa for a cause (الم",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:399",
+  "en": "Ruling on the meeting",
+  "ar": "حكم التقاء الساكنين",
+  "question_en": "Two vowelless letters by whether the meeting is tolerated",
+  "criterion_en": "whether the meeting is tolerated (على حده) or must be resolved"
+ },
+ "kinds": [
+  {
+   "id": "sarf:401",
+   "en": "Tolerated meeting of two vowelless letters",
+   "ar": "المغتفر منه (التقاء الساكنين على حده)",
+   "type": "kind",
+   "page": "In pause absolutely; in a doubled letter after a soft letter within one word; in letter-names and words recited in sequence.",
+   "rulings": []
+  },
+  {
+   "id": "sarf:402",
+   "en": "Meeting of two vowelless letters that must be resolved",
+   "ar": "ما يجب التخلص منه",
+   "type": "kind",
+   "page": "By deletion of the first when it is a long vowel, otherwise by vowelling it: kasra as the base, ḍamma and fatḥa for a cause.",
+   "rulings": [
+    {
+     "id": "كسر-اصل-في-تحريك-للساكنين",
+     "en": "Kasra as the original vowel when two vowelless letters meet",
+     "ar": "الْكسر الأَصْل فِي التحريك للساكنين",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وَالْأَصْل فِي التحريك كسر فَمَتَى خُولِفَ فالخلف لعَارض أَتَى كضم مِيم الْجمع أَو مذ ملزما وَفتح مِيم الله كي يفخما وسوغ ضم حَيْثُ ضم أصلا فِي لفظ ثَان بعده تحصلا",
+     "definition_en": "The default vowel is kasra; any departure is due to an accidental cause, like ḍamma of the plural mīm or mudh, fatḥa of the mīm of Allāh for emphasis; ḍamma is allowed where a radical ḍamma follows in the next word.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-ضم",
+     "en": "Ḍamma",
+     "ar": "الضم",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-فتح",
+     "en": "Fatḥa",
+     "ar": "الفتح",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-كسر",
+     "en": "Kasra",
+     "ar": "الكسر",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 4,
+ "unit": "i-131"
+}

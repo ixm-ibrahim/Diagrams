@@ -1,0 +1,363 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:255",
+  "en": "Kāna and its sisters",
+  "ar": "كان وأخواتها",
+  "type": "kind",
+  "page": "كان وأخواتها: their government (رفع الاسم ونصب الخبر), the government of their conjugated forms (عمل تصاريف كان وأخواتها), and two axes: whether the verb needs a predicate at all (الناقصة والتامة والزائدة) and under what condition it governs. Their meanings: syntax. Omission of كان while its government stands (حذف كان): with its noun after إنْ and ",
+  "rulings": [
+   {
+    "id": "غير-ماضي",
+    "en": "The non-perfect",
+    "ar": "غير الماضي",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "ما يتصرف من هذه الأفعال يعمل غير الماضي منه عمل الماضي وذلك هو المضارع نحو يكون زيد قائما والأمر نحو كونوا قوامين بالقسط واسم الفاعل نحو زيد كائن أخاك والمصدر كذلك",
+    "definition_en": "For the conjugable verbs, the non-perfect forms govern like the perfect: the imperfect, the imperative, the active participle, and likewise the verbal noun.",
+    "cases": 1,
+    "sub_rulings": 1,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "احكام-اسم-كان-وخبرها-في-تقديم-تاخير",
+    "en": "Word order of noun and predicate of kāna",
+    "ar": "أحكام اسم كان وخبرها في التقديم والتأخير",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "الأصلُ في الاسمِ أن يَليَ الفعلَ الناقصَ، ثمَّ يجيء بعدَه الخبرُ. وقد يُعكَسُ الأمرُ، فيُقدَّمُ الخبرُ على الاسمِ. ويجوزُ أن يتقدَّمَ الخبرُ عليها وعلى اسمها معًا، إلا ليسَ وما كان في أوَّلهِ ما",
+    "definition_en": "By default the noun follows the defective verb, then the predicate; this may be reversed, and the predicate may precede both verb and noun, except with laysa and verbs beginning with mā",
+    "cases": 0,
+    "sub_rulings": 2,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ايلاء-كان-معمول-خبرها",
+    "en": "Placing the predicate's governed word directly after kāna",
+    "ar": "إيلاء كان معمول خبرها",
+    "group": "rule",
+    "books": 2,
+    "definition_ar": "لا يجوز أن يلي كان وأخواتها معمول خبرها الذي ليس بظرف ولا جار ومجرور",
+    "definition_en": "The dependent of the predicate, unless an adverbial or a prepositional phrase, may not immediately follow kāna and its sisters.",
+    "cases": 0,
+    "sub_rulings": 1,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "زياده-باء-في-خبر-كان-وليس",
+    "en": "Redundant bāʾ in predicates of kāna and laysa",
+    "ar": "زيادة الباء في خبر كان وليس",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "تختصُّ ليسَ وكانَ بجوازِ زيادةِ الباء في خبريهما. أما كان فلا تزادُ الباءُ في خبرها إلاّ إذا سبقها نفيٌ أو نهيٌ",
+    "definition_en": "Laysa and kāna are distinguished by allowing a redundant bā' in their predicates; with kāna only when preceded by negation or prohibition",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ان-تحذف-مع-اسمها-ويبقي-خبر",
+    "en": "Kāna deleted with its noun, leaving the predicate",
+    "ar": "أن تحذف مع اسمها ويبقى الخبر",
+    "group": "rule",
+    "books": 2,
+    "definition_ar": "أحدها، وهو الأكثر: أن تحذف مع اسمها ويبقى الخبر، وكثر ذلك بعد إن ولو الشرطيتين",
+    "definition_en": "The first and most frequent: that it be omitted with its subject while the predicate remains; this is frequent after the conditional 'in' and 'law'.",
+    "cases": 0,
+    "sub_rulings": 1,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ان-تحذف-مع-خبرها-ويبقي-اسم",
+    "en": "Kāna deleted with its predicate, leaving the noun",
+    "ar": "أن تحذف مع خبرها ويبقى الاسم",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "الثاني: أن تحذف مع خبرها ويبقى الاسم، وهو ضعيف، ولهذا ضعف ولو تمر، وإن خير في الوجهين",
+    "definition_en": "The second: that it be omitted with its predicate while the subject remains; this is weak, hence 'wa-law tamrun' and 'in khayrun' are weak in both cases.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ان-تحذف-وحدها",
+    "en": "Kāna deleted alone",
+    "ar": "أن تحذف وحدها",
+    "group": "rule",
+    "books": 2,
+    "definition_ar": "أنها قد تُحذفُ وحدَها، ويبقى اسمُها، وخبرُها، ويعوَّضُ منها ما الزائدةُ، وذلك بعدَ أن المصدريَّةِ",
+    "definition_en": "Kāna may be omitted alone, its noun and predicate remaining, with redundant mā compensating for it, after the maṣdar-forming an",
+    "cases": 0,
+    "sub_rulings": 1,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "حذف-كان-واسمها-وخبرها-تعويض-عنها-بما",
+    "en": "Mā-compensated deletion of kāna, its noun and predicate",
+    "ar": "حذف كان واسمها وخبرها والتعويض عنها بما",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "أنها قد تُحذَف هي واسمها وخبرُها معًا، ويَعوَّضُ من الجميع ما الزائدةُ، وذلك بعد إن الشرطيةِ، في مثل قولهم إفعلْ هذا إِما لا",
+    "definition_en": "Kāna, its noun and predicate may all be omitted, redundant mā compensating for the whole, after conditional in, as in if'al hādhā immā lā",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "حذف-كان-واسمها-وخبرها-بلا-عوض",
+    "en": "Uncompensated deletion of kāna, its noun and predicate",
+    "ar": "حذف كان واسمها وخبرها بلا عوض",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "أنها قد تُحذَفُ هي واسمها وخبرُها بلا عِوَضٍ",
+    "definition_en": "Kāna, its noun and predicate may be omitted without compensation",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "استعمال-بعض-افعال-بمعني-صار",
+    "en": "Some verbs used in the sense of ṣāra",
+    "ar": "استعمال بعض الأفعال بمعنى (صَارَ)",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "تُستعملُ (كَانَ ، وأَصْبَحَ ، وأَضْحَى ، وأَمْسَى ، وظَلَّ) بمعنى (صَارَ) إن وُجِدَت قرينة تُخرجها عن معناها الأصلي إلى معنى (صار)",
+    "definition_en": "Kāna, aṣbaḥa, aḍḥā, amsā and ẓalla are used in the sense of ṣāra when a contextual indicator moves them from their original meaning to that of ṣāra.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "دخول-حرف-جر-زائد-علي-خبر-ناسخ-منفي",
+    "en": "Redundant preposition before an abrogator's negated predicate",
+    "ar": "دخول حرف الجر الزائد على خبر الناسخ المنفي",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "إذا كان خبر الناسخ منفيا، جاز دخول حرف الجر الزائد عليه، تقول: ما كان محمد بِمُتَّهم ... وهذا عام في جميع أخبار النواسخ المنفية. إلا زال وأخواتها",
+    "definition_en": "When the predicate of a copulative verb is negated, a redundant preposition may precede it; this holds for all negated predicates of these verbs except zāla and its sisters.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "معمول-خبر",
+    "en": "Governed word of the predicate",
+    "ar": "مَعْمُولُ الْخَبَرِ",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "وَلَا يَلِي الْعَامِلَ مَعْمُولُ الْخَبَرْ … إِلَّا إِذَا ظَرْفًا أَتَى أَوْ حَرْفَ جَرّْ",
+    "definition_en": "What is governed by the predicate does not immediately follow the operator unless it comes as an adverb or a prepositional phrase.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ما-يتصرف",
+    "en": "Conjugable",
+    "ar": "ما يتصرف",
+    "group": "property",
+    "books": 1,
+    "definition_ar": "هذه الأفعال على قسمين: أحدهما: ما يتصرف، وهو ما عدا ليس ودام",
+    "definition_en": "These verbs are of two kinds: the first is what conjugates, namely all except laysa and dāma.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ما-لا-يتصرف",
+    "en": "Non-conjugable",
+    "ar": "ما لا يتصرف",
+    "group": "property",
+    "books": 1,
+    "definition_ar": "ما لا يتصرف أصلا فلم يأت منه إلا الماضي، وهو فعلان: ليس، ودام",
+    "definition_en": "What does not conjugate at all, only the perfect occurring: two verbs, laysa and dāma.",
+    "cases": 1,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": [
+     "Non-conjugable"
+    ]
+   },
+   {
+    "id": "listed-بمعني-صار",
+    "en": "In the sense of ṣāra",
+    "ar": "بمعنى صار",
+    "group": "property",
+    "books": 1,
+    "definition_ar": "",
+    "definition_en": "",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "listed-ما-تصرف-منها",
+    "en": "What is conjugated from kāna and its sisters",
+    "ar": "ما تصرف منها",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "",
+    "definition_en": "",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "حذف-كان-مع-معموليها",
+    "en": "Deletion of kāna with its two governed words",
+    "ar": "حذف كان مع معموليها",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "أن تحذف مع معموليها، وذلك بعد \"إن\" في قولهم: \"افعل هذا إما لا\"، أي: إن كنت لا تفعل غيره، فما عوض، ولا النافية للخبر",
+    "definition_en": "Kāna is omitted together with its subject and predicate after 'in', as in 'if'al hādhā immā lā', i.e. 'if you will not do anything else'; mā is the compensation and lā negates the predicate.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "تعويض-ما-عن-كان-بعد-ان",
+    "en": "Mā as compensation for kāna after an",
+    "ar": "تعويض ما عن كان بعد أن",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "كان تحذف بعد أن المصدرية ويعوض عنها ما ويبقى اسمها وخبرها نحو أما أنت برا فاقترب والأصل أن كنت برا فاقترب",
+    "definition_en": "Kāna is omitted after the maṣdar-an and mā substituted for it, its subject and predicate remaining, as in 'ammā anta barran fa-qtarib', originally 'an kunta barran fa-qtarib'.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "حذف-كان-مع-اسمها-وبقاء-خبرها",
+    "en": "Deletion of kāna with its noun, predicate retained",
+    "ar": "حذف كان مع اسمها وبقاء خبرها",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "أنها تُحذَفُ هي واسمها ويبقى خبرُها، وكثرَ ذلك بعدَ أنْ ولو الشرطيَّتينِ",
+    "definition_en": "Kāna and its noun are omitted while its predicate remains, frequently after conditional in and law",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "irab:260",
+  "en": "Conditions of government",
+  "ar": "شروط العمل",
+  "question_en": "By the condition of their government",
+  "criterion_en": "under what condition the verb governs"
+ },
+ "kinds": [
+  {
+   "id": "irab:261",
+   "en": "Governing unconditionally",
+   "ar": "ما يعمل بلا شرط",
+   "type": "list",
+   "page": "Eight verbs govern with no condition (ما يعمل هذا العمل بلا شرط): كان، أمسى، أصبح، أضحى، ظل، بات، صار، ليس; examples and the note that ليس is a frozen verb. Some books (3284, 10018) append the verbs used in the sense of صار (عاد، آض، رجع، غدا، راح، استحال، تحو",
+   "rulings": []
+  },
+  {
+   "id": "irab:262",
+   "en": "Preceded by a negation or its like",
+   "ar": "ما يعمل بشرط تقدم نفي أو شبهه",
+   "type": "list",
+   "page": "زال، برح، فتئ، انفك govern only after a negation, a prohibition or a supplication (356: وغير ماض مثله قد عملا إن كان غير الماض منه استعملا).",
+   "rulings": [
+    {
+     "id": "حذف-لا-نافيه-بعد-قسم",
+     "en": "Deletion of negative lā after an oath",
+     "ar": "حذف لا النافية بعد القسم",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يكثر حذف لا النافية من دون أخواتها، بعد القسم، إن كان الفعل المنفي مضارعا، وإن لم يتقدم القسم، كان الحذف شاذا",
+     "definition_en": "Omitting negative lā, alone among its sisters, is frequent after an oath when the negated verb is imperfect; without a preceding oath the omission is anomalous.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "نفي-بغير-لا-قبل-زال-واخواتها",
+     "en": "Negation without lā before zāla and its sisters",
+     "ar": "النفي بغير لا قبل زال وأخواتها",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "قد يقع النفي قبل الأفعال المذكورة بغير لا كأن يكون اسما دالا على النفي، أو يكون بالفعل الدال على النفي، أو يكون بالفعل المستعمل في النفي، وإن لم يكن موضوعا له",
+     "definition_en": "Negation before these verbs may be by something other than lā: a noun denoting negation, a verb denoting negation, or a verb used for negation though not coined for it.",
+     "cases": 3,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "نفي",
+     "en": "Negation",
+     "ar": "النفي",
+     "group": "condition",
+     "books": 3,
+     "definition_ar": "فمثال النفي لفظا ما زال زيد قائما ومثاله تقديرا قوله تعالى تالله تفتأ تذكر يوسف أي لا تفتؤ",
+     "definition_en": "Explicit negation, e.g. 'Zayd has not ceased standing'; implied negation, e.g. 'By God, you will [not] cease remembering Joseph'.",
+     "cases": 3,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "شبه-نفي-2",
+     "en": "Quasi-negation",
+     "ar": "شبه النفي",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "ومثال شبه النفي والمراد به النهي كقولك لا تزل قائما ... والدعاء كقولك لا يزال الله محسنا إليك",
+     "definition_en": "Quasi-negation means prohibition, e.g. 'do not cease standing', and supplication, e.g. 'may God not cease being kind to you'.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:263",
+   "en": "Preceded by mā of duration",
+   "ar": "ما يعمل بشرط تقدم ما المصدرية الظرفية",
+   "type": "list",
+   "page": "دام governs only after temporal ما (ما دمتُ حياً): examples and the reading of ما as مصدرية ظرفية.",
+   "rulings": [
+    {
+     "id": "ما-مصدريه-ظرفيه",
+     "en": "mā of duration",
+     "ar": "ما المصدرية الظرفية",
+     "group": "part",
+     "books": 6,
+     "definition_ar": "فَحُذِفَ الظَّرفُ وخَلَفتهُ ما وصِلَتُها. ويكونُ المصدرُ المؤوَّلُ بعدها منصوبًا على الظَّرفيّة، لقيامهِ مقامَ المُدَّةِ المحذوفةِ، أَو يكون في موضع جَرٍّ بالإضافة إلى الظّرف المحذوفِ",
+     "definition_en": "The adverbial is elided and ma with its clause replaces it; the interpreted masdar is accusative as adverbial, standing for the elided duration, or genitive by annexation to the elided adverbial.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 24,
+ "unit": "i-036"
+}

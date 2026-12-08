@@ -1,0 +1,42 @@
+{
+ "unit": "i-193",
+ "owner": "nahw:262",
+ "moves": [
+  {
+   "ruling": "انابه-اول-في-متعدي-لمفعولين",
+   "from": "nahw:262",
+   "to": "nahw:603",
+   "action": "push",
+   "why": "Its wording names the first direct object of a doubly transitive verb as the deputy ('أُنِيبَ الأولُ عن الفاعل') and keeps the second accusative. The deputy it describes is a direct object, and by the owner's precedence rule نيابه-غير-مفعول-به-مع-وجوده nothing else deputizes while a direct object is present, so the rule holds for the direct-object kind alone and says nothing about the verbal noun, the adverb or the prepositional phrase. It stays a separate ruling from the owner's several-objects rule (which gives the general permission and its exceptions) and from the كَسَا rule (which adds the no-ambiguity licence), so it goes down without merging. The skeptic agreed."
+  },
+  {
+   "ruling": "نيابه-ثاني-من-باب-كسا",
+   "from": "nahw:262",
+   "to": "nahw:603",
+   "action": "push",
+   "why": "The second object of the كَسَا class is a direct object; the ruling says when it, rather than the first, may deputize (when no ambiguity results). That is a rule of the direct-object kind only; nothing in it concerns the other three kinds. It is not merged into the first-object rule because it adds the no-ambiguity condition and licenses what that rule's default withholds. The skeptic agreed."
+  },
+  {
+   "ruling": "باب-اري",
+   "from": "nahw:262",
+   "to": "nahw:603",
+   "action": "push",
+   "why": "The fragment states only a condition, 'or when the verb takes three objects, like أَرَى and its sisters', without its consequence; but the three objects of أَرَى are direct objects, so whatever the consequence, a ruling under the deputy doer with this condition can concern no kind but the direct object. It sits beside the first-object rule as its continuation and is not merged into it: two objects against three, different wording. The skeptic agreed."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The owner's ruling نيابه-مفعول-عند-تعدي-فعل-لاكثر-من-مفعول is left on nahw:262; the push to the direct-object kind is withdrawn, as the skeptic was right. Its permission is for 'the objects' (المفاعيل) at large, and two of its four exceptions, المفعول له and المفعول معه, are not direct objects, so by its wording it ranges over the direct object, the verbal noun and the adverb and bars the rest; it is the owner's statement of what may and may not deputize, beside ما-لا-يجوز-انابته-عن-فاعل, with which it overlaps but does not coincide (that one bars the hal and the exception too and gives the reason; this one adds the second of عَلِمَ and the third of أَعْلَمَ). It presupposes the books' classification of the object into the five objects (المفعول به، المفعول المطلق، المفعول فيه، المفعول له، المفعول معه): three of the five may deputize, two may not, and the عَلِمَ / أَعْلَمَ exceptions are the direct object's own. The prepositional phrase is not an object in that scheme, so the ruling says nothing about the fourth kind. Its three cases are the multi-object classes and may be cited from the direct-object kind without moving the ruling."
+  },
+  {
+   "note": "The owner's ruling اسناد-فعل-مبني-للمجهول-الي-نائب-فاعل divides the deputy doer another way: predicating the passive verb of the direct object is literal (حقيقة عقلية), predicating it of the adverb, verbal noun or prepositional phrase is figurative (مجاز). This four-way classification sits inside that two-way one: the direct object is the literal case and the other three kinds are the figurative cases. The precedence rule نيابه-غير-مفعول-به-مع-وجوده (nothing else deputizes while the direct object is present) and the 'specific and versatile' conditions on the verbal noun, adverb and prepositional phrase are really rulings of that figurative group; there is no node for the group, so they stay where they are."
+  },
+  {
+   "note": "The three rulings pushed to the direct-object kind (the first object deputizes; the second of كَسَا may when unambiguous; the أَرَى three-object fragment), together with the owner's several-objects ruling that stays, presuppose a classification of the transitive verb by how many objects it takes: one; two of the كَسَا class or of the عَلِمَ class; three of the أَعْلَمَ / أَرَى class. That is a division of the transitive verb, not of the deputy doer. The direct-object kind's rulings read most naturally as sub-cases under it: one object, it deputizes; two of كَسَا, either may, the second only when unambiguous; two of عَلِمَ, only the first; three, never the third."
+  },
+  {
+   "note": "The verbal noun's ruling ضمير-مصدر-عائد-يه requires the verbal noun to be specific and versatile (مختص متصرف), the same condition the adverb carries as listed-ظرف-مختص-متصرف and that the prepositional phrase carries in part (مختص, with its own extra conditions) in شروط-نيابه-جار-مجرور. The direct object has no such condition, so the condition cannot be lifted to the owner, and the three statements differ in content (the verbal noun's is about its pronoun, the prepositional phrase's adds two conditions of its own), so they are not one ruling; each stays on its kind. The condition is shared by the three non-object kinds only."
+  }
+ ],
+ "stays": 12
+}

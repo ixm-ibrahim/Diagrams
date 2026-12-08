@@ -1,0 +1,50 @@
+{
+ "id": "nahw:453",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "group",
+   "heading_en": "Structure of the sentence",
+   "heading_ar": "تركيب الجملة",
+   "question_en": "The sentence classified two ways by what it is composed of: by which part comes first (a noun, a verb, or an adverbial), and by whether it is built of a condition and its answer bound by a conditional tool",
+   "criterion_en": "what is classified is the make-up of the sentence, the parts it is built from, not what it says or where it stands; 38149 defines all four of its kinds in the one formula ما تتركب من (المبتدأ والخبر / الفعل وفاعله / الظرف والمظروف / الشرط والجزاء)",
+   "criterion_ar": "ما تتركب منه الجملة من الأجزاء، لا معناها ولا محلها من الإعراب: صدرها (اسم أو فعل أو ظرف) وكونها مؤلفة من شرط وجزاء (38149: «أصل الجملة على أربعة أوجه: اسمية، وفعلية، وظرفية، وشرطية»)",
+   "members": [
+    "nahw:481",
+    "nahw:532"
+   ],
+   "why": "In the books these two rows are one division, not two: 38149 p.39 lists الشرطية as the fourth وجه beside الاسمية والفعلية والظرفية and defines each of the four by the same formula, ما تتركب من ..., ending «والشرطية: ما تتركب من الشرط والجزاء»; 121373 p.26 gives the same list without الشرطية, and 3284 p.284 opens its الجمل وأنواعها with الفعلية والاسمية. The map split the conditional onto its own row because it is not defined by its first word (the spine's note at nahw:532), which is right; but left flat the two rows read as unrelated cuts, and the group tells the student that both answer one question, what the sentence is made of. Order inside the group: opening first, as in every book (the kinds by first part, then the conditional as the last of 38149's four) and because it is the primary classification, the one that carries the nominal and verbal subtrees."
+  },
+  {
+   "kind": "group",
+   "heading_en": "Meaning of the sentence",
+   "heading_ar": "معنى الجملة",
+   "question_en": "The sentence classified two ways by what it says: by whether its speaker can be called truthful or lying (a statement or a performative), and by whether it affirms or carries a negation or its like (negation, prohibition, question)",
+   "criterion_en": "what is classified is the meaning of the sentence as an utterance, its force, not the parts it is built from: either row applies whatever part the sentence opens with, and the books invoke both where a rule turns on the force of a sentence, never on its shape",
+   "criterion_ar": "معنى الجملة من حيث هي قول، لا أجزاؤها: دلالتها (خبر أو إنشاء: ما يتصف قائلها بالصدق أو الكذب وما لا يتصف) وإيجابها (موجب أو غير موجب: ما خلا من النفي وشبهه وما اشتمل عليه)",
+   "members": [
+    "nahw:454",
+    "nahw:535"
+   ],
+   "why": "Both criteria are stated in terms of meaning and neither can be read off the sentence's parts: 38149 p.7 defines الخبرية as «ما يتصف قائلها بالصدق أو الكذب», and the map's own statement for nahw:454 is الجملة باعتبار معناها; الموجب وغير الموجب is the sentence free of, or carrying, النفي والنهي والاستفهام, a matter of what it asserts. The books use both the same way, as conditions in rules about the force of a sentence: الحال must be a جملة خبرية (3284 p.101, 9904 p.278), so must الصلة (9904 p.155), المستثنى بإلا is منصوب after الكلام الموجب (9904 p.209), من الزائدة needs غير الموجب (11825 vol. 3 p.22; 9904 vol. 3 p.17: ولا تزاد في الإيجاب). The two rows cross rather than nest: غير الموجب takes in negated statements (خبر) together with prohibition and question (إنشاء), so neither sits beneath a kind of the other. Order: statement/performative first, the cut the books make at the definition of الكلام itself (96770 p.2: «والكلام قول مفيد مقصود، وهو خبر وطلب وإنشاء»; 38149 p.7: «فالجملة على قسمين: خبرية وإنشائية»), affirmation second, since it refines that cut and the books only reach for it inside other chapters."
+  },
+  {
+   "kind": "single",
+   "id": "nahw:590",
+   "why": "The sentence looked at from outside, as a part of a larger sentence: whether it can be construed as a single word and so takes that word's position. It belongs to neither group, since it says nothing about what the sentence is made of or what it says; a sentence of any structure and any force has a position when it stands where a word would stand. The books treat it apart from the kinds by structure and after them: 3284 p.284 numbers it 3 and 4 after الفعلية والاسمية, 121373 p.26 adds it in a footnote to its three kinds as a division «من حيث محلها من الإعراب», 10018 gives it its own chapter إعراب الجمل at the end of vol. 2, and 38149's editor appends it to صفة الجملة (p.40). The node's page already marks it as the inflection outline's. It stays ungrouped because a group of one is forbidden; it is the counterpart of the two groups, which describe the sentence in itself (the thing / its carrier; the word in itself / the word in the sentence, in the user's own terms)."
+  }
+ ],
+ "dependencies": [
+  {
+   "classification": "nahw:532",
+   "depends_on": "nahw:481",
+   "note": "Partial and disputed, so the structure is left alone. On the majority view the conditional sentence is a verbal sentence, so the division by conditionality is live only under Verbal sentence (nahw:530): a nominal sentence is never conditional (38149 p.39, editor's note: «الشرطية من أنواع الجمل الفعلية»; 3284 and 9904 count it under the verbal sentence, as the spine notes at nahw:534; the map's own note at nahw:533 calls the non-conditional 'the default; classified by its first part on the sibling axis'). On 38149's own text الشرطية is a fourth kind co-ordinate with the three by first part, which would make it a kind inside nahw:481 rather than a classification at all. If the user moves the row under nahw:530, the Structure group loses its second member and dissolves, leaving Sentence opening on its own beside the Meaning group and Syntactic position (still a legal layout: one group of two beside ungrouped rows). The user decides."
+  },
+  {
+   "classification": "nahw:481",
+   "depends_on": "nahw:454",
+   "note": "Apparent only; not a dependence to act on. 38149 p.7 places the division into اسمية and فعلية under الجملة الخبرية alone (its فصل في أقسام المركب المفيد), but that is the order of its exposition, not a restriction: performatives are nominal or verbal too (اضربْ زيدًا is verbal; هل زيدٌ قائمٌ؟ and ليت زيدًا قائمٌ are nominal), and 38149's own chapter الجمل (p.39) divides الجملة as such into its four أوجه with no reference to الخبر. Every other book that has the opening division applies it to every sentence. Structure left as is."
+  }
+ ],
+ "why": "Grouped: two groups of two beside one ungrouped row, a shape rule 2 allows, and the user's root example (a group beside an ungrouped row) with one more group. Five flat rows hide that they ask only three questions of the sentence: how it is built (Sentence opening, Conditionality), what it says (Capacity for truth or falsehood, Affirmation), and where it stands (Syntactic position). The first pair is one division in the books (38149 p.39: «أصل الجملة على أربعة أوجه: اسمية، وفعلية، وظرفية، وشرطية», each defined by ما تتركب من; 121373 p.26; 3284 p.284), split onto two rows only because the conditional is not defined by its first word; the second pair is the sentence's force, which the books invoke as conditions in rules (the جملة خبرية of الحال and الصلة, the كلام موجب of الاستثناء and من الزائدة) and never read off the sentence's parts; the fifth is the sentence from outside, as the filler of a word's place, which the node's page already assigns to the inflection outline. Left flat, a student reads opening and conditionality as unrelated cuts, truth-capacity and affirmation likewise, and has to work out alone that position is a different kind of question. The grouping criterion, what in the sentence is classified (its make-up / its meaning / its place), is a short phrase self-evidently true of each member, so the level pays for itself; it is the books' own pairing for the noun (لفظ / معنى) applied to the sentence as تركيب / معنى. Alternatives considered: (a) flat, rejected because five is past the three or four distinct criteria a flat list suits and two of the five pairs are not distinct subjects; (b) one group 'The sentence in itself' holding four rows beside Syntactic position, rejected because it only restates what the fifth row's heading already says and leaves the four undifferentiated; (c) Conditionality under Meaning, since the map's inferred criterion speaks of the sentence's 'content' being made to depend on a condition, rejected because the book that names the kind defines it by its parts (ما تتركب من الشرط والجزاء) in the same breath as the other three; if the user nonetheless reads conditionality as content, the honest fallback is flat, because no second structure row remains. Order: the books disagree on the first cut (38149 p.7 and 96770 p.2 divide الكلام into خبر and إنشاء at its definition; 3284, 121373 and 10018 open their sentence chapters with الاسمية والفعلية and never list الخبر والإنشاء there), so rule 3's fallback applies, form before meaning and the primary classification first: Structure, then Meaning, then Syntactic position, which every book that has it puts after the kinds by structure. This moves Capacity for truth or falsehood from first to third; the user may keep it first on the precedent of 38149 and 96770. Inside the groups: opening before conditionality, statement/performative before affirmation, as given in each group's note. The classifications' own headings, statements and kinds are untouched; one thing the user may want to adjust afterwards is the statement of nahw:454, 'Sentences by meaning' (الجملة باعتبار معناها), which under a group called Meaning of the sentence would read better as 'Sentences by capacity for truth'. Two relations are reported under dependencies and left alone: the partial one (conditionality is live only within the verbal sentence on the majority view) and an apparent one that is not a dependence (38149 nests اسمية/فعلية under الخبرية)."
+}

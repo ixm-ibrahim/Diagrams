@@ -1,0 +1,295 @@
+{
+ "changes": [
+  {
+   "i": 11,
+   "ar": "المركب تركيب مزج / التركيب المزجي / المركب المزجي",
+   "en_old": "Fused compound",
+   "en_new": "Mixed compound",
+   "reason": "Rule 1: 'mixed compound' is what the student was taught (Ḥaḍramawt, Baʿlabakk) and the scholar calls it the literal of mazj and 'the most seen'; 'fused' has no note defending it and neither reader had met it. 'Mixed' is the English of no other Arabic term in the map (all-english.tsv and english.json checked). Siblings stay: annexation compound, predicative compound.",
+   "follow": [
+    "Fused compound proper noun -> Mixed compound proper noun",
+    "Fused compound proper noun not ending in -wayh -> Mixed compound proper noun not ending in -wayh",
+    "Fused compound ending in wayhi -> Mixed compound ending in wayhi",
+    "Fused and predicative compounds -> Mixed and predicative compounds",
+    "Apocopation of a fused compound -> Apocopation of a mixed compound"
+   ]
+  },
+  {
+   "i": 13,
+   "ar": "المعدول / العدل",
+   "en_new": "Deviated / deviation",
+   "en_old": "Deflected / deflection",
+   "reason": "Rules 1 and 2 together: 'deviation' is what the student's teachers said and the word Wright uses, so it is both met in class and lookable-up; the student had never met 'deflected' and read it as physics, and the scholar's only defence of it was that it collides with nothing. The note rejected Wright's word as 'vaguer', but out of context both words are equally bare, and only one of them can be found in Wright. Collision check: 'deviation' renders no other term; the phonetic attribute المنحرف is 'Deviating letter' (one leaf, two books), a different full phrase in a different chapter, not confusable with a diptote cause. If the orchestrator wants the root exclusive, المنحرف's standard phonetics English is 'lateral letter'. Glossary line: 'deviation (ʿadl, Wright): the word is changed from its expected form, ʿumar for ʿāmir, thulāth for thalātha thalātha'.",
+   "follow": [
+    "Deflection -> Deviation",
+    "Deflected adjective -> Deviated adjective",
+    "Deflected proper noun -> Deviated proper noun",
+    "Deflected verbal interjection -> Deviated verbal interjection",
+    "Deflected numerals -> Deviated numerals",
+    "Deflected from fāʿil to fuʿal -> Deviated from fāʿil to fuʿal",
+    "Proper noun deflected to fuʿal -> Proper noun deviated to fuʿal",
+    "Proper noun on fuʿal deflected from fāʿil -> Proper noun on fuʿal deviated from fāʿil",
+    "Proper-noun status and deflection -> Proper-noun status and deviation",
+    "Adjective status and deflection -> Adjective status and deviation"
+   ]
+  },
+  {
+   "i": 15,
+   "ar": "الملحق بـ (الملحق بالمثنى، بجمع المذكر السالم، بالرباعي)",
+   "en_old": "Appended to",
+   "en_new": "Classed with",
+   "reason": "Both readers reject 'appended': the student reads it as a suffix stuck on the end, the scholar says the appended thing in English is what gets added on, whereas the Arabic means a word that is not a dual (or quadriliteral) but is given its treatment. Every candidate the readers named is the English of a different Arabic term and would be confusable (rule 4): 'attached' = المتصل (attached pronoun, the note's own reason); 'treated like / treated as' = الجاري مجرى and نُزِّل منزلة (six leaf names, and 'faʿula treated like niʿma and biʾsa' is a sibling of الملحق بنعم وبئس in the same chapter); 'assimilated' = الإدغام and المثال; 'annexed' = الإضافة; 'quasi-' and '-like' = شبه and الجاري مجرى; 'modelled on' = الجاري عليه; 'declined like' (Ryding, Haywood & Nahmad) fits the dual and the sound plurals but not الملحق بالرباعي or الملحق بنعم وبئس, and the note rightly wants one English for the one Arabic notion. 'Classed with' is plain English (rule 3) that says exactly what ilḥāq does, puts a word in the class of the dual, the sound plural, the quadriliteral or niʿma and biʾsa and gives it their rulings, and works in every chapter where الملحق occurs, including ملحقات أسماء الجهات and قبل وبعد. It cannot be misread as a suffix. 'Class' as a noun renders الباب (class of ẓanna, conjugation class); the verb phrase 'classed with X' is not confusable with 'class of X', and 'Class of sinīn' (باب سنين) is in fact the very group classed with the sound masculine plural. Glossary line: 'classed with (mulḥaq bi-): a word that is not a dual / sound plural / quadriliteral but is given its inflection or pattern; the operation is ilḥāq'. This also restores the link the student missed between ilḥāq and al-mulḥaq.",
+   "follow": [
+    "Appended -> Classed with a pattern",
+    "Appended word -> Word classed with a pattern",
+    "Appended to the dual -> Classed with the dual",
+    "Appended to the sound masculine plural -> Classed with the sound masculine plural",
+    "Appended to the sound feminine plural -> Classed with the sound feminine plural",
+    "Appended to the bare quadriliteral -> Classed with the bare quadriliteral",
+    "Appended to the augmented quadriliteral -> Classed with the augmented quadriliteral",
+    "Appended to the quadriliteral with one augment -> Classed with the quadriliteral with one augment",
+    "Appended to the quadriliteral with two augments -> Classed with the quadriliteral with two augments",
+    "Appended to daḥraja -> Classed with daḥraja",
+    "Appended to tadaḥraja -> Classed with tadaḥraja",
+    "Appended to iḥranjama -> Classed with iḥranjama",
+    "Appended faʿlala -> faʿlala by ilḥāq",
+    "Appended tafaʿlala -> tafaʿlala by ilḥāq",
+    "Appended ifʿanlala -> ifʿanlala by ilḥāq",
+    "faʿlā verb pattern appended to faʿlala -> faʿlā verb pattern classed with faʿlala",
+    "Appending augmented triliterals to quadriliteral patterns -> Classing augmented triliterals with quadriliteral patterns",
+    "Assimilation in the appended word -> Assimilation in a word classed with a pattern",
+    "Assimilation in a word appended to a pattern (mulḥaq) -> Assimilation in a word classed with a pattern (mulḥaq)",
+    "Dual and what is appended to it -> Dual and what is classed with it",
+    "Words appended to the dual -> Words classed with the dual",
+    "Sound masculine plural and what is appended to it -> Sound masculine plural and what is classed with it",
+    "Sound masculine plural and words appended to it -> Sound masculine plural and words classed with it",
+    "Words appended to the sound masculine plural -> Words classed with the sound masculine plural",
+    "Collective nouns (appended to the sound masculine plural) -> Collective nouns (classed with the sound masculine plural)",
+    "Sound masculine plural and appended used as names -> Sound masculine plural and words classed with it, used as names",
+    "Sound feminine plural and appended words -> Sound feminine plural and words classed with it",
+    "Words appended to the sound feminine plural -> Words classed with the sound feminine plural",
+    "Sound feminine plural and appended used as names -> Sound feminine plural and words classed with it, used as names",
+    "Appended to niʿma and biʾsa -> Classed with niʿma and biʾsa",
+    "Rule for verbs appended to niʿma and biʾsa -> Rule for verbs classed with niʿma and biʾsa",
+    "Nouns of direction and their appended words -> Nouns of direction and words classed with them",
+    "Qablu, baʿdu and words appended to them -> Qablu, baʿdu and words classed with them"
+   ]
+  },
+  {
+   "i": 16,
+   "ar": "غير الملحق",
+   "en_old": "Not appended",
+   "en_new": "Not classed with a quadriliteral",
+   "reason": "Follows 15. The node is the last child of الإلحاق بالرباعي beside 'classed with the bare quadriliteral / with one augment / with two augments', so the object is the quadriliteral and saying it keeps the sibling row readable; a bare 'Not classed' would leave the student asking 'with what'.",
+   "follow": [
+    "On the quadriliteral pattern but not appended -> On the quadriliteral pattern but not by ilḥāq"
+   ]
+  },
+  {
+   "i": 18,
+   "ar": "الحقيقي والملحق به",
+   "en_old": "True and appended",
+   "en_new": "True and what is classed with it",
+   "reason": "Follows 15 and keeps 17 ('true'). The expanded headings name the class so the contrast reads: true duals against the words classed with them.",
+   "follow": [
+    "True duals and appended words -> True duals and words classed with them",
+    "True sound masculine plurals and appended words -> True sound masculine plurals and words classed with them",
+    "True sound feminine plurals and appended words -> True sound feminine plurals and words classed with them"
+   ]
+  },
+  {
+   "i": 3,
+   "ar": "المبتدأ المخبر عنه والوصف",
+   "en_old": "Subjects completed by a predicate or an agent",
+   "en_new": "Subjects completed by a predicate or a doer",
+   "reason": "Rule 6, not reopened: this heading built on الوصف (entry 3) still says 'agent'. The headword 'Adjective' for الوصف itself is kept (see kept 3); only the agent wording changes. The follow list gives the other names in english.json that are built on this unit's terms (adjective, masculine, feminine, true feminine, dual, plural) and still say 'agent'; the الفاعل unit's own sweep should catch the rest.",
+   "follow": [
+    "Agreement of the adjective with its agent -> Agreement of the adjective with its doer",
+    "Adjective describing an agent -> Adjective describing a doer",
+    "Masculine agent -> Masculine doer",
+    "Pronoun agent referring to sound-feminine or broken plurals -> Pronoun doer referring to sound-feminine or broken plurals",
+    "Separated from its overt feminine agent by illā -> Separated from its overt feminine doer by illā",
+    "True-feminine agent adjacent to its verb -> True-feminine doer adjacent to its verb",
+    "Verb stays singular with dual and plural agent -> Verb stays singular with dual and plural doer",
+    "Combining the specifier with an overt agent -> Combining the specifier with an overt doer"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "i": 1,
+   "en": "Adjective",
+   "reason": "Student known, scholar standard. The scholar's worry (bare 'adjective' for both الصفة and the follower النعت) concerns النعت, which is not in this unit; the note already records that they never sit as siblings. Glossary line for this entry: 'adjective (al-ṣifa, the word class; the follower al-naʿt is the attributive adjective)'."
+  },
+  {
+   "i": 2,
+   "en": "Adjective status",
+   "reason": "Both readers would rather say 'being an adjective' or 'adjectival quality', but 'X status' is the map's convention for every -iyya abstract (Proper-noun status, Adverb status, Verbal-noun status, Single-word status, Occasional adjective status, Adjective status and deviation), and 'being an adjective' does not compound ('occasional being an adjective'). Changing الوصفية alone would break the pair with العلمية that every diptote lesson presents together; both readers found 'adjective status' understandable. A better reason than the empty note, so kept. Glossary line: 'adjective status (waṣfiyya): being an adjective, the diptote cause that pairs with a verb pattern, added alif and nūn, or deviation'."
+  },
+  {
+   "i": 3,
+   "en": "Adjective",
+   "reason": "Student known, scholar acceptable. الوصف and الصفة name the same class of word (every participle, verbal adjective and elative is both), so sharing 'adjective' is like جمع السلامة and جمع التصحيح sharing 'sound plural': rule 4 forbids sharing only where the things could be confused, and these cannot. The scholar's alternatives are taken: 'verbal adjective' = الصفة المشبهة, 'derived noun' = المشتق, and 'descriptive' as a noun is not English. The viewer shows the Arabic beside the English, which answers the student's wish to know which word the node uses. Glossary line: 'adjective (also al-waṣf, the books' word for the derived describing word: participle, verbal adjective, elative; hence adjective as subject, أقائمٌ الزيدان)'. The 'agent' in its compound heading is changed under rule 6 (see changes)."
+  },
+  {
+   "i": 4,
+   "en": "Masculine",
+   "reason": "Known and standard."
+  },
+  {
+   "i": 5,
+   "en": "Feminine",
+   "reason": "Known and standard."
+  },
+  {
+   "i": 6,
+   "en": "Feminine proper noun",
+   "reason": "Known and standard; Ryding and BCG say 'proper noun', Wright 'proper name', and the map uses 'proper noun' throughout."
+  },
+  {
+   "i": 7,
+   "en": "Foreign proper noun",
+   "reason": "Known and standard."
+  },
+  {
+   "i": 8,
+   "en": "Foreign",
+   "reason": "Known and standard."
+  },
+  {
+   "i": 9,
+   "en": "Matching a verb pattern",
+   "reason": "Student: understandable, would guess right; scholar: defensible and clear. The student's wording 'verb pattern' cannot be the bare node name because 'verb patterns' already renders أبنية الأفعال ('Meanings of the verb patterns'), and the ṣarf compounds need a participle ('noun matching or modelled on a verb', الموازن للفعل أو الجاري عليه). 'Matching' alone renders المطابق, but the full phrase is not confusable with agreement. Glossary line: 'matching a verb pattern (wazn al-fiʿl, the diptote cause the lessons call \"verb pattern\": Aḥmad, Yazīd)'."
+  },
+  {
+   "i": 10,
+   "en": "Pattern",
+   "reason": "Known and standard; 'form' is reserved for the verb stems, 'measure' renders المقدار in the specifier chapter."
+  },
+  {
+   "i": 12,
+   "en": "With added alif and nūn",
+   "reason": "Student known ('added' reads the same as 'extra'); scholar acceptable. The scholar's 'augmented with alif and nūn' would tie it to the map's 'augment' family (الزيادة), but the student side gains nothing and rule 5 does not allow a change for symmetry alone."
+  },
+  {
+   "i": 14,
+   "en": "ilḥāq",
+   "reason": "Student known, scholar acceptable; every English candidate is taken (annexation = الإضافة, attachment = المتصل, augmentation = الزيادة), as the note and the scholar both say. The student's lost link to الملحق is restored by the glossary: 'ilḥāq: making a word be classed with another pattern or class (the dual, the sound plural, the quadriliteral); the word so treated is classed with it'."
+  },
+  {
+   "i": 17,
+   "en": "True",
+   "reason": "Student known ('true feminine', 'true dual' are common in class); scholar acceptable and calls it the most portable. Ryding's 'natural feminine' and Wright's 'proper annexation' are context-specific and would break the one-English rule the note records."
+  },
+  {
+   "i": 19,
+   "en": "Adjective on the pattern afʿal",
+   "reason": "Known and standard."
+  },
+  {
+   "i": 20,
+   "en": "afʿal",
+   "reason": "Known and standard; the note's separation from Form IV stands, and Wright's 'elative' is only the comparative afʿal, so it is not used as the pattern's name."
+  },
+  {
+   "i": 21,
+   "en": "Adjective on the pattern faʿlān",
+   "reason": "Known and standard."
+  },
+  {
+   "i": 22,
+   "en": "faʿlān",
+   "reason": "Known and standard."
+  },
+  {
+   "i": 23,
+   "en": "Perfect verb",
+   "reason": "Student known (met in grammars and from a teacher), scholar standard (Wright, Haywood & Nahmad, Fischer, BCG). 'Past tense' is the MSA-textbook word, but the student recognises 'perfect', so rule 5's 'clearly better' is not met and fifty-odd names (passive of the perfect, indeclinable endings of the perfect, confined to the perfect) would move for no gain in understanding. The student's request is granted in the glossary: 'perfect verb (al-māḍī, the past tense verb of the Madinah books)'. The scholar's caution is noted: الفعل التام must stay 'complete verb', never 'perfect'."
+  },
+  {
+   "i": 24,
+   "en": "Imperfect verb",
+   "reason": "Same as 23: known and standard, pairs with 'perfect'. Glossary line: 'imperfect verb (al-muḍāriʿ, the present tense verb of the textbooks)'."
+  },
+  {
+   "i": 25,
+   "en": "Imperative verb",
+   "reason": "Known and standard."
+  },
+  {
+   "i": 26,
+   "en": "Command",
+   "reason": "Known and standard; the speech act stays apart from the verb form, as the note says."
+  },
+  {
+   "i": 27,
+   "en": "Declinable imperfect verb",
+   "reason": "Student known (the Ājurrūmiyya translations say 'declinable' of the verb too); scholar objects that English verbs do not decline. But المعرب is 'declinable' everywhere in the map (declinable word, declinable noun, declinable and indeclinable words, indeclinable verb), and rule 4 forbids giving the one Arabic term a second English for verbs; moving the whole family to 'inflected / uninflected' is a map-wide decision outside this unit and would cost the student the word he knows. Zero uses in the map, so it is a glossary entry; its line should say 'declinable (muʿrab); of the verb: inflected for mood'."
+  },
+  {
+   "i": 28,
+   "en": "Vowel",
+   "reason": "Student known, scholar acceptable in the 'by vowels / by letters' contrast. Glossary line: 'vowel (ḥaraka: the short vowel; the long vowels are the letters of prolongation)'."
+  },
+  {
+   "i": 29,
+   "en": "Declined by vowels",
+   "reason": "Known and acceptable; keeps 'declined' in step with 27."
+  },
+  {
+   "i": 30,
+   "en": "Declined by letters",
+   "reason": "Known and acceptable; keeps 'declined' in step with 27 and 29."
+  },
+  {
+   "i": 31,
+   "en": "Singular noun",
+   "reason": "Known and standard for الاسم المفرد in the signs-of-inflection chapter (its one use). Both readers' warning concerns bare المفرد in the vocative, predicate and annexation chapters, which are other entries and must say 'single word' or 'simple', not 'singular'."
+  },
+  {
+   "i": 32,
+   "en": "Broken plural",
+   "reason": "Known and standard."
+  },
+  {
+   "i": 33,
+   "en": "Sound feminine plural",
+   "reason": "Known and standard."
+  },
+  {
+   "i": 34,
+   "en": "Sound masculine plural",
+   "reason": "Known and standard."
+  },
+  {
+   "i": 35,
+   "en": "Sound plural",
+   "reason": "Known and standard; the scholar confirms جمع السلامة and جمع التصحيح are one thing under two names."
+  },
+  {
+   "i": 36,
+   "en": "Dual",
+   "reason": "Known and standard."
+  },
+  {
+   "i": 37,
+   "en": "Plural",
+   "reason": "Known and standard."
+  },
+  {
+   "i": 38,
+   "en": "With nothing attached to its end",
+   "reason": "Known (the Ājurrūmiyya wording) and acceptable; the scholar's 'with no suffix' is tighter but 'attached' is the map's word for المتصل and the heading is the book's own phrase."
+  },
+  {
+   "i": 39,
+   "en": "Attached to",
+   "reason": "Known and standard, and now exclusive: الملحق no longer competes for it."
+  },
+  {
+   "i": 40,
+   "en": "The six nouns",
+   "reason": "Known and standard for الأسماء الستة; the five-noun count is the same set without hanu. Glossary line: 'the six nouns (the five nouns in Wright, Ryding and the Ājurrūmiyya translations, which drop hanu)'."
+  }
+ ]
+}

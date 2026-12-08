@@ -1,0 +1,32 @@
+{
+ "id": "irab:3",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "single",
+   "id": "irab:4",
+   "why": "Sorts the declinable word by what it is (noun or imperfect verb), not by its sign; the other two rows share no criterion with it, so it stays on its own (never a group of one). It comes first because the books settle which words are declined before they turn to the signs (11371 says which kinds of inflection nouns and verbs take, 'ولا جزم فيها' / 'ولا خفض فيها', before its chapter of signs; 38149: الاسم المتمكن والفعل المضارع معربان) and because it is the primary cut, the one that carries the declinable noun and the imperfect verb with their subtrees."
+  },
+  {
+   "kind": "group",
+   "members": [
+    "irab:54",
+    "irab:32"
+   ],
+   "heading_en": "Signs of inflection",
+   "heading_ar": "علامات الإعراب",
+   "question_en": "The declinable word, classified two ways by the sign that marks its inflection: by whether the sign is the original one of its case or mood or a substitute standing in for it, and by whether it is a vowel or a letter",
+   "criterion_en": "what is classified is the sign of the word's inflection, not which part of speech the word is: each row sorts declinable words by their sign",
+   "criterion_ar": "ما يُقسَّم هنا هو المعرب باعتبار علامة إعرابه لا باعتبار نوع الكلمة: فينقسم باعتبار أصالة العلامة ونيابتها (علامات أصول وعلامات فروع) وباعتبار جنسها (حركة أو حرف)",
+   "why": "Both members sort the declinable word by the sign of its inflection and by nothing else, which is one subject in the books: 11371 gives it one chapter, باب معرفة علامات الإعراب, and 11825 opens its account of the signs with the split into أصول and فروع ('ولهذه الأنواع الأربعة علامات أصول… وعلامات فروع'). The Arabic heading is that chapter's name; if the user prefers a heading that reads as a classification of the word rather than as the table of signs, the map's own phrase for this place, المعرب باعتبار علامة إعرابه (used on the root page to point here), serves instead. Order inside the group follows the books: the original signs and their substitutes come first (11371's chapter of signs precedes its فصل 'المعربات قسمان'; 356, 10018, 11376, 11825, 96770 and 121373 give the original/secondary cut, several without any vowel/letter heading), the vowel/letter cut second (11371, 3284). This swaps the two rows' present order; the user may keep the present order instead on the 'form first' ground that a vowel or a letter is the plainer thing to see."
+  }
+ ],
+ "dependencies": [
+  {
+   "classification": "irab:54",
+   "depends_on": "irab:33",
+   "note": "Partial, not strict. Every letter sign (الواو، الألف، الياء، ثبوت النون وحذفها) is a substitute, so 'Declined by original signs' (irab:55) lies wholly inside 'Declined by vowels' (irab:33), and the original/secondary split only divides the vowel-declined words; 11371 itself notes the secondary vowel signs as exceptions inside its vowel-declined list, and irab:33's page says the same ('All take the original signs, except جمع المؤنث السالم and ما لا ينصرف'). But the books state the cut over all signs, letters included (11825 and 121373 count the letter-declined kinds among the seven أبواب of the فروع), and moving the row under 'Declined by vowels' would hide that every letter-declined word is a secondary-sign word. Structure left as is; the user decides."
+  }
+ ],
+ "why": "Grouped, in the shape of the user's own root example: one classification left on its own beside a group of two. The node's page already says it: 'Two axes: which words, and by what signs.' 'Part of speech' sorts the declinable word by what it is; 'Sign substitution' and 'Sign type (vowel or letter)' both sort it by the sign that marks its inflection, which the books treat as one subject (11371: one chapter, باب معرفة علامات الإعراب). A flat list of three is often right, but not here, because two of the three are not distinct subjects: left flat, the two sign rows read as unrelated cuts, and the student has to work out that 'original or secondary' and 'vowel or letter' are two questions about the same sign. The group says that at a glance, and its statement is the place to say how the two relate (every letter sign is a substitute, so the original/secondary split only divides the vowel-declined words). The grouping criterion is a short phrase that is plainly true of each member, so the extra level pays for itself. Order: 'Part of speech' first (the books' order and the primary cut), then the signs group; inside it, original/secondary before vowel/letter, following the books (see the group's note; the present order may be kept if 'form first' is preferred). The classifications' own headings and kinds are untouched."
+}

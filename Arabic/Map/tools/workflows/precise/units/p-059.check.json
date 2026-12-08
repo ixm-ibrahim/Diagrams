@@ -1,0 +1,56 @@
+{
+ "unit": "p-059",
+ "verdicts": [
+  {
+   "id": "sarf:323",
+   "field": "criterion_en",
+   "ok": false,
+   "reason": "'kept sound' is not an everyday stand-in but the map's decided English for التصحيح: design/glossary.json records 'Weak letter kept sound' as accepted by both skeptics (u-027#1) with the note that 'kept sound' is plain, is what taṣḥīḥ means and uses the map's 'sound' vocabulary. 'keeping the weak letter sound' is that term in gerund form, parallel to 'removing the vowel' two items earlier and to the gloss 'leaving it sound' that follows it; the four members are the four treatments the heading names, and 'the weak letter remaining sound' turns the fourth from a treatment into a state. The student learns the exact notion from the current words, so the swap is a synonym for an exact decided word (churn), and it would split one Arabic notion into two Englishes, since english.json and this card's own rulings keep 'kept sound' ('Weak letter kept sound despite a cause for weak-letter change', 'Second radical kept sound on a verb pattern', 'Pattern fāʿala (hollow verb kept sound)'). Keep the field as it stands.",
+   "better": ""
+  },
+  {
+   "id": "sarf:327",
+   "field": "en",
+   "ok": false,
+   "reason": "The name is itself a glossary entry (التصحيح → 'Weak letter kept sound', accepted by both skeptics, u-027#1), chosen over 'non-alteration' because 'kept sound' says what taṣḥīḥ means in the map's own vocabulary; 'kept' here is 'maintained in its sound state', the exact notion, not a gesture at 'prevent' as in the fixed example. 'remaining sound' is a synonym for a word already exact and overturns a decided name; it would also leave the node named one way and the twenty-odd تصحيح concepts on its card ('Form VIII kept sound when meaning Form VI', 'Pattern tafāʿala (hollow verb kept sound)', 'Wāw kept sound in fiʿala…') named another, which the standard forbids. Keep.",
+   "better": ""
+  },
+  {
+   "id": "sarf:330",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'Alteration' is exactly the word the glossary dropped for الإعلال (entry الإعلال → 'Weak-letter change', note: 'alteration' dropped), and the node holding this row and every kind beneath it say 'Weak-letter change', so the statement now names the notion as its card does. 'runs on the verb' is a calque no student can read; 'Modelled on the verb' is the glossary's own entry for الجاري على الفعل and the wording of the two kinds beneath (sarf:333, sarf:334), so the statement names that notion as the kinds do. Two swaps, the sentence keeps its shape, no fixed name or standard term is touched, nothing fancier than the decided words.",
+   "better": ""
+  },
+  {
+   "id": "sarf:330",
+   "field": "criterion_en",
+   "ok": false,
+   "reason": "Half right, half churn. 'running on the verb' / 'not running on it' → 'modelled on the verb' / 'not modelled on it' is right: الجاري على الفعل is 'Modelled on the verb' in the glossary and in both kinds beneath this row. But the bundled 'kept sound' → 'remaining sound' overturns the glossary's decided term for التصحيح ('Weak letter kept sound', u-027#1) and would make the criterion name the notion differently from the very kind it introduces, sarf:334, whose glossary note says 'kept sound' follows the headword; 'kept sound' there is also the passive parallel to 'weakened' in the previous bracket. Take the two 'modelled on' swaps and keep 'kept sound'.",
+   "better": "By whether the hollow word is a verb, a noun on a verb pattern or modelled on the verb (weakened by analogy with the verb), or a noun on no verb pattern and not modelled on it (kept sound, with listed exceptions) (8667)"
+  },
+  {
+   "id": "sarf:334",
+   "field": "en",
+   "ok": false,
+   "reason": "This name is a glossary entry word for word (تصحيح عين الاسم غير الموازن للفعل ولا الجاري عليه → 'Second radical kept sound in a noun neither matching a verb pattern nor modelled on a verb', accepted u-027#11 by both skeptics), and its note fixes 'Second radical kept sound …' as the pattern for every تصحيح العين name; the rulings on this card ('Second radical kept sound on a verb pattern', 'Wāw kept sound in fiʿala, two options in fiʿal') follow it. 'remaining' is a synonym for an exact decided word, replaces a decided name, and would split the pattern between the kind and its own rulings. Keep.",
+   "better": ""
+  },
+  {
+   "id": "sarf:343",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'places' is the listed vague word, and مواضع here are positions in the word: the kinds' pages say the final after an additional alif (كساء), the ʿayn of the active participle (قائل), the fāʾ of افتعل (اتّعد), the tāʾ of افتعل after an emphatic (اصطبر); 'positions' is the exact word and the one already accepted for the parallel letter-by-letter criterion of the letters of augmentation (sarf:13, p-044: 'each with its positions of augmentation'). It does not collide with 'Inflectional position' (محل), which is syntax. One word swapped, the sentence keeps its shape, no fixed name or standard term touched.",
+   "better": ""
+  }
+ ],
+ "missed": [
+  {
+   "id": "sarf:342",
+   "field": "criterion_en",
+   "old": "whether the letter is substituted so that two letters may assimilate, or for another cause (the nine/twelve letters of substitution proper)",
+   "new": "whether the letter is substituted so that two letters may assimilate, or for another purpose (the nine/twelve letters of substitution proper)",
+   "why": "The row is 'Purpose of substitution' (أغراض الإبدال, glossary 'Purposes of substitution') and the Arabic لأجل الإدغام أو لغيره names the end the substitution serves, not what brings it about; 'cause' is the map's word for the موجب, the phonetic cause (sarf:323 'despite the cause', sarf:326 'for a morphological cause'), so a student reads 'another cause' as a second cause of substitution rather than a second purpose, the wrong notion. The glossary note on 'Substitution not for the sake of assimilation' dropped 'for reasons other than' for exactly this, that it 'sounds like a list of causes'. One word swapped, the sentence keeps its shape, and the kinds beneath ('for the sake of assimilation', 'not for the sake of assimilation') are untouched."
+  }
+ ]
+}

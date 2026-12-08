@@ -1,0 +1,160 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:404",
+  "en": "Kinds of inflection",
+  "ar": "أقسام الإعراب",
+  "type": "axis",
+  "page": "A classification of classifications: the two ways the books classify the inflection itself, held together so that they are not read as a flat list beside the classification of what is parsed (the unit: a single word or a sentence). 11371 calls the four cases and moods أقسام الإعراب and 3284 gives the same name to the three kinds by visibility; both",
+  "rulings": []
+ },
+ "division": {
+  "id": "irab:106",
+  "en": "Case and mood",
+  "ar": "أنواع الإعراب",
+  "question_en": "Inflection by its kind",
+  "criterion_en": "which change the word-ending undergoes: nominative, accusative, jarr, jazm"
+ },
+ "kinds": [
+  {
+   "id": "irab:107",
+   "en": "Nominative",
+   "ar": "الرفع",
+   "type": "kind",
+   "page": "The inflection whose original sign is ḍamma (122234: علم الفاعلية); shared by nouns and the imperfect (رفع ونصب مشتركان، الجر للاسم، الجزم للفعل — 96770, 356, 121373, 10018, 9904). Its signs are the list below; the positions that take it are المرفوعات. Signs (",
+   "rulings": [
+    {
+     "id": "الف-تي-معها-ثلاثه-احرف-مقطوع-باصالتها-فصاعدا",
+     "en": "Alif with three or more certain radicals",
+     "ar": "الألف التي معها ثلاثة أحرف مقطوع بأصالتها فصاعدًا",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وإنْ كان مع الألف ثلاثةُ أحرف مقطوع بأصالتها فصاعدًا قُضي على الألف أنها زائدة، إِلَّا في مضاعف بنات الأربعة فإنَّ الألف يُقضى عليها بالأصالة.",
+     "definition_en": "If three or more certainly radical letters accompany the alif, it is judged augmentative, except in reduplicated quadriliterals, where it is judged radical.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "الف-تي-معها-حرفان",
+     "en": "Alif with two letters",
+     "ar": "الألف التي معها حرفان",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فإِن كان معها حرفان قَضيتَ عليها بأنها منقلبة من أصل، إذ لا بدَّ من الفاء والعين واللَّام، ونحو: رَمَى وغَزا.",
+     "definition_en": "If two letters accompany it, you judge it changed from a radical, since fāʾ, ʿayn and lām are indispensable, as in ramā and ghazā.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "الف-تي-معها-حرفان-مقطوع-باصالتهما-وما-عداهما-مقطوع-بزيادته",
+     "en": "Alif with two certain radicals and certain additional letters",
+     "ar": "الألف التي معها حرفان مقطوع بأصالتهما وما عداهما مقطوع بزيادته",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فإن كان معها حرفان مقطوعٌ بأصالتهما، وما عداهما مقطوعٌ بزيادته، كانت الألف منقلبة عن أصل، إذ لا بدَّ من ثلاثة أحرف أصول، كما تقدَّم.",
+     "definition_en": "If two letters with it are certainly radical and the rest certainly augmentative, the alif is changed from a radical, since three radical letters are indispensable.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "الف-مع-ميم-او-همزه-اولا-او-نون-ثالثه-ساكنه",
+     "en": "Alif with initial mīm/hamza or vowelless third nūn",
+     "ar": "الألف مع الميم أو الهمزة أوَّلًا أو النون الثالثة الساكنة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فإن كان ميمًا أو همزة أولًا، أو نونًا ثالثة ساكنة، قَضيتَ على الألف بأنها منقلبةٌ من أصل، وعلى الميم أو الهمزة أو النون بالزيادة. إِلَّا أن يقوم دليل على أصالتها وزيادة الألف، وذلك قليل لا يحفظ منه إِلَّا أَرطًى.",
+     "definition_en": "If the doubtful letter is an initial mīm or hamza, or a quiescent third nūn, the alif is judged changed from a radical and that letter augmentative, unless evidence shows otherwise, which is rare, only arṭā.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "الف-مع-غير-ذلك-من-زوائد",
+     "en": "Alif with other additional letters",
+     "ar": "الألف مع غير ذلك من الزوائد",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وإن كان غيرَ ذلك من الزوائد قَضيتَ على الألف بالزيادة، وعلى ما عداها بالأصالة، إِلَّا ما شذَّ، نحو: عُزَّى، إِلَّا أن يقوم دليل على أنَّ الألف منقلبة عن أصل. وذلك نحو: قَطَوطًى وشَجَوجًى وذَلَولًى.",
+     "definition_en": "If it is any other augment, the alif is judged augmentative and the rest radical, except anomalies like ʿuzzā, unless evidence shows the alif changed from a radical, as in qaṭawṭā, shajawjā and dhalawlā.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "زياده-نون-ثالثه-ساكنه-قبل-حرف-حلق",
+     "en": "Added vowelless third nūn before a guttural",
+     "ar": "زيادة النون ثالثة ساكنة قبل حرف الحلق",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "ولذلك لم تُزَد ثالثة ساكنة قبل حرف الحلق؛ لأنها إذ ذاك تكون من الفم وتضعف فيها الغُنَّة، فلا تشبه حرف العلَّة.",
+     "definition_en": "It is not augmented as a quiescent third letter before a guttural, since it is then pronounced from the mouth, its nasalization weakens, and it no longer resembles a weak letter.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "غنه",
+     "en": "Nasalization",
+     "ar": "الغُنَّة",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "أنَّ في النون غُنَّةً في الخياشيم، كما أنَّ في حروف المدِّ واللين مدًّا، والغُنَّة والمدّ كلُّ واحد منهما فضلُ صوت في الحرف.",
+     "definition_en": "The nūn has a nasal resonance in the nose, as the letters of prolongation have prolongation; each of nasalization and prolongation is a surplus of sound in the letter.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:122",
+   "en": "Accusative",
+   "ar": "النصب",
+   "type": "kind",
+   "page": "The inflection whose original sign is fatḥa (122234: علم المفعولية); shared by nouns and the imperfect. Its signs are the list below; the positions that take it are المنصوبات. Signs (11371: للنصب خمس علامات): الفتحة (الأصل) in الاسم المفرد، جمع التكسير، المضار",
+   "rulings": []
+  },
+  {
+   "id": "irab:192",
+   "en": "Genitive",
+   "ar": "الجر (الخفض)",
+   "type": "kind",
+   "page": "The inflection whose original sign is kasra (122234: علم المضاف إليه); specific to nouns (الجر للاسم). Its signs are the list below; the positions that take it are المجرورات. Signs (11371: للخفض ثلاث علامات): الكسرة (الأصل) in الاسم المفرد المنصرف، جمع التكسير",
+   "rulings": []
+  },
+  {
+   "id": "irab:197",
+   "en": "Jussive",
+   "ar": "الجزم",
+   "type": "kind",
+   "page": "The inflection whose original sign is sukūn (حذف الحركة); specific to the imperfect verb (الجزم للفعل). Its signs are the list below; the position that takes it is المجزومات. Signs (11371: للجزم علامتان): السكون (الأصل) in المضارع الصحيح الآخر; حذف حرف العلة i",
+   "rulings": [
+    {
+     "id": "علامه-جزم-مضارع",
+     "en": "Sign of the imperfect's jussive",
+     "ar": "علامة جزم المضارع",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "له ثلاث علامات: (السكون، وحذف حرف العلة، وحذف النون)",
+     "definition_en": "It has three signs: sukūn, dropping of the weak letter, and dropping of the nūn.",
+     "cases": 1,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 8,
+ "unit": "i-061"
+}

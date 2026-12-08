@@ -1,0 +1,695 @@
+{
+ "unit": "u-038",
+ "entries": [
+  {
+   "k": "node",
+   "id": "nahw:258",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام الفاعل",
+   "en": "Agents by form",
+   "parent": {
+    "ar": "الفاعل",
+    "en": "Agent"
+   },
+   "beneath": [
+    "Explicit-noun agent",
+    "Pronoun agent",
+    "Clausal agent"
+   ],
+   "question_en": "Agents by form",
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "nahw:265",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المبتدأ المخبر عنه والوصف",
+   "en": "Subjects completed by a predicate or an agent",
+   "parent": {
+    "ar": "المبتدأ",
+    "en": "Subject"
+   },
+   "beneath": [
+    "Subject with a predicate",
+    "Adjective as subject"
+   ],
+   "question_en": "Subjects by what completes them",
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "nahw:268",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المبتدأ المجرد واسم الناسخ",
+   "en": "Subjects with and without an abrogator",
+   "parent": {
+    "ar": "المبتدأ",
+    "en": "Subject"
+   },
+   "beneath": [
+    "Bare subject",
+    "Noun of an abrogator"
+   ],
+   "question_en": "Subjects by whether an abrogator has entered",
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "nahw:272",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام المسند",
+   "en": "Kinds of predicate term",
+   "parent": {
+    "ar": "المسند",
+    "en": "Predicate term"
+   },
+   "beneath": [
+    "Verb",
+    "Verbal interjection",
+    "Predicate"
+   ],
+   "question_en": "Predicate by kind",
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "nahw:276",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام الخبر",
+   "en": "Predicates by form",
+   "parent": {
+    "ar": "الخبر (خبر المبتدأ)",
+    "en": "Predicate"
+   },
+   "beneath": [
+    "Single-word predicate",
+    "Clausal predicate",
+    "Quasi-sentence predicate"
+   ],
+   "question_en": "Predicates by form",
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "nahw:280",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "خبر المبتدأ وخبر الناسخ",
+   "en": "Predicates with and without an abrogator",
+   "parent": {
+    "ar": "الخبر (خبر المبتدأ)",
+    "en": "Predicate"
+   },
+   "beneath": [
+    "Predicate of the bare subject",
+    "Predicate of an abrogator"
+   ],
+   "question_en": "Predicates by whether an abrogator has entered",
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "nahw:284",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام الفضلة",
+   "en": "Kinds of non-essential element",
+   "parent": {
+    "ar": "الفضلة",
+    "en": "Non-essential element"
+   },
+   "beneath": [
+    "Object",
+    "Vocative",
+    "Circumstantial accusative",
+    "Specifier",
+    "Exception",
+    "Prepositional phrase"
+   ],
+   "question_en": "Complements by kind",
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "nahw:286",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المفاعيل الخمسة",
+   "en": "The five kinds of object",
+   "parent": {
+    "ar": "المفعولات",
+    "en": "Object"
+   },
+   "beneath": [
+    "Direct object",
+    "Absolute object",
+    "Object of purpose",
+    "Adverbial object (adverb of time or place)",
+    "Object of accompaniment"
+   ],
+   "question_en": "Objects by kind",
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "nahw:288",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الصريح وغير الصريح",
+   "en": "Explicit and non-explicit direct objects",
+   "parent": {
+    "ar": "المفعول به",
+    "en": "Direct object"
+   },
+   "beneath": [
+    "Explicit direct object",
+    "Non-explicit direct object"
+   ],
+   "question_en": "Direct objects by being explicit",
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "nahw:291",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام المفعول غير الصريح",
+   "en": "Non-explicit direct objects by form",
+   "parent": {
+    "ar": "المفعول به غير الصريح",
+    "en": "Non-explicit direct object"
+   },
+   "beneath": [
+    "Clausal verbal noun",
+    "Clause standing for a single word",
+    "Prepositional phrase as direct object"
+   ],
+   "question_en": "Non-explicit direct objects by kind",
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "nahw:294",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "الجار والمجرور الواقع مفعولا به",
+   "en": "Prepositional phrase as direct object",
+   "parent": {
+    "ar": "أقسام المفعول غير الصريح",
+    "en": "Non-explicit direct objects by form"
+   },
+   "beneath": [],
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "nahw:300",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "الاشتغال (المشغول عنه)",
+   "en": "Preoccupation (noun with a preoccupied governor)",
+   "parent": {
+    "ar": "أبواب المفعول به",
+    "en": "Constructions of the direct object"
+   },
+   "beneath": [],
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "nahw:303",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام المفعول المطلق",
+   "en": "Absolute objects by function",
+   "parent": {
+    "ar": "المفعول المطلق",
+    "en": "Absolute object"
+   },
+   "beneath": [
+    "Absolute object emphasizing its governor",
+    "Absolute object marking the kind",
+    "Absolute object marking the number"
+   ],
+   "question_en": "Absolute objects by function",
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "nahw:304",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المفعول المطلق المؤكد لعامله",
+   "en": "Absolute object emphasizing its governor",
+   "parent": {
+    "ar": "أقسام المفعول المطلق",
+    "en": "Absolute objects by function"
+   },
+   "beneath": [],
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "nahw:305",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المفعول المطلق المبين للنوع",
+   "en": "Absolute object marking the kind",
+   "parent": {
+    "ar": "أقسام المفعول المطلق",
+    "en": "Absolute objects by function"
+   },
+   "beneath": [],
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "nahw:306",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المفعول المطلق المبين للعدد",
+   "en": "Absolute object marking the number",
+   "parent": {
+    "ar": "أقسام المفعول المطلق",
+    "en": "Absolute objects by function"
+   },
+   "beneath": [],
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "nahw:565",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المفعول المطلق باعتبار موافقة لفظ الفعل",
+   "en": "Cognate and non-cognate absolute objects",
+   "parent": {
+    "ar": "المفعول المطلق",
+    "en": "Absolute object"
+   },
+   "beneath": [
+    "Cognate absolute object",
+    "Non-cognate absolute object"
+   ],
+   "question_en": "Absolute objects by wording",
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "nahw:308",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أحوال المفعول له",
+   "en": "Objects of purpose by the article and annexation",
+   "parent": {
+    "ar": "المفعول له",
+    "en": "Object of purpose"
+   },
+   "beneath": [
+    "Bare object of purpose",
+    "Object of purpose with the article",
+    "Annexed object of purpose"
+   ],
+   "question_en": "Objects of purpose by bareness, the article and annexation",
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "nahw:309",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المفعول له المجرد من أل والإضافة",
+   "en": "Bare object of purpose",
+   "parent": {
+    "ar": "أحوال المفعول له",
+    "en": "Objects of purpose by the article and annexation"
+   },
+   "beneath": [],
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "nahw:310",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المفعول له المقترن بأل",
+   "en": "Object of purpose with the article",
+   "parent": {
+    "ar": "أحوال المفعول له",
+    "en": "Objects of purpose by the article and annexation"
+   },
+   "beneath": [],
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "nahw:311",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المفعول له المضاف",
+   "en": "Annexed object of purpose",
+   "parent": {
+    "ar": "أحوال المفعول له",
+    "en": "Objects of purpose by the article and annexation"
+   },
+   "beneath": [],
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "nahw:312",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المفعول فيه (الظرف)",
+   "en": "Adverbial object (adverb of time or place)",
+   "parent": {
+    "ar": "المفاعيل الخمسة",
+    "en": "The five kinds of object"
+   },
+   "beneath": [
+    "Adverbs of time and of place",
+    "Flexible and inflexible adverbs"
+   ],
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "nahw:313",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "ظرف الزمان والمكان",
+   "en": "Adverbs of time and of place",
+   "parent": {
+    "ar": "المفعول فيه (الظرف)",
+    "en": "Adverbial object (adverb of time or place)"
+   },
+   "beneath": [
+    "Adverb of time",
+    "Adverb of place"
+   ],
+   "question_en": "Adverbs by time and place",
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "nahw:315",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "ظرف الزمان المبهم والمختص",
+   "en": "Vague and specific adverbs of time",
+   "parent": {
+    "ar": "ظرف الزمان",
+    "en": "Adverb of time"
+   },
+   "beneath": [
+    "Vague adverb of time",
+    "Specific adverb of time"
+   ],
+   "question_en": "Time-adverbs by vagueness",
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "nahw:316",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ظرف الزمان المبهم",
+   "en": "Vague adverb of time",
+   "parent": {
+    "ar": "ظرف الزمان المبهم والمختص",
+    "en": "Vague and specific adverbs of time"
+   },
+   "beneath": [],
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "nahw:317",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ظرف الزمان المختص (المؤقت)",
+   "en": "Specific adverb of time",
+   "parent": {
+    "ar": "ظرف الزمان المبهم والمختص",
+    "en": "Vague and specific adverbs of time"
+   },
+   "beneath": [],
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "nahw:319",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "ظرف المكان المبهم والمحدود",
+   "en": "Vague and bounded adverbs of place",
+   "parent": {
+    "ar": "ظرف المكان",
+    "en": "Adverb of place"
+   },
+   "beneath": [
+    "Vague adverb of place",
+    "Bounded adverb of place"
+   ],
+   "question_en": "Place-adverbs by vagueness",
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "nahw:320",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ظرف المكان المبهم",
+   "en": "Vague adverb of place",
+   "parent": {
+    "ar": "ظرف المكان المبهم والمحدود",
+    "en": "Vague and bounded adverbs of place"
+   },
+   "beneath": [],
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "nahw:321",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ظرف المكان المختص (المحدود)",
+   "en": "Bounded adverb of place",
+   "parent": {
+    "ar": "ظرف المكان المبهم والمحدود",
+    "en": "Vague and bounded adverbs of place"
+   },
+   "beneath": [],
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "nahw:322",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الظرف المتصرف وغير المتصرف",
+   "en": "Flexible and inflexible adverbs",
+   "parent": {
+    "ar": "المفعول فيه (الظرف)",
+    "en": "Adverbial object (adverb of time or place)"
+   },
+   "beneath": [
+    "Flexible adverb",
+    "Inflexible adverb"
+   ],
+   "question_en": "Adverbs by flexibility",
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "nahw:327",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام المنادى",
+   "en": "Vocatives by form and definiteness",
+   "parent": {
+    "ar": "المنادى",
+    "en": "Vocative"
+   },
+   "beneath": [
+    "Single-word definite vocative",
+    "Intended indefinite",
+    "Unintended indefinite",
+    "Annexed vocative",
+    "Quasi-annexed vocative"
+   ],
+   "question_en": "Vocatives by kind",
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "nahw:333",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أغراض النداء",
+   "en": "Vocatives by purpose",
+   "parent": {
+    "ar": "المنادى",
+    "en": "Vocative"
+   },
+   "beneath": [
+    "Pure vocative",
+    "Vocative of appeal",
+    "Vocative of lament",
+    "Vocative of wonder"
+   ],
+   "question_en": "Vocatives by the purpose of the call",
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "nahw:338",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الترخيم",
+   "en": "Vocatives by clipping of the ending (apocopation)",
+   "parent": {
+    "ar": "المنادى",
+    "en": "Vocative"
+   },
+   "beneath": [
+    "Apocopated vocative",
+    "Non-apocopated vocative"
+   ],
+   "question_en": "Vocatives by apocopation",
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "nahw:342",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحال المفردة والجملة وشبهها",
+   "en": "Circumstantial accusatives by form",
+   "parent": {
+    "ar": "الحال",
+    "en": "Circumstantial accusative"
+   },
+   "beneath": [
+    "Single-word circumstantial accusative",
+    "Clausal circumstantial accusative",
+    "Quasi-sentence circumstantial accusative"
+   ],
+   "question_en": "Ḥāl by form",
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "nahw:346",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحال المؤسسة والمؤكدة",
+   "en": "Informative and emphatic circumstantial accusatives",
+   "parent": {
+    "ar": "الحال",
+    "en": "Circumstantial accusative"
+   },
+   "beneath": [
+    "Informative circumstantial accusative",
+    "Emphatic circumstantial accusative"
+   ],
+   "question_en": "Ḥāl by what it adds",
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "nahw:349",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحال المنتقلة والثابتة",
+   "en": "Transient and permanent circumstantial accusatives",
+   "parent": {
+    "ar": "الحال",
+    "en": "Circumstantial accusative"
+   },
+   "beneath": [
+    "Transient circumstantial accusative",
+    "Permanent circumstantial accusative"
+   ],
+   "question_en": "Ḥāl by transience",
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "nahw:352",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحال المشتقة والجامدة",
+   "en": "Derived and non-derived circumstantial accusatives",
+   "parent": {
+    "ar": "الحال",
+    "en": "Circumstantial accusative"
+   },
+   "beneath": [
+    "Derived circumstantial accusative",
+    "Non-derived circumstantial accusative"
+   ],
+   "question_en": "Ḥāl by derivation",
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "nahw:355",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحال الحقيقية والسببية",
+   "en": "Circumstantial accusatives by whose state they show",
+   "parent": {
+    "ar": "الحال",
+    "en": "Circumstantial accusative"
+   },
+   "beneath": [
+    "True circumstantial accusative",
+    "Causal circumstantial accusative"
+   ],
+   "question_en": "Ḥāl by whose state it shows",
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "nahw:358",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحال المقصودة والموطئة",
+   "en": "Circumstantial accusatives by intent",
+   "parent": {
+    "ar": "الحال",
+    "en": "Circumstantial accusative"
+   },
+   "beneath": [
+    "Circumstantial accusative intended in itself",
+    "Preparatory circumstantial accusative"
+   ],
+   "question_en": "Ḥāl by intent",
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "nahw:568",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحال باعتبار زمانها",
+   "en": "Circumstantial accusatives by time",
+   "parent": {
+    "ar": "الحال",
+    "en": "Circumstantial accusative"
+   },
+   "beneath": [
+    "Concurrent circumstantial accusative",
+    "Anticipated circumstantial accusative"
+   ],
+   "question_en": "Ḥāl by time",
+   "i": 40
+  }
+ ]
+}

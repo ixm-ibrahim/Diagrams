@@ -1,0 +1,22 @@
+{
+ "unit": "i-277",
+ "owner": "nahw:69",
+ "moves": [
+  {
+   "ruling": "تقدير-تاء",
+   "from": "nahw:69",
+   "to": "nahw:75",
+   "action": "push",
+   "why": "Its wording is a rule about nouns 'with no visible sign' (ما لا علامة فيه ظاهرة): in them the tāʾ is only assumed (عين، كتف), and their femininity is known from a feminine pronoun referring back, a feminine adjective, or the tāʾ returning in the diminutive. 'Feminine without a sign' is exactly the kind 'Feminine in meaning' (زينب، هند), so the ruling is true of that kind alone; a noun that shows its sign (فاطمة، حبلى، حمراء) needs none of these tests. The kind is otherwise empty, and this is its one defining rule."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "This division (by marking) crosses the sibling division by real sex (nahw:70) rather than nesting under one of its kinds: a noun feminine in form may be a true feminine (فاطمة، امرأة), a figurative one (غرفة، شجرة) or even a male's name (حمزة، طلحة), and a noun feminine in meaning may be true (هند، زينب، سعاد) or figurative (شمس، دار، عين، كتف). So neither division belongs beneath a kind of the other. The pushed ruling's own examples (عين، كتف) are figurative feminines, but its wording ('some nouns', 'no visible sign') covers true feminines too (هُنَيْدة shows the returning tāʾ as much as عُيَيْنة), so its home is 'Feminine in meaning' whatever the real-sex division says."
+  },
+  {
+   "note": "The six rulings left on the owner are not true of 'Feminine in meaning' (هند has no tāʾ and no alif), but they are not pushed to 'Feminine in form' either: they are the feminine SIGN itself, its forms (tāʾ marbūṭa, the vowelled tāʾ, the shortened and lengthened alif), where it attaches (adjectives, to tell masculine from feminine; never after فعول، مفعال، مفعيل، مفعل) and its effect (the alif bars full declension). The owner node houses the concept علامة التأنيث (its ids are مؤنث and علامه-تانيث; there is no separate classification of the sign), and the sign is the criterion of this very division ('by whether the feminine sign appears in the word'), so it is explained at the node that owns the division, not under one of its kinds. Their wording names no kind. If the user prefers the strict reading of inheritance, all six would go to nahw:74 'Feminine in form' together, leaving the owner with no rulings; that is a choice about where the sign concept lives, not something the wording settles."
+  }
+ ],
+ "stays": 6
+}

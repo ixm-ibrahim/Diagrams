@@ -1,0 +1,47 @@
+{
+ "changes": [
+  {
+   "id": "nahw:435",
+   "field": "question_en",
+   "old": "Abstract emphasis by what it removes",
+   "new": "Abstract emphasis by the misreading it removes",
+   "why": "Kept (skeptic ok). 'what it removes' names nothing; 'the misreading' is this card's own name for التوهم (heading 'Misreading removed', criterion 'by the misreading it removes'), so the statement names the notion the same way as its criterion. One swap, same sentence shape."
+  },
+  {
+   "id": "nahw:441",
+   "field": "criterion_en",
+   "old": "by how the substitute relates to what it replaces",
+   "new": "by how the substitute relates to the replaced word",
+   "why": "Kept (skeptic ok). 'what it replaces' is a gesture by function; 'the replaced word' is the heading's own name for المبدل منه on this card ('Relation to the replaced word') and on the divergent card ('Intent behind the replaced word'). One swap; 'followed word' (المتبوع) in the statement is exact and stays."
+  },
+  {
+   "id": "nahw:446",
+   "field": "criterion_en",
+   "old": "by whether the first was meant",
+   "new": "by whether the replaced word was intended",
+   "why": "Amended to the skeptic's wording. 'the first' is an ellipsis (the first what?); the Arabic criterion names المبدل منه, which the heading on the same card calls 'the replaced word'. And 'meant' is an everyday verb that in a grammar map also reads as 'signified'; قصد is 'intend', and the heading reads 'Intent behind the replaced word', so 'was intended' is the exact and parallel word. Accurate for the three kinds: retraction (intended, then turned from), error and forgetting (not intended)."
+  },
+  {
+   "id": "nahw:451",
+   "field": "criterion_en",
+   "old": "by whether the hearer gets a complete statement or request",
+   "new": "by whether the hearer receives a complete statement or request",
+   "why": "Kept (skeptic ok). 'gets' is on the vague list; 'receives' is its exact word and renders حصول خبر أو طلب للسامع. One swap; 'statement' and 'request' are exact for خبر and طلب and stay."
+  },
+  {
+   "id": "nahw:616",
+   "field": "question_en",
+   "old": "The classifications of the sentence by what it is built of: by the part it opens with (a noun, a verb or an adverbial), and by whether it is built of a condition and its answer bound by a conditional tool",
+   "new": "The classifications of the sentence by what it is built of: by the pillar it opens with (a noun, a verb or an adverbial), and by whether it is built of a condition and its answer bound by a conditional word",
+   "why": "Two swaps in one field. (1) Kept (skeptic ok): 'part' stands where the technical term exists; 'pillar' is the fixed name's own word ('Opening pillar') and the model statement 'Sentences by their opening pillar: a noun, a verb, or an adverbial' already counts the adverbial opening among the pillars. (2) Added, missed by both of us: 'tool' is an everyday word standing where the map's exact name exists; design/glossary.json renders الأداة 'Function word' with the note \"'tool' rejected\", and the syntax outline's own kind for أدوات الشرط (nahw:402) is 'Conditional words', whose page reads 'The words that tie a condition to its answer', so 'a conditional word' names the notion as the map does (accurate: the conditional words are nouns and particles alike, so 'particle' would be wrong). 'What it is built of' and 'bound by' (ربط) stay."
+  },
+  {
+   "id": "nahw:616",
+   "field": "criterion_en",
+   "old": "each sorts the sentence by its parts, what it is composed of, not by what it says nor by where it stands in a larger sentence",
+   "new": "each sorts the sentence by its parts, what it is composed of, not by its meaning nor by its inflectional position in a larger sentence",
+   "why": "Kept (skeptic ok). 'what it says' and 'where it stands' are gestures at معناها and محلها من الإعراب; 'its meaning' matches the fixed sister axis 'Meaning of the sentence', and 'its inflectional position' is the fixed term for محل من الإعراب, with 'in a larger sentence' keeping the sense (the sentence occupying a single word's position). 'By its parts, what it is composed of' stays: the Arabic has no term there (ما تتركب منه), and 'pillars' would be wrong for the conditional row's condition and answer."
+  }
+ ],
+ "note": "Read all six classifications (nahw:432, 435, 441, 446, 451, 616), my proposal and the skeptic's file; took the skeptic's 'was intended' on nahw:446, kept the five accepted changes, and added one word the skeptic listed as not missed but the glossary refutes ('conditional tool' → 'conditional word', merged into the nahw:616 statement entry so the field has one old → new); left as exact: Emphasis, Means of emphasis, 'Emphasis by means', 'by repeating the word or using set words' ('word' is itself the exact term كلمة, 'set words' the fixed emphasisers), Emphasis by repetition, Abstract emphasis (by set words), Misreading removed and its two kinds ('possibility' answers to the grammarians' احتمال المجاز), Substitute and its six kinds (part/whole are البعض/الكل), 'followed word' (المتبوع) in the substitute statement, the headings 'Relation to the replaced word', 'Intent behind the replaced word', 'Completeness of sense' and 'Relation between the parts' (جزءا المركب, no term exists), the fixed names Compound, Sentence (complete compound), Fragment (incomplete compound), Structure of the sentence, Opening pillar and Conditionality, and the relative clauses 'what it is built of' and 'by its parts, what it is composed of' (ما تتركب منه); the user's late remark about 'Case and mood' names no node of this unit."
+}

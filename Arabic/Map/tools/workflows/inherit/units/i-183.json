@@ -1,0 +1,86 @@
+{
+ "outline": "syntax",
+ "owner": {
+  "id": "nahw:213",
+  "en": "Particle specific to verbs",
+  "ar": "الحرف المختص بالأفعال",
+  "type": "kind",
+  "page": "They govern the imperfect (9904).",
+  "rulings": [
+   {
+    "id": "حروف-مختصه-بالافعال-مهمله",
+    "en": "Verb-restricted non-governing particles",
+    "ar": "الحروف المختصة بالأفعال المهملة",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "قد والسين وسوف فهي لا تدخل إلا على الأفعال، ومع ذلك، فهي لا تعمل شيئا، وعلة إهمالها، أن كل حرف منها، نزل منزلة الجزء من الفعل",
+    "definition_en": "qad, the sin and sawfa, which attach only to verbs yet govern nothing, since each is treated as a part of the verb.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "حروف-جزم",
+    "en": "Jussive particles",
+    "ar": "حروف الجزم",
+    "group": "property",
+    "books": 2,
+    "definition_ar": "وَيُجْزَمُ الفِعْلُ بِلَمْ فِي النَّفْي واللاَّمِ فِي الأَمْرِ وَلاَ فِي النَّهْيِ وَمِنْ حُرُوفِ الجَزمِ أَيْضًا لمَّا وَمَنْ يَزِدْ فِيهَا يَقُلْ أَلَّما",
+    "definition_en": "The verb takes jazm by lam of negation, the lam of command, la of prohibition, and also lamma, or alamma with an addition.",
+    "cases": 2,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "حروف-نصب",
+    "en": "Verb-restricted particles governing the subjunctive, not the jussive",
+    "ar": "حروف النصب",
+    "group": "property",
+    "books": 2,
+    "definition_ar": "ما عملت النصب، ولم تعمل الجزم، والعلة في ذلك، أن لن الناصبة، أشبهت لا النافية للجنس في معناها، فعملت عملها",
+    "definition_en": "Verb-specific particles that govern the subjunctive rather than the jussive, because lan resembles the generic-negating la in meaning.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "nahw:593",
+  "en": "Government",
+  "ar": "الحرف المختص بالأفعال باعتبار عمله",
+  "question_en": "Verb-specific particles by what they do to the verb: subjunctive, jussive, or no government",
+  "criterion_en": "whether the particle makes the imperfect subjunctive (أنْ، لن، كي، إذن), makes it jussive (لم، لمّا، لام الأمر، لا الناهية، إنْ), or governs nothing (قد، السين، سوف، the particles of urging)"
+ },
+ "kinds": [
+  {
+   "id": "nahw:594",
+   "en": "Subjunctive particles",
+   "ar": "أحرف نصب المضارع",
+   "type": "kind",
+   "page": "The particles that make the imperfect verb subjunctive: أنْ، لن، كي، إذن (and أنْ suppressed after other words); their government is treated in the inflection outline.",
+   "rulings": []
+  },
+  {
+   "id": "nahw:595",
+   "en": "Jussive particles",
+   "ar": "أحرف جزم المضارع",
+   "type": "kind",
+   "page": "The particles that make the imperfect verb jussive: لم، لمّا، لام الأمر، لا الناهية for one verb, إنْ and إذما for two; their government is treated in the inflection outline.",
+   "rulings": []
+  },
+  {
+   "id": "nahw:596",
+   "en": "Non-governing verb-specific particle",
+   "ar": "الحرف المختص بالفعل غير العامل",
+   "type": "kind",
+   "page": "A particle that enters only on verbs without changing their ending: قد, the future particles السين and سوف, the particles of urging and offering.",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 3,
+ "unit": "i-183"
+}

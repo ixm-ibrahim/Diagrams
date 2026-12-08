@@ -1,0 +1,39 @@
+{
+ "unit": "i-233",
+ "owner": "nahw:382",
+ "moves": [
+  {
+   "ruling": "الا-ذات-توكيد",
+   "from": "nahw:382",
+   "to": "nahw:393",
+   "action": "push",
+   "same_as": "تكرار-الا-للتوكيد",
+   "why": "Its wording is about illā alone ('إذا كررت إلا لقصد التوكيد'): a repeated illā cancelled for emphasis cannot occur with ghayr/siwā, khalā/ʿadā/ḥāshā or laysa/lā yakūnu, so it holds for the illā kind only. On arrival it says the same thing as the kind's own 'تكرار إلا للتوكيد' (a repeated illā for emphasis is redundant, governs nothing after it, and occurs after a conjunctive wāw or before a badal), so fold it into that entry, whose wording is fuller (it adds the test that the second illā could be omitted), and carry over this ruling's two cases."
+  },
+  {
+   "ruling": "ناصب-مستثني",
+   "from": "nahw:382",
+   "to": "nahw:393",
+   "action": "push",
+   "why": "Its content is the illā answer to 'what makes the excepted noun accusative': 'ناصب المستثنى هو إلا لا ما قبلها ولا كلمة أستثني مضمرا', with the reason drawn from illā's own nature (specific to nouns, not part of them, cancelled only when it stands between an emptied governor and its object). After ghayr/siwā the excepted noun is genitive by annexation, after khalā/ʿadā it is the verb's object (as the kind's own 'ما خلا وما عدا' says), after laysa it is the predicate; so this dispute and its resolution hold for the illā kind only."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The rulings on 'excepted noun after illā' (first, second and third state; rule for the excepted noun after illā; three states; excepted noun preceding the excepted-from noun) all turn on whether the speech is complete or incomplete (تام / ناقص، مفرغ) and affirmative or negative (موجب / غير موجب). If Exception also has a classification by the completeness or by the affirmation of the speech, the case rules of those kinds only make sense for the illā kind: after ghayr and siwā the excepted noun is always genitive, after khalā/ʿadā/ḥāshā accusative or genitive, after laysa/lā yakūnu accusative, whatever the speech is. That classification (or at least its case rules) belongs beneath 'excepted noun after illā'."
+  },
+  {
+   "note": "The same holds for connected and disconnected exception (متصل / منقطع): the second state's option of badal is what the books restrict for the disconnected exception (the Hijazis allow only the accusative), again a matter of the excepted noun after illā, not of the other tools."
+  },
+  {
+   "note": "Repetition of illā (تكرار إلا) is listed on Exception's page as hanging on the owner, but every ruling about it presupposes that the tool is illā; both the emphatic and the non-emphatic ruling already sit on the illā kind, and the stray emphatic one is pushed there here. If repeated illā is a classification of Exception, it belongs beneath 'excepted noun after illā'. Its non-emphatic ruling in turn presupposes the emptied / not emptied distinction (مع تفريغ / دون تفريغ), that is the completeness classification above."
+  },
+  {
+   "note": "'Mā khalā and mā ʿadā' on the khalā/ʿadā/ḥāshā kind only makes sense for the verb reading of these tools (mā is the maṣdar particle, khalā/ʿadā its clause, the excepted noun their object). The kind's page says they are 'verbs or prepositions'; if that kind is ever split by part of speech, this ruling goes to the verb side, and ḥāshā, which does not take mā, is outside it."
+  },
+  {
+   "note": "Not a dependency, but worth knowing: 'Exception with mā ʿadā, mā khalā and laysa' (always accusative) is true of exactly two kinds (khalā/ʿadā/ḥāshā and laysa/lā yakūnu) and false of the other two, so under the rules there is no single kind to push it to and it stays on Exception; its khalā/ʿadā half is already covered by 'mā khalā and mā ʿadā' on nahw:395. 'Exception with words other than illā' (tools of three groups) simply restates this division's three non-illā kinds. The five quasi-exception entries (lā siyyamā in the sense of 'particularly', noun after lā siyyamā, siyy, mā attached to siyy, quasi-exception) are about no kind of this division and stay on Exception only because quasi-exception hangs there."
+  }
+ ],
+ "stays": 20
+}

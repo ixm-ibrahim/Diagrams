@@ -1,0 +1,27 @@
+{
+ "unit": "p-050",
+ "changes": [
+  {
+   "id": "sarf:141",
+   "field": "criterion_en",
+   "old": "By obligation and frequency: obligatory (the future affirmative oath complement), near-obligatory (after conditional immā), frequent (after a request), rare (after negative lā, extra mā), impossible (11825)",
+   "new": "By obligation and frequency: obligatory (the future affirmative answer to the oath), near-obligatory (after conditional immā), frequent (after a request), rare (after negative lā, redundant mā), impermissible (11825)",
+   "why": "Three words swapped in one field, the list of grades untouched. 'Impossible' → 'impermissible': ممتنع is the ruling opposite to جائز, not a physical impossibility; the fifth kind beneath this row is already 'Impermissible emphasis', the glossary entry for التوكيد الممتنع says this criterion follows it, and 'impermissible' is the map's word for الممتنع everywhere else (Impermissible assimilation). 'Oath complement' → 'answer to the oath' (the skeptic's catch): جواب القسم is 'Answer to the oath' in the glossary and in the iʿrāb outline (irab:347), 'answer' being the map's one word for الجواب ('Answer to the condition', 'Answer to a request'), and 'complement' misleads, since in English a complement is a required element. 'Extra mā' → 'redundant mā' (the skeptic's catch): الزائد is the map's 'Redundant' (Redundant preposition, Redundant kāna, Redundant particles), and 'extra' is the everyday word for it. 'After a request' stays: الطلب is 'Request' in the glossary."
+  },
+  {
+   "id": "sarf:151",
+   "field": "question_en",
+   "old": "The verb attached to the subject pronouns, by the class of the verb",
+   "new": "The verb attached to the nominative pronouns, by the class of the verb",
+   "why": "ضمائر الرفع are the nominative pronouns, the name the node ('Attachment of the nominative pronouns') and all six kinds beneath it already use, and the glossary's binding substitution ('with the subject pronouns' → 'with the nominative pronouns', 'subject' being reserved for المبتدأ). 'Subject pronouns' also misleads: the pronoun attached to a passive verb is the deputy doer, not a subject. One word swapped, the sentence shape kept. The skeptic accepted it."
+  },
+  {
+   "id": "sarf:151",
+   "field": "criterion_en",
+   "old": "By the class of the attached verb (fully sound and hamzated, doubled, assimilated, hollow, defective, doubly weak): the soundness partition reused to give each class its rule when the pronouns are attached (11243: حكم الأفعال عند إسنادها إلى الضمائر; 10018; 3284)",
+   "new": "By the class of the attached verb (fully sound and hamzated, doubled, first-weak, hollow, defective, doubly weak): the soundness partition reused to give each class its rule when the pronouns are attached (11243: حكم الأفعال عند إسنادها إلى الضمائر; 10018; 3284)",
+   "why": "المثال is 'First-weak verb' in the glossary (the set review of the verb-class names: the first radical is wāw or yāʾ) and in the kind beneath this row (sarf:155 'First-weak verb with the nominative pronouns'); in this map 'assimilation' is الإدغام, which only the doubled verb undergoes, so 'assimilated' standing beside 'doubled' in the same list sends the student to the wrong class. The six class names in the criterion now match the six kinds; nothing else touched. The skeptic accepted it."
+  }
+ ],
+ "note": "Read all six classifications (sarf:133, sarf:138, sarf:141, sarf:148, sarf:151, sarf:159), the proposal and the skeptic's file, and checked the skeptic's glossary claims in design/glossary.json (جواب القسم = Answer to the oath, الزائد = Redundant, التوكيد الممتنع = Impermissible emphasis, المثال = First-weak verb, الإدغام = Assimilation): all hold, so its two missed words are taken in its wording and folded into the one sarf:141 change with the spine's current text as 'old'. Everything else is already exact and was left as it is: tense, perfect and imperfect, 'made passive' (a standard phrase like 'made accusative'), the nūn of emphasis, heavy and light, doubled and vowelless, admits / eligibility, 'can never / always / sometimes be emphasized' (admissibility, قبول), obligatory, near-obligatory, frequent, rare, 'after a request' (الطلب), 'conditional immā', 'actual state' for بحسب الواقع, soundness of radicals, class and partition, the six verb classes, bare and augmented patterns, meanings of the augmented forms, and 'give each class its rule' (لبيان حكم كل قسم: it names no grammatical notion loosely, so swapping it for 'state' would be churn). The mixed spelling emphasized / emphasised was left, since spelling is not a question of exactness."
+}

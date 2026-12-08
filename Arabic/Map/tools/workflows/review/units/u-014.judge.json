@@ -1,0 +1,276 @@
+{
+ "changes": [
+  {
+   "i": 2,
+   "ar": "الباب (النحو)",
+   "en_old": "Class",
+   "en_new": "Chapter",
+   "reason": "Rule 1: the student reads باب as 'chapter' in every grammar book, and the scholar confirms it is the literal term Carter and Owens use and the one the Ibn ʿAqīl and Ājurrūmiyya translations keep ('chapter of ẓanna'); it is a name a student can look up. 'Class' is nobody's term for the naḥw bāb, and the map already uses 'class' about 25 times for ṣarf and declension groupings (conjugation class, fariḥa class, dadan class, ʿuniya class, sinīn class), so the student reports exactly the confusion rule 4 forbids: 'in a ṣarf setting class makes me think of verb forms/patterns'. The note's reason ('a verb class') describes the thing but is not a term; the ṣarf bāb keeps 'conjugation class'. New note: the naḥw bāb is the chapter the grammar books devote to a verb and its sisters (باب ظن, باب أعطى, باب أعلم وأرى); the ṣarf bāb and the 'X وبابه' declension groups (sinīn, al-aḥmar) stay 'class'.",
+   "follow": [
+    "Class of arā -> Chapter of arā"
+   ]
+  },
+  {
+   "i": 3,
+   "ar": "باب ظن",
+   "en_old": "Class of ẓanna",
+   "en_new": "Chapter of ẓanna",
+   "reason": "Follows entry 2. Both readers list 'chapter of ẓanna' (the student from grammar books, the scholar as Carter's rendering of bāb), so it meets rule 1 outright. 'ẓanna and its sisters' is the commonest name, but it is already the English of the separate term ظن وأخواتها, and the chapter is wider than the sisters (it also takes in the verbs of transformation, ṣayyara and its like), so the two keep distinct names under rule 4. 'The ẓanna chapter' would be fine English too, but 'chapter of X' is the form the translations use.",
+   "follow": []
+  },
+  {
+   "i": 4,
+   "ar": "باب أعطى",
+   "en_old": "Class of aʿṭā",
+   "en_new": "Chapter of aʿṭā",
+   "reason": "Follows entry 2, parallel to 'Chapter of ẓanna'; both readers list 'the chapter of aʿṭā'. 'aʿṭā and its sisters' stays with أعطى وأخواتها (entry 5), a separate Arabic term, so the chapter and the sisters keep distinct names as for ẓanna.",
+   "follow": []
+  },
+  {
+   "i": 6,
+   "ar": "ما أصل مفعوليه مبتدأ وخبر",
+   "en_old": "Objects originally subject and predicate",
+   "en_new": "Verbs whose two objects were originally subject and predicate",
+   "reason": "The Arabic names the verb (ما = the verb whose two objects were originally subject and predicate), not the objects, and the current heading drops 'two'; both readers say it reads as a kind of object, and both independently offer this wording (the student from classes, the scholar as Carter and Badawi–Carter–Gully's rendering). 'Subject' for المبتدأ is the map's own English (the doer is 'doer', not 'subject'), so no collision. Rule 3: say what the thing is.",
+   "follow": [
+    "Objects not originally subject and predicate -> Verbs whose two objects were not originally subject and predicate"
+   ]
+  },
+  {
+   "i": 10,
+   "ar": "ما يتعدى تارة ويلزم أخرى",
+   "en_old": "Transitive or intransitive by use",
+   "en_new": "Sometimes transitive, sometimes intransitive",
+   "reason": "'By use' is vague to the student and unclear to the scholar; the Arabic says 'transitive at one time, intransitive at another', and both readers independently render it 'sometimes transitive, sometimes intransitive' (the student as the phrase they know, the scholar as the plain rendering; 'ambitransitive' is foreign to the Arabic-grammar literature). Rule 3 plain descriptive English; no collision in the map; 0 uses, so nothing else moves.",
+   "follow": []
+  },
+  {
+   "i": 11,
+   "ar": "المتصرف (الفعل) / الفعل المتصرف",
+   "en_old": "Conjugating verb",
+   "en_new": "Conjugable verb",
+   "reason": "'Conjugable' is the English adjective (a verb is conjugable; 'conjugating verb' is nobody's term, as the scholar says), it is what the student's teachers and Arabic Tutor use (rule 1), and the scholar names it the collision-free standard form once 'inflected' is barred because the map uses 'inflection' for الإعراب. The note rejected 'conjugable' only so that the adjective pairs with التصرف = conjugation; 'conjugable'/'conjugation' pair just as well (same root), so that reason does not hold. The opposite الجامد stays on the same adjective (non-conjugable), since its own note keeps 'frozen/inert/invariable' out to hold الجامد to one notion.",
+   "follow": [
+    "Conjugating and non-conjugating verbs -> Conjugable and non-conjugable verbs",
+    "Conjugating and non-conjugating verbs of the heart -> Conjugable and non-conjugable verbs of the heart",
+    "Conjugating verbs of the heart -> Conjugable verbs of the heart"
+   ]
+  },
+  {
+   "i": 13,
+   "ar": "تام التصرف / ما يتصرف تصرفاً تاماً",
+   "en_old": "Fully conjugating",
+   "en_new": "Fully conjugable",
+   "reason": "Same adjective as entry 11; both readers list 'fully conjugable' (the scholar's first choice 'fully inflected' is barred by inflection = الإعراب). 'Fully conjugable sisters' keeps the kāna heading readable.",
+   "follow": [
+    "Fully conjugating verb -> Fully conjugable verb",
+    "Fully conjugating sisters -> Fully conjugable sisters",
+    "Fully and partly conjugating verbs -> Fully and partly conjugable verbs"
+   ]
+  },
+  {
+   "i": 14,
+   "ar": "ناقص التصرف / ما يتصرف تصرفاً ناقصاً",
+   "en_old": "Partly conjugating",
+   "en_new": "Partly conjugable",
+   "reason": "Same adjective as entry 11; the student heard 'partially conjugable', the scholar lists 'partly conjugable'. 'Defective' is kept out, as the scholar warns: the map already uses 'defective verb' for the final-weak الناقص and 'defective noun' for المنقوص.",
+   "follow": [
+    "Partly conjugating verb -> Partly conjugable verb",
+    "Partly conjugating sisters -> Partly conjugable sisters"
+   ]
+  },
+  {
+   "i": 15,
+   "ar": "ما لا يتصرف",
+   "en_old": "Non-conjugating",
+   "en_new": "Non-conjugable",
+   "reason": "Same adjective as entry 11; 'non-conjugable' is on both readers' lists. 'Frozen' (jāmid) is common in classes, but ما لا يتصرف also heads kāna's sisters that do not conjugate (laysa, dāma), where 'frozen sisters' would mislead, and the glossary note on الجامد rejects frozen/inert/invariable to keep الجامد one notion; 'non-conjugable' keeps the fully/partly/non- triad transparent. The scholar's worry about adverbs does not arise: الظرف غير المتصرف already has its own English ('inflexible adverb'), so no verb word sits under adverbs.",
+   "follow": [
+    "Non-conjugating verb -> Non-conjugable verb",
+    "Non-conjugating sisters -> Non-conjugable sisters",
+    "Non-conjugating verbs of the heart -> Non-conjugable verbs of the heart",
+    "Kinds of the non-conjugating verb -> Kinds of the non-conjugable verb"
+   ]
+  },
+  {
+   "i": 16,
+   "ar": "الحرف المختص",
+   "en_old": "Restricted particle",
+   "en_new": "Specific particle",
+   "reason": "The student does not connect 'restricted' to مختص (reads it as a particle restricted in some usage) and names 'specific particle' as the term from classes; the scholar says 'restricted' is nobody's term and is the literature's word for المقيد (against المطلق 'absolute'), and endorses 'specific particle / particle specific to nouns'. Rule 1 is met by 'specific'. The note kept 'restricted' to keep المختص one word, but the map already renders المختص 'specific' for adverbs (Specific adverb of time, الظرف المختص), so 'specific' is what makes المختص one word; 'restricted' is what leaves it two. 'Specialised' stays rejected: 'specific to nouns' is the plain phrase the student knows. 'Specific relative noun' (الموصول الخاص) is the same idea in a different part of speech and cannot be confused with it. The bundled glossary entry 'Restricted to' (المختص بـ, pronoun and particle) and the pronoun compounds follow, so one Arabic word has one English.",
+   "follow": [
+    "Restricted to -> Specific to",
+    "Restricted to overt nouns -> Specific to overt nouns",
+    "Restricted to the nominative position -> Specific to the nominative position",
+    "Pronouns restricted to the nominative position -> Pronouns specific to the nominative position",
+    "Pronouns restricted to the accusative position -> Pronouns specific to the accusative position"
+   ]
+  },
+  {
+   "i": 17,
+   "ar": "الحرف المشترك",
+   "en_old": "Common particle",
+   "en_new": "Particle common to nouns and verbs",
+   "reason": "Bare 'common particle' reads as 'a frequent particle' (student: misleading; scholar: clear only with the complement). The Arabic الحرف المشترك is the short form of الحرف المشترك بين الأسماء والأفعال (entry 20), one concept, so the two cannot be confused and may share the English that both readers mark standard/known. 'Shared particle' would give المشترك a second English on particles beside 'Common negative particles' (أحرف النفي المشتركة) and the map-wide 'common' (common relative noun, common to the three positions), so it is rejected. 0 uses, so no node changes.",
+   "follow": []
+  },
+  {
+   "i": 18,
+   "ar": "الحرف المختص بالأسماء",
+   "en_old": "Particle restricted to nouns",
+   "en_new": "Particle specific to nouns",
+   "reason": "Follows entry 16; 'specific to nouns' is the usual wording for both readers (student: 'my teachers say a particle is specific to nouns'; scholar: ikhtiṣāṣ = being specific to one part of speech, which is why the particle governs).",
+   "follow": [
+    "Kinds of particle restricted to nouns -> Kinds of particle specific to nouns"
+   ]
+  },
+  {
+   "i": 19,
+   "ar": "الحرف المختص بالأفعال",
+   "en_old": "Particle restricted to verbs",
+   "en_new": "Particle specific to verbs",
+   "reason": "Follows entry 16, as entry 18.",
+   "follow": [
+    "Kinds of particle restricted to verbs -> Kinds of particle specific to verbs",
+    "Negative particles restricted to the verb -> Negative particles specific to the verb"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "i": 1,
+   "en": "Triply transitive",
+   "reason": "Student known, scholar standard; formed on the map's 'doubly transitive' (Wright, Ryding). 'Verbs that take three objects' is a gloss, not a name."
+  },
+  {
+   "i": 5,
+   "en": "aʿṭā and its sisters",
+   "reason": "Both readers: the fixed English idiom for وأخواتها (kāna and its sisters, inna and its sisters)."
+  },
+  {
+   "i": 7,
+   "en": "Directly transitive",
+   "reason": "Both readers: standard, no issues."
+  },
+  {
+   "i": 8,
+   "en": "Prepositionally transitive",
+   "reason": "Student: not the phrase heard but immediately clear; scholar: clear and defensible. 'Indirectly transitive' is the textbook pair but says less (a beginner may hear 'indirect object'), while 'prepositionally' says what the thing is (transitive through a preposition, Wright's 'by means of a preposition'). Rule 5: not clearly better, so keep; the heading 'Directly and prepositionally transitive verbs' stays."
+  },
+  {
+   "i": 9,
+   "en": "Neither transitive nor intransitive",
+   "reason": "Both readers: literal and clear; the English grammars have no fixed term, so the literal phrase is right."
+  },
+  {
+   "i": 12,
+   "en": "Conjugation",
+   "reason": "Right for verbs (Ryding: 'verb with full conjugation'); the student knows it. The blur with التصريف does not arise in the map, where التصريف is 'morphology' (Topics of verb morphology) and the only other 'conjugation' is the ṣarf 'conjugation class'. The scholar's point about adverbs is already met: الظرف المتصرف / غير المتصرف have their own English ('flexible / inflexible adverb'). 'Conjugability' is less familiar to a beginner and gains nothing now that the adjective is 'conjugable', which pairs with it."
+  },
+  {
+   "i": 20,
+   "en": "Particle common to nouns and verbs",
+   "reason": "Both readers: the normal full rendering. Entry 17 (the Arabic short form) now takes the same English."
+  },
+  {
+   "i": 21,
+   "en": "As a preposition",
+   "reason": "Both readers accept it as a sub-heading under a letter or word (the lām > as a preposition; 'Kay as a preposition', 'Khalā, ʿadā and ḥāshā as prepositions'), which is what الجارة is: the letter in its genitive-governing use, not a thing of its own. Keep; if any node ever shows it alone, that node should read 'prepositional use'."
+  },
+  {
+   "i": 22,
+   "en": "min",
+   "reason": "Transliteration is rule 3 for particles and the practice of Wright and Ryding; both readers. The scholar's bracketed glosses ('from', 'to', 'in') belong in a description, not in the name."
+  },
+  {
+   "i": 23,
+   "en": "ilā",
+   "reason": "As entry 22."
+  },
+  {
+   "i": 24,
+   "en": "ʿan",
+   "reason": "As entry 22."
+  },
+  {
+   "i": 25,
+   "en": "ʿalā",
+   "reason": "As entry 22."
+  },
+  {
+   "i": 26,
+   "en": "fī",
+   "reason": "As entry 22."
+  },
+  {
+   "i": 27,
+   "en": "The bāʾ",
+   "reason": "Cited by letter name, as teachers, Wright and Lane do; the entry covers the operating particle in all its uses (preposition, oath), so the letter name, not 'bi-', is right."
+  },
+  {
+   "i": 28,
+   "en": "The lām",
+   "reason": "Standard; Wright and Lane name the lāms by letter."
+  },
+  {
+   "i": 29,
+   "en": "The kāf",
+   "reason": "Standard, both readers."
+  },
+  {
+   "i": 30,
+   "en": "The wāw",
+   "reason": "Standard, both readers."
+  },
+  {
+   "i": 31,
+   "en": "The fāʾ",
+   "reason": "Standard, both readers."
+  },
+  {
+   "i": 32,
+   "en": "ḥattā",
+   "reason": "As entry 22."
+  },
+  {
+   "i": 33,
+   "en": "rubba",
+   "reason": "As entry 22."
+  },
+  {
+   "i": 34,
+   "en": "mudh and mundhu",
+   "reason": "As entry 22."
+  },
+  {
+   "i": 35,
+   "en": "wāw of oath",
+   "reason": "Both readers standard (Ryding, BCG 'of oath'; Wright and Lane 'of swearing' equally current); no collision."
+  },
+  {
+   "i": 36,
+   "en": "tāʾ of oath",
+   "reason": "As entry 35."
+  },
+  {
+   "i": 37,
+   "en": "kay",
+   "reason": "As entry 22."
+  },
+  {
+   "i": 38,
+   "en": "matā",
+   "reason": "As entry 22."
+  },
+  {
+   "i": 39,
+   "en": "The two particles of comparison",
+   "reason": "Scholar standard (Wright; Lane's 'kāf of comparison'); the student has met 'kāf of comparison'. The student's worry, that 'comparison' pulls toward the comparative, does not arise in this map: اسم التفضيل is 'elative' everywhere and 'comparative' appears nowhere. 'Resemblance' cannot be used: it is already the map's English for شبه الحرف (Resemblance to the particle, 7 nodes), so moving التشبيه onto it would make two Arabic terms share one English (rule 4)."
+  },
+  {
+   "i": 40,
+   "en": "Comparison",
+   "reason": "As entry 39: standard for the grammatical tashbīh (Wright, Lane), 16 uses including 'Ka-anna of comparison'; 'elative' keeps the comparative apart; 'resemblance' is taken by شبه الحرف; 'likening' stays rejected; 'simile' is the balāgha sense, which the map does not treat."
+  }
+ ]
+}

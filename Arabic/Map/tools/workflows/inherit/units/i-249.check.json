@@ -1,0 +1,7 @@
+{
+ "unit": "i-249",
+ "ok": true,
+ "reason": "The sorter made no moves, and none is warranted. The Sentence node (nahw:453) carries two rulings: 'Minor sentence' (listed-جمله-صغري), a property about a sentence that serves as the predicate inside a larger one, and 'Sentences by syntactic position' (اعراب-جمل), a pointer topic about which sentences have a place in inflection. Neither names the affirmative or the non-affirmative sentence, and neither states a condition that holds for one of them alone: a minor sentence and a sentence with a syntactic position can each be affirmative or carry a negation. Both rulings therefore stay on the Sentence node, which is where they are. The two kinds (nahw:536 Affirmative sentence, nahw:537 Non-affirmative sentence) carry no rulings at all, so there is nothing to lift, merge or move between them. No dependency arises either: the kinds have no rulings that could presuppose another classification of the Sentence node.",
+ "moves": [],
+ "missed": []
+}

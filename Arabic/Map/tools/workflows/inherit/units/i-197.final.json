@@ -1,0 +1,41 @@
+{
+ "unit": "i-197",
+ "owner": "nahw:275",
+ "moves": [
+  {
+   "ruling": "وجوب-مطابقه-خبر-للمبتدا",
+   "from": "nahw:275",
+   "to": "nahw:277",
+   "action": "push",
+   "why": "Kept; the skeptic supports it. Its wording requires the predicate itself to agree with the subject in singular, dual and plural and in masculine and feminine, inflections only a single word carries. A clause (nahw:278) and an adverb or prepositional phrase (nahw:279) have no number or gender to agree in; they are tied to the subject by other means that already sit on those kinds as rulings of different content (the linking pronoun and the conditions of the clausal predicate on nahw:278; the elided governor whose pronoun passes to the phrase on nahw:279). Its own book, جامع الدروس العربية, defines the single-word predicate as 'what is not a clause, even if dual or plural' and restates this very rule in full under that kind ('ومتى تحمل الخبر ضمير المبتدأ لزمت مطابقته له إفرادا وتثنية وجمعا وتذكيرا وتأنيثا'), with single-word examples only (checked in the library text, vol. 2 p. 263). Its one sub-ruling (the predicate of a non-rational plural) is single-word content and goes with it."
+  },
+  {
+   "ruling": "listed-اصل-فيه-ان-يكون-نكره-مشتقه",
+   "from": "nahw:275",
+   "to": "nahw:277",
+   "action": "push",
+   "why": "Added on the skeptic's finding, which I checked against the book. In جامع الدروس العربية (vol. 2 p. 259) the item reads 'الثاني أن الأصل فيه أن يكون نكرة مشتقة. وقد يكون جامدا، نحو هذا حجر': its only contrast is derived against non-derived, and that is the single-word kind's own split (the same book, p. 263: 'فالخبر المفرد ما كان غير جملة ... وهو إما جامد وإما مشتق'). 'Indefinite' and 'derived' are qualities of a word. Inherited by the clausal predicate the statement is false, since a clause is never a derived noun; on the single-word predicate it is true in full. The quasi-sentence's reduction to an elided كائن is a different ruling already on nahw:279. The one reading that would keep it on the owner, 'the default' ranking the single word above clause and phrase, is a different sentence of the same book ('الأصل في الخبر أن يكون مفردا', p. 265), not this item's wording. It passes the same test as the agreement push and the two stand together."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The two rulings pushed to the single-word predicate (agreement with the subject; indefinite derived noun by default) both presuppose the single word's own split into derived and non-derived (مشتق / جامد). Agreement binds the word that carries the subject's pronoun, that is the derived word or a non-derived word used in a derived sense (علي أسد); a bare non-derived word (هذا حجر) carries none, and the same book lets it agree or not (الشمس والقمر آيتان / الناس قسمان). 'Indefinite derived by default' is the default statement of that very split. If derived / non-derived exists as a classification of the predicate, it belongs beneath the single-word kind (nahw:277), not beside Form, and these two rulings are the first to sort there."
+  },
+  {
+   "note": "On the quasi-sentence kind, 'Predication with an adverb of time' (الإخبار بالزمان: a time adverbial is predicated of abstract nouns, not of concrete ones unless a useful sense results) only makes sense for the adverb of time, not for the adverb of place or the prepositional phrase; the same book states the opposite for adverbs of place (they are predicated of both). If the quasi-sentence is split into adverb and prepositional phrase, or time and place adverbs, this ruling belongs under the adverb of time."
+  },
+  {
+   "note": "The owner's position rulings carry cases keyed to form: 'Obligatory postponement of the predicate' has the case where the predicate is a verb (a verbal clause, nahw:278), and 'Obligatory fronting of the predicate' has the case 'عندي درهم ولي وطر' (a quasi-sentence predicate with an indefinite subject, nahw:279). The rulings stay on the owner because each lists cases spanning the forms, but those individual cases presuppose the Form classification."
+  },
+  {
+   "note": "The owner's topic 'Non-single-word predicate' (غير المفرد: the prepositional phrase, the adverb, the verb with its agent, the subject with its predicate) is the Ājurrūmiyya's two-way split of the predicate (single / non-single), of which this three-way Form division is the refinement; it is a classification stated as a topic, and it spans the clausal and quasi-sentence kinds together, so it cannot be pushed to either and stays on the owner. جامع الدروس likewise makes the split two-way (single word / clause) and files the quasi-sentence under either according to how its elided governor is estimated (as the derived noun كائن, 'the better view', it is a single-word predicate; as the verb استقر, a clausal one). So the quasi-sentence is not a third form in every book, and in that book's analysis the pushed 'indefinite derived by default' also describes the quasi-sentence's real, elided predicate; it sits on the single-word kind because that is the only kind its wording describes."
+  },
+  {
+   "note": "'Impermissible deletion of the subject or predicate' (امتناع حذف المبتدأ أو الخبر) is triggered by a clausal predicate, the sentence that serves as predicate of ضمير الشأن (nahw:278), but what it forbids deleting is that inner sentence's own subject and predicate, which may be of any form; so it stays on the owner rather than going to the clausal kind. It also presupposes the subject's own classification (ضمير الشأن as a kind of subject)."
+  },
+  {
+   "note": "Outside this check (same node, not kind to parent): the owner carries restatements of its own rulings that a later same-node pass should fold: 'جواز حذف الخبر' with 'حذف الخبر جوازا'; 'التأخر' and 'الخبر الواجب التأخير' with 'وجوب تأخير الخبر'; 'التقدم' with 'وجوب تقديم الخبر'; 'جواز التقديم' with 'جواز التقديم والتأخير'."
+  }
+ ],
+ "stays": 27
+}

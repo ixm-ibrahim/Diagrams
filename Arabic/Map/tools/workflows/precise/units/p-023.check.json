@@ -1,0 +1,49 @@
+{
+ "unit": "p-023",
+ "verdicts": [
+  {
+   "id": "nahw:122",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'state' renders the books' أحوال اسم التفضيل, but on its own it names no criterion, and inside this map 'state' is now the word for the inflectional state (p-011: 'Inflection by its state: nominative, accusative, genitive, or jussive'), so 'Elatives by their state' reads to a student as a sort by case, which it is not. The Arabic statement (اسم التفضيل باعتبار التجرد والإضافة وأل) and the card's own heading 'Article and annexation' name the criterion, and the new statement names it in the heading's words: a swap of one noun phrase, same 'X by Y' shape, no standard term or fixed name lost. (The map's other accepted form for the same three states of a governing derivative is the verbal noun's 'by its state: annexed, nunated, or with al', irab:282 in p-009, i.e. 'state' plus the enumeration; the judge may prefer 'Elatives by their state: without the article or annexation, with the article, or annexed' for parallelism with it, but that is an addition rather than a swap, so the proposal stands.)",
+   "better": ""
+  },
+  {
+   "id": "nahw:559",
+   "field": "division_en",
+   "ok": true,
+   "reason": "design/glossary.json binds المضاف إليه to 'Second term of annexation' (its note rejects 'annexed-to noun' and 'genitive of annexation'), and the iʿrāb outline already names it so (irab:195 'Genitive by annexation (second term of annexation)', irab:336 'As second term of annexation'). 'the following noun' names that term by its position only, the same gesture as 'place' for a role, while heading_ar is literally المضاف إليه معرفة أو نكرة. The heading stays a natural noun phrase, only the phrase naming the term changes, and the kinds 'Elative annexed to an indefinite / a definite' and the criterion are untouched.",
+   "better": ""
+  },
+  {
+   "id": "nahw:559",
+   "field": "question_en",
+   "ok": true,
+   "reason": "The glossary's 'Annexed noun' is المضاف, which under this node is the elative itself ('Annexed elative' = اسم التفضيل المضاف), so 'by the annexed noun' named the wrong term, not merely a vague one; question_ar is المضاف إليه معرفة أو نكرة. The fix names the term as the heading now does ('second term of annexation'), keeps the 'X by Y' shape, and replaces no standard term or fixed name.",
+   "better": ""
+  },
+  {
+   "id": "nahw:610",
+   "field": "question_en",
+   "ok": false,
+   "reason": "'ways' must go, but 'by two criteria' is not the wording the map has settled on. The task's own list gives 'respect' as the exact word for 'way'; the p-011 check has already accepted 'classified in two respects' for this very phrase (noting that p-045, p-049, p-051 and p-060 make the same swap); and p-045 proposes exactly 'classified in two respects' for this statement's verbatim twin on sarf:456, which the proposer itself says must change alike. The same statement must read alike in both outlines, and 'classified by two criteria: by … and by …' also doubles 'by'. Everything else in the proposal is right, so the change is still needed, with the aligned wording.",
+   "better": "The verb by its tense forms, classified in two respects: by the time its form signifies (tense), and by whether it has all the tense forms or is frozen in one (conjugability)"
+  },
+  {
+   "id": "nahw:610",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'keeps one' is the fail-list 'keep', and a student can read it as 'retains one of the forms it had'; the Arabic يلزم واحدة is adherence to a single form, which the map already renders 'confined to' (sarf:116 'The non-conjugable verb by the form it is confined to'; kinds 'Confined to the perfect / imperative / imperfect'), and p-045 proposes the identical words 'it is confined to one' for the twin criterion on sarf:456, so the two outlines stay alike. 'retains' would be wrong, since a frozen verb never had the other forms. Smallest swap, same shape, no fixed name touched.",
+   "better": ""
+  }
+ ],
+ "missed": [
+  {
+   "id": "nahw:128",
+   "field": "question_en",
+   "old": "Non-governing derivatives by kind",
+   "new": "Non-governing derivatives by the meaning denoted",
+   "why": "'by kind' names no criterion (every classification sorts into kinds), so a student learns nothing from it, while the row's own heading 'Meaning denoted' and criterion_ar (باعتبار الدلالة على زمان أو مكان أو آلة) name it; the p-031 check has already accepted the same swap ('Vocatives by kind' → 'Vocatives by form and definiteness', the heading's words), and the morphology twin says 'The derivatives by what each denotes' (p-054). Same 'X by Y' shape, the heading's own words. The proposer left it for one decision over all the 'X by kind' statements; the sister row 'Governing derivatives by kind' (p-022, same heading 'Meaning denoted') should change alike, so the judge should apply one decision to the pair."
+  }
+ ]
+}

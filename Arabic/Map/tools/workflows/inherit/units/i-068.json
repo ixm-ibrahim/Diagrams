@@ -1,0 +1,319 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:69",
+  "en": "Indeclinable noun",
+  "ar": "الاسم المبني (غير المتمكن)",
+  "type": "kind",
+  "page": "The noun whose ending is fixed because it resembles the particle (11825: وإنما يبنى الاسم إذا أشبه الحرف); 3284 الأسماء غير المتمكنة؛ 356 المتوغلة في البناء. Two axes: why it is built (the aspect of resemblance), and whether its building is permanent.",
+  "rulings": []
+ },
+ "division": {
+  "id": "irab:70",
+  "en": "Causes of indeclinability",
+  "ar": "أسباب البناء",
+  "question_en": "Indeclinable noun by its resemblance to the particle (cause of building)",
+  "criterion_en": "in which respect the noun resembles the particle: structure, meaning, usage, or need of a complement (Ibn Mālik adds wording) — plus the classes the books only list as built"
+ },
+ "kinds": [
+  {
+   "id": "irab:71",
+   "en": "Resemblance to the particle in structure (pronouns)",
+   "ar": "ما أشبه الحرف في الوضع (الضمائر)",
+   "type": "kind",
+   "page": "The pronouns (الضمائر / المضمرات), the first built noun in every book's enumeration (10018: من الأسماء المبنية ما يأتي: الضمائر…; 121373; 9904), built because they are put down on one or two letters like the particles (3284: بأن يكون الاسم موضوعاً على حرف واحد",
+   "rulings": [
+    {
+     "id": "بناء-مضمر",
+     "en": "Indeclinability of pronouns",
+     "ar": "بناء المضمر",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "المضمرات كلها مبنية لشبهها بالحروف في الجمود ولذلك لا تصغر ولا تثنى ولا تجمع",
+     "definition_en": "All pronouns are indeclinable because they resemble particles in rigidity; hence they are not made diminutive, dual, or plural.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اختصاص-استتار-بضمير-رفع",
+     "en": "Concealment specific to the nominative pronoun",
+     "ar": "اختصاص الاسْتِتَار بضمير الرَّفع",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يَخْتَصُّ الاسْتِتَار بضمير الرَّفع ، فَكُلُّ ضَمِيرٍ مُسْتَترٍ في محل رفع",
+     "definition_en": "Hiddenness is restricted to the nominative pronoun, so every hidden pronoun is in the nominative position.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "وصل-ضمير-وفصله",
+     "en": "Attaching and detaching the pronoun",
+     "ar": "وصل الضمير وفصله",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "كل موضع أمكن أن يؤتى فيه بالضمير المتصل لا يجوز العدول عنه إلى المنفصل إلا فيما سيذكره المصنف، فإن لم يمكن الإتيان بالمتصل تعين المنفصل",
+     "definition_en": "Wherever the attached pronoun can be used, departing from it to the detached is not allowed, except in cases the author will mention; if the attached is impossible, the detached is required.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "وقوع-ضمير-متصل-بعد-الا",
+     "en": "Attached pronoun after illā",
+     "ar": "وقوع الضمير المتصل بعد (إِلَّا)",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "لا يَصِحُّ وُقُوعُ الضمير الـمُتَّصِلِ بعد (إِلَّا) إلا في حال الضرورة ، والضرورة خاصة بالشِّعْرِ",
+     "definition_en": "The attached pronoun may not occur after illa except by poetic necessity, which is restricted to poetry.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "ضمير-مستتر-في-فعل-ماضي",
+     "en": "Concealed pronoun in the perfect verb",
+     "ar": "الضمير المستتر في الفعل الماضي",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "الضمير المستتر في الفعل الماضي تقديره هو أو هي",
+     "definition_en": "The hidden pronoun in the past verb is implied as huwa or hiya.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "ضمير-مستتر-في-مضارع",
+     "en": "Concealed pronoun in the imperfect verb",
+     "ar": "الضمير المستتر في المضارع",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "الضمير المستتر في المضارع يختلف تقديره باختلاف حروف المضارعة",
+     "definition_en": "The hidden pronoun in the imperfect verb is implied differently according to the imperfect prefix letters.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "ضمير-مستتر-في-فعل-امر",
+     "en": "Concealed pronoun in the imperative verb",
+     "ar": "الضمير المستتر في فعل الأمر",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "الضمير المستتر في فعل الأمر تقديره \"أنت\" دائما",
+     "definition_en": "The hidden pronoun in the imperative verb is always implied as anta.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "تقديم-اخص",
+     "en": "Fronting the more specific pronoun",
+     "ar": "تقديم الأخص",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فإن اجتمع ضميران منصوبان أحدهما أخص من الآخر فإن كانا متصلين وجب تقديم الأخص منهما",
+     "definition_en": "When two accusative pronouns combine, one more specific than the other, and both are attached, the more specific must be fronted.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "اتصال-ضمير-وانفصاله",
+     "en": "Attachment and detachment of the pronoun",
+     "ar": "اتصال الضمير وانفصاله",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "القاعدة أنه متى تأتى اتصال الضمير لم يعدل إلى انفصاله، فنحو: قمت وأكرمتك لا يقال فيهما: قام أنا ولا أكرمت إياك؛ ومثال ما لم يتأت فيه الاتصال أن يتقدم الضمير على عامله، أو يلي إلا",
+     "definition_en": "The rule: whenever attaching the pronoun is possible, one does not resort to detaching it; attachment is impossible when the pronoun precedes its operator or follows illa.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "عود-ضمير",
+     "en": "Pronoun reference",
+     "ar": "عود الضمير",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إن كان الضمير للغَيبة فلا بد له من مرجعٍ يُرجع إليه",
+     "definition_en": "A third-person pronoun must have an antecedent to which it refers.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "اخص",
+     "en": "More specific pronoun",
+     "ar": "الأخص",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "ضمير المتكلم أخص من ضمير المخاطب وضمير المخاطب أخص من ضمير الغائب",
+     "definition_en": "The first-person pronoun is more specific than the second-person, and the second-person more specific than the third-person.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "حرف-عماد",
+     "en": "Supporting letter",
+     "ar": "حرف العماد",
+     "group": "part",
+     "books": 1,
+     "definition_ar": "وسميت الميم حرف عماد، لاعتماد المتكلم والسامع عليها في التفرقة بين ضمير التثنية وضمير الواحدة",
+     "definition_en": "The mīm is called the supporting letter because speaker and hearer rely on it to distinguish the dual pronoun from the singular.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ضمير-شان-قصه",
+     "en": "Pronoun of the matter and the story",
+     "ar": "ضمير الشأن والقصة",
+     "group": "topic",
+     "books": 2,
+     "definition_ar": "ويتقدّم قبل الجملة ضمير غائب يسمّى ضمير الشّأن والقصّة يفسّر بالجملة بعده، ويكون منفصلا ومتصلا مستترا أو بارزا، على حسب العوامل.",
+     "definition_en": "A third-person pronoun precedes the sentence, called the pronoun of the matter and story, explained by the sentence after it; detached or attached, concealed or overt, according to the governors.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-ضمائر-منفصله",
+     "en": "Detached pronouns",
+     "ar": "الضمائر المنفصلة",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-ضمائر-متصله",
+     "en": "Attached pronouns",
+     "ar": "الضمائر المتصلة",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 2,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ضمير-غيبه",
+     "en": "Third-person pronoun",
+     "ar": "ضمير الغيبة",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "ما دل على غيبة كهو",
+     "definition_en": "That which indicates absence (a third person), like huwa.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ضمير-حضور",
+     "en": "First- and second-person pronoun",
+     "ar": "ضمير الحضور",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "ما دل على حضور وهو قسمان أحدهما: ضمير المخاطب نحو أنت والثاني: ضمير المتكلم نحو أنا",
+     "definition_en": "That which indicates presence; it has two kinds: the addressee pronoun, like anta, and the speaker pronoun, like ana.",
+     "cases": 2,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ضمير-فصل",
+     "en": "Pronoun of separation",
+     "ar": "ضمير الفصل",
+     "group": "topic",
+     "books": 5,
+     "definition_ar": "وسمي ضمير الفصل لأنه يفصل بين الخبر والصفة، فلو لم تأت بهو لاحتمل أن يكون القائم صفة لزيد وأن يكون خبرا عنه، وشرط ضمير الفصل أن يتوسط بين المبتدأ والخبر أو بين ما أصله المبتدأ والخبر",
+     "definition_en": "Named the pronoun of separation because it separates predicate from attribute; its condition is to stand between subject and predicate or what was originally so.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:77",
+   "en": "Resemblance to the particle in meaning",
+   "ar": "ما أشبه الحرف في المعنى",
+   "type": "kind",
+   "page": "Nouns carrying a meaning that a particle carries or would carry (356: والمعنوي في متى وفي هنا; 3284: بأن يشبه الاسم الحرف في معناه وهو قسمان). The books' sub-cut is by whether the particle whose meaning is contained exists (3284).",
+   "rulings": []
+  },
+  {
+   "id": "irab:86",
+   "en": "Resemblance to the particle in usage",
+   "ar": "ما أشبه الحرف في الاستعمال",
+   "type": "kind",
+   "page": "Nouns that do the verb's work without being governed (11825: كأن ينوب عن الفعل ولا يدخل عليه عامل فيؤثر فيه; 3284 الشبه الاستعمالي): verbal interjections and nouns of sound. Their meanings and lists: syntax outline; here their building and that they have no مح",
+   "rulings": []
+  },
+  {
+   "id": "irab:90",
+   "en": "Resemblance to the particle in needing a complement",
+   "ar": "ما أشبه الحرف في الافتقار",
+   "type": "kind",
+   "page": "Nouns that, like particles, need a sentence to complete them (11825: كأن يفتقر افتقاراً متأصلاً إلى جملة): the relative pronouns and the adverbs annexed only to sentences (إذ، إذا، حيث، لدن). The relatives as a noun class belong to syntax; here their محل.",
+   "rulings": []
+  },
+  {
+   "id": "irab:94",
+   "en": "The remaining attested indeclinable words",
+   "ar": "سائر المبنيات المسموعة",
+   "type": "kind",
+   "page": "The built nouns that 10018 enumerates beside the nine classes above — 'وهذه كلها تبنى على ما سمعت عليه' — and for which the books state no resemblance: the built adverbs not annexed to a sentence (3284: الظروف المبنية المختصة بالزمان: أمسِ، الآن، قطُّ، عوضُ، م",
+   "rulings": [
+    {
+     "id": "ظروف-مبنيه-مختصه-بالمكان",
+     "en": "Indeclinable adverbs specific to place",
+     "ar": "الظروفُ المبنيّةُ المختصة بالمكانِ",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "هي \"حيثُ وهُنا وثَمَّ وأينَ\". ومنها ما قُطعَ عن الإضافةِ لفظًا من أسماءِ الجهاتِ الستّ",
+     "definition_en": "ḥaythu, hunā, thamma, ayna; and the six directional nouns cut off from annexation in form.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:350",
+   "en": "Resemblance to the particle in wording",
+   "ar": "ما أشبه الحرف في اللفظ",
+   "type": "kind",
+   "page": "Ibn Mālik alone adds a fifth respect of resemblance: the noun's wording is that of a particle of meaning (the noun حاشا beside the particle حاشا). The other books fold such cases into the four respects above.",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 19,
+ "unit": "i-068"
+}

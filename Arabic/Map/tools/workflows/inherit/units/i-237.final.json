@@ -1,0 +1,58 @@
+{
+ "unit": "i-237",
+ "owner": "nahw:402",
+ "moves": [
+  {
+   "ruling": "حاله-اولي",
+   "from": "nahw:408",
+   "to": "nahw:402",
+   "action": "merge",
+   "same_as": "اداه-شرط-داله-علي-ذات",
+   "why": "Restates the object case of the owner's 'Conditional word denoting an entity': the same condition (the condition verb is transitive, has not taken its object, and acts on the conditional noun = متعديًا واقعًا على معناها) and the same result (direct object in accusative position). 'Fronted' (مقدَّمًا) adds no rule of its own, since the owner's 'Rules of the conditional words' already puts every tool at the head of its sentence. The entry states no 'denotes an entity' precondition but presupposes one: read of كيفما or متى it would be false. The owner's entry is kept because it states the precondition and both cases in one wording and carries the two nested cases; it is pushed to this same kind below, so the one rule ends on nahw:408."
+  },
+  {
+   "ruling": "حاله-ثانيه",
+   "from": "nahw:408",
+   "to": "nahw:402",
+   "action": "merge",
+   "same_as": "اداه-شرط-داله-علي-ذات",
+   "why": "Restates the subject case of the same owner ruling: the same three conditions in other words (the condition verb intransitive, or transitive having already taken its object = واقعًا على أجنبي منها, or defective) and the same result, subject in nominative position. One rule in two books' words, not a rule and a detail. Unlike the kind's third entry (من وما ومهما) it adds nothing the kept entry lacks. That third entry is not merged, as the skeptic rightly held: it also rules that the condition clause is the subject's predicate (وجملةُ الشرط خبرهُ), a claim the kept entry never makes and one the books answer three ways (the condition clause, the answer, or both), and it is scoped to three named words and silent on أي and on the defective verb; so it stays on nahw:408 as a second book's treatment, not a restatement."
+  },
+  {
+   "ruling": "اداه-شرط-داله-علي-ذات",
+   "from": "nahw:402",
+   "to": "nahw:408",
+   "action": "push",
+   "same_as": "",
+   "why": "Holds for the vague-noun kind only. The condition 'if it denotes an entity' is met only by a word that names a thing: من، ما، مهما and أي annexed to an entity noun (من يقمْ أقمْ معه; أيَّ رجلٍ تكرمْ أكرمْ), all on nahw:408. By the division's own criterion the other kinds can never meet it: إن and إذ ما are particles with no syntactic position, متى and أيان denote a time, أين، أنى and حيثما denote a place, and those are parsed as adverbs by the owner's own 'denoting time or place' ruling. On the three other kinds the rule is true only vacuously, so the kind is the highest node where it holds of everything beneath. Its two cases (subject in nominative position when the condition verb is intransitive, defective, or transitive acting on something else; object in accusative position when the verb acts on the word itself) go down with it, together with the two case entries merged above. The push rests on the member lists as the map draws them (أي on nahw:408). The kind's own entry من وما ومهما stays beside it."
+  },
+  {
+   "ruling": "اداه-شرط-داله-علي-حدث",
+   "from": "nahw:402",
+   "to": "nahw:408",
+   "action": "push",
+   "same_as": "",
+   "why": "Holds for the vague-noun kind only. A conditional word denotes an event, and is then the absolute object of the condition verb, only when it stands for the verb's own action: أي annexed to a verbal noun (أيَّ سيرٍ تسرْ أسرْ), or ما and مهما standing for one, all on nahw:408. A particle denotes nothing, and a time or place adverb denotes a time or a place, never the event itself, so the condition picks out this kind alone and the rule is not true of everything beneath the owner. Its one case goes with it."
+  },
+  {
+   "ruling": "اداه-شرط-داله-علي-حال",
+   "from": "nahw:402",
+   "to": "nahw:408",
+   "action": "push",
+   "same_as": "",
+   "why": "Holds for the vague-noun kind only, on this map's lists. The words that denote a state are كيفما (كيفما تجلسْ أجلسْ: circumstantial in accusative position; كيفما تكنْ أكنْ: predicate of the defective verb) and أي annexed to a state noun, and the map lists both under nahw:408 (من وما ومهما وأي وكيفما). No particle, time adverb or place adverb denotes a state. The push holds only while كيفما stays listed on nahw:408: some books give it a heading of its own, and if the list changes this ruling must be re-placed."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The owner's four parsing rulings (denoting an entity / an event / a time or place / a state) are one book's parsing guide cut by what the word denotes, a different criterion from this division's word class. The two cuts overlap but do not coincide: entity, event and state fall wholly inside the vague-noun kind (so those three go down to nahw:408), while 'denoting time or place' covers the time adverbs (متى، أيان), the place adverbs (أين، أنى، حيثما) and أي when annexed to a time or place noun (أيَّ يومٍ تسافرْ أسافرْ), so it straddles nahw:408, 409 and 410 and stays on the owner as the lowest node true of all of them. أي alone answers to all four denotation headings, which is why the denotation cut cannot be a sub-division of any single kind here; were it drawn as a division it would sit under the vague-noun kind for entity, event and state, with time-or-place shared with the two adverb kinds."
+  },
+  {
+   "note": "This division, as the kinds' member lists stand (إن، إذ ما / من، ما، مهما، أي، كيفما / متى، أيان / أين، أنى، حيثما), classifies the thirteen jussive tools only. The non-jussive tools the owner's page names from 10018 (لو، لولا، لوما، لمّا، كلما، إذا، أما) fall in none of its kinds, though by word class they are particles (لو، لولا، لوما، أما) and time adverbs (إذا، لمّا، كلما). So the classification presupposes the owner's jussive / non-jussive cut and belongs beneath its jussive kind, unless the non-jussive words are added to the kinds' lists. Four owner rulings are likewise worded for the jussive tools only ('Noun after a conditional word': the jussive tools do not enter on nouns; 'Jussive conditional word before لم'; 'Confining the condition and the answer to future time': the jussive tools; and 'Rules of the conditional words': all the tools that govern two verbs are nouns except إن) and would sit on that jussive kind; within this division they hold across all four kinds, so they stay on the owner here."
+  },
+  {
+   "note": "Two of the owner's pointer rulings are statements of this very cut rather than rules of one kind, and stay: 'Syntactic position of conditional words' is the division's statement itself (particle / vague noun / time adverb / place adverb), and the first half of 'Rules of the conditional words' is the same cut in two-way form (noun or particle, إن the only particle), its second half (every tool heads its sentence) holding for all four kinds. Note also that إذ ما is listed under both the particle kind (nahw:407) and the time-adverb kind (nahw:409), the books' dispute over it (Sibawayh: a particle; others: an adverb), so whatever either kind inherits is claimed for it twice; that the particle kind and the two adverb kinds end this check with no ruling of their own, the particle's parsing (no syntactic position) being stated nowhere in the unit; and that after this check the vague-noun kind carries two books' treatments of the same parse side by side, the pushed 'denoting an entity' ruling (with its two merged case entries) and Ghalayini's من وما ومهما, which alone names the subject's predicate (the condition clause), a point the books dispute and which a student parsing من يقمْ أقمْ معه needs."
+  }
+ ],
+ "stays": 7
+}

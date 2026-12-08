@@ -1,0 +1,35 @@
+{
+ "unit": "i-198",
+ "owner": "nahw:275",
+ "moves": [
+  {
+   "ruling": "listed-وجوب-رفعه",
+   "from": "nahw:275",
+   "to": "nahw:281",
+   "action": "push",
+   "why": "Obligatory nominative is exactly what an abrogator cancels: the predicate of كان and the second object of ظن are accusative, so the ruling is true of the bare predicate only; the abrogators that keep it nominative (إن, لا) state that on their own members under النواسخ."
+  },
+  {
+   "ruling": "وجوب-حذف-خبر",
+   "from": "nahw:275",
+   "to": "nahw:281",
+   "action": "push",
+   "why": "Its four conditions (after لولا, in an explicit oath such as لعمرك, after the wāw of accompaniment as in كل صانع وما صنع, before a circumstantial as in ضربي زيدًا قائمًا) are all bare subject-predicate constructions that no abrogator enters; the abrogator kind has its own obligatory-deletion rule for لا النافية للجنس under a different condition (presence of evidence, by dialect)."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The two kinds differ by whether an abrogator has entered the sentence, and an abrogator's work is to change the predicate's case and, abrogator by abrogator, its position. So the nominative splits cleanly, while the ordering rulings on the predicate node (obligatory fronting, obligatory postponement, the four-plus-four cases, optional fronting and postponing) carry over to the abrogator predicate only in part and in each abrogator's own version: the six states of خبر كان, the دام and ليس exceptions, fronting before negative ما, and the ban on fronting the predicate of إن except as a semi-clause. They were left on the predicate node because their wording is general and some of their cases (restriction, a pronoun in the subject referring to the predicate, a word that must stand first) hold with كان too."
+  },
+  {
+   "note": "Every ruling on 'predicate of an abrogator' belongs to one abrogator: كان and its sisters (توسط الخبر, تقديم أخبار كان, the six states, شروط خبر كان), ليس and ما (the redundant bāʾ in two books, fronting before ما), لا النافية للجنس (deletion of its predicate). So the kind's rulings presuppose a classification of the abrogator predicate by its abrogator, which the map keeps under النواسخ; none of them is stated of the abrogator predicate as such."
+  },
+  {
+   "note": "Several rulings presuppose the sibling axis 'by its form' (single word, clause, semi-clause): غير المفرد is that axis's own statement, not a ruling of this division; 'indefinite derived noun by default' and 'agreement with the subject in number and gender' make sense only for a single-word predicate; the first case of obligatory fronting (عندي درهم) needs a semi-clause predicate and one case of obligatory postponement needs a verb predicate; on the abrogator kind, شروط خبر كان (not a request, a performative or a past-tense clause) is about clause predicates, and the redundant bāʾ can only enter a single-word predicate."
+  },
+  {
+   "note": "دخول الفاء في خبر المبتدأ survives when إن, أن or لكن enters but not after كان, ليس or ظن, so whether the abrogator predicate inherits it depends on which abrogator (the same classification within the abrogator kind). It was left on the predicate node because its wording is about the subject's conditional sense (a relative or a qualified indefinite), not about either kind of this division."
+  }
+ ],
+ "stays": 25
+}

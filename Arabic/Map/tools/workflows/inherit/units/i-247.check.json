@@ -1,0 +1,7 @@
+{
+ "unit": "i-247",
+ "ok": true,
+ "reason": "The sorter made no moves, and none was warranted. The three kinds (nominal, verbal, adverbial) carry no rulings, so there is nothing to lift, merge or move. The two rulings on the Sentence node are not tied to one kind: 'Minor sentence' (listed-جمله-صغري) is a bare listed term whose only book text (أوضح المسالك, inside the entry on الجملة الكبرى / ذات الوجهين) calls the minor sentence the clause 'المبنية على المبتدأ', which fixes where a minor sentence sits (as predicate of a subject) and not which kind it is; the minor sentence in زيدٌ قام أبوه is verbal and in زيدٌ أبوه قائم is nominal, so no push. 'إعراب الجمل' (اعراب-جمل, book 10018, a pointer) is a topic whose members are the clauses with and without a syntactic position, asked of nominal and verbal clauses alike, so no push. Both stay. One refinement to the sorter's second dependency note: by Ibn Hisham's wording the containing (major) sentence is a nominal one, since the minor sentence is 'built on the subject', so the minor/major pair presupposes a nominal major sentence; but the ruling in play here is the minor sentence itself, which may be of either kind, so this changes nothing about its placement.",
+ "moves": [],
+ "missed": []
+}

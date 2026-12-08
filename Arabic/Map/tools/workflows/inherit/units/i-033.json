@@ -1,0 +1,104 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:250",
+  "en": "Governing verbs",
+  "ar": "الأفعال العاملة",
+  "type": "kind",
+  "page": "Every verb governs (38149: الأفعال كلها عاملة); the complete verb raises its doer and makes the complements accusative, the abrogating verb enters on subject and predicate and changes their rule.",
+  "rulings": []
+ },
+ "division": {
+  "id": "irab:277",
+  "en": "Voice",
+  "ar": "المعلوم والمجهول",
+  "question_en": "Governing verbs by active or passive voice",
+  "criterion_en": "active (raises the doer, makes the object accusative) or passive (raises the deputy doer)"
+ },
+ "kinds": [
+  {
+   "id": "irab:278",
+   "en": "Active verb",
+   "ar": "الفعل المعلوم (المعروف)",
+   "type": "kind",
+   "page": "يرفع الفاعل وينصب المفعول به (38149: القسم الأول المعروف); its forms: morphology.",
+   "rulings": []
+  },
+  {
+   "id": "irab:279",
+   "en": "Passive verb",
+   "ar": "الفعل المجهول (ما لم يُسمّ فاعله)",
+   "type": "kind",
+   "page": "يرفع نائب الفاعل (المفعول الذي لم يسم فاعله) and keeps the remaining objects accusative; its formation (ضم أوله وكسر ما قبل آخره): morphology.",
+   "rulings": [
+    {
+     "id": "بناء-معلوم-للمجهول",
+     "en": "Formation of the passive from the active",
+     "ar": "بناء المعلوم للمجهول",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "متى حُذفَ الفاعلُ من الكلام وجب أن تتغيّر صورة الفعل المعلوم. فإن كان ماضيًا يُكسر ما قبل آخره، ويُضم كل مُتحرك قبله، وإن كان مضارعًا يُضمّ اوَّلهُ، ويُفتح ما قبلَ آخره. أما فعلُ الأمرِ فلا يكونُ مجهولًا أبدًا",
+     "definition_en": "When the agent is omitted the active form must change: in the perfect, the penultimate takes kasra and every vowelled letter before it damma; in the imperfect, the first letter takes damma and the penultimate fatha; the imperative is never ",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "بناء-ما-قبل-اخره-حرف-عله-للمجهول",
+     "en": "Passive of verbs with a weak penultimate letter",
+     "ar": "بناء ما قبل آخره حرف علة للمجهول",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا أُريدَ بناءُ الماضي الذي قبلَ آخره ألفٌ للمجهول (إن لم يكن سُداسيًّا) تُقلبُ ألفه ياءً، ويُكسَرُ كلُّ متحرَّكٍ قبلَها. وإذا اريدَ بناءُ المضارع الذي قبلَ آخرِه حرفُ مدٍّ للمجهول، يُقلَب حرفُ المدِّ ألفا",
+     "definition_en": "To make passive a perfect whose penultimate is alif (if not six-lettered), the alif becomes ya' and every vowelled letter before it takes kasra; in the imperfect the long vowel before the last letter becomes alif.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "بناء-ماضي-للمجهول",
+     "en": "Passive of the perfect",
+     "ar": "بناء الماضي للمجهول",
+     "group": "rule",
+     "books": 3,
+     "definition_ar": "فإن كان ماضيًا غير مبدوء بهمزة وصلٍ ولا تاء زائدة، وليست عينه ألفا، ضُمَّ أولُه وكُسِرَ ما قبل آخره ولو تقديرًا",
+     "definition_en": "If a perfect not beginning with a connecting hamza or extra ta, and without alif as middle radical, its first letter takes damma and the penultimate kasra, even virtually.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "بناء-مضارع-للمجهول",
+     "en": "Passive of the imperfect",
+     "ar": "بناء المضارع للمجهول",
+     "group": "rule",
+     "books": 4,
+     "definition_ar": "فإذا بَنَيتَ منه المضارع ضممتَ أَوَّلَه وفتحتَ ما قبلَ آخِره، فقلت \"يُقْوَلُ\" و\"يُبْيَعُ\". ثمَّ تُعِلُّه حملًا على الماضي... فتنقل فتحة العين إلى الفاء... فتُقلَب الواو والياء ألفًا... فيقال: يُقالُ ويُباع.",
+     "definition_en": "The passive imperfect takes damma on its first and fatha before its last (yuqwalu, yubyaʿu), then is weakened like the perfect: the fatha moves to the first radical and waw/ya become alif: yuqālu, yubāʿu.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "بناء-فعل-لازم-للمجهول",
+     "en": "Passive of the intransitive verb",
+     "ar": "بناء الفعل اللازم للمجهول",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "ولا يُبْنى الفعل اللازم للمجهول إلا مع الظرف أو المصدر المتصرفين المختصين، أو المجرور الذى لم يلزم الجارَ له طريقة واحدة",
+     "definition_en": "An intransitive verb is made passive only with a declinable specified adverbial or masdar, or a prepositional phrase whose preposition is not fixed in one usage.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 5,
+ "unit": "i-033"
+}

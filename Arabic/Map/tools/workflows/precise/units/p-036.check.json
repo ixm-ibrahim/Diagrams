@@ -1,0 +1,42 @@
+{
+ "unit": "p-036",
+ "verdicts": [
+  {
+   "id": "nahw:422",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'Followers by kind' states no criterion: in this map 'kind' is the structural word for the members of a classification, so the statement only says 'followers sorted into their kinds'. The one criterion this node has is the one its criterion_en already states (what the follower adds to its followed word), and the books' five التوابع are in fact told apart that way: النعت يبين صفته، التوكيد يؤكده، عطف البيان يبينه، عطف النسق يشرك غيره معه، البدل يبدل منه. The new statement repeats the criterion's own words in the same 'Followers by …' shape, replaces only the vague part, touches no fixed name, and is not a synonym swap.",
+   "better": ""
+  },
+  {
+   "id": "nahw:425",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'something' is on the list of words that fail the test. What the causal adjective describes is always an overt noun bound to the followed word by a pronoun: Ibn Hishām defines النعت السببي as ما رفع اسما ظاهرا متصلا بضمير المنعوت, and Ibn Mālik's وسم ما به اعتلق (جاء رجل كريم أبوه: the adjective describes أبوه). 'a noun' is therefore exact, not merely narrower, and it is parallel to 'the followed word' in the first half. Smallest swap; 'linked' and the rest untouched.",
+   "better": ""
+  },
+  {
+   "id": "nahw:428",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "Here 'a phrase' stood for شبه الجملة (criterion_ar: الإفراد والجملة وشبه الجملة), which the user fixed as 'quasi-sentence', keeping 'phrase' only in 'prepositional phrase'. The swap also makes the criterion match the kind beneath it, 'Quasi-sentence adjective'. 'a single word' and 'a clause' (an embedded جملة) are exact and stay.",
+   "better": ""
+  }
+ ],
+ "missed": [
+  {
+   "id": "nahw:406",
+   "field": "question_en",
+   "old": "Conditional tools by word class",
+   "new": "Conditional words by word class",
+   "why": "'tools' is a calque of أدوات that names no English grammatical class, so a student learns only a gesture from it; the exact word is the one this node already uses in its own heading ('Types of conditional words') and in the map's term for الأداة ('Function word', the parent on the path). One card named the same notion two ways; 'words' names it alike. Smallest swap; 'word class' stays (the four members, particle / vague noun / time adverb / place adverb, are classes of word, not the three parts of speech)."
+  },
+  {
+   "id": "nahw:412",
+   "field": "question_en",
+   "old": "Exception tools by word class",
+   "new": "Exception words by word class",
+   "why": "Same word, same reason: the node is 'Exception words' (أدوات الاستثناء) and its parent is 'Function word', so 'tools' in the statement is the same notion under a calque; 'words' names it as the card and the path do. Smallest swap; nothing else in the statement changes."
+  }
+ ]
+}

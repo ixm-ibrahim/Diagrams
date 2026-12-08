@@ -1,0 +1,69 @@
+{
+ "unit": "p-028",
+ "changes": [
+  {
+   "id": "nahw:253",
+   "field": "question_en",
+   "old": "Pillars by side of predication",
+   "new": "Essential elements by side of predication",
+   "why": "Added on the skeptic's finding. question_ar is العمدة باعتبار طرفي الإسناد: its subject is العمدة, whose glossary name is 'Essential element', with 'pillar' recorded as rejected; in the map 'pillar' is the English of ركن (the fixed 'Opening pillar', 'the first of its two pillars'), and the page's ركن الكلام is the reason the two are called عمدة, not their name. The statement now pluralizes its node as its sisters do ('Doers by form', 'Subject terms by kind', and p-029's 'Non-essential elements by relation to the verb or sentence')."
+  },
+  {
+   "id": "nahw:255",
+   "field": "criterion_en",
+   "old": "by the construction that gives it its rank: the verb (doer, deputy doer) or inception (subject)",
+   "new": "by the construction that makes it nominative: the verb (doer, deputy doer) or inception (subject)",
+   "why": "الباب الذي يرفعه: يرفعه is 'makes it nominative', the active voice of the standard phrase 'made nominative' (رفع), which the map already uses ('Word made nominative by an abrogator'). 'Rank' renders رتبة, the order of doer and object (رتبة الفاعل والمفعول on the Doer page), so the old word was wrong, not only vague. Skeptic accepted."
+  },
+  {
+   "id": "nahw:255",
+   "field": "question_en",
+   "old": "Predicated-of by kind",
+   "new": "Subject terms by kind",
+   "why": "المسند إليه is 'Subject term', the glossary's name, the node's own name and its name under Essential element; 'Predicated-of' as a bare noun names the same notion a second way and only gestures at it (its only use in the units). 'By kind' renders نوعه; the shape follows 'Doers by form'. Skeptic accepted."
+  },
+  {
+   "id": "nahw:257",
+   "field": "criterion_en",
+   "old": "by whether the doer is an overt noun, a pronoun, or a clause interpreted as a noun",
+   "new": "by whether the doer is an explicit noun, a pronoun, or a clause interpreted as a verbal noun",
+   "why": "criterion_ar says اسما صريحا: the glossary fixes الصريح = 'explicit' and الظاهر = 'overt', so 'overt noun' was the wrong term (and inexact against 'pronoun', since an overt pronoun, ضمير بارز, exists); 'explicit noun' is the kind's own word ('Explicit-noun doer'). المؤول is interpreted as a مصدر (المصدر المؤول), which the kind and its page call 'verbal noun'; 'a noun' only gestured at it. Skeptic accepted."
+  },
+  {
+   "id": "nahw:262",
+   "field": "question_en",
+   "old": "The deputy doer by what stands as deputy",
+   "new": "The deputy doer by which element deputizes for the doer",
+   "why": "'stands as deputy' is a periphrasis of ينوب عن الفاعل with the everyday 'stands'; 'deputizes for the doer' is the heading's own verb ('What deputizes for the doer', the map's wording), and 'which element' says what is asked, the criterion's own opening. Heading, statement and criterion now name the notion alike. Skeptic accepted."
+  },
+  {
+   "id": "nahw:262",
+   "field": "criterion_en",
+   "old": "which element stands as deputy when the verb is passive: the direct object, the verbal noun, the adverb, or the prepositional phrase (Alfiyya: وقابل من ظرف أو من مصدر أو حرف جر بنيابة حري)",
+   "new": "which element deputizes for the doer when the verb is passive: the direct object, the verbal noun, the adverb, or the prepositional phrase (Alfiyya: وقابل من ظرف أو من مصدر أو حرف جر بنيابة حري)",
+   "why": "Same swap as the statement: 'stands as deputy' → 'deputizes for the doer', the heading's verb for ينوب عن الفاعل; the list of elements and the Alfiyya line are untouched. Skeptic accepted."
+  },
+  {
+   "id": "nahw:265",
+   "field": "question_en",
+   "old": "Subjects by what completes them",
+   "new": "Subjects by what completes the sentence",
+   "why": "ما يتم به الكلام: the books say the speech (الكلام) is completed, not the subject; 'completes them' put the completion on the subject. 'What completes the sentence' is the heading's and the criterion's own wording ('the sentence is completed by'); the map's 'sentence' covers الكلام. Skeptic accepted."
+  },
+  {
+   "id": "nahw:265",
+   "field": "criterion_en",
+   "old": "by whether the sentence is completed by a predicate or by a doer that stands in the predicate's place",
+   "new": "by whether the sentence is completed by a predicate or by a doer that stands in for the predicate",
+   "why": "'Place' is on the user's list and goes. Amended to the skeptic's wording: the map's English for فاعل سدّ مسدّ الخبر is 'stands in for the predicate' (glossary entry الرافع لمكتفى به: 'the map's wording for يسدّ مسدّ الخبر', accepted by both skeptics in u-016#10; the page of nahw:267 in this unit: 'whose doer stands in for the predicate'). My 'stands in the predicate's position' was a third wording for the notion and, beside the fixed 'Inflectional position' (محل من الإعراب), could be read as the predicate's inflectional position, which the doer of أقائمٌ الزيدان does not take."
+  },
+  {
+   "id": "nahw:268",
+   "field": "criterion_en",
+   "old": "by being bare of an abrogator or being the noun of one",
+   "new": "by being bare of an abrogator or being the noun of an abrogator",
+   "why": "'one' as a vague noun; كونه اسما لناسخ is 'being the noun of an abrogator', the kind's own name ('Noun of an abrogator', the glossary's). Word swap only; 'bare of' (مجرد) kept. Skeptic accepted."
+  }
+ ],
+ "note": "Read the unit, my proposal and the skeptic's verdicts, and checked the three disputed names against design/glossary.json. Dropped nahw:261 ('Doer that is a clause read as a verbal noun' → '… interpreted as …'): the skeptic is right that this is the glossary's fixed name for الفاعل المؤول (entry covering spine node nahw:261) and that 'read as' is the family's chosen English for التأويل (المصدر المؤول and المؤول = 'Clause read as a verbal noun', الجملة المؤولة بمفرد = 'Clause read as a single word', guide step 6.3, a dozen english.json names), so a swap in one kind would name the same Arabic kind two ways; the p-guide-1 skeptic refused the same swap for step 6.3 on the same ground. Flag for the unifier: the p-030 skeptic accepted the same swap for nahw:290, 292 and 293 ('Clause interpreted as a verbal noun / single word'), expressly because p-028 and p-guide-1 had proposed it too, so the family is now split between units and needs one decision for all its names (the glossary's own note on المصدر المؤول records the classroom gloss 'interpreted verbal noun', and this unit's criterion and page already say 'interpreted'); nahw:261 should follow whatever the family gets. Amended nahw:265's criterion to the skeptic's 'stands in for the predicate' and added the skeptic's missed nahw:253 statement. Left as exact: 'Essential element', 'Side of the predication' and 'by which side of the predication it is' (طرف), 'Subject term', 'Predicate term', 'Governing construction' (الباب), 'inception' (الابتداء), 'Form' and 'Doers by form' (no one term covers الظهور والإضمار والتأويل; the kinds beneath name the three forms), 'Explicit-noun doer', 'Pronoun doer', 'What deputizes for the doer' and the four 'X as deputy doer' kinds, 'What completes the sentence', 'Subject with a predicate', 'Adjective as subject' (the glossary's fixed name for المبتدأ الوصف; the page's 'descriptive' is the loose word), 'Presence of an abrogator', 'Subjects by whether an abrogator has entered' (دخول), 'bare of' (مجرد), 'Subject without an abrogator', 'Noun of an abrogator'."
+}

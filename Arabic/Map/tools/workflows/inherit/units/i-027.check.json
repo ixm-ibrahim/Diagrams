@@ -1,0 +1,23 @@
+{
+ "unit": "i-027",
+ "ok": true,
+ "reason": "All three pushes hold. Each ruling's own wording presupposes a متعلق, or a verb reaching its complement through the preposition, and that is exactly what this division sorts on: the original preposition is 'ما يحتاج إلى متعلق', the redundant and the resembling-the-redundant are 'ما لا يحتاج إلى متعلق'. So each pushed ruling applies to the original kind alone and has nothing to apply to in the other two. The eleven stays are right: the mā-rulings (after من/عن/الباء; after رب/الكاف), the deletion-with-government ruling (رب and 'سوى رب'), the shared-form letters (الكاف، عن، على، مذ، منذ) and the irregular letters (متى، لعل، كي) each name letters that fall in more than one kind (الكاف and من are original or redundant; رب, and لعل in the ʿUqayl reading, are resembling-the-redundant; عن، على، مذ، منذ، متى، كي are original only), so none holds for one kind alone; the separation rule holds for every preposition; the Verb row is a stray part-of-speech definition with no kind to go to; the meanings pointer and the 'regular deletion' topic have no wording to settle anything. The only kind-level ruling (مواضع زيادة الجار, on the redundant kind) is about that kind alone and stays. Dependencies: none on another classification of this node. The three pushes depend only on this division's own criterion as the kind pages state it (the standard view that neither the redundant nor the resembling preposition takes a متعلق); the resembling kind's membership of لعل rests on the irregular-letters ruling (dialect of ʿUqayl), as the sorter noted. Two observations for the user that are not moves under this check: (1) حذف-ايصال and حذف-ايصال-2 are one ruling in two books' words, and ما-زائده-بعد-رب-و-كاف and زياده-ما-بعد-كاف-ورب likewise; each pair already sits on one node, and folding same-node duplicates is outside the five actions here. (2) By the division's second criterion (a redundant preposition 'لا يفيد معنى جديداً'), the meanings pointer معاني-حروف bears on the original and resembling kinds rather than the redundant one, but its wording is empty, so it stays where it is.",
+ "moves": [
+  {
+   "ruling": "حذف-متعلق",
+   "ok": true,
+   "reason": "The ruling says the متعلق may be omitted, permissibly or obligatorily. It presupposes that the preposition has a متعلق at all, and that is the very criterion of this division: original = ما يحتاج إلى متعلق; redundant and resembling-the-redundant = ما لا يحتاج إلى متعلق (the kind pages, and the standard view). So the condition the ruling states applies to the original kind alone; for the other two there is no متعلق to omit. Push to irab:227 is supported by the wording read against the kind definitions."
+  },
+  {
+   "ruling": "حذف-ايصال",
+   "ok": true,
+   "reason": "The wording names its own mechanism: the preposition is dropped by attestation, the noun becomes accusative 'by resemblance to the direct object' (تشبيهاً له بالمفعول به), and this is 'dropping the preposition and connecting the verb to its object directly, without a go-between' (بلا واسطة). A preposition that is the go-between carrying a verb to its complement is one with a متعلق, i.e. the original kind. The redundant kind does not carry a verb to an object: dropped, its noun shows the case of its own position (كفى بالله → كفى اللهُ, nominative; لا تلقوا بأيديكم → أيديَكم as the direct object proper, not by resemblance). The resembling kind (رب) keeps the genitive when dropped (حذف-حرف-جر, which rightly stays on the owner) and its noun already holds its own position. So the ruling fits the original kind alone; push to irab:227 is supported."
+  },
+  {
+   "ruling": "حذف-ايصال-2",
+   "ok": true,
+   "reason": "Same rule in another book's words, and more explicit: 'حذف الجار وأوصل الفعل اللازم إلى الاسم الذي كان مجرورا فنصبه'. A preposition that lets an intransitive verb reach its complement is the original kind by this division's definition (it needs a متعلق); a redundant preposition adds emphasis and does not make an intransitive verb reach a noun, and رب is not a verb's go-between. It travels with حذف-ايصال to irab:227. Note for the user: the two are one ruling in two books' wording and sat on the same node, so folding them is not among this check's actions; they should end up as one entry on the original kind."
+  }
+ ],
+ "missed": []
+}

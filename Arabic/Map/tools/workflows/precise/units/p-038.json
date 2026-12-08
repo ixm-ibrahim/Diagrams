@@ -1,0 +1,264 @@
+{
+ "unit": "p-038",
+ "classifications": [
+  {
+   "id": "nahw:481",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Compound > Sentence (complete compound) > Structure of the sentence",
+   "node": {
+    "id": "nahw:481",
+    "en": "Opening pillar",
+    "ar": "الجملة الاسمية والفعلية",
+    "type": "axis",
+    "page": "121373: الجملة by نوع صدرها = اسمية | فعلية | ظرفية; 38149: «أصل الجملة على أربعة أوجه: اسمية، وفعلية، وظرفية، وشرطية» followed by the dispute «المحقق: الجملة إما اسمية وإما فعلية، والشرطية من أنواع الفعلية، والظرفية من أنواع الاسمية». The conditional is not defined by its first word, so it sits on its own axis."
+   },
+   "row": "classification row",
+   "heading": {
+    "en": "Opening pillar",
+    "ar": "الجملة الاسمية والفعلية",
+    "question_en": "Sentences by their opening pillar: a noun, a verb, or an adverbial",
+    "question_ar": "الجملة باعتبار صدرها",
+    "criterion_en": "by the part of speech of the first of its two pillars, the particles before it not counted (Ibn Hishām: المراد بصدر الجملة المسند أو المسند إليه فلا عبرة بما تقدم عليهما من الحروف): a noun, a verb, or an adverbial standing as predicate (38149 and 121373 count the adverbial sentence; the conditional sentence is its own classification)",
+    "criterion_ar": "باعتبار ما كان جزءه الأول"
+   },
+   "kinds": [
+    {
+     "id": "nahw:482",
+     "en": "Nominal sentence",
+     "ar": "الجملة الاسمية",
+     "type": "kind",
+     "page": "A sentence whose first part is a noun: المبتدأ والخبر, or the two under a ناسخ.",
+     "division_en": "Presence of an abrogator"
+    },
+    {
+     "id": "nahw:530",
+     "en": "Verbal sentence",
+     "ar": "الجملة الفعلية",
+     "type": "kind",
+     "page": "A sentence whose first part is a verb: الفعل والفاعل, الفعل ونائب الفاعل (3284 adds الفعل الناقص واسمه وخبره)."
+    },
+    {
+     "id": "nahw:531",
+     "en": "Adverbial sentence",
+     "ar": "الجملة الظرفية",
+     "type": "kind",
+     "page": "38149 and 121373 count it; others treat it as nominal or verbal. Counted only by 38149 and 121373; 38149's editor folds it into the nominal sentence."
+    }
+   ]
+  },
+  {
+   "id": "nahw:482",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Compound > Sentence (complete compound) > Structure of the sentence > Opening pillar",
+   "node": {
+    "id": "nahw:482",
+    "en": "Nominal sentence",
+    "ar": "الجملة الاسمية",
+    "type": "kind",
+    "page": "A sentence whose first part is a noun: المبتدأ والخبر, or the two under a ناسخ.",
+    "division_en": "Presence of an abrogator"
+   },
+   "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+   "heading": {
+    "en": "Presence of an abrogator",
+    "ar": "الجملة المجردة والمنسوخة",
+    "question_en": "Nominal sentences by abrogation",
+    "question_ar": "الجملة الاسمية باعتبار دخول الناسخ",
+    "criterion_en": "by whether a kāna/inna-class governor enters on it",
+    "criterion_ar": "باعتبار تجردها من الناسخ أو دخوله عليها"
+   },
+   "kinds": [
+    {
+     "id": "nahw:484",
+     "en": "Nominal sentence without an abrogator (subject and predicate)",
+     "ar": "الجملة الاسمية المجردة (المبتدأ والخبر)",
+     "type": "kind",
+     "page": "المبتدأ والخبر; both are housed as kinds of المسند إليه and المسند, to which this page refers; الابتداء as the notional governor. Referral: الترافع (the subject"
+    },
+    {
+     "id": "nahw:485",
+     "en": "Abrogated nominal sentence",
+     "ar": "الجملة الاسمية المنسوخة",
+     "type": "kind",
+     "page": "The nominal sentence whose two parts are governed by a verb or particle that changes their case and adds a meaning.",
+     "division_en": "Abrogator's part of speech"
+    }
+   ]
+  },
+  {
+   "id": "nahw:485",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Compound > Sentence (complete compound) > Structure of the sentence > Opening pillar > Nominal sentence",
+   "node": {
+    "id": "nahw:485",
+    "en": "Abrogated nominal sentence",
+    "ar": "الجملة الاسمية المنسوخة",
+    "type": "kind",
+    "page": "The nominal sentence whose two parts are governed by a verb or particle that changes their case and adds a meaning.",
+    "division_en": "Abrogator's part of speech"
+   },
+   "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+   "heading": {
+    "en": "Abrogator's part of speech",
+    "ar": "النواسخ",
+    "question_en": "Abrogated sentences by their abrogator: verb or particle",
+    "question_ar": "الجملة المنسوخة باعتبار ناسخها: فعل أو حرف",
+    "criterion_en": "by the abrogator that entered: a verb or a particle",
+    "criterion_ar": "باعتبار الناسخ الداخل عليها: فعل أو حرف"
+   },
+   "kinds": [
+    {
+     "id": "nahw:487",
+     "en": "Abrogated by a verb (abrogating verbs)",
+     "ar": "المنسوخة بفعل (الأفعال الناسخة)",
+     "type": "kind",
+     "page": "The nominal sentence whose two parts are governed by an abrogating verb (كان وأخواتها، كاد وأخواتها، ظن وأخواتها) (9904, 3284, 121373).",
+     "division_en": "Effect on subject and predicate"
+    },
+    {
+     "id": "nahw:519",
+     "en": "Abrogated by a particle (abrogating particles)",
+     "ar": "المنسوخة بحرف (الحروف الناسخة)",
+     "type": "kind",
+     "page": "The nominal sentence whose two parts are governed by an abrogating particle (إن وأخواتها، لا النافية للجنس، المشبهات بليس) (9904, 3284, 121373).",
+     "division_en": "Effect on subject and predicate"
+    }
+   ]
+  },
+  {
+   "id": "nahw:487",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Compound > Sentence (complete compound) > Structure of the sentence > Opening pillar > Nominal sentence > Abrogated nominal sentence",
+   "node": {
+    "id": "nahw:487",
+    "en": "Abrogated by a verb (abrogating verbs)",
+    "ar": "المنسوخة بفعل (الأفعال الناسخة)",
+    "type": "kind",
+    "page": "The nominal sentence whose two parts are governed by an abrogating verb (كان وأخواتها، كاد وأخواتها، ظن وأخواتها) (9904, 3284, 121373).",
+    "division_en": "Effect on subject and predicate"
+   },
+   "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+   "heading": {
+    "en": "Effect on subject and predicate",
+    "ar": "أقسام الأفعال الناسخة",
+    "question_en": "Abrogating verbs by class",
+    "question_ar": "المنسوخة بفعل باعتبار الناسخ الداخل",
+    "criterion_en": "by the abrogating verb family that entered",
+    "criterion_ar": "باعتبار الناسخ الداخل: كان وأخواتها أو كاد وأخواتها أو ظن وأخواتها"
+   },
+   "kinds": [
+    {
+     "id": "nahw:489",
+     "en": "kāna and its sisters",
+     "ar": "كان وأخواتها",
+     "type": "kind",
+     "page": "Verbs that enter on the nominal sentence and need a predicate; اسمها وخبرها، أحوال الخبر، التمام والنقصان، التصرف، كان الزائدة، حذف كان hang here. Whether a sis"
+    },
+    {
+     "id": "nahw:501",
+     "en": "kāda and its sisters",
+     "ar": "كاد وأخواتها (أفعال المقاربة)",
+     "type": "kind",
+     "page": "Verbs of nearness, hope and commencement; their predicate must be an imperfect, with or without أن.",
+     "division_en": "Meaning"
+    },
+    {
+     "id": "nahw:506",
+     "en": "ẓanna and its sisters",
+     "ar": "ظن وأخواتها",
+     "type": "kind",
+     "page": "Verbs whose two objects were subject and predicate; الإلغاء والتعليق، حذف المفعولين، إجراء القول مجرى الظن hang here; أعلم وأرى are under المتعدي إلى ثلاثة. Pag",
+     "division_en": "Meaning"
+    }
+   ]
+  },
+  {
+   "id": "nahw:490",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Compound > Sentence (complete compound) > Structure of the sentence > Opening pillar > Nominal sentence > Abrogated nominal sentence > Abrogated by a verb (abrogating verbs) > kāna and its sisters",
+   "node": {
+    "id": "nahw:490",
+    "en": "Conditions of government",
+    "ar": "شروط العمل",
+    "type": "axis",
+    "page": ""
+   },
+   "row": "classification row",
+   "heading": {
+    "en": "Conditions of government",
+    "ar": "شروط العمل",
+    "question_en": "kāna's sisters by condition of government",
+    "question_ar": "كان وأخواتها باعتبار اشتراط شرط في العمل",
+    "criterion_en": "by whether a condition precedes their government",
+    "criterion_ar": "باعتبار اشتراط شرط في العمل"
+   },
+   "kinds": [
+    {
+     "id": "nahw:491",
+     "en": "Governing unconditionally",
+     "ar": "ما يعمل بلا شرط",
+     "type": "list",
+     "page": "Sisters of كان that govern without a prior condition (9904, 121373, 11825)."
+    },
+    {
+     "id": "nahw:492",
+     "en": "Preceded by a negation or its like",
+     "ar": "ما يعمل بشرط تقدم نفي أو شبهه",
+     "type": "list",
+     "page": "Sisters that govern only after a negation or its like (9904, 121373, 11825)."
+    },
+    {
+     "id": "nahw:493",
+     "en": "Preceded by mā of duration",
+     "ar": "ما يعمل بشرط تقدم ما المصدرية الظرفية",
+     "type": "list",
+     "page": "دام, governing only after ما المصدرية الظرفية (9904, 121373, 11825)."
+    }
+   ]
+  },
+  {
+   "id": "nahw:494",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Compound > Sentence (complete compound) > Structure of the sentence > Opening pillar > Nominal sentence > Abrogated nominal sentence > Abrogated by a verb (abrogating verbs) > kāna and its sisters",
+   "node": {
+    "id": "nahw:494",
+    "en": "Conjugability",
+    "ar": "تصرف كان وأخواتها",
+    "type": "axis",
+    "page": ""
+   },
+   "row": "classification row",
+   "heading": {
+    "en": "Conjugability",
+    "ar": "تصرف كان وأخواتها",
+    "question_en": "kāna's sisters by how fully they conjugate",
+    "question_ar": "كان وأخواتها باعتبار التصرف",
+    "criterion_en": "by whether the sister conjugates fully, partially, or not at all",
+    "criterion_ar": "باعتبار التصرف والجمود"
+   },
+   "kinds": [
+    {
+     "id": "nahw:495",
+     "en": "Fully conjugable sisters",
+     "ar": "ما يتصرف تصرفاً تاماً",
+     "type": "list",
+     "page": "Take the past, imperfect, imperative, verbal noun and participles, all working like the past."
+    },
+    {
+     "id": "nahw:496",
+     "en": "Partially conjugable sisters",
+     "ar": "ما يتصرف تصرفاً ناقصاً",
+     "type": "list",
+     "page": "Take the past and imperfect only."
+    },
+    {
+     "id": "nahw:497",
+     "en": "Non-conjugable sisters",
+     "ar": "ما لا يتصرف",
+     "type": "list",
+     "page": "Used in the past only."
+    }
+   ]
+  }
+ ]
+}

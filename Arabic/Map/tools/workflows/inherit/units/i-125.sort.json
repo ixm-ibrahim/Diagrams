@@ -1,0 +1,25 @@
+{
+ "unit": "i-125",
+ "owner": "sarf:358",
+ "moves": [
+  {
+   "ruling": "تسكين-اول-من-مثلين",
+   "from": "sarf:358",
+   "to": "sarf:361",
+   "action": "push",
+   "why": "The ruling is the first step of assimilation and says so in its own words: unvowel the first of the two letters (delete the vowel, or shift it onto a preceding vowelless letter) 'and then you assimilate' (وحينئذ تدغم), because a vowel left on the first letter would stand as a separator between the two. That holds for Assimilation alone. In Non-assimilation (sarf:360) the first letter keeps its vowel; that is exactly what keeps the two letters distinct (جعل لك، اردُدْ in the Ḥijāzī usage). In Concealment (sarf:362) the vowel is kept and only snatched short, not deleted or shifted. Left on the owner, both of those kinds would inherit a rule that is false for them, so it goes down to the one kind it is true of."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The owner node itself (sarf:358, 'Assimilation of identical letters') is one of the kinds of this classification: sarf:361 'Assimilation' is the same concept, and its page says as much ('its rulings are the parent's axis الإدغام باعتبار حكمه'). So 'treatment of the two letters' (non-assimilation / assimilation / concealment) does not divide assimilation; it divides the pair of identical letters (المثلان), of which assimilation is one outcome. It belongs one level up, on a node for the pair, with 'assimilation of identical letters' as its middle kind; the owner's other axes (assimilation by its ruling: obligatory / optional / impermissible; small and large assimilation; by place: in a verb, in a noun, across two words) are classifications of that assimilation kind, not of the pair. Until the classification is re-housed, every assimilation ruling that sits on sarf:358 is inherited by Non-assimilation and Concealment, where it is false; the push above is the smallest fix for the one ruling this unit holds, and the ruling would come back to sarf:358 if the classification were moved up instead."
+  },
+  {
+   "note": "The kinds of this classification are the sibling axis 'assimilation by its ruling' seen from the other side. By its own page, Non-assimilation (sarf:360) is obligatory where assimilation is impermissible (الإدغام الممتنع) and is the Ḥijāzī choice where assimilation is optional (the jussive and imperative: اردُدْ against Tamīm's رُدَّ); Assimilation (sarf:361) is the only treatment where assimilation is obligatory (الواجب) and the Tamīmī choice where it is optional (الجائز). So which treatment the pair gets is decided by the conditions stated under that sibling axis, not here: the two classifications state the same facts, one as what is done to the pair, the other as the ruling of doing it."
+  },
+  {
+   "note": "Concealment (sarf:362) rests on one book (8667) and is a middle state in which the first letter keeps its vowel but snatched short. A kept vowel is only possible where assimilation is not obligatory, so this kind can only arise in the optional cases of the sibling axis (and, by the owner's page, chiefly across two words); worth confirming against 8667's wording before any ruling is hung on it. The two kinds that keep the vowel (non-assimilation, concealment) also share with each other nothing that the owner states, so there is nothing to lift here."
+  }
+ ],
+ "stays": 0
+}

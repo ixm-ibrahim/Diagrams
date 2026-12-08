@@ -1,0 +1,48 @@
+{
+ "unit": "p-044",
+ "changes": [
+  {
+   "id": "sarf:13",
+   "field": "criterion_en",
+   "old": "By which letter is the additional letter: the ten letters, each with its places of augmentation (8667, 22391 go letter by letter)",
+   "new": "By which letter is the additional letter: the ten letters, each with its positions of augmentation (8667, 22391 proceed letter by letter)",
+   "why": "'places' here means the positions in the word where each letter is augmentative (مواضع زيادة كل حرف: initial, medial, final, as the kinds' pages say), so 'positions' is the exact word; 'go letter by letter' is the everyday phrase for 'proceed letter by letter', what the Arabic says the two books do (يذكران مواضع زيادة كل حرف على حدة). Accepted by the skeptic."
+  },
+  {
+   "id": "sarf:25",
+   "field": "criterion_en",
+   "old": "By the purpose of the additional letter: for a meaning, for appending to a pattern (11243), or for neither — 8667 adds five purposes that are not for a meaning (to make a form possible, to show a vowel, for lengthening, as compensation, to lengthen the word)",
+   "new": "By the purpose of the additional letter: for a meaning, for appending to a pattern (11243), or for neither — 8667 adds five purposes that are not for a meaning (to make pronunciation possible, to make a vowel evident, for lengthening, as compensation, to enlarge the word)",
+   "why": "Three member phrases of 8667's list were gestures. 'to make a form possible' hid behind the thing-word 'form' what 8667 (heading 34) defines الزيادة للإمكان as: the connective hamza, added ليُتوصَّل بها إلى النطق بالساكن, and the hāʾ of one-letter verbs in pause (قِهْ), so what is made possible is pronunciation, and the map already names the concept 'Augmentation to make pronunciation possible' (data/english.json, زياده-للامكان). 'show a vowel' is the listed vague verb for بيان الحركة, where the added letter (the pausal hāʾ, the alif of أنا) makes the vowel evident. 'lengthen the word' named تكثير الكلمة with the same verb as 'for lengthening' (المد) two items earlier, so two purposes read alike, while 'enlarge the word' says exactly that the word's letters are increased (قبعثرى, كنهبل). The 'form' swap is the skeptic's addition, folded in so the field has one final wording."
+  },
+  {
+   "id": "sarf:35",
+   "field": "question_en",
+   "old": "The letters by what is examined: articulation, attribute, or whether original or secondary",
+   "new": "The letters by what is examined: point of articulation, characteristic, or whether original or secondary",
+   "why": "المخرج is the point of articulation, not articulation itself (which could be read as the manner); the criterion ('its point of articulation') and the kind name ('Points of articulation') already use the exact term. And 'attribute' named صفات الحروف by a word different from the kind directly beneath this row, 'Characteristics of the letters', the term the glossary decided (design/glossary.json: the term of the English tajwīd literature, chosen by both readers independently), so the statement takes the decided word 'characteristic'. The kind name stays; my earlier proposal to rename it 'Attributes of the letters' is dropped as churn against a decided name, the skeptic's objection being right."
+  },
+  {
+   "id": "sarf:35",
+   "field": "criterion_en",
+   "old": "By what is examined in the letter: its point of articulation, its attribute, or whether it is an original or a secondary letter",
+   "new": "By what is examined in the letter: its point of articulation, its characteristic, or whether it is an original or a secondary letter",
+   "why": "Same notion, same name: the kind beneath is 'Characteristics of the letters', the glossary's decided term for صفات الحروف, so the criterion names it 'characteristic' too; one word, same shape. The skeptic's addition."
+  },
+  {
+   "id": "sarf:40",
+   "field": "question_en",
+   "old": "What befalls the weighed word and how the scale shows it",
+   "new": "What befalls the weighed word and how the scale represents it",
+   "why": "'shows' is the listed vague verb; the scale represents what befalls the word (an additional letter by its own letter, a deleted letter by its absence from the scale, the substituted tāʾ of افتعل by tāʾ). One word, same shape; accepted by the skeptic."
+  },
+  {
+   "id": "sarf:40",
+   "field": "criterion_en",
+   "old": "By what befalls the weighed word: addition, deletion, metathesis (11243), or substitution (22391, 10018: the tāʾ of iftiʿāl changed to ṭāʾ or dāl, weak-letter change)",
+   "new": "By what befalls the weighed word: augmentation, deletion, metathesis (11243), or substitution (22391, 10018: the tāʾ of iftiʿāl changed to ṭāʾ or dāl, weak-letter change)",
+   "why": "الزيادة is 'augmentation' everywhere else in the outline ('Augmentation', 'Purpose of augmentation', 'letters of augmentation', 'Weighing words with additional letters'); 'addition' was the everyday word for the same notion, so the four members now read as four terms: augmentation, deletion, metathesis, substitution. Accepted by the skeptic."
+  }
+ ],
+ "note": "Read all six classifications of p-044 (sarf:13, 25, 29, 32, 35, 40) with their kinds, the skeptic's verdicts, the glossary entry for صفات الحروف and 8667's evidence for الزيادة للإمكان; dropped my sarf:38 rename ('Attributes of the letters'), since design/glossary.json and data/english.json record 'Characteristics of the letters' as the decided term, and left as they are the exact names already in place: the ten letter names, 'Letter added', the three 'Augmentation for …' kinds, 'Soundness of the letter', 'Weak letters', 'Sound letters', 'Bare word', 'Augmented word', 'What is examined', 'Points of articulation', 'Characteristics of the letters', 'Approved and disapproved secondary letters', 'Morphological scale', 'Change in the weighed word', the four 'Weighing words with …' kinds, 'for lengthening', 'as compensation', 'changed to ṭāʾ or dāl' and 'the patterns of each are given under the verb and the noun'; the member labels of sarf:28 ('to make the form possible', 'to show the vowel', 'to lengthen the word') carry the same three vague phrases but are not fields of this unit and should take the same three swaps wherever that pass runs."
+}

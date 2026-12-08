@@ -1,0 +1,259 @@
+{
+ "changes": [
+  {
+   "i": 6,
+   "ar": "العلم المزيد فيه الألف والنون",
+   "en_old": "Proper noun with added alif-nūn",
+   "en_new": "Proper noun with added alif and nūn",
+   "reason": "Rule 4: the glossary English for المزيد فيه الألف والنون is 'With added alif and nūn'; this node is the only name in the map with the hyphenated 'alif-nūn'. The student says classes say 'alif and nūn', the scholar accepts the literal rendering. Same term, same English everywhere.",
+   "follow": [
+    "added alif-nūn -> added alif and nūn (the two criterion_en strings on the proper-noun axis and the adjective axis)"
+   ]
+  },
+  {
+   "i": 7,
+   "ar": "العلم المعدول",
+   "en_old": "Deflected proper noun",
+   "en_new": "Deviated proper noun",
+   "reason": "Rule 1: the English Qaṭr/Alfiyya classes the student reports call al-ʿadl 'deviation', and a scholar accepts it (Howell, and the scholar's own list of names). Rule 4: 'deflection' is also the map's English for الانحراف, the tajwīd attribute of lām and rāʾ in the ṣarf spine ('deflection (lām, rāʾ)'), so one English now serves two unrelated Arabic terms; 'deviation' is used by no other term in the list. The glossary note rejects 'deviation' as vaguer, but 'deviated proper noun' is exactly as precise as 'deflected proper noun' (both mean turned away from the expected pattern, ʿUmar for ʿĀmir), and the map's own evidence texts already say 'deviation' in dozens of definition_en strings, so the reader meets 'deviation' in the evidence and 'deflected' in the title. Not worse for the scholar: Howell and the Ibn ʿAqīl translators use it; Wright's 'deflected' goes into the note as the rejected alternative.",
+   "follow": [
+    "Deflected / deflection -> Deviated / deviation (glossary entry المعدول / العدل)",
+    "Deflected adjective -> Deviated adjective",
+    "Deflected verbal interjection -> Deviated verbal interjection",
+    "deflected (فَعالِ) -> deviated (فَعالِ) (criterion_en of verbal interjections by origin)",
+    "deflection -> deviation (the two diptote criterion_en strings: '... added alif and nūn, deviation, or the alif maqṣūra of ilḥāq' and '... or deviation')",
+    "deflection (lām, rāʾ) for الانحراف stays as it is, now unshared"
+   ]
+  },
+  {
+   "i": 8,
+   "ar": "العلم المختوم بألف الإلحاق المقصورة",
+   "en_old": "Proper noun with shortened ilḥāq alif",
+   "en_new": "Proper noun ending in the alif maqṣūra of ilḥāq",
+   "reason": "Scholar: nonstandard (the alif of ilḥāq is not itself shortened; it is the alif written as alif maqṣūra, and splitting 'shortened ... alif' around ilḥāq hides the term every English grammar keeps whole). Student: 'we just say alif maqṣūrah'. Rule 1 and rule 3 together: 'alif maqṣūra' is the name students meet (Madinah books, Wright, Ryding, BCG) and it is a letter name, which the rule lets stay in transliteration. The node also breaks rule 4 as it stands: the glossary renders ألف الإلحاق as 'alif of ilḥāq'. The glossary entry 'Shortened alif' for الألف المقصورة records no reason; both readers independently name 'alif maqṣūra', so the letter name changes with its compounds. The noun المقصور keeps 'Shortened noun': different Arabic term, recorded reason (Wright, Haywood & Nahmad), and those grammars themselves say the shortened noun ends in alif maqṣūra.",
+   "follow": [
+    "Shortened alif -> alif maqṣūra (glossary entry الألف المقصورة)",
+    "Shortened feminine alif -> Feminine alif maqṣūra (ألف التأنيث المقصورة)",
+    "Feminine by the shortened alif -> Feminine by alif maqṣūra (المؤنث بالألف المقصورة)",
+    "Ending in the shortened feminine alif -> Ending in the feminine alif maqṣūra (المختوم بألف التأنيث المقصورة)",
+    "Extended alif -> alif mamdūda (الألف الممدودة; the pair must move together)",
+    "Extended feminine alif -> Feminine alif mamdūda (ألف التأنيث الممدودة)",
+    "Feminine by the extended alif -> Feminine by alif mamdūda (المؤنث بالألف الممدودة)",
+    "Ending in the extended feminine alif -> Ending in the feminine alif mamdūda (المختوم بألف التأنيث الممدودة)",
+    "the alif of appending -> the alif maqṣūra of ilḥāq (criterion_en of the proper-noun axis)",
+    "Shortened noun, Extended noun and their compounds (المقصور, الممدود) stay as they are"
+   ]
+  },
+  {
+   "i": 11,
+   "ar": "الصفة المعدولة",
+   "en_old": "Deflected adjective",
+   "en_new": "Deviated adjective",
+   "reason": "Same term as entry 7 (ukhar, mathnā/thulāth/rubāʿ); changes with it under rule 4. The student was taught 'deviation'; Howell and the scholar's list accept it.",
+   "follow": []
+  },
+  {
+   "i": 14,
+   "ar": "جمع المؤنث السالم وما أُلحق به",
+   "en_old": "Sound feminine plural and appended words",
+   "en_new": "Sound feminine plural and what is appended to it",
+   "reason": "Rule 4: entries 20 and 22 render the same Arabic construction (X وما أُلحق به) as 'X and what is appended to it'; this one alone says 'and appended words', and the scholar flagged the unexplained difference. The literal wording is kept because it is already two of the three. 'Appended' itself stays: the glossary reserves 'attached' for the attached pronoun (المتصل), the student follows 'appended', the scholar endorses keeping it consistently.",
+   "follow": []
+  },
+  {
+   "i": 26,
+   "ar": "العلامات الأصلية والفرعية",
+   "en_old": "Words declined by original or substitute signs",
+   "en_new": "Words declined by original or secondary signs",
+   "reason": "Rule 1: the student was taught 'secondary signs' for العلامات الفرعية, and the scholar lists 'primary and secondary markers' first among accepted names; it is the usual English in the Ājurrūmiyya and Alfiyya classes. Rule 4: 'substitute' is already the map's English for البدل ('Substitute', 'Kinds of substitute', 'Substitute of error' ...), so 'Kinds of substitute' (أقسام البدل) and 'Kinds of substitute sign' (أنواع النيابة) share a word for unrelated terms; 'secondary' is used by no term in the list. 'Original sign' is kept: the student knows it, the scholar accepts it, it is the literal أصلية; the pair original/secondary mirrors أصلية/فرعية, while the gloss النائبة is carried by the glossary's 'Sign substitution' (النيابة) and the children's 'standing in for'. The glossary entry 'Substitute sign' records no reason.",
+   "follow": [
+    "Substitute sign -> Secondary sign (glossary entry العلامة الفرعية / النائبة)",
+    "Declined by substitute signs -> Declined by secondary signs",
+    "Kinds of substitute sign -> Kinds of sign substitution",
+    "Declinable words by their sign: original or substitute -> Declinable words by their sign: original or secondary (question_en)",
+    "whether the sign is the original vowel/sukūn of the kind or a substitute standing in for it -> ... or a secondary sign standing in for it (criterion_en)",
+    "Sign substitution (النيابة), Substitute (البدل) and Letter substitution (الإبدال) stay as they are"
+   ]
+  },
+  {
+   "i": 28,
+   "ar": "المعرب بالعلامات الفرعية (النائبة)",
+   "en_old": "Declined by substitute signs",
+   "en_new": "Declined by secondary signs",
+   "reason": "Follows entry 26: the student's class term, accepted by the scholar, and it ends the overlap with 'Substitute' (البدل).",
+   "follow": []
+  },
+  {
+   "i": 29,
+   "ar": "أنواع النيابة",
+   "en_old": "Kinds of substitute sign",
+   "en_new": "Kinds of sign substitution",
+   "reason": "Literal أنواع النيابة, and the glossary already renders النيابة (نيابة العلامة) as 'Sign substitution', with the recorded reason that bare 'substitution' would collide with البدل and الإبدال. The three children ('Letter standing in for a vowel', 'Vowel standing in for a vowel', 'Elision standing in for a sign') are kinds of standing-in, not kinds of sign, which is what the student's own name 'kinds of substitution (niyābah)' says. Once 'substitute sign' becomes 'secondary sign' (entry 26) the old title would be orphaned.",
+   "follow": [
+    "Substitute signs by the genus of the substitute -> Sign substitution by what stands in: a letter, a vowel or elision (question_en)"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "i": 1,
+   "en": "Diptote for two causes",
+   "reason": "Both readers accept 'diptote' (Wright, Ryding, Madinah). 'Cause' for علة is Carter's and Versteegh's word and matches the parent 'Diptotes by number of causes'; the student's 'reasons' is not clearly better."
+  },
+  {
+   "i": 2,
+   "en": "Diptote proper nouns and adjectives",
+   "reason": "Known to the student, accepted by the scholar. 'Proper noun' (العلم) and 'adjective' (الصفة) are the glossary's terms with recorded reasons; the النعت/الصفة overlap on 'adjective' is the one every English grammar lives with and the two never sit as siblings."
+  },
+  {
+   "i": 3,
+   "en": "Diptote proper noun",
+   "reason": "Standard (Wright, Ryding); both readers name it."
+  },
+  {
+   "i": 4,
+   "en": "What makes a proper noun a diptote",
+   "reason": "Title kept: both readers find the gloss clear and accurate. One sub-fix: its question_en says 'properness', a word the glossary itself rejects (note on العلمية: 'Properness is not English usage'; its English is 'Proper-noun status') and the student has never met: question_en 'Diptote proper nouns by the cause accompanying properness' -> 'Diptote proper nouns by the cause accompanying proper-noun status' (or whatever English the judge of العلمية settles on)."
+  },
+  {
+   "i": 5,
+   "en": "Proper noun matching a verb pattern",
+   "reason": "Known to the student (wazn al-fiʿl), accepted by the scholar; glossary term 'Matching a verb pattern' shared with the ṣarf use, so it stays."
+  },
+  {
+   "i": 9,
+   "en": "Diptote adjective",
+   "reason": "Standard (Wright, Ryding); both readers name it."
+  },
+  {
+   "i": 10,
+   "en": "What makes an adjective a diptote",
+   "reason": "Title kept, parallel to entry 4. Sub-fix: question_en 'adjectivality' -> 'adjective status', the glossary's English for الوصفية; the student has never met 'adjectivality', and the scholar's point that Carter uses it is a rule-2 argument that loses to rule 4 (the glossary has already fixed the English) and to rule 1."
+  },
+  {
+   "i": 12,
+   "en": "Words declined by vowels or by letters",
+   "reason": "'Declined/declinable' is the glossary's English for معرب and the student's class term (Madinah); the scholar's preference for 'inflected' is a register point about the imperfect verb being a member, and reopening it would touch the whole map, not this unit."
+  },
+  {
+   "i": 13,
+   "en": "What is declined by vowels",
+   "reason": "Known to the student; same register note as 12, same answer."
+  },
+  {
+   "i": 15,
+   "en": "True sound feminine plurals and appended words",
+   "reason": "Both readers: clear paraphrase; matches the glossary axis 'True and appended' and its two siblings (21, 23)."
+  },
+  {
+   "i": 16,
+   "en": "True sound feminine plural",
+   "reason": "Accepted by both; 'true' for حقيقي is normal."
+  },
+  {
+   "i": 17,
+   "en": "Appended to the sound feminine plural",
+   "reason": "'Appended to ...' is the glossary pattern for الملحق بـ (six names in the map); the head noun is given by the parent axis. The student followed it; the scholar's 'Words appended to' is a style point that would have to change all six."
+  },
+  {
+   "i": 18,
+   "en": "Imperfect verb with nothing attached to its end",
+   "reason": "'Imperfect' is the glossary's map-wide English for المضارع (Wright, Haywood & Nahmad; Ryding gives both), with the recorded rejection of 'past' for the perfect; the student marked it known. 'Attached' here describes suffixes, not the pronoun class, so no collision."
+  },
+  {
+   "i": 19,
+   "en": "What is declined by letters",
+   "reason": "Known to the student; same as 13."
+  },
+  {
+   "i": 20,
+   "en": "Dual and what is appended to it",
+   "reason": "Both readers accept; this is the wording entry 14 now adopts."
+  },
+  {
+   "i": 21,
+   "en": "True duals and appended words",
+   "reason": "Clear paraphrase for both readers; parallel to 15 and 23."
+  },
+  {
+   "i": 22,
+   "en": "Sound masculine plural and what is appended to it",
+   "reason": "Both readers accept; same wording as 20, now also 14."
+  },
+  {
+   "i": 23,
+   "en": "True sound masculine plurals and appended words",
+   "reason": "Clear paraphrase for both readers; parallel to 15 and 21."
+  },
+  {
+   "i": 24,
+   "en": "True sound masculine plural",
+   "reason": "Accepted by both."
+  },
+  {
+   "i": 25,
+   "en": "Appended to the sound masculine plural",
+   "reason": "Same as 17; members are Wright's list."
+  },
+  {
+   "i": 27,
+   "en": "Declined by the original signs",
+   "reason": "The student knows 'original signs', the scholar accepts it, and it is the literal أصلية; kept as the partner of 'secondary signs' (entry 26)."
+  },
+  {
+   "i": 30,
+   "en": "Indeclinable words by part of speech",
+   "reason": "'Indeclinable' for مبني is the glossary's choice (Wright) and the student's class term; 'part of speech' is standard."
+  },
+  {
+   "i": 31,
+   "en": "Wholly indeclinable particle",
+   "reason": "Glossary renders مبني كله as 'Wholly indeclinable'; the student found the sense clear and the scholar accepts it. 'Particles (all indeclinable)' is a sentence, not a name."
+  },
+  {
+   "i": 32,
+   "en": "Kinds of indeclinable verb",
+   "reason": "Accepted by both; consistent with 'Indeclinable verb'."
+  },
+  {
+   "i": 33,
+   "en": "Indeclinable endings of the perfect",
+   "reason": "Title kept: 'perfect' is the glossary's map-wide English for الماضي with a recorded reason; the student marked it known. Sub-fix the scholar asked for: member 'built on sukūn before a moving subject pronoun' -> 'built on sukūn before a vowelled subject pronoun', since the glossary renders المتحرك as 'Vowelled' and 'moving' is a calque."
+  },
+  {
+   "i": 34,
+   "en": "Indeclinable endings of the imperative",
+   "reason": "'Imperative' is universal; members are the textbook four."
+  },
+  {
+   "i": 35,
+   "en": "Imperfect with the feminine plural nūn or a directly attached nūn of emphasis",
+   "reason": "Both nūns carry their glossary names ('Feminine plural nūn', 'nūn of emphasis', 'Directly attached'), which the student knows from class; 'imperfect' as in 18."
+  },
+  {
+   "i": 36,
+   "en": "Why nouns are indeclinable",
+   "reason": "Both readers accept the gloss, and the map's axis names are question-style ('Indeclinable words by part of speech'); the added 'nouns' is right because the parent is the indeclinable noun and the children are the kinds of resemblance to the particle. The glossary's noun form 'Causes of indeclinability' remains the English of أسباب البناء in running text."
+  },
+  {
+   "i": 37,
+   "en": "Nouns resembling the particle in structure (pronouns)",
+   "reason": "To the student who was taught 'resemblance in waḍʿ (form)': 'form' is the map's English for الصيغة everywhere (Form VIII, verb forms), so it is unavailable, as the glossary note records. 'Structure' says what the resemblance is, being made of one or two letters like the particles, and the '(pronouns)' tag anchors it; the scholar accepts it. Carter's 'coinage' would sit next to 'Coined proper noun' (المرتجل) and is not a name students meet."
+  },
+  {
+   "i": 38,
+   "en": "Pronouns by case position",
+   "reason": "Both readers accept; the axis names its criterion (the محل the pronoun can fill), and the glossary's 'Pronoun positions' is the bare noun for مواضع الضمير."
+  },
+  {
+   "i": 39,
+   "en": "Pronouns restricted to the nominative position",
+   "reason": "Known to the student; 'position' for محل is the usual rendering, and 'nominative position' is clearer than 'position of rafʿ'."
+  },
+  {
+   "i": 40,
+   "en": "Pronouns restricted to the accusative position",
+   "reason": "Known to the student; accurate for the iyyā- series, same note as 39."
+  }
+ ]
+}

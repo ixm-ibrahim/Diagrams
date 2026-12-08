@@ -1,0 +1,41 @@
+{
+ "unit": "p-052",
+ "changes": [
+  {
+   "id": "sarf:247",
+   "field": "criterion_en",
+   "old": "By its ending: shortened, lengthened, defective, sound (11243 fourth division, four kinds, the sound being everything else); 3284 and 11825 add the quasi-sound ending (a weak final letter after a vowelless letter)",
+   "new": "By its ending: shortened, lengthened, defective, sound (11243 fourth division, four kinds, the sound being every other ending); 3284 and 11825 add the quasi-sound ending (a weak final letter after a vowelless letter)",
+   "why": "'everything else' is the vague 'thing'; what the sound kind gathers is the ending (11243: والصحيح ما عدا ذلك, every ending that is none of the other three), so the criterion names it, in step with the sentence's own 'the quasi-sound ending'. One word swapped, the citation and the rest kept. Accepted by the skeptic."
+  },
+  {
+   "id": "sarf:251",
+   "field": "criterion_en",
+   "old": "whether it has a sound counterpart with a fixed fatḥa before the last letter (analogical) or not (heard)",
+   "new": "whether it has a sound counterpart with a fixed fatḥa before the last letter (regular) or not (attested)",
+   "why": "The two labels name the two kinds beneath this row, 'Regular shortened noun' and 'Attested shortened noun'; the glossary binds 'Regular' as the map's one English for القياسي ('analogical' is opaque to a beginner) and 'Attested' for السماعي, and 'heard' is the everyday calque that only gestures at attestation. One notion is now named alike in the row and its kinds. Accepted by the skeptic."
+  },
+  {
+   "id": "sarf:436",
+   "field": "criterion_en",
+   "old": "whether the final alif comes from a wāw or from a yāʾ, or is an additional letter for the feminine or for appending to a pattern",
+   "new": "whether the final alif is changed from a wāw or from a yāʾ, or is an additional letter for the feminine or for appending to a pattern",
+   "why": "'comes from' is the everyday gesture; the exact process is substitution (منقلبة عن واو أو عن ياء: the alif stands in for an original wāw or yāʾ, which returns in the dual), and the map's word for it is 'changed from', in the kinds beneath this row ('Changed from wāw', 'Changed from yāʾ') and in sarf:258's criterion ('changed from a radical wāw/yāʾ'). Smallest swap; the second half of the sentence, already exact, is untouched. Accepted by the skeptic."
+  },
+  {
+   "id": "sarf:454",
+   "field": "question_en",
+   "old": "The noun by its being taken from another word, classified three ways: by whether it is taken from another word at all (primitive or derived), by whether it is a base noun or the diminutive made from one, and by whether it is a base noun or the relative adjective made from one",
+   "new": "The noun by its being taken from another word, classified in three respects: by whether it is taken from another word at all (non-derived or derived), by whether it is a non-diminutive noun or the diminutive formed from one, and by whether it is a base noun or the relative adjective formed from one",
+   "why": "Four swaps. 'three ways' → 'in three respects': 'ways' is on the fail list; each of the three is a respect (باعتبار) in which the noun is classified, the form the map's other multi-classification statements take (p-011, p-045, p-046, p-049, p-051, p-060). 'primitive' → 'non-derived': the kind beneath 'Derivation' (sarf:184) is 'Non-derived noun' and this row's own criterion says 'the non-derived noun', so the statement names the kind as the kind is named. 'made from' → 'formed from' (twice): 'made' is in none of the standard phrases here; the diminutive and the relative adjective are formed (صيغ) from their source, and the heading itself is 'Formation from another word'. The skeptic's addition, taken: the second respect's 'base noun' → 'non-diminutive noun', because 'base noun' stood for two notions in one sentence (المكبر in the second respect, المنسوب إليه in the third); the kind beneath 'Diminutive status' (sarf:289, المكبَّر) is 'Non-diminutive noun', and the glossary entry for المكبر rejects 'Base noun' for it since 'base' is the map's word for المنسوب إليه ('Base of the relative adjective', sarf:300). The third respect's 'base noun' stays, where 'base' is exact. All three respects now name their kinds as the kinds are named; the sentence keeps its shape."
+  },
+  {
+   "id": "sarf:454",
+   "field": "criterion_en",
+   "old": "each sets a source word against a noun made from it: the derived noun against the verbal noun the derivatives are taken from (the non-derived noun being taken from nothing), the diminutive against the base noun it is made from, and the relative adjective against the noun it is related to",
+   "new": "each sets a source word against a noun formed from it: the derived noun against the verbal noun the derivatives are taken from (the non-derived noun being taken from no other word), the diminutive against the non-diminutive noun it is formed from, and the relative adjective against the noun it is related to",
+   "why": "'made from' → 'formed from' (twice) for the reason given on the statement, the verb of the heading 'Formation from another word'. 'taken from nothing' → 'taken from no other word': 'nothing' carries the vague 'thing' and reads as creation from nothing, whereas الجامد is ما لم يؤخذ من غيره, the noun taken from no other word. The skeptic's addition, taken: 'the base noun it is formed from' → 'the non-diminutive noun it is formed from', the same notion named the same way as its kind (sarf:289, 'Non-diminutive noun'), with 'base' left to المنسوب إليه, the noun the next clause of this criterion describes. 'sets a source word against' (يقابل بين), 'the verbal noun the derivatives are taken from' and 'the noun it is related to' (المنسوب إليه) are exact and kept."
+  }
+ ],
+ "note": "Read all six classifications of p-052 (sarf:247, sarf:251, sarf:436, sarf:255, sarf:258, sarf:454) with their headings, statements, criteria and kinds, my proposal and the skeptic's file, and checked the skeptic's two additions against data/hung.json (sarf:289 المكبَّر = 'Non-diminutive noun', sarf:300 المنسوب إليه = 'Base of the relative adjective') and design/glossary.json (the المكبر entry rejects 'Base noun' because 'base' is المنسوب إليه): both are right under the test and are folded into the sarf:454 changes, so each id and field carries one final change from the original text. Nothing of mine was refused. Left as exact, with the skeptic's agreement: the headings 'Final letter', 'Pattern regularity' (both), 'Origin of the final alif', 'Origin of the final hamza', 'Formation from another word'; the statements 'The noun by its ending', 'The shortened noun by regularity', 'Alif of the shortened noun by origin', 'The lengthened noun by regularity', 'The hamza of the lengthened noun by its origin'; the criteria of sarf:255 ('a sound counterpart with a fixed added alif before the last letter') and sarf:258 ('a radical, the feminine marker, changed from a radical wāw/yāʾ, or added for appending to a pattern; this decides its treatment in the dual, the sound plural and the nisba'); 'fixed fatḥa' (ملتزم), 'additional letter' (the glossary's الزوائد), 'sound counterpart' (نظير من الصحيح), the third respect's 'base noun' (المنسوب إليه), and the pronoun 'one' in 'formed from one' (its antecedent stands just before it; not the vague noun); and every kind name (Sound-ending noun, Quasi-sound-ending noun, Shortened noun, Lengthened noun, Defective noun, Regular and Attested shortened and lengthened noun, Changed from wāw, Changed from yāʾ, Added for the feminine, Added for appending to a pattern, Radical hamza, Feminine hamza, Hamza changed from a radical, Hamza of appending to a pattern, Derivation, Diminutive status, Relation (base or relative adjective)). Pages untouched. For the unifier, outside this unit: sarf:288's criterion in p-055 ('By diminution: the base noun and the diminutive'), which that unit's proposer and skeptic left as exact, names المكبر 'the base noun'; if المكبر is to be named alike in every row, it should become 'the non-diminutive noun' there too."
+}

@@ -1,0 +1,155 @@
+{
+ "divisions": [
+  {
+   "id": "nahw:181",
+   "decision": "keep",
+   "kinds": [
+    {"id": "nahw:183", "en": "Particle specific to nouns", "changed": false},
+    {"id": "nahw:213", "en": "Particle specific to verbs", "changed": false},
+    {"id": "nahw:224", "en": "Particle common to nouns and verbs", "changed": false}
+   ],
+   "why": "Under 'Particle', the three names say exactly what sorts them: what the particle enters on (nouns, verbs, both). They read in parallel and the former heading 'Restriction to nouns or verbs' is already carried in the words 'specific to' and 'common to'."
+  },
+  {
+   "id": "nahw:183",
+   "decision": "keep",
+   "kinds": [
+    {"id": "nahw:185", "en": "Prepositions", "changed": false},
+    {"id": "nahw:208", "en": "Vocative particles", "changed": false},
+    {"id": "nahw:209", "en": "The definite article", "changed": false},
+    {"id": "nahw:210", "en": "The two particles of comparison", "changed": false},
+    {"id": "nahw:211", "en": "Lām of inception", "changed": false},
+    {"id": "nahw:212", "en": "Abrogating particles", "changed": false}
+   ],
+   "why": "The kinds are the books' own meaning-families of the noun-particles, each named by its meaning or office (calling, definiteness, comparison, inception, abrogation) under its standard English term; like 'Noun / Verb / Particle' the list shows itself. 'Preposition' is the standard term and must stay (rule 2), and a qualifier such as 'particles of the genitive' would add nothing a student does not know. The plural family names (Prepositions, Vocative particles, Abrogating particles) follow the Arabic plurals and the glossary (حروف النداء = Vocative particles) across all the particle families of the outline, so singularizing them is a map-wide question, not a criterion-visibility one."
+  },
+  {
+   "id": "nahw:210",
+   "decision": "keep",
+   "kinds": [
+    {"id": "nahw:601", "en": "The kāf of comparison", "changed": false},
+    {"id": "nahw:602", "en": "Ka-anna", "changed": false}
+   ],
+   "why": "The division enumerates the two particles one by one, and the two names are the two particles: a student sees at once that the kinds are 'which particle'. 'The kāf' alone is taken by the preposition node (nahw:201), so the kāf keeps its 'of comparison' qualifier; 'Ka-anna of comparison' is already the name of كأن للتشبيه under inna and its sisters (nahw:525), so the bare 'Ka-anna' here is the unique and correct name of the particle itself, and ka-anna is in any case never anything but a particle of comparison, so no sense-qualifier is missing."
+  },
+  {
+   "id": "nahw:223",
+   "decision": "keep",
+   "kinds": [
+    {"id": "nahw:599", "en": "Heavy nūn", "changed": false},
+    {"id": "nahw:600", "en": "Light nūn", "changed": false}
+   ],
+   "why": "'Heavy nūn / Light nūn' is the model pair the user gave: the doubling of the nūn is visible from the two names themselves, and the same names stand in the morphology twin."
+  },
+  {
+   "id": "nahw:224",
+   "decision": "keep",
+   "kinds": [
+    {"id": "nahw:226", "en": "Conjunctions", "changed": false},
+    {"id": "nahw:240", "en": "The two interrogative particles", "changed": false},
+    {"id": "nahw:241", "en": "Negative particles common to nouns and verbs", "changed": false},
+    {"id": "nahw:247", "en": "Answer particles", "changed": false},
+    {"id": "nahw:248", "en": "Particles of alerting", "changed": false},
+    {"id": "nahw:249", "en": "The two explanatory particles", "changed": false},
+    {"id": "nahw:250", "en": "Redundant particles", "changed": false},
+    {"id": "nahw:251", "en": "Particles of emphasis", "changed": false}
+   ],
+   "why": "As with the noun-particles: every kind is a meaning-family named by its meaning (coordination, interrogation, negation, answer, alerting, explanation, redundancy, emphasis) under its glossary term, so the student sees that meaning sorts them. 'Negative particles common to nouns and verbs' repeats the parent's words, but its Arabic carries المشتركة and the name keeps it apart from 'Negative particles specific to verbs' (nahw:221) on the verb side, so it stays. 'Conjunctions' is the standard term for حروف العطف and is kept in the plural with its sibling families."
+  },
+  {
+   "id": "nahw:240",
+   "decision": "keep",
+   "kinds": [
+    {"id": "nahw:597", "en": "The interrogative hamza", "changed": false},
+    {"id": "nahw:598", "en": "Hal", "changed": false}
+   ],
+   "why": "The division is the two particles one by one, and the names are the two particles. The hamza needs 'interrogative' because the hamza has many other roles in the map; hal has only this one, is unique in the outline, and takes the capital the glossary gives a particle at the start of a name."
+  },
+  {
+   "id": "nahw:241",
+   "decision": "rename",
+   "kinds": [
+    {"id": "nahw:243", "en": "Negative mā", "changed": false},
+    {"id": "nahw:244", "en": "Negative lā", "changed": false},
+    {"id": "nahw:245", "en": "Negative in", "changed": false},
+    {"id": "nahw:246", "en": "Negative lāta", "changed": true}
+   ],
+   "why": "Three of the four kinds read 'Negative + particle', which shows the student that the row is the negative particles one by one; the fourth stood as a bare, lowercase 'lāta', a transliteration that tells a student nothing and breaks the parallel. 'Negative lāta' keeps the glossary's term lāta as the head and adds the same qualifier its siblings carry; the Arabic لات has no النافية only because lāta is never anything else, so the qualifier is true (the books say لات النافية), not wrong. The name is unique in the outline. 'Negative mā / lā / in' are the glossary's forms and stay."
+  },
+  {
+   "id": "nahw:253",
+   "decision": "keep",
+   "kinds": [
+    {"id": "nahw:255", "en": "Subject term", "changed": false},
+    {"id": "nahw:271", "en": "Predicate term", "changed": false}
+   ],
+   "why": "'Subject term / Predicate term' are the two sides of a predication by name, so the side of the predication is visible from the pair; they are the glossary's decided terms for المسند إليه and المسند ('subject' and 'predicate' alone being المبتدأ and الخبر)."
+  },
+  {
+   "id": "nahw:255",
+   "decision": "keep",
+   "kinds": [
+    {"id": "nahw:257", "en": "Doer", "changed": false},
+    {"id": "nahw:262", "en": "Deputy doer", "changed": false},
+    {"id": "nahw:264", "en": "Subject", "changed": false}
+   ],
+   "why": "'Doer / Deputy doer / Subject' are the standard terms for the three things a subject term can be, each a construction of its own (the doer of a verb, the doer's deputy under a passive verb, the subject of a nominal sentence); like 'Noun / Verb / Particle' or 'Triptote / Diptote' the names are the kinds and the construction is read off them. Adding 'of a verb' or 'of a nominal sentence' would label what every student already attaches to these words, and 'Subject' and 'Doer' head their own families below."
+  },
+  {
+   "id": "nahw:257",
+   "decision": "keep",
+   "kinds": [
+    {"id": "nahw:259", "en": "Explicit-noun doer", "changed": false},
+    {"id": "nahw:260", "en": "Pronoun doer", "changed": false},
+    {"id": "nahw:261", "en": "Doer that is a clause read as a verbal noun", "changed": false}
+   ],
+   "why": "Each name says what form the doer takes (an explicit noun, a pronoun, a clause read as a verbal noun), so the former heading 'Form' is already in the names. The third is long and shaped differently from its siblings, but it is the glossary's deliberate decision for الفاعل المؤول ('Clausal doer' was rejected because it says a sentence is the doer), and shortening it would reopen that decision rather than serve this task."
+  },
+  {
+   "id": "nahw:262",
+   "decision": "keep",
+   "kinds": [
+    {"id": "nahw:603", "en": "Direct object as deputy doer", "changed": false},
+    {"id": "nahw:604", "en": "Verbal noun as deputy doer", "changed": false},
+    {"id": "nahw:605", "en": "Adverb as deputy doer", "changed": false},
+    {"id": "nahw:606", "en": "Prepositional phrase as deputy doer", "changed": false}
+   ],
+   "why": "The four names read in parallel as 'X as deputy doer' and name exactly what the former heading asked, which element stands as deputy; nothing is hidden and nothing is out of step."
+  },
+  {
+   "id": "nahw:271",
+   "decision": "rename",
+   "kinds": [
+    {"id": "nahw:273", "en": "Verb as predicate term", "changed": true},
+    {"id": "nahw:274", "en": "Verbal interjection as predicate term", "changed": true},
+    {"id": "nahw:275", "en": "Predicate", "changed": false}
+   ],
+   "why": "'Verb' and 'Verbal interjection' are reference stubs standing for the verb and the verbal interjection in the role of predicate term, but their bare names read as the part-of-speech chapter dropped under 'Predicate term' ('Verb' duplicates nahw:154 under Part of speech, against rule 3), so a student cannot see that the row sorts the predicate term by the construction it occurs in. 'Verb as predicate term' and 'Verbal interjection as predicate term' keep the standard terms as heads and add the role, on the pattern the map already uses for stubs and role-kinds ('Prepositional phrase as direct object', 'Direct object as deputy doer'); 'as predicate' would wrongly suggest الخبر, so the qualifier uses the map's 'predicate term'. 'Predicate' (الخبر) is itself the third construction and the glossary's term, heads its own family (predicates with and without an abrogator), and is unique in the outline, so it stays as it is."
+  },
+  {
+   "id": "nahw:283",
+   "decision": "keep",
+   "kinds": [
+    {"id": "nahw:285", "en": "Object", "changed": false},
+    {"id": "nahw:326", "en": "Vocative", "changed": false},
+    {"id": "nahw:341", "en": "Circumstantial accusative", "changed": false},
+    {"id": "nahw:361", "en": "Specifier", "changed": false},
+    {"id": "nahw:382", "en": "Exception", "changed": false},
+    {"id": "nahw:397", "en": "Prepositional phrase", "changed": false}
+   ],
+   "why": "The kinds are the standard chapter names of the non-essential elements; under 'Non-essential element' a student reads them as the sorts of such element, which is all the inferred criterion ('by their relation to the verb or sentence') says. 'Exception' names the chapter rather than the noun, but the Arabic node is الاستثناء (المستثنى) with the chapter first, the node heads four classifications whose kinds are all 'connected / complete / affirmative … exception' in the glossary, and 'Vocative' beside it is used the same way for المنادى and النداء; renaming it 'Excepted noun' would cut it off from its own kinds, so it stays."
+  },
+  {
+   "id": "nahw:285",
+   "decision": "keep",
+   "kinds": [
+    {"id": "nahw:287", "en": "Direct object", "changed": false},
+    {"id": "nahw:302", "en": "Absolute object", "changed": false},
+    {"id": "nahw:307", "en": "Object of purpose", "changed": false},
+    {"id": "nahw:312", "en": "Adverbial object (adverb of time or place)", "changed": false},
+    {"id": "nahw:325", "en": "Object of accompaniment", "changed": false}
+   ],
+   "why": "The five objects are named by their relation to the verb (direct, absolute, purpose, adverbial, accompaniment), which is the former heading itself; they are the glossary's standard terms and the inflection twin irab:126 carries the same five names, so both outlines already agree."
+  }
+ ]
+}

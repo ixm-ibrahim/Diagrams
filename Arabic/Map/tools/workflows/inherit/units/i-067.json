@@ -1,0 +1,140 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:64",
+  "en": "Indeclinable verb",
+  "ar": "الفعل المبني",
+  "type": "kind",
+  "page": "The perfect and the imperative are built by origin (38149: مبني الأصل), the imperfect only when joined to نون الإناث or نون التوكيد المباشرة (356). Each has fixed building states listed on its page.",
+  "rulings": []
+ },
+ "division": {
+  "id": "irab:64",
+  "en": "Tense",
+  "ar": "أقسام الفعل المبني",
+  "question_en": "Indeclinable verb by its type",
+  "criterion_en": "perfect, imperative, or imperfect with one of the two nūns"
+ },
+ "kinds": [
+  {
+   "id": "irab:66",
+   "en": "Fixed endings of the perfect",
+   "ar": "الفعل الماضي (أحوال بنائه)",
+   "type": "list",
+   "page": "Built on fatḥa by default (38149: وهو مبني على الفتح نحو قام), on ḍamma before واو الجماعة, on sukūn before a moving subject pronoun (قمتُ، قمنا). Its page: definition, the three states, examples.",
+   "rulings": [
+    {
+     "id": "اشتقاق-ماضي",
+     "en": "Derivation of the perfect",
+     "ar": "اشتقاق الماضي",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يؤخذُ الماضي من المصدر على أوزانٍ مختلفة",
+     "definition_en": "The perfect is taken from the masdar on various patterns.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تصرف-ماضي-باعتبار-اتصال-ضمير-رفع",
+     "en": "Conjugation of the perfect with subject pronouns",
+     "ar": "تصرف الماضي باعتبار اتصال ضمير الرفع",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يتصرف الماضى باعتبار اتصال ضمير الرفع به إلى ثلاثَةَ عَشَرَ وَجْهًا: اثنان للمتكلم، وخمسة للمخاطب، وستة للغائب؛ وكذا المضارع",
+     "definition_en": "The perfect conjugates into thirteen forms by subject pronoun: two first person, five second, six third; likewise the imperfect.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "علامه-فعل-ماضي",
+     "en": "Sign of the perfect verb",
+     "ar": "علامة الفعل الماضي",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "قبولُهُ تاءَ الثَّأنيث السَّاكنة، قبولُهُ تاءَ الفاعل.",
+     "definition_en": "Its accepting the quiescent feminine tāʾ and the agent tāʾ.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:67",
+   "en": "Fixed endings of the imperative",
+   "ar": "فعل الأمر (أحوال بنائه)",
+   "type": "list",
+   "page": "Built on what its imperfect is jazm-ed with (38149: والأمر مبني على ما يجزم به مضارعه): sukūn, deletion of the weak letter, deletion of the nūn, and fatḥa before نون التوكيد.",
+   "rulings": [
+    {
+     "id": "اشتقاق-امر",
+     "en": "Derivation of the imperative",
+     "ar": "اشتقاق الأمر",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "يؤخذ الأمر من المضارع بعد حذف حرف المضارعة من أوله، ثم إن كان ما بعد حرف المضارعة متحركا تركت الباقي على حاله، إلا أنك تحذف عين الأجوف، وإن كان ما بعد حرف المضارعة ساكنا اجتلبت همزة وصل",
+     "definition_en": "The imperative is taken from the imperfect by dropping the prefix; if what follows is vowelled the rest is left as is except the hollow verb's medial is dropped, and if quiescent a hamzat al-waṣl is added.",
+     "cases": 0,
+     "sub_rulings": 2,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تصرف-امر",
+     "en": "Conjugation of the imperative",
+     "ar": "تصرف الأمر",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "ويتصرف الأمر إلى خمسة",
+     "definition_en": "The imperative conjugates into five forms.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "امر-لغوي",
+     "en": "Command in the linguistic sense",
+     "ar": "الأمر اللغوي",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "والأمر قوله إن أمر فهم هو الأمر اللغوي، ومعناه الطلب الجازم على وجه الاستعلاء",
+     "definition_en": "The command meant here is the linguistic command: a decisive demand made from a position of superiority.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:68",
+   "en": "Imperfect with the feminine plural nūn or a directly attached nūn of emphasis",
+   "ar": "المضارع المتصل بنون النسوة أو نون التوكيد المباشرة",
+   "type": "list",
+   "page": "يفعلْنَ: built on vowellessness; يفعلَنَّ: built on fatḥa. With a non-direct nūn (يفعلانِّ، يفعلُنَّ) it stays declinable (أحوال بناء المضارع).",
+   "rulings": [
+    {
+     "id": "نون-توكيد-4",
+     "en": "Nūn of emphasis",
+     "ar": "نون التوكيد",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "فمثال نون التوكيد المباشرة هل تضربن والفعل معها مبني على الفتح ولا فرق في ذلك بين الخفيفة والثقيلة",
+     "definition_en": "With the directly attached nun of emphasis the verb is built on fatha, whether the nun is light or heavy.",
+     "cases": 3,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 7,
+ "unit": "i-067"
+}

@@ -1,0 +1,245 @@
+{
+ "changes": [
+  {
+   "i": 1,
+   "ar": "التصحيح",
+   "en_old": "Non-alteration",
+   "en_new": "Weak letter kept sound",
+   "reason": "Both readers reject 'non-alteration': no English grammar uses it and the student had never met it. The Arabic root is صحيح, which the map already renders 'sound' (Sound verb, Sound letters, Sound and weak), and taṣḥīḥ means keeping or treating the weak letter as sound (Owens, EALL); 'kept sound' is the student's own wording and the scholar's. It is also the true parallel to the map's 'Weak-letter change' for الإعلال, and the map itself already abandoned 'non-alteration' in entry 11 ('Second radical kept'). The note's reason (parallel to Non-assimilation) is outweighed by consistency with the map's own sound/weak vocabulary and with its own entry 11. No collision ('kept' appears nowhere else).",
+   "follow": [
+    "Second radical kept in a noun neither matching nor modelled on a verb -> Second radical kept sound in a noun neither matching a verb pattern nor modelled on a verb"
+   ]
+  },
+  {
+   "i": 8,
+   "ar": "إعلال عين الفعل",
+   "en_old": "Second-radical change in the verb",
+   "en_new": "Weak-letter change in the second radical of the verb",
+   "reason": "Both readers: dropping 'weak-letter' makes 'second-radical change' read as any change of the middle consonant, substitution included. The map's English for الإعلال is 'Weak-letter change' and its siblings (entries 5-7) all keep it; this child must be built from the same words. Not worse for the scholar, who proposed this wording.",
+   "follow": [
+    "Second-radical change in verbs and nouns -> Weak-letter change in the second radical of verbs and nouns"
+   ]
+  },
+  {
+   "i": 10,
+   "ar": "إعلال عين الاسم الموازن للفعل أو الجاري عليه",
+   "en_old": "Second-radical change in a noun matching or modelled on a verb",
+   "en_new": "Weak-letter change in the second radical of a noun matching a verb pattern or modelled on a verb",
+   "reason": "Two fixes. (a) 'Second-radical change' drops 'weak-letter' (as entry 8); restored. (b) Both readers call 'matching a verb' vague: الموازن للفعل means of the same wazn as a verb, and the map already renders الموازن للفعل as 'Matching a verb pattern' (also 'Proper noun matching a verb pattern' for العلم الموازن للفعل), so the compound must carry 'pattern' too; one Arabic, one English. 'Modelled on the verb' stays (see entry 9 kept).",
+   "follow": []
+  },
+  {
+   "i": 11,
+   "ar": "تصحيح عين الاسم غير الموازن للفعل ولا الجاري عليه",
+   "en_old": "Second radical kept in a noun neither matching nor modelled on a verb",
+   "en_new": "Second radical kept sound in a noun neither matching a verb pattern nor modelled on a verb",
+   "reason": "Follows entry 1 (تصحيح = kept sound, the student's and scholar's wording) and entry 10 (الموازن للفعل = matching a verb pattern, the map's existing English for that Arabic). Both readers praised 'kept' here over 'non-alteration'; adding 'sound' ties it to the Arabic root and to the map's 'sound letter' vocabulary.",
+   "follow": []
+  },
+  {
+   "i": 12,
+   "ar": "إعلال ما اعتل منه أكثر من أصل",
+   "en_old": "Weak-letter change with more than one weak radical",
+   "en_new": "Weak-letter change in doubly weak words",
+   "reason": "Rule 1: 'doubly weak' (Wright) is the name the student knows (lafīf / doubly weak) and is already the map's English for اللفيف ('Doubly weak verb', 'Contiguous doubly weak verb', 'Separated doubly weak verb'), so the heading now uses the map's own term instead of a paraphrase of it. 'Words' rather than 'verbs' because the Arabic chapter covers nouns too. The scholar asked for '(doubly weak)' to be added; using it outright is cleaner. No collision.",
+   "follow": []
+  },
+  {
+   "i": 18,
+   "ar": "الإبدال لغير الإدغام",
+   "en_old": "Substitution not for assimilation",
+   "en_new": "Substitution for reasons other than assimilation",
+   "reason": "Both readers: entries 14-16 fix 'X for Y' as 'X in place of Y', so 'not for assimilation' reads as 'not in place of assimilation'. 'For reasons other than' is the first suggestion of both readers, is plain English for لغير, and keeps 'for' = 'in place of' unambiguous across the subtree.",
+   "follow": []
+  },
+  {
+   "i": 19,
+   "ar": "الإبدال لأجل الإدغام",
+   "en_old": "Substitution for assimilation",
+   "en_new": "Substitution for the sake of assimilation",
+   "reason": "Both readers mark it misleading: after 'Sound letter for weak letter' it reads as substitution in place of assimilation, the opposite of لأجل. 'For the sake of' is the plain English of لأجل and the first suggestion of both readers. Both uses of the old English change identically; no compounds depend on it.",
+   "follow": []
+  },
+  {
+   "i": 20,
+   "ar": "حروف الإبدال",
+   "en_old": "Substitution letters",
+   "en_new": "Letters of substitution",
+   "reason": "Rule 4 first: the map already carries a second English for this same Arabic, 'Letters of substitution', so the two must become one, and the literal form is the one to keep. It also answers the scholar's point that 'substitution letters' can be read as the letters replaced rather than the letters substituted in, and it avoids the scholar's alternative 'substitute letters', since the map reserves 'Substitute' for البدل (Substitute of inclusion, Whole-for-whole substitute). Student's own name is 'letters of ibdāl'.",
+   "follow": [
+    "Remaining substitution letters -> Remaining letters of substitution"
+   ]
+  },
+  {
+   "i": 30,
+   "ar": "سائر حروف الإبدال",
+   "en_old": "Remaining substitution letters",
+   "en_new": "Remaining letters of substitution",
+   "reason": "Follows entry 20; the scholar said to follow whatever wording entry 20 settles on.",
+   "follow": []
+  },
+  {
+   "i": 36,
+   "ar": "ما يجري على المثلين",
+   "en_old": "Treatment of identical letters",
+   "en_new": "Rules for two identical letters",
+   "reason": "Both readers find 'treatment' vague and independently propose 'rules for'. The node covers when assimilation of two identical letters is obligatory, optional or forbidden, i.e. its rules. Built from the map's own 'Two identical letters' (المثلان) and parallel to the map's 'Rule on two quiescents' (حكم التقاء الساكنين). No collision.",
+   "follow": []
+  },
+  {
+   "i": 39,
+   "ar": "مواضع إدغام المتقاربين",
+   "en_old": "Cases of proximate assimilation",
+   "en_new": "Where proximate letters assimilate",
+   "reason": "Both readers mark it misleading: 'proximate assimilation' names a kind of assimilation, but it is the letters that are proximate. The map already uses 'Where proximate letters assimilate' for this same Arabic, so the change also collapses two Englishes into one (rule 4). The unused glossary form is the one dropped.",
+   "follow": []
+  }
+ ],
+ "kept": [
+  {
+   "i": 2,
+   "en": "First radical",
+   "reason": "Standard (Wright, Haywood & Nahmad, Ryding); both readers know it."
+  },
+  {
+   "i": 3,
+   "en": "Second radical",
+   "reason": "Standard; both readers know it."
+  },
+  {
+   "i": 4,
+   "en": "Third radical",
+   "reason": "Standard; both readers know it."
+  },
+  {
+   "i": 5,
+   "en": "Weak-letter change in the first radical",
+   "reason": "'Weak-letter change' is the map's English for الإعلال everywhere (Kinds of weak-letter change, Weak-letter change by conversion / elision / quiescence), and this entry just adds the slot. The scholar's 'of' instead of 'in' is a preference, not a correction: الفاء here is موضع الوزن, a position, and 'in the first radical' names where the change happens. The student's wish for 'iʿlāl' in brackets belongs in the node text and the glossary's Arabic column, not in the name: rule 3 keeps transliteration for terms with no English, and this one has a descriptive English both readers understood."
+  },
+  {
+   "i": 6,
+   "en": "Weak-letter change in the second radical",
+   "reason": "As entry 5."
+  },
+  {
+   "i": 7,
+   "en": "Weak-letter change in the third radical",
+   "reason": "As entry 5."
+  },
+  {
+   "i": 9,
+   "en": "Modelled on the verb",
+   "reason": "Scholar: clear, and Wright's own phrasing ('formed on the model of the verb') for participles that copy their verb's shape (مُقِيم from يُقِيم). To the student: the derivation reading is not wrong, it is the point. The جاري على الفعل is derived from the verb and copies its vowelling, which is why the verb's weak-letter change carries over. 'Following the verb's pattern' would blur it with the other criterion in the same heading, الموازن للفعل = 'matching a verb pattern' (a noun merely on a verb's wazn, like باب), which must stay distinct. Also distinct from the map's 'Verb-like' (الجاري مجرى الفعل, syntax). The example the student wants belongs in the node."
+  },
+  {
+   "i": 13,
+   "en": "Letter substitution",
+   "reason": "Standard (Carter, Owens, EALL). The scholar's warning is met: the map renders البدل as 'Substitute' (a noun, in the syntax tree), never 'substitution', and the ṣarf headword carries 'Letter'. Student knows it."
+  },
+  {
+   "i": 14,
+   "en": "Sound letter for sound letter",
+   "reason": "Both readers accept; 'X for Y' = X in place of Y matches إبدال X من Y. Kept unambiguous by changing entries 18-19 to 'for the sake of' / 'for reasons other than'."
+  },
+  {
+   "i": 15,
+   "en": "Sound letter for weak letter",
+   "reason": "As entry 14."
+  },
+  {
+   "i": 16,
+   "en": "Weak letter for sound letter",
+   "reason": "As entry 14."
+  },
+  {
+   "i": 17,
+   "en": "Purposes of substitution",
+   "reason": "Plain English; both readers accept."
+  },
+  {
+   "i": 21,
+   "en": "hamza as substitute",
+   "reason": "Both readers accept the direction marking: 'X as substitute' says the named letter is the one substituted in, and the scholar confirms 'substitution of hamza' would be ambiguous because in phonology and qirāʾāt it also names the reverse (hamza replaced by a vowel). Lowercase hamza is the map's style rule for letters in transliteration (and Wright's and Ryding's practice), not a typo. 'Substitute' here is the common noun; it sits in the ṣarf tree under 'Letter substitution', far from the syntax 'Substitute' = البدل."
+  },
+  {
+   "i": 22,
+   "en": "alif as substitute",
+   "reason": "As entry 21."
+  },
+  {
+   "i": 23,
+   "en": "yāʾ as substitute",
+   "reason": "As entry 21."
+  },
+  {
+   "i": 24,
+   "en": "wāw as substitute",
+   "reason": "As entry 21."
+  },
+  {
+   "i": 25,
+   "en": "mīm as substitute",
+   "reason": "As entry 21."
+  },
+  {
+   "i": 26,
+   "en": "nūn as substitute",
+   "reason": "As entry 21."
+  },
+  {
+   "i": 27,
+   "en": "tāʾ as substitute",
+   "reason": "As entry 21."
+  },
+  {
+   "i": 28,
+   "en": "hāʾ as substitute",
+   "reason": "As entry 21."
+  },
+  {
+   "i": 29,
+   "en": "ṭāʾ as substitute",
+   "reason": "As entry 21."
+  },
+  {
+   "i": 31,
+   "en": "Assimilation",
+   "reason": "Standard (Wright, Ryding, Carter, Owens, EALL); the student's teachers use it. One caution for another unit's judge, not a change here: the map renders المثال as Wright's 'Assimilated verb', which has nothing to do with assimilation = الإدغام; Ryding's 'weak-initial verb' would remove that false link."
+  },
+  {
+   "i": 32,
+   "en": "Two identical letters",
+   "reason": "Standard; both readers know it."
+  },
+  {
+   "i": 33,
+   "en": "Two proximate letters",
+   "reason": "Scholar: the usual rendering in English tajwīd manuals, and the map uses 'proximate' consistently in five other headings. To the student: 'close letters' or 'near letters' would leave 'close in what?' open; 'proximate' is the word the English tajwīd books use for mutaqāribān, and it must stay distinct from 'homorganic' should المتجانسان ever enter the map. The gloss 'close in point of articulation' belongs in the node."
+  },
+  {
+   "i": 34,
+   "en": "Assimilation of identical letters",
+   "reason": "Standard; both readers know it."
+  },
+  {
+   "i": 35,
+   "en": "Assimilation of proximate letters",
+   "reason": "As entry 33; the scholar notes this one gets the grammar right (it is the letters that are proximate)."
+  },
+  {
+   "i": 37,
+   "en": "Non-assimilation",
+   "reason": "Scholar: Owens' usage and the natural opposite of 'assimilation'; the student says he would get it. The tajwīd name 'clear pronunciation (iẓhār)' and ṣarf's فكّ الإدغام name the same thing and should be mentioned in the node text so the student links them, but the map's heading names the ṣarf opposite of idghām, which this does plainly."
+  },
+  {
+   "i": 38,
+   "en": "Concealment",
+   "reason": "Both readers accept: the standard literal gloss of ikhfāʾ, and the map already has 'Concealment of the vowel' for إخفاء الحركة, which answers the student's 'concealment of what?'. The note could add that modern work calls إخفاء الحركة the reduced or murmured vowel (ikhtilās); that is a note change, not a name change."
+  },
+  {
+   "i": 40,
+   "en": "Quiescent nūn",
+   "reason": "Scholar: standard (Wright, Lane: quiescent = bearing sukūn). The map renders ساكن as 'quiescent' throughout (Quiescent, Quiescence, Meeting of two quiescents, Rule on two quiescents, Pause on a quiescent ending), so changing this one entry would break map-wide consistency; a map-wide switch to 'vowelless' is a separate decision outside this unit. To the student: quiescent simply means carrying sukūn, and 'silent nūn' is wrong because the nūn is pronounced."
+  }
+ ]
+}

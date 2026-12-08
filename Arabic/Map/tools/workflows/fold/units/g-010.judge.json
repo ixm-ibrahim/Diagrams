@@ -1,0 +1,59 @@
+{
+ "id": "nahw:341",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "group",
+   "heading_en": "Form of the circumstantial accusative",
+   "heading_ar": "الحال باعتبار لفظها",
+   "members": [
+    "nahw:342",
+    "nahw:352"
+   ],
+   "question_en": "The classifications of the circumstantial accusative by the expression that stands as it: a single word, a clause or a quasi-sentence; and, for the single word, a derived word or a primitive",
+   "criterion_en": "each sorts the circumstantial accusative by the expression that stands as it, not by the state it describes nor by what it is mentioned for",
+   "criterion_ar": "كلٌّ منهما يقسّم الحال باعتبار لفظها لا معناها: أمفردةٌ هي أم جملةٌ أم شبهُ جملة، وإن كانت مفردةً أمشتقةٌ هي أم جامدة",
+   "why": "Heading on the user's model 'Form of the noun' (الاسم باعتبار لفظه); the books name no such chapter, so the Arabic is the plain division idiom. The pairing is the books' own: every circumstantial accusative is a وصف in meaning, explicit or interpreted, and the two interpreted cases are exactly these two rows, the clause and quasi-sentence standing in the place of a single word (في تأويل مفرد) and the primitive interpreted as a derived word (مؤولة بالمشتق). No change of sentence turns a word into a clause or a primitive into a derived word, which is what separates these two rows from the other five. Order inside: 'Form' before 'Derivation', the wider cut first, since derived or primitive is said of the single word (see the dependency reported). The group stands first at the node: it holds the primary division, the one every book of the node teaches and the only one of the seven that book 10018 carries, and the parser's first question (a word, a clause or a phrase?) comes before any question about the state. The viewer will read 'Form of the circumstantial accusative > Form'; the member heading is not changed here (rule 5), and 'Wording of the circumstantial accusative' is the alternative if that echo is unwanted."
+  },
+  {
+   "kind": "group",
+   "heading_en": "The state it describes",
+   "heading_ar": "الحال باعتبار الهيئة التي تبيِّنها",
+   "members": [
+    "nahw:349",
+    "nahw:568",
+    "nahw:355"
+   ],
+   "question_en": "The classifications of the circumstantial accusative by the state (الهيئة) it describes: whether that state passes or is permanent, whether it holds at the time of its governor or is anticipated for later, and whether it is the owner's own state or that of something connected to the owner",
+   "criterion_en": "each sorts the circumstantial accusative by a property of the state itself: how long it lasts, when it holds, whose it is",
+   "criterion_ar": "كلٌّ منها يقسّم الحال باعتبار الهيئة التي تدل عليها لا باعتبار لفظها ولا الغرض من ذكرها: أتنتقل الهيئة أم تثبت، وأتقارن عاملَها أم تُقدَّر بعده، وألصاحب الحال هي أم لما يتعلق به",
+   "why": "The three rows say so themselves: 'by whether the state passes or is permanent', 'Timing of the state', 'Whose state it shows'; each asks about the هيئة the حال names (its duration, its time, its subject) and nothing about the wording or the point of saying it. The Arabic avoids 'معناها', which in the grammarians' idiom is broad enough to claim the purpose rows too, and takes the books' own word for what the حال signifies (الحال تبيّن هيئة صاحبها). Order inside: 'Transience' first, the primary row, a condition of the حال in the books (الألفية: وكونه منتقلا مشتقا يغلب) and the best attested of the three (3284, 9904, 11825); 'Timing of the state' next to it, both being questions of time, and in two books; 'Whose state it shows' last, found in 3284 alone. No book has all three together, so there is no book order to follow."
+  },
+  {
+   "kind": "group",
+   "heading_en": "What it is mentioned for",
+   "heading_ar": "الحال باعتبار الغرض من ذكرها",
+   "members": [
+    "nahw:346",
+    "nahw:358"
+   ],
+   "question_en": "The classifications of the circumstantial accusative by why the speaker mentions it: to add a meaning the sentence lacks or to confirm one it already gives; for its own sake or to pave the way for the description that follows",
+   "criterion_en": "each sorts the circumstantial accusative by the purpose of mentioning it, not by its form nor by a property of the state",
+   "criterion_ar": "كلٌّ منهما يقسّم الحال باعتبار الغرض من ذكرها لا باعتبار لفظها ولا الهيئة نفسها: أللتأسيس ذُكرت أم للتوكيد، وألذاتها قُصدت أم توطئةً لما بعدها",
+   "why": "Both rows name their kinds by what the حال is said for: the مؤسسة founds a meaning the sentence does not give and the مؤكدة confirms one it already gives (the books' test, whether its meaning is understood without it, is the test of that purpose: فتبسّم ضاحكا confirms, جاء زيد ضاحكا informs), and the مقصودة لذاتها is intended for itself while the موطئة is there to prepare for the adjective after it (فتمثّل لها بشرا سويا). This is the 'use' of the user's triad form / meaning / use; 'purpose' is kept out of the heading so that it does not echo the member 'Purpose of the state'. Order inside: 'Information added' first, in four books and in the Alfiyya (وعامل الحال بها قد أكدا), and first among the أقسام of 3284; 'Purpose of the state' second, in 3284 alone and after it there."
+  }
+ ],
+ "dependencies": [
+  {
+   "classification": "nahw:352",
+   "depends_on": "nahw:343",
+   "note": "Derived or primitive is said of a single word: the books argue the condition 'أن تكون مشتقة' and list the cases of the primitive entirely on single words (كرّ أسدا، بعته يدا بيد، دخلوا رجلا رجلا، هذا خاتمك حديدا), while a clause or a quasi-sentence stands in the place of a single word as a whole and is neither derived nor primitive. So 'Derivation' could sit beneath 'Single-word circumstantial accusative' (nahw:343). The structure above leaves it beside 'Form' as the second cut of the form, where the map has it now; the user decides. If it is moved, the form group shrinks to one member and must be dissolved: 'Form' then stands ungrouped beside the two remaining groups, which rule 2 still allows (one group of two or more beside an ungrouped classification)."
+  },
+  {
+   "classification": "nahw:358",
+   "depends_on": "nahw:354",
+   "note": "Partial dependence: the preparatory kind (الموطئة, nahw:360) is, in the books, the described primitive, الجامدة الموصوفة (3284 defines it so; 9904 and 11825 name it only among the primitives that are not interpreted as derived, فتمثّل لها بشرا سويا، قرآنا عربيا), so the distinction is live only inside 'Non-derived circumstantial accusative' (nahw:354): every derived حال is intended for its own sake. Against the move: 3284 lists مقصودة/موطئة among the divisions of the حال as such, and the classification does apply to every حال, since 'intended for its own sake' is said of all the rest. Reported for the user to decide; the structure above leaves the row at the node."
+  }
+ ],
+ "why": "Grouped three ways, 2 / 3 / 2. Seven brown rows in a flat list hide that they look at three different things, and each row's own wording places it: two sort the expression that stands as the حال (a word, a clause or a quasi-sentence; a derived word or a primitive), three sort the state it describes (whether it passes, when it holds, whose it is: the rows themselves say 'the state'), and two sort what it is mentioned for (to found or to confirm a meaning; for itself or as a lead-in). The test between the first group and the rest is sharp: a change of sentence moves the same word across the meaning rows (ضاحكا informs after جاء and confirms after تبسّم; خالدين in فادخلوها خالدين is anticipated, راكبا in جاء زيد راكبا concurrent) and never across a form row. The test between the second and the third group is what the question is about: a property of the state as such (duration, time, subject) or the point of saying it; the kinds of 'Information added' are named by their function (تأسيس، تأكيد) and the kinds of 'Purpose of the state' by القصد, so each membership is self-evident once the group heading is read, and the criterion of each group is a short phrase. Proposal A's two-way split (form / meaning, the books' idiom الاسم باعتبار لفظه وباعتبار معناه) was weighed and not taken: its meaning group is a list of five that still mixes properties of the state with reasons for mentioning it, and the one placement it calls debatable, 'Information added' under purpose, is not debatable in the student's reading, since 'to inform or to emphasize' is what the row's kinds mean and what their Arabic names say; if the user nevertheless prefers the books' two-way idiom, groups two and three merge into 'Meaning of the circumstantial accusative' (الحال باعتبار معناها) with 'Information added' first, and the structure is otherwise the same. Flat was rejected: seven distinct criteria, and the student gains the three questions in order (what fills the slot; what the state is like; why it is said). Also considered and rejected: the books' pairing of منتقلة with مشتقة among the شروط (a cut by status, a norm with its exceptions, not by what the row classifies; the page already carries the شروط triad نكرة، منتقلة، مشتقة with its exceptions, and it straddles the groups as a norm should), and 'the word in itself / the word in the sentence', debatable at transience. Order of groups: form, then state, then purpose. No book keeps the rows together in groups (11825 opens the chapter with مؤكدة/مؤسسة, puts منتقلة and مشتقة among the أوصاف and the clause at the end of the chapter, with timing as a closing فائدة; 3284 puts منتقلة and مشتقة among the شروط and lists the rest باعتبارات مختلفة with the form division last), so the default holds: form before meaning, use after meaning, the primary row first inside each group. Rule check: three groups each of two or more, every classification in exactly one group, no group of one, no group holding everything, member headings and kinds unchanged. Overlaps of kinds that are not dependencies: the emphatic حال is one of the three cases in which the حال is permanent (with the حال whose governor states the coming-to-be of its owner, and the heard cases), and 'Whose state it shows' spans the forms; neither confines a row to a kind, so neither is reported. Two dependencies are reported for the user: 'Derivation' is said of the single word, and the preparatory kind lives inside the primitive."
+}

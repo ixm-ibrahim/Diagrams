@@ -1,0 +1,74 @@
+{
+ "unit": "i-063",
+ "owner": "irab:45",
+ "moves": [
+  {
+   "ruling": "شروط-تثنيه",
+   "from": "irab:45",
+   "to": "irab:47",
+   "action": "push",
+   "why": "Conditions for making a word dual (singular base, inflected, not compound, indefinite, same form...) govern the act of تثنية, which yields a true dual. The appended words (اثنان، كلا، كلتا...) are not formed by that act; they are appended precisely because they fail these conditions (no singular of their own form), so the ruling holds for the true dual alone."
+  },
+  {
+   "ruling": "ما-لا-يثني-من-كلمات",
+   "from": "irab:45",
+   "to": "irab:47",
+   "action": "push",
+   "why": "Lists the words from which no dual is formed (compound, dual, plural, what has no second). It bounds the formation of the true dual; it says nothing about the closed list of words declined like the dual."
+  },
+  {
+   "ruling": "تثنيه-مركب",
+   "from": "irab:45",
+   "to": "irab:47",
+   "action": "push",
+   "why": "How to form the dual of a compound (dualise the first part, or prefix ذوا/ذوي). The product (عبدا الله، ذوا بعلبك) is a true dual; the appended words are not formed from a base, so the ruling applies to the true dual only."
+  },
+  {
+   "ruling": "تثنيه-جمع",
+   "from": "irab:45",
+   "to": "irab:47",
+   "action": "push",
+   "why": "Dualising a plural in the sense of two groups is formation of a true dual (إبلان = two herds, by alif-nūn). Not a ruling about the appended words."
+  },
+  {
+   "ruling": "جمع-مكان-مثني",
+   "from": "irab:45",
+   "to": "irab:47",
+   "action": "push",
+   "why": "The condition (two things each joined to its companion: قلوبكما for قلباكما) concerns the dual of a countable noun that also has a plural, i.e. a true dual. اثنان، كلا، كلتا and the other appended words have no plural to stand in for them, so the condition applies to the true dual alone."
+  },
+  {
+   "ruling": "تثنيه-صحيح-اخر-وشبهه-منقوص",
+   "from": "irab:45",
+   "to": "irab:47",
+   "action": "push",
+   "why": "Attaching the dual sign to a sound-final, quasi-sound or defective base is formation of the true dual; the appended words are not formed by attaching a sign to a base."
+  },
+  {
+   "ruling": "تثنيه-ممدود",
+   "from": "irab:45",
+   "to": "irab:47",
+   "action": "push",
+   "why": "Formation of the dual of the mamdūd (what happens to its hamza) is a rule of forming a true dual from a base noun; it has no bearing on the appended list."
+  },
+  {
+   "ruling": "تثنيه-محذوف-اخر",
+   "from": "irab:45",
+   "to": "irab:47",
+   "action": "push",
+   "why": "Whether the deleted final radical returns when the noun is dualised is a rule of forming a true dual from a base noun; the appended words have no such base."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The seven formation rulings pushed to the true dual (conditions, non-dualisable words, compound, plural, sound/quasi-sound/defective, lengthened, deleted-final) sort the BASE noun by its ending and its composition: sound-final, maqṣūr, mamdūd, manqūṣ, deleted-final; simple or compound. That is a classification of the singular noun from the morphology outline, not of this node. If the true dual is ever divided to house them, it would be by the base noun's ending, the same division the morphology outline already uses."
+  },
+  {
+   "note": "'Invariable alif in the dual' (لزوم-الف-في-مثني) stays on the owner because its wording covers the dual and its appendages, but it excepts كلا and كلتا by name: two members of the appended list, the ones that are always annexed (to a pronoun). The exception presupposes the member list of 'Appended to the dual'; if that list were ever classified by annexation (always annexed: كلا/كلتا, versus free: اثنان/اثنتان), the exception would attach to the always-annexed sub-kind and the rule proper to the rest."
+  },
+  {
+   "note": "'The added nūn of the dual and plural' (زياده-نون-في-مثني-جمع) stays here because both kinds carry the nūn (اثنان/اثنين; كلا shows none only because it is always annexed, as the owner page already says). But its wording states one property for the dual AND the sound masculine plural together, so it may belong a level above this unit, on whatever node gathers the nouns declined by letters, if such a node exists; that is outside this unit."
+  }
+ ],
+ "stays": 2
+}

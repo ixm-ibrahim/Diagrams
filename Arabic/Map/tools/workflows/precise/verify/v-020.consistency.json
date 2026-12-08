@@ -1,0 +1,98 @@
+{
+ "unit": "v-020",
+ "lens": "consistency",
+ "verdicts": [
+  {
+   "id": "sarf:188",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'modelled on' is the glossary's English for الجاري على الفعل (the إعلال entries 'Weak-letter change in the second radical of a noun matching a verb pattern or modelled on a verb' and 'Second radical kept sound in a noun neither matching a verb pattern nor modelled on a verb', with the note 'Modelled on the verb stays'), and the map's cards already read 'Words modelled on the verb' (ما جرى على الفعل) and 'Noun not modelled on the verb'; 'runs on' is a calque that no name on the map uses. The row's statement moves to 'modelled on' in p-053's own change (TSV), so the row names the notion one way. The three kinds, the object 'its verb's letters' and the sentence's shape are untouched; the map's spelling is 'modelled'."
+  },
+  {
+   "id": "sarf:190",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "الحرف الزائد is 'Additional letter' in the glossary (kept with الزوائد = 'additional letters'), and the row's criterion already says 'an additional mīm'; the statement now uses the same word for the same الزائدة. Shape '<kind> by <criterion>' kept; the kinds 'Verbal noun without mīm' / 'with mīm' (glossary المصدر غير الميمي / الميمي) untouched."
+  },
+  {
+   "id": "sarf:192",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The glossary gives السماعي = 'Attested' and expressly rejects 'heard'; القياس = 'Analogy' with the note 'القياسي = Regular (formed by analogy)'; and the sister row sarf:195 (the same chapter, the same notion) reads 'whether the pattern is formed by analogy or only transmitted', so 'patterns attested' and 'patterns formed by analogy' name the two notions as the map does. 'fixed' is the map's word for the indeclinable ending and was a collision here. The heading 'Source verb length' is a separate field, moved for all four nodes by the unifier (see sarf:208)."
+  },
+  {
+   "id": "sarf:205",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'coined' is the map's English for وضع ('Words coined for generality', 'Vocative of a proper noun coined with the article'), so it was the wrong term for ما اشتق له; 'derived' is the map's اشتق ('Derivation', 'Derived noun'). 'permanent' is the map's one word for الثابت/اللازم ('Permanent circumstantial accusative', 'Permanent indeclinability', the assimilated adjective's syntax page 'Permanent quality'), and the parallel criterion of nahw:114 now reads 'a permanent quality' (p-022 in the TSV), so the two outlines agree. 'superiority' is nahw:114's word for the elative's notion ('or a superiority') and the alternative name 'Noun of superiority'; 'excess' occurred nowhere else on the map. 'the patient' was already this field's word and the unifier has moved nahw:114's 'the done-to' to it, so the six-item list is in one vocabulary; its order and shape are kept."
+  },
+  {
+   "id": "sarf:208",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "Letter-count notions are named 'Number of …' on the map ('Number of letters in the noun' sarf:291 = عدد أحرف الاسم, 'Number of radicals' = عدد الأصول, 'Number of additional letters' = عدد الزوائد); 'length' names no grammatical notion and lets a student read the row as a division by radicals, which مُكرِم from أكرم refutes. The sweep's condition is satisfied: the TSV carries unify rows moving sarf:192 'en' and sarf:224 'division_en' to the same text, so the one Arabic heading باعتبار فعله: من الثلاثي وغيره reads one way on all four nodes. It remains a short noun phrase; the statement 'The active participle by its verb', the criterion and the kinds 'of the triliteral' / 'of the non-triliteral' are untouched."
+  },
+  {
+   "id": "sarf:214",
+   "field": "division_en",
+   "verdict": "keep",
+   "reason": "The same datum as sarf:208's heading (the passive participle's division, row heading and kind entry are one text): the map's 'Number of …' naming for letter counts, and the four-way move is complete in the TSV (unify rows for sarf:192 and sarf:224). Statement, criterion and the kinds 'Passive participle of the triliteral' / 'of the non-triliteral' untouched."
+  },
+  {
+   "id": "sarf:226",
+   "field": "division_en",
+   "verdict": "keep",
+   "reason": "The verb-pattern divisions name this notion 'Middle-radical vowel in the imperfect' (division_en of sarf:77 and sarf:78) and 'Middle-radical vowel in the perfect', so the heading now names حركة عين المضارع as its siblings do; 'middle vowel' named the vowel without the letter that carries it. The glossary's 'Second radical' for العين (موضع الوزن) governs the إعلال compounds ('Weak-letter change in the second radical …'), a convention that already coexists with the vowel-class headings and is not disturbed by this change; the nearer notion is the vowel-class one. Noun phrase kept; the other half 'and verb weakness' untouched."
+  },
+  {
+   "id": "sarf:226",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The statements of sarf:77 and sarf:78 read 'by the vowel of the imperfect ʿayn (the vowel classes)' and this row's own criterion says 'ḍamma/fatḥa on the imperfect ʿayn'; the Arabic sorts by حركة عين المضارع, so 'by the imperfect ʿayn' alone named the letter where the notion is its vowel. Shape '<kinds> by <criterion>' kept."
+  },
+  {
+   "id": "sarf:295",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The kind beneath is 'Irregular diminutives' (glossary شواذ التصغير = Irregular diminutives; الشاذ = Irregular), so the criterion now names its kinds by their names; 'ones' was the gesture. Only that word changes; the parenthesis and the shape are untouched, and the plural follows the kind's current name."
+  },
+  {
+   "id": "sarf:296",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "الحذف is the glossary headword 'Deletion' ('deletion replaced throughout'), and the map's name for this very operation is 'Deletion by truncation' (الحذف الترخيمي); the Arabic criterion says بعد حذف زوائدها. 'stripped' named the process by metaphor and matched no term. 'additional letters' (الزوائد) kept; shape kept."
+  },
+  {
+   "id": "sarf:296",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Same ground as the statement: 'deleted' is the glossary's الحذف, 'additional letters' its الزوائد, and the statement of this row now uses the same word, so the row names the operation one way; the kinds 'Diminutive by truncation' / 'Diminutive without truncation' are untouched. The reordering is the minimum English needs and the clause keeps its shape (diminished whole, or first … and then diminished)."
+  },
+  {
+   "id": "sarf:299",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "المنسوب إليه is 'Base of the relative adjective' in the glossary and is the name of the kind sarf:300 beneath this row, and the glossary's note on تغير المنسوب إليه records that bare 'base' was ruled unclear, so the full name is the settled one; 'unrelated noun' named a notion the Arabic غير المنسوب does not have. The criterion now names both kinds exactly as the cards do; the parenthesis is untouched."
+  },
+  {
+   "id": "sarf:303",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The kinds beneath are 'Noun unaltered in forming the relative adjective' and 'Noun altered in forming the relative adjective' (spine sarf:305, sarf:306) under the heading 'Alteration of the base', so the criterion's pair unaltered/altered is the kinds' own pair; 'left as it is' was the everyday idiom. Shape kept. (The glossary row for ما لا يتغير عند النسب reads 'Nouns unchanged …' while the spine kind reads 'Noun unaltered …', a discrepancy that predates the sweep; the criterion rightly follows the card the student sees.)"
+  },
+  {
+   "id": "sarf:306",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The heading 'Ending and structure of the base' and the statement 'Altered nouns by their ending and structure' name the two notions with the nouns, and بنية is 'structure' on the map ('Word structure' = بنية الكلمة); 'form' is reserved for الصيغة, so 'shape' and 'how it is built' were gestures beside a settled word. The map's other criteria of the ending notion take the same shape ('By the ending of the word paused on: vowelless, …'). 'kind' is what the items beneath are. Shape kept."
+  },
+  {
+   "id": "sarf:266",
+   "field": "criterion_en",
+   "verdict": "amend",
+   "better": "by the ending of the singular: a sound letter (or a quasi-sound letter, or the yāʾ of the defective noun), an alif, an alif + hamza, or a deleted radical; each determines what occurs at the end of the word before the dual ending is added",
+   "reason": "The sweep's swaps stand: 'quasi-sound' is the map's شبه الصحيح الآخر ('Quasi-sound-ending noun', the kind beneath), 'deleted' its الحذف ('Dual of the noun with a deleted final radical'), and 'the dual ending' names the suffix ان/ين where 'the ending' was ambiguous. But the clause left as it was, 'by what the singular ends in', renders باعتبار آخر الاسم as a description, while the same unit's sarf:306 change renders the same phrase (باعتبار آخر الاسم المنسوب إليه) with the noun, 'by the ending of the base', precisely because 'what the base ends in' describes instead of names; two changes in one unit should not render one Arabic phrase two ways. The noun is already the map's for this notion in criteria of the same list shape ('By the ending of the word paused on: vowelless, vowelled, …', 'By its ending: shortened, lengthened, defective, sound') and in this row's own statement ('by the noun's ending'). Only that clause is changed; the rest is the sweep's text."
+  }
+ ],
+ "note": "No fixed name is touched by any change in this unit. Cross-unit facts checked in the data: (1) the 'Source verb length' heading moves on all four nodes, since precise_changes.tsv carries unify rows for sarf:192 'en' and sarf:224 'division_en' with the same new text as sarf:208 and sarf:214; (2) sarf:188's statement moves to 'modelled on' in p-053, but the إعلال العين axis of the morphology outline still says 'whether it runs on the verb' (statement) and 'running on the verb' (criterion) for جريانها على الفعل, outside this unit, so the glossary's 'modelled on' is not yet uniform there; (3) two glossary/spine discrepancies predate the sweep and were not created by it: ما لا يتغير عند النسب is 'Nouns unchanged …' in the glossary but 'Noun unaltered …' on the spine kind sarf:305, and العين is 'Second radical' in the glossary's إعلال compounds but 'Middle-radical vowel' in the verb-pattern divisions; (4) kind pages under these rows still carry 'heard', 'stripped' and 'dropped' (sarf:193, sarf:297, sarf:308), which are page text and outside the sweep's fields."
+}

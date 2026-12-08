@@ -1,0 +1,750 @@
+{
+ "unit": "u-039",
+ "entries": [
+  {
+   "k": "node",
+   "id": "nahw:362",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أنواع التمييز",
+   "en": "Specifiers of an entity and of a relation",
+   "parent": {
+    "ar": "التمييز",
+    "en": "Specifier"
+   },
+   "beneath": [
+    "Specifier of an entity",
+    "Specifier of a relation"
+   ],
+   "question_en": "Specifiers by what they clarify",
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "nahw:364",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام تمييز الذات",
+   "en": "Kinds of entity specifier",
+   "parent": {
+    "ar": "تمييز الذات (المفرد)",
+    "en": "Specifier of an entity"
+   },
+   "beneath": [
+    "The numeral and its specifier",
+    "Specifier of a measure",
+    "Specifier of what resembles a measure",
+    "Specifier of words treated as measures",
+    "Specifier of a branch of itself"
+   ],
+   "question_en": "Specifiers of a word by the kind of word specified",
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "nahw:365",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "العدد (تمييز العدد)",
+   "en": "The numeral and its specifier",
+   "parent": {
+    "ar": "أقسام تمييز الذات",
+    "en": "Kinds of entity specifier"
+   },
+   "beneath": [
+    "Explicit and allusive numerals"
+   ],
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "nahw:366",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "العدد الصريح والمبهم",
+   "en": "Explicit and allusive numerals",
+   "parent": {
+    "ar": "العدد (تمييز العدد)",
+    "en": "The numeral and its specifier"
+   },
+   "beneath": [
+    "Explicit numeral",
+    "Allusive nouns of number"
+   ],
+   "question_en": "Numerals by being explicit or allusive",
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "nahw:368",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام العدد الصريح",
+   "en": "Kinds of explicit numeral",
+   "parent": {
+    "ar": "العدد الصريح",
+    "en": "Explicit numeral"
+   },
+   "beneath": [
+    "Single-word numeral",
+    "Compound numeral",
+    "Decades",
+    "Coordinated numeral"
+   ],
+   "question_en": "Numerals by composition",
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "nahw:376",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "تمييز ما أجري مجرى المقادير",
+   "en": "Specifier of words treated as measures",
+   "parent": {
+    "ar": "أقسام تمييز الذات",
+    "en": "Kinds of entity specifier"
+   },
+   "beneath": [],
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "nahw:377",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "تمييز ما كان فرعاً للتمييز",
+   "en": "Specifier of a branch of itself",
+   "parent": {
+    "ar": "أقسام تمييز الذات",
+    "en": "Kinds of entity specifier"
+   },
+   "beneath": [],
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "nahw:379",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "التمييز المحوَّل وغير المحوَّل",
+   "en": "Transferred and untransferred specifiers",
+   "parent": {
+    "ar": "تمييز النسبة (الجملة)",
+    "en": "Specifier of a relation"
+   },
+   "beneath": [
+    "Transferred specifier",
+    "Untransferred specifier"
+   ],
+   "question_en": "Specifiers of a predication by transfer",
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "nahw:383",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الاستثناء المتصل والمنقطع",
+   "en": "Connected and disconnected exceptions",
+   "parent": {
+    "ar": "الاستثناء (المستثنى)",
+    "en": "Exception"
+   },
+   "beneath": [
+    "Connected exception",
+    "Disconnected exception"
+   ],
+   "question_en": "Exception by kind-membership",
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "nahw:386",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الاستثناء التام والمفرغ",
+   "en": "Complete and emptied exceptions",
+   "parent": {
+    "ar": "الاستثناء (المستثنى)",
+    "en": "Exception"
+   },
+   "beneath": [
+    "Complete exception",
+    "Emptied exception"
+   ],
+   "question_en": "Exception by completeness",
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "nahw:389",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الاستثناء الموجب وغير الموجب",
+   "en": "Exceptions from affirmative and non-affirmative sentences",
+   "parent": {
+    "ar": "الاستثناء (المستثنى)",
+    "en": "Exception"
+   },
+   "beneath": [
+    "Exception from an affirmative sentence",
+    "Exception from a non-affirmative sentence"
+   ],
+   "question_en": "Exception by affirmation",
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "nahw:392",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الاستثناء بإلا وغيرها",
+   "en": "Exception with illā and with other words",
+   "parent": {
+    "ar": "الاستثناء (المستثنى)",
+    "en": "Exception"
+   },
+   "beneath": [
+    "Exception with illā",
+    "Exception with ghayr and siwā",
+    "Exception with khalā, ʿadā and ḥāshā",
+    "Exception with laysa and lā yakūnu"
+   ],
+   "question_en": "Exception by its tool",
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "nahw:394",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المستثنى بغير وسوى",
+   "en": "Exception with ghayr and siwā",
+   "parent": {
+    "ar": "الاستثناء بإلا وغيرها",
+    "en": "Exception with illā and with other words"
+   },
+   "beneath": [],
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "nahw:395",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المستثنى بخلا وعدا وحاشا",
+   "en": "Exception with khalā, ʿadā and ḥāshā",
+   "parent": {
+    "ar": "الاستثناء بإلا وغيرها",
+    "en": "Exception with illā and with other words"
+   },
+   "beneath": [],
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "nahw:396",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "المستثنى بليس ولا يكون",
+   "en": "Exception with laysa and lā yakūnu",
+   "parent": {
+    "ar": "الاستثناء بإلا وغيرها",
+    "en": "Exception with illā and with other words"
+   },
+   "beneath": [],
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "nahw:399",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام الأدوات",
+   "en": "Function words by meaning",
+   "parent": {
+    "ar": "الأداة",
+    "en": "Function word"
+   },
+   "beneath": [
+    "Interrogative words",
+    "Conditional words",
+    "Negation words",
+    "Exception words",
+    "Vocative words",
+    "Request words"
+   ],
+   "question_en": "Tools by meaning",
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "nahw:401",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "معاني أدوات الاستفهام",
+   "en": "Meanings of the interrogative words",
+   "parent": {
+    "ar": "أدوات الاستفهام",
+    "en": "Interrogative words"
+   },
+   "beneath": [],
+   "members": [
+    "the content of the sentence",
+    "rational beings",
+    "non-rational",
+    "time",
+    "place",
+    "state",
+    "number",
+    "any of the above"
+   ],
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "nahw:403",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الجازمة وغير الجازمة",
+   "en": "Jussive and non-jussive conditional words",
+   "parent": {
+    "ar": "أدوات الشرط",
+    "en": "Conditional words"
+   },
+   "beneath": [
+    "Jussive conditional words",
+    "Non-jussive conditional words"
+   ],
+   "question_en": "Conditional tools by governing the jussive",
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "nahw:404",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "أدوات الشرط الجازمة (كلم المجازاة)",
+   "en": "Jussive conditional words",
+   "parent": {
+    "ar": "الجازمة وغير الجازمة",
+    "en": "Jussive and non-jussive conditional words"
+   },
+   "beneath": [],
+   "members": [
+    "in",
+    "idh mā",
+    "man",
+    "mā",
+    "mahmā",
+    "matā",
+    "ayyāna",
+    "ayna"
+   ],
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "nahw:405",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "أدوات الشرط غير الجازمة",
+   "en": "Non-jussive conditional words",
+   "parent": {
+    "ar": "الجازمة وغير الجازمة",
+    "en": "Jussive and non-jussive conditional words"
+   },
+   "beneath": [],
+   "members": [
+    "law",
+    "lawlā",
+    "lawmā",
+    "lammā",
+    "kullamā",
+    "idhā",
+    "ammā"
+   ],
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "nahw:406",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "حروف الشرط وأسماؤه",
+   "en": "Conditional words by part of speech",
+   "parent": {
+    "ar": "أدوات الشرط",
+    "en": "Conditional words"
+   },
+   "beneath": [
+    "Conditional particle",
+    "Vague noun with a conditional meaning",
+    "Adverb of time with conditional meaning",
+    "Adverb of place with conditional meaning"
+   ],
+   "question_en": "Conditional tools by word class",
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "nahw:407",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "الحرف من أدوات الشرط",
+   "en": "Conditional particle",
+   "parent": {
+    "ar": "حروف الشرط وأسماؤه",
+    "en": "Conditional words by part of speech"
+   },
+   "beneath": [],
+   "members": [
+    "in",
+    "idh mā"
+   ],
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "nahw:409",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "ظرف الزمان المتضمن معنى الشرط",
+   "en": "Adverb of time with conditional meaning",
+   "parent": {
+    "ar": "حروف الشرط وأسماؤه",
+    "en": "Conditional words by part of speech"
+   },
+   "beneath": [],
+   "members": [
+    "matā",
+    "ayyāna",
+    "idhā"
+   ],
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "nahw:410",
+   "outline": "syntax",
+   "type": "list",
+   "ar": "ظرف المكان المتضمن معنى الشرط",
+   "en": "Adverb of place with conditional meaning",
+   "parent": {
+    "ar": "حروف الشرط وأسماؤه",
+    "en": "Conditional words by part of speech"
+   },
+   "beneath": [],
+   "members": [
+    "ayna",
+    "annā",
+    "ḥaythumā"
+   ],
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "nahw:413",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام أدوات الاستثناء",
+   "en": "Exception words by part of speech",
+   "parent": {
+    "ar": "أدوات الاستثناء",
+    "en": "Exception words"
+   },
+   "beneath": [
+    "illā",
+    "ghayr and siwā",
+    "laysa and lā yakūnu",
+    "khalā, ʿadā and ḥāshā"
+   ],
+   "question_en": "Exception tools by word class",
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "nahw:420",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "التابع والمتبوع",
+   "en": "Words by whether they follow another's inflection",
+   "parent": {
+    "ar": "الكلمة",
+    "en": "Word"
+   },
+   "beneath": [
+    "Head",
+    "Follower"
+   ],
+   "question_en": "Words by taking their iʿrāb directly or from a preceding word",
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "nahw:423",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أنواع التوابع",
+   "en": "The five kinds of follower",
+   "parent": {
+    "ar": "التابع",
+    "en": "Follower"
+   },
+   "beneath": [
+    "Adjective",
+    "Emphasis",
+    "Explicative apposition",
+    "Coordination",
+    "Substitute"
+   ],
+   "question_en": "Followers by kind",
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "nahw:425",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "النعت الحقيقي والسببي",
+   "en": "Adjectives by what they describe",
+   "parent": {
+    "ar": "النعت",
+    "en": "Adjective"
+   },
+   "beneath": [
+    "True adjective",
+    "Causal adjective"
+   ],
+   "question_en": "Adjectives by what they describe",
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "nahw:428",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "النعت المفرد والجملة وشبهها",
+   "en": "Adjectives by form",
+   "parent": {
+    "ar": "النعت",
+    "en": "Adjective"
+   },
+   "beneath": [
+    "Single-word adjective",
+    "Clausal adjective",
+    "Quasi-sentence adjective"
+   ],
+   "question_en": "Adjectives by form",
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "nahw:433",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "التوكيد اللفظي والمعنوي",
+   "en": "Emphasis by repetition or by set words",
+   "parent": {
+    "ar": "التوكيد",
+    "en": "Emphasis"
+   },
+   "beneath": [
+    "Formal emphasis",
+    "Semantic emphasis"
+   ],
+   "question_en": "Emphasis by means",
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "nahw:436",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "ألفاظ التوكيد المعنوي",
+   "en": "Semantic emphasis by the misreading it removes",
+   "parent": {
+    "ar": "التوكيد المعنوي",
+    "en": "Semantic emphasis"
+   },
+   "beneath": [
+    "Removing a suspicion of figurative sense",
+    "Removing a suspicion of non-totality"
+   ],
+   "question_en": "Semantic emphasis by what it removes",
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "nahw:442",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام البدل",
+   "en": "Kinds of substitute",
+   "parent": {
+    "ar": "البدل",
+    "en": "Substitute"
+   },
+   "beneath": [
+    "Whole-for-whole substitute",
+    "Part-for-whole substitute",
+    "Substitute of inclusion",
+    "Divergent substitute",
+    "Substitute of detailing",
+    "Whole-for-part substitute"
+   ],
+   "question_en": "Substitutes by relation to the head",
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "nahw:447",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام البدل المباين",
+   "en": "Kinds of divergent substitute",
+   "parent": {
+    "ar": "البدل المباين",
+    "en": "Divergent substitute"
+   },
+   "beneath": [
+    "Substitute of retraction",
+    "Substitute of error",
+    "Substitute of forgetting"
+   ],
+   "question_en": "Divergent substitutes by intent",
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "nahw:452",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المركب المفيد وغير المفيد",
+   "en": "Sentences and phrases",
+   "parent": {
+    "ar": "المركب",
+    "en": "Compound"
+   },
+   "beneath": [
+    "Sentence",
+    "Phrase"
+   ],
+   "question_en": "Compounds by completeness of sense",
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "nahw:454",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الخبر والإنشاء",
+   "en": "Declarative and performative sentences",
+   "parent": {
+    "ar": "الكلام (الجملة)",
+    "en": "Sentence"
+   },
+   "beneath": [
+    "Declarative sentence",
+    "Performative sentence"
+   ],
+   "question_en": "Sentences by meaning",
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "nahw:457",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الإنشاء الطلبي وغير الطلبي",
+   "en": "Request and non-request performatives",
+   "parent": {
+    "ar": "الجملة الإنشائية",
+    "en": "Performative sentence"
+   },
+   "beneath": [
+    "Request",
+    "Non-request performative"
+   ],
+   "question_en": "Performatives by whether they demand",
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "nahw:459",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أنواع الطلب",
+   "en": "Kinds of request",
+   "parent": {
+    "ar": "الطلب",
+    "en": "Request"
+   },
+   "beneath": [
+    "Command",
+    "Prohibition",
+    "Interrogation",
+    "Offering",
+    "Urging",
+    "Wish"
+   ],
+   "question_en": "Requests by kind",
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "nahw:469",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أنواع الإنشاء غير الطلبي",
+   "en": "Kinds of non-request performative",
+   "parent": {
+    "ar": "الإنشاء غير الطلبي",
+    "en": "Non-request performative"
+   },
+   "beneath": [
+    "Wonder",
+    "Praise and blame",
+    "Oath",
+    "Contracts"
+   ],
+   "question_en": "Non-demanding performatives by kind",
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "nahw:475",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "صور فاعل نعم وبئس",
+   "en": "Forms of the agent of niʿma and biʾsa",
+   "parent": {
+    "ar": "المدح والذم",
+    "en": "Praise and blame"
+   },
+   "beneath": [
+    "Agent with the article",
+    "Agent annexed to an article-bearing noun",
+    "Concealed-pronoun agent explained by a specifier",
+    "The word mā as agent"
+   ],
+   "question_en": "The agent of niʿma and biʾsa by its form",
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "nahw:476",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "فاعل نعم وبئس المقترن بأل",
+   "en": "Agent with the article",
+   "parent": {
+    "ar": "صور فاعل نعم وبئس",
+    "en": "Forms of the agent of niʿma and biʾsa"
+   },
+   "beneath": [],
+   "i": 40
+  }
+ ]
+}

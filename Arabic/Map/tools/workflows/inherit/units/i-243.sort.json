@@ -1,0 +1,30 @@
+{
+ "unit": "i-243",
+ "owner": "nahw:435",
+ "moves": [
+  {
+   "ruling": "توكيد-ضمير-متصل-بالنفس-عين",
+   "from": "nahw:435",
+   "to": "nahw:437",
+   "action": "push",
+   "why": "The rule names نفس and عين: an attached nominative pronoun takes them only after a detached pronoun (قوموا أنتم أنفسكم), and its last clause says the requirement does not hold with the other emphasis words. So it is a rule of the نفس/عين kind alone, not of abstract emphasis as a whole."
+  },
+  {
+   "ruling": "توكيد-مثني",
+   "from": "nahw:437",
+   "to": "nahw:435",
+   "action": "lift",
+   "same_as": "",
+   "why": "It sits on the نفس/عين kind, but by its wording it is a rule about the dual as the emphasized word across the whole division: the dual takes نفس and عين (this kind) and كلا and كلتا, and on the Basran view not أجمعان (both words of the totality kind, nahw:438). A rule that says what each kind contributes belongs to the node above. Nothing merges into it: 'تأكيد المثنى بـ نفس و عين' on the نفس/عين kind is narrower (one set of words only) and has no wording, so it stays there as the kind's own point."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The rulings of this node are sorted by the emphasized word (singular, dual, plural; indefinite noun; attached pronoun), while the division sorts the emphasizer by the misreading it removes. The two orderings cross; neither sits beneath the other, so this classification does not belong under a kind of another one. But 'Emphasis of the singular' and 'Emphasis of the plural' on the نفس/عين kind have no wording in the data; by their headings they would, like the dual, cover the totality words too (the plural takes كل, جميع and أجمع as well as أنفس and أعين). Without wording they were left in place; if their text is recovered they are candidates for the same lift as the dual."
+  },
+  {
+   "note": "'Emphasis of an indefinite noun' stays at the parent because its prohibition (no benefit, no emphasis) covers both kinds, but its permission (a delimited noun emphasized by a word of totality, on the Kufan view) can only be realized in the totality kind (nahw:438); under it نفس and عين never emphasize an indefinite."
+  }
+ ],
+ "stays": 5
+}

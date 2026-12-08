@@ -1,0 +1,108 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:168",
+  "en": "Bare noun",
+  "ar": "الاسم المجرد",
+  "type": "kind",
+  "page": "ما كانت أحرفه كلها أصلية; its patterns by radical count are fixed lists (ten, five/six, four). 3284 and 9904 add a third class, the noun with a deleted radical (المحذوف منه: يد، دم، أب).",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:168",
+  "en": "Number of radicals",
+  "ar": "الثلاثي والرباعي والخماسي",
+  "question_en": "The bare noun by number of radicals",
+  "criterion_en": "three, four or five radicals (five is the limit)"
+ },
+ "kinds": [
+  {
+   "id": "sarf:170",
+   "en": "Bare triliteral",
+   "ar": "الثلاثي المجرد",
+   "type": "list",
+   "page": "The logical division gives twelve (three vowels on the fāʾ × four states of the ʿayn); فِعُل is unused and فُعِل rare (دُئل), leaving ten; each occurs as noun and as adjective (8667 tracks which). The patterns are named by example words in 22391 (فلس، فرس، كتف",
+   "rulings": [
+    {
+     "id": "تخفيف-اوزان",
+     "en": "Lightening of the patterns",
+     "ar": "تخفيف الأوزان",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "وَقد يرد بعض إِلَى بعض فَفعل مِمَّا ثَانِيه حرف حلق كفخذ يجوز فِيهِ فَخذ وفخذ وفخذ وَكَذَلِكَ الْفِعْل كشهد",
+     "definition_en": "Some patterns may be reduced to others: fa'il with a guttural second radical, like fakhidh, allows fakhdh, fikhdh and fikhidh; likewise the verb, like shahida.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "وزن-فِعُل",
+     "en": "fiʿul",
+     "ar": "فِعُل",
+     "group": "topic",
+     "books": 3,
+     "definition_ar": "ما كان على وزن فعل بكسر الأول وضم الثاني وهذا بناء من المصنف على عدم إثبات حبك",
+     "definition_en": "The pattern with kasra on the first and ḍamma on the second letter; the author treats it as unused, on the view that ḥibuk is not established.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:171",
+   "en": "Bare quadriliteral",
+   "ar": "الرباعي المجرد",
+   "type": "list",
+   "page": "Five agreed patterns (جعفر، زبرج، برثن، درهم، قمطر) plus فُعْلَل (جُخدب) added by al-Akhfash and counted by 356, 3284, 9904, 8667 (six).",
+   "rulings": [
+    {
+     "id": "توالي-اربعه-احرف-بالتحريك",
+     "en": "Succession of four vowelled letters",
+     "ar": "توالي أربعة أحرف بالتحريك",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "لا يتوالى في كلامهم أربعة أحرف بالتحريك. ولذلك سكّن آخر الفعل في ضربتُ؛ لأنَّ ضمير الفاعل تنزَّلَ من الفعل منزلة جزء من الكلمة",
+     "definition_en": "Four vowelled letters never follow in succession in Arabic; hence the final of the verb is quiesced in ḍarabtu, the subject pronoun being treated as part of the word.",
+     "cases": 0,
+     "sub_rulings": 2,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "وزن-فُعَلّ",
+     "en": "fuʿall",
+     "ar": "فُعَلّ",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وأمَّا الفُتَكْرِين بضم الفاء –على ما حكاه يعقوب- فلا حجة فيه على إثبات فُعَلٍّ نحو جُعْفَرٍ",
+     "definition_en": "al-futakrīn as reported by Yaʿqūb is no evidence for a fuʿall pattern; it may be a plural of futakr or a singular like qudhaʿmīl.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:172",
+   "en": "Bare quinqueliteral",
+   "ar": "الخماسي المجرد",
+   "type": "list",
+   "page": "Four agreed patterns (سفرجل، قرطعب، جحمرش، قذعمل); others (صنبر، هندلع) disputed. The quinqueliteral admits no derivation and only one additional letter.",
+   "rulings": []
+  },
+  {
+   "id": "sarf:434",
+   "en": "Noun of fewer than three letters",
+   "ar": "ما نقص عن ثلاثة أحرف (المحذوف منه)",
+   "type": "kind",
+   "page": "A noun left with fewer than three letters by the deletion of a radical: أب، يد، فم from أبو، يدي، فوه. The deleted letter returns in the dual and in annexation (أبوان، أبوك).",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 4,
+ "unit": "i-091"
+}

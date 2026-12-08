@@ -1,0 +1,519 @@
+{
+ "unit": "v-024",
+ "changes": [
+  {
+   "id": "irab:124",
+   "ar": "الفضلات المنصوبة",
+   "field": "question_en",
+   "before": "Accusative complements by kind of complement",
+   "after": "Accusative non-essential elements by the meaning added to the sentence",
+   "why": "The syntax twin of this node (nahw:283, الفضلة) had 'Complements by kind' and p-029 made it 'Non-essential elements by relation to the verb or sentence', the node's glossary name plus its heading's words, under the run's ruling that 'by kind' names no criterion; this statement kept 'complement' twice and 'kind'. It now names the node as its kind is named ('Accusative non-essential element') and the criterion as its own heading does ('Meaning added to the sentence', which p-012 kept because this row's Arabic criterion differs from the syntax twin's). Same '<kinds> by <division>' shape.",
+   "units": [
+    "unify"
+   ],
+   "context": {
+    "id": "irab:124",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Kinds of inflection > Inflectional state > Accusative",
+    "node": {
+     "id": "irab:124",
+     "en": "Accusative non-essential element",
+     "ar": "الفضلات المنصوبة",
+     "type": "kind",
+     "page": "The complements that the verb or the verb-like noun makes accusative (121373: الفضلات: المفعولات والحال والتمييز والاستثناء); 11371 lists them among its fifteen accusatives. The pair عمدة / فضلة itself is housed under المعمول.",
+     "division_en": "Meaning added to the sentence"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Meaning added to the sentence",
+     "ar": "أنواع الفضلات",
+     "question_en": "Accusative complements by kind of complement",
+     "question_ar": "الفضلات المنصوبة باعتبار نوع التكملة",
+     "criterion_en": "what the complement adds: the action's objects, a state, a specification, an exclusion, or a quasi-object",
+     "criterion_ar": "ما تعلق بالحدث (المفعولات)، أو بيّن هيئة (الحال)، أو رفع إبهاماً (التمييز)، أو أخرج (المستثنى)، أو نُصب على التشبيه بالمفعول به (معمول الصفة المشبهة)"
+    },
+    "kinds": [
+     {
+      "id": "irab:126",
+      "en": "Object",
+      "ar": "المفعولات",
+      "page": "The five accusatives named مفعول (121373: المفعول به، المطلق، له، فيه، معه); what each is to the action distinguishes th"
+     },
+     {
+      "id": "irab:153",
+      "en": "Circumstantial accusative",
+      "ar": "الحال",
+      "page": "The accusative that states the state of its owner (صاحب الحال) at the time of the action; its governor and the omission "
+     },
+     {
+      "id": "irab:154",
+      "en": "Specifier",
+      "ar": "التمييز",
+      "page": "The accusative that removes the vagueness of a word or of a relation; its governor is the complete noun (الاسم التام) or"
+     },
+     {
+      "id": "irab:161",
+      "en": "Excepted noun",
+      "ar": "المستثنى",
+      "page": "The noun excluded after an exception tool; its ending depends on the tool and on the sentence before it, the one axis th"
+     },
+     {
+      "id": "irab:177",
+      "en": "Noun resembling the direct object (governed word of the assimilated adjective)",
+      "ar": "المشبه بالمفعول به (معمول الصفة المشبهة)",
+      "page": "The noun made accusative by the assimilated adjective on the likeness of the object (الحسنُ وجهَه): النصب على التشبيه با"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nahw:458",
+   "ar": "الطلب",
+   "field": "question_en",
+   "before": "Requests by kind",
+   "after": "Requests by what is requested",
+   "why": "Same ruling on bare 'by kind' as nahw:255, applied to the one syntax row that still carried it after p-041 (a proposal with no skeptic pass): the heading is 'What is requested' and the criterion 'by the kind of matter requested', so the statement takes the heading's words, in the shape of 'Specifiers by what they specify' (p-033).",
+   "units": [
+    "unify"
+   ],
+   "context": {
+    "id": "nahw:458",
+    "outline": "syntax",
+    "path": "Utterance > Meaningful utterance > Compound > Sentence (complete compound) > Meaning of the sentence > Truth-aptness > Performative sentence",
+    "node": {
+     "id": "nahw:458",
+     "en": "Request performative",
+     "ar": "الطلب",
+     "type": "kind",
+     "page": "Demanding what is not yet so; the kinds the books list (3284, 11825, 38149, 10018); its grammatical effects (جزم جواب الطلب، فاء السببية) are inflection's.",
+     "division_en": "What is requested"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "What is requested",
+     "ar": "أنواع الطلب",
+     "question_en": "Requests by kind",
+     "question_ar": "الطلب باعتبار نوعه",
+     "criterion_en": "by the kind of thing requested",
+     "criterion_ar": "باعتبار نوع المطلوب"
+    },
+    "kinds": [
+     {
+      "id": "nahw:460",
+      "en": "Command",
+      "ar": "الأمر",
+      "page": "Demanding an act from a superior to an inferior; الدعاء is the same demand addressed upward (3284); its particles and fo"
+     },
+     {
+      "id": "nahw:461",
+      "en": "Prohibition",
+      "ar": "النهي",
+      "page": "لا الناهية with the imperfect."
+     },
+     {
+      "id": "nahw:462",
+      "en": "Interrogation",
+      "ar": "الاستفهام",
+      "page": "Asking for a statement; its particles (الهمزة، هل) and nouns (أسماء الاستفهام); حكاية الاستفهام بأي ومن is on the المستع"
+     },
+     {
+      "id": "nahw:463",
+      "en": "Offering",
+      "ar": "العرض",
+      "page": "ألا، أما، لو."
+     },
+     {
+      "id": "nahw:464",
+      "en": "Urging",
+      "ar": "التحضيض",
+      "page": "هلا، ألا، لولا، لوما; التنديم with the past."
+     },
+     {
+      "id": "nahw:465",
+      "en": "Wish",
+      "ar": "التمني",
+      "page": "ليت, and لو، هل used for it."
+     },
+     {
+      "id": "nahw:466",
+      "en": "Hope",
+      "ar": "الترجي",
+      "page": "لعل، عسى."
+     },
+     {
+      "id": "nahw:467",
+      "en": "Vocative",
+      "ar": "النداء",
+      "page": "The request made by a vocative particle; the one called (المنادى) is a sentence function housed under المفعول به → ما أض"
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:316",
+   "ar": "المعمول بالتبعية (التوابع)",
+   "field": "question_en",
+   "before": "Followers by kind",
+   "after": "Followers by what they add to their followed word",
+   "why": "The same Arabic classification (أنواع التوابع, heading 'Relation to the word it follows') had the same statement 'Followers by kind' in both outlines; p-036 changed the syntax twin nahw:422 to 'Followers by what they add to their followed word' under the 'by kind' ruling, and p-010 (a proposal with no skeptic pass) left this one, so one classification read two ways. The inflection twin takes the same words, which name how the five followers (adjective, emphasis, explicative apposition, coordination, substitute) are told apart.",
+   "units": [
+    "unify"
+   ],
+   "context": {
+    "id": "irab:316",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Single word > Word government > Governed word > Directness of government",
+    "node": {
+     "id": "irab:316",
+     "en": "Governed as a follower",
+     "ar": "المعمول بالتبعية (التوابع)",
+     "type": "kind",
+     "page": "What takes its case from a preceding word rather than from the governor directly (النعت، التوكيد، عطف البيان، عطف النسق، البدل); their meanings and conditions belong also to the syntax outline, their case-following is housed here. Order when combined (11825) on the page.",
+     "division_en": "Relation to the word it follows"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Relation to the word it follows",
+     "ar": "أنواع التوابع",
+     "question_en": "Followers by kind",
+     "question_ar": "التوابع باعتبار نوع التبعية",
+     "criterion_en": "which kind of follower it is",
+     "criterion_ar": "أنواع التابع: النعت والتوكيد وعطف البيان وعطف النسق والبدل (11825، 9904، 11376، 3284)"
+    },
+    "kinds": [
+     {
+      "id": "irab:318",
+      "en": "Adjective",
+      "ar": "النعت",
+      "page": "Follows its noun in inflection (and in definiteness, number and gender for the direct adjective); its kinds and the cut-"
+     },
+     {
+      "id": "irab:319",
+      "en": "Emphasis",
+      "ar": "التوكيد",
+      "page": "Verbal and abstract emphasis follow the emphasised word in inflection; the words of abstract emphasis: syntax."
+     },
+     {
+      "id": "irab:320",
+      "en": "Explicative apposition",
+      "ar": "عطف البيان",
+      "page": "A non-adjective follower clarifying its antecedent; its relation to البدل."
+     },
+     {
+      "id": "irab:321",
+      "en": "Coordination",
+      "ar": "عطف النسق",
+      "page": "The word coordinated by a particle follows the first in inflection. The memorised list of the conjunctions lives on this"
+     },
+     {
+      "id": "irab:322",
+      "en": "Substitute",
+      "ar": "البدل",
+      "page": "Follows the substituted word in inflection; its four kinds: syntax."
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:340",
+   "ar": "الجمل التي لا محل لها من الإعراب",
+   "field": "question_en",
+   "before": "Unpositioned sentences by kind",
+   "after": "Unpositioned sentences by their role",
+   "why": "The last bare 'by kind' statement in the inflection outline, left by p-011; under the ruling applied in the other units it takes its heading's words, 'Sentence roles' (the discourse roles initial, resumptive, parenthetical …, which p-011 kept as an exact use of 'role'), in the shape of the fixed 'Sentences by their opening pillar'.",
+   "units": [
+    "unify"
+   ],
+   "context": {
+    "id": "irab:340",
+    "outline": "inflection",
+    "path": "Inflection and indeclinability > Units of inflection > Sentence",
+    "node": {
+     "id": "irab:340",
+     "en": "Sentence with no inflectional position",
+     "ar": "الجمل التي لا محل لها من الإعراب",
+     "type": "kind",
+     "page": "A sentence that cannot be construed as a single word.",
+     "division_en": "Sentence roles"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Sentence roles",
+     "ar": "أنواع الجمل بلا محل",
+     "question_en": "Unpositioned sentences by kind",
+     "question_ar": "الجمل التي لا محل لها باعتبار نوعها",
+     "criterion_en": "the eight kinds of 121373/38149/10018; 3284 counts nine by separating the causal clause",
+     "criterion_ar": "الابتدائية، الاستئنافية، الاعتراضية، التفسيرية، الصلة، جواب القسم، جواب الشرط غير الجازم (أو الجازم غير المقترن بالفاء أو إذا)، التابعة لجملة لا محل لها (121373، 38149، 10018: ثمانٍ)؛ 3284 يعدّها تسعاً بإفراد التعليلية"
+    },
+    "kinds": [
+     {
+      "id": "irab:342",
+      "en": "Initial sentence",
+      "ar": "الابتدائية",
+      "page": "The sentence that opens the discourse."
+     },
+     {
+      "id": "irab:343",
+      "en": "Resumptive sentence",
+      "ar": "الاستئنافية",
+      "page": "Cut off from what precedes. 3284 counts التعليلية (the clause giving the reason, often after الفاء or لام التعليل) as a "
+     },
+     {
+      "id": "irab:344",
+      "en": "Parenthetical sentence",
+      "ar": "الاعتراضية (المعترضة)",
+      "page": "Between two connected parts."
+     },
+     {
+      "id": "irab:345",
+      "en": "Explanatory sentence",
+      "ar": "التفسيرية (المفسرة)",
+      "page": "Explaining a preceding ambiguity."
+     },
+     {
+      "id": "irab:346",
+      "en": "Relative clause",
+      "ar": "صلة الموصول",
+      "page": "Of the relative pronoun and of the verbal-noun particle."
+     },
+     {
+      "id": "irab:347",
+      "en": "Answer to the oath",
+      "ar": "جواب القسم",
+      "page": "The clause answering an oath (جواب القسم): no position; its joining by اللام or إنّ or by the negation, and the clause t"
+     },
+     {
+      "id": "irab:348",
+      "en": "Answer to a non-jussive condition, or to a jussive one when not introduced by fāʾ or idhā of surprise",
+      "ar": "جواب الشرط غير الجازم، أو الجازم غير المقترن بالفاء أو إذا",
+      "page": "After لو، لولا، إذا، لما، كلما (3284/10018: الواقعة جواباً لشرط غير جازم)، and the answer to a jussive condition when no"
+     },
+     {
+      "id": "irab:349",
+      "en": "Follower of a sentence with no inflectional position",
+      "ar": "التابعة لجملة لا محل لها",
+      "page": "A clause coordinated onto, or substituted for, an unpositioned clause has no position (3284); the causal clause (التعليل"
+     }
+    ]
+   }
+  },
+  {
+   "id": "irab:307",
+   "ar": "الابتداء",
+   "field": "en",
+   "before": "Inception (raising the subject)",
+   "after": "Inception (putting the subject in the nominative)",
+   "why": "The kind beneath irab:305, named with the same calque the rafʿ decision drops; the parenthesis takes the decision's phrase so the kind reads as its row's statement and criterion do. Singular, parallel to its sibling.",
+   "units": [
+    "unify"
+   ],
+   "context": {
+    "as_kind_of": {
+     "id": "irab:305",
+     "outline": "inflection",
+     "path": "Inflection and indeclinability > Units of inflection > Single word > Word government > Governor",
+     "node": {
+      "id": "irab:305",
+      "en": "Abstract governor",
+      "ar": "العامل المعنوي",
+      "type": "kind",
+      "page": "Not a word: the two of 38149 (الابتداء، خلو المضارع من الناصب والجازم); 3284 calls both التجرد.",
+      "division_en": "Element each governs"
+     },
+     "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+     "heading": {
+      "en": "Element each governs",
+      "ar": "أقسام العامل المعنوي",
+      "question_en": "Abstract governor by what it raises",
+      "question_ar": "العامل المعنوي باعتبار معموله",
+      "criterion_en": "inception raises the subject; freedom from governors raises the imperfect",
+      "criterion_ar": "الابتداء يرفع المبتدأ والخبر، والتجرد من الناصب والجازم يرفع المضارع (38149)"
+     },
+     "kinds": [
+      {
+       "id": "irab:307",
+       "en": "Inception (raising the subject)",
+       "ar": "الابتداء",
+       "page": "The subject's being free of spoken governors raises it (38149: الابتداء يرفع المبتدأ والخبر). Dispute on the predicate: "
+      },
+      {
+       "id": "irab:308",
+       "en": "Absence of a subjunctive or jussive governor (raising the imperfect)",
+       "ar": "التجرد من الناصب والجازم",
+       "page": "Raises the imperfect verb."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "irab:308",
+   "ar": "التجرد من الناصب والجازم",
+   "field": "en",
+   "before": "Absence of a subjunctive or jussive governor (raising the imperfect)",
+   "after": "Absence of a subjunctive or jussive governor (putting the imperfect in the nominative)",
+   "why": "Sibling of irab:307, moved with it for the same reason and in the same phrase.",
+   "units": [
+    "unify"
+   ],
+   "context": {
+    "as_kind_of": {
+     "id": "irab:305",
+     "outline": "inflection",
+     "path": "Inflection and indeclinability > Units of inflection > Single word > Word government > Governor",
+     "node": {
+      "id": "irab:305",
+      "en": "Abstract governor",
+      "ar": "العامل المعنوي",
+      "type": "kind",
+      "page": "Not a word: the two of 38149 (الابتداء، خلو المضارع من الناصب والجازم); 3284 calls both التجرد.",
+      "division_en": "Element each governs"
+     },
+     "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+     "heading": {
+      "en": "Element each governs",
+      "ar": "أقسام العامل المعنوي",
+      "question_en": "Abstract governor by what it raises",
+      "question_ar": "العامل المعنوي باعتبار معموله",
+      "criterion_en": "inception raises the subject; freedom from governors raises the imperfect",
+      "criterion_ar": "الابتداء يرفع المبتدأ والخبر، والتجرد من الناصب والجازم يرفع المضارع (38149)"
+     },
+     "kinds": [
+      {
+       "id": "irab:307",
+       "en": "Inception (raising the subject)",
+       "ar": "الابتداء",
+       "page": "The subject's being free of spoken governors raises it (38149: الابتداء يرفع المبتدأ والخبر). Dispute on the predicate: "
+      },
+      {
+       "id": "irab:308",
+       "en": "Absence of a subjunctive or jussive governor (raising the imperfect)",
+       "ar": "التجرد من الناصب والجازم",
+       "page": "Raises the imperfect verb."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "irab:304",
+   "ar": "المبتدأ",
+   "field": "en",
+   "before": "Subject (raising its predicate)",
+   "after": "Subject (putting its predicate in the nominative)",
+   "why": "The one other kind name carrying the calque (المبتدأ رافع الخبر, 3284's view, under 'Basis of government'); the rafʿ decision's own example is 'Raised by the mubtadaʾ' → 'Put in the nominative by the subject', so the parenthesis takes that phrase.",
+   "units": [
+    "unify"
+   ],
+   "context": {
+    "as_kind_of": {
+     "id": "irab:280",
+     "outline": "inflection",
+     "path": "Inflection and indeclinability > Units of inflection > Single word > Word government > Governor > Formal governor",
+     "node": {
+      "id": "irab:280",
+      "en": "Governing nouns",
+      "ar": "الأسماء العاملة",
+      "type": "kind",
+      "page": "The nouns that govern (38149: الباب الثالث في عمل الأسماء العاملة, eleven kinds; 3284: الفعل وشبهه… والمضاف، والمبتدأ). 38149's eleven are regrouped by the ground of their government: ما يعمل عمل الفعل (اسم الفعل، اسم الفاعل، اسم المفعول، الصفة المشبهة، اسم التفضيل، المصدر), المضاف, الاسم التام (with أسماء الكناية من العدد), الأسماء الشرطية بمعنى إن, and — o",
+      "division_en": "Basis of government"
+     },
+     "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+     "heading": {
+      "en": "Basis of government",
+      "ar": "وجوه عمل الاسم",
+      "question_en": "Governing nouns by the ground of their government",
+      "question_ar": "الأسماء العاملة باعتبار وجه عملها",
+      "criterion_en": "on what ground the noun governs: likeness to the verb, annexation, completeness, a conditional meaning, or inception",
+      "criterion_ar": "ما به يعمل الاسم: شبه الفعل، أو الإضافة، أو التمام (ناصب التمييز)، أو تضمن معنى حرف الشرط (الأسماء الشرطية الجازمة)، أو الابتداء (المبتدأ رافع الخبر عند 3284) — regrouping of 38149's eleven kinds and 3284's seven governors"
+     },
+     "kinds": [
+      {
+       "id": "irab:282",
+       "en": "Verb-like noun",
+       "ar": "ما يعمل عمل الفعل (شبه الفعل)",
+       "page": "The deverbal nouns that govern like their verb (3284: وهذا الفصل يشتمل على خمسة مباحث; 121373/11376: سبعة أشياء with اسم"
+      },
+      {
+       "id": "irab:298",
+       "en": "Annexed noun",
+       "ar": "المضاف (الإضافة)",
+       "page": "The annexed noun jarr-s the second term (or the implied preposition does — the dispute is recorded); its omission and th"
+      },
+      {
+       "id": "irab:302",
+       "en": "Complete noun",
+       "ar": "الاسم التام (ناصب التمييز)",
+       "page": "The noun complete by nunation, a nūn, or annexation (3284) makes the specifier accusative (عشرون درهماً، رطلٌ زيتاً). 38"
+      },
+      {
+       "id": "irab:303",
+       "en": "Jussive conditional nouns",
+       "ar": "الأسماء الشرطية الجازمة",
+       "page": "The ten nouns that jazm two imperfects because they contain the meaning of إن (38149: القسم الأول الأسماء الشرطية بمعنى "
+      },
+      {
+       "id": "irab:304",
+       "en": "Subject (raising its predicate)",
+       "ar": "المبتدأ",
+       "page": "3284 lists المبتدأ among the spoken governors ('والعوامل هي… والمضاف، والمبتدأ'): it raises the predicate; 38149 makes ا"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sarf:405",
+   "ar": "همزة الوصل",
+   "field": "criterion_en",
+   "before": "whether the word beginning with it is a particle (only أل), a verb (by analogy), or a noun (ten heard nouns and the verbal nouns of the verbs)",
+   "after": "whether the word beginning with it is a particle (only أل), a verb (by analogy), or a noun (ten attested nouns and the verbal nouns of the verbs)",
+   "why": "p-052 and p-053 replaced 'heard' by 'attested' for السماعي on the glossary's ruling ('heard' rejected; 'Attested' the map's one rendering), and p-062 left this 'heard' as exact, so the one notion stood under two words in the morphology outline. One word swapped; 'by analogy' is a phrase p-053 also kept and stays.",
+   "units": [
+    "unify"
+   ],
+   "context": {
+    "id": "sarf:405",
+    "outline": "morphology",
+    "path": "Morphology > Changes of form without change of meaning > Change in the pronunciation > Beginning the word (hamza of connection)",
+    "node": {
+     "id": "sarf:405",
+     "en": "Hamza of connection",
+     "ar": "همزة الوصل",
+     "type": "kind",
+     "page": "Where it occurs: in the particle أل only; in verbs, the five- and six-letter perfect, its imperative and verbal noun, and the imperative of the bare triliteral; in nouns, those verbal nouns and ten heard nouns. Its vowel: fatḥa in أل and ايمن, ḍamma before an original ḍamma (اقتُل، انطُلق), kasra elsewhere. Dropped in speech only when preceded, in speech and",
+     "division_en": "Part of speech of the word"
+    },
+    "row": "node whose kinds sit directly beneath it (its card says 'Its kinds, sorted by: <division>')",
+    "heading": {
+     "en": "Part of speech of the word",
+     "ar": "مواضع همزة الوصل",
+     "question_en": "Where the connective hamza occurs, by part of speech",
+     "question_ar": "مواضع همزة الوصل باعتبار نوع الكلمة",
+     "criterion_en": "whether the word beginning with it is a particle (only أل), a verb (by analogy), or a noun (ten heard nouns and the verbal nouns of the verbs)",
+     "criterion_ar": "باعتبار نوع الكلمة التي تقع فيها: الحرف والفعل والاسم (9904: باعتبار نوع الكلمة؛ 11243؛ 3284: مواضع همزة الوصل)"
+    },
+    "kinds": [
+     {
+      "id": "sarf:407",
+      "en": "Hamza of connection in the particle",
+      "ar": "همزة الوصل في الحرف",
+      "page": "Only the article أل (with fatḥa: الرجل); the remaining particles have a disjunctive hamza."
+     },
+     {
+      "id": "sarf:408",
+      "en": "Hamza of connection in the verb",
+      "ar": "همزة الوصل في الفعل",
+      "page": "By analogy: the perfect of five and six letters (انطلق، استخرج), their imperatives, and the imperative of the bare trili"
+     },
+     {
+      "id": "sarf:409",
+      "en": "Hamza of connection in the noun",
+      "ar": "همزة الوصل في الاسم",
+      "page": "The verbal nouns of the five- and six-letter verbs (انطلاق، استخراج) by analogy, and ten heard nouns (3284 lists eight, "
+     }
+    ]
+   }
+  }
+ ]
+}

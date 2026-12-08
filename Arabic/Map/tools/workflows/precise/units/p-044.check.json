@@ -1,0 +1,70 @@
+{
+ "unit": "p-044",
+ "verdicts": [
+  {
+   "id": "sarf:13",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'positions' is the exact word for مواضع here: the kinds' pages say initial, medial, final ('Augmentative when initial', 'except initially', 'in any position'), so the student learns a position in the word, not a vague place; 'proceed letter by letter' states exactly what the Arabic says the two books do (يذكران مواضع زيادة كل حرف على حدة), and 'go' was the everyday word for it. Smallest change; no term and no fixed name touched; 'positions of augmentation' does not collide with 'Inflectional position' (محل), which belongs to syntax.",
+   "better": ""
+  },
+  {
+   "id": "sarf:25",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'make a vowel evident' is بيان الحركة exactly: the hāʾ of silence, or the pausal alif of أنا, makes the vowel evident in pause where it would otherwise be lost; 'show' was the listed vague word. 'enlarge the word' is تكثير الكلمة as 8667 defines it (the alif of قبعثرى, the nūn of كنهبل: added only to make the word bigger, when no pattern exists to append to), and it ends the clash with 'for lengthening' (المد) two items earlier, which had named two different purposes by one verb. Both swaps are the smallest that work. The same field still holds 'to make a form possible', which fails the test; it is listed under missed with one final wording for the field.",
+   "better": ""
+  },
+  {
+   "id": "sarf:35",
+   "field": "question_en",
+   "ok": true,
+   "reason": "المخرج is the point of articulation; 'articulation' alone could be read as the manner of articulation. The criterion ('its point of articulation') and the kind name ('Points of articulation') already use the exact term, so the statement now names the notion as they do. One-phrase change, nothing else touched.",
+   "better": ""
+  },
+  {
+   "id": "sarf:38",
+   "field": "en",
+   "ok": false,
+   "reason": "'Characteristics of the letters' is not a vague word but the term the term review chose on purpose: design/glossary.json records under صفات الحروف that both readers independently called 'characteristics of the letters' the term of the English tajwīd literature, where a student of Arabic in English actually meets ṣifāt al-ḥurūf, with no single scholarly term competing ('qualities' is Carter's, 'features' Al-Nassir's), and that no reason had ever been recorded for 'attributes'. Replacing it is a synonym for a name already exact, and it overturns a decided name. The inconsistency the proposer saw is real, but it lies on the other side: the statement and criterion of sarf:35 call the same notion 'attribute'; those are the fields to align (listed under missed). Keep the kind name.",
+   "better": ""
+  },
+  {
+   "id": "sarf:40",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'represents' is what the scale does: the radicals are represented by ف ع ل, an additional letter by its own letter, a deleted letter by its absence, the substituted tāʾ of افتعل by the original tāʾ; 'shows' was the listed vague word. One-word change; the sentence keeps its shape.",
+   "better": ""
+  },
+  {
+   "id": "sarf:40",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "الزيادة is 'augmentation' throughout this outline ('Augmentation', 'Purpose of augmentation', 'letters of augmentation', 'Weighing words with additional letters'); 'addition' named the same notion the everyday way. The four members now read as four terms: augmentation, deletion, metathesis, substitution. One-word change.",
+   "better": ""
+  }
+ ],
+ "missed": [
+  {
+   "id": "sarf:25",
+   "field": "criterion_en",
+   "old": "By the purpose of the additional letter: for a meaning, for appending to a pattern (11243), or for neither — 8667 adds five purposes that are not for a meaning (to make a form possible, to show a vowel, for lengthening, as compensation, to lengthen the word)",
+   "new": "By the purpose of the additional letter: for a meaning, for appending to a pattern (11243), or for neither — 8667 adds five purposes that are not for a meaning (to make pronunciation possible, to make a vowel evident, for lengthening, as compensation, to enlarge the word)",
+   "why": "'form' in 'to make a form possible' is the thing-word: it names nothing a student can learn. 8667 defines الزيادة للإمكان as the connective hamza, added ليُتوصَّل بها إلى النطق بالساكن (so that the vowelless letter can be pronounced), and the hāʾ added to one-letter verbs in pause (قِهْ): what is made possible is pronunciation, and the map's own 8667 evidence file already renders the member 'to make pronunciation possible'. The new text folds in the proposer's two accepted swaps ('make a vowel evident', 'enlarge the word') so the field has one final wording."
+  },
+  {
+   "id": "sarf:35",
+   "field": "question_en",
+   "old": "The letters by what is examined: articulation, attribute, or whether original or secondary",
+   "new": "The letters by what is examined: point of articulation, characteristic, or whether original or secondary",
+   "why": "Same notion, same name: صفات الحروف is 'Characteristics of the letters', the glossary's decided term and the kind directly beneath this row, while the statement calls it 'attribute', so a student meets one notion under two names in one card. 'characteristic' is the decided word; 'attribute' is the one to change, not the kind name. This is a consistency fix under the standard, not a vagueness fix. The new text folds in the accepted 'point of articulation'."
+  },
+  {
+   "id": "sarf:35",
+   "field": "criterion_en",
+   "old": "By what is examined in the letter: its point of articulation, its attribute, or whether it is an original or a secondary letter",
+   "new": "By what is examined in the letter: its point of articulation, its characteristic, or whether it is an original or a secondary letter",
+   "why": "Same notion, same name, as for the statement: the kind beneath is 'Characteristics of the letters' (the glossary's decided term for صفات الحروف), so the criterion names it 'characteristic' too. Consistency fix, one word, same shape."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "outline": "syntax",
+ "owner": {
+  "id": "nahw:290",
+  "en": "Non-explicit direct object",
+  "ar": "المفعول به غير الصريح",
+  "type": "kind",
+  "page": "The object not reached directly: through a preposition, or a clause standing as object (3284); its kinds are the axis below.",
+  "rulings": []
+ },
+ "division": {
+  "id": "nahw:290",
+  "en": "Form",
+  "ar": "أقسام المفعول غير الصريح",
+  "question_en": "Non-explicit direct objects by kind",
+  "criterion_en": "By kind: a clause read as a verbal noun after a verbal-noun particle, a clause read as a single word, or a prepositional phrase"
+ },
+ "kinds": [
+  {
+   "id": "nahw:292",
+   "en": "Clause read as a verbal noun",
+   "ar": "المصدر المؤول",
+   "type": "kind",
+   "page": "أريد أن تجتهد = اجتهادَك: the clause after أنْ، أنّ، ما، كي … standing as object.",
+   "rulings": [
+    {
+     "id": "حروف-مصدريه-تي-تؤول-مع-صلتها-بمصدر-في-محل-نصب-مفعول-به",
+     "en": "Verbal-noun particles whose clause serves as direct object",
+     "ar": "الحروف المصدرية التي تُؤَوَّل مع صلتها بمصدر في محل نصب مفعول به",
+     "group": "part",
+     "books": 1,
+     "definition_ar": "والحروف المصدرية التي يصح أن تُؤَوَّل مع صلتها بمصدر يقع في محل نصب مفعول به ، هي : (أَنْ ، وأَنَّ ، ومَا ، ولَوْ) ، أما (كَيْ) فلا تقع مع صلتها إلا في محل جر باللام",
+     "definition_en": "The maṣdar-particles that with their complement may be interpreted as a maṣdar in direct-object position are an, anna, mā and law; kay occurs only in genitive position after the lām.",
+     "cases": 2,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "nahw:293",
+   "en": "Clause read as a single word",
+   "ar": "الجملة المؤولة بمفرد",
+   "type": "kind",
+   "page": "ظننتك تجتهد، قال: إني عبد الله (مقول القول): the clause in the object's place without a verbal-noun particle.",
+   "rulings": []
+  },
+  {
+   "id": "nahw:294",
+   "en": "Prepositional phrase as direct object",
+   "ar": "الجار والمجرور الواقع مفعولا به",
+   "type": "kind",
+   "page": "مررت بزيد: the object reached through a preposition (المتعدي بغيره).",
+   "rulings": [
+    {
+     "id": "منصوب-علي-نزع-خافض",
+     "en": "Accusative by removal of the preposition",
+     "ar": "المنصوب على نزع الخافض",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وقد يَسقُطُ حرفُ الجرِّ فينتصبُ المجرورُ على أنه مفعولٌ به. ويُسمّى المنصوبَ على نزعِ الخافضِ فهو يَرجعُ إلى أصلهِ من النصب",
+     "definition_en": "The preposition may be dropped so that the governed noun takes the accusative as a direct object; it is called 'accusative by removal of the preposition', reverting to its original accusative.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 2,
+ "unit": "i-203"
+}

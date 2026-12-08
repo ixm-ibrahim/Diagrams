@@ -1,0 +1,58 @@
+{
+ "unit": "i-108",
+ "owner": "sarf:272",
+ "moves": [
+  {
+   "ruling": "مركب-اضافي",
+   "from": "sarf:278",
+   "to": "sarf:272",
+   "action": "lift",
+   "same_as": "",
+   "why": "A pointer to the annexation compound, placed here for the plural of compounds (3284's section جمع المركبات, which hangs on the broken plural). Nothing in its wording (two nouns, the second as the first's tanwīn, the first inflected by its governor, the second genitive) ties it to breaking; 3284's own rule says ابن in such a compound takes the sound masculine plural OR the broken plural, and ذو only the sound masculine plural. So the plural of compounds is a matter of the plural in general, like the owner's own مركبات-مزجيه-اسناديه and جمع-اعلام, which were already lifted out of the same 3284 broken-plural chapter; the owner's page also says the plural of compounds is its matter. The hung concept جمع-مركبات belongs with it on sarf:272."
+  },
+  {
+   "ruling": "مركب-مزجي",
+   "from": "sarf:278",
+   "to": "sarf:272",
+   "action": "lift",
+   "same_as": "",
+   "why": "A pointer to the mixed compound (definition and inflection: first part on fatḥa, second declined, -wayhi on kasra), placed here for the plural of compounds. Its wording says nothing of breaking; the rule that concerns the plural, that a mixed compound used as a name is not pluralised at all but takes ذوو, already sits on the owner (مركبات-مزجيه-اسناديه) because it holds for sound and broken alike. The pointer belongs beside that rule on the Plural node, not on the broken plural. Not a merge: the pointer is the compound's definition, the owner's ruling is what happens when it is pluralised."
+  },
+  {
+   "ruling": "علم-مركب-اسنادي",
+   "from": "sarf:278",
+   "to": "sarf:272",
+   "action": "lift",
+   "same_as": "",
+   "why": "A pointer to the predicative compound proper noun (a sentence made a name, kept and quoted as is), placed here for the plural of compounds. Its wording has nothing of breaking; it is not broken or made sound but, by the owner's مركبات-مزجيه-اسناديه, left as it is with ذوو before it, a rule of the plural in general. It belongs on the Plural node beside that rule, as a separate ruling (definition of the compound vs. the rule of pluralising it), not merged."
+  },
+  {
+   "ruling": "فيعل",
+   "from": "sarf:278",
+   "to": "sarf:278",
+   "action": "merge",
+   "same_as": "جمع-فيعل",
+   "why": "Same ruling twice on the same kind, both from 22391: the verse at heading 62 (في فيعل جياد أبيناء كذاك أموات بها يجاء) and the prose at heading 24 (فيعل نحو ميت على أموات وجياد وأبيناء) both say that a singular on فيعل takes فِعال, أفعِلاء or أفعال (جياد، أبيناء، أموات). Kept: جمع-فيعل, whose wording also names the singular (ميت) and carries the standard name Plural of fayʿil; the bare pattern-heading row فيعل restates it."
+  },
+  {
+   "ruling": "listed-ثلاثي-مؤنث-اسما",
+   "from": "sarf:278",
+   "to": "sarf:278",
+   "action": "merge",
+   "same_as": "ثلاثي-مؤنث-اسما",
+   "why": "Same heading on the same kind (الثلاثي المؤنث اسما, 22391 heading 62): the listed row is the chapter's list entry for the feminine triliteral noun and carries no wording, cases or sub-rulings of its own, while ثلاثي-مؤنث-اسما is the section itself with its five singular patterns (فَعْلة، فِعْلة، فُعْلة، فَعَلة، فَعِلة/فُعَلة) as cases. The empty list entry restates the section's heading; kept: ثلاثي-مؤنث-اسما."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The whole division (the plural by whether the singular's form is kept or broken) and every ruling under it presuppose a plural that has a singular of its own wording, a form that can be kept intact or broken. The owner's page appends what resembles the plural and is not of it: اسم الجمع (قوم، رهط، إبل, no singular from its own wording) and اسم الجنس الجمعي (شجر / شجرة). If that section is ever drawn as a classification of the Plural node (the plural proper vs. the plural-like noun), this sound/broken classification belongs beneath the plural-proper kind, since a collective noun has nothing to keep or break."
+  },
+  {
+   "note": "The Plural node has no other classification today (sound/broken is its only division, no twins), so no kind's rulings here depend on a sibling classification of the Plural. What the broken plural's rulings do presuppose are classifications of the singular, not of the plural: noun vs. adjective, masculine vs. feminine, letter count (triliteral, quadriliteral, quinqueliteral) and the singular's pattern (فاعل، أفعل، فعلان، فيعل، a third-letter long vowel), which is 22391's ordering. And the three boundary rules of which plural a word takes (ما-جري-علي-فعل on the sound plural; تكسير-اسماء-صفات and صفات-بالتصحيح on the broken plural) each name a kind of the sound plural's own gender classification (mīm-initial participles take the sound masculine plural; feminine adjectives take the sound feminine plural, عبلات). They straddle the two kinds of this division, and the books' wording divides them: 'its chapter is the sound plural' sits on the sound plural, 'is not broken except ...' sits on the broken plural. They are left where they are."
+  },
+  {
+   "note": "Not a dependency but for the apply step, which leaves pointers alone: the three compound pointers lifted here (مركب-اضافي، مركب-مزجي، علم-مركب-اسنادي) are link rows of 3284's section جمع المركبات, whose concept جمع-مركبات itself hangs on the broken plural (sarf:278) although its rule covers both kinds (ابن takes the sound masculine or the broken plural; ذو only the sound masculine plural). That concept should move with its pointers to the Plural node (sarf:272), beside مركبات-مزجيه-اسناديه and جمع-اعلام, which were lifted out of the same 3284 chapter for the same reason."
+  }
+ ],
+ "stays": 20
+}

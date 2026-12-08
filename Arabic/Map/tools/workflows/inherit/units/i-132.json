@@ -1,0 +1,98 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:40",
+  "en": "Morphological scale",
+  "ar": "الميزان الصرفي",
+  "type": "kind",
+  "page": "The morphological scale فَعَلَ: the radicals are weighed by fāʾ, ʿayn, lām (a second and third lām for four- and five-radical words), an additional letter is written with its own letter, a repeated radical with the letter it repeats, the tāʾ of افتعل with tāʾ even when changed; what is deleted from the word is deleted from the scale (قُل = فُل، عِد",
+  "rulings": [
+   {
+    "id": "فائده-وزن",
+    "en": "Benefit of weighing",
+    "ar": "فائدةُ الوزنِ",
+    "group": "property",
+    "books": 1,
+    "definition_ar": "اختصارُ معرفةِ أصولِ الكلمةِ وتمييزُها من زوائدِها. وإذا كانت أصولُ الكلمةِ فوقَ ثلاثةِ أحْرُفٍ كُرِّرَت اللَّامُ في الوَزْنِ",
+    "definition_en": "Quickly knowing the root letters and distinguishing them from additions; with more than three radicals the lam is repeated.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "sarf:40",
+  "en": "Change in the weighed word",
+  "ar": "ما يطرأ على الموزون",
+  "question_en": "What befalls the weighed word and how the scale shows it",
+  "criterion_en": "By what befalls the weighed word: addition, deletion, metathesis (11243), or substitution (22391, 10018: the tāʾ of iftiʿāl changed to ṭāʾ or dāl, weak-letter change)"
+ },
+ "kinds": [
+  {
+   "id": "sarf:42",
+   "en": "Weighing words with additional letters",
+   "ar": "وزن الزوائد (الزيادة)",
+   "type": "kind",
+   "page": "An additional letter is spelled by its own letter (مَفعَل for مقتل), a repeated radical by the radical's scale letter (فَعْلَل for جلبب), the tāʾ of افتعل by tāʾ even after change (افتعل for اصطبر).",
+   "rulings": [
+    {
+     "id": "وزن-مزيد-بالتضعيف",
+     "en": "Weighing words augmented by doubling",
+     "ar": "وزن المزيد بالتضعيف",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا كانت الكلمة مَزِيدَةً بِتَضْعِيفِ حَرْفٍ ضُعِّف الْحَرْفُ المُقَابِلُ له في الميزان",
+     "definition_en": "If the word is augmented by doubling a letter, the corresponding letter in the scale is doubled.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": [
+      "Additional letter doubling a radical"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarf:43",
+   "en": "Weighing words with a deleted letter",
+   "ar": "وزن ما حذف منه حرف",
+   "type": "kind",
+   "page": "What is deleted from the word is deleted from the scale: قُل = فُل، عِدْ = عِل، يد = فَع، قاضٍ = فاعٍ; the deleted radical is named by its place (محذوف الفاء، العين، اللام). 11243 lists الحذف as the second of the three things that befall the weighed word.",
+   "rulings": []
+  },
+  {
+   "id": "sarf:44",
+   "en": "Metathesis",
+   "ar": "القلب المكاني (القلب)",
+   "type": "kind",
+   "page": "Reordering of radicals (أيس from يئس، جاه from وجه، ناء from نأى); the scale follows the new order (عَفَل). Known by: the original form, derivational cognates, soundness despite a cause of weak-letter change, rarity of use, avoiding two hamzas (al-Khalīl), avo",
+   "rulings": [
+    {
+     "id": "ما-يعلم-به-قلب",
+     "en": "Criteria for recognizing metathesis",
+     "ar": "ما يُعلم به القلب",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "فالجواب أنَّ الذي يُعلم به ذلك أربعة أشياء",
+     "definition_en": "The answer is that what it is known by is four things.",
+     "cases": 3,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:45",
+   "en": "Weighing words with substitution",
+   "ar": "وزن ما فيه إبدال",
+   "type": "kind",
+   "page": "The tāʾ of افتعل changed to ṭāʾ or dāl is written on the scale as tāʾ (اضطرب = افتعل، ازدجر = افتعل); 10018 adds what has weak-letter change (قال = فعل) — the scale shows the original letter, not the substitute (22391: المبدل من تاء الافتعال; 10018: ما فيه إبد",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 3,
+ "unit": "i-132"
+}

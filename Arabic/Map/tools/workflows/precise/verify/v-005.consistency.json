@@ -1,0 +1,98 @@
+{
+ "unit": "v-005",
+ "lens": "consistency",
+ "note": "Fourteen keeps, one amend. Every text after names its notion as the glossary binds it (المتبوع 'Followed word', الحذف 'Deletion', الاشتغال 'Preoccupation', لا النافية للجنس 'lā of absolute negation', الفضلة 'Non-essential element', شبه الفعل 'Verb-like noun', الاستثناء 'Exception', المشبه بالمفعول به 'Noun resembling the direct object', الاختصاص 'Particularization', المحل من الإعراب 'Inflectional position') or as the kinds beneath its row name it; no fixed name is altered; no two changes in the unit render one Arabic word two ways; every statement keeps its '<kinds> by <criterion>' shape. The one amend is the division of irab:326: the map's divisions that sort by نوع read 'Kind of follower' and 'Kind of word specified', and 'Its kind:' rendered after 'Its kinds, sorted by:' has no sibling of that shape (the same text the reader lens proposes). Outside this unit's fields, for one notion to keep one name: the glossary row المثل / ما جرى مثلاً أو كالمثل ('proverb-like phrase') and the english.json names 'Occurring in a proverb or proverb-like phrase' and 'Proverb-like phrase' must take 'expression'; the division_page of irab:311's row still says 'The three marked cases … the unmarked case'; the irab:132 node page still says 'specification' for الاختصاص and the irab:124 page 'The complements that …'; and the glossary heading for أحوال العامل reads 'Deleted, competing and preoccupied governors' while the spine's division is 'State of the governor' and its kind and criterion say 'contested' / 'contesting' (التنازع = 'Contest of governors'), a split older than this sweep.",
+ "verdicts": [
+  {
+   "id": "irab:310",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The glossary binds المتبوع to 'Followed word'; 'the word it follows' is that term in clause form and is already the map's heading for the same relation in both outlines ('Relation to the word it follows', irab:316 and nahw:422), beside the sibling kind 'Governed as a follower'. No second name is introduced, and the criterion keeps its 'whether … directly or through …' shape."
+  },
+  {
+   "id": "irab:311",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "All three words are the map's: الحذف = 'Deletion' (glossary; the kind beneath is 'Element with its governor deleted'), الاشتغال = 'Preoccupation' and المشغول عنه = 'Noun with a preoccupied governor' (glossary; the kind beneath), and 'state' is this row's own word for حال ('State of the governor', 'by the state of their governor'), where 'case' would read as the inflectional state. The sweep's other 'unmarked case' (irab:138) became 'the default', which renders الأصل, a different Arabic word, so no split arises; 'contesting' matches the kind 'Element contested by two governors' and the glossary's 'Contest of governors'."
+  },
+  {
+   "id": "irab:323",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "No glossary row binds الاستغناء; the row already names the notion 'dispensability' in its statement and 'What the sentence can dispense with' on the kind's page, and the naḥw page of the essential element says 'neither can be dispensed with', so the criterion now carries the row's one word. The kinds 'Essential element' / 'Non-essential element' are untouched."
+  },
+  {
+   "id": "irab:326",
+   "field": "division_en",
+   "verdict": "amend",
+   "better": "Kind of governless word: a particle, or the nunation",
+   "reason": "Right direction (نوع = 'kind', the glossary's word for الأنواع / الأقسام), but the map's divisions that sort by نوع read 'Kind of <sorted noun>' ('Kind of follower', 'Kind of word specified'); no division on the map is headed by a pronoun, and this one is rendered after 'Its kinds, sorted by:', where 'Its kind:' repeats the card's own words. 'Kind of governless word' follows the sibling shape with the fixed name 'Governless word', and keeps the enumeration after the colon as the sweep kept it; the reader lens proposes the same text."
+  },
+  {
+   "id": "irab:326",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "نوع = 'kind' by the glossary, and the shape ', by its kind: <enumeration>' is the inflection outline's own ('What is parsed, by its unit: a single word or a sentence'); the enumeration names the two kinds beneath by their own names ('Non-governing particles', 'Nunation'). The sweep's ruling against bare 'by kind' concerned statements with no criterion stated, which the colon here supplies, and the ṣarf outline keeps four 'by its kind' statements, so this one introduces no second rendering."
+  },
+  {
+   "id": "irab:396",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "محل من الإعراب is 'Inflectional position' (glossary, and a fixed name); the row's division is 'Inflectional position' and its two kinds are 'Sentence with an inflectional position' / 'Sentence with no inflectional position', so the criterion now uses the row's one name where 'a position' alone was a different, looser word."
+  },
+  {
+   "id": "irab:404",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The unify pass settled 'classified in N respects' for all twelve multi-classification statements (irab:406, nahw:607, 610, 611, 615, sarf:451–456), and this statement follows that one formula; the fixed names 'Kinds of inflection', 'Inflectional state' and 'Inflection visibility' are untouched and still referred to as 'its state' and 'its visibility'."
+  },
+  {
+   "id": "irab:106",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'Assign' is already the inflection outline's verb for what is given to a word's ending or position ('or assigned to the word's position', the Inflection visibility criterion) and the sweep's verb at nahw:611 ('the inflection the verb assigns to its doer and its object'), so the map now says it one way; 'state' remains the fixed name's word. The glossary note on أنواع الإعراب still says 'puts the ending in', but that is an explanatory note, not a binding name."
+  },
+  {
+   "id": "irab:113",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The glossary binds لا النافية للجنس to 'lā of absolute negation' and the kind beneath this row, irab:119, is 'Predicate of lā of absolute negation'; the five-item list now names each abrogator as its kind does, in the same 'noun of / predicate of' shape, and 'generic lā' no longer stands as a second name."
+  },
+  {
+   "id": "irab:122",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "الفضلة = 'Non-essential element' (glossary, 'complement' rejected) and شبه الفعل = 'Verb-like noun' (glossary); the kind this clause introduces is 'Accusative non-essential element', whose page already says 'the verb or the verb-like noun', and the unify pass renames the row's statement the same way ('Accusative non-essential elements by the meaning added to the sentence'). The other three clauses keep their words."
+  },
+  {
+   "id": "irab:124",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Same binding for الفضلة; الاستثناء = 'Exception' (the kind beneath is 'Excepted noun', glossary 'Excepted noun'), and المشبه بالمفعول به = 'Noun resembling the direct object', the exact name of the kind irab:177; 'exclusion' and 'quasi-object' were second names for notions the row already names. The enumeration keeps its shape, and 'a specification' stays the unit's word for التمييز ('Specifier'), so التمييز and الاختصاص are rendered apart."
+  },
+  {
+   "id": "irab:126",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The row's heading 'Relation to the verb' and statement 'Objects by their relation to the action' already name the criterion 'relation' (النسبة, glossary 'Relation'); the criterion now uses the same word, and the five relations after the colon match the five kinds (direct, absolute, purpose, adverbial, accompaniment)."
+  },
+  {
+   "id": "irab:132",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The subject now matches the node's own name 'With its governor obligatorily suppressed' (glossary: ما أُضمر عامله = 'with its governor suppressed') in the plural, as the map's other statements do, and the kinds beneath are objects, as the statement now says; 'construction' is the heading's word ('Construction type') and the glossary's for باب in أبواب المفعول به ('Constructions of the direct object'). The '<kinds> by <criterion>' shape is kept."
+  },
+  {
+   "id": "irab:132",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "الاختصاص = 'Particularization' (glossary, which rejects 'Specification' for its closeness to 'Specifier'), and the kind beneath is 'Particularization'; 'specification' remains the unit's word for التمييز (irab:124, irab:154), so the two notions no longer share a name. The Arabic order of the four items is kept."
+  },
+  {
+   "id": "irab:145",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "The user's rule keeps 'phrase' only in 'prepositional phrase', and that rule outranks the glossary row 'Proverb / proverbial or proverb-like phrase' and the english.json names 'Occurring in a proverb or proverb-like phrase' and 'Proverb-like phrase', which must take the same word outside this unit so that one Arabic carries one English. 'Expression' is bound to no Arabic term in the glossary (علم البيان's 'figurative expression' is a different compound), and the name stays singular and parallel to 'Vocative', 'Incitement and warning' and 'Particularization'."
+  }
+ ]
+}

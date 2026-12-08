@@ -1,0 +1,77 @@
+{
+ "unit": "p-003",
+ "verdicts": [
+  {
+   "id": "irab:32",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'by what marks their inflection' names the marker only by gesture; the marker has an exact name, the sign (علامة الإعراب), which the fixed parent 'Signs of inflection' and this row's own criterion ('vowels or letters as the signs') already use. The swap 'what' -> 'the sign that' keeps the rest of the sentence, renders ما يُعرب به exactly, and replaces no standard term or fixed name. The heading 'Sign type (vowel or letter)' and the criterion make it plain that the sort is by the sign's type, so the bare 'the sign' is not misread as the particular vowel or letter. Unlike the fixed 'What prevents the overt sign', where the preventer has no single name, here one exists."
+  },
+  {
+   "id": "irab:37",
+   "field": "en",
+   "ok": false,
+   "reason": "The diagnosis is right: 'what is appended to it' leaves a nameable element unnamed (words declined like the plural without being one), and the name can be read as the plural's own suffix. But 'its appended words' rewrites the phrase instead of swapping the one word, and it makes the reader recover 'to it' from a possessive, the 'appended to what?' defect the glossary records as this family's one reader-found defect (u-002#16). The smallest swap, 'what' -> 'the words', keeps the rest, states the target outright, is the form the glossary note records for these node names ('True dual and words appended to it'), and keeps the three siblings parallel.",
+   "better": "Sound feminine plural and the words appended to it"
+  },
+  {
+   "id": "irab:45",
+   "field": "en",
+   "ok": false,
+   "reason": "Same as irab:37: naming the element is right, but the smallest change is the one-word swap 'what' -> 'the words' with the rest kept; 'its appended words' restructures the name and leaves the target ('to it') to be inferred from 'its'. 'Dual and the words appended to it' states it, matches the form the glossary note records for these node names, and reads in parallel with the two sound plurals.",
+   "better": "Dual and the words appended to it"
+  },
+  {
+   "id": "irab:49",
+   "field": "en",
+   "ok": false,
+   "reason": "Same as irab:37 and irab:45: the element should be named, and the smallest swap that does it is 'what' -> 'the words' with the rest kept. 'Sound masculine plural and the words appended to it' states the target outright, matches the glossary note's recorded form, and keeps the three siblings parallel.",
+   "better": "Sound masculine plural and the words appended to it"
+  }
+ ],
+ "missed": [
+  {
+   "id": "irab:37",
+   "field": "question_en",
+   "old": "The genuine sound feminine plural and its appended words, by being genuine or appended",
+   "new": "The true sound feminine plural and its appended words, by being true or appended",
+   "why": "Not a vague word but a second name for one notion: the glossary fixes الحقيقي as 'true' everywhere and records 'genuine' as dropped for consistency, and this card's own kinds say 'True sound feminine plural'. 'Name the same notion the same way': swap the word, keep the sentence."
+  },
+  {
+   "id": "irab:37",
+   "field": "criterion_en",
+   "old": "genuine member of the class, or a word appended to it in declension",
+   "new": "true member of the class, or a word appended to it in declension",
+   "why": "Same notion, same name: الحقيقي is 'true' by the glossary ('genuine' dropped), and the kind beneath is 'True sound feminine plural'."
+  },
+  {
+   "id": "irab:45",
+   "field": "question_en",
+   "old": "The genuine dual and its appended words, by being genuine or appended",
+   "new": "The true dual and its appended words, by being true or appended",
+   "why": "Same notion, same name: الحقيقي is 'true' by the glossary ('genuine' dropped), and the kind beneath is 'True dual'."
+  },
+  {
+   "id": "irab:45",
+   "field": "criterion_en",
+   "old": "genuine member of the class, or a word appended to it in declension",
+   "new": "true member of the class, or a word appended to it in declension",
+   "why": "Same notion, same name: الحقيقي is 'true' by the glossary ('genuine' dropped), and the kind beneath is 'True dual'."
+  },
+  {
+   "id": "irab:49",
+   "field": "question_en",
+   "old": "The genuine sound masculine plural and its appended words, by being genuine or appended",
+   "new": "The true sound masculine plural and its appended words, by being true or appended",
+   "why": "Same notion, same name: الحقيقي is 'true' by the glossary ('genuine' dropped), and the kind beneath is 'True sound masculine plural'."
+  },
+  {
+   "id": "irab:49",
+   "field": "criterion_en",
+   "old": "genuine member of the class, or a word appended to it in declension",
+   "new": "true member of the class, or a word appended to it in declension",
+   "why": "Same notion, same name: الحقيقي is 'true' by the glossary ('genuine' dropped), and the kind beneath is 'True sound masculine plural'."
+  }
+ ],
+ "note": "Re-read every English field of the six classifications. Left as exact: 'Sign type (vowel or letter)', 'vowels or letters as the signs', 'Declined by vowels / by letters', 'Declension class', 'Declined by vowels, by class', 'the four classes declined with vowels / letters', 'Singular noun', 'Broken plural', 'The six nouns', 'The five verbs', 'Class membership', 'True dual / True sound feminine plural / True sound masculine plural', 'Appended to the dual / … plural'. 'Imperfect verb with nothing attached to its end' stays: the notion is the absence of any attachment (pronoun or nūn), which is what the books' لم يتصل بآخره شيء says, so 'nothing' is the exact word there, not a vague noun for a nameable element. The three kind names 'X and what is appended to it' occur in the inflection outline only, so the rename raises no cross-outline naming conflict; the glossary row 'الحقيقي والملحق به -> True and what is appended to it' is outside this unit and untouched."
+}

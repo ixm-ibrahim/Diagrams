@@ -1,0 +1,71 @@
+{
+ "unit": "i-195",
+ "ok": false,
+ "reason": "The sorter's substance is right: the deletion rulings on the Subject are rulings of the bare subject. Every one with a definition restores a bare subject beside its predicate and no abrogator (فعمله لنفسه، هو دنف، هو صحيح، هو زيد، في ذمتي يمين، لا سيّ الذي هو زيد), and the books keep the deletion of an abrogator's noun as a separate, rare ruling in that abrogator's chapter: the same book 3284 states حذف-اسم-لا-نافيه-للجنس (لا عليك، وذلك نادر; placed on nahw:528), 9904 states حذف-اسم-لات, and nothing in the corpus lets the noun of كان be dropped on an indicator. So in these rulings المبتدأ means the bare kind, they are false of nahw:270 as a whole, and the user's principle puts them on nahw:269. But the move set cannot be applied as proposed, and that is why the unit is not ok. Four of the ten pushed ids are not free rulings: in hung.json they are same aliases of Ibn Hisham's deletion rules nested under the five-rules heading on the Subject (listed-جواز-حذفه-ان-دل-عليه-دليل = جواز-حذف-مبتدا; listed-وجوب-حذفه-في-اربعه-مواضع = وجوب-حذف-مبتدا; مخصوص-نعم-او-بئس and خبر-مشعر-بالقسم = two of its four nested cases), and those kept entries are not in this unit because the export lists only top-level rulings. A topic placement on an alias moves its label while the viewer folds it back into the kept card (build_viewer: an edge marked same is folded into the kept ruling), so nothing reaches the bare subject and the abrogator's noun keeps inheriting deletion through the heading. The six free pushes (the optional deletion with its three frequent positions, and لا سيما) are supported by their wording, but applied alone they split one ruling between two nodes: 11825 and 9904 on the bare subject, Ibn Hisham on the Subject. The package should move as one: apply the six, and by hand place جواز-حذف-مبتدا and وجوب-حذف-مبتدا (listed under missed; apply_inherit will refuse them as not in the unit, which is the signal to do it by hand) on nahw:269 as rules; their four cases travel with them, and the four aliases then fold into them without any further placement, since a same_as resolves to a kept entry anywhere beneath the owner and nahw:269 is beneath nahw:264. The five-rules heading stays on the Subject with the three rules that do hold for the abrogator's noun (the nominative pointer, definiteness, default precedence). The 24 stays are right: the licensers of an indefinite subject, the form rulings and the order rule either carry over to the noun of كان and إنّ or have no wording that settles them (مبتدا-ضمير-منفصل is in practice the bare subject's, since the pronoun attaches to كان and إنّ, but its definition is empty, so it stays), and the two pointer rulings on nahw:270 concern the noun of لا alone, whose narrower home is under النواسخ, not a kind of this division. The sorter's four dependency notes are sound; the second and third agree with unit i-194, where the deletion package was left on the Subject pending the user's whole-package decision: pushing it to nahw:269 is consistent with that, and whether it goes one step further to the subject with a predicate (nahw:266) once the sibling axis hangs beneath nahw:269 remains the user's call. No lift or merge was missed: nahw:269 carries nothing, so nothing is repeated across the kinds, and neither ruling on nahw:270 restates a Subject ruling.",
+ "moves": [
+  {
+   "ruling": "حذف-مبتدا-جوازا",
+   "ok": true,
+   "reason": "Supported by its wording. The ruling restores a bare subject beside its predicate with no abrogator (التقدير: فعمله لنفسه، وإساءته عليه، وهو دنف; 9904: هو صحيح). The deletion the books grant an abrogator's noun is a separate ruling in that abrogator's chapter, in the same book even (3284: حذف-اسم-لا-نافيه-للجنس, لا عليك, called rare and placed on nahw:528; 9904: حذف-اسم-لات), and no book lets the noun of كان be dropped on an indicator; so المبتدأ here is the bare subject and the ruling is false of nahw:270 as a whole. Caveat for applying it: its twin in Ibn Hisham's words, جواز-حذف-مبتدا (جواز حذفه إن دلَّ عليه دليلٌ), which the round-6 placement of this very entry says it merges with, is nested under the five-rules heading on nahw:264 and is not in this unit; pushed alone, this entry leaves that twin on the Subject, still inherited by the abrogator's noun. Apply it together with the hand placement under missed."
+  },
+  {
+   "ruling": "مواضع-كثره-حذف-مبتدا",
+   "ok": true,
+   "reason": "Supported as the specification of the optional deletion from the same book (11825): the positions where that deletion is frequent, each a predicate standing alone with a bare subject understood (كيف زيد؟ دنف; فلنفسه; after القول). It cannot hold more widely than the deletion whose positions it counts, so it goes where that goes, and nothing in its wording reaches an abrogator's noun. Same package caveat as the ruling it specifies."
+  },
+  {
+   "ruling": "listed-في-جواب-استفهام",
+   "ok": true,
+   "reason": "The first of the three positions. It has no wording of its own and follows its heading; in hung.json it is a flat edge of nahw:264 rather than a case nested under مواضع-كثره-حذف-مبتدا, so it needs its own move, which the sorter gave it."
+  },
+  {
+   "ruling": "listed-بعد-فاء-جواب",
+   "ok": true,
+   "reason": "The second of the three positions; no wording of its own, follows its heading, and as a flat edge of nahw:264 it needs its own move."
+  },
+  {
+   "ruling": "listed-بعد-قول",
+   "ok": true,
+   "reason": "The third of the three positions; no wording of its own, follows its heading, and as a flat edge of nahw:264 it needs its own move."
+  },
+  {
+   "ruling": "اسم-مرفوع-بعد-لا-سيما",
+   "ok": true,
+   "reason": "Supported by its wording: the nominative noun is the predicate of an obligatorily deleted subject, and the deleted word is the subject of the relative clause (9904: والتقدير ولا مثل الذي هو علي; 11825: لا سي الذي هو زيد), a bare subject with its predicate. The abrogator in the construction, لا, keeps its own noun (سيّ / مثل), so this is not a deletion of an abrogator's noun, and the objection that the construction contains لا does not touch the ruling. Same package caveat."
+  },
+  {
+   "ruling": "مخصوص-نعم-او-بئس",
+   "ok": false,
+   "reason": "Not supported as a move, though the content would allow one (التقدير هو زيد is a bare subject with its predicate). This id is not a free ruling: in hung.json it is a same alias of listed-ان-كان-خبر-مخصوصا-بالمدح-او-ذم-بعد-نعم-وبئس, the second of the four cases nested under Ibn Hisham's وجوب-حذف-مبتدا under the five-rules heading حكم-مبتدا on nahw:264, and that case is not in this unit. A topic placement to nahw:269 would carry the alias label while the viewer still folds it into that case (an edge marked same is folded into the kept card), so nothing reaches the bare subject and the case stays on the Subject, inherited by the abrogator's noun. The move that does the work is a hand push of وجوب-حذف-مبتدا with its four cases (under missed); this entry then follows by its fold and needs no placement."
+  },
+  {
+   "ruling": "خبر-مشعر-بالقسم",
+   "ok": false,
+   "reason": "Not supported as a move for the same reason: content fine (في ذمتي يمين is a bare subject with its predicate), but the id is a same alias of listed-ان-دل-عليه-جواب-قسم, the third case nested under وجوب-حذف-مبتدا on nahw:264, which is not in this unit. Pushing the alias moves a label that folds back into the case on the Subject. Hand push of وجوب-حذف-مبتدا instead; this entry follows by its fold."
+  },
+  {
+   "ruling": "listed-وجوب-حذفه-في-اربعه-مواضع",
+   "ok": false,
+   "reason": "Not supported as a move. Its own wording is a title (وجوب حذفه في أربعة مواضع) that settles no kind; the support the sorter cites is the content of the rule it aliases, وجوب-حذف-مبتدا (3284: وجوبُ حذفهِ وذلك في أربعةِ مواضعَ, with its four nested cases النعت المقطوع، مخصوص نعم وبئس، جواب القسم، المصدر النائب عن فعله, all bare constructions), and that rule is nested under حكم-مبتدا on nahw:264 and not in this unit. Pushing the alias would put an empty title on nahw:269, or fold it straight back, while the rule and its cases stay on the Subject. The right move is the hand push of وجوب-حذف-مبتدا (under missed); this entry keeps its fold."
+  },
+  {
+   "ruling": "listed-جواز-حذفه-ان-دل-عليه-دليل",
+   "ok": false,
+   "reason": "Not supported as a move, by the same mechanics: a same alias of جواز-حذف-مبتدا (3284: جواز حذفه إن دلَّ عليه دليلٌ), nested under حكم-مبتدا on nahw:264 and not in this unit, so the push moves nothing. On wording it is a title. Its general statement is defensibly the bare subject's: the one deletion the same book grants لا's noun (لا عليك) it states separately in لا's chapter and calls rare, which is why the rule under أحكام المبتدأ reads as the bare subject's; but the entry to move is the kept rule, by hand."
+  }
+ ],
+ "missed": [
+  {
+   "ruling": "جواز-حذف-مبتدا",
+   "action": "push",
+   "to": "nahw:269",
+   "why": "Ibn Hisham's statement of the optional deletion (3284: جواز حذفه إن دلَّ عليه دليلٌ), nested under the five-rules heading حكم-مبتدا on nahw:264. It is the kept entry of listed-جواز-حذفه-ان-دل-عليه-دليل and the rule the round-6 placement of حذف-مبتدا-جوازا says that entry merges with, so it must travel with the six accepted pushes or the ruling is split between the Subject and the bare subject and the abrogator's noun keeps inheriting it. It is not in this unit (the export lists top-level rulings only), so apply_inherit will refuse it; it needs a hand placement {how: topic, to: nahw:269, group: rule}. The heading stays on the Subject with وجوب-رفع-مبتدا (pointer), وجوب-كون-مبتدا-معرفه-او-نكره-مفيده and وجوب-تقديم-مبتدا, which do hold for the abrogator's noun."
+  },
+  {
+   "ruling": "وجوب-حذف-مبتدا",
+   "action": "push",
+   "to": "nahw:269",
+   "why": "Ibn Hisham's obligatory deletion in four positions (3284), nested under حكم-مبتدا on nahw:264; its four nested cases (النعت المقطوع، مخصوص نعم وبئس، جواب القسم، المصدر النائب عن فعله) are all bare-subject constructions and move with it, since cases stay with their ruling when it is placed. It is the kept entry of listed-وجوب-حذفه-في-اربعه-مواضع, مخصوص-نعم-او-بئس and خبر-مشعر-بالقسم, which then fold into it on nahw:269 without any placement of their own. Not in this unit; hand placement {how: topic, to: nahw:269, group: rule}."
+  }
+ ]
+}

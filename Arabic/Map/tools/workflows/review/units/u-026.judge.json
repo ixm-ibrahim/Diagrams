@@ -1,0 +1,81 @@
+{
+ "changes": [
+  {
+   "i": 1,
+   "ar": "المكبر",
+   "en_old": "Undiminished noun",
+   "en_new": "Non-diminutive noun",
+   "reason": "Rule 2 beats rule 3 here. 'Non-diminutive' is the scholarly gloss of mukabbar (Carter, Owens) that a student can look up, and it parses at sight as 'the noun that is not a diminutive', which is exactly what the student's teachers meant by 'the original word'. 'Undiminished' is a map coinage that the scholar warns an English reader takes in the everyday sense (not lessened in amount). 'Original noun' rejected: 'original' is the map's English for الأصلي (Original sign, Original preposition) and in ṣarf 'origin' is أصل, the underlying form, so it would mislead. 'Base noun' stays rejected (base = المنسوب إليه). 'Augmentative' never (it means the opposite). No collision in all-english.tsv; the heading 'Nouns by diminution' (المكبر والمصغر) is unaffected.",
+   "follow": []
+  },
+  {
+   "i": 17,
+   "ar": "تغير المنسوب إليه",
+   "en_old": "Changes to the base",
+   "en_new": "Changes to the base of the relative adjective",
+   "reason": "Both readers flagged bare 'base': the student could not tell which base without the Arabic, and the scholar notes 'base' is also the general morphological word for stem. The term المنسوب إليه is 'Base of the relative adjective' (entry 12, accepted by both), so its compound carries that full English, as rule 6 does for the doer compounds. The scholar's 'changes to the base noun' is rejected because it still does not say base of what. The subject-by-criterion heading 'Changed and unchanged bases of the relative adjective' for the same Arabic already carries the qualifier and can stand.",
+   "follow": []
+  },
+  {
+   "i": 18,
+   "ar": "ما لا يتغير عند النسب",
+   "en_old": "Bases left unchanged",
+   "en_new": "Nouns unchanged in forming the relative adjective",
+   "reason": "The Arabic is plain 'what does not change in nisba formation' (ما, not المنسوب إليه), and both readers independently wrote the same plain English for it (student: 'nouns that do not change when the nisba is formed'; scholar: 'nouns unchanged in forming the relative adjective'). Bare 'bases' leans on the map's own coinage for المنسوب إليه and the student could not read the heading without the Arabic. 'Forming the relative adjective' names the process in the map's own English (the process form recorded in entry 11's note). Parallel with entry 19. No collision.",
+   "follow": []
+  },
+  {
+   "i": 19,
+   "ar": "ما يتغير عند النسب",
+   "en_old": "Bases changed",
+   "en_new": "Nouns altered in forming the relative adjective",
+   "reason": "Same as entry 18: the student found 'Bases changed' too clipped to read without the Arabic, and the scholar also wanted it unclipped. 'Altered' is the scholar's word and keeps the parent 'Changes to the base...' from repeating 'changed'. Parallel with entry 18. No collision.",
+   "follow": []
+  },
+  {
+   "i": 31,
+   "ar": "تغييرات الكلمة لغير معنى",
+   "en_old": "Changes to the word not for a meaning",
+   "en_new": "Changes of form without change of meaning",
+   "reason": "Scholar: nonstandard; student: unfamiliar. 'Not for a meaning' is a calque of لغير معنى that neither reader could parse. The heading separates changes that carry meaning (derivation, inflection, diminutive, relative adjective) from those that do not (weak-letter change, substitution, assimilation, elision); 'changes of form without change of meaning' says that in the classic form/meaning (لفظ/معنى) contrast, is the scholar's own phrasing, and matches the student's 'changes in form only'. 'Sound changes' / 'phonetic changes' rejected: narrower than the heading, and 'sound' is the map's word for صحيح (sound-ending). The map's 'Augmentation for neither meaning nor ilḥāq' keeps the 'for a meaning' idiom for الزيادة لغير معنى, a different Arabic where 'for ilḥāq' anchors the reading, so it is not touched. Zero uses, nothing follows. No collision.",
+   "follow": []
+  }
+ ],
+ "kept": [
+  {"i": 2, "en": "Diminutive noun", "reason": "Student known, scholar standard (Wright I §269, Haywood & Nahmad, Ryding)."},
+  {"i": 3, "en": "Diminutive", "reason": "Rule 1: every English grammar heads the chapter 'The Diminutive'. The note's 'diminutive formation' for process headings stands as the disambiguator the scholar also names."},
+  {"i": 4, "en": "Diminutive patterns", "reason": "Both standard; 'pattern' is the modern word for بناء/وزن (Ryding, BCG). Housekeeping under rule 4: all-english.tsv also lists 'Patterns of the diminutive' for the same Arabic أبنية المصغر; that row should read 'Diminutive patterns' too."},
+  {"i": 5, "en": "fuʿayl", "reason": "Pattern name, transliterated by rule 3; both readers standard."},
+  {"i": 6, "en": "fuʿayʿil", "reason": "Pattern name, transliterated by rule 3; both readers standard."},
+  {"i": 7, "en": "fuʿayʿīl", "reason": "Pattern name, transliterated by rule 3; both readers standard."},
+  {"i": 8, "en": "Regular diminutive", "reason": "The student's own first choice for qiyāsī and the scholar's; pairs with 'Irregular diminutives' (10)."},
+  {"i": 9, "en": "Diminutive by apocopation", "reason": "To the student who learned 'truncation/clipping': الترخيم is 'apocopation' across the whole map (Apocopation, Apocopated vocative, Elision by apocopation), it is Wright's term (rule 2) that can be looked up, and the vocative heading already glosses it 'clipping of the ending (apocopation)', so it is learned once there and carries here. 'Truncation' here alone would break rule 4, and a map-wide change is outside this unit and not needed. The scholar's tighter 'Apocopated diminutive' is not clearly better for the student (rule 5), so the current form stays."},
+  {"i": 10, "en": "Irregular diminutives", "reason": "Both standard; pairs with 'Regular diminutive' (8)."},
+  {"i": 11, "en": "Relative adjective", "reason": "Rule 1: Wright I §249, Haywood & Nahmad, Ryding and BCG all say 'relative adjective (nisba)'; the student knows it. 'nisba' is not adopted as the name because rule 3 keeps transliteration for words with no English; the '(الصرف)' tag keeps it apart from النسبة in تمييز النسبة, whose English is 'Relation'."},
+  {"i": 12, "en": "Base of the relative adjective", "reason": "No settled English (Wright: 'the noun from which it is derived'). The student says the qualifier 'of the relative adjective' makes it readable, and the scholar accepts it. 'Original noun' rejected: 'original' is الأصلي in the map and 'origin' is أصل in ṣarf. The bare 'base' problem is fixed in entries 17-19, not here."},
+  {"i": 13, "en": "yāʾ of relation", "reason": "Student known, scholar acceptable (Wright: 'the termination -iyy, ياء النسب'). 'Nisba yāʾ' / 'nisba suffix' would introduce a transliteration where the map's English for النسب exists (rule 3). 'Relation' here renders the same Arabic word النسبة as in 'Specifier of a relation'; a suffix and a sentence relation are not confusable (rule 4)."},
+  {"i": 14, "en": "Relative adjective with the yāʾ of relation", "reason": "Descriptive heading, known to the student, consistent with entry 13."},
+  {"i": 15, "en": "Relative adjective without the yāʾ", "reason": "Descriptive and correct (Wright §250 rem.); the example patterns (تامر، لابن، نجّار) belong in the node text, not the name."},
+  {"i": 16, "en": "Forms of the relative adjective", "reason": "صيغ = forms (as in 'Meanings of the augmented forms', صيغ الزوائد) and أبنية = patterns (entry 4) are kept apart on purpose; both readers accept."},
+  {"i": 20, "en": "Rules of the relative adjective", "reason": "Both accept; the scholar's 'rules of nisba formation' adds only what the parent node already shows."},
+  {"i": 21, "en": "Ending in the feminine tāʾ", "reason": "Both standard; 'Feminine tāʾ' = تاء التأنيث across the map (Pause on the feminine tāʾ). The student's bracketed 'tāʾ marbūṭa' is a gloss for the node text, not a change of name."},
+  {"i": 22, "en": "Relative adjective of the shortened noun", "reason": "'Shortened noun' is Wright's and the map's English for المقصور everywhere (Shortened noun, Dual of the shortened noun, Pause on the shortened noun). The student read 'of' as 'formed from' without trouble, so the scholar's 'from' is not clearly better for the student (rule 5). A bracketed maqṣūr belongs in the node text."},
+  {"i": 23, "en": "Relative adjective of the defective noun", "reason": "Wright's standard term for المنقوص, the student's usual one; 'noun' is kept so it stays apart from 'Defective verb' (الناقص). Same 'of' decision as 22."},
+  {"i": 24, "en": "Relative adjective of the extended noun", "reason": "'Extended noun' is the map's English for الممدود everywhere (Extended noun, Extended alif, Dual of the extended noun); student known, scholar acceptable. Same 'of' decision as 22."},
+  {"i": 25, "en": "Containing a doubled yāʾ", "reason": "Both standard; follows the Arabic فيه. The scholar's 'ending in' is more exact but not clearly better for the student (rule 5)."},
+  {"i": 26, "en": "faʿīla", "reason": "Pattern name, transliterated by rule 3; -a ending consistent with 27."},
+  {"i": 27, "en": "fuʿayla", "reason": "Pattern name, transliterated by rule 3; consistent with 5 and 26."},
+  {"i": 28, "en": "Noun with an elided third radical", "reason": "To the student who learned 'dropped/deleted': the map says elision/elided for حذف everywhere (Elision, Compensated elision, Noun with an elided final radical, Weak-letter change by elision), it is Wright's word (rule 2), and it is learned once at الحذف. 'Dropped' here alone would break rule 4. The scholar marks it standard and praises 'third radical' for lām."},
+  {"i": 29, "en": "Ending in wāw or yāʾ after an alif", "reason": "Descriptive, exact, known to both."},
+  {"i": 30, "en": "Ending in wāw or yāʾ after a quiescent letter", "reason": "'Quiescent' is the map's English for ساكن everywhere (Quiescent, Quiescent nūn, Meeting of two quiescents) and Wright's; the student recognised it. Rule 4 keeps one word for sākin; changing it is a map-wide matter, not this unit's."},
+  {"i": 32, "en": "Changes to the letters", "reason": "Plain English the student reads without the Arabic; scholar acceptable."},
+  {"i": 33, "en": "Changes in pronunciation", "reason": "Plain English the student reads without the Arabic; scholar acceptable."},
+  {"i": 34, "en": "Weak-letter change", "reason": "Student recognises it, scholar calls it a clean honest gloss where no settled English exists. The bracketed 'iʿlāl' the student wants is a gloss for the node text; rule 3 keeps transliteration out of the name where English exists. Stays distinct from 'Letter substitution' (إبدال) and 'Assimilation' (إدغام)."},
+  {"i": 35, "en": "Kinds of weak-letter change", "reason": "Consistent with 34; both accept."},
+  {"i": 36, "en": "Weak-letter change by conversion", "reason": "Student known, scholar acceptable (Wright: 'converted into'). 'Conversion' = القلب (في الإعلال) in the map; 'substitution' is إبدال and 'Metathesis' is القلب المكاني, so no collision."},
+  {"i": 37, "en": "Weak-letter change by quiescence", "reason": "To the student who learned 'by sukūn': the map splits السكون into 'sukūn' for the written sign and 'Quiescence' for the state (Quiescent, Meeting of two quiescents); إسكان is making the letter quiescent, so 'by quiescence' is the right side of that split, and 'by sukūn' would name the sign. Wright's term; scholar acceptable; consistent with 30 and 38."},
+  {"i": 38, "en": "Making quiescent", "reason": "Wright's 'to make quiescent'; same split as 37; the note's 'quiescence' in the pause-mode list matches. Student can work it out and it is consistent with 37."},
+  {"i": 39, "en": "Vowel transfer", "reason": "Both standard; 'vowel' keeps it apart from 'Transferred proper noun' (العلم المنقول) and 'Transferred specifier'."},
+  {"i": 40, "en": "Weak-letter change by elision", "reason": "Both standard; 'elision' = الحذف across the map and consistent with 28."}
+ ]
+}

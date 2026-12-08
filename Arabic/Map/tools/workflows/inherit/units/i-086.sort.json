@@ -1,0 +1,39 @@
+{
+ "unit": "i-086",
+ "owner": "sarf:166",
+ "moves": [
+  {
+   "ruling": "اسماء-نادره",
+   "from": "sarf:205",
+   "to": "sarf:184",
+   "action": "move",
+   "why": "Its wording says that nothing is preserved for rare nouns to be referred back to: they are not taken from another word, which is the definition of the non-derived noun (ما لم يؤخذ من غيره). It is one item of the books' list of what derivation does not reach, and it is true of no derived noun; on the non-derived noun it reads as one of the classes of primitive nouns with the reason it is primitive."
+  },
+  {
+   "ruling": "لغات-متداخله",
+   "from": "sarf:205",
+   "to": "sarf:184",
+   "action": "move",
+   "why": "Its wording says that neither sense of جَوْن (black, white) can be referred back to the other, so the word is derived in neither sense: a statement that a noun has no origin belongs with the non-derived noun, not with the derived noun. It comes from the same list of what derivation does not reach as the rare and five-letter nouns."
+  },
+  {
+   "ruling": "اسماء-خماسيه",
+   "from": "sarf:205",
+   "to": "sarf:184",
+   "action": "move",
+   "why": "Its wording says no verb is conjugated from a five-letter noun and so it has no verbal noun, hence no origin to be taken from: the five-letter noun is outside derivation. That is false of every derived noun and true of the five-letter noun as a class of the non-derived noun, so it goes to the non-derived noun."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The five-letter-noun ruling ties this classification to the bare/augmented axis of the same node: the bare five-letter noun (a kind under the letter-count division of the bare noun) is non-derived in every case, so a derived noun only ever has a three- or four-letter root. If the non-derived noun is ever divided by letter count, that ruling belongs beneath its five-letter kind."
+  },
+  {
+   "note": "The three pronoun rulings on the derived noun (the governing derivative, the non-governing derivatives, making the pronoun overt) presuppose a split of the derived noun by whether it runs the course of its verb: participles, assimilated adjective and elative on one side, instrument and time/place nouns on the other. The first and third hold only for the verb-like kind and the second only for the other, so they would sit beneath that split if the derived noun is divided that way. They are also rulings of syntax (a descriptive carrying a pronoun) and are shown in full in the syntax outline."
+  },
+  {
+   "note": "The nine 'two consistent meanings' criteria are rules of the process of derivation (which of two possible origins a word is referred back to), housed on the derived noun's page because the page holds the process. They lean on the non-derived noun's own split into entity noun and meaning noun: the verbal noun is the more established origin because so much is derived from it, and a substance (entity) is preferred over an accident (meaning) as the origin. So they only make sense once the verbal noun is placed inside the primitive as its noun of meaning, as this division's criterion states."
+  }
+ ],
+ "stays": 13
+}

@@ -1,0 +1,766 @@
+{
+ "unit": "d-008",
+ "divisions": [
+  {
+   "id": "nahw:290",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Role in building the sentence > Non-essential element > Object > Direct object > Explicitness",
+   "node": {
+    "id": "nahw:290",
+    "en": "Non-explicit direct object",
+    "ar": "المفعول به غير الصريح",
+    "type": "kind",
+    "page": "The object not reached directly: through a preposition, or a clause standing as object (3284); its kinds are the axis below."
+   },
+   "above": {
+    "id": "nahw:288",
+    "en": "Explicitness",
+    "ar": "الصريح وغير الصريح",
+    "type": "axis",
+    "page": "3284: «المتعدي بنفسه … ومفعوله يسمى صريحا»; «المفعول به غير الصريح: مجرور لفظا بحرف الجر، منصوب محلا على أنه مفعول به غير صريح»."
+   },
+   "division": {
+    "en": "Form",
+    "ar": "أقسام المفعول غير الصريح",
+    "question_en": "Non-explicit direct objects by kind",
+    "criterion_en": "By kind: a clause read as a verbal noun after a verbal-noun particle, a clause read as a single word, or a prepositional phrase",
+    "criterion_ar": "باعتبار نوعه: مؤول بمصدر بعد حرف مصدري، أو جملة مؤولة بمفرد، أو جار ومجرور",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:292",
+     "en": "Clause read as a verbal noun",
+     "ar": "المصدر المؤول",
+     "type": "kind",
+     "page": "أريد أن تجتهد = اجتهادَك: the clause after أنْ، أنّ، ما، كي … standing as object."
+    },
+    {
+     "id": "nahw:293",
+     "en": "Clause read as a single word",
+     "ar": "الجملة المؤولة بمفرد",
+     "type": "kind",
+     "page": "ظننتك تجتهد، قال: إني عبد الله (مقول القول): the clause in the object's place without a verbal-noun particle."
+    },
+    {
+     "id": "nahw:294",
+     "en": "Prepositional phrase as direct object",
+     "ar": "الجار والمجرور الواقع مفعولا به",
+     "type": "kind",
+     "page": "مررت بزيد: the object reached through a preposition (المتعدي بغيره)."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:307",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Role in building the sentence > Non-essential element > Object",
+   "node": {
+    "id": "nahw:307",
+    "en": "Object of purpose",
+    "ar": "المفعول له",
+    "type": "kind",
+    "page": "The verbal noun giving the reason; its five conditions; when it is governed by a preposition instead; its three states and their case preferences are the axis below."
+   },
+   "above": {
+    "id": "nahw:285",
+    "en": "Object",
+    "ar": "المفعولات",
+    "type": "kind",
+    "page": "The five objects (11376, 356, 9904, 121373)."
+   },
+   "division": {
+    "en": "Article and annexation",
+    "ar": "أحوال المفعول له",
+    "question_en": "Objects of purpose by bareness, the article and annexation",
+    "criterion_en": "By whether the verbal noun is without the article or annexation, carries the article, or is annexed",
+    "criterion_ar": "باعتبار التجرد من أل والإضافة، أو الاقتران بأل، أو الإضافة",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:309",
+     "en": "Object of purpose without the article or annexation",
+     "ar": "المفعول له المجرد من أل والإضافة",
+     "type": "kind",
+     "page": "جئت رغبةً في العلم: the usual, mostly accusative state."
+    },
+    {
+     "id": "nahw:310",
+     "en": "Object of purpose with the article",
+     "ar": "المفعول له المقترن بأل",
+     "type": "kind",
+     "page": "جئت للرغبةِ في العلم: mostly with a preposition; the merged id listed-مقترن-بال is carried by فاعل نعم وبئس المقترن بأل (its first home) and belongs here too."
+    },
+    {
+     "id": "nahw:311",
+     "en": "Annexed object of purpose",
+     "ar": "المفعول له المضاف",
+     "type": "kind",
+     "page": "جئت رغبةَ العلم / لرغبةِ العلم: both constructions equally; the merged id listed-مضاف is carried by المنادى المضاف."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:314",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Role in building the sentence > Non-essential element > Object > Adverbial object (adverb of time or place) > Setting (time or place)",
+   "node": {
+    "id": "nahw:314",
+    "en": "Adverb of time",
+    "ar": "ظرف الزمان",
+    "type": "kind",
+    "page": "Any time-noun may be adverbial (المبهم والمختص alike); its vagueness is the axis below."
+   },
+   "above": {
+    "id": "nahw:313",
+    "en": "Setting (time or place)",
+    "ar": "ظرف الزمان والمكان",
+    "type": "axis",
+    "page": ""
+   },
+   "division": {
+    "en": "Vagueness",
+    "ar": "ظرف الزمان المبهم والمختص",
+    "question_en": "Time-adverbs by vagueness",
+    "criterion_en": "By being vague or specified (timed)",
+    "criterion_ar": "باعتبار الإبهام والاختصاص (التوقيت)",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:316",
+     "en": "Vague adverb of time",
+     "ar": "ظرف الزمان المبهم",
+     "type": "kind",
+     "page": "ما دل على زمن غير مقدر (وقت، حين، زمن) and does not answer متى or كم; includes the time-nouns annexed to clauses (إذ، إذا، حين …)."
+    },
+    {
+     "id": "nahw:317",
+     "en": "Specific adverb of time",
+     "ar": "ظرف الزمان المختص (المؤقت)",
+     "type": "kind",
+     "page": "ما دل على زمن مقدر: by annexation (يوم الجمعة), by description (يوما طويلا) or by number (يومين: المعدود)."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:318",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Role in building the sentence > Non-essential element > Object > Adverbial object (adverb of time or place) > Setting (time or place)",
+   "node": {
+    "id": "nahw:318",
+    "en": "Adverb of place",
+    "ar": "ظرف المكان",
+    "type": "kind",
+    "page": "Only the vague (الجهات، المقادير) or what shares the verb's root may be adverbial."
+   },
+   "above": {
+    "id": "nahw:313",
+    "en": "Setting (time or place)",
+    "ar": "ظرف الزمان والمكان",
+    "type": "axis",
+    "page": ""
+   },
+   "division": {
+    "en": "Vagueness",
+    "ar": "ظرف المكان المبهم والمحدود",
+    "question_en": "Place-adverbs by vagueness",
+    "criterion_en": "by whether the place has bounds",
+    "criterion_ar": "باعتبار الإبهام",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:320",
+     "en": "Vague adverb of place",
+     "ar": "ظرف المكان المبهم",
+     "type": "kind",
+     "page": "الجهات الست وما شابهها والمقادير."
+    },
+    {
+     "id": "nahw:321",
+     "en": "Bounded adverb of place",
+     "ar": "ظرف المكان المختص (المحدود)",
+     "type": "kind",
+     "page": "Takes في, not the accusative."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:361",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Role in building the sentence > Non-essential element",
+   "node": {
+    "id": "nahw:361",
+    "en": "Specifier",
+    "ar": "التمييز",
+    "type": "kind",
+    "page": "An indefinite noun that removes the vagueness of a word or of a predication."
+   },
+   "above": {
+    "id": "nahw:283",
+    "en": "Non-essential element",
+    "ar": "الفضلة",
+    "type": "kind",
+    "page": "3284: «الفضلة هي اسم يذكر لتتميم معنى الجملة، وليس أحد ركنيها … وحكمها أنها منصوبة دائما حيثما وقعت» (restricted to the accusative); 121373 uses the wider sense (what can be dispensed with) and orders nine فضلات: المفعول به، المنادى، المطلق، له، فيه، معه، الحال، التمييز، المستثنى. The prepositional "
+   },
+   "division": {
+    "en": "What is specified",
+    "ar": "أنواع التمييز",
+    "question_en": "Specifiers by what they clarify",
+    "criterion_en": "by clarifying a word or a predication",
+    "criterion_ar": "باعتبار ما يرفعه من إبهام اسم أو إجمال نسبة",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:363",
+     "en": "Specifier of an entity",
+     "ar": "تمييز الذات (المفرد)",
+     "type": "kind",
+     "page": "The specifier that clears the vagueness of a word (عشرون درهماً، رطلٌ زيتاً); the specified word (المميَّز) is one of four classes, listed below; the numeral itself is under الاسم → أسماء العدد."
+    },
+    {
+     "id": "nahw:378",
+     "en": "Specifier of a relation",
+     "ar": "تمييز النسبة (الجملة)",
+     "type": "kind",
+     "page": "المحول (عن الفاعل أو المفعول أو المبتدأ) and غير المحول (after أفعل التفضيل and التعجب) are a rule-list on this page."
+    }
+   ],
+   "twins": [
+    {
+     "id": "irab:154",
+     "outline": "inflection",
+     "node_en": "Specifier",
+     "kinds_en": [
+      "Specifier of an entity",
+      "Specifier of a relation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nahw:363",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Role in building the sentence > Non-essential element > Specifier",
+   "node": {
+    "id": "nahw:363",
+    "en": "Specifier of an entity",
+    "ar": "تمييز الذات (المفرد)",
+    "type": "kind",
+    "page": "The specifier that clears the vagueness of a word (عشرون درهماً، رطلٌ زيتاً); the specified word (المميَّز) is one of four classes, listed below; the numeral itself is under الاسم → أسماء العدد."
+   },
+   "above": {
+    "id": "nahw:361",
+    "en": "Specifier",
+    "ar": "التمييز",
+    "type": "kind",
+    "page": "An indefinite noun that removes the vagueness of a word or of a predication."
+   },
+   "division": {
+    "en": "Kind of word specified",
+    "ar": "أقسام تمييز الذات",
+    "question_en": "Specifiers of a word by the kind of word specified",
+    "criterion_en": "by the specified word: a numeral, a measure, what resembles a measure, what is treated like a measure, or what is made of a material",
+    "criterion_ar": "باعتبار المميَّز: العدد أو المقدار أو ما يشبه المقدار أو ما أجري مجرى المقادير أو ما كان فرعا للتمييز",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:365",
+     "en": "The numeral and its specifier",
+     "ar": "العدد (تمييز العدد)",
+     "type": "kind",
+     "page": "The numeral (اسم العدد): its specifier (تمييز العدد: singular genitive after 3–10, singular accusative after 11–99, singular genitive after 100 and 1000), its gender agreement, its definiteness, the a"
+    },
+    {
+     "id": "nahw:374",
+     "en": "Specifier of a measure",
+     "ar": "تمييز المقدار",
+     "type": "kind",
+     "page": "The specified word is a measure: area, capacity or weight (المساحة والكيل والوزن)."
+    },
+    {
+     "id": "nahw:375",
+     "en": "Specifier of what resembles a measure",
+     "ar": "تمييز ما يشبه المقدار",
+     "type": "kind",
+     "page": "What resembles a measure (مثل، غير، quantities such as قدر، نحو)."
+    },
+    {
+     "id": "nahw:376",
+     "en": "Specifier of what is treated as a measure",
+     "ar": "تمييز ما أجري مجرى المقادير",
+     "type": "kind",
+     "page": "Containers and the like used as measures (3284)."
+    },
+    {
+     "id": "nahw:377",
+     "en": "Specifier of what is made of a material",
+     "ar": "تمييز ما كان فرعاً للتمييز",
+     "type": "kind",
+     "page": "The specified word is of the same material as the specifier (خاتم حديدا) (3284)."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:365",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Role in building the sentence > Non-essential element > Specifier > Specifier of an entity",
+   "node": {
+    "id": "nahw:365",
+    "en": "The numeral and its specifier",
+    "ar": "العدد (تمييز العدد)",
+    "type": "kind",
+    "page": "The numeral (اسم العدد): its specifier (تمييز العدد: singular genitive after 3–10, singular accusative after 11–99, singular genitive after 100 and 1000), its gender agreement, its definiteness, the annexed numeral (العدد المضاف). Housed under تمييز الذات because the books (3284, 11825) make العدد the first class of المميَّز; it is also a noun class (10 books)."
+   },
+   "above": {
+    "id": "nahw:363",
+    "en": "Specifier of an entity",
+    "ar": "تمييز الذات (المفرد)",
+    "type": "kind",
+    "page": "The specifier that clears the vagueness of a word (عشرون درهماً، رطلٌ زيتاً); the specified word (المميَّز) is one of four classes, listed below; the numeral itself is under الاسم → أسماء العدد."
+   },
+   "division": {
+    "en": "Numeral explicitness",
+    "ar": "العدد الصريح والمبهم",
+    "question_en": "Numerals by being explicit or allusive",
+    "criterion_en": "by stating the number explicitly or alluding to it (كم، كأين، كذا)",
+    "criterion_ar": "باعتبار التصريح بالعدد أو الكناية عنه",
+    "inferred": true
+   },
+   "kinds": [
+    {
+     "id": "nahw:367",
+     "en": "Explicit numeral",
+     "ar": "العدد الصريح",
+     "type": "kind",
+     "page": "The numeral that names the number (واحد … ألف); classified below by composition."
+    },
+    {
+     "id": "nahw:373",
+     "en": "Allusive nouns of number",
+     "ar": "كنايات العدد (العدد المبهم)",
+     "type": "list",
+     "page": "Allusions to number (كم الخبرية، كأيّن، كذا; كم الاستفهامية shares the lexeme and is also an interrogative noun, listed there with a note); 9904/356 treat them after باب العدد."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:367",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Role in building the sentence > Non-essential element > Specifier > Specifier of an entity > The numeral and its specifier",
+   "node": {
+    "id": "nahw:367",
+    "en": "Explicit numeral",
+    "ar": "العدد الصريح",
+    "type": "kind",
+    "page": "The numeral that names the number (واحد … ألف); classified below by composition."
+   },
+   "above": {
+    "id": "nahw:365",
+    "en": "The numeral and its specifier",
+    "ar": "العدد (تمييز العدد)",
+    "type": "kind",
+    "page": "The numeral (اسم العدد): its specifier (تمييز العدد: singular genitive after 3–10, singular accusative after 11–99, singular genitive after 100 and 1000), its gender agreement, its definiteness, the annexed numeral (العدد المضاف). Housed under تمييز الذات because the books (3284, 11825) make العدد t"
+   },
+   "division": {
+    "en": "Numeral composition",
+    "ar": "أقسام العدد الصريح",
+    "question_en": "Numerals by composition",
+    "criterion_en": "by how the numeral is built",
+    "criterion_ar": "باعتبار التركيب",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:369",
+     "en": "Single-word numeral",
+     "ar": "العدد المفرد",
+     "type": "kind",
+     "page": "The simple numeral (1–10 and 100, 1000): no separate index id; the annexed numeral (العدد المضاف: 3–10, 100, 1000 annexed to the specified noun) is a page section on the العدد node."
+    },
+    {
+     "id": "nahw:370",
+     "en": "Compound numeral",
+     "ar": "العدد المركب",
+     "type": "kind",
+     "page": "أحد عشر to تسعة عشر; built on fatḥa."
+    },
+    {
+     "id": "nahw:371",
+     "en": "Tens",
+     "ar": "ألفاظ العقود",
+     "type": "kind",
+     "page": "عشرون to تسعون; declined like the sound plural."
+    },
+    {
+     "id": "nahw:372",
+     "en": "Coordinated numeral",
+     "ar": "العدد المعطوف",
+     "type": "kind",
+     "page": "واحد وعشرون etc."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:378",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Role in building the sentence > Non-essential element > Specifier",
+   "node": {
+    "id": "nahw:378",
+    "en": "Specifier of a relation",
+    "ar": "تمييز النسبة (الجملة)",
+    "type": "kind",
+    "page": "المحول (عن الفاعل أو المفعول أو المبتدأ) and غير المحول (after أفعل التفضيل and التعجب) are a rule-list on this page."
+   },
+   "above": {
+    "id": "nahw:361",
+    "en": "Specifier",
+    "ar": "التمييز",
+    "type": "kind",
+    "page": "An indefinite noun that removes the vagueness of a word or of a predication."
+   },
+   "division": {
+    "en": "Transfer from a sentence part",
+    "ar": "التمييز المحوَّل وغير المحوَّل",
+    "question_en": "Specifiers of a predication by transfer",
+    "criterion_en": "by whether the specifier was transferred from a doer, object or subject, or not",
+    "criterion_ar": "باعتبار التحويل عن الفاعل أو المفعول أو المبتدأ",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:380",
+     "en": "Transferred specifier",
+     "ar": "تمييز النسبة المحوَّل",
+     "type": "kind",
+     "page": "Transferred from the doer (طاب زيدٌ نفساً), the object (فجرنا الأرض عيوناً) or the subject (أنا أكثر منك مالاً)."
+    },
+    {
+     "id": "nahw:381",
+     "en": "Untransferred specifier",
+     "ar": "تمييز النسبة غير المحوَّل",
+     "type": "kind",
+     "page": "امتلأ الإناء ماءً: not transferred from any part."
+    }
+   ],
+   "twins": [
+    {
+     "id": "irab:157",
+     "outline": "inflection",
+     "node_en": "Specifier of a relation",
+     "kinds_en": [
+      "Transferred specifier",
+      "Untransferred specifier"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nahw:398",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Role in building the sentence",
+   "node": {
+    "id": "nahw:398",
+    "en": "Function word",
+    "ar": "الأداة",
+    "type": "kind",
+    "page": "3284's fourth part of الكلمة الإعرابية: «الأداة كلمة تكون رابطة بين جزءي الجملة، أو بينهما وبين الفضلة، أو بين جملتين». The books classify the tools by their meaning across noun and particle (9904/10018 name the families); each kind refers to the noun and particle nodes for the individual words. Page section الأدوات الكثيرة المعاني: the lexemes with several uses (ما: موصولة/استفهامية/شرطية/نكرة/تع"
+   },
+   "above": {
+    "id": "nahw:252",
+    "en": "Role in building the sentence",
+    "ar": "العمدة والفضلة والأداة",
+    "type": "axis",
+    "page": "3284: «الكلمة الإعرابية أربعة أقسام مسند، ومسند إليه، وفضلة وأداة» and «ويسمى كل منهما عمدة، لأنه ركن الكلام»; 121373 orders its chapters العمد / الفضلات. The follower (التابع) is not a place in the predication (a تابع of a مسند إليه shares its standing), so the books' باب التوابع is hung on a secon"
+   },
+   "division": {
+    "en": "Meaning",
+    "ar": "أقسام الأدوات",
+    "question_en": "Tools by meaning",
+    "criterion_en": "by what the tool brings: interrogation, condition, negation, exception, calling, request",
+    "criterion_ar": "باعتبار ما تفيده الأداة من استفهام أو شرط أو نفي أو استثناء أو نداء أو طلب",
+    "inferred": true
+   },
+   "kinds": [
+    {
+     "id": "nahw:400",
+     "en": "Interrogative words",
+     "ar": "أدوات الاستفهام",
+     "type": "kind",
+     "page": "The two particles (الهمزة، هل) and the interrogative nouns; 10018 classifies them by what is asked about. The words themselves are under حرفا الاستفهام and أسماء الاستفهام. The two interrogative parti"
+    },
+    {
+     "id": "nahw:402",
+     "en": "Conditional words",
+     "ar": "أدوات الشرط",
+     "type": "kind",
+     "page": "The words that tie a condition to its answer (3284: thirteen jussive ones; 10018 adds the non-jussive لو، لولا، لوما، لمّا، كلما، إذا، أما). The conditional sentence is under الكلام; the mood of the v"
+    },
+    {
+     "id": "nahw:411",
+     "en": "Negation words",
+     "ar": "أدوات النفي",
+     "type": "kind",
+     "page": "The words that negate: the particles (ما، لا، إنْ، لات; لم، لمّا، لن) under أحرف النفي, the verb ليس, the noun غير; the negated sentence is under الكلام غير الموجب → النفي. No index id of its own."
+    },
+    {
+     "id": "nahw:412",
+     "en": "Exception words",
+     "ar": "أدوات الاستثناء",
+     "type": "kind",
+     "page": "3284: «وللاستثناء ثماني أدوات، وهي إلا وغير وسوى وخلا وعدا وحاشا وليس ولا يكون»; the excepted noun is under الفضلة → الاستثناء."
+    },
+    {
+     "id": "nahw:418",
+     "en": "Vocative words",
+     "ar": "أدوات النداء",
+     "type": "kind",
+     "page": "The vocative particles (يا، أيا، هيا، أي، الهمزة، وا); housed as particles under حروف النداء, referred here as tools."
+    },
+    {
+     "id": "nahw:419",
+     "en": "Request words",
+     "ar": "أدوات الطلب",
+     "type": "kind",
+     "page": "The words that make a request: لام الأمر، لا الناهية، أدوات الاستفهام، أدوات العرض والتحضيض، أدوات التمني; the request kinds are under الطلب."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:412",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Role in building the sentence > Function word",
+   "node": {
+    "id": "nahw:412",
+    "en": "Exception words",
+    "ar": "أدوات الاستثناء",
+    "type": "kind",
+    "page": "3284: «وللاستثناء ثماني أدوات، وهي إلا وغير وسوى وخلا وعدا وحاشا وليس ولا يكون»; the excepted noun is under الفضلة → الاستثناء."
+   },
+   "above": {
+    "id": "nahw:398",
+    "en": "Function word",
+    "ar": "الأداة",
+    "type": "kind",
+    "page": "3284's fourth part of الكلمة الإعرابية: «الأداة كلمة تكون رابطة بين جزءي الجملة، أو بينهما وبين الفضلة، أو بين جملتين». The books classify the tools by their meaning across noun and particle (9904/10018 name the families); each kind refers to the noun and particle nodes for the individual words. Pag"
+   },
+   "division": {
+    "en": "Part of speech",
+    "ar": "أقسام أدوات الاستثناء",
+    "question_en": "Exception tools by word class",
+    "criterion_en": "by word class: particle, noun, verb, or verb-or-preposition",
+    "criterion_ar": "باعتبار نوع الكلمة: حرف أو اسم أو فعل أو ما يكون فعلا وحرفا",
+    "inferred": true
+   },
+   "kinds": [
+    {
+     "id": "nahw:414",
+     "en": "illā",
+     "ar": "إلا",
+     "type": "list",
+     "page": "إلا, the mother of the tools."
+    },
+    {
+     "id": "nahw:415",
+     "en": "ghayr and siwā",
+     "ar": "غير وسوى",
+     "type": "list",
+     "page": "غير وسوى, declined with the case إلا would give the excepted noun."
+    },
+    {
+     "id": "nahw:416",
+     "en": "laysa and lā yakūnu",
+     "ar": "ليس ولا يكون",
+     "type": "list",
+     "page": "The two defective verbs used for exception."
+    },
+    {
+     "id": "nahw:417",
+     "en": "khalā, ʿadā and ḥāshā",
+     "ar": "خلا وعدا وحاشا",
+     "type": "list",
+     "page": "Past verbs carrying the meaning of إلا, or prepositions, with ما المصدرية fixing the verbal reading."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:422",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Inflectional dependence",
+   "node": {
+    "id": "nahw:422",
+    "en": "Follower",
+    "ar": "التابع",
+    "type": "kind",
+    "page": "The word that shares its inflection with a preceding word and has no role of its own in predication; the five kinds are the books' التوابع. The sharing of inflection is the inflection outline's; what each follower adds to the meaning is here."
+   },
+   "above": {
+    "id": "nahw:420",
+    "en": "Inflectional dependence",
+    "ar": "التابع والمتبوع",
+    "type": "axis",
+    "page": "Inferred from the books' definition of التابع («ما يتبع ما قبله في الإعراب»); the books treat التوابع as a separate باب after the functions. A follower can itself stand in a pillar's or a complement's place (تابع المرفوع، تابع المنصوب), which is why it is not a kind on the function axis."
+   },
+   "division": {
+    "en": "Relation to the word it follows",
+    "ar": "أنواع التوابع",
+    "question_en": "Followers by kind",
+    "criterion_en": "by what the follower adds to its followed word: describing it, emphasising it, clarifying it, sharing another word with it, or substituting for it",
+    "criterion_ar": "باعتبار ما يفيده التابع في متبوعه: بيان صفته أو توكيده أو بيانه أو تشريك غيره معه أو إبداله منه",
+    "inferred": true
+   },
+   "kinds": [
+    {
+     "id": "nahw:424",
+     "en": "Adjective",
+     "ar": "النعت",
+     "type": "kind",
+     "page": "The follower that describes its followed word or what relates to it; النعت بالجملة وشبه الجملة, قطع النعت, أغراض النعت are on this page. The primitive noun interpreted as derived (الاسم الجامد المتضمن"
+    },
+    {
+     "id": "nahw:432",
+     "en": "Emphasis",
+     "ar": "التوكيد",
+     "type": "kind",
+     "page": "The follower that removes a suspicion of figurative sense or of non-totality, or repeats the followed word (3284, 9904, 11825)."
+    },
+    {
+     "id": "nahw:439",
+     "en": "Explicative apposition",
+     "ar": "عطف البيان",
+     "type": "kind",
+     "page": "Clarifies a definite, specifies an indefinite; when it must be عطف بيان rather than بدل."
+    },
+    {
+     "id": "nahw:440",
+     "en": "Coordination",
+     "ar": "عطف النسق",
+     "type": "kind",
+     "page": "Coordination by a conjunction: the follower shares its followed word's inflection through a particle. The particles and their classification (التشريك في اللفظ والحكم; each particle's meanings) are und"
+    },
+    {
+     "id": "nahw:441",
+     "en": "Substitute",
+     "ar": "البدل",
+     "type": "kind",
+     "page": "The follower intended by the ruling itself; إبدال الظاهر والمضمر."
+    }
+   ],
+   "twins": [
+    {
+     "id": "irab:316",
+     "outline": "inflection",
+     "node_en": "Governed as a follower",
+     "kinds_en": [
+      "Adjective",
+      "Emphasis",
+      "Explicative apposition",
+      "Coordination",
+      "Substitute"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nahw:432",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Inflectional dependence > Follower",
+   "node": {
+    "id": "nahw:432",
+    "en": "Emphasis",
+    "ar": "التوكيد",
+    "type": "kind",
+    "page": "The follower that removes a suspicion of figurative sense or of non-totality, or repeats the followed word (3284, 9904, 11825)."
+   },
+   "above": {
+    "id": "nahw:422",
+    "en": "Follower",
+    "ar": "التابع",
+    "type": "kind",
+    "page": "The word that shares its inflection with a preceding word and has no role of its own in predication; the five kinds are the books' التوابع. The sharing of inflection is the inflection outline's; what each follower adds to the meaning is here."
+   },
+   "division": {
+    "en": "Means of emphasis",
+    "ar": "التوكيد اللفظي والمعنوي",
+    "question_en": "Emphasis by means",
+    "criterion_en": "by repeating the word or using set words",
+    "criterion_ar": "باعتبار اللفظ والمعنى",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:434",
+     "en": "Emphasis by repetition",
+     "ar": "التوكيد اللفظي",
+     "type": "kind",
+     "page": "Repeating a noun, pronoun, verb, particle or sentence."
+    },
+    {
+     "id": "nahw:435",
+     "en": "Abstract emphasis",
+     "ar": "التوكيد المعنوي",
+     "type": "kind",
+     "page": "Emphasis by one of the set words (النفس، العين، كل، جميع، كلا، أجمع …) (3284, 9904, 11825)."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:435",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Inflectional dependence > Follower > Emphasis",
+   "node": {
+    "id": "nahw:435",
+    "en": "Abstract emphasis",
+    "ar": "التوكيد المعنوي",
+    "type": "kind",
+    "page": "Emphasis by one of the set words (النفس، العين، كل، جميع، كلا، أجمع …) (3284, 9904, 11825)."
+   },
+   "above": {
+    "id": "nahw:432",
+    "en": "Emphasis",
+    "ar": "التوكيد",
+    "type": "kind",
+    "page": "The follower that removes a suspicion of figurative sense or of non-totality, or repeats the followed word (3284, 9904, 11825)."
+   },
+   "division": {
+    "en": "Misreading removed",
+    "ar": "ألفاظ التوكيد المعنوي",
+    "question_en": "Abstract emphasis by what it removes",
+    "criterion_en": "by the misreading it removes",
+    "criterion_ar": "باعتبار ما يرفعه من التوهم",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:437",
+     "en": "Removing the possibility of a figurative reading",
+     "ar": "ما يرفع توهم المجاز (النفس والعين)",
+     "type": "list",
+     "page": "Emphasisers that remove the suspicion that the followed word is meant figuratively (9904, 11825)."
+    },
+    {
+     "id": "nahw:438",
+     "en": "Removing the possibility of a partial reading",
+     "ar": "ما يرفع توهم عدم الشمول",
+     "type": "list",
+     "page": "Emphasisers that remove the suspicion that not all is meant (9904, 11825, 11371)."
+    }
+   ],
+   "twins": []
+  }
+ ]
+}

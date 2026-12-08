@@ -1,0 +1,296 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:197",
+  "en": "Jussive",
+  "ar": "الجزم",
+  "type": "kind",
+  "page": "The inflection whose original sign is sukūn (حذف الحركة); specific to the imperfect verb (الجزم للفعل). Its signs are the list below; the position that takes it is المجزومات. Signs (11371: للجزم علامتان): السكون (الأصل) in المضارع الصحيح الآخر; حذف حرف العلة in المضارع المعتل الآخر; حذف النون in الأفعال الخمسة. (the sign system as a whole: the root",
+  "rulings": [
+   {
+    "id": "علامه-جزم-مضارع",
+    "en": "Sign of the imperfect's jussive",
+    "ar": "علامة جزم المضارع",
+    "group": "property",
+    "books": 1,
+    "definition_ar": "له ثلاث علامات: (السكون، وحذف حرف العلة، وحذف النون)",
+    "definition_en": "It has three signs: sukūn, dropping of the weak letter, and dropping of the nūn.",
+    "cases": 1,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "irab:197",
+  "en": "Jussive positions",
+  "ar": "المجزومات",
+  "question_en": "Jussive by what causes it (jussive verbs)",
+  "criterion_en": "a single-verb particle, a conditional tool, or a request"
+ },
+ "kinds": [
+  {
+   "id": "irab:199",
+   "en": "Imperfect after a jussive governor of one verb",
+   "ar": "المضارع المجزوم بجازم فعل واحد",
+   "type": "kind",
+   "page": "After لم، لمّا، لام الأمر، لا الناهية: one verb jussive (the governors' list: جوازم المضارع › ما يجزم فعلاً واحداً).",
+   "rulings": []
+  },
+  {
+   "id": "irab:200",
+   "en": "Verb of the condition and its answer",
+   "ar": "فعل الشرط وجوابه",
+   "type": "kind",
+   "page": "The two imperfects made jussive by a conditional tool; the answer to the condition joined by the fāʾ or إذا; omission of either verb; the imperfect that follows either verb after wāw or fāʾ. The memorised set of the tools (كلم المجازاة: إن، إذما، من، ما، مهما،",
+   "rulings": [
+    {
+     "id": "رفع-جزاء-بعد-ماضي",
+     "en": "Answer in the indicative after a perfect verb",
+     "ar": "رفع الجزاء بعد الماضي",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا كان الشرط ماضيا والجزاء مضارعا جاز جزم الجزاء ورفعه وكلاهما حسن، وإن كان الشرط مضارعا والجزاء مضارعا وجب الجزم فيهما ورفع الجزاء ضعيف",
+     "definition_en": "If the condition is perfect and the answer imperfect, the answer may be jussive or indicative, both good; if both are imperfect, jussive is obligatory and indicative is weak.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مواضع-ربط-جواب-بالفاء",
+     "en": "Where the answer is linked with fāʾ",
+     "ar": "مَواضِعُ رَبْطِ الجوابِ بالفاءِ",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يجب ربطُ جوابِ الشرط بالفاءِ في اثنيْ عشرَ موضعًا. فإن كان الجوابُ صالحًا لأن يكون شرطًا فلا حاجة إلى ربطه بالفاء، إِلا أن يكون مُضارعًا مُثبتًا، أو منفيًّا بلا، فيجوز أن يُربطَ بها وأن لا يُربط.",
+     "definition_en": "The answer must be linked by fa in twelve cases; if fit to be a condition it needs no fa, except an affirmative imperfect or one negated by la, where fa is optional.",
+     "cases": 10,
+     "sub_rulings": 2,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "عطف-علي-شرط-جواب-بالواو-فاء",
+     "en": "Coordination to the condition and the answer with wāw/fāʾ",
+     "ar": "العطف على الشرط والجواب بالواو والفاء",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إِذَا تَلا الشرطَ مضارعٌ مقترنٌ بِالواو أو الفَاء جازَ فيهِ وجْهانِ: الجَزْمُ عَلَى الْعَطْفِ، والنَّصْبُ عَلَى إضمار أنْ، أمَّا إذا تَلاَ الجوابَ مضارعٌ مسبوقٌ بإِحْدَاهُما فيجوزُ فيهِ الجَزْمُ والنَّصْبُ لِما سبَق، والرَّفْعُ عَلَى الاستئ",
+     "definition_en": "An imperfect following the protasis with waw or fa allows two readings: jussive by coordination, or accusative by an implied an; one following the apodosis allows jussive, accusative, and nominative as a fresh start.",
+     "cases": 0,
+     "sub_rulings": 2,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "حذف-شرط-او-جواب",
+     "en": "Deletion of the condition or the answer",
+     "ar": "حذف الشرط أو الجواب",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يجُوزُ أن يُحذَف فِعْلُ الشَّرْطِ بَعْدَ إِنِ المُدْغَمَةِ في لا النافية؛ يَجِبُ أن يُحذَف الجَوابُ إذَا سَبَقَهُ أو اكتنفه ما يَدُلُّ عليه، وكانَ فِعْلُ الشَّرْطِ ماضيًا",
+     "definition_en": "The protasis verb may be omitted after in merged into negating la; the apodosis must be omitted when something indicating it precedes or surrounds it and the protasis verb is past.",
+     "cases": 0,
+     "sub_rulings": 5,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اجتماع-شرط-قسم",
+     "en": "Co-occurrence of condition and oath",
+     "ar": "اجتماع الشرط والقسم",
+     "group": "rule",
+     "books": 4,
+     "definition_ar": "وَاحْذِفْ لَدَى اجْتِمَاعِ شَرْطٍ وَقَسَمْ جَوَابَ مَا أَخَّرْتَ فَهْوَ مُلْتَزَمْ وَإِنْ تَوَالَيَا وَقَبْلُ ذُو خَبَرْ فَالشَّرْطَ رَجِّحْ مُطْلَقًا بِلَا حَذَرْ",
+     "definition_en": "When condition and oath concur, delete the answer of whichever you placed later; if they follow each other with a subject before them, prefer the condition absolutely.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "فعل-خبري",
+     "en": "Declarative verb",
+     "ar": "الفعل الخبري",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "المراد بالفعل الخيريّ ما ليس أمرًا، ولا نهيًا ولا مسبوقًا بأداة من أدوات الطلب - كالاستفهام والعَرْضِ والتّحضيض",
+     "definition_en": "A declarative verb is one that is not a command, a prohibition, or preceded by a request particle such as interrogation, offer or urging.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تخليص-زمان-شرط-جواب-للمستقبل",
+     "en": "Confining the condition and the answer to future time",
+     "ar": "تخليص زمان الشرط والجواب للمستقبل",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "أدوات الشرط الجازمة تُخَلِّصُ زمان الشرط والجواب للمستقبل مهما كانت صيغة فعل الشرط أو جوابه",
+     "definition_en": "Jussive conditional tools restrict the time of condition and response to the future whatever the form of the verbs.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اداه-شرط",
+     "en": "Conditional word",
+     "ar": "أداة الشرط",
+     "group": "part",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 1,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "دخول-اداه-شرط-جازمه-علي-لم",
+     "en": "Jussive conditional word before lam",
+     "ar": "دخول أداة الشرط الجازمة على (لَمْ)",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "إذا سُبقت (لَمْ) بأداة شرط جازمة ، نحو : (إِنْ ، مَنْ) فأيسر الأقوال أن أداة الشرط هي التي جَزَمَتْ المضارع ، وتقتصر (لَمْ) على نفي معناه فقط",
+     "definition_en": "When lam is preceded by a jussive conditional tool, the simplest view is that the conditional tool governs the jussive and lam only negates.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-جمله-اسميه",
+     "en": "Nominal sentence",
+     "ar": "الجملة الاسمية",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-جمله-فعليه-فعلها-طلبي",
+     "en": "Verbal sentence with a request verb",
+     "ar": "جملةً فعليَّةً فعلُها طلبيٌّ",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-جمله-فعليه-فعلها-جامد",
+     "en": "Verbal sentence with a non-conjugable verb",
+     "ar": "جملةً فعليَّةً فعلُها جامِدٌ",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-جمله-فعليه-فعلها-منفي-ب-لن",
+     "en": "Verbal sentence whose verb is negated by lan",
+     "ar": "جملةً فعليَّةً فعلُها منفيٌّ بـ (لن)",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-جمله-فعليه-فعلها-منفي-ب-ما",
+     "en": "Verbal sentence whose verb is negated by mā",
+     "ar": "جملةً فعليَّةً فعلُها منفيٌّ بـ (ما)",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-جمله-فعليه-فعلها-مقرون-ب-قد",
+     "en": "Verbal sentence whose verb is introduced by qad",
+     "ar": "جملةً فعليَّةً فعلُها مقرونٌ بـ (قَدْ)",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:201",
+   "en": "Jussive in answer to a request",
+   "ar": "المجزوم في جواب الطلب",
+   "type": "kind",
+   "page": "The imperfect jussive as the answer to a command, prohibition or other request (جزم جواب الطلب) by an implied conditional; the condition after a prohibition (شرط الجزم بعد النهي).",
+   "rulings": [
+    {
+     "id": "جواب-امر-بغير-صيغه-افعل",
+     "en": "Answer to a command not in imperative form",
+     "ar": "جواب الأمر بغير صيغة افعل",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "متى كان الأمر بغير صيغة افعل ونحوها فلا ينتصب جوابه ولكن لو أسقطت الفاء جزمته",
+     "definition_en": "When a command is not in the imperative form, its answer is not subjunctive, but if fa is dropped it is jussive.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "طلب-محض",
+     "en": "Pure request",
+     "ar": "الطلب المحض",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "ومعنى أن يكون الطلب محضا أن لا يكون مدلولا عليه باسم فعل ولا بلفظ الخبر",
+     "definition_en": "A request is pure when not expressed by a verbal noun or by a declarative form.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "شرط-جزم-بعد-نهي",
+     "en": "Condition for jussive after prohibition",
+     "ar": "شرط الجزم بعد النهي",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "لا يجوز الجزم عند سقوط الفاء بعد النهي إلا بشرط أن يصح المعنى بتقدير دخول إن الشرطية على لا",
+     "definition_en": "Jussive after a prohibition with fa dropped is allowed only if the sense holds when conditional in is supplied before la.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 19,
+ "unit": "i-023"
+}

@@ -1,0 +1,97 @@
+{
+ "unit": "v-002",
+ "lens": "the reader",
+ "verdicts": [
+  {
+   "id": "irab:37",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The kind beneath this row is named 'True sound feminine plural', so a reader sees one word for one notion; 'true dual', 'true plural', 'true feminine' are what English books on Arabic grammar say, 'genuine' is not. The sentence keeps its shape and length, so this is alignment, not churn."
+  },
+  {
+   "id": "irab:37",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'true member of the class' reads as plain English and matches the kind name 'True sound feminine plural' directly beneath; 'genuine' was a second name for the same notion. Nothing else in the criterion moved."
+  },
+  {
+   "id": "irab:45",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'True dual' is the kind beneath, the syntax outline's statement for the same cut already says 'a true dual', and 'true dual' is the term a student meets in English grammars of Arabic. One word swapped, no gain in length or fanciness."
+  },
+  {
+   "id": "irab:45",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'true member of the class' matches 'True dual' beneath it; 'genuine' named the same notion with a different word, which is what confuses a reader who is learning the terms from the map."
+  },
+  {
+   "id": "irab:49",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "Same as its two sisters: the kind beneath is 'True sound masculine plural', and 'true' is the map's one English for الحقيقي. The statement keeps its shape."
+  },
+  {
+   "id": "irab:49",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'true member of the class' matches the kind name beneath; 'genuine' was the second English for the same notion."
+  },
+  {
+   "id": "irab:64",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "As a reader, 'by its type' told me nothing about how the kinds are sorted; 'by its tense' names the sort key that the row's own heading ('Tense') and the map's fixed name 'The verb by its tense forms' already use for the perfect / imperative / imperfect triad, so the word is one I have already met in the map. One word, same length."
+  },
+  {
+   "id": "irab:70",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'cause of building' reads to an English student as construction, not grammar; 'cause of indeclinability' is the row's own heading ('Causes of indeclinability') and the term the map uses everywhere for البناء. The parenthesis now says the same thing as the heading above it."
+  },
+  {
+   "id": "irab:70",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'the classes the books only list as built' is opaque to a reader without the Arabic (built how? built where?); 'list as indeclinable' is plain, and it matches the kind this clause describes, 'The remaining attested indeclinable words'. One word at the end of the criterion."
+  },
+  {
+   "id": "irab:79",
+   "field": "division_en",
+   "verdict": "keep",
+   "reason": "The row's own statement reads 'By the particle whose meaning the noun contains', and the parent class in the syntax outline is 'Noun containing a particle's meaning'; a heading saying 'carried' next to a statement saying 'contains' makes a reader wonder whether two relations are meant. 'Particle meaning contained' is as short and as natural as the old heading, so this is one verb for one relation, not a fancier synonym."
+  },
+  {
+   "id": "irab:84",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "'with the conjunction's meaning' only hints at the relation; 'containing the conjunction's meaning' tells me why these compounds sit under 'Nouns resembling an existing particle': they hold the meaning of 'and' inside them (fifteen = five and ten). It uses the same verb as the row statement and the parent class, keeps the parenthesis and stays parallel to its siblings."
+  },
+  {
+   "id": "irab:86",
+   "field": "division_en",
+   "verdict": "keep",
+   "reason": "'What it stands in for' was the wrong sort key for this row: the statement and criterion sort the nouns by whether they resemble a governing or a governless particle, not by what they stand in for (that is the syntax outline's row, where the kinds are sorted by standing for a verb or a sound). 'Particle resembled' names this row's actual sort key, is as short, and parallels the sister heading 'Complement needed'."
+  },
+  {
+   "id": "irab:86",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The books say the nouns of sound resemble a particle that neither governs nor is governed, which is exactly what the map's fixed term 'Governless word' means and what 'non-governing' says only half of; a reader who has met 'Governless word' in this map reads 'governless particle' without the Arabic, and 'governing or governless' is a neat, natural pair. 'Non-governing' is the map's English for a different Arabic term."
+  },
+  {
+   "id": "irab:86",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "I did misread the old 'like a governing particle (verbal interjections)' as 'such as verbal interjections', which gets the grammar backwards; 'resembling' removes that misreading and is the node's own term ('Resemblance to the particle in usage'). 'governless' follows the statement above it. The shape and the parentheses are unchanged."
+  },
+  {
+   "id": "irab:90",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'by what is needed' left the needed element unnamed; 'by the complement needed' names it, echoes the row heading 'Complement needed' and the node name 'Resemblance to the particle in needing a complement', and the criterion then says which complement (a relative clause, or a sentence to be annexed to). A phrase-for-phrase swap with no added length."
+  }
+ ],
+ "note": "No refutation found under the reader's lens. Each change either names the sort key its own heading already names (tense, complement needed, particle resembled, cause of indeclinability) or brings a second English for one notion into line with the kinds beneath it (true, contain, indeclinable, governless). None introduces a word a reader of this map has not met, lengthens a field without gain, or trades an exact word for a fancier one."
+}

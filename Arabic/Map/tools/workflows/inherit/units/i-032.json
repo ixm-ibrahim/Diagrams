@@ -1,0 +1,118 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:246",
+  "en": "Jussive governors",
+  "ar": "جوازم المضارع",
+  "type": "kind",
+  "page": "The tools that make the imperfect jussive, listed together by the books (38149: 'ومن جوازم الفعل المضارع ما يجزم فعلين مضارعين أدوات الشرط وهي إن وإذ ما وهما حرفان ومن وما ومهما ومتى وأيان وأين وأنى وكيفما وأي، وهذه كلها أسماء'); the two-verb nouns are housed as governing nouns (الأسماء العاملة › الأسماء الشرطية الجازمة) and as built nouns (أسماء ا",
+  "rulings": [
+   {
+    "id": "امر-بالفعل",
+    "en": "Command by a verb",
+    "ar": "الأمر بالفعل",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "الأمر بالفعل له صيغتان ١ـ فعل الأمر . ٢ـ الفعل المضارع المقترن بلام الأمر",
+    "definition_en": "Commanding an action has two forms: the imperative verb, and the imperfect verb joined to the lām of command.",
+    "cases": 1,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "irab:246",
+  "en": "Number of verbs governed",
+  "ar": "جوازم الفعل الواحد والفعلين",
+  "question_en": "Jussive governors by how many verbs they govern",
+  "criterion_en": "jussive particles by how many verbs they govern: one, or two (the conditional nouns that govern two are governing nouns, housed there)"
+ },
+ "kinds": [
+  {
+   "id": "irab:248",
+   "en": "Jussive governors of one verb",
+   "ar": "ما يجزم فعلًا واحدًا",
+   "type": "list",
+   "page": "All particles: لم، لما، لام الأمر والدعاء، لا الناهية والدعاء; 121373 adds الطلب (jazm in answer to a request), which is housed under المجزومات.",
+   "rulings": [
+    {
+     "id": "نهي",
+     "en": "Prohibition",
+     "ar": "النهي",
+     "group": "condition",
+     "books": 4,
+     "definition_ar": "إن كان الطلب صادرًا من الأعلى إلى الأدنى",
+     "definition_en": "When the request issues from a superior to an inferior.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "دعاء",
+     "en": "Supplication",
+     "ar": "الدعاء",
+     "group": "condition",
+     "books": 3,
+     "definition_ar": "إن كان الطلب صادرًا من الأدنى إلى الأعلى",
+     "definition_en": "When the request issues from an inferior to a superior.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "حركه-لام-امر",
+     "en": "Vowel of the lām of command",
+     "ar": "حركة لام الأمر",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "الكسر : إن لم تُسْبَقْ بالواو ، أو الفاء ، أو ثُمَّ ، ويجوز الكسر والتسكين : إن سُبِقَتْ بالفاء ، أو الواو ، أو ثُمَّ ، والتسكين في هذه الحالة أكثر",
+     "definition_en": "Kasra when not preceded by wāw, fāʾ or thumma; kasra or sukūn allowed when preceded by them, sukūn being more common.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-امر",
+     "en": "Imperative verb",
+     "ar": "الأمر",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "التماس",
+     "en": "Entreaty",
+     "ar": "الالتماس",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "إن كان الطلب صادرًا من شخص لمن يساويه",
+     "definition_en": "When the request issues from a person to his equal.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:249",
+   "en": "Jussive particles governing two verbs",
+   "ar": "ما يجزم فعلين من الحروف",
+   "type": "list",
+   "page": "The two particles that jazm the verb of the condition and the answer to the condition (38149, 10018: 'إن وإذ ما وهما حرفان… وهذه كلها أسماء'). The books memorise them in one list with the ten conditional nouns (11371's eighteen jussive governors; 356); the nou",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 6,
+ "unit": "i-032"
+}

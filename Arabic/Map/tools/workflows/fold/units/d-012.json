@@ -1,0 +1,753 @@
+{
+ "unit": "d-012",
+ "divisions": [
+  {
+   "id": "sarf:120",
+   "outline": "morphology",
+   "path": "Morphology > Word patterns and derivation > Verb morphology > Kinds of the verb > Conjugability",
+   "node": {
+    "id": "sarf:120",
+    "en": "Conjugable verb",
+    "ar": "الفعل المتصرف",
+    "type": "kind",
+    "page": "ما لا يلازم صورة واحدة: full (perfect, imperfect, imperative: تام التصرف) or partial (perfect and imperfect only: كاد، أوشك، ما زال; imperfect and imperative only: يدع/دع، يذر/ذر: ناقص التصرف). The government of كان وأخواتها and of كاد وأخواتها, and the books' statements of which members of those sets conjugate, belong to the syntax and inflection outlines; this outline keeps only the conjugabilit"
+   },
+   "above": {
+    "id": "sarf:115",
+    "en": "Conjugability",
+    "ar": "الجامد والمتصرف",
+    "type": "axis",
+    "page": ""
+   },
+   "division": {
+    "en": "Completeness of conjugation",
+    "ar": "تام التصرف وناقصه",
+    "question_en": "The conjugable verb by how fully it conjugates",
+    "criterion_en": "By how fully it conjugates: fully conjugable (perfect, imperfect, imperative) or partially conjugable (11243)",
+    "criterion_ar": "باعتبار تمام التصرف: تام التصرف (له ماض ومضارع وأمر) وناقص التصرف (11243: التقسيم الرابع)",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "sarf:122",
+     "en": "Fully conjugable",
+     "ar": "تام التصرف",
+     "type": "kind",
+     "page": "ما له ماض ومضارع وأمر (كتب، يكتب، اكتب)."
+    },
+    {
+     "id": "sarf:123",
+     "en": "Partially conjugable",
+     "ar": "ناقص التصرف",
+     "type": "kind",
+     "page": "Perfect and imperfect only (كاد، أوشك، ما زال، ما برح، ما فتئ، ما انفك) or imperfect and imperative only (يدع/دع، يذر/ذر). 11825's statement that the verbs of proximity are fixed in the perfect except"
+    }
+   ],
+   "twins": [
+    {
+     "id": "nahw:176",
+     "outline": "syntax",
+     "node_en": "Conjugable verb",
+     "kinds_en": [
+      "Fully conjugable verb",
+      "Partially conjugable verb"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarf:130",
+   "outline": "morphology",
+   "path": "Morphology > Word patterns and derivation > Verb morphology",
+   "node": {
+    "id": "sarf:130",
+    "en": "Rules of the verb",
+    "ar": "أحكام الفعل",
+    "type": "kind",
+    "page": "The books' أحكام as opposed to أقسام: formation of one tense from another, formation of the passive, emphasising with the nūn, and attaching the nominative pronouns. 11243 orders the verb chapter as the seven divisions, then تصريف الأفعال بعضها من بعض, then حكم الأفعال عند إسنادها إلى الضمائر; 3284 likewise sets تصريف الفعل مع الضمائر and نونا التوكيد مع الفعل as chapters. No index concept carries"
+   },
+   "above": {
+    "id": "sarf:46",
+    "en": "Verb morphology",
+    "ar": "تصريف الأفعال",
+    "type": "kind",
+    "page": "Verb morphology: the verb classified (أقسام الفعل: the divisions of 11243 and 3284), the operations performed on it (ما يجري على الفعل: formation of the imperfect and imperative, the passive, emphasis with the nūn, attachment of the subject pronouns), and what its patterns mean (معاني أبنية الأفعال,"
+   },
+   "division": {
+    "en": "Operation performed",
+    "ar": "أنواع العمليات",
+    "question_en": "The operation by its kind",
+    "criterion_en": "By the kind of operation: formation of the other tenses, the passive, emphasis, attachment of the subject pronouns",
+    "criterion_ar": "باعتبار نوع ما يُصنع بالفعل: صوغ المضارع والأمر من الماضي، بناؤه للمجهول، توكيده بالنون، إسناده إلى ضمائر الرفع",
+    "inferred": true
+   },
+   "kinds": [
+    {
+     "id": "sarf:132",
+     "en": "Forming the perfect, imperfect and imperative from one another",
+     "ar": "تصريف الأفعال بعضها من بعض",
+     "type": "kind",
+     "page": "11243's فصل في تصريف الأفعال بعضها من بعض: the imperfect is formed from the perfect by prefixing one of أنيت (with ḍamma for the quadriliteral and its augmented forms, fatḥa otherwise), deleting the h"
+    },
+    {
+     "id": "sarf:133",
+     "en": "Formation of the passive",
+     "ar": "بناء الفعل للمجهول",
+     "type": "kind",
+     "page": "How the form is changed from the active: in the perfect, ḍamma on the first and kasra on the penultimate (with the special cases of the hollow verb — إخلاص الكسر، إخلاص الضم، الإشمام — the doubled ver"
+    },
+    {
+     "id": "sarf:137",
+     "en": "Emphasis of the verb with the nūn",
+     "ar": "توكيد الفعل بالنون",
+     "type": "kind",
+     "page": "The heavy nūn (المشددة) and the light nūn (الخفيفة, 9904), the separating alif (الألف الفاصلة before the nūn of women), the ending of the emphasised verb by its attached pronoun (the final vowel of th"
+    },
+    {
+     "id": "sarf:151",
+     "en": "Attaching the nominative pronouns",
+     "ar": "إسناد الفعل إلى الضمائر",
+     "type": "kind",
+     "page": "The overt subject pronouns (ضمائر الرفع البارزة) that attach to the perfect — التاء، نا، ألف الاثنين، واو الجماعة، نون النسوة — and to the imperfect and imperative — ياء المخاطبة، ألف الاثنين، واو الج"
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "sarf:133",
+   "outline": "morphology",
+   "path": "Morphology > Word patterns and derivation > Verb morphology > Rules of the verb",
+   "node": {
+    "id": "sarf:133",
+    "en": "Formation of the passive",
+    "ar": "بناء الفعل للمجهول",
+    "type": "kind",
+    "page": "How the form is changed from the active: in the perfect, ḍamma on the first and kasra on the penultimate (with the special cases of the hollow verb — إخلاص الكسر، إخلاص الضم، الإشمام — the doubled verb, the verb beginning with the quasi-passive tāʾ or with the connective hamza, افتعل and انفعل with a weak ʿayn); in the imperfect, ḍamma on the first and fatḥa on the penultimate; the passive of the "
+   },
+   "above": {
+    "id": "sarf:130",
+    "en": "Rules of the verb",
+    "ar": "أحكام الفعل",
+    "type": "kind",
+    "page": "The books' أحكام as opposed to أقسام: formation of one tense from another, formation of the passive, emphasising with the nūn, and attaching the nominative pronouns. 11243 orders the verb chapter as the seven divisions, then تصريف الأفعال بعضها من بعض, then حكم الأفعال عند إسنادها إلى الضمائر; 3284 "
+   },
+   "division": {
+    "en": "Tense",
+    "ar": "بناء الماضي والمضارع للمجهول",
+    "question_en": "Formation of the passive by the tense of the verb",
+    "criterion_en": "whether the verb made passive is a perfect or an imperfect, each with its own vowelling rule",
+    "criterion_ar": "باعتبار كون الفعل ماضيا أو مضارعا (11243، 121373، 10018، 11371: بناء الماضي للمجهول، بناء المضارع للمجهول)",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "sarf:135",
+     "en": "Passive of the perfect",
+     "ar": "بناء الماضي للمجهول",
+     "type": "kind",
+     "page": "Ḍamma on the first letter and kasra on the letter before the last (ضُرِب، أُكرِم); after the quasi-passive tāʾ the second letter also takes ḍamma (تُعُلِّم), after the connective hamza the third (اُنط"
+    },
+    {
+     "id": "sarf:136",
+     "en": "Passive of the imperfect",
+     "ar": "بناء المضارع للمجهول",
+     "type": "kind",
+     "page": "Ḍamma on the prefix and fatḥa on the letter before the last (يُضرَب، يُكرَم، يُستخرَج); the hollow verb's ʿayn becomes alif (يُقال، يُباع); the defective's lām becomes alif (يُدعى، يُرمى). No passive "
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "sarf:141",
+   "outline": "morphology",
+   "path": "Morphology > Word patterns and derivation > Verb morphology > Rules of the verb > Emphasis of the verb with the nūn > Verb eligibility for emphasis",
+   "node": {
+    "id": "sarf:141",
+    "en": "Can sometimes be emphasized (the imperfect)",
+    "ar": "ما يؤكد أحيانا (المضارع)",
+    "type": "kind",
+    "page": "المضارع: emphasised obligatorily, nearly so, often, rarely, or not at all according to what precedes it (the axis below, 11825); the ending of the emphasised verb by the pronoun attached (صحيح الآخر، معتل الآخر; مسند إلى الواحد، ألف الاثنين، واو الجماعة، ياء المخاطبة، نون النسوة) is on the page of توكيد الفعل بالنون."
+   },
+   "above": {
+    "id": "sarf:138",
+    "en": "Verb eligibility for emphasis",
+    "ar": "قبول الفعل للتوكيد",
+    "type": "axis",
+    "page": ""
+   },
+   "division": {
+    "en": "Obligation and frequency of emphasis",
+    "ar": "أحوال توكيد المضارع",
+    "question_en": "Emphasising the imperfect by obligation and frequency",
+    "criterion_en": "By obligation and frequency: obligatory (the future affirmative oath complement), near-obligatory (after conditional immā), frequent (after a request), rare (after negative lā, extra mā), impossible (11825)",
+    "criterion_ar": "بحسب الوجوب والكثرة: واجب (جواب القسم المثبت المستقبل)، قريب من الواجب (بعد إمّا الشرطية)، كثير (بعد الطلب)، قليل (بعد لا النافية، ما الزائدة)، ممتنع (11825: حالات توكيد المضارع)",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "sarf:143",
+     "en": "Obligatory emphasis",
+     "ar": "التوكيد الواجب",
+     "type": "kind",
+     "page": "In the complement of an oath that is affirmative, future and not separated from its lām (والله لأفعلنّ)."
+    },
+    {
+     "id": "sarf:144",
+     "en": "Near-obligatory emphasis",
+     "ar": "القريب من الواجب",
+     "type": "kind",
+     "page": "After إمّا (إن الشرطية مع ما الزائدة): إمّا تخافنّ."
+    },
+    {
+     "id": "sarf:145",
+     "en": "Frequent emphasis",
+     "ar": "التوكيد الكثير",
+     "type": "kind",
+     "page": "After a request (the imperative, prohibition, interrogation, wish, offer): لا تفعلنّ، هل تفعلنّ."
+    },
+    {
+     "id": "sarf:146",
+     "en": "Rare emphasis",
+     "ar": "التوكيد القليل",
+     "type": "kind",
+     "page": "After negative لا, after extra ما without إن, after the conditional إن without ما, after لم in rare usage."
+    },
+    {
+     "id": "sarf:147",
+     "en": "Impermissible emphasis",
+     "ar": "التوكيد الممتنع",
+     "type": "kind",
+     "page": "The present-tense imperfect, the imperfect after the negative لا in a non-request, the imperfect separated from the oath lām by قد، سوف, or in a non-affirmative oath."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "sarf:151",
+   "outline": "morphology",
+   "path": "Morphology > Word patterns and derivation > Verb morphology > Rules of the verb",
+   "node": {
+    "id": "sarf:151",
+    "en": "Attaching the nominative pronouns",
+    "ar": "إسناد الفعل إلى الضمائر",
+    "type": "kind",
+    "page": "The overt subject pronouns (ضمائر الرفع البارزة) that attach to the perfect — التاء، نا، ألف الاثنين، واو الجماعة، نون النسوة — and to the imperfect and imperative — ياء المخاطبة، ألف الاثنين، واو الجماعة، نون النسوة (10018); the vowelled ones (التاء، نا، نون النسوة: ضمائر الرفع المتحركة) make the verb's ending vowelless, the vowelless ones (ألف الاثنين، واو الجماعة، ياء المخاطبة) do not. The memo"
+   },
+   "above": {
+    "id": "sarf:130",
+    "en": "Rules of the verb",
+    "ar": "أحكام الفعل",
+    "type": "kind",
+    "page": "The books' أحكام as opposed to أقسام: formation of one tense from another, formation of the passive, emphasising with the nūn, and attaching the nominative pronouns. 11243 orders the verb chapter as the seven divisions, then تصريف الأفعال بعضها من بعض, then حكم الأفعال عند إسنادها إلى الضمائر; 3284 "
+   },
+   "division": {
+    "en": "Soundness of radicals",
+    "ar": "أحكام الأفعال عند الإسناد",
+    "question_en": "The verb attached to the subject pronouns, by the class of the verb",
+    "criterion_en": "By the class of the attached verb (fully sound and hamzated, doubled, assimilated, hollow, defective, doubly weak): the soundness partition reused to give each class its rule when the pronouns are attached (11243: حكم الأفعال عند إسنادها إلى الضمائر; 10018; 3284)",
+    "criterion_ar": "باعتبار نوع الفعل المسند: السالم والمهموز، المضعف، المثال، الأجوف، الناقص، اللفيف (11243: حكم الأفعال عند إسنادها إلى الضمائر؛ 10018؛ 3284: تصريف الفعل مع الضمائر)؛ المعيار هو تقسيم الفعل بالصحة والاعتلال نفسه معادا هنا لبيان حكم كل قسم عند الإسناد",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "sarf:153",
+     "en": "Fully sound and hamzated verbs with the nominative pronouns",
+     "ar": "حكم السالم والمهموز",
+     "type": "kind",
+     "page": "No change: the thirteen forms are made by suffixing the pronouns to the unchanged stem (كتبتُ، كتبنا، كتبوا؛ سألتُ); the hamza may only be lightened by its own rules. The paradigm of the perfect, impe"
+    },
+    {
+     "id": "sarf:154",
+     "en": "Doubled verb with the nominative pronouns",
+     "ar": "حكم المضعف",
+     "type": "kind",
+     "page": "The assimilation is undone (الفك) before a vowelled subject pronoun (مددتُ، مددنا، مددن) and kept before the vowelless ones (مدّوا، مدّا); optional in the jussive and imperative (لم يمدد / لم يمدّ); t"
+    },
+    {
+     "id": "sarf:155",
+     "en": "Assimilated verb with the nominative pronouns",
+     "ar": "حكم المثال",
+     "type": "kind",
+     "page": "Like the fully sound verb with the pronouns; its only change is the deletion of the wāw in the imperfect and imperative of فَعَلَ يفعِل (وعد: يعد، عِد، عِدوا), which carries through all the forms. Thi"
+    },
+    {
+     "id": "sarf:156",
+     "en": "Hollow verb with the nominative pronouns",
+     "ar": "حكم الأجوف",
+     "type": "kind",
+     "page": "In the perfect the ʿayn is dropped before a vowelled subject pronoun and the fāʾ takes the vowel that shows the origin or the pattern (قُلتُ، بِعتُ، خِفتُ، طُلتُ); in the imperfect and imperative it i"
+    },
+    {
+     "id": "sarf:157",
+     "en": "Defective verb with the nominative pronouns",
+     "ar": "حكم الناقص",
+     "type": "kind",
+     "page": "The perfect: the alif returns to its origin or becomes yāʾ before تاء الفاعل، نا، نون النسوة (دعوتُ، رميتُ، استدعيتُ; رضيتُ، سرُوتُ); dropped before واو الجماعة with the vowel before it kept (دعَوا، ر"
+    },
+    {
+     "id": "sarf:158",
+     "en": "Doubly weak verb with the nominative pronouns",
+     "ar": "حكم اللفيف",
+     "type": "kind",
+     "page": "The adjoined (طوى، حيي): conjugated like the defective verb, the ʿayn kept sound (طويتُ، طوَوا، يطوون). The separated (وقى، وفى): the fāʾ as in المثال (dropped in يقي، قِ) and the lām as in الناقص (وق"
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "sarf:159",
+   "outline": "morphology",
+   "path": "Morphology > Word patterns and derivation > Verb morphology",
+   "node": {
+    "id": "sarf:159",
+    "en": "Meanings of the verb patterns",
+    "ar": "معاني أبنية الأفعال",
+    "type": "kind",
+    "page": "8667's chapter معاني أبنية الأفعال (bare and augmented, 'وتبيين المتعدي منها وغير المتعدي'): what a verb pattern tells about the sense of the verb, so that a word taken apart to its pattern can be read for its meaning. Divided, as 8667 orders it, into the meanings of the bare patterns and the meanings of the augmented forms; the patterns themselves are the kinds under الفعل باعتبار التجرد والزيادة"
+   },
+   "above": {
+    "id": "sarf:46",
+    "en": "Verb morphology",
+    "ar": "تصريف الأفعال",
+    "type": "kind",
+    "page": "Verb morphology: the verb classified (أقسام الفعل: the divisions of 11243 and 3284), the operations performed on it (ما يجري على الفعل: formation of the imperfect and imperative, the passive, emphasis with the nūn, attachment of the subject pronouns), and what its patterns mean (معاني أبنية الأفعال,"
+   },
+   "division": {
+    "en": "Pattern augmentation",
+    "ar": "معاني المجرد والمزيد",
+    "question_en": "The meanings of the patterns by bare vs augmented verb",
+    "criterion_en": "By whether the pattern is bare or augmented (8667 states the chapter as covering the bare patterns and the augmented ones)",
+    "criterion_ar": "باعتبار كون البناء مجردا من الزيادة أو غير مجرد (8667: معاني أبنية الأفعال مجرَّدة من الزيادة وغير مجرَّدة)",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "sarf:161",
+     "en": "Meanings of the bare patterns",
+     "ar": "معاني أبنية المجرد",
+     "type": "kind",
+     "page": "What the three bare perfects tend to mean (8667: معاني فَعَلَ وفَعِلَ وفَعُلَ; 22391 under each vowel class): فَعَلَ for the widest range of senses (gathering, separating, giving, preventing, overcomi"
+    },
+    {
+     "id": "sarf:162",
+     "en": "Meanings of the augmented forms",
+     "ar": "معاني صيغ الزوائد",
+     "type": "kind",
+     "page": "What the additional letters add to the bare verb (معاني صيغ الزوائد / معاني أبنية الأفعال المزيدة): the shared meaning المطاوعة and the remaining memorised meanings, each tied to the forms that carry "
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "sarf:162",
+   "outline": "morphology",
+   "path": "Morphology > Word patterns and derivation > Verb morphology > Meanings of the verb patterns",
+   "node": {
+    "id": "sarf:162",
+    "en": "Meanings of the augmented forms",
+    "ar": "معاني صيغ الزوائد",
+    "type": "kind",
+    "page": "What the additional letters add to the bare verb (معاني صيغ الزوائد / معاني أبنية الأفعال المزيدة): the shared meaning المطاوعة and the remaining memorised meanings, each tied to the forms that carry it; the forms themselves (أفعل، فعّل، فاعل ... تفعلل، افعنلل) are the kinds under الفعل المزيد فيه, and each form page names its meanings."
+   },
+   "above": {
+    "id": "sarf:159",
+    "en": "Meanings of the verb patterns",
+    "ar": "معاني أبنية الأفعال",
+    "type": "kind",
+    "page": "8667's chapter معاني أبنية الأفعال (bare and augmented, 'وتبيين المتعدي منها وغير المتعدي'): what a verb pattern tells about the sense of the verb, so that a word taken apart to its pattern can be read for its meaning. Divided, as 8667 orders it, into the meanings of the bare patterns and the meanin"
+   },
+   "division": {
+    "en": "Meaning",
+    "ar": "المطاوعة وسائر المعاني",
+    "question_en": "Augmentation of the verb by its meaning (the meanings of the augmented forms)",
+    "criterion_en": "By the meaning the additional letter conveys: quasi-passive (shared by forms VII, VIII, V, VI and tafaʿlala) and the remaining meanings (11243 and 121373 give the meanings of augmentation their own section; the two-way split is inferred)",
+    "criterion_ar": "باعتبار ما تفيده الزيادة من معنى: المطاوعة (المشتركة بين انفعل وافتعل وتفعّل وتفاعل وتفعلل) وسائر المعاني (11243 و121373 يفردان معاني الزيادة فصلا؛ التقسيم الثنائي مستنبط)",
+    "inferred": true
+   },
+   "kinds": [
+    {
+     "id": "sarf:164",
+     "en": "Quasi-passive",
+     "ar": "المطاوعة",
+     "type": "kind",
+     "page": "أن يدل أحد الفعلين على تأثير والآخر على قبول ذلك التأثير (كسرته فانكسر); the quasi-passive counterpart of the singly transitive is انفعل and افتعل, of فعّل is تفعّل, of فاعل is تفاعل, of فعلل is تفعلل"
+    },
+    {
+     "id": "sarf:165",
+     "en": "Remaining meanings of augmentation",
+     "ar": "سائر معاني الزيادة",
+     "type": "list",
+     "page": "The memorised meanings of the augmented forms, each named again on the page of its form but housed here: التعدية (أفعل، فعّل), المشاركة (فاعل، تفاعل), التكثير والمبالغة (فعّل، افعوعل), الطلب (استفعل، "
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "sarf:168",
+   "outline": "morphology",
+   "path": "Morphology > Word patterns and derivation > Noun morphology > Augmentation",
+   "node": {
+    "id": "sarf:168",
+    "en": "Bare noun",
+    "ar": "الاسم المجرد",
+    "type": "kind",
+    "page": "ما كانت أحرفه كلها أصلية; its patterns by radical count are fixed lists (ten, five/six, four). 3284 and 9904 add a third class, the noun with a deleted radical (المحذوف منه: يد، دم، أب)."
+   },
+   "above": {
+    "id": "sarf:167",
+    "en": "Augmentation",
+    "ar": "الاسم المجرد والمزيد",
+    "type": "axis",
+    "page": ""
+   },
+   "division": {
+    "en": "Number of radicals",
+    "ar": "الثلاثي والرباعي والخماسي",
+    "question_en": "The bare noun by number of radicals",
+    "criterion_en": "three, four or five radicals (five is the limit)",
+    "criterion_ar": "باعتبار عدد الأحرف الأصلية: ثلاثي ورباعي وخماسي",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "sarf:170",
+     "en": "Bare triliteral",
+     "ar": "الثلاثي المجرد",
+     "type": "list",
+     "page": "The logical division gives twelve (three vowels on the fāʾ × four states of the ʿayn); فِعُل is unused and فُعِل rare (دُئل), leaving ten; each occurs as noun and as adjective (8667 tracks which). The"
+    },
+    {
+     "id": "sarf:171",
+     "en": "Bare quadriliteral",
+     "ar": "الرباعي المجرد",
+     "type": "list",
+     "page": "Five agreed patterns (جعفر، زبرج، برثن، درهم، قمطر) plus فُعْلَل (جُخدب) added by al-Akhfash and counted by 356, 3284, 9904, 8667 (six)."
+    },
+    {
+     "id": "sarf:172",
+     "en": "Bare quinqueliteral",
+     "ar": "الخماسي المجرد",
+     "type": "list",
+     "page": "Four agreed patterns (سفرجل، قرطعب، جحمرش، قذعمل); others (صنبر، هندلع) disputed. The quinqueliteral admits no derivation and only one additional letter."
+    },
+    {
+     "id": "sarf:434",
+     "en": "Noun of fewer than three letters",
+     "ar": "ما نقص عن ثلاثة أحرف (المحذوف منه)",
+     "type": "kind",
+     "page": "A noun left with fewer than three letters by the deletion of a radical: أب، يد، فم from أبو، يدي، فوه. The deleted letter returns in the dual and in annexation (أبوان، أبوك)."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "sarf:184",
+   "outline": "morphology",
+   "path": "Morphology > Word patterns and derivation > Noun morphology > Derivation",
+   "node": {
+    "id": "sarf:184",
+    "en": "Non-derived noun",
+    "ar": "الاسم الجامد",
+    "type": "kind",
+    "page": "ما لم يؤخذ من غيره: it denotes an entity (اسم ذات: رجل، حجر) or a bare meaning (اسم معنى: the verbal noun and what stands for it; 3284: ومنه مصادر الأفعال الثلاثية المجردة غير الميمية كعلم وقراءة). Its morphological change is limited to number, gender, ending, diminutive and nisba — except the verbal noun, which has its own patterns."
+   },
+   "above": {
+    "id": "sarf:183",
+    "en": "Derivation",
+    "ar": "الجامد والمشتق",
+    "type": "axis",
+    "page": ""
+   },
+   "division": {
+    "en": "Concreteness",
+    "ar": "اسم الذات واسم المعنى",
+    "question_en": "The primitive noun by denoting an entity or a meaning",
+    "criterion_en": "whether it names a concrete entity or an abstract meaning",
+    "criterion_ar": "باعتبار دلالته: اسم ذات واسم معنى (10018؛ 11243: أسماء الأجناس المحسوسة والمعنوية)",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "sarf:186",
+     "en": "Concrete noun",
+     "ar": "اسم الذات",
+     "type": "kind",
+     "page": "أسماء الأجناس المحسوسة (رجل، شجر); not a source of derivation except in the broad sense (نسب، تصغير، ما يشتق من الجامد كاسم الآلة الجامد). The primitive noun of instrument (اسم الآلة الجامد: سكين، فأس"
+    },
+    {
+     "id": "sarf:187",
+     "en": "Abstract noun",
+     "ar": "اسم المعنى",
+     "type": "kind",
+     "page": "أسماء الأجناس المعنوية (11243): the noun denoting an event or notion without an entity; its chief member is the verbal noun (10018 counts the verbal noun among the nouns of meaning; 3284 places the ve"
+    }
+   ],
+   "twins": [
+    {
+     "id": "nahw:102",
+     "outline": "syntax",
+     "node_en": "Substantive",
+     "kinds_en": [
+      "Concrete noun",
+      "Abstract noun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarf:205",
+   "outline": "morphology",
+   "path": "Morphology > Word patterns and derivation > Noun morphology > Derivation",
+   "node": {
+    "id": "sarf:205",
+    "en": "Derived noun",
+    "ar": "الاسم المشتق",
+    "type": "kind",
+    "page": "ما أخذ من غيره ودل على ذات مع ملاحظة صفة; the derived noun is always declinable (3284) and is one of seven by what it denotes together with the event. On this page, the process itself: الاشتقاق (أخذ كلمة من أخرى مع اتفاقهما في الحروف وترتيبها ومناسبة في المعنى) and its three kinds — الصغير (same letters, same order: ضرب/ضارب; the only one that is morphology proper), الكبير (same letters, different"
+   },
+   "above": {
+    "id": "sarf:183",
+    "en": "Derivation",
+    "ar": "الجامد والمشتق",
+    "type": "axis",
+    "page": ""
+   },
+   "division": {
+    "en": "Meaning denoted",
+    "ar": "المشتقات",
+    "question_en": "The derivatives by what each denotes",
+    "criterion_en": "by what the derivative is coined for: the doer, the patient, a fixed quality, excess, the time and place, the instrument",
+    "criterion_ar": "باعتبار ما اشتق له: لمن قام به الفعل، لمن وقع عليه، للثبوت، للزيادة، لزمانه ومكانه، لآلته (122234: ما اشتق من فعل لمن...)",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "sarf:207",
+     "en": "Active participle",
+     "ar": "اسم الفاعل",
+     "type": "kind",
+     "page": "ما اشتق من فعل لمن قام به بمعنى الحدوث. Government is in the syntax outline."
+    },
+    {
+     "id": "sarf:214",
+     "en": "Passive participle",
+     "ar": "اسم المفعول",
+     "type": "kind",
+     "page": "ما اشتق من فعل لمن وقع عليه. Government is in the syntax outline."
+    },
+    {
+     "id": "sarf:218",
+     "en": "Assimilated adjective",
+     "ar": "الصفة المشبهة",
+     "type": "kind",
+     "page": "ما اشتق من فعل لازم لمن قام به على معنى الثبوت; differs from the active participle in denoting a fixed quality, lacking tense, and being formed from the intransitive by analogy (3284 counts five diffe"
+    },
+    {
+     "id": "sarf:223",
+     "en": "Elative",
+     "ar": "اسم التفضيل",
+     "type": "kind",
+     "page": "ما اشتق من فعل لموصوف بزيادة على غيره, on أفعل (feminine فُعلى); the hamza is dropped in خير، شر، حبّ; formed only from a verb meeting the conditions shared with the verbs of wonder; for what fails th"
+    },
+    {
+     "id": "sarf:224",
+     "en": "Nouns of time and place",
+     "ar": "اسما الزمان والمكان",
+     "type": "kind",
+     "page": "اسمان مصوغان من المصدر للدلالة على زمان الفعل أو مكانه. From the triliteral: مَفْعَل when the imperfect has fatḥa or ḍamma on the ʿayn or the verb is defective (مَشرب، مَقتل، مَرمى), مَفْعِل when it h"
+    },
+    {
+     "id": "sarf:231",
+     "en": "Noun of instrument",
+     "ar": "اسم الآلة",
+     "type": "kind",
+     "page": "اسم مصوغ من مصدر الثلاثي المتعدي لما وقع الفعل بواسطته, on three patterns (مِفْعَل: مِبرد؛ مِفْعَال: مِفتاح؛ مِفْعَلَة: مِكنسة) with the later فَعَّالة، فاعِلة، فاعول. The primitive noun of instrument"
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "sarf:214",
+   "outline": "morphology",
+   "path": "Morphology > Word patterns and derivation > Noun morphology > Derivation > Derived noun",
+   "node": {
+    "id": "sarf:214",
+    "en": "Passive participle",
+    "ar": "اسم المفعول",
+    "type": "kind",
+    "page": "ما اشتق من فعل لمن وقع عليه. Government is in the syntax outline."
+   },
+   "above": {
+    "id": "sarf:205",
+    "en": "Derived noun",
+    "ar": "الاسم المشتق",
+    "type": "kind",
+    "page": "ما أخذ من غيره ودل على ذات مع ملاحظة صفة; the derived noun is always declinable (3284) and is one of seven by what it denotes together with the event. On this page, the process itself: الاشتقاق (أخذ كلمة من أخرى مع اتفاقهما في الحروف وترتيبها ومناسبة في المعنى) and its three kinds — الصغير (same let"
+   },
+   "division": {
+    "en": "Source verb length",
+    "ar": "صوغ اسم المفعول",
+    "question_en": "The passive participle by its verb",
+    "criterion_en": "whether formed from the bare triliteral or from a longer verb",
+    "criterion_ar": "باعتبار فعله: من الثلاثي وغيره",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "sarf:216",
+     "en": "Passive participle of the triliteral",
+     "ar": "اسم المفعول من الثلاثي (مفعول)",
+     "type": "kind",
+     "page": "مفعول by analogy (مضروب); the hollow root by transfer (مقول، مبيع، Tamīm مبيوع), the defective (مرميّ، مدعوّ); heard forms with its sense: فعيل، فِعْل، فَعَل، فُعْلة (قتيل، ذِبح، قَنَص، أُكلة)."
+    },
+    {
+     "id": "sarf:217",
+     "en": "Passive participle of the non-triliteral",
+     "ar": "اسم المفعول من غير الثلاثي",
+     "type": "kind",
+     "page": "Like the active participle with fatḥa on the letter before the last (مُكرَم، مُستخرَج)."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "sarf:218",
+   "outline": "morphology",
+   "path": "Morphology > Word patterns and derivation > Noun morphology > Derivation > Derived noun",
+   "node": {
+    "id": "sarf:218",
+    "en": "Assimilated adjective",
+    "ar": "الصفة المشبهة",
+    "type": "kind",
+    "page": "ما اشتق من فعل لازم لمن قام به على معنى الثبوت; differs from the active participle in denoting a fixed quality, lacking tense, and being formed from the intransitive by analogy (3284 counts five differences); it may or may not match the imperfect's measure (طاهر القلب vs حسن: 9904, 11825). Government is in the syntax outline."
+   },
+   "above": {
+    "id": "sarf:205",
+    "en": "Derived noun",
+    "ar": "الاسم المشتق",
+    "type": "kind",
+    "page": "ما أخذ من غيره ودل على ذات مع ملاحظة صفة; the derived noun is always declinable (3284) and is one of seven by what it denotes together with the event. On this page, the process itself: الاشتقاق (أخذ كلمة من أخرى مع اتفاقهما في الحروف وترتيبها ومناسبة في المعنى) and its three kinds — الصغير (same let"
+   },
+   "division": {
+    "en": "Source verb pattern",
+    "ar": "صوغ الصفة المشبهة",
+    "question_en": "The assimilated adjective by the class of its verb",
+    "criterion_en": "by the pattern of the source verb (22391, 11825, 10018, 11243)",
+    "criterion_ar": "باعتبار بناء الفعل الذي تؤخذ منه: من فَعِلَ ومن فَعُلَ ومن فَعَلَ",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "sarf:220",
+     "en": "From faʿila (fariḥa class)",
+     "ar": "من فَعِلَ (باب فرح)",
+     "type": "list",
+     "page": "فَعِل for inner accidents (فرِح، حذِر), أفعل/فعلاء for colours, defects and adornments (أحمر، أعور، أكحل), فعلان/فعلى for emptiness, fullness and inner heat (عطشان، شبعان، غضبان). The pattern أَفْعَل "
+    },
+    {
+     "id": "sarf:221",
+     "en": "From faʿula (karuma class)",
+     "ar": "من فَعُلَ (باب كرم)",
+     "type": "list",
+     "page": "فعيل most often (كريم), then فَعْل (ضخم), أفعل, فَعَل (حسن), فَعَال (جبان), فُعَال (شجاع), فُعُل (جنب), فِعْل (صفر), فَعُول (وقور). Shared patterns: فَعْل is also a verbal-noun pattern of the triliter"
+    },
+    {
+     "id": "sarf:222",
+     "en": "From faʿala (rare)",
+     "ar": "من فَعَلَ (قليل)",
+     "type": "list",
+     "page": "أفعل (أشيب), فيعِل for the hollow (سيّد، ميّت), فيعَل, فعيل (شيخ)."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "sarf:224",
+   "outline": "morphology",
+   "path": "Morphology > Word patterns and derivation > Noun morphology > Derivation > Derived noun",
+   "node": {
+    "id": "sarf:224",
+    "en": "Nouns of time and place",
+    "ar": "اسما الزمان والمكان",
+    "type": "kind",
+    "page": "اسمان مصوغان من المصدر للدلالة على زمان الفعل أو مكانه. From the triliteral: مَفْعَل when the imperfect has fatḥa or ḍamma on the ʿayn or the verb is defective (مَشرب، مَقتل، مَرمى), مَفْعِل when it has kasra or the verb is wāw-initial (مَضرب، مَوعد); from other verbs on the pattern of the passive participle (مُخرَج، مُستخرَج); heard مَفْعِل (مسجد، مشرق) and مَفْعَلة for abundance (مَأسدة)."
+   },
+   "above": {
+    "id": "sarf:205",
+    "en": "Derived noun",
+    "ar": "الاسم المشتق",
+    "type": "kind",
+    "page": "ما أخذ من غيره ودل على ذات مع ملاحظة صفة; the derived noun is always declinable (3284) and is one of seven by what it denotes together with the event. On this page, the process itself: الاشتقاق (أخذ كلمة من أخرى مع اتفاقهما في الحروف وترتيبها ومناسبة في المعنى) and its three kinds — الصغير (same let"
+   },
+   "division": {
+    "en": "Source verb length",
+    "ar": "صوغ اسمي الزمان والمكان",
+    "question_en": "The nouns of time and place by their verb",
+    "criterion_en": "By their verb: from the triliteral (mafʿal, mafʿil) or from the non-triliteral (the passive-participle form) (3284, 11243, 10018)",
+    "criterion_ar": "باعتبار فعلهما: من الثلاثي (على مَفْعَل ومَفْعِل) ومن غير الثلاثي (على صيغة اسم المفعول) (3284؛ 11243؛ 10018)",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "sarf:226",
+     "en": "From the triliteral",
+     "ar": "اسما الزمان والمكان من الثلاثي",
+     "type": "kind",
+     "page": "مَفْعَل or مَفْعِل by the vowel of the imperfect's ʿayn and the soundness of the verb (the axis below); مَفْعَلَة for abundance of a thing in a place (مَأسَدة)."
+    },
+    {
+     "id": "sarf:230",
+     "en": "From the non-triliteral",
+     "ar": "من غير الثلاثي",
+     "type": "kind",
+     "page": "مُخرَج، مُستخرَج، مُلتقى: the same form serves verbal noun, passive participle, time and place, told apart by context."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "sarf:226",
+   "outline": "morphology",
+   "path": "Morphology > Word patterns and derivation > Noun morphology > Derivation > Derived noun > Nouns of time and place",
+   "node": {
+    "id": "sarf:226",
+    "en": "From the triliteral",
+    "ar": "اسما الزمان والمكان من الثلاثي",
+    "type": "kind",
+    "page": "مَفْعَل or مَفْعِل by the vowel of the imperfect's ʿayn and the soundness of the verb (the axis below); مَفْعَلَة for abundance of a thing in a place (مَأسَدة)."
+   },
+   "above": {
+    "id": "sarf:224",
+    "en": "Nouns of time and place",
+    "ar": "اسما الزمان والمكان",
+    "type": "kind",
+    "page": "اسمان مصوغان من المصدر للدلالة على زمان الفعل أو مكانه. From the triliteral: مَفْعَل when the imperfect has fatḥa or ḍamma on the ʿayn or the verb is defective (مَشرب، مَقتل، مَرمى), مَفْعِل when it has kasra or the verb is wāw-initial (مَضرب، مَوعد); from other verbs on the pattern of the passive p"
+   },
+   "division": {
+    "en": "Imperfect's middle vowel and verb weakness",
+    "ar": "مَفْعَل ومَفْعِل",
+    "question_en": "From the triliteral, by the imperfect ʿayn and the verb's weakness",
+    "criterion_en": "mafʿal for ḍamma/fatḥa on the imperfect ʿayn and for the defective verb; mafʿil for kasra and for the first-weak verb with a sound lām (22391, 10018)",
+    "criterion_ar": "بحسب حركة عين المضارع واعتلال الفعل: مَفْعَل لمضموم العين ومفتوحها وللناقص؛ مَفْعِل لمكسور العين وللمثال الصحيح اللام (22391؛ 10018)",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "sarf:228",
+     "en": "mafʿal",
+     "ar": "مَفْعَل",
+     "type": "kind",
+     "page": "From يفعُل and يفعَل (مَشرب، مَقتل، مَذهب) and from the defective verb whatever its imperfect (مَرمى، مَسعى); heard مَفْعَلة for abundance (مَأسدة) is on the parent page."
+    },
+    {
+     "id": "sarf:229",
+     "en": "mafʿil",
+     "ar": "مَفْعِل",
+     "type": "kind",
+     "page": "From يفعِل (مَضرب، مَجلس) and from the wāw-initial verb with a sound lām whatever its imperfect (مَوعد، مَوضع); heard مَفْعِل against analogy (مسجد، مشرق، مغرب)."
+    }
+   ],
+   "twins": []
+  }
+ ]
+}

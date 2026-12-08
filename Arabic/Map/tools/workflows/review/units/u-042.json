@@ -1,0 +1,734 @@
+{
+ "unit": "u-042",
+ "entries": [
+  {
+   "k": "node",
+   "id": "sarf:121",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "تام التصرف وناقصه",
+   "en": "Fully and partly conjugating verbs",
+   "parent": {
+    "ar": "الفعل المتصرف",
+    "en": "Conjugating verb"
+   },
+   "beneath": [
+    "Fully conjugating",
+    "Partly conjugating"
+   ],
+   "question_en": "The conjugable verb by completeness of its conjugation",
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "sarf:124",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المتعدي واللازم",
+   "en": "Verbs by transitivity",
+   "parent": {
+    "ar": "أقسام الفعل",
+    "en": "Kinds of the verb"
+   },
+   "beneath": [
+    "Transitive verb",
+    "Intransitive verb"
+   ],
+   "question_en": "The verb by transitive vs intransitive (as a formal matter)",
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "sarf:127",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المعلوم والمجهول",
+   "en": "Verbs by voice",
+   "parent": {
+    "ar": "أقسام الفعل",
+    "en": "Kinds of the verb"
+   },
+   "beneath": [
+    "Active verb",
+    "Passive verb"
+   ],
+   "question_en": "The verb by voice",
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "sarf:431",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الفعل باعتبار عدد أصوله",
+   "en": "Verbs by number of radicals",
+   "parent": {
+    "ar": "أقسام الفعل",
+    "en": "Kinds of the verb"
+   },
+   "beneath": [
+    "Triliteral verb",
+    "Quadriliteral verb"
+   ],
+   "question_en": "Verbs by number of radicals",
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "sarf:131",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أنواع العمليات",
+   "en": "Kinds of operation on the verb",
+   "parent": {
+    "ar": "أحكام الفعل",
+    "en": "Rules of the verb"
+   },
+   "beneath": [
+    "Forming verbs from one another",
+    "Forming the passive",
+    "Emphasis of verbs with the nūn",
+    "Attaching the subject pronouns"
+   ],
+   "question_en": "The operation by its kind",
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "sarf:134",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "بناء الماضي والمضارع للمجهول",
+   "en": "Passive of the perfect and the imperfect",
+   "parent": {
+    "ar": "بناء الفعل للمجهول",
+    "en": "Forming the passive"
+   },
+   "beneath": [
+    "Passive of the perfect",
+    "Passive of the imperfect"
+   ],
+   "question_en": "Forming the passive by the tense of the verb",
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "sarf:137",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "توكيد الفعل بالنون",
+   "en": "Emphasis of verbs with the nūn",
+   "parent": {
+    "ar": "أنواع العمليات",
+    "en": "Kinds of operation on the verb"
+   },
+   "beneath": [
+    "Which verbs take the nūn of emphasis",
+    "Heavy and light nūn of emphasis"
+   ],
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "sarf:138",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "قبول الفعل للتوكيد",
+   "en": "Which verbs take the nūn of emphasis",
+   "parent": {
+    "ar": "توكيد الفعل بالنون",
+    "en": "Emphasis of verbs with the nūn"
+   },
+   "beneath": [
+    "Never emphasized (the perfect)",
+    "Always emphasized (the imperative)",
+    "Sometimes emphasized (the imperfect)"
+   ],
+   "question_en": "The verb by whether it admits the nūn of emphasis",
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "sarf:139",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "ما لا يؤكد أصلا (الماضي)",
+   "en": "Never emphasized (the perfect)",
+   "parent": {
+    "ar": "قبول الفعل للتوكيد",
+    "en": "Which verbs take the nūn of emphasis"
+   },
+   "beneath": [],
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "sarf:140",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "ما يؤكد دائما (الأمر)",
+   "en": "Always emphasized (the imperative)",
+   "parent": {
+    "ar": "قبول الفعل للتوكيد",
+    "en": "Which verbs take the nūn of emphasis"
+   },
+   "beneath": [],
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "sarf:141",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "ما يؤكد أحيانا (المضارع)",
+   "en": "Sometimes emphasized (the imperfect)",
+   "parent": {
+    "ar": "قبول الفعل للتوكيد",
+    "en": "Which verbs take the nūn of emphasis"
+   },
+   "beneath": [
+    "When the imperfect is emphasized"
+   ],
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "sarf:142",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أحوال توكيد المضارع",
+   "en": "When the imperfect is emphasized",
+   "parent": {
+    "ar": "ما يؤكد أحيانا (المضارع)",
+    "en": "Sometimes emphasized (the imperfect)"
+   },
+   "beneath": [
+    "Obligatory emphasis",
+    "Near-obligatory emphasis",
+    "Frequent emphasis",
+    "Rare emphasis",
+    "Impossible emphasis"
+   ],
+   "question_en": "Emphasising the imperfect by obligation and frequency",
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "sarf:148",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "النون الثقيلة والخفيفة",
+   "en": "Heavy and light nūn of emphasis",
+   "parent": {
+    "ar": "توكيد الفعل بالنون",
+    "en": "Emphasis of verbs with the nūn"
+   },
+   "beneath": [
+    "Heavy nūn",
+    "Light nūn"
+   ],
+   "question_en": "The nūn of emphasis by gemination",
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "sarf:152",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أحكام الأفعال عند الإسناد",
+   "en": "Attaching subject pronouns to each verb class",
+   "parent": {
+    "ar": "إسناد الفعل إلى الضمائر",
+    "en": "Attaching the subject pronouns"
+   },
+   "beneath": [
+    "Intact and hamzated verbs with pronouns",
+    "Doubled verb with the subject pronouns",
+    "Assimilated verb with the subject pronouns",
+    "Hollow verb with the subject pronouns",
+    "Defective verb with the subject pronouns",
+    "Doubly weak verb with subject pronouns"
+   ],
+   "question_en": "The verb attached to the subject pronouns, by the class of the verb",
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "sarf:153",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "حكم السالم والمهموز",
+   "en": "Intact and hamzated verbs with pronouns",
+   "parent": {
+    "ar": "أحكام الأفعال عند الإسناد",
+    "en": "Attaching subject pronouns to each verb class"
+   },
+   "beneath": [],
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "sarf:158",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "حكم اللفيف",
+   "en": "Doubly weak verb with subject pronouns",
+   "parent": {
+    "ar": "أحكام الأفعال عند الإسناد",
+    "en": "Attaching subject pronouns to each verb class"
+   },
+   "beneath": [],
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "sarf:160",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "معاني المجرد والمزيد",
+   "en": "Meanings of bare and augmented patterns",
+   "parent": {
+    "ar": "معاني أبنية الأفعال",
+    "en": "Meanings of the verb patterns"
+   },
+   "beneath": [
+    "Meanings of the bare patterns",
+    "Meanings of the augmented forms"
+   ],
+   "question_en": "The meanings of the patterns by bare vs augmented verb",
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "sarf:163",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المطاوعة وسائر المعاني",
+   "en": "Quasi-passive and other meanings of augmentation",
+   "parent": {
+    "ar": "معاني صيغ الزوائد",
+    "en": "Meanings of the augmented forms"
+   },
+   "beneath": [
+    "Quasi-passive",
+    "Other meanings of augmentation"
+   ],
+   "question_en": "Augmentation of the verb by its meaning (the meanings of the augmented forms)",
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "sarf:167",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الاسم المجرد والمزيد",
+   "en": "Bare and augmented nouns",
+   "parent": {
+    "ar": "تصريف الأسماء",
+    "en": "Noun morphology"
+   },
+   "beneath": [
+    "Bare noun",
+    "Augmented noun"
+   ],
+   "question_en": "The noun by bare vs augmented",
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "sarf:169",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الثلاثي والرباعي والخماسي",
+   "en": "Bare nouns by number of radicals",
+   "parent": {
+    "ar": "الاسم المجرد",
+    "en": "Bare noun"
+   },
+   "beneath": [
+    "Bare triliteral",
+    "Bare quadriliteral",
+    "Bare quinqueliteral",
+    "Noun below three letters"
+   ],
+   "question_en": "The bare noun by number of radicals",
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "sarf:174",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "مزيد الثلاثي والرباعي والخماسي",
+   "en": "Augmented nouns by number of radicals",
+   "parent": {
+    "ar": "الاسم المزيد فيه",
+    "en": "Augmented noun"
+   },
+   "beneath": [
+    "Augmented triliteral",
+    "Augmented quadriliteral",
+    "Augmented quinqueliteral"
+   ],
+   "question_en": "The augmented noun by number of radicals",
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "sarf:178",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "عدد الزوائد",
+   "en": "Augmented nouns by number of added letters",
+   "parent": {
+    "ar": "الاسم المزيد فيه",
+    "en": "Augmented noun"
+   },
+   "beneath": [
+    "One augment",
+    "Two augments",
+    "Three augments",
+    "Four augments"
+   ],
+   "question_en": "The augmented noun by number of augments",
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "sarf:183",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الجامد والمشتق",
+   "en": "Nouns by derivation",
+   "parent": {
+    "ar": "تصريف الأسماء",
+    "en": "Noun morphology"
+   },
+   "beneath": [
+    "Non-derived noun",
+    "Derived noun"
+   ],
+   "question_en": "The noun by primitive vs derived",
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "sarf:185",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "اسم الذات واسم المعنى",
+   "en": "Concrete and abstract non-derived nouns",
+   "parent": {
+    "ar": "الاسم الجامد",
+    "en": "Non-derived noun"
+   },
+   "beneath": [
+    "Concrete noun",
+    "Abstract noun"
+   ],
+   "question_en": "The primitive noun by denoting an entity or a meaning",
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "sarf:188",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المصدر وما يقوم مقامه",
+   "en": "The verbal noun and its equivalents",
+   "parent": {
+    "ar": "اسم المعنى",
+    "en": "Abstract noun"
+   },
+   "beneath": [
+    "Verbal noun",
+    "Quasi-verbal noun",
+    "Artificial verbal noun",
+    "Participle-pattern nouns with verbal-noun meaning"
+   ],
+   "question_en": "What names the event by whether it runs on its verb and contains its letters",
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "sarf:190",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المصدر الميمي وغير الميمي",
+   "en": "Verbal nouns with and without mīm",
+   "parent": {
+    "ar": "المصدر",
+    "en": "Verbal noun"
+   },
+   "beneath": [
+    "Verbal noun without mīm",
+    "Verbal noun with mīm"
+   ],
+   "question_en": "The maṣdar by the added mīm",
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "sarf:192",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "مصدر الثلاثي وغير الثلاثي",
+   "en": "Verbal nouns of triliteral and longer verbs",
+   "parent": {
+    "ar": "المصدر غير الميمي",
+    "en": "Verbal noun without mīm"
+   },
+   "beneath": [
+    "Verbal noun of the bare triliteral",
+    "Verbal noun of the non-triliteral"
+   ],
+   "question_en": "The maṣdar by its verb",
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "sarf:195",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المصدر القياسي والسماعي",
+   "en": "Verbal nouns by regularity",
+   "parent": {
+    "ar": "المصدر غير الميمي",
+    "en": "Verbal noun without mīm"
+   },
+   "beneath": [
+    "Regular verbal noun",
+    "Attested verbal noun"
+   ],
+   "question_en": "The maṣdar by regularity",
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "sarf:199",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المرة والهيئة",
+   "en": "Verbal nouns marking a single occurrence or manner",
+   "parent": {
+    "ar": "المصدر",
+    "en": "Verbal noun"
+   },
+   "beneath": [
+    "Verbal noun marking neither occurrence nor manner",
+    "Noun of single occurrence",
+    "Noun of manner"
+   ],
+   "question_en": "The maṣdar by what it adds to the bare event",
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "sarf:206",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المشتقات",
+   "en": "Kinds of the derived noun",
+   "parent": {
+    "ar": "الاسم المشتق",
+    "en": "Derived noun"
+   },
+   "beneath": [
+    "Active participle",
+    "Passive participle",
+    "Verbal adjective",
+    "Elative",
+    "Nouns of time and place",
+    "Noun of instrument"
+   ],
+   "question_en": "The derivatives by what each denotes",
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "sarf:211",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "اسم الفاعل وصيغ المبالغة",
+   "en": "Active participles and intensive forms",
+   "parent": {
+    "ar": "اسم الفاعل",
+    "en": "Active participle"
+   },
+   "beneath": [
+    "Plain active participle",
+    "Intensive forms"
+   ],
+   "question_en": "The active participle by intensification",
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "sarf:215",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "صوغ اسم المفعول",
+   "en": "Forming the passive participle",
+   "parent": {
+    "ar": "اسم المفعول",
+    "en": "Passive participle"
+   },
+   "beneath": [
+    "Passive participle of the triliteral",
+    "Passive participle of the non-triliteral"
+   ],
+   "question_en": "The passive participle by its verb",
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "sarf:219",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "صوغ الصفة المشبهة",
+   "en": "Forming the verbal adjective",
+   "parent": {
+    "ar": "الصفة المشبهة",
+    "en": "Verbal adjective"
+   },
+   "beneath": [
+    "From faʿila",
+    "From faʿula",
+    "From faʿala (rare)"
+   ],
+   "question_en": "The assimilated adjective by the class of its verb",
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "sarf:220",
+   "outline": "morphology",
+   "type": "list",
+   "ar": "من فَعِلَ (باب فرح)",
+   "en": "From faʿila",
+   "parent": {
+    "ar": "صوغ الصفة المشبهة",
+    "en": "Forming the verbal adjective"
+   },
+   "beneath": [],
+   "members": [
+    "faʿil",
+    "afʿal",
+    "faʿlān"
+   ],
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "sarf:221",
+   "outline": "morphology",
+   "type": "list",
+   "ar": "من فَعُلَ (باب كرم)",
+   "en": "From faʿula",
+   "parent": {
+    "ar": "صوغ الصفة المشبهة",
+    "en": "Forming the verbal adjective"
+   },
+   "beneath": [],
+   "members": [
+    "faʿīl",
+    "faʿl",
+    "afʿal",
+    "faʿal",
+    "faʿāl",
+    "fuʿāl",
+    "fuʿul",
+    "fiʿl"
+   ],
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "sarf:222",
+   "outline": "morphology",
+   "type": "list",
+   "ar": "من فَعَلَ (قليل)",
+   "en": "From faʿala (rare)",
+   "parent": {
+    "ar": "صوغ الصفة المشبهة",
+    "en": "Forming the verbal adjective"
+   },
+   "beneath": [],
+   "members": [
+    "afʿal",
+    "fayʿil",
+    "fayʿal",
+    "faʿīl"
+   ],
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "sarf:225",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "صوغ اسمي الزمان والمكان",
+   "en": "Forming the nouns of time and place",
+   "parent": {
+    "ar": "اسما الزمان والمكان",
+    "en": "Nouns of time and place"
+   },
+   "beneath": [
+    "From the triliteral",
+    "From the non-triliteral"
+   ],
+   "question_en": "The nouns of time and place by their verb",
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "sarf:227",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "مَفْعَل ومَفْعِل",
+   "en": "The patterns mafʿal and mafʿil",
+   "parent": {
+    "ar": "اسما الزمان والمكان من الثلاثي",
+    "en": "From the triliteral"
+   },
+   "beneath": [
+    "mafʿal",
+    "mafʿil"
+   ],
+   "question_en": "From the triliteral, by the imperfect ʿayn and the verb's weakness",
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "sarf:232",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المذكر والمؤنث",
+   "en": "Nouns by gender",
+   "parent": {
+    "ar": "تصريف الأسماء",
+    "en": "Noun morphology"
+   },
+   "beneath": [
+    "Masculine noun",
+    "Feminine noun"
+   ],
+   "question_en": "The noun by gender",
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "sarf:233",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "المذكر",
+   "en": "Masculine noun",
+   "parent": {
+    "ar": "المذكر والمؤنث",
+    "en": "Nouns by gender"
+   },
+   "beneath": [],
+   "i": 40
+  }
+ ]
+}

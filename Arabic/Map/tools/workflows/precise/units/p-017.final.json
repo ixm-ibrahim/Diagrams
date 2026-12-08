@@ -1,0 +1,33 @@
+{
+ "changes": [
+  {
+   "id": "nahw:35",
+   "field": "question_en",
+   "old": "Proper nouns by what they fix",
+   "new": "Proper nouns by what they name",
+   "why": "'fix' only gestures at تعيين المسمى (a student cannot tell what a name fixes); 'name' is the exact verb, the one the criterion ('names an individual or a whole kind') and both kinds' pages ('names one individual', 'names the kind as a whole') already use, so the row says one thing in one word. One-word swap; the statement keeps its shape and still reads with the heading 'Scope of reference'. Accepted by the skeptic."
+  },
+  {
+   "id": "nahw:36",
+   "field": "en",
+   "old": "Personal proper noun",
+   "new": "Individual proper noun",
+   "why": "علم الشخص names one individual of any sort (the page's own examples are زيد and مكة; the Alfiyya's examples include a tribe, a town, a horse, a camel, a goat and a dog); English 'personal' means 'of a person', so a student learns a narrower, wrong notion and cannot fit مكة under it. 'Individual' is the criterion's own word ('names an individual'), the glossary's rendering of الشخص, and pairs with the sibling 'Generic proper noun'. One-word swap, singular, parallel; no other unit carries this name, so nothing splits across outlines. Accepted by the skeptic; the overlay data/english.json ('علم-شخص', and 'مسمي-علم-شخصي' = 'Referent of the personal proper noun') and the glossary entry 'علم الشخص / العلم الشخصي' should follow so the spine and overlay agree."
+  },
+  {
+   "id": "nahw:609",
+   "field": "question_en",
+   "old": "Proper nouns by the word that serves as the name: whether it had a use before it became a name, and whether it is one word or a compound",
+   "new": "Proper nouns by the word that serves as the name: whether it had a use before it became a name, and whether it is a single word or a compound",
+   "why": "المفرد is the fixed name 'Single word'; the kind under the composition row is 'Single-word proper noun' and p-018 accepted 'by whether the name is a single word or a compound' for that row's criterion (nahw:41), so this statement now names the notion the same way as the row it introduces and as the fixed name. 'one word' is the everyday phrase standing where that exact term exists; one word swapped, sentence shape unchanged. Accepted by the skeptic."
+  },
+  {
+   "id": "nahw:30",
+   "field": "question_en",
+   "old": "Concealed pronouns by necessity",
+   "new": "Concealed pronouns by the necessity of their concealment",
+   "why": "Bare 'necessity' is a gesture (necessity of what?), and 'by necessity' is the English idiom for 'necessarily', so the statement reads as 'pronouns that are necessarily concealed', which is the first kind alone, not the sorting of every concealed pronoun by whether its concealment is obligatory or optional (وجوب الاستتار). Naming the complement, as the heading 'Necessity of concealment' already does, makes it exact; the sisters 'Overt pronouns by attachment' and 'Detached pronouns by case' keep the same 'X by Y' shape. Added from the skeptic's missed list, in the skeptic's wording; I had flagged the misreading in my first note but left the statement unchanged."
+  }
+ ],
+ "note": "Dropped the three nahw:21 changes ('Pronoun positions' / 'the position they can fill' / 'which positions' to 'inflectional position(s)'): the skeptic is right on the facts (the inflection outline's copy is irab:71 in p-004, not irab:72, but both its proposer and skeptic kept 'Pronoun positions' and 'Pronouns by the positions they can fill', and the glossary binds مواضع الضمير المتصل to that same wording under rule 4 and says 'مواضع as المحل is positions'), the criterion already spells out 'nominative, accusative, genitive' and the three kinds beneath name those positions, so the student learns the exact notion from the current wording, and changing the syntax copy alone would name one Arabic classification two ways; if the user wants 'inflectional' here because the Arabic criterion says المحل الإعرابي, it must be done in both outlines together, not in this unit. Read all six classifications again and left as exact: 'Overt pronoun', 'Attachment', 'Overt pronouns by attachment', 'attaches to its governor or stands alone' (الاتصال والانفصال, يستقل بنفسه); 'Attached pronoun', 'Detached pronoun'; the three position lists 'Specific to the nominative position', 'Common to the accusative and genitive positions', 'Common to the three positions' (المختص، المشترك, named alike in p-004); 'Case', 'Detached pronouns by case', 'nominative or accusative' (standard terms for a noun's state, one criterion, so not churned into 'inflectional state'); 'Concealed pronoun', 'Necessity of concealment', 'Obligatorily/Optionally concealed pronoun', 'an overt noun could replace it' (يخلفه ظاهر); 'Scope of reference', 'names an individual or a whole kind' (الجنس in the grammarians' loose sense; the logicians' 'genus' would be wrong for أسامة), 'Generic proper noun'; 'The name as a word', 'the word that serves as the name', 'had a use before it became a name' (سبق الاستعمال), 'apart from what it names', 'Name origin', 'Name composition'; plural list names ('Detached nominative pronouns') are the user's open number question, not a precision matter, and 'memorised' in the nahw:26 criterion is a spelling, not a vague word; pages were not judged because they do not change."
+}

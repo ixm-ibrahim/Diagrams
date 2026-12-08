@@ -1,0 +1,39 @@
+{
+ "unit": "i-159",
+ "owner": "nahw:116",
+ "moves": [
+  {
+   "ruling": "كونه-للحال-او-استقبال",
+   "from": "nahw:116",
+   "to": "nahw:588",
+   "action": "push",
+   "why": "'Being for the present or future, not the past' is the first of the two conditions on which the bare participle governs (the kind's own page lists it), and the condition applies to that kind alone: the participle with al governs whether it means past, present or future, so this is not true of it. The division's criterion says the same: with the article, unconditional; without it, two conditions."
+  },
+  {
+   "ruling": "اعتماد",
+   "from": "nahw:116",
+   "to": "nahw:588",
+   "action": "push",
+   "why": "Reliance on something before it (a negation, a question, a vocative particle, a qualified noun, a subject it is predicate of, an owner of a hal) is the second of the two conditions of the bare participle; the participle with al governs without relying on anything. Its one nested case goes with it."
+  },
+  {
+   "ruling": "اعتماد-علي-موصوف-مقدر",
+   "from": "nahw:116",
+   "to": "nahw:588",
+   "action": "push",
+   "why": "This relaxes the reliance condition (relying on a qualified noun that is implied rather than stated counts as reliance), so it is operative only where reliance is required, i.e. for the bare participle; it follows الاعتماد down. The participle with al never needs to rely on anything."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The division's own question is 'the governing participle: with or without al', and the two conditions pushed down are conditions of government. So this classification presupposes that the active participle is being looked at as a governor. If nahw:116 also has (or gets) a classification governing / non-governing (عامل / غير عامل: the ruling إتباع مجرور اسم الفاعل speaks of 'إن كان الوصف غير عامل', and إضافة اسم الفاعل إلى مفعوله is stated of 'اسم الفاعل العامل'), this with/without-al division belongs beneath the governing kind."
+  },
+  {
+   "note": "The bare participle's condition 'present or future, not past' presupposes a classification of the active participle by the time it denotes (past / present / future). The bare participle's government only makes sense for the present-or-future kind of that classification, while the participle with al governs in all three; so if nahw:116 carries a by-tense classification, the bare kind's rulings sit beneath its present/future kind."
+  },
+  {
+   "note": "Aside, not a dependency: the owner carries two rulings with the same content, تثنية اسم الفاعل وجمعه and ما سوى المفرد (both say the dual and plural are like the singular in governing and in the conditions; the first also covers the intensive forms). They sit on the same node, so this inheritance check leaves both where they are; a dedupe pass could fold ما سوى المفرد into the first."
+  }
+ ],
+ "stays": 7
+}

@@ -1,0 +1,59 @@
+{
+ "id": "nahw:341",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "group",
+   "heading_en": "Form of the circumstantial accusative",
+   "heading_ar": "الحال باعتبار لفظها",
+   "question_en": "The classifications of the circumstantial accusative by the expression that fills it: a word, a clause or a phrase; and, for a word, a derived form or a primitive.",
+   "criterion_en": "each sorts the circumstantial accusative by the form of the expression that stands as it, not by the state it describes",
+   "criterion_ar": "باعتبار لفظ الحال: أكلمة هي أم جملة أم شبه جملة، وإن كانت كلمة أمشتقة هي أم جامدة",
+   "members": [
+    "nahw:342",
+    "nahw:352"
+   ],
+   "why": "Both ask what kind of expression stands as the حال before asking anything about the state it names: a word, a clause or a phrase (342), and, for a word, a derived form such as اسم الفاعل or a primitive (352). The books pair them in the same breath: الحال المفردة إما مشتقة أو جامدة. Form comes first because derivation presupposes a single word."
+  },
+  {
+   "kind": "group",
+   "heading_en": "The state it describes",
+   "heading_ar": "الحال باعتبار معناها",
+   "question_en": "The classifications of the circumstantial accusative by the state (الهيئة) it describes: whether that state passes or lasts, whether it holds at the time of the action or later, and whether it is the owner's own state or that of something tied to the owner.",
+   "criterion_en": "each sorts the circumstantial accusative by a property of the state it describes: how long it lasts, when it holds, whose it is",
+   "criterion_ar": "باعتبار الهيئة التي تدل عليها الحال: دوامها، وزمانها، وصاحبها",
+   "members": [
+    "nahw:349",
+    "nahw:568",
+    "nahw:355"
+   ],
+   "why": "All three describe the state itself, not the words that carry it: does it pass or last (منتقلة/ثابتة, 349), does it hold when the action happens or only later (مقارنة/مقدَّرة, 568), and is it the owner's own state or the state of something connected to the owner (حقيقية/سببية, 355). Transience first because the books state it as a condition of the حال (منتقلة); timing next to it because both are about time; the classification found in one book last."
+  },
+  {
+   "kind": "group",
+   "heading_en": "What it is mentioned for",
+   "heading_ar": "الحال باعتبار الغرض منها",
+   "question_en": "The classifications of the circumstantial accusative by why the speaker mentions it: to add information or to emphasize what the sentence already gives; for its own sake or to pave the way for the description that follows.",
+   "criterion_en": "each sorts the circumstantial accusative by the purpose for which it is mentioned, not by its form or by the state's own properties",
+   "criterion_ar": "باعتبار الغرض من ذكر الحال: للتأسيس أو للتوكيد، ولذاتها أو توطئة لما بعدها",
+   "members": [
+    "nahw:346",
+    "nahw:358"
+   ],
+   "why": "Both ask why the حال is said at all: to inform or to emphasize (مؤسسة/مؤكدة, 346), and for itself or as a preparation for the adjective that follows (مقصودة لذاتها/موطئة, 358). Read with the heading, each kind is a reason for mentioning the حال, which neither the form group nor the state group covers. The emphatic classification first: it is in four of the books and in the Alfiyya (وعامل الحال بها قد أكدا)."
+  }
+ ],
+ "dependencies": [
+  {
+   "classification": "nahw:352",
+   "depends_on": "nahw:343",
+   "note": "Derived or primitive (مشتقة/جامدة) applies only to the single-word circumstantial accusative; a clause or a quasi-sentence is neither. The books present it as the division of the single-word حال (المفردة إما مشتقة أو جامدة). If moved beneath 343, the form group above shrinks to one member and the node would be regrouped as the state group and the purpose group beside the ungrouped form classification."
+  },
+  {
+   "classification": "nahw:358",
+   "depends_on": "nahw:354",
+   "note": "Partial dependence, for the user's decision: the preparatory kind (الموطئة, 360) is always a primitive noun whose following adjective carries the real state (قرآنًا عربيًا), and the books list it among the cases of الحال الجامدة; the other kind (مقصودة لذاتها, 359) covers every other حال, so the classification as a whole is not confined to the non-derived kind."
+  }
+ ],
+ "why": "Seven criteria in one row hide that they look at three different things. Two look at the expression that fills the slot: a word, a clause or a phrase, and, for a word, derived or primitive; that is the حال's form (342, 352). Three look at the state the حال names: whether it passes or lasts, when it holds, whose it is; that is its meaning (349, 568, 355). Two look at why the speaker says it: to inform or to emphasize, for its own sake or to prepare for what follows; that is its use (346, 358). Once each group heading is read, every membership is plain, so the level explains something, and the groups are 2 / 3 / 2, so it pays for itself. Order: form before meaning, use last; inside each group the primary or better-attested classification first and the single-book ones last. Two groupings were considered and not used: the books' own pairing of الانتقال with الاشتقاق is a pairing of the غالب conditions (which the page already records as شروط الحال), not of what the classifications look at, and it cuts across form and meaning; and a two-way split, form (342, 352) against meaning (the other five), is the books' الاسم باعتبار لفظه وباعتبار معناه pattern and is the fallback if the boundary between the state's own properties and the reason for mentioning the حال seems debatable, but it leaves a five-row list that still mixes those two things. A flat seven is the least informative option. The derived/primitive classification holds only of the single-word حال, and the preparatory حال is always a primitive word; both are reported as dependencies rather than used as groups, per rule 4."
+}

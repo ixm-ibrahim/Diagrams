@@ -1,0 +1,132 @@
+{
+ "outline": "syntax",
+ "owner": {
+  "id": "nahw:19",
+  "en": "Overt pronoun",
+  "ar": "الضمير البارز",
+  "type": "kind",
+  "page": "The pronoun that has a spoken form; divided by whether it can stand alone.",
+  "rulings": [
+   {
+    "id": "وصل-ضمير-وفصله",
+    "en": "Attaching and detaching the pronoun",
+    "ar": "وصل الضمير وفصله",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "كل موضع أمكن أن يؤتى فيه بالضمير المتصل لا يجوز العدول عنه إلى المنفصل إلا فيما سيذكره المصنف، فإن لم يمكن الإتيان بالمتصل تعين المنفصل",
+    "definition_en": "Wherever the attached pronoun can be used, departing from it to the detached is not allowed, except in cases the author will mention; if the attached is impossible, the detached is required.",
+    "cases": 0,
+    "sub_rulings": 3,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ضمير-محذوف",
+    "en": "Deleted pronoun",
+    "ar": "الضمير المحذوف",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "البارز ينقسم إلى قسمين: الأول المذكور، والثاني المحذوف، والفرق بين المحذوف والمستتر أن المحذوف يمكن النطق به، وأما المستتر فلا يمكن النطق به أصلا",
+    "definition_en": "The overt pronoun divides into the stated and the elided; the elided differs from the concealed in that it can be pronounced, while the concealed cannot.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "nahw:19",
+  "en": "Attachment",
+  "ar": "الضمير المتصل والمنفصل",
+  "question_en": "Overt pronouns by attachment",
+  "criterion_en": "by whether it attaches to its governor or stands alone"
+ },
+ "kinds": [
+  {
+   "id": "nahw:21",
+   "en": "Attached pronoun",
+   "ar": "الضمير المتصل",
+   "type": "kind",
+   "page": "التاء، نا، الواو، الألف، النون، ياء المخاطبة، الكاف، الهاء، ياء المتكلم; its three groups by the case-position it can occupy (11825, 121373) are on this page.",
+   "rulings": [
+    {
+     "id": "وقوع-ضمير-متصل-بعد-الا",
+     "en": "Attached pronoun after illā",
+     "ar": "وقوع الضمير المتصل بعد (إِلَّا)",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "لا يَصِحُّ وُقُوعُ الضمير الـمُتَّصِلِ بعد (إِلَّا) إلا في حال الضرورة ، والضرورة خاصة بالشِّعْرِ",
+     "definition_en": "The attached pronoun may not occur after illa except by poetic necessity, which is restricted to poetry.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "حرف-عماد",
+     "en": "Supporting letter",
+     "ar": "حرف العماد",
+     "group": "part",
+     "books": 1,
+     "definition_ar": "وسميت الميم حرف عماد، لاعتماد المتكلم والسامع عليها في التفرقة بين ضمير التثنية وضمير الواحدة",
+     "definition_en": "The mīm is called the supporting letter because speaker and hearer rely on it to distinguish the dual pronoun from the singular.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ياء-ضمير-متصل",
+     "en": "Yāʾ as attached pronoun",
+     "ar": "الياء (الضمير المتصل)",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "يستعمل للرفع والنصب والجر، لم تكن بمعنى واحد في الأحوال الثلاثة لأنها في حال الرفع للمخاطب وفي حالتي النصب والجر للمتكلم",
+     "definition_en": "Used for nominative, accusative and genitive, but not with one meaning: in the nominative it is second person, in the accusative and genitive first person.",
+     "cases": 2,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "nahw:26",
+   "en": "Detached pronoun",
+   "ar": "الضمير المنفصل",
+   "type": "kind",
+   "page": "The twelve nominative (أنا…) and twelve accusative (إياي…) forms; مواضع تعين الانفصال.",
+   "rulings": [
+    {
+     "id": "ضمير-واجب-انفصال",
+     "en": "Obligatorily detached pronoun",
+     "ar": "الضمير الواجب الانفصال",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وإنما يكون الضمير واجب الانفصال إذا كان مقدما على عامله... أو كان مقصورا عليه",
+     "definition_en": "The pronoun is obligatorily detached when it precedes its governor or when the action is restricted to it (by exception).",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "منفصل-جوازا",
+     "en": "Optionally detached pronoun",
+     "ar": "المنفصل جوازا",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فأما المنفصل جوازا فيجوز حذفه",
+     "definition_en": "As for the optionally detached pronoun, its omission is permitted.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 7,
+ "unit": "i-180"
+}

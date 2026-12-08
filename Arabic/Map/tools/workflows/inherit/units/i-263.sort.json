@@ -1,0 +1,19 @@
+{
+ "unit": "i-263",
+ "owner": "nahw:508",
+ "moves": [
+  {
+   "ruling": "سد-مصدر-مؤول-مسد-مفعولي-افعال-قلوب",
+   "from": "nahw:508",
+   "to": "nahw:510",
+   "action": "push",
+   "why": "The rule says the interpreted masdar (anna with its two dependents, or an with the verb) 'stands in for BOTH OBJECTS' (يسد مسد مفعولي). That condition presupposes a verb that takes two objects, and the division's criterion is exactly whether the heart-verb takes two objects or not. So the ruling cannot hold for nahw:514 (heart-verbs that do not govern two objects: there are no two objects for a clause to stand in for) and is not true of everything beneath nahw:508. It holds for every two-object heart-verb, whether of certainty or of probability (علمت أنك قائم / ظننت أن زيدا قائم), so nahw:510 is the highest node where it is true of all beneath. It is pushed for its stated condition, not because its name mentions أفعال القلوب."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "No other classification of nahw:508 is shown in this unit, so no sibling-classification dependency arises. One presupposition of a lower axis is worth noting: the topic on nahw:510, 'Verbs used for both probability and certainty' (ظن، حسب، خال، رأى), presupposes the certainty/probability classification beneath nahw:510 (the axis its page names) and lists verbs that straddle both of its kinds; it therefore belongs at nahw:510 itself, the node that owns that axis, not under either of its kinds, which is where it already sits. Likewise the pushed rule (clause standing in for both objects) holds across that certainty/probability axis and should not be pushed further down it."
+  }
+ ],
+ "stays": 1
+}

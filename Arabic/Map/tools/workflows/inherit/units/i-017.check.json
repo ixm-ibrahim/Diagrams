@@ -1,0 +1,23 @@
+{
+ "unit": "i-017",
+ "ok": true,
+ "reason": "All three moves are pushes of a one-book 'listed' rule whose own conditional clause names exactly one kind of this division; each is supported by the wording and lands on the kind the division's criterion names. The stays also hold up: وجوب نصب المستثنى بإلا and تقدم المستثنى على المستثنى منه each span the two complete kinds (affirmative, and non-affirmative with the excepted noun first), so neither can be pushed to one kind; ناصب المستثنى is about the governor in every kind; وجوب النصب بإلا has no definition and its title names no kind, so it is left; the two الحالة pointers concern the conditional noun and have no home in this division; the rulings on irab:166 are restricted by their own wording (connected or disconnected exception, the following option, the attribute's position), and شبه النفي and غير الإيجاب are definitions of non-affirmation that are false of the affirmative kind and differ in content from each other (one includes negation, the other does not). No lift is possible with irab:165 empty, and no kind ruling restates an owner ruling, so nothing was missed. The dependency notes agree with the definitions: تسليط العامل and إتباع المستثنى split by connected/disconnected, and the order-based owner rulings presuppose an excepted-from noun that the incomplete kind lacks.",
+ "moves": [
+  {
+   "ruling": "listed-يجب-نصبه-علي-استثناء-اذا-كان-كلام-تاما-موجبا",
+   "ok": true,
+   "reason": "The ruling's text is the conditional 'يجب نصبه على الاستثناء إذا كان الكلام تاما موجبا'; its condition, complete and affirmative, is kind irab:165's name (من كلام تام موجب) word for word. Obligatory accusative is false of the incomplete kind (inflected by the preceding governor) and not general in the non-affirmative kind (following is permitted), so the rule applies to this one kind alone. The kind is empty, so nothing merges; the owner's وجوب نصب المستثنى بإلا is not a merge target, since it is a wider statement covering two kinds."
+  },
+  {
+   "ruling": "listed-يجوز-نصبه-علي-استثناء-واتباعه-علي-بدليه-اذا-كان-كلام-تاما-غير-موجب",
+   "ok": true,
+   "reason": "Its condition 'إذا كان الكلام تاما غير موجب' is kind irab:166's name (من كلام تام غير موجب) word for word, and the two-way choice (accusative, or following as substitute) exists in no other kind: the affirmative kind has obligatory accusative and the incomplete kind is governed directly. Keeping it apart from إتباع المستثنى للمستثنى منه is right: that ruling states a preference (الأرجح) under the connected condition with the Basran/Kufan analysis, while this one states bare permission of either option; a general statement and a detailed one are different rulings."
+  },
+  {
+   "ruling": "listed-يعرب-علي-حسب-عوامل-داخله-عليه-اذا-كان-كلام-ناقصا",
+   "ok": true,
+   "reason": "Its condition 'إذا كان الكلام ناقصا' names the incomplete sentence, the third member of the division's criterion, and kind irab:167 is 'Incomplete exception / المفرغ', whose page says إلا is as if absent, i.e. the noun takes the case its governor gives it. Inflection by the governor is true of that kind only; the complete kinds take the accusative or follow the excepted-from noun. The kind's only ruling, غير الإيجاب, is a property with different content, so no merge."
+  }
+ ],
+ "missed": []
+}

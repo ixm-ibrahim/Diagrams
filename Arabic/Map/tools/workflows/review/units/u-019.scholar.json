@@ -1,0 +1,324 @@
+{
+ "entries": [
+  {
+   "i": 1,
+   "ar": "الجملة الاسمية",
+   "en": "Nominal sentence",
+   "verdict": "standard",
+   "names": ["Nominal sentence (Wright II §116, Carter, BCG)", "Noun sentence (older)", "Equational sentence (Ryding, but only for verbless sentences)"],
+   "comment": "Standard. One caution: Ryding's 'equational sentence' and the general-linguistics use of 'nominal sentence' mean a verbless (copula-less) sentence, whereas the classical criterion is simply 'begins with a noun' (زيدٌ قام is still جملة اسمية). Keep the classical definition on the node."
+  },
+  {
+   "i": 2,
+   "ar": "الجملة الفعلية",
+   "en": "Verbal sentence",
+   "verdict": "standard",
+   "names": ["Verbal sentence (Wright, Carter, BCG, Ryding)", "Verb sentence (older)"],
+   "comment": "Standard; no collision."
+  },
+  {
+   "i": 3,
+   "ar": "الجملة الظرفية",
+   "en": "Adverbial sentence",
+   "verdict": "acceptable",
+   "names": ["Adverbial sentence (Gully on Ibn Hishām's Mughnī)", "Locative sentence", "Sentence headed by an adverbial or prepositional phrase"],
+   "comment": "Acceptable and the usual rendering of Ibn Hishām's third type, but it collides with general-linguistics 'adverbial clause' (a subordinate when-/because-clause). Here it means a sentence whose first element is a ẓarf or jārr–majrūr with the subject following (أعندك زيدٌ؟). A one-line gloss on the node prevents the misreading."
+  },
+  {
+   "i": 4,
+   "ar": "الجملة المجردة",
+   "en": "Bare sentence",
+   "verdict": "nonstandard",
+   "names": ["Nominal sentence without a nāsikh (unmodified nominal sentence)", "Plain / bare nominal sentence", "Sentence free of the nawāsikh"],
+   "comment": "Defensible as a literal gloss of مجرّدة, but no English grammar of Arabic uses 'bare sentence', and 'bare' alone does not say stripped of what (the lexical governors kāna, inna, ẓanna). 'Bare' also has other uses in English syntax (bare infinitive, bare noun). 'Nominal sentence without a nāsikh' or 'Plain nominal sentence' is clearer, and should be paired with whatever is chosen for entry 5."
+  },
+  {
+   "i": 5,
+   "ar": "الجملة المنسوخة",
+   "en": "Abrogated sentence",
+   "verdict": "acceptable",
+   "names": ["Nominal sentence modified by a nāsikh (kāna, inna or ẓanna)", "Abrogated / cancelled sentence (translators of the classical texts for mansūkh)", "Sentence under an abrogator"],
+   "comment": "Acceptable: 'abrogator(s)' and 'abrogated' are the commonest renderings of nāsikh/mansūkh in English translations of al-Ājurrūmiyya, Qaṭr al-nadā and Ibn ʿAqīl. But 'abrogation' is above all the standard English of نسخ in Qurʾānic and legal studies, so a reader may import that sense. Wright, Ryding and BCG avoid the term altogether and say 'kāna and its sisters', 'inna and its sisters'. If the map keeps 'abrogated', gloss it once as 'a nominal sentence whose mubtadaʾ–khabar marking has been overridden by kāna, inna or ẓanna'."
+  },
+  {
+   "i": 6,
+   "ar": "المنسوخة بفعل",
+   "en": "Abrogated by a verb",
+   "verdict": "acceptable",
+   "names": ["Modified by a verb (kāna and its sisters, ẓanna and its sisters)", "Abrogated by a verb"],
+   "comment": "Follows entry 5; same caveat about 'abrogate'. Note the verbs in question are kāna and its sisters, kāda and its sisters, and ẓanna and its sisters."
+  },
+  {
+   "i": 7,
+   "ar": "المنسوخة بحرف",
+   "en": "Abrogated by a particle",
+   "verdict": "acceptable",
+   "names": ["Modified by a particle (inna and its sisters, the laysa-like mā, lā, lāta, in)", "Abrogated by a particle"],
+   "comment": "Follows entry 5; same caveat. 'Particle' for حرف is standard (Wright, Ryding)."
+  },
+  {
+   "i": 8,
+   "ar": "أفعال اليقين",
+   "en": "Verbs of certainty",
+   "verdict": "standard",
+   "names": ["Verbs of certainty (translations of Ibn ʿAqīl, Qaṭr al-nadā)", "Verbs of knowing"],
+   "comment": "Standard. These are a subclass of the 'verbs of the heart' (Wright II §24: verba cordis); no collision."
+  },
+  {
+   "i": 9,
+   "ar": "أفعال الرجحان (الظن)",
+   "en": "Verbs of probability",
+   "verdict": "acceptable",
+   "names": ["Verbs of supposition / opinion (ẓanna and its sisters)", "Verbs of preponderant belief (literal rujḥān)", "Verbs of probability"],
+   "comment": "Acceptable. 'Supposition' or 'opinion' is the commoner gloss of ẓanna in Wright and the translations; 'preponderance' is the literal rujḥān. 'Probability' is understandable and not misleading. No collision."
+  },
+  {
+   "i": 10,
+   "ar": "ما ينصب مفعولين",
+   "en": "Governing two objects",
+   "verdict": "acceptable",
+   "names": ["Verbs taking two objects (doubly transitive verbs)", "Verbs governing two accusatives (Wright II §25)", "Two-object verbs"],
+   "comment": "'Governing' is the right verb for ينصب, but a gerund as a node name reads oddly; 'Verbs taking two objects' or 'Doubly transitive verbs' is what a student will recognise. No collision."
+  },
+  {
+   "i": 11,
+   "ar": "ما لا يتعدى بنفسه",
+   "en": "Not directly transitive",
+   "verdict": "acceptable",
+   "names": ["Verbs transitive only through a preposition (indirectly transitive)", "Not directly transitive", "Verbs whose object is prepositional"],
+   "comment": "Literally faithful, but ambiguous: 'not transitive by itself' could mean intransitive (لازم) or transitive only via a preposition (متعدٍّ بحرف الجر). Since the sibling nodes are 'one object' and 'two objects', the node evidently means the latter; say so ('transitive via a preposition') so it is not confused with 'intransitive'."
+  },
+  {
+   "i": 12,
+   "ar": "ما يتعدى إلى واحد",
+   "en": "Taking one object",
+   "verdict": "acceptable",
+   "names": ["Verbs taking one object (singly transitive verbs)", "Monotransitive verbs", "Taking one object"],
+   "comment": "Fine; as with entry 10, 'Verbs taking one object' reads better as a node name than a bare participle."
+  },
+  {
+   "i": 13,
+   "ar": "أفعال القلوب المتصرفة",
+   "en": "Conjugating verbs of the heart",
+   "verdict": "nonstandard",
+   "names": ["Fully conjugable verbs of the heart", "Fully inflected verbs of the heart (Ryding's 'fully inflected' for mutaṣarrif)", "Conjugable cognitive verbs"],
+   "comment": "'Verbs of the heart' is standard (Wright: verba cordis). 'Conjugating' is not: in English a verb is conjugated, it does not conjugate, so the standard adjective for متصرّف is 'conjugable' or 'fully inflected' (its opposite جامد is 'uninflected/invariable'). Also check that the map renders متصرف the same way wherever it appears (verbs, nouns, dates)."
+  },
+  {
+   "i": 14,
+   "ar": "أفعال القلوب غير المتصرفة",
+   "en": "Non-conjugating verbs of the heart",
+   "verdict": "nonstandard",
+   "names": ["Uninflected (invariable) verbs of the heart", "Non-conjugable verbs of the heart", "Imperative-only verbs of the heart (hab, taʿallam)"],
+   "comment": "Same objection as entry 13: 'non-conjugating' should be 'uninflected' or 'non-conjugable'. Avoid 'defective', which English grammars already use both for الفعل الناقص (kāna) and for weak-final verbs."
+  },
+  {
+   "i": 15,
+   "ar": "إن وأن",
+   "en": "inna and anna",
+   "verdict": "standard",
+   "names": ["ʾinna and ʾanna", "inna and anna"],
+   "comment": "Standard. Only a consistency point: the map writes lākinna and laʿalla with full diacritics but drops the hamza here; choose ʾinna/ʾanna or inna/anna throughout."
+  },
+  {
+   "i": 16,
+   "ar": "لكنّ",
+   "en": "lākinna",
+   "verdict": "standard",
+   "names": ["lākinna"],
+   "comment": "Standard transliteration. A gloss 'but' helps the non-expert; note the lightened لكنْ (lākin) is a different, non-governing particle."
+  },
+  {
+   "i": 17,
+   "ar": "الاستدراك",
+   "en": "Rectification",
+   "verdict": "acceptable",
+   "names": ["Rectification", "Amendment / correction (of a preceding statement) (Lane: 'he rectified, corrected')", "Qualification (BCG gloss of lākin 'but, however')"],
+   "comment": "Acceptable: 'rectification' and 'amendment' both circulate for istidrāk in translations of grammar and balāgha; there is no single fixed term. Grammars of Arabic (Wright, Ryding, BCG) simply gloss lākinna as 'but, however'. No collision."
+  },
+  {
+   "i": 18,
+   "ar": "كأن",
+   "en": "ka-anna",
+   "verdict": "standard",
+   "names": ["ka-ʾanna", "ka-anna"],
+   "comment": "Standard; same hamza-consistency note as entry 15. Gloss 'as if, as though'."
+  },
+  {
+   "i": 19,
+   "ar": "ليت",
+   "en": "layta",
+   "verdict": "standard",
+   "names": ["layta"],
+   "comment": "Standard; gloss 'would that, if only'."
+  },
+  {
+   "i": 20,
+   "ar": "لعل",
+   "en": "laʿalla",
+   "verdict": "standard",
+   "names": ["laʿalla"],
+   "comment": "Standard; gloss 'perhaps'."
+  },
+  {
+   "i": 21,
+   "ar": "الجملة الشرطية",
+   "en": "Conditional sentence",
+   "verdict": "standard",
+   "names": ["Conditional sentence (Wright II §4ff, Ryding ch. 39, Haywood & Nahmad)"],
+   "comment": "Standard; no collision."
+  },
+  {
+   "i": 22,
+   "ar": "الجملة غير الشرطية",
+   "en": "Non-conditional sentence",
+   "verdict": "acceptable",
+   "names": ["Non-conditional sentence"],
+   "comment": "A contrast class with no fixed English term; the literal rendering is fine."
+  },
+  {
+   "i": 23,
+   "ar": "الكلام الموجب",
+   "en": "Affirmative sentence",
+   "verdict": "standard",
+   "names": ["Affirmative sentence / statement (Wright's 'affirmative' for mūjab, in the chapter on exception)", "Positive sentence"],
+   "comment": "Standard. الكلام is strictly 'utterance/statement', but 'sentence' is how Wright and the translators render it in this pair."
+  },
+  {
+   "i": 24,
+   "ar": "الكلام غير الموجب",
+   "en": "Non-affirmative sentence",
+   "verdict": "acceptable",
+   "names": ["Non-affirmative sentence (negative, prohibitive or interrogative)", "Negative or quasi-negative sentence (Wright: 'negative or interrogative sentence')"],
+   "comment": "Acceptable and used by translators of Ibn ʿAqīl. A student reads 'non-affirmative' as 'negative', but غير الموجب also covers prohibition and question, which matters for the rulings on exception; keep the three-way gloss on the node."
+  },
+  {
+   "i": 25,
+   "ar": "المركب الإضافي",
+   "en": "Annexation compound",
+   "verdict": "acceptable",
+   "names": ["Construct phrase / iḍāfa (Ryding)", "Annexation structure (BCG, Ryding)", "Genitive construction, status constructus (Wright)"],
+   "comment": "'Annexation' is standard for إضافة. 'Compound' for مركّب is the weak part: in English 'compound' means a compound word (which is what المركب المزجي is), so 'annexation phrase' or 'construct phrase' reads better. 'Genitive construction' would collide with prepositional phrases, which also put a noun in the genitive."
+  },
+  {
+   "i": 26,
+   "ar": "الإضافة بمعنى اللام",
+   "en": "Annexation in the sense of li-",
+   "verdict": "acceptable",
+   "names": ["Annexation with the meaning of li- (possessive / attributive annexation)", "Annexation implying li-"],
+   "comment": "Fine. The particle-based labels are Ibn Mālik's (Alfiyya); Wright II §76–77 describes the same relations (possession, part–whole, place) without naming the particles. Gloss 'belongs to' so the non-expert sees the point."
+  },
+  {
+   "i": 27,
+   "ar": "الإضافة بمعنى من",
+   "en": "Annexation in the sense of min",
+   "verdict": "acceptable",
+   "names": ["Annexation with the meaning of min (annexation of material or genus; partitive annexation)", "Annexation implying min"],
+   "comment": "Fine; gloss 'made of / one of'."
+  },
+  {
+   "i": 28,
+   "ar": "الإضافة بمعنى في",
+   "en": "Annexation in the sense of fī",
+   "verdict": "acceptable",
+   "names": ["Annexation with the meaning of fī (locative / temporal annexation)", "Annexation implying fī"],
+   "comment": "Fine; gloss 'in / at'."
+  },
+  {
+   "i": 29,
+   "ar": "المركب البياني",
+   "en": "Explicative compound",
+   "verdict": "acceptable",
+   "names": ["Clarifying compound (a head plus the follower that clarifies it: adjective, corroborative or substitute)", "Explanatory compound", "Explicative compound"],
+   "comment": "Defensible, but 'explicative' collides with عطف البيان, which Wright and the translators render 'explicative apposition'. المركب البياني is not tied to عطف البيان; it is the pedagogical umbrella (as in al-Naḥw al-wāḍiḥ and the school grammars) for the three compounds that follow in this unit (وصفي، توكيدي، بدلي), named from تبيين because the second element clarifies the first. The map's note 'tied to البيان' should say this rather than hint at عطف البيان; 'Clarifying compound' avoids the collision."
+  },
+  {
+   "i": 30,
+   "ar": "المركب الوصفي",
+   "en": "Adjectival compound",
+   "verdict": "acceptable",
+   "names": ["Noun–adjective phrase (Ryding)", "Descriptive / attributive compound", "Adjectival compound"],
+   "comment": "Acceptable, but in English grammar 'adjectival compound' means a compound that is itself an adjective ('well-known'), whereas this is noun + adjective (موصوف + صفة). 'Descriptive compound' or 'noun–adjective phrase' avoids that."
+  },
+  {
+   "i": 31,
+   "ar": "المركب التوكيدي",
+   "en": "Emphatic compound",
+   "verdict": "acceptable",
+   "names": ["Emphatic compound (noun + corroborative)", "Corroborative compound (Wright's 'corroboration' for tawkīd)"],
+   "comment": "Fine; make sure توكيد is rendered the same way ('emphasis' or 'corroboration') wherever it appears in the map."
+  },
+  {
+   "i": 32,
+   "ar": "المركب البدلي",
+   "en": "Substitutive compound",
+   "verdict": "acceptable",
+   "names": ["Appositional compound (badal = apposition: Ryding, BCG)", "Permutative compound (Wright, Lane for badal)", "Substitutive compound"],
+   "comment": "Acceptable; 'substitute/substitution' is a recognised gloss of badal. Collision to watch: if the map renders badal as 'apposition' elsewhere, use 'appositional compound' here too; and 'apposition' alone also covers عطف البيان in Western usage."
+  },
+  {
+   "i": 33,
+   "ar": "المركب العطفي",
+   "en": "Coordinative compound",
+   "verdict": "acceptable",
+   "names": ["Coordinate phrase / coordinated compound (Ryding: 'coordination' for ʿaṭf)", "Conjunctive compound (Wright: 'copulative conjunction')"],
+   "comment": "Fine; 'coordination' is the standard rendering of عطف النسق (Ryding, BCG). No collision."
+  },
+  {
+   "i": 34,
+   "ar": "المركب العددي",
+   "en": "Numeral compound",
+   "verdict": "acceptable",
+   "names": ["Compound numeral (11–19) (Wright I §323ff, Ryding)", "Compound number"],
+   "comment": "The usual English order is 'compound numeral'; 'numeral compound' is understandable as a sibling of the other 'X compound' nodes. Gloss '11–19' on the node."
+  },
+  {
+   "i": 35,
+   "ar": "الفرع",
+   "en": "Branch",
+   "verdict": "acceptable",
+   "names": ["Derived / secondary form (farʿ, opposite of aṣl 'base, origin')", "Branch (literal; aṣl–farʿ 'origin–branch' in Versteegh, Baalbaki, Owens)"],
+   "comment": "'Branch' is the literal rendering used in studies of the grammatical tradition for the aṣl/farʿ pair, so it is defensible if the opposite node is 'Base' or 'Origin'. Two cautions: in a map that is itself a tree, 'Branch' collides with the map's own branches; and if the node means the grammarians' theory (feminine as farʿ of masculine, plural of singular, built forms of inflected ones), 'Secondary form' or 'Derived form' tells the student more. Confirm what the three uses actually denote."
+  },
+  {
+   "i": 36,
+   "ar": "المطابق",
+   "en": "Matching",
+   "verdict": "nonstandard",
+   "names": ["Agreeing / in agreement (muṭābaqa = agreement, concord: Wright, Ryding, BCG)", "Concordant", "Matching"],
+   "comment": "Defensible plain English, but none of the reference grammars use 'matching': the standard term for مطابقة is 'agreement' (or 'concord') in gender, number, person, case and definiteness. With 19 uses this node is central; 'Agreeing' (or 'Agrees with its head') keeps the pair with 'Agreement' wherever المطابقة appears, and 'non-agreeing' then works for غير المطابق."
+  },
+  {
+   "i": 37,
+   "ar": "الجنس",
+   "en": "Genus",
+   "verdict": "wrong",
+   "names": ["Gender (Wright, Ryding, BCG; muṭābaqa fī l-jins = agreement in gender)", "Genus / kind (only for ism al-jins 'generic noun' and the logicians' sense)"],
+   "comment": "As an agreement feature (it sits beside الشخص 'person' and would sit beside العدد 'number') الجنس is 'gender', full stop. 'Genus' is the logical and lexicographic sense that English grammars reserve for اسم الجنس (generic noun), so it misleads a grammar student. Use 'Genus' only if a separate node really means the semantic class."
+  },
+  {
+   "i": 38,
+   "ar": "الشخص",
+   "en": "Person",
+   "verdict": "standard",
+   "names": ["Person (grammatical person: first, second, third)"],
+   "comment": "Standard. The classical texts speak of المتكلم / المخاطب / الغائب (speaker, addressee, absent) and rarely of الشخص as a category; the label is modern-pedagogical, and 'person' is its correct English."
+  },
+  {
+   "i": 39,
+   "ar": "علم الصرف / الصرف (العلم) / التصريف",
+   "en": "Morphology",
+   "verdict": "standard",
+   "names": ["Morphology (Ryding, BCG, Owens, Carter)", "Etymology / accidence (older usage: Wright's 'Part Second')", "Inflection and derivation (for taṣrīf in its narrow sense)"],
+   "comment": "Standard. Note that التصريف also has a narrower technical sense in the tradition (the changes a word's form undergoes: ibdāl, iʿlāl, idghām, etc.), which some render 'morphophonology'; the note 'Rule 1 gives both' is right to keep the two senses visible."
+  },
+  {
+   "i": 40,
+   "ar": "النحو",
+   "en": "Syntax",
+   "verdict": "standard",
+   "names": ["Syntax (Wright 'Part Third: Syntax', Ryding, BCG, Carter)", "Grammar (the broad classical sense, which includes ṣarf)"],
+   "comment": "Standard when النحو is opposed to الصرف. In classical usage النحو often names the whole discipline (as in book titles), and then 'grammar' is the right English; the map should say which sense its node carries."
+  }
+ ]
+}

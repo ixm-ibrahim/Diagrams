@@ -1,0 +1,144 @@
+{
+ "outline": "syntax",
+ "owner": {
+  "id": "nahw:223",
+  "en": "The two nūns of emphasis",
+  "ar": "نونا التوكيد",
+  "type": "kind",
+  "page": "The heavy and light nūn that emphasise the imperfect and imperative (a sign of the verb); the building of the verb with them (فعل مؤكد، توكيد الفعل) is referred to the inflection outline.",
+  "rulings": [
+   {
+    "id": "توكيد-فعل-بالنون",
+    "en": "Emphasis of the verb with the nūn",
+    "ar": "توكيد الفعل بالنون",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "تلحق نونا التوكيد فعل الأمر والفعل المضارع المستقبل الدال على طلب والواقع شرطا بعد إن المؤكدة ما أو الواقع جواب قسم مثبتا مستقبلا",
+    "definition_en": "The nuns of emphasis attach to the imperative, to the future imperfect expressing a request, to the verb in a condition after in reinforced by ma, or to an affirmative future oath-complement.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "حكم-اخر-مؤكد",
+    "en": "Rule for the ending of the emphasized verb",
+    "ar": "حكم آخر المؤكد",
+    "group": "rule",
+    "books": 3,
+    "definition_ar": "الفعل المؤكد بالنون يبنى على الفتح إن لم تله ألف الضمير أو ياؤه أو واوه",
+    "definition_en": "The verb emphasized by the nun is built on fatha unless followed by the pronoun alif, ya or waw.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "الف-فاصله",
+    "en": "Separating alif",
+    "ar": "الألف الفاصلة",
+    "group": "rule",
+    "books": 3,
+    "definition_ar": "إذا أكد الفعل المسند إلى نون الإناث بنون التوكيد وجب أن يفصل بين نون الإناث ونون التوكيد بألف كراهية توالي الأمثال",
+    "definition_en": "When a verb attached to the feminine-plural nun is emphasized, an alif must separate the two nuns to avoid a succession of like letters.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "احكام-اخر-فعل-مؤكد",
+    "en": "Rules for the ending of the emphasized verb",
+    "ar": "أحكام آخر الفعل المؤكد",
+    "group": "rule",
+    "books": 2,
+    "definition_ar": "أذَا أُكِّد المُضَارِع بِالنُّونِ جَرتْ عَلَيْهِ الأحكام الآتية: أ- تُحذف ضمةُ الرَّفْعِ أوْ نُونه. ب- الْمُسْنَدُ للضَّمِيرِ الْمُسْتَترِ أوْ الاسم الظَّاهِرِ يُفتَح آخرُهُ وتُقلَب أَلِفُ النَّاقِصِ فيهِ ياءً",
+    "definition_en": "When the present verb is emphasized with nūn: the ḍamma or nūn of the indicative is dropped; with a hidden pronoun or overt noun its ending takes fatḥa and a defective alif becomes yāʾ.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "nahw:223",
+  "en": "Doubling of the nūn",
+  "ar": "النون الثقيلة والخفيفة",
+  "question_en": "The two nūns of emphasis, one by one",
+  "criterion_en": "which of the two nūns: the heavy (doubled) one, or the light (single, vowelless) one"
+ },
+ "kinds": [
+  {
+   "id": "nahw:599",
+   "en": "Heavy nūn",
+   "ar": "نون التوكيد الثقيلة",
+   "type": "kind",
+   "page": "The doubled nūn, vowelled with fatḥa (3284: ثقيلة مفتوحة); its twin in the morphology outline carries the rules of its form.",
+   "rulings": []
+  },
+  {
+   "id": "nahw:600",
+   "en": "Light nūn",
+   "ar": "نون التوكيد الخفيفة",
+   "type": "kind",
+   "page": "The single vowelless nūn (3284: خفيفة ساكنة); its twin in the morphology outline carries the rules of its form.",
+   "rulings": [
+    {
+     "id": "امتناع-وقوع-خفيفه-بعد-الف",
+     "en": "Light nūn impermissible after alif",
+     "ar": "امتناع وقوع الخفيفة بعد الألف",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "أنها لا تقع بعد الألف؛ نحو: \"قُومَا\"، و\"اقعدا\"؛ لئلا يلتقي ساكنان",
+     "definition_en": "It does not occur after alif, so that two quiescent letters do not meet.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "امتناع-توكيد-مسند-الي-نون-اناث-بالخفيفه",
+     "en": "Light nūn impermissible with the feminine plural nūn",
+     "ar": "امتناع توكيد المسند إلى نون الإناث بالخفيفة",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "أنها لا تؤكد الفعل المسند إلى نون الإناث؛ وذلك لأن الفعل المذكور، يجب أن يؤتى بعد فاعله بألف فاصلة بين النونين",
+     "definition_en": "It does not emphasize a verb whose subject is the feminine plural nūn, because such a verb must have a separating alif between the two nūns.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "حذف-خفيفه-قبل-ساكن",
+     "en": "Deletion of the light nūn before a vowelless letter",
+     "ar": "حذف الخفيفة قبل الساكن",
+     "group": "property",
+     "books": 2,
+     "definition_ar": "إذا ولى الفعل المؤكد بالنون الخفيفة ساكن وجب حذف النون لالتقاء الساكنين وكذلك تحذف نون التوكيد الخفيفة في الوقف إذا وقعت بعد غير فتحة",
+     "definition_en": "When a sukun-initial word follows the verb with light nun, the nun must be dropped; it is also dropped in pause when preceded by a vowel other than fatha.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "حكم-خفيفه-في-وقف",
+     "en": "Rule for the light nūn in pause",
+     "ar": "حكم الخفيفة في الوقف",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "أنها تعطى في الوقف حكم التنوين؛ فإن وقعت بعد فتحة؛ قلبت ألفا",
+     "definition_en": "In pause it is treated like tanwīn: if it follows a fatḥa it is changed to alif.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 8,
+ "unit": "i-184"
+}

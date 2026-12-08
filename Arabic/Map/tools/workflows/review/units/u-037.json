@@ -1,0 +1,721 @@
+{
+ "unit": "u-037",
+ "entries": [
+  {
+   "k": "node",
+   "id": "nahw:132",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "تضمن الاسم معنى غيره",
+   "en": "Nouns by whether they carry a verb's or particle's meaning",
+   "parent": {
+    "ar": "الاسم",
+    "en": "Noun"
+   },
+   "beneath": [
+    "Pure noun",
+    "Noun standing for a verb",
+    "Noun with a particle's meaning"
+   ],
+   "question_en": "Nouns by carrying the meaning of a verb or a particle",
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "nahw:135",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أسماء الأفعال والأصوات",
+   "en": "Verbal interjections and sound-nouns",
+   "parent": {
+    "ar": "الاسم النائب عن الفعل",
+    "en": "Noun standing for a verb"
+   },
+   "beneath": [
+    "Verbal interjections",
+    "Sound-nouns"
+   ],
+   "question_en": "By what it stands in for",
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "nahw:136",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "أسماء الأفعال",
+   "en": "Verbal interjections",
+   "parent": {
+    "ar": "أسماء الأفعال والأصوات",
+    "en": "Verbal interjections and sound-nouns"
+   },
+   "beneath": [
+    "Verbal interjections by tense",
+    "Verbal interjections by origin"
+   ],
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "nahw:137",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "زمن اسم الفعل",
+   "en": "Verbal interjections by tense",
+   "parent": {
+    "ar": "أسماء الأفعال",
+    "en": "Verbal interjections"
+   },
+   "beneath": [
+    "Imperative verbal interjection",
+    "Perfect verbal interjection",
+    "Imperfect verbal interjection"
+   ],
+   "question_en": "Asmāʾ al-afʿāl by the verb they stand for",
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "nahw:141",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المرتجل والمنقول والمعدول",
+   "en": "Verbal interjections by origin",
+   "parent": {
+    "ar": "أسماء الأفعال",
+    "en": "Verbal interjections"
+   },
+   "beneath": [
+    "Coined verbal interjection",
+    "Transferred verbal interjection",
+    "Deflected verbal interjection"
+   ],
+   "question_en": "Asmāʾ al-afʿāl by origin",
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "nahw:145",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "أسماء الأصوات",
+   "en": "Sound-nouns",
+   "parent": {
+    "ar": "أسماء الأفعال والأصوات",
+    "en": "Verbal interjections and sound-nouns"
+   },
+   "beneath": [
+    "Sound-nouns by use"
+   ],
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "nahw:146",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام اسم الصوت",
+   "en": "Sound-nouns by use",
+   "parent": {
+    "ar": "أسماء الأصوات",
+    "en": "Sound-nouns"
+   },
+   "beneath": [
+    "Sound-noun addressing the non-rational",
+    "Sound-noun imitating a sound"
+   ],
+   "question_en": "Sound-nouns by what they are used for",
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "nahw:150",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام المتضمن معنى الحرف",
+   "en": "Kinds of noun carrying a particle's meaning",
+   "parent": {
+    "ar": "الاسم المتضمن معنى الحرف",
+    "en": "Noun with a particle's meaning"
+   },
+   "beneath": [
+    "Interrogative nouns",
+    "Conditional nouns",
+    "Allusive nouns for speech"
+   ],
+   "question_en": "Particle-meaning nouns by the particle they carry",
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "nahw:155",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الماضي والمضارع والأمر",
+   "en": "Verbs by tense",
+   "parent": {
+    "ar": "الفعل",
+    "en": "Verb"
+   },
+   "beneath": [
+    "Perfect verb",
+    "Imperfect verb",
+    "Imperative verb"
+   ],
+   "question_en": "Verbs by tense",
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "nahw:159",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المتعدي واللازم",
+   "en": "Verbs by transitivity",
+   "parent": {
+    "ar": "الفعل",
+    "en": "Verb"
+   },
+   "beneath": [
+    "Transitive verb",
+    "Intransitive verb",
+    "Neither transitive nor intransitive",
+    "Transitive or intransitive by use"
+   ],
+   "question_en": "Verbs by transitivity",
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "nahw:161",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "عدد المفاعيل",
+   "en": "Transitive verbs by number of objects",
+   "parent": {
+    "ar": "الفعل المتعدي",
+    "en": "Transitive verb"
+   },
+   "beneath": [
+    "Singly transitive",
+    "Doubly transitive",
+    "Triply transitive"
+   ],
+   "question_en": "Transitive verbs by number of objects",
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "nahw:164",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "باب ظن وباب أعطى",
+   "en": "Doubly transitive verbs by whether the objects were subject and predicate",
+   "parent": {
+    "ar": "المتعدي إلى مفعولين",
+    "en": "Doubly transitive"
+   },
+   "beneath": [
+    "Objects originally subject and predicate",
+    "Objects not originally subject and predicate"
+   ],
+   "question_en": "Doubly transitive verbs by the origin of the two objects",
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "nahw:166",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "ما ليس أصل مفعوليه مبتدأ وخبرا (أعطى وأخواتها)",
+   "en": "Objects not originally subject and predicate",
+   "parent": {
+    "ar": "باب ظن وباب أعطى",
+    "en": "Doubly transitive verbs by whether the objects were subject and predicate"
+   },
+   "beneath": [],
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "nahw:168",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المتعدي بنفسه وبغيره",
+   "en": "Directly and prepositionally transitive verbs",
+   "parent": {
+    "ar": "الفعل المتعدي",
+    "en": "Transitive verb"
+   },
+   "beneath": [
+    "Directly transitive",
+    "Prepositionally transitive"
+   ],
+   "question_en": "Transitive verbs by means of transitivity",
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "nahw:172",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المعلوم والمجهول",
+   "en": "Verbs by voice",
+   "parent": {
+    "ar": "الفعل",
+    "en": "Verb"
+   },
+   "beneath": [
+    "Active verb",
+    "Passive verb"
+   ],
+   "question_en": "Verbs by voice",
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "nahw:175",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الجامد والمتصرف",
+   "en": "Conjugating and non-conjugating verbs",
+   "parent": {
+    "ar": "الفعل",
+    "en": "Verb"
+   },
+   "beneath": [
+    "Conjugating verb",
+    "Non-conjugating verb"
+   ],
+   "question_en": "Verbs by inflectability",
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "nahw:177",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "تام التصرف وناقصه",
+   "en": "Fully and partly conjugating verbs",
+   "parent": {
+    "ar": "الفعل المتصرف",
+    "en": "Conjugating verb"
+   },
+   "beneath": [
+    "Fully conjugating verb",
+    "Partly conjugating verb"
+   ],
+   "question_en": "Inflecting verbs by degree",
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "nahw:178",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "الفعل تام التصرف",
+   "en": "Fully conjugating verb",
+   "parent": {
+    "ar": "تام التصرف وناقصه",
+    "en": "Fully and partly conjugating verbs"
+   },
+   "beneath": [],
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "nahw:179",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "الفعل ناقص التصرف",
+   "en": "Partly conjugating verb",
+   "parent": {
+    "ar": "تام التصرف وناقصه",
+    "en": "Fully and partly conjugating verbs"
+   },
+   "beneath": [],
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "nahw:182",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "الحرف المختص والمشترك",
+   "en": "Particles by whether they precede nouns or verbs",
+   "parent": {
+    "ar": "الحرف",
+    "en": "Particle"
+   },
+   "beneath": [
+    "Particle restricted to nouns",
+    "Particle restricted to verbs",
+    "Particle common to nouns and verbs"
+   ],
+   "question_en": "Particles by what they enter on",
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "nahw:184",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام الحروف المختصة بالأسماء",
+   "en": "Kinds of particle restricted to nouns",
+   "parent": {
+    "ar": "الحرف المختص بالأسماء",
+    "en": "Particle restricted to nouns"
+   },
+   "beneath": [
+    "Prepositions",
+    "Vocative particles",
+    "The definite article",
+    "The two particles of comparison",
+    "Lām of inception",
+    "Abrogating particles"
+   ],
+   "question_en": "Noun-particles by meaning",
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "nahw:185",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "حروف الجر",
+   "en": "Prepositions",
+   "parent": {
+    "ar": "أقسام الحروف المختصة بالأسماء",
+    "en": "Kinds of particle restricted to nouns"
+   },
+   "beneath": [
+    "Prepositions by whether they take pronouns",
+    "Original, redundant and quasi-redundant prepositions",
+    "Meanings of the prepositions"
+   ],
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "nahw:186",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "جر الظاهر والمضمر",
+   "en": "Prepositions by whether they take pronouns",
+   "parent": {
+    "ar": "حروف الجر",
+    "en": "Prepositions"
+   },
+   "beneath": [
+    "Taking overt nouns and pronouns alike",
+    "Restricted to overt nouns"
+   ],
+   "question_en": "Prepositions by what they govern",
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "nahw:189",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "حروف الجر الأصلية والزائدة",
+   "en": "Original, redundant and quasi-redundant prepositions",
+   "parent": {
+    "ar": "حروف الجر",
+    "en": "Prepositions"
+   },
+   "beneath": [
+    "Original preposition",
+    "Redundant preposition",
+    "Quasi-redundant preposition"
+   ],
+   "question_en": "Prepositions by originality",
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "nahw:193",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "معاني حروف الجر",
+   "en": "Meanings of the prepositions",
+   "parent": {
+    "ar": "حروف الجر",
+    "en": "Prepositions"
+   },
+   "beneath": [
+    "Min",
+    "Ilā",
+    "ʿAn",
+    "ʿAlā",
+    "Fī",
+    "The bāʾ"
+   ],
+   "question_en": "Prepositions one by one, with each one's meanings",
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "nahw:205",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "واو القسم وتاؤه",
+   "en": "Wāw and tāʾ of oath",
+   "parent": {
+    "ar": "معاني حروف الجر",
+    "en": "Meanings of the prepositions"
+   },
+   "beneath": [],
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "nahw:206",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "خلا وعدا وحاشا الجارة",
+   "en": "Khalā, ʿadā and ḥāshā as prepositions",
+   "parent": {
+    "ar": "معاني حروف الجر",
+    "en": "Meanings of the prepositions"
+   },
+   "beneath": [],
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "nahw:207",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "كي الجارة",
+   "en": "Kay as a preposition",
+   "parent": {
+    "ar": "معاني حروف الجر",
+    "en": "Meanings of the prepositions"
+   },
+   "beneath": [],
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "nahw:209",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "أل (حرف التعريف)",
+   "en": "The definite article",
+   "parent": {
+    "ar": "أقسام الحروف المختصة بالأسماء",
+    "en": "Kinds of particle restricted to nouns"
+   },
+   "beneath": [],
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "nahw:214",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام الحروف المختصة بالأفعال",
+   "en": "Kinds of particle restricted to verbs",
+   "parent": {
+    "ar": "الحرف المختص بالأفعال",
+    "en": "Particle restricted to verbs"
+   },
+   "beneath": [
+    "Conditional particles",
+    "Future particles",
+    "Particle of confirmation and expectation",
+    "Verbal-noun particles",
+    "Particles of urging and offering",
+    "The two particles of request"
+   ],
+   "question_en": "Verb-particles by meaning",
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "nahw:221",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "أحرف النفي المختصة بالفعل",
+   "en": "Negative particles restricted to the verb",
+   "parent": {
+    "ar": "أقسام الحروف المختصة بالأفعال",
+    "en": "Kinds of particle restricted to verbs"
+   },
+   "beneath": [],
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "nahw:225",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام الحروف المشتركة",
+   "en": "Kinds of particle common to nouns and verbs",
+   "parent": {
+    "ar": "الحرف المشترك بين الأسماء والأفعال",
+    "en": "Particle common to nouns and verbs"
+   },
+   "beneath": [
+    "Conjunctions",
+    "The two interrogative particles",
+    "Common negative particles",
+    "Answer particles",
+    "Particles of alerting",
+    "The two explanatory particles"
+   ],
+   "question_en": "Common particles by meaning",
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "nahw:226",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "حروف العطف",
+   "en": "Conjunctions",
+   "parent": {
+    "ar": "أقسام الحروف المشتركة",
+    "en": "Kinds of particle common to nouns and verbs"
+   },
+   "beneath": [
+    "Conjunctions sharing case and ruling, or case only",
+    "Meanings of the conjunctions"
+   ],
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "nahw:227",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "التشريك في اللفظ والحكم",
+   "en": "Conjunctions sharing case and ruling, or case only",
+   "parent": {
+    "ar": "حروف العطف",
+    "en": "Conjunctions"
+   },
+   "beneath": [
+    "Sharing case and ruling",
+    "Sharing case only"
+   ],
+   "question_en": "Conjunctions by what they share",
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "nahw:230",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "معاني حروف العطف",
+   "en": "Meanings of the conjunctions",
+   "parent": {
+    "ar": "حروف العطف",
+    "en": "Conjunctions"
+   },
+   "beneath": [
+    "The wāw",
+    "The fāʾ",
+    "Thumma",
+    "Ḥattā",
+    "Am",
+    "aw"
+   ],
+   "question_en": "Conjunctions one by one, with each one's meanings",
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "nahw:241",
+   "outline": "syntax",
+   "type": "kind",
+   "ar": "أحرف النفي المشتركة",
+   "en": "Common negative particles",
+   "parent": {
+    "ar": "أقسام الحروف المشتركة",
+    "en": "Kinds of particle common to nouns and verbs"
+   },
+   "beneath": [
+    "Meanings of the common negative particles"
+   ],
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "nahw:242",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "معاني أحرف النفي",
+   "en": "Meanings of the common negative particles",
+   "parent": {
+    "ar": "أحرف النفي المشتركة",
+    "en": "Common negative particles"
+   },
+   "beneath": [
+    "Negative mā",
+    "Negative lā",
+    "Negative in",
+    "lāta"
+   ],
+   "question_en": "Common negative particles one by one, with each one's meanings",
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "nahw:252",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "العمدة والفضلة والأداة",
+   "en": "Words by sentence role",
+   "parent": {
+    "ar": "الكلمة",
+    "en": "Word"
+   },
+   "beneath": [
+    "Essential element",
+    "Non-essential element",
+    "Function word"
+   ],
+   "question_en": "Words by their place in predication",
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "nahw:254",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "المسند والمسند إليه",
+   "en": "Subject term and predicate term",
+   "parent": {
+    "ar": "العمدة",
+    "en": "Essential element"
+   },
+   "beneath": [
+    "Subject term",
+    "Predicate term"
+   ],
+   "question_en": "Pillars by side of predication",
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "nahw:256",
+   "outline": "syntax",
+   "type": "axis",
+   "ar": "أقسام المسند إليه",
+   "en": "Kinds of subject term",
+   "parent": {
+    "ar": "المسند إليه",
+    "en": "Subject term"
+   },
+   "beneath": [
+    "Agent",
+    "Deputy agent",
+    "Subject"
+   ],
+   "question_en": "Predicated-of by kind",
+   "i": 40
+  }
+ ]
+}

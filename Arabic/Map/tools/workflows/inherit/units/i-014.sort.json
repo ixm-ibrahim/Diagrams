@@ -1,0 +1,40 @@
+{
+ "unit": "i-014",
+ "owner": "irab:154",
+ "moves": [
+  {
+   "ruling": "تمييز-افعل-تفضيل",
+   "from": "irab:154",
+   "to": "irab:157",
+   "action": "push",
+   "same_as": "",
+   "why": "Holds for the specifier of a relation only. The rule (accusative when the specifier is the agent in meaning, أنت أعلى منزلاً; genitive by annexation when it is not, زيد أفضل رجلٍ) is not true of everything beneath the Specifier: no specifier of an entity (after a number, a measure, or a word the specifier is a derivative of, which is all the entity kind's page covers) ever follows an elative, and the elative is a verb-like word, which the owner's own 'Rule for the specifier and its governor' makes the governor of the relation-clarifying specifier (الناصب لمبين النسبة المسند من فعل أو شبهه). The books that classify it put it on this kind: أوضح المسالك lists it as a kind of تمييز النسبة with the very condition 'agent in meaning', and النحو التطبيقي names the elative first among the places where the specifier of a relation is frequent. The annexed case (زيد أفضل رجلٍ) does not make it an entity specifier: that is annexation to the elative, not to a measure or number. Its two sub-rulings (agent in meaning / not agent in meaning) and the Alfiyya's case folded into the first go down with it."
+  },
+  {
+   "ruling": "تمييز-ما-بعد-اسم-تفضيل",
+   "from": "irab:157",
+   "to": "irab:154",
+   "action": "merge",
+   "same_as": "تمييز-افعل-تفضيل",
+   "why": "Restates the owner's 'Specifier after the elative' (شرح ابن عقيل), which the move above pushes to this same kind, so the one rule ends on irab:157. Same split of the word after the elative into obligatory accusative and obligatory annexation to أفعل, same examples (أكثر منك مالاً / أفضل رجلٍ). جامع الدروس words the condition as 'not of the genus of what precedes it' and أوضح المسالك as 'agent in meaning', which is Ibn ʿAqīl's own test in the kept entry; the two tests pick out the same two cases (what is of the genus of the preceding noun is never its agent in meaning, and the converse), so this is one rule in two books' words, not a rule and a detail. Kept is Ibn ʿAqīl's entry because it carries the two sub-rulings and the Alfiyya's case; the genus wording survives on the kept card as an alternative."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The specifier after an expression of wonder (ما أحسنه رجلاً، أكرم به أباً، لله درّه فارساً) is stated twice and deliberately left so: on the Specifier as a general rule ('Specifier of wonder', the Alfiyya and Ibn ʿAqīl: after everything that expresses wonder comes a specifier) and on the specifier of a relation as Ibn Hishām's classification in أوضح المسالك ('among the relation specifiers is the one after an expression of wonder'; جامع الدروس lists the same examples). They are not folded together and the general rule is not pushed down, because which kind it is turns on a point the books dispute, recorded on the owner's card: Ibn Hishām makes it wholly a specifier of a relation, while the editor of Ibn ʿAqīl makes it a specifier of a single word (an entity) when it follows a third-person pronoun with no known referent (ما أحسنه رجلاً, where رجلاً says who 'him' is) and a specifier of a relation otherwise. So the general rule sits above both kinds, and Ibn Hishām's statement stays on the relation kind as his position, not as a restatement."
+  },
+  {
+   "note": "The five rulings on the specifier of an entity (the measure annexed to something other than its specifier; the numerals three to ten, eleven to ninety-nine, a hundred and a thousand; one and two) presuppose the entity kind's own cut by the vague noun that is specified: number (العدد), measure (المقدار), what resembles a measure, and what the specifier is a derivative of. That cut lives on the entity page as concept kinds (عدد، مقدار، ما يشبه المقدار), not as spine nodes; were it a division of the spine, the four number rulings would belong beneath 'number' and the measure rule beneath 'measure'. Within this unit they sit rightly on the entity kind. 'The numerals one and two' is in fact about the numeral, not its specifier (its wording from النحو التطبيقي is the numeral's gender-agreement rule, under 'العدد من حيث التذكير والتأنيث'; it entered this page as 'واحد and اثنان take no specifier'), so it makes sense only for the number kind of that lower cut. The listed duplicate 'Hundred, thousand and their multiples' is already folded into the full ruling beside it (hung.json marks it same) and needs no move."
+  },
+  {
+   "note": "The relation kind's rule 'the specifier is accusative when the specified element is implied' (النحو الواضح) is keyed by the cut of the specified element into expressed (ملفوظ) and implied (ملحوظ), which is the owner's part 'Specified element' with its two cases. That cut is this same division under another name (النحو الواضح cuts by the specified element, the other books by what is clarified: an expressed vague noun or an implied relation), so it is not a dependency on a sibling classification. Nor is it a restatement of the owner's 'Rule for the specifier and its governor': the owner's rule says every specifier is accusative and names its governor, while this one is the kind's own ending rule, that the specifier of a relation is always accusative, where the specifier of an entity may instead be jarr by annexation or by مِن; so it stays on the kind."
+  },
+  {
+   "note": "Both elative rulings now sit on the specifier of a relation (irab:157), whose own division (transformed from a term of the sentence or not, irab:159/160) should not pull them further down: أنت أعلى منزلاً is transformed from a subject (منزلك أعلى) while زيد أفضل رجلٍ is transformed from nothing, so the rule straddles that cut and belongs at irab:157 itself. The same holds for the wonder-specifier entry on that kind, whose examples fall on both sides of the transformation cut."
+  },
+  {
+   "note": "Two owner rulings are pointers into syntax and are left where they are, with this for the record. 'Fronting the specifier before its governor' splits by the governor (never before a noun governor, which is the entity specifier's, or a non-inflecting verb; rarely before an inflecting verb, the relation specifier's), so it is one rule about both kinds and belongs above them. 'Emphatic specifier' is worded generally ('the specifier may come as emphasis'), but its reason ('because the entity is known') and its example (شهراً in اثنا عشر شهراً, after a number) are those of the specifier of an entity; whether it should sit on that kind is for syntax, its home outline, to decide."
+  }
+ ],
+ "stays": 16
+}

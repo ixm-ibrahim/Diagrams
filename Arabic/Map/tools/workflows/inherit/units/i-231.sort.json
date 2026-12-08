@@ -1,0 +1,35 @@
+{
+ "unit": "i-231",
+ "owner": "nahw:382",
+ "moves": [
+  {
+   "ruling": "تقديم-مستثني-علي-مستثني-منه",
+   "from": "nahw:382",
+   "to": "nahw:387",
+   "action": "push",
+   "why": "The ruling is about where the excepted noun stands relative to the excepted-from noun (تقديم المستثنى على المستثنى منه), and its condition is that the governor of the excepted-from must precede (بشرط أن يتقدم العامل في المستثنى منه). Both presuppose that the excepted-from is mentioned. In the incomplete exception (ما جاء إلا زيدٌ) there is no excepted-from to front the excepted before, so the ruling holds for the complete exception alone."
+  },
+  {
+   "ruling": "استثناء-نصف",
+   "from": "nahw:382",
+   "to": "nahw:387",
+   "action": "push",
+   "why": "The condition measures the excepted against the whole it is taken from: a little from much, much from more, half of a thing (قليل من كثير، كثير من أكثر منه، من الشيء نصفه, as in له عندي عشرة إلا خمسة). That proportion can only be judged when the whole is stated. In the incomplete exception the whole is not mentioned (the implied أحد or شيء), so there is no stated quantity of which half or most could be excepted; the condition applies to the complete exception alone."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The incomplete exception (nahw:388) exists only after negation or its likes: the books say التفريغ لا يكون إلا بعد نفي أو شبهه (ما جاء إلا زيدٌ، لا تضرب إلا زيدًا، هل رأيت إلا زيدًا). So this classification presupposes the sibling classification Sentence affirmation (nahw:389): the incomplete kind belongs beneath Exception from a non-affirmative sentence (nahw:391), while the complete kind spans both affirmative and non-affirmative sentences. Whichever of the two classifications is ranked first, the kinds of the other are not independent of it."
+  },
+  {
+   "note": "The incomplete kind is defined by the tool's governor acting on what follows the tool, and the owner ruling ناصب المستثنى states illā's cancellation in exactly that case (ما لم تتوسط بين عامل مفرغ ومعموله فتلغى). Both are phrased for إلا (nahw:393) and carry over to غير and سوى (nahw:394), which take the case the excepted after إلا would take (ما جاء غيرُ زيدٍ). With the verbal and prepositional tools (nahw:395 خلا، عدا، حاشا; nahw:396 ليس، لا يكون) the excepted is always accusative or genitive whether or not the whole is mentioned (the owner ruling الاستثناء بما عدا وما خلا وليس: فانصب أبدًا), so the complete/incomplete distinction changes nothing there. This classification therefore presupposes the Exception word used classification (nahw:392) and belongs chiefly beneath its illā kind, with ghayr and siwā following it."
+  },
+  {
+   "note": "The condition pushed to the complete kind, استثناء النصف (a little from much, half of a thing), also presupposes that the excepted is a part of the whole, i.e. the connected kind (nahw:384) of Membership in the whole (nahw:383). In the disconnected exception (جاء القوم إلا حمارًا) nothing is taken out of the whole, so no proportion between excepted and excepted-from arises."
+  },
+  {
+   "note": "The fronting ruling pushed to the complete kind (تقديم المستثنى على المستثنى منه) has, in the books, a case rule that depends on Sentence affirmation (nahw:389): the fronted excepted is preferably accusative, and letting it follow the case of the excepted-from is allowed only after negation (وغير نصب سابق في النفي قد يأتي ولكن نصبه اختر إن ورد). The definition here does not state that case rule and the case of the excepted is inflection's, so nothing moves on its account; it is noted so that the complete kind's ruling is read with the affirmation classification in mind."
+  }
+ ],
+ "stays": 11
+}

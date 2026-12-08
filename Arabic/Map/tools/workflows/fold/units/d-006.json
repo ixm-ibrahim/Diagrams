@@ -1,0 +1,698 @@
+{
+ "unit": "d-006",
+ "divisions": [
+  {
+   "id": "nahw:90",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Part of speech > Noun > Grammatical number > Plural > Preservation of the singular's form",
+   "node": {
+    "id": "nahw:90",
+    "en": "Broken plural",
+    "ar": "جمع التكسير",
+    "type": "kind",
+    "page": "The singular's shape changes; here only the meaning split قلة/كثرة, the patterns are morphology's."
+   },
+   "above": {
+    "id": "nahw:83",
+    "en": "Preservation of the singular's form",
+    "ar": "جمع السلامة وجمع التكسير",
+    "type": "axis",
+    "page": ""
+   },
+   "division": {
+    "en": "Quantity denoted",
+    "ar": "جموع القلة والكثرة",
+    "question_en": "Broken plurals by count",
+    "criterion_en": "by the quantity meant",
+    "criterion_ar": "باعتبار الدلالة على القلة (ثلاثة إلى عشرة) أو الكثرة",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:92",
+     "en": "Plural of paucity",
+     "ar": "جمع القلة",
+     "type": "kind",
+     "page": "Three to ten; the four patterns are a morphology list. أوزانها: see the morphology outline → أبنية الجموع (the patterns and صيغة منتهى الجموع are morphology; no pattern ids here)."
+    },
+    {
+     "id": "nahw:93",
+     "en": "Plural of multitude",
+     "ar": "جمع الكثرة",
+     "type": "kind",
+     "page": "Above ten; patterns including صيغة منتهى الجموع are morphology's. أوزانها: see the morphology outline → أبنية الجموع (the patterns and صيغة منتهى الجموع are morphology; no pattern ids here)."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:96",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Part of speech > Noun > Grammatical number > Plural > Status as a plural",
+   "node": {
+    "id": "nahw:96",
+    "en": "Plural in meaning only",
+    "ar": "ما يدل على معنى الجمع وليس بجمع",
+    "type": "kind",
+    "page": "A noun that denotes many but has no singular of its own form, or a genus-name (3284, 9904)."
+   },
+   "above": {
+    "id": "nahw:94",
+    "en": "Status as a plural",
+    "ar": "الجمع وما في معناه",
+    "type": "axis",
+    "page": "3284 and 9904 treat اسم الجمع، اسم الجنس الجمعي، اسم الجنس الإفرادي beside جمع التكسير as what means a plurality without being a plural."
+   },
+   "division": {
+    "en": "Relation to the singular",
+    "ar": "اسم الجمع واسم الجنس",
+    "question_en": "By kind",
+    "criterion_en": "by being a collective noun, a generic collective or a singular generic",
+    "criterion_ar": "باعتبار كونه اسم جمع أو اسم جنس جمعي أو اسم جنس إفرادي",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:98",
+     "en": "Collective noun",
+     "ar": "اسم الجمع",
+     "type": "kind",
+     "page": "A noun meaning many without a singular of its form (قوم، رهط) (3284, 9904)."
+    },
+    {
+     "id": "nahw:99",
+     "en": "Collective generic noun",
+     "ar": "اسم الجنس الجمعي",
+     "type": "kind",
+     "page": "3284 (under جمع التكسير): «اسم الجنس الجمعي: ما تضمن معنى الجمع دالا على الجنس. وله مفرد مميز عنه بالتاء أو ياء النسبة» (تمر/تمرة، عرب/عربي)."
+    },
+    {
+     "id": "nahw:100",
+     "en": "Singular generic noun",
+     "ar": "اسم الجنس الإفرادي",
+     "type": "kind",
+     "page": "3284: «اسم الجنس الإفرادي: ما دل على الجنس صالحا للقليل منه والكثير» (ماء، لبن)."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:102",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Part of speech > Noun > Role in description",
+   "node": {
+    "id": "nahw:102",
+    "en": "Substantive",
+    "ar": "الاسم الموصوف",
+    "type": "kind",
+    "page": "What denotes the thing itself (3284); divided into اسم العين and اسم المعنى."
+   },
+   "above": {
+    "id": "nahw:101",
+    "en": "Role in description",
+    "ar": "الموصوف والصفة",
+    "type": "axis",
+    "page": "3284's first syntactic division of the noun: «الاسم الموصوف: ما دل على ذات الشيء وحقيقته. وهو موضوع لتحمل عليه الصفة»; «الاسم الصفة: ما دل على صفة شيء من الأعين أو المعاني»."
+   },
+   "division": {
+    "en": "Concreteness",
+    "ar": "اسم الذات واسم المعنى",
+    "question_en": "Substantives by self-subsistence of the meaning",
+    "criterion_en": "by denoting a thing or a meaning",
+    "criterion_ar": "باعتبار الدلالة على ذات أو على معنى",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:104",
+     "en": "Concrete noun",
+     "ar": "اسم الذات (اسم العين)",
+     "type": "kind",
+     "page": "رجل، فرس: 9904's اسم الجثة."
+    },
+    {
+     "id": "nahw:105",
+     "en": "Abstract noun",
+     "ar": "اسم المعنى (المصدر)",
+     "type": "kind",
+     "page": "ما دل على معنى لا يقوم بذاته; its chief member is the verbal noun, whose syntactic roles (إعمال المصدر عمل فعله, المصدر الصريح والمؤول, المصدر النائب عن فعله) live here. The distinction المصدر / اسم ا"
+    }
+   ],
+   "twins": [
+    {
+     "id": "sarf:184",
+     "outline": "morphology",
+     "node_en": "Non-derived noun",
+     "kinds_en": [
+      "Concrete noun",
+      "Abstract noun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nahw:105",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Part of speech > Noun > Role in description > Substantive",
+   "node": {
+    "id": "nahw:105",
+    "en": "Abstract noun",
+    "ar": "اسم المعنى (المصدر)",
+    "type": "kind",
+    "page": "ما دل على معنى لا يقوم بذاته; its chief member is the verbal noun, whose syntactic roles (إعمال المصدر عمل فعله, المصدر الصريح والمؤول, المصدر النائب عن فعله) live here. The distinction المصدر / اسم المصدر by whether the verb's letters are all present is a morphological cut and is referred to the morphology outline. Referral to the morphology outline: المصدر واسم المصدر, اسم المرة والهيئة, أبنية ا"
+   },
+   "above": {
+    "id": "nahw:102",
+    "en": "Substantive",
+    "ar": "الاسم الموصوف",
+    "type": "kind",
+    "page": "What denotes the thing itself (3284); divided into اسم العين and اسم المعنى."
+   },
+   "division": {
+    "en": "Positivity of meaning",
+    "ar": "المعنى الوجودي والعدمي",
+    "question_en": "Abstract nouns by positivity",
+    "criterion_en": "By whether the meaning is a positive or a privative one",
+    "criterion_ar": "باعتبار كون المعنى وجوديا أو عدميا",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:107",
+     "en": "Positive abstract noun",
+     "ar": "اسم المعنى الوجودي",
+     "type": "kind",
+     "page": "ما دل على معنى موجود (العلم، الشجاعة)."
+    },
+    {
+     "id": "nahw:108",
+     "en": "Privative abstract noun",
+     "ar": "اسم المعنى العدمي",
+     "type": "kind",
+     "page": "ما دل على عدم معنى (الجهل، الجبن)."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:112",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Part of speech > Noun > Derivation",
+   "node": {
+    "id": "nahw:112",
+    "en": "Derived noun",
+    "ar": "المشتق",
+    "type": "kind",
+    "page": "A noun taken from the verb's event; formation is the morphology outline's, here what each derivative does in the sentence (its عمل and meaning)."
+   },
+   "above": {
+    "id": "nahw:110",
+    "en": "Derivation",
+    "ar": "الجامد والمشتق",
+    "type": "axis",
+    "page": "3284 files this division under تصريف الأسماء (its morphology part); it is kept here because the derived noun's government like its verb is syntax. اسما الزمان والمكان واسم الآلة are purely formational and are referred to the morphology outline for their patterns."
+   },
+   "division": {
+    "en": "Governing power",
+    "ar": "المشتق العامل وغير العامل",
+    "question_en": "Derivatives by government",
+    "criterion_en": "by whether it governs like its verb",
+    "criterion_ar": "باعتبار الجريان مجرى الفعل",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:114",
+     "en": "Governing derivative",
+     "ar": "المشتق الجاري مجرى الفعل",
+     "type": "kind",
+     "page": "Derivatives that raise a subject and take an object; ما يعمل عمل الفعل من الأسماء."
+    },
+    {
+     "id": "nahw:128",
+     "en": "Non-governing derivative",
+     "ar": "المشتق غير الجاري مجرى الفعل",
+     "type": "kind",
+     "page": "Derivatives that do not govern."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:114",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Part of speech > Noun > Derivation > Derived noun",
+   "node": {
+    "id": "nahw:114",
+    "en": "Governing derivative",
+    "ar": "المشتق الجاري مجرى الفعل",
+    "type": "kind",
+    "page": "Derivatives that raise a subject and take an object; ما يعمل عمل الفعل من الأسماء."
+   },
+   "above": {
+    "id": "nahw:112",
+    "en": "Derived noun",
+    "ar": "المشتق",
+    "type": "kind",
+    "page": "A noun taken from the verb's event; formation is the morphology outline's, here what each derivative does in the sentence (its عمل and meaning)."
+   },
+   "division": {
+    "en": "Meaning denoted",
+    "ar": "أقسام المشتق العامل",
+    "question_en": "Governing derivatives by kind",
+    "criterion_en": "by what the descriptive denotes: the doer, the done-to, a lasting quality, or a superiority",
+    "criterion_ar": "باعتبار ما يدل عليه من فاعل أو مفعول أو صفة ثابتة أو تفضيل",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:116",
+     "en": "Active participle",
+     "ar": "اسم الفاعل",
+     "type": "kind",
+     "page": "Meaning and government (المحلى بأل / المجرد المعتمد)."
+    },
+    {
+     "id": "nahw:120",
+     "en": "Passive participle",
+     "ar": "اسم المفعول",
+     "type": "kind",
+     "page": "Governs like the passive verb."
+    },
+    {
+     "id": "nahw:121",
+     "en": "Assimilated adjective",
+     "ar": "الصفة المشبهة",
+     "type": "kind",
+     "page": "Permanent quality; its سببي complement and the cases it allows. أوزانها (فَعَل، فَعِل، فَعْلان …): see the morphology outline; منع الصرف of some patterns is the inflection outline's."
+    },
+    {
+     "id": "nahw:122",
+     "en": "Elative",
+     "ar": "اسم التفضيل",
+     "type": "kind",
+     "page": "أفعل denoting that two share a quality and one exceeds; its three meanings (11825) and its government hang here. منع الصرف of أفعل is the inflection outline's."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:122",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Part of speech > Noun > Derivation > Derived noun > Governing derivative",
+   "node": {
+    "id": "nahw:122",
+    "en": "Elative",
+    "ar": "اسم التفضيل",
+    "type": "kind",
+    "page": "أفعل denoting that two share a quality and one exceeds; its three meanings (11825) and its government hang here. منع الصرف of أفعل is the inflection outline's."
+   },
+   "above": {
+    "id": "nahw:114",
+    "en": "Governing derivative",
+    "ar": "المشتق الجاري مجرى الفعل",
+    "type": "kind",
+    "page": "Derivatives that raise a subject and take an object; ما يعمل عمل الفعل من الأسماء."
+   },
+   "division": {
+    "en": "Article and annexation",
+    "ar": "أحوال اسم التفضيل",
+    "question_en": "Elatives by their state",
+    "criterion_en": "by being without the article or annexation, with the article, or annexed",
+    "criterion_ar": "باعتبار التجرد من أل والإضافة",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:124",
+     "en": "Elative without the article or annexation",
+     "ar": "اسم التفضيل المجرد من أل والإضافة",
+     "type": "kind",
+     "page": "Always singular masculine, followed by من."
+    },
+    {
+     "id": "nahw:125",
+     "en": "Elative with the article",
+     "ar": "اسم التفضيل المقترن بأل",
+     "type": "kind",
+     "page": "Must agree; no من."
+    },
+    {
+     "id": "nahw:559",
+     "en": "Annexed elative",
+     "ar": "اسم التفضيل المضاف",
+     "type": "kind",
+     "page": "The elative annexed to a following noun (أفضلُ رجلٍ، أفضلُ القومِ). Whether that noun is indefinite or definite decides its agreement and its use, which the question beneath gives."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:559",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Part of speech > Noun > Derivation > Derived noun > Governing derivative > Elative",
+   "node": {
+    "id": "nahw:559",
+    "en": "Annexed elative",
+    "ar": "اسم التفضيل المضاف",
+    "type": "kind",
+    "page": "The elative annexed to a following noun (أفضلُ رجلٍ، أفضلُ القومِ). Whether that noun is indefinite or definite decides its agreement and its use, which the question beneath gives."
+   },
+   "above": {
+    "id": "nahw:122",
+    "en": "Elative",
+    "ar": "اسم التفضيل",
+    "type": "kind",
+    "page": "أفعل denoting that two share a quality and one exceeds; its three meanings (11825) and its government hang here. منع الصرف of أفعل is the inflection outline's."
+   },
+   "division": {
+    "en": "Definiteness of the following noun",
+    "ar": "المضاف إليه معرفة أو نكرة",
+    "question_en": "Annexed elatives by the annexed noun",
+    "criterion_en": "whether the elative is annexed to an indefinite or to a definite noun",
+    "criterion_ar": "ما يضاف إليه اسم التفضيل: نكرة أو معرفة",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:126",
+     "en": "Elative annexed to an indefinite",
+     "ar": "اسم التفضيل المضاف إلى نكرة",
+     "type": "kind",
+     "page": "Singular masculine."
+    },
+    {
+     "id": "nahw:127",
+     "en": "Elative annexed to a definite",
+     "ar": "اسم التفضيل المضاف إلى معرفة",
+     "type": "kind",
+     "page": "Either agreement or not."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:128",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Part of speech > Noun > Derivation > Derived noun",
+   "node": {
+    "id": "nahw:128",
+    "en": "Non-governing derivative",
+    "ar": "المشتق غير الجاري مجرى الفعل",
+    "type": "kind",
+    "page": "Derivatives that do not govern."
+   },
+   "above": {
+    "id": "nahw:112",
+    "en": "Derived noun",
+    "ar": "المشتق",
+    "type": "kind",
+    "page": "A noun taken from the verb's event; formation is the morphology outline's, here what each derivative does in the sentence (its عمل and meaning)."
+   },
+   "division": {
+    "en": "Meaning denoted",
+    "ar": "أقسام المشتق غير العامل",
+    "question_en": "Non-governing derivatives by kind",
+    "criterion_en": "by whether the noun names the time or place of the action or its instrument",
+    "criterion_ar": "باعتبار الدلالة على زمان أو مكان أو آلة",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:130",
+     "en": "Nouns of time and place",
+     "ar": "اسما الزمان والمكان",
+     "type": "kind",
+     "page": "مفعل؛ as sentence parts they appear as المفعول فيه; formation is morphology's."
+    },
+    {
+     "id": "nahw:131",
+     "en": "Noun of instrument",
+     "ar": "اسم الآلة",
+     "type": "kind",
+     "page": "مفعال، مفعل، مفعلة: formation is morphology's."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:134",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Part of speech > Noun > Carrying a verb's or particle's meaning",
+   "node": {
+    "id": "nahw:134",
+    "en": "Noun standing for a verb",
+    "ar": "الاسم النائب عن الفعل",
+    "type": "kind",
+    "page": "A noun used for the verb's meaning and work without accepting its signs (356 and 9904 join أسماء الأفعال والأصوات in one باب)."
+   },
+   "above": {
+    "id": "nahw:132",
+    "en": "Carrying a verb's or particle's meaning",
+    "ar": "تضمن الاسم معنى غيره",
+    "type": "axis",
+    "page": "Inferred from 9904's «وجوه شبه الاسم بالحرف» (الشبه المعنوي: تضمن معنى الحرف, أسماء الشرط والاستفهام; النيابة عن الفعل: أسماء الأفعال) and from 356/9904's joint باب أسماء الأفعال والأصوات. The plain noun is the third kind so the partition is exhaustive; the numeral is housed under التمييز."
+   },
+   "division": {
+    "en": "What it stands in for",
+    "ar": "أسماء الأفعال والأصوات",
+    "question_en": "By what it stands in for",
+    "criterion_en": "by standing for a verb or for a sound",
+    "criterion_ar": "باعتبار النيابة عن الفعل أو عن الصوت",
+    "inferred": true
+   },
+   "kinds": [
+    {
+     "id": "nahw:136",
+     "en": "Verbal interjections",
+     "ar": "أسماء الأفعال",
+     "type": "kind",
+     "page": "A noun that carries the meaning of a verb without accepting its signs; its government and the تنوين that marks indefiniteness hang here."
+    },
+    {
+     "id": "nahw:145",
+     "en": "Nouns of sound",
+     "ar": "أسماء الأصوات",
+     "type": "kind",
+     "page": "Two uses (122234, 356, 3284, 9904, 11825): ما خوطب به ما لا يعقل and ما حكي به صوت; a list on this page."
+    }
+   ],
+   "twins": [
+    {
+     "id": "irab:86",
+     "outline": "inflection",
+     "node_en": "Resemblance to the particle in usage",
+     "kinds_en": [
+      "Verbal interjections",
+      "Nouns of sound"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nahw:145",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Part of speech > Noun > Carrying a verb's or particle's meaning > Noun standing for a verb",
+   "node": {
+    "id": "nahw:145",
+    "en": "Nouns of sound",
+    "ar": "أسماء الأصوات",
+    "type": "kind",
+    "page": "Two uses (122234, 356, 3284, 9904, 11825): ما خوطب به ما لا يعقل and ما حكي به صوت; a list on this page."
+   },
+   "above": {
+    "id": "nahw:134",
+    "en": "Noun standing for a verb",
+    "ar": "الاسم النائب عن الفعل",
+    "type": "kind",
+    "page": "A noun used for the verb's meaning and work without accepting its signs (356 and 9904 join أسماء الأفعال والأصوات in one باب)."
+   },
+   "division": {
+    "en": "Purpose",
+    "ar": "أقسام اسم الصوت",
+    "question_en": "Nouns of sound by what they are used for",
+    "criterion_en": "by use: addressing the non-rational or imitating a sound",
+    "criterion_ar": "باعتبار الدلالة: خطاب ما لا يعقل أو حكاية صوت",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:147",
+     "en": "Noun of sound addressing the non-rational",
+     "ar": "ما يخاطب به ما لا يعقل",
+     "type": "kind",
+     "page": "Used to call or drive animals (هلا، عدس)."
+    },
+    {
+     "id": "nahw:148",
+     "en": "Noun of sound imitating a sound",
+     "ar": "ما يحكى به صوت",
+     "type": "kind",
+     "page": "Used to imitate a sound (غاق، طاق); no index id."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:149",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Part of speech > Noun > Carrying a verb's or particle's meaning",
+   "node": {
+    "id": "nahw:149",
+    "en": "Noun containing a particle's meaning",
+    "ar": "الاسم المتضمن معنى الحرف",
+    "type": "kind",
+    "page": "A noun that carries the meaning of a particle and is therefore built (9904's الشبه المعنوي): interrogation, condition, allusion."
+   },
+   "above": {
+    "id": "nahw:132",
+    "en": "Carrying a verb's or particle's meaning",
+    "ar": "تضمن الاسم معنى غيره",
+    "type": "axis",
+    "page": "Inferred from 9904's «وجوه شبه الاسم بالحرف» (الشبه المعنوي: تضمن معنى الحرف, أسماء الشرط والاستفهام; النيابة عن الفعل: أسماء الأفعال) and from 356/9904's joint باب أسماء الأفعال والأصوات. The plain noun is the third kind so the partition is exhaustive; the numeral is housed under التمييز."
+   },
+   "division": {
+    "en": "Particle meaning carried",
+    "ar": "أقسام المتضمن معنى الحرف",
+    "question_en": "Particle-meaning nouns by the particle they carry",
+    "criterion_en": "by the particle meaning carried: interrogation, condition, or allusion to speech",
+    "criterion_ar": "باعتبار معنى الحرف الذي تضمنته: الاستفهام أو الشرط أو الكناية عن الحديث",
+    "inferred": true
+   },
+   "kinds": [
+    {
+     "id": "nahw:151",
+     "en": "Interrogative nouns",
+     "ar": "أسماء الاستفهام",
+     "type": "list",
+     "page": "Nouns that carry the meaning of the interrogative particle; each has a page in the question chapter. كم here is كم الاستفهامية, which is also a كناية عن العدد (id كم-3 under كنايات العدد); من، ما، أي،"
+    },
+    {
+     "id": "nahw:152",
+     "en": "Conditional nouns",
+     "ar": "أسماء الشرط",
+     "type": "list",
+     "page": "Nouns that carry the meaning of the conditional particle إنْ; the conditional sentence is their home."
+    },
+    {
+     "id": "nahw:153",
+     "en": "Allusive nouns for speech",
+     "ar": "كنايات الحديث",
+     "type": "list",
+     "page": "كيت وذيت, allusions to a speech (122234's الكنايات by المكنى عنه); no index id."
+    }
+   ],
+   "twins": [
+    {
+     "id": "irab:79",
+     "outline": "inflection",
+     "node_en": "Nouns resembling an existing particle",
+     "kinds_en": [
+      "Conditional nouns",
+      "Interrogative nouns",
+      "Allusive nouns",
+      "Indeclinable compounds"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nahw:163",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Part of speech > Verb > Transitivity > Transitive verb > Number of objects",
+   "node": {
+    "id": "nahw:163",
+    "en": "Doubly transitive",
+    "ar": "المتعدي إلى مفعولين",
+    "type": "kind",
+    "page": "Verbs taking two objects. Two families: ما أصل مفعوليه مبتدأ وخبر (ظن وأخواتها: see the abrogators, النواسخ, their one home) and ما ليس أصل مفعوليه مبتدأ وخبرا (أعطى وأخواتها: أعطى، كسا، منح، سأل، ألبس، علّم), whose members and rules live on this page."
+   },
+   "above": {
+    "id": "nahw:161",
+    "en": "Number of objects",
+    "ar": "عدد المفاعيل",
+    "type": "axis",
+    "page": ""
+   },
+   "division": {
+    "en": "Original role of the two objects",
+    "ar": "باب ظن وباب أعطى",
+    "question_en": "Doubly transitive verbs by the origin of the two objects",
+    "criterion_en": "by whether the two objects were originally subject and predicate",
+    "criterion_ar": "باعتبار كون أصل المفعولين مبتدأ وخبرا أو لا",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:165",
+     "en": "ẓanna and its sisters",
+     "ar": "ما أصل مفعوليه مبتدأ وخبر (ظن وأخواتها)",
+     "type": "kind",
+     "page": "Reference stub: ظن وأخواتها are housed under النواسخ."
+    },
+    {
+     "id": "nahw:166",
+     "en": "aʿṭā and its sisters",
+     "ar": "ما ليس أصل مفعوليه مبتدأ وخبرا (أعطى وأخواتها)",
+     "type": "kind",
+     "page": "أعطى، كسا، منح and their like."
+    }
+   ],
+   "twins": []
+  },
+  {
+   "id": "nahw:176",
+   "outline": "syntax",
+   "path": "Utterance > Meaningful utterance > Word > Part of speech > Verb > Conjugability",
+   "node": {
+    "id": "nahw:176",
+    "en": "Conjugable verb",
+    "ar": "الفعل المتصرف",
+    "type": "kind",
+    "page": "The verb that has more than one form (past, imperfect, imperative) (3284, 9904, 11825)."
+   },
+   "above": {
+    "id": "nahw:175",
+    "en": "Conjugability",
+    "ar": "الجامد والمتصرف",
+    "type": "axis",
+    "page": ""
+   },
+   "division": {
+    "en": "Completeness of conjugation",
+    "ar": "تام التصرف وناقصه",
+    "question_en": "Conjugable verbs by how fully they conjugate",
+    "criterion_en": "by how many forms it has",
+    "criterion_ar": "باعتبار درجة التصرف",
+    "inferred": false
+   },
+   "kinds": [
+    {
+     "id": "nahw:178",
+     "en": "Fully conjugable verb",
+     "ar": "الفعل تام التصرف",
+     "type": "kind",
+     "page": "Takes all three forms (9904, 3284)."
+    },
+    {
+     "id": "nahw:179",
+     "en": "Partially conjugable verb",
+     "ar": "الفعل ناقص التصرف",
+     "type": "kind",
+     "page": "Takes only two of the forms (كاد، زال: past and imperfect) (9904, 3284)."
+    }
+   ],
+   "twins": [
+    {
+     "id": "sarf:120",
+     "outline": "morphology",
+     "node_en": "Conjugable verb",
+     "kinds_en": [
+      "Fully conjugable",
+      "Partially conjugable"
+     ]
+    }
+   ]
+  }
+ ]
+}

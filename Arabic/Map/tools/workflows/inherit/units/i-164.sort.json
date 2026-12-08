@@ -1,0 +1,26 @@
+{
+ "unit": "i-164",
+ "owner": "nahw:134",
+ "moves": [
+  {
+   "ruling": "بناء-اسماء-افعال-اصوات",
+   "from": "nahw:136",
+   "to": "nahw:134",
+   "action": "lift",
+   "same_as": "",
+   "why": "Its own wording states the rule of both kinds of this division: «أسماء الأفعال وأسماء الأصوات كلها مبنية», giving a reason for each kind (verbal interjections resemble particles in standing for a verb without being governed; nouns of sound resemble verbal interjections). Sitting on verbal interjections alone, it is not inherited by nouns of sound, so it belongs on the node above. It is the kept entry; بناء-اسماء-اصوات on nahw:145 is not merged into it, because that ruling gives a different cause for the indeclinability of nouns of sound (resemblance to non-operative particles that neither govern nor are governed, not resemblance to verbal interjections) and states it of both uses of the noun of sound, so it is the kind's own ruling, not a restatement."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "احكام-اسم-فعل (on verbal interjections) has two halves. The first, that the verbal interjection may not come after its governed word, is true of every verbal interjection. The second, that when it denotes a request the imperfect in its response may be jussive, is true only of the imperative kind (اسم فعل الأمر), so it presupposes the classification of verbal interjections by the tense of the verb they stand for (nahw:137); when that classification is checked, that half belongs beneath the imperative kind. That classification sits beneath nahw:136, not beside this one on nahw:134, so nothing moves here."
+  },
+  {
+   "note": "بناء-اسماء-اصوات (on nouns of sound) is written in terms of the classification of the noun of sound by what it is used for («والنوعان مبنيان»: the kind addressing the non-rational, nahw:147, and the kind imitating a sound, nahw:148). It holds for both kinds, so it stays on nahw:145 as the node above them; it only presupposes that classification, which already sits beneath nahw:145."
+  },
+  {
+   "note": "The rulings on government (عمل-اسماء-افعال, تاخير-معمول-اسم-فعل and the first half of احكام-اسم-فعل) make sense only for the kind that governs: nouns of sound neither govern nor are governed (as بناء-اسماء-اصوات says). The owner's name, الاسم النائب عن الفعل, is likewise strictly true of verbal interjections alone; a noun of sound stands for a sound, not for a verb. Any ruling the books state of «the noun standing for a verb» as such should therefore be read as a ruling of nahw:136 before it is placed on nahw:134."
+  }
+ ],
+ "stays": 6
+}

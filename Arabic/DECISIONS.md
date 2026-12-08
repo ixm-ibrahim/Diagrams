@@ -33,7 +33,7 @@ Locked on 30 October 2026 at the start of the restart. Change a decision here fi
 - **Body sections**, in this order and with exactly these H2 headings: Definition, Rules, Types, Contexts, Caveats, Examples, Iʿrāb, Notes, Khilāf, Mnemonics, See also. Unknown headings, `???`, `TODO` and placeholder text fail the build.
 - **Structured blocks live in front matter, not prose**: `irab[]` (IrabEntry), `meanings[]` (ParticleMeaning), `khilaf[]`, `minimal_pairs[]`, `mnemonics[]`, `steps[]`. The analysed word in an IrabEntry is its own field so copy-paste residue cannot recur.
 - **Examples** are bullets of the form `- ARABIC — ENGLISH {ref}` where `{ref}` is `{q=20:12}` for the Qurʾān, `{h=sunnah.com/bukhari:1}` for ḥadīth, `{p=poet|shāhid}` for poetry, `{c}` for a constructed example. Every example in a `reviewed` concept carries a ref.
-- **Record count target** for the migrated old map: 550 to 710 concepts (measured 30 October 2026: 1,848 labelled boxes → 687 to 706 distinct bodies). Re-measure in Phase 2 and update this line.
+- **Record count target** for the migrated old map: about 300 to 350 concepts (re-measured 30 October 2026 in concept titles after the placeholder correction: about 350 distinct titles over 692 tree nodes; 611 card slots hold 157 distinct bodies, about 110 of them finished cards; 382 slots are placeholders: a finished card, a blank template or a bare "-" box standing under a title not yet written). Each title without a finished card becomes one `status: stub` record with its node and placeholder slot cell ids recorded in `legacy_ids[]`; a placeholder's owners are never added to the source card's `parents[]`; when a legacy id already exists among the hand-authored concepts, the hand-authored file wins: its `legacy_ids[]` and `todo[]` grow and the legacy body goes to `build/variants/<id>/` for a manual merge, after homonyms have been split by parent slug. Re-measure in Phase 2 and update this line.
 
 ## 5. Terminology and glossary
 
@@ -63,7 +63,7 @@ Locked on 30 October 2026 at the start of the restart. Change a decision here fi
 
 ## 9. Definition of done per status
 
-- `stub`: id, term_ar, term_en, kind, parents.
+- `stub`: `id`, `term_ar`, `term_en`, `kind`, `parents`; `legacy_ids` (node and slot cell ids) when migrated from the old map.
 - `imported`: parsed from the old map, ids stable, reachable at a URL, `legacy_ids` recorded.
 - `draft`: Arabic and English definition present; three or more examples.
 - `reviewed`: glossary-clean; transliteration reviewed; every example carries a ref; iʿrāb as `irab[]` entries; zero lint warnings.

@@ -1,0 +1,28 @@
+{
+ "unit": "i-231",
+ "owner": "nahw:382",
+ "moves": [
+  {
+   "ruling": "تقديم-مستثني-علي-مستثني-منه",
+   "from": "nahw:382",
+   "to": "nahw:387",
+   "action": "push",
+   "why": "Kept: the check upheld it. The ruling orders two mentioned constituents, placing the excepted before the excepted-from (قدم الاستثناء فجعله أول الكلام قبل المستثنى منه وقبل العامل فيه؛ تقديم المستثنى على المستثنى منه), and its one condition is that the governor of the excepted-from precede it (بشرط أن يتقدم العامل في المستثنى منه). The division's criterion is exactly whether that excepted-from is mentioned. In the incomplete exception it is absent and the tool's governor acts directly on what follows إلا (ما جاء إلا زيدٌ), so there is nothing to front the excepted before and no governor of an excepted-from to precede it; the ruling can be exercised in the complete kind alone. This is not a move for mentioning the parent's name: المستثنى منه is named as the constituent the excepted is positioned against, which the complete kind has and the incomplete kind lacks by definition."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The incomplete exception (nahw:388) exists only after negation or its likes: the books say التفريغ لا يكون إلا بعد نفي أو شبهه (ما جاء إلا زيدٌ، لا تضرب إلا زيدًا، هل رأيت إلا زيدًا). So this classification presupposes the sibling classification Sentence affirmation (nahw:389): the incomplete kind belongs beneath Exception from a non-affirmative sentence (nahw:391), while the complete kind spans both affirmative and non-affirmative sentences. Whichever of the two classifications is ranked first, the kinds of the other are not independent of it."
+  },
+  {
+   "note": "The incomplete kind is defined by the tool's governor acting on what follows the tool, and the owner ruling ناصب المستثنى states illā's cancellation in exactly that case (ما لم تتوسط بين عامل مفرغ ومعموله فتلغى). Both are phrased for إلا (nahw:393) and carry over to غير and سوى (nahw:394), which take the case the excepted after إلا would take (ما جاء غيرُ زيدٍ). With the verbal and prepositional tools (nahw:395 خلا، عدا، حاشا; nahw:396 ليس، لا يكون) the excepted is always accusative or genitive whether or not the whole is mentioned (the owner ruling الاستثناء بما عدا وما خلا وليس: فانصب أبدًا), so the complete/incomplete distinction changes nothing there. This classification therefore presupposes the Exception word used classification (nahw:392) and belongs chiefly beneath its illā kind, with ghayr and siwā following it. For the same reason the owner's tool rulings (لا سيما, سيّ, ما المتصلة بسيّ, الاستثناء بغير إلا, شبه الاستثناء, ما عدا وما خلا وليس) stay on the owner: they are about the tool, not about whether the whole is mentioned, and their relation to this classification is this dependency, not a push."
+  },
+  {
+   "note": "The condition استثناء النصف (a little from much, much from more, half of a thing) was pushed to the complete kind in the first sort and is now left on the owner. Its wording states a proportion between the excepted and the whole it is taken out of (قليل من كثير، كثير من أكثر منه، من الشيء نصفه), and that whole is present in the incomplete kind too, understood rather than mentioned: لم ينجح إلا نصفُ الطلاب and لم يحضر إلا أكثرُهم take half or most of a group out of it with no whole stated, and whoever forbids excepting the greater part would object to them as much as to له عندي عشرة إلا تسعة. The ruling holds for both kinds and nothing in its wording settles a push; the earlier premise that the proportion can only be judged when the whole is stated was an inference beyond the wording. What the ruling does presuppose is the connected kind (nahw:384) of Membership in the whole (nahw:383): in the disconnected exception (جاء القوم إلا حمارًا) nothing is taken out of the whole, so no proportion between excepted and excepted-from arises. That is a matter for that classification's check, not this one."
+  },
+  {
+   "note": "The fronting ruling pushed to the complete kind (تقديم المستثنى على المستثنى منه) has, in the books, a case rule that depends on Sentence affirmation (nahw:389): the fronted excepted is preferably accusative, and letting it follow the case of the excepted-from is allowed only after negation (وغير نصب سابق في النفي قد يأتي ولكن نصبه اختر إن ورد). The definition here does not state that case rule and the case of the excepted is inflection's, so nothing moves on its account; it is noted so that the complete kind's ruling is read with the affirmation classification in mind."
+  }
+ ],
+ "stays": 12
+}

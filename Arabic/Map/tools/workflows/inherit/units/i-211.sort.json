@@ -1,0 +1,53 @@
+{
+ "unit": "i-211",
+ "owner": "nahw:326",
+ "moves": [
+  {
+   "ruling": "منادي-موصوف-بابن",
+   "from": "nahw:326",
+   "to": "nahw:328",
+   "action": "push",
+   "same_as": "منادي-علم-موصوف-ب-ابن",
+   "why": "Its wording names the kind outright: 'إذا كان المنادى مفردا علما ووصف بابن مضاف إلى علم' - a single-word proper-name vocative. It cannot apply to the annexed, quasi-annexed or indefinite kinds. The kind already carries the same ruling in the Alfiyya's words (منادي-علم-موصوف-ب-ابن: ḍamma or fatḥa for a name followed by ibn and another proper name), and the trees already mark the two as 'also stated as', so this pointer goes down and is folded into that entry; keep Ibn ʿAqīl's prose conditions (no separation, fatḥa by assimilation) in the merged card."
+  },
+  {
+   "ruling": "ما-كان-مبنيا-قبل-نداء",
+   "from": "nahw:328",
+   "to": "nahw:326",
+   "action": "merge",
+   "same_as": "منادي-مبني-قبل-نداء",
+   "why": "Same content as the owner's two-book ruling: a vocative already indeclinable before the call keeps its original vowel and is treated as built on an implied ḍamma. The owner's wording ('المنادى المستحق للبناء') covers every vocative due to be built, i.e. both the single-word definite and the intended indefinite, so it is rightly on the owner; Ibn Hishām's one-book version (سيبويه، حذام) restates it on one kind. Keep its extra remark that the implied ḍamma shows on the follower inside the merged card."
+  },
+  {
+   "ruling": "تعريف-2",
+   "from": "nahw:328",
+   "to": "nahw:326",
+   "action": "lift",
+   "same_as": "",
+   "why": "By its own wording it is a condition of the built vocative, not a property of the single-word definite kind alone: it names both definiteness prior to the call (يا زيد, this kind) and definiteness arising from the call (يا رجل تريد به معينا, the sibling nahw:329), and its two listed cases are exactly those two kinds. The owner already states the ruling it conditions (منادي-مبني-2: built in the position of accusative when a definite single word or an intended indefinite), so the condition belongs beside it on the owner."
+  },
+  {
+   "ruling": "افراد-2",
+   "from": "nahw:328",
+   "to": "nahw:326",
+   "action": "lift",
+   "same_as": "",
+   "why": "It defines the division's own criterion ('single' = neither annexed nor quasi-annexed, so compounds, duals and plurals count) and is the first condition of the built vocative, which the owner states (منادي-مبني-2) and which spans nahw:328 and nahw:329; singleness is equally true of the intended indefinite (and of the unintended indefinite), so it is not a ruling of this kind alone."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "Most of the owner's rulings on the vocative's ending presuppose a two-way split that this classification does not have as a level: built on its nominative sign (the single-word definite and the intended indefinite) versus declinable accusative (the unintended indefinite, the annexed and the quasi-annexed). حكم المنادى, المنادى المبني, ما يجب نصبه, ما يجوز ضمه ونصبه, تنوين المنادى المضموم للضرورة, المنادى المبني قبل النداء, the two lifted conditions (التعريف, الإفراد), and the follower rulings (ما يجوز فيه الوجهان for the built vocative, تابع المنادى المعرب المنصوب for the declinable one) all hold for exactly two or exactly three of the five kinds. If the vocative were first divided into المبني and المعرب, this form-and-definiteness classification would sit as two kinds beneath the first and three beneath the second, and those rulings would sit on the two intermediate nodes instead of on the owner."
+  },
+  {
+   "note": "The owner's rulings on the article (نداء لفظ الجلالة, لفظ الجلالة, الجمل المحكية, ضرورة الشعر, أيتها, اسم الإشارة المنادى الموصوف, نداء العلم المقترن بأل وضعا) belong to a different classification of the vocative - whether it bears أل - which the owner keeps as its own page section (نداء ما فيه أل). The words actually called under it fall under more than one kind here (الله, the demonstrative and the quoted name are single-word definites; أيّ is an intended indefinite), so they were left on the owner. Only the proper-noun rule (نداء العلم المقترن بأل وضعا) names a kind by its wording (علم); it was left with its section rather than pushed to nahw:328, since the prohibition it is an instance of sits on the owner."
+  },
+  {
+   "note": "The repeated annexed vocative (منادي-مكرر-مضاف, on nahw:331) straddles two kinds: its first word takes ḍamma only on the analysis that it is a single word (the first سعد of يا سعد سعد الأوس), and the accusative on the analysis that it is annexed. The owner's ما يجوز ضمه وفتحه lists it beside the ibn case for that reason. It was left on the annexed kind."
+  },
+  {
+   "note": "Not moves of this check, but worth knowing: several rulings are stated twice on the same node by two books. On nahw:331 the first-person yāʾ rules appear once in al-Ghalāyīnī's words (sound ending, weak ending, adjective, أب and أم, annexed to a noun annexed to yāʾ) and once in Ibn Hishām's (ما فيه ست لغات, لغة واحدة, لغتان, عشر لغات, المنادى المضاف إلى مضاف إلى الياء). On the owner: ما يجب رفعه مراعاة للفظ المنادى and ما يجب رفعه معربا تبعا للفظ المنادى; ما يجب نصبه مراعاة لمحل المنادى and ما يجب نصبه تبعا لمحل المنادى; ما يعطى تابعا ما يستحقه and ما يجب ضمه للبناء; ما يجوز ضمه ونصبه and تنوين المنادى المضموم للضرورة."
+  }
+ ],
+ "stays": 42
+}

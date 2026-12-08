@@ -1,0 +1,95 @@
+{
+ "outline": "syntax",
+ "owner": {
+  "id": "nahw:367",
+  "en": "Explicit numeral",
+  "ar": "العدد الصريح",
+  "type": "kind",
+  "page": "The numeral that names the number (واحد … ألف); classified below by composition.",
+  "rulings": [
+   {
+    "id": "تمييز-عدد-صريح",
+    "en": "Specifier of the explicit numeral",
+    "ar": "تمييز العدد الصريح",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "مجموعٌ مجرورٌ بالإضافة وجوبًا، منَ الثلاثةِ إلى العشرة... وأما معَ أحدَ عشرَ إلى تسعةٍ وتسعينَ، فالتمييزُ مفردٌ منصوبٌ... وأما معَ المئَةِ والألفِ ومُثنَّاهما وجمعِهما، فهو مفردٌ مجرورٌ بالإضافة وجوبًا",
+    "definition_en": "Plural and obligatorily genitive by annexation from three to ten; singular accusative with eleven to ninety-nine; singular genitive by annexation with hundred, thousand, their duals and plurals.",
+    "cases": 0,
+    "sub_rulings": 1,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "nahw:367",
+  "en": "Numeral composition",
+  "ar": "أقسام العدد الصريح",
+  "question_en": "Numerals by composition",
+  "criterion_en": "by how the numeral is built"
+ },
+ "kinds": [
+  {
+   "id": "nahw:369",
+   "en": "Single-word numeral",
+   "ar": "العدد المفرد",
+   "type": "kind",
+   "page": "The simple numeral (1–10 and 100, 1000): no separate index id; the annexed numeral (العدد المضاف: 3–10, 100, 1000 annexed to the specified noun) is a page section on the العدد node.",
+   "rulings": []
+  },
+  {
+   "id": "nahw:370",
+   "en": "Compound numeral",
+   "ar": "العدد المركب",
+   "type": "kind",
+   "page": "أحد عشر to تسعة عشر; built on fatḥa.",
+   "rulings": [
+    {
+     "id": "تمييز-عدد-مركب",
+     "en": "Specifier of the compound numeral",
+     "ar": "تمييز العدد المركب",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "تمييز العدد المركب كتمييز عشرين وأخواته فيكون مفردا منصوبا",
+     "definition_en": "The specifier of the compound numeral is like that of twenty and its sisters: singular and accusative.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اضافه-عدد-مركب",
+     "en": "Annexation of the compound numeral",
+     "ar": "إضافة العدد المركب",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يجوز في الأعداد المركبة إضافتها إلى غير مميزها ما عدا اثنى عشر فإنه لا يضاف، وإذا أضيف العدد المركب يبقى الجزآن على بنائهما وقد يعرب العجز مع بقاء الصدر على بنائه",
+     "definition_en": "Compound numerals may be annexed to something other than their specifier, except twelve; when annexed both parts stay indeclinable, though the second part may decline.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "nahw:371",
+   "en": "Tens",
+   "ar": "ألفاظ العقود",
+   "type": "kind",
+   "page": "عشرون to تسعون; declined like the sound plural.",
+   "rulings": []
+  },
+  {
+   "id": "nahw:372",
+   "en": "Coordinated numeral",
+   "ar": "العدد المعطوف",
+   "type": "kind",
+   "page": "واحد وعشرون etc.",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 3,
+ "unit": "i-228"
+}

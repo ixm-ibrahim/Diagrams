@@ -1,0 +1,631 @@
+{
+ "unit": "u-034",
+ "entries": [
+  {
+   "k": "node",
+   "id": "irab:183",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "اسم إن وأخواتها",
+   "en": "Noun of inna and its sisters",
+   "parent": {
+    "ar": "منصوب كل ناسخ",
+    "en": "The accusative of each abrogator"
+   },
+   "beneath": [],
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "irab:184",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "اسم لا النافية للجنس",
+   "en": "Noun of lā of generic negation",
+   "parent": {
+    "ar": "منصوب كل ناسخ",
+    "en": "The accusative of each abrogator"
+   },
+   "beneath": [
+    "Single, annexed and quasi-annexed noun of lā"
+   ],
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "irab:185",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أقسام اسم لا",
+   "en": "Single, annexed and quasi-annexed noun of lā",
+   "parent": {
+    "ar": "اسم لا النافية للجنس",
+    "en": "Noun of lā of generic negation"
+   },
+   "beneath": [
+    "Annexed noun of lā (accusative)",
+    "Quasi-annexed noun of lā (accusative)",
+    "Single-word noun of lā"
+   ],
+   "question_en": "The noun of lā: single, annexed, or quasi-annexed",
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "irab:186",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "اسم لا المضاف (منصوب)",
+   "en": "Annexed noun of lā (accusative)",
+   "parent": {
+    "ar": "أقسام اسم لا",
+    "en": "Single, annexed and quasi-annexed noun of lā"
+   },
+   "beneath": [],
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "irab:187",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "اسم لا الشبيه بالمضاف (منصوب)",
+   "en": "Quasi-annexed noun of lā (accusative)",
+   "parent": {
+    "ar": "أقسام اسم لا",
+    "en": "Single, annexed and quasi-annexed noun of lā"
+   },
+   "beneath": [],
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "irab:189",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "مفعولا ظن وأخواتها",
+   "en": "Objects of ẓanna and its sisters",
+   "parent": {
+    "ar": "منصوب كل ناسخ",
+    "en": "The accusative of each abrogator"
+   },
+   "beneath": [],
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "irab:191",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "التابع للمنصوب",
+   "en": "Follower of an accusative",
+   "parent": {
+    "ar": "المنصوبات",
+    "en": "Positions of the accusative"
+   },
+   "beneath": [],
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "irab:193",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "المجرورات",
+   "en": "Causes of the genitive",
+   "parent": {
+    "ar": "الجر (الخفض)",
+    "en": "Genitive"
+   },
+   "beneath": [
+    "Genitive by a preposition",
+    "Genitive by annexation (second term of annexation)",
+    "Follower of a genitive"
+   ],
+   "question_en": "Genitive by what causes it (al-majrūrāt)",
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "irab:195",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المجرور بالإضافة (المضاف إليه)",
+   "en": "Genitive by annexation (second term of annexation)",
+   "parent": {
+    "ar": "المجرورات",
+    "en": "Causes of the genitive"
+   },
+   "beneath": [],
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "irab:196",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "التابع للمجرور",
+   "en": "Follower of a genitive",
+   "parent": {
+    "ar": "المجرورات",
+    "en": "Causes of the genitive"
+   },
+   "beneath": [],
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "irab:198",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "المجزومات",
+   "en": "Causes of the jussive",
+   "parent": {
+    "ar": "الجزم",
+    "en": "Jussive"
+   },
+   "beneath": [
+    "Imperfect after a single-verb jussive governor",
+    "Protasis and apodosis",
+    "Jussive in answer to a request"
+   ],
+   "question_en": "Jussive by what causes it (al-majzūmāt)",
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "irab:199",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المضارع المجزوم بجازم فعل واحد",
+   "en": "Imperfect after a single-verb jussive governor",
+   "parent": {
+    "ar": "المجزومات",
+    "en": "Causes of the jussive"
+   },
+   "beneath": [],
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "irab:200",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "فعل الشرط وجوابه",
+   "en": "Protasis and apodosis",
+   "parent": {
+    "ar": "المجزومات",
+    "en": "Causes of the jussive"
+   },
+   "beneath": [],
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "irab:201",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المجزوم في جواب الطلب",
+   "en": "Jussive in answer to a request",
+   "parent": {
+    "ar": "المجزومات",
+    "en": "Causes of the jussive"
+   },
+   "beneath": [],
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "irab:202",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "موضع أثر الإعراب",
+   "en": "Visible, implied and positional inflection",
+   "parent": {
+    "ar": "الإعراب والبناء",
+    "en": "Inflection and indeclinability"
+   },
+   "beneath": [
+    "Overt inflection",
+    "Implied inflection",
+    "Positional inflection"
+   ],
+   "question_en": "Iʿrāb by where its effect is placed: overt, implied, or positional",
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "irab:205",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "مواضع الإعراب التقديري",
+   "en": "Words with implied inflection",
+   "parent": {
+    "ar": "الإعراب التقديري (المقدر)",
+    "en": "Implied inflection"
+   },
+   "beneath": [
+    "Weak-final word",
+    "Noun annexed to the first-person yāʾ",
+    "Quoted form",
+    "Word used as a name"
+   ],
+   "question_en": "Implied inflection by where it occurs",
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "irab:207",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المضاف إلى ياء المتكلم",
+   "en": "Noun annexed to the first-person yāʾ",
+   "parent": {
+    "ar": "مواضع الإعراب التقديري",
+    "en": "Words with implied inflection"
+   },
+   "beneath": [],
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "irab:208",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المحكي",
+   "en": "Quoted form",
+   "parent": {
+    "ar": "مواضع الإعراب التقديري",
+    "en": "Words with implied inflection"
+   },
+   "beneath": [],
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "irab:210",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "عدد الحركات المقدرة",
+   "en": "Words by how many vowels are implied",
+   "parent": {
+    "ar": "الإعراب التقديري (المقدر)",
+    "en": "Implied inflection"
+   },
+   "beneath": [
+    "Words with all three vowels implied",
+    "Words with two vowels implied",
+    "Words with only the ḍamma implied",
+    "Words with the sukūn implied"
+   ],
+   "question_en": "Implied inflection by how many signs are implied",
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "irab:211",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما يقدر فيه الحركات الثلاث",
+   "en": "Words with all three vowels implied",
+   "parent": {
+    "ar": "عدد الحركات المقدرة",
+    "en": "Words by how many vowels are implied"
+   },
+   "beneath": [],
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "irab:212",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما يقدر فيه حركتان",
+   "en": "Words with two vowels implied",
+   "parent": {
+    "ar": "عدد الحركات المقدرة",
+    "en": "Words by how many vowels are implied"
+   },
+   "beneath": [],
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "irab:213",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما تقدر فيه الضمة فقط",
+   "en": "Words with only the ḍamma implied",
+   "parent": {
+    "ar": "عدد الحركات المقدرة",
+    "en": "Words by how many vowels are implied"
+   },
+   "beneath": [],
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "irab:214",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "ما يقدر فيه السكون",
+   "en": "Words with the sukūn implied",
+   "parent": {
+    "ar": "عدد الحركات المقدرة",
+    "en": "Words by how many vowels are implied"
+   },
+   "beneath": [],
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "irab:353",
+   "outline": "inflection",
+   "type": "guide",
+   "ar": "كيف تُعرِب كلمةً أو جملةً",
+   "en": "How to parse a word or a sentence",
+   "parent": {
+    "ar": "الإعراب والبناء",
+    "en": "Inflection and indeclinability"
+   },
+   "beneath": [
+    "Step 1: understand the meaning, then fix the part of speech",
+    "Step 2: declinable or indeclinable, and what does the ending show?",
+    "Step 3: find the governor",
+    "Step 4: name the position",
+    "Step 5: close what the word demands",
+    "Step 6: then parse the sentences and quasi-sentences"
+   ],
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "irab:354",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "الخطوة ١: افهم المعنى وحدِّد نوع الكلمة",
+   "en": "Step 1: understand the meaning, then fix the part of speech",
+   "parent": {
+    "ar": "كيف تُعرِب كلمةً أو جملةً",
+    "en": "How to parse a word or a sentence"
+   },
+   "beneath": [
+    "1.1 If it is a noun",
+    "1.2 If it is a verb",
+    "1.3 If it is a particle"
+   ],
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "irab:355",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "١.١ إن كانت اسماً",
+   "en": "1.1 If it is a noun",
+   "parent": {
+    "ar": "الخطوة ١: افهم المعنى وحدِّد نوع الكلمة",
+    "en": "Step 1: understand the meaning, then fix the part of speech"
+   },
+   "beneath": [],
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "irab:356",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "١.٢ إن كانت فعلاً",
+   "en": "1.2 If it is a verb",
+   "parent": {
+    "ar": "الخطوة ١: افهم المعنى وحدِّد نوع الكلمة",
+    "en": "Step 1: understand the meaning, then fix the part of speech"
+   },
+   "beneath": [],
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "irab:357",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "١.٣ إن كانت حرفاً",
+   "en": "1.3 If it is a particle",
+   "parent": {
+    "ar": "الخطوة ١: افهم المعنى وحدِّد نوع الكلمة",
+    "en": "Step 1: understand the meaning, then fix the part of speech"
+   },
+   "beneath": [],
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "irab:358",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "الخطوة ٢: أمعربةٌ هي أم مبنية، وما الذي يظهر على آخرها؟",
+   "en": "Step 2: declinable or indeclinable, and what does the ending show?",
+   "parent": {
+    "ar": "كيف تُعرِب كلمةً أو جملةً",
+    "en": "How to parse a word or a sentence"
+   },
+   "beneath": [
+    "2.1 If the word is indeclinable",
+    "2.2 If it is declinable and the sign shows",
+    "2.3 If it is declinable and the sign is implied"
+   ],
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "irab:359",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٢.١ إن كانت الكلمة مبنية",
+   "en": "2.1 If the word is indeclinable",
+   "parent": {
+    "ar": "الخطوة ٢: أمعربةٌ هي أم مبنية، وما الذي يظهر على آخرها؟",
+    "en": "Step 2: declinable or indeclinable, and what does the ending show?"
+   },
+   "beneath": [],
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "irab:360",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٢.٢ إن كانت معربةً وظهرت العلامة",
+   "en": "2.2 If it is declinable and the sign shows",
+   "parent": {
+    "ar": "الخطوة ٢: أمعربةٌ هي أم مبنية، وما الذي يظهر على آخرها؟",
+    "en": "Step 2: declinable or indeclinable, and what does the ending show?"
+   },
+   "beneath": [],
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "irab:361",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٢.٣ إن كانت معربةً ولم تظهر العلامة",
+   "en": "2.3 If it is declinable and the sign is implied",
+   "parent": {
+    "ar": "الخطوة ٢: أمعربةٌ هي أم مبنية، وما الذي يظهر على آخرها؟",
+    "en": "Step 2: declinable or indeclinable, and what does the ending show?"
+   },
+   "beneath": [],
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "irab:362",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "الخطوة ٣: ابحث عن العامل",
+   "en": "Step 3: find the governor",
+   "parent": {
+    "ar": "كيف تُعرِب كلمةً أو جملةً",
+    "en": "How to parse a word or a sentence"
+   },
+   "beneath": [
+    "3.1 If its governor is a verb or a governing noun earlier in the clause",
+    "3.2 If its governor is a particle earlier in the clause",
+    "3.3 If nothing spoken governs it",
+    "3.4 If it follows an earlier word and takes its case"
+   ],
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "irab:363",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٣.١ إن كان عاملُها فعلاً أو اسماً عاملاً قبلها",
+   "en": "3.1 If its governor is a verb or a governing noun earlier in the clause",
+   "parent": {
+    "ar": "الخطوة ٣: ابحث عن العامل",
+    "en": "Step 3: find the governor"
+   },
+   "beneath": [],
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "irab:364",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٣.٢ إن كان عاملُها حرفاً قبلها",
+   "en": "3.2 If its governor is a particle earlier in the clause",
+   "parent": {
+    "ar": "الخطوة ٣: ابحث عن العامل",
+    "en": "Step 3: find the governor"
+   },
+   "beneath": [],
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "irab:365",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٣.٣ إن لم يسبقها عامل لفظي",
+   "en": "3.3 If nothing spoken governs it",
+   "parent": {
+    "ar": "الخطوة ٣: ابحث عن العامل",
+    "en": "Step 3: find the governor"
+   },
+   "beneath": [],
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "irab:366",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٣.٤ إن كانت تابعةً لما قبلها",
+   "en": "3.4 If it follows an earlier word and takes its case",
+   "parent": {
+    "ar": "الخطوة ٣: ابحث عن العامل",
+    "en": "Step 3: find the governor"
+   },
+   "beneath": [],
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "irab:367",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "الخطوة ٤: سمِّ الموقع (المحل)",
+   "en": "Step 4: name the position",
+   "parent": {
+    "ar": "كيف تُعرِب كلمةً أو جملةً",
+    "en": "How to parse a word or a sentence"
+   },
+   "beneath": [
+    "4.1 A nominative noun",
+    "4.2 An accusative noun",
+    "4.3 A genitive noun",
+    "4.4 The imperfect verb",
+    "4.5 An indeclinable word, and a sentence: 'in the position of'"
+   ],
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "irab:368",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٤.١ الاسم المرفوع",
+   "en": "4.1 A nominative noun",
+   "parent": {
+    "ar": "الخطوة ٤: سمِّ الموقع (المحل)",
+    "en": "Step 4: name the position"
+   },
+   "beneath": [],
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "irab:369",
+   "outline": "inflection",
+   "type": "step",
+   "ar": "٤.٢ الاسم المنصوب",
+   "en": "4.2 An accusative noun",
+   "parent": {
+    "ar": "الخطوة ٤: سمِّ الموقع (المحل)",
+    "en": "Step 4: name the position"
+   },
+   "beneath": [
+    "4.2.1 Direct object or absolute object?",
+    "4.2.2 Absolute object, adverb, circumstantial accusative or object of purpose?",
+    "4.2.3 Circumstantial accusative (حال) or specifier (تمييز)?",
+    "4.2.4 An accusative after wāw: coordinated or object of accompaniment?",
+    "4.2.5 The excepted noun after a negative: substitute or accusative of exception?"
+   ],
+   "i": 40
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "unit": "i-199",
+ "owner": "nahw:283",
+ "moves": [
+  {
+   "ruling": "حذف-حال",
+   "from": "nahw:341",
+   "to": "nahw:283",
+   "action": "merge",
+   "same_as": "حذف-فضله",
+   "why": "Restates the owner's rule in another book's words. Its own wording grounds it in the parent: «يجوز حذف الحال لأنه فضلة» (the ḥāl may be omitted because it is a faḍla), then the same exception as حذف الفضلة (omission barred when it corrupts the meaning). The two differ only in their example (a prohibited ḥāl vs. an object answering a question or restricted), not in content. The ḥāl keeps its own detailed ما-يمنع-حذف-حال (four cases) and its governor-deletion rulings, which are not restatements."
+  },
+  {
+   "ruling": "عامل-معنوي",
+   "from": "nahw:397",
+   "to": "nahw:341",
+   "action": "merge",
+   "same_as": "عامل-معنوي",
+   "why": "By its title and wording this is the ḥāl's ruling («العامل المعنوي في الحال»: the ḥāl's abstract governor, such as a ẓarf or a demonstrative, can never be omitted because it is too weak to govern while omitted). It sits on the prepositional phrase only because it names the ẓarf. The ḥāl (nahw:341) already carries the identical entry under the same id, so the prepositional-phrase copy folds into that one rather than being added a second time (a move that lands on its own duplicate)."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The vocative presupposes the Object kind. The vocative's own rulings analyse it as a direct object: عامل المنادى says the majority hold its governor to be an obligatorily suppressed verb «so the vocative noun is the object of that governor», and حكم المنادى makes it accusative in form or in position; the page notes that 3284 and 9904 treat it as a مفعول به whose governor is always implied. On that analysis the vocative belongs beneath Object (nahw:285), as an object with an obligatorily implied governor, not beside it; it stands as a sibling only on 121373's ordering of nine faḍlāt."
+  },
+  {
+   "note": "The division mixes two senses of faḍla, and the accusative rulings only fit the narrow one. The owner's quoted definition from 3284 («وحكمها أنها منصوبة دائما حيثما وقعت») and the owner's ruling حذف ناصب الفضلة (which assumes the faḍla has a ناصب) hold only for the accusative kinds: the prepositional phrase is genitive and has a متعلَّق rather than a ناصب (تعلق الجار والمجرور, حذف المتعلق), and the excepted noun's case «falls into four divisions» (إعراب المستثنى) and after lā siyyamā may be genitive or nominative. The kinds' own rule entries (حكم الحال: النصب; حكم التمييز: النصب; حكم المنادى: منصوب لفظًا أو محلًا) are the same accusative rule stated per kind; it was not lifted because it is false of the prepositional phrase and only partly true of the excepted noun. It could sit once on an 'accusative faḍla' node if the faḍla were first classified by case (3284's narrow sense: objects, ḥāl, tamyīz, vocative), with the prepositional phrase and the non-accusative excepted noun outside that node."
+  },
+  {
+   "note": "One exception ruling only makes sense through the ḥāl kind. لا سيما بمعنى خصوصًا says that when lā siyyamā means 'particularly', what follows it is a ḥāl (a single word, a clause, or a conditional clause in a ḥāl's position), so this quasi-exception ruling leans on nahw:341; the exceptive reading (الاسم الواقع بعد لا سيما, with its three cases) is the exception's own."
+  },
+  {
+   "note": "The specifier's الفرق بين الحال والتمييز compares two sibling kinds (both indefinite accusative faḍla nouns that remove ambiguity; the tamyīz always a single noun, the ḥāl also a clause or quasi-clause). It presupposes both nahw:341 and nahw:361 and belongs to neither alone; it stays under the rules, but the owner's card, where both kinds are visible, is where a student would look for it."
+  },
+  {
+   "note": "The ḥāl's part entries الحال من الفاعل, الحال من المفعول به and the bare المفاعيل (listed-مفاعيل) list the ḥāl by its subject, so المفاعيل there is the ḥāl's subject (the objects as صاحب الحال), not a misplaced copy of the Object kind; it stays, but it cross-references the sibling kind nahw:285."
+  }
+ ],
+ "stays": 90
+}

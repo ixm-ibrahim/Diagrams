@@ -1,0 +1,139 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:395",
+  "en": "Single word",
+  "ar": "المفرد",
+  "type": "kind",
+  "page": "The single word as the unit of parsing (المفرد): the word on whose own ending inflection or indeclinability shows. Every word in a sentence falls under both classifications beneath: by declinability, is its ending free to change with the governor or fixed; and by government, does it change another word's ending, have its own changed, or neither. Th",
+  "rulings": []
+ },
+ "division": {
+  "id": "irab:216",
+  "en": "Word government",
+  "ar": "العامل والمعمول",
+  "question_en": "Words by their part in government: governor, governed, idle",
+  "criterion_en": "whether the word changes another's ending, has its own changed, or neither"
+ },
+ "kinds": [
+  {
+   "id": "irab:217",
+   "en": "Governor",
+   "ar": "العامل (المؤثر)",
+   "type": "kind",
+   "page": "What produces the change in the ending of another word (ما يحدث تغيراً في غيره — 3284); the books count their governors (العوامل) by kind. The limit of a governor's reach: what has صدر الكلام (الاستفهام، الشرط، لام الابتداء، إنّ وأخواتها، بعض حروف النفي…) bloc",
+   "rulings": [
+    {
+     "id": "listed-حروف-ناسخه",
+     "en": "Abrogating particles",
+     "ar": "الحروف الناسخة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "كم-خبريه",
+     "en": "Declarative kam",
+     "ar": "كم الخبرية",
+     "group": "rule",
+     "books": 9,
+     "definition_ar": "تستعمل كم للتكثير فتميز بجمع مجرور كعشرة أو بمفرد مجرور كمائة نحو كم غلمان ملكت وكم درهم أنفقت والمعنى كثيرا من الغلمان ملكت",
+     "definition_en": "Kam is used for multitude, specified by a genitive plural like ten or a genitive singular like hundred: 'many slaves I owned', meaning a great many.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-ادوات-عرض",
+     "en": "Words of offering",
+     "ar": "أدوات العرض",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-اسماء-موصوفه-بالعامل-مشغول",
+     "en": "Nouns qualified by the preoccupied governor",
+     "ar": "الأسماء الموصوفة بالعامل المشغول",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "لام-ابتداء",
+     "en": "Lām of inception",
+     "ar": "لام الابتداء",
+     "group": "rule",
+     "books": 7,
+     "definition_ar": "وَبَعْدَ ذَاتِ الْكَسْرِ تَصْحَبُ الْخَبَرْ … لَامُ ابْتِدَاءٍ نَحْوُ «إِنِّي لَوَزَرْ» وَلَا يَلِي ذِي اللَّامَ مَا قَدْ نُفِيَا وَلَا مِنَ الْأَفْعَالِ مَا كَـ «رَضِيَا» وَقَدْ يَلِيهَا مَعَ «قَدْ» وَتَصْحَبُ الْوَاسِطَ مَعْمُولَ الْخَبَر",
+     "definition_en": "After inna with kasra the lām of inception accompanies the predicate, as \"I am indeed a refuge\"; neither a negated element nor a verb like raḍiya follows it, though a verb may with qad; it accompanies an intervening complement of the predic",
+     "cases": 3,
+     "sub_rulings": 2,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ادوات-تحضيض",
+     "en": "Words of urging",
+     "ar": "أدوات التحضيض",
+     "group": "condition",
+     "books": 2,
+     "definition_ar": "وبقية أدوات التحضيض حكمها كذلك فتقول هلا ضربت زيدا وألا فعلت كذا وألا مخففة كألا مشددة، وأدوات التحضيض تختص بالفعل فلا تدخل على الاسم وقد يقع الاسم بعدها ويكون معمولا لفعل مضمر أو لفعل مؤخر",
+     "definition_en": "The other exhortation particles (halla, alla, ala) behave likewise; they are restricted to verbs, though a noun may follow them as the object of an implied or postponed verb.",
+     "cases": 4,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:309",
+   "en": "Governed word",
+   "ar": "المعمول (المتأثر)",
+   "type": "kind",
+   "page": "What changes its ending by the governor (ما يتغير آخره بالعامل); the governed are nouns and the imperfect verb (3284).",
+   "rulings": [
+    {
+     "id": "تقدم-معمول-علي-عامل",
+     "en": "Governed word preceding the governor",
+     "ar": "تقدم المعمول على العامل",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "ولا يتقدم المعمول إلا حيث يتقدم العامل",
+     "definition_en": "The dependent is fronted only where its governor may be fronted.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:326",
+   "en": "Word outside government",
+   "ar": "العاطل",
+   "type": "kind",
+   "page": "What neither governs nor is governed (ما لا يؤثر ولا يتأثر — 3284: العاطل ما ليس بمعمول ولا عامل): 38149's thirteen الحروف غير العاملة, among them التنوين as the ninth. The idle nouns (أسماء الأصوات) are housed under المبني and referred to.",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 7,
+ "unit": "i-059"
+}

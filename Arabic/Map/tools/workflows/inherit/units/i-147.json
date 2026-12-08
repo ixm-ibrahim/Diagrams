@@ -1,0 +1,52 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:7",
+  "en": "Word structure",
+  "ar": "بنية الكلمة",
+  "type": "kind",
+  "page": "The word regarded as a build of letters: which of its letters are radicals and which additional letters (and why a letter is added), which are weak and which sound, and whether the word as a whole is bare or augmented. 8667 calls knowing the radicals and additional letters the first task of morphology; the scale that records them is the sibling con",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:32",
+  "en": "Augmentation",
+  "ar": "المجرد والمزيد فيه",
+  "question_en": "The word by bare vs augmented",
+  "criterion_en": "whether all the word's letters are radicals (bare) or some are additional letters (augmented); the patterns of each are given under the verb and the noun"
+ },
+ "kinds": [
+  {
+   "id": "sarf:33",
+   "en": "Bare word",
+   "ar": "المجرد",
+   "type": "kind",
+   "page": "ما كانت جميع حروفه أصلية: the bare verb has three or four radicals (الثلاثي والرباعي المجرد), the bare noun three to five (الثلاثي والرباعي والخماسي المجرد); its patterns are listed under تصريف الأفعال and تصريف الأسماء.",
+   "rulings": []
+  },
+  {
+   "id": "sarf:34",
+   "en": "Augmented word",
+   "ar": "المزيد فيه (ذو الزيادة)",
+   "type": "kind",
+   "page": "ما زيد فيه حرف أو أكثر على أصوله, by doubling or by one of the ten letters of augmentation; the verb never exceeds six letters, the noun seven. 22391 counts ذو الزيادة with المقصور and الممدود among ما يكون للتوسع. Its patterns are listed under the verb and th",
+   "rulings": [
+    {
+     "id": "اعتداد-بالالف-نون",
+     "en": "Reckoning with the alif and nūn",
+     "ar": "الاعتداد بالألف والنون",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "الألف والنون لا يُعتدُّ بهما، كما لا يُعتدُّ بتاء التأنيث",
+     "definition_en": "The augment alif and nun are not reckoned with, just as the feminine ta is not reckoned with.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 1,
+ "unit": "i-147"
+}

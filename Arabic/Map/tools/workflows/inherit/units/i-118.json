@@ -1,0 +1,264 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:322",
+  "en": "Weak-letter change",
+  "ar": "الإعلال",
+  "type": "kind",
+  "page": "تغيير حرف العلة للتخفيف. Its letters are alif, wāw, yāʾ (see حروف العلة). The books give it two cross-classifications: by kind of change (قلب، إسكان/نقل، حذف) and by which radical is weak (فاء، عين، لام). التصحيح (keeping the weak letter sound where weak-letter change would be expected) is the fourth kind of the first axis. Also on this page: the r",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:323",
+  "en": "Treatment of the weak letter",
+  "ar": "أنواع الإعلال",
+  "question_en": "Weak-letter change by the kind of change",
+  "criterion_en": "By what befalls the letter liable to weak-letter change: conversion, removing the vowel/transfer, deletion, or keeping the weak letter sound (leaving it sound despite the cause) (11243 pairs ما يجب فيه الإعلال with ما يجب فيه التصحيح)"
+ },
+ "kinds": [
+  {
+   "id": "sarf:324",
+   "en": "Weak-letter change by conversion",
+   "ar": "الإعلال بالقلب",
+   "type": "kind",
+   "page": "Conversion among alif, wāw, yāʾ and hamza: wāw/yāʾ → alif (ten conditions, 11243), wāw → yāʾ (eight/ten places), yāʾ → wāw (three places), alif → yāʾ/wāw (after kasra/ḍamma or the diminutive yāʾ), wāw/yāʾ → hamza (four obligatory places) and hamza → yāʾ/wāw (م",
+   "rulings": [
+    {
+     "id": "استحقاق-حرفين-للاعلال",
+     "en": "Two letters both due for weak-letter change",
+     "ar": "اسْتِحْقَاقُ حَرْفَيْنِ لِلْإِعْلَالِ",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وَإِنْ لِحَرْفَيْنِ ذَا الِاعْلَالُ اسْتُحِقَّ صُحِّحَ أَوَّلٌ، وَعَكْسٌ قَدْ يَحِقّْ",
+     "definition_en": "If two letters are both due this weakening, the first is kept sound, though the reverse sometimes holds.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اجتماع-واو-ياء-وسبق-احداهما-بالسكون",
+     "en": "Wāw and yāʾ meeting with the first vowelless",
+     "ar": "اجتماع الواو والياء وسبق إحداهما بالسكون",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "فلا يُعلُّ أَصلًا بأكثرَ من أن تُقلب الواو فيه ياء، إِذا اجتمعت مع الياء وقد تَقَدَّمَ أَحدُهما بالسكون. فإذا قَلبتَ الواو ياء أدغمتَ الياء في الياء",
+     "definition_en": "Apart from the exceptions, such a word undergoes no more than changing the waw to yāʾ when it meets a yāʾ and one of them precedes in quiescence; then the yāʾ is assimilated.",
+     "cases": 1,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "انقلاب-واو-لاما-بعد-فتح-ياء",
+     "en": "Conversion of third-radical wāw after fatḥa to yāʾ",
+     "ar": "انْقِلَابُ الْوَاوِ لَامًا بَعْدَ فَتْحٍ يَاءً",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وَالْوَاوُ لَامًا بَعْدَ فَتْحٍ يَا انْقَلَبْ كَالْمُعْطَيَانِ يُرْضَيَانِ",
+     "definition_en": "A waw as lam after fatha turns into ya, as in al-mu'tayan yurdayan.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "فعلي-وفعلي-معتلتا-لام",
+     "en": "faʿlā and fuʿlā with a weak third radical",
+     "ar": "فَعلى وفُعلى المعتلتا اللام",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا اعتلَّت لام فَعْلى فإن كانت واوًا سَلِمتْ، وإن كانت ياءً سلِمت في الصفة وقُلبت واوًا في الاسم. وإذا اعتَلَّت لامُ فُعْلى فإن كانت ياءً صحَّتْ، وإن كانت واوًا سَلمتْ في الاسم وقُلبتْ ياءً في الصفة",
+     "definition_en": "In faʿlā a final wāw stays; a final yāʾ stays in adjectives but becomes wāw in nouns. In fuʿlā a final yāʾ stays; a final wāw stays in nouns but becomes yāʾ in adjectives.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-معتل-بالياء",
+     "en": "Word whose weak letter is yāʾ",
+     "ar": "المعتل بالياء",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-معتل-بالواو",
+     "en": "Word whose weak letter is wāw",
+     "ar": "المعتل بالواو",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-جمع",
+     "en": "Ultimate plural pattern",
+     "ar": "الجمع",
+     "group": "rule",
+     "books": 6,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-مفرد",
+     "en": "Singular",
+     "ar": "المفرد",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-قلب-ضمه-كسره-لتصح-ياء",
+     "en": "Conversion of ḍamma to kasra to keep the yāʾ sound",
+     "ar": "قلب الضمة كسرة لتصح الياء",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "listed-ابقاء-ضمه-فتقلب-ياء-واوا",
+     "en": "Keeping the ḍamma and converting yāʾ to wāw",
+     "ar": "إبقاء الضمة فتقلب الياء واوا",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "",
+     "definition_en": "",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "باب-جمع-ذي-علي-زنه-مفاعل",
+     "en": "Plural on the pattern mafāʿil",
+     "ar": "باب الجمع الذى على زنة مَفاعِل",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا وقعت الهمزة بعد ألف، وكانت تلك الهمزة عارضة فيه، وكانت لامه همزة أو واوًا أو ياء ... يجب فيه عملان: قلب كسرة الهمزة فتحة، ثم قلب الهمزة ياء فى ثلاثة مواضع، وواوًا فى موضع واحد",
+     "definition_en": "When the hamza follows the alif, is accidental in the plural, and the final radical is hamza, waw or ya', two operations are required: changing the hamza's kasra to fatha, then changing the hamza to ya' in three cases and to waw in one.",
+     "cases": 0,
+     "sub_rulings": 1,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "الباس",
+     "en": "Ambiguity",
+     "ar": "الإلباس",
+     "group": "condition",
+     "books": 2,
+     "definition_ar": "الالباس فهو احتمال اللفظ لمعنيين أو أكثر مع تبادر غير المقصود منهما إلى ذهن السامع",
+     "definition_en": "Ilbas is an expression's admitting two or more meanings while the unintended one springs first to the hearer's mind.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:325",
+   "en": "Weak-letter change by removing the vowel",
+   "ar": "الإعلال بالإسكان (التسكين والنقل)",
+   "type": "kind",
+   "page": "Two things (3284): dropping the vowel of the weak letter (يقضي، يدعو) and النقل, moving its vowel to the preceding sound vowelless letter (يقوم ← يَقْوُم), with or without a following conversion/deletion (نقل محض، نقل وقلب، نقل وحذف). Where النقل applies: the ",
+   "rulings": [
+    {
+     "id": "حذف-الف-افعال-استفعال-وتعويض-تاء",
+     "en": "Tāʾ compensating alif in Forms IV and X",
+     "ar": "حذف ألف الإفعال والاستفعال وتعويض التاء",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "المصدر إذا كان على وزن إفعال أو استفعال وكان معتل للعين فإن ألفه تحذف لالتقائها ساكنة مع الألف المبدلة من عين المصدر وذلك نحو إقامة واستقامة",
+     "definition_en": "A verbal noun on ifʿāl or istifʿāl with a weak middle radical loses its alif, since it meets quiescent with the alif that replaced the middle radical, as in iqāma and istiqāma.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "مفعول-من-معتل-عين",
+     "en": "mafʿūl of the hollow verb",
+     "ar": "مفعول من معتل العين",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا بنى مفعول من الفعل المعتل العين بالياء أو الواو وجب فيه ما وجب في إفعال واستفعال من النقل والحذف فتقول في مفعول من باع وقال مبيع ومقول",
+     "definition_en": "When mafʿūl is formed from a verb with weak middle radical yāʾ or wāw, the transfer and deletion of ifʿāl and istifʿāl apply, giving mabīʿ and maqūl from bāʿa and qāla.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تحويل-فعل-الي-فعل-وفعل",
+     "en": "Converting faʿala to faʿula and faʿila",
+     "ar": "تحويل فَعَلَ إلى فَعُلَ وفَعِلَ",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "فإن كان من ذوات الواو حوَّلتَه إلى \"فَعُل\"، بضمِّ العينِ، ثمَّ نقلتَ حركة العين إلى الفاء. فتقول: قُلتُ وقُلتَ. وإن كان من ذوات الياء حوَّلتَه إلى \"فَعِلَ\"، بكسر العين، ثمَّ نقلتَ حركة العين إلى الفاء.",
+     "definition_en": "A waw-verb on faʿala is first converted to faʿula and a ya-verb to faʿila, then the middle vowel is transferred to the first radical: qultu, biʿtu.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ما-يمتنع-فيه-اعلال-بالنقل",
+     "en": "Where vowel transfer is impermissible",
+     "ar": "ما يمتنع فيه الإعلال بالنقل",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "إنما تنقل حركة العين إلى الساكن الصحيح قبلها إذا لم يكن الفعل للتعجب أو مضاعفا أو معتل اللام فإن كان كذلك فلا نقل نحو ما أبين الشيء وأبين به وما أقومه وأقوم به ونحو أبيض واسود ونحو أهوى",
+     "definition_en": "The vowel is transferred only if the verb is not a verb of wonder, geminate, or weak in its final radical; otherwise no transfer, as in mā abyana, abyiḍḍa, iswadda, ahwā.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:326",
+   "en": "Weak-letter change by deletion",
+   "ar": "الإعلال بالحذف",
+   "type": "kind",
+   "page": "Deletion of the weak letter for a morphological cause: a long vowel meeting a vowelless letter (قُل، لم يقل), the fāʾ of the wāw-initial verb in يفعِل and its imperative and verbal noun (يعد، عِد، عِدة), the final weak letter in the jussive/imperative and befo",
+   "rulings": []
+  },
+  {
+   "id": "sarf:327",
+   "en": "Weak letter kept sound",
+   "ar": "التصحيح",
+   "type": "list",
+   "page": "Where the weak letter is kept sound although a cause of weak-letter change is present (11243: ما يجب فيه التصحيح; 22391; 8667), especially of the hollow verb (تصحيح العين).",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 16,
+ "unit": "i-118"
+}

@@ -1,0 +1,227 @@
+{
+ "unit": "g-015",
+ "node": {
+  "id": "sarf:48",
+  "outline": "morphology",
+  "path": "Morphology > Word patterns and derivation > Verb morphology",
+  "node": {
+   "id": "sarf:48",
+   "en": "Kinds of the verb",
+   "ar": "أقسام الفعل",
+   "type": "kind",
+   "page": "The verb classified by the criteria of 11243 (time; soundness; bare/augmented with the vowel classes, the forms and their meanings; frozen/conjugable; transitivity as a formal matter; voice) with 3284's parallel divisions; 11243's seventh division (مؤكد / غير مؤكد) is housed with the operation توكيد الفعل بالنون. No index concept carries this grouping name (ids: none in index)."
+  },
+  "above": {
+   "id": "sarf:46",
+   "en": "Verb morphology",
+   "ar": "تصريف الأفعال",
+   "type": "kind",
+   "page": "Verb morphology: the verb classified (أقسام الفعل: the divisions of 11243 and 3284), the operations performed on it (ما يجري على الفعل: formation of the imperfect and imperative, the passive, emphasis with the nūn, attachment of the subject pronouns), and what its patterns mean (معاني أبنية الأفعال,"
+  },
+  "classifications": [
+   {
+    "id": "sarf:49",
+    "en": "Tense",
+    "ar": "الماضي والمضارع والأمر",
+    "question_en": "The verb by its time",
+    "criterion_en": "by the time it denotes: perfect, imperfect, imperative; here the morphological side (how each form is built from the other)",
+    "books": [
+     3284,
+     9904,
+     10018,
+     11243,
+     22391,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "sarf:50",
+      "en": "Perfect verb",
+      "ar": "الماضي"
+     },
+     {
+      "id": "sarf:51",
+      "en": "Imperfect verb",
+      "ar": "المضارع"
+     },
+     {
+      "id": "sarf:52",
+      "en": "Imperative verb",
+      "ar": "الأمر"
+     }
+    ]
+   },
+   {
+    "id": "sarf:53",
+    "en": "Soundness of radicals",
+    "ar": "الصحيح والمعتل",
+    "question_en": "The verb by soundness of its radicals",
+    "criterion_en": "whether any radical is a weak letter",
+    "books": [
+     3284,
+     8667,
+     9904,
+     10018,
+     11243,
+     22391,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "sarf:54",
+      "en": "Sound verb",
+      "ar": "الفعل الصحيح"
+     },
+     {
+      "id": "sarf:59",
+      "en": "Weak verb",
+      "ar": "الفعل المعتل"
+     }
+    ]
+   },
+   {
+    "id": "sarf:68",
+    "en": "Augmentation",
+    "ar": "الفعل المجرد والمزيد",
+    "question_en": "The verb by bare vs augmented",
+    "criterion_en": "whether all its letters are radicals or some are additional letters",
+    "books": [
+     356,
+     3284,
+     8667,
+     9904,
+     10018,
+     11243,
+     22391,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "sarf:69",
+      "en": "Bare verb",
+      "ar": "الفعل المجرد"
+     },
+     {
+      "id": "sarf:84",
+      "en": "Augmented verb",
+      "ar": "الفعل المزيد فيه"
+     }
+    ]
+   },
+   {
+    "id": "sarf:115",
+    "en": "Conjugability",
+    "ar": "الجامد والمتصرف",
+    "question_en": "The verb by whether it can be conjugated",
+    "criterion_en": "whether the verb keeps one form or changes form for the different times",
+    "books": [
+     3284,
+     10018,
+     11243,
+     11825,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "sarf:116",
+      "en": "Non-conjugable verb",
+      "ar": "الفعل الجامد"
+     },
+     {
+      "id": "sarf:120",
+      "en": "Conjugable verb",
+      "ar": "الفعل المتصرف"
+     }
+    ]
+   },
+   {
+    "id": "sarf:124",
+    "en": "Transitivity",
+    "ar": "المتعدي واللازم",
+    "question_en": "The verb by transitive vs intransitive (as a formal matter)",
+    "criterion_en": "whether it reaches its object by itself; here the formal side (signs and the devices that transitivise); government is in the syntax outline",
+    "books": [
+     3284,
+     9904,
+     10018,
+     11243
+    ],
+    "kinds": [
+     {
+      "id": "sarf:125",
+      "en": "Transitive verb",
+      "ar": "المتعدي"
+     },
+     {
+      "id": "sarf:126",
+      "en": "Intransitive verb",
+      "ar": "اللازم"
+     },
+     {
+      "id": "sarf:444",
+      "en": "Neither transitive nor intransitive",
+      "ar": "ما لا يوصف بتعدٍّ ولا لزوم"
+     },
+     {
+      "id": "sarf:445",
+      "en": "Sometimes transitive, sometimes intransitive",
+      "ar": "ما يتعدى تارة ويلزم أخرى"
+     }
+    ]
+   },
+   {
+    "id": "sarf:127",
+    "en": "Voice",
+    "ar": "المعلوم والمجهول",
+    "question_en": "The verb by voice",
+    "criterion_en": "whether the doer is expressed (active) or deleted and replaced (passive)",
+    "books": [
+     356,
+     9904,
+     10018,
+     11243,
+     11371,
+     11825,
+     121373
+    ],
+    "kinds": [
+     {
+      "id": "sarf:128",
+      "en": "Active verb",
+      "ar": "المبني للفاعل (المعلوم)"
+     },
+     {
+      "id": "sarf:129",
+      "en": "Passive verb",
+      "ar": "المبني للمفعول (المجهول)"
+     }
+    ]
+   },
+   {
+    "id": "sarf:431",
+    "en": "Number of radicals",
+    "ar": "الفعل باعتبار عدد أصوله",
+    "question_en": "Verbs by number of radicals",
+    "criterion_en": "how many radicals the verb has, additional letters not counted: three or four",
+    "books": [
+     3284,
+     8667,
+     22391
+    ],
+    "kinds": [
+     {
+      "id": "sarf:432",
+      "en": "Triliteral verb",
+      "ar": "الفعل الثلاثي"
+     },
+     {
+      "id": "sarf:433",
+      "en": "Quadriliteral verb",
+      "ar": "الفعل الرباعي"
+     }
+    ]
+   }
+  ],
+  "note": ""
+ }
+}

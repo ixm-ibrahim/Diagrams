@@ -1,0 +1,266 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:130",
+  "en": "Rules of the verb",
+  "ar": "أحكام الفعل",
+  "type": "kind",
+  "page": "The books' أحكام as opposed to أقسام: formation of one tense from another, formation of the passive, emphasising with the nūn, and attaching the nominative pronouns. 11243 orders the verb chapter as the seven divisions, then تصريف الأفعال بعضها من بعض, then حكم الأفعال عند إسنادها إلى الضمائر; 3284 likewise sets تصريف الفعل مع الضمائر and نونا التو",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:130",
+  "en": "Operation performed",
+  "ar": "أنواع العمليات",
+  "question_en": "The operation by its kind",
+  "criterion_en": "By the kind of operation: formation of the other tenses, the passive, emphasis, attachment of the subject pronouns"
+ },
+ "kinds": [
+  {
+   "id": "sarf:132",
+   "en": "Forming the perfect, imperfect and imperative from one another",
+   "ar": "تصريف الأفعال بعضها من بعض",
+   "type": "kind",
+   "page": "11243's فصل في تصريف الأفعال بعضها من بعض: the imperfect is formed from the perfect by prefixing one of أنيت (with ḍamma for the quadriliteral and its augmented forms, fatḥa otherwise), deleting the hamza of أفعل, and giving the penultimate its vowel by vowel ",
+   "rulings": [
+    {
+     "id": "تصريف-مضارع-من-ماضي",
+     "en": "Formation of the imperfect from the perfect",
+     "ar": "تصريف المضارع من الماضى",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "أن يُزاد فى أوله أحد أحرف المضارعة، مضمومًا فى الرُّباعي كيُدحرج، مفتوحًا فى غيره",
+     "definition_en": "One of the imperfect prefixes is added at its beginning, with damma in the quadriliteral and fatha otherwise.",
+     "cases": 0,
+     "sub_rulings": 2,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تصريف-امر-من-مضارع",
+     "en": "Formation of the imperative from the imperfect",
+     "ar": "تصريف الأمر من المضارع",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "أن يُحذَف حرف المضارعة، فإن كان أول الباقى ساكنًا زيدَ في أوله همزة",
+     "definition_en": "The imperfect prefix is dropped; if what remains begins with a sukun, a hamza is added at the start.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "حذف-همزه-راي-واخذ-واكل-وسال",
+     "en": "Hamza deletion in raʾā, akhadha, akala and saʾala",
+     "ar": "حذف همزة رأى وأخذ وأكل وسأل",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "المضارع والأمر من رأى تحذف همزتهما - وهى عين الفعل - وتحذف الهمزة من أخذ، وأكل، وسأل في صيغة الأمر إذا بدئ بها، فإن سبق واحد منها بحرف عطف جاز الأمران: حذف الهمزة، وبقاؤها",
+     "definition_en": "The imperfect and imperative of raʾā drop their hamza, its medial radical; akhadha, akala and saʾala drop it in the imperative when initial, but after a conjunction both dropping and keeping it are allowed.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "بناء-ماضي-للمعلوم",
+     "en": "Active of the perfect",
+     "ar": "بِناءُ الماضِي للمعلوم",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يُفتَحُ أوَّلُهُ في جميعِ أوزانِهِ الثُّلاثيَّةِ المجرَّدَةِ ... وأمَّا الثُّلاثيُّ المزيدُ بحرفينِ أو ثلاثةٍ، والرُّباعيُّ المزيدُ بحرفَيْنِ، فقاعِدَةُ ضَبْطِ أوَّلِهِ: همزةُ وَصْلٍ فحرفٌ ساكِنٌ فحرفٌ مَفتوحٌ",
+     "definition_en": "First letter takes fatha in bare and one-letter-augmented forms; forms augmented by two or three letters begin with hamzat wasl, sukun, fatha.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اشتقاق-امر",
+     "en": "Derivation of the imperative",
+     "ar": "اشتقاق الأمر",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "يؤخذ الأمر من المضارع بعد حذف حرف المضارعة من أوله، ثم إن كان ما بعد حرف المضارعة متحركا تركت الباقي على حاله، إلا أنك تحذف عين الأجوف، وإن كان ما بعد حرف المضارعة ساكنا اجتلبت همزة وصل",
+     "definition_en": "The imperative is taken from the imperfect by dropping the prefix; if what follows is vowelled the rest is left as is except the hollow verb's medial is dropped, and if quiescent a hamzat al-waṣl is added.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:133",
+   "en": "Formation of the passive",
+   "ar": "بناء الفعل للمجهول",
+   "type": "kind",
+   "page": "How the form is changed from the active: in the perfect, ḍamma on the first and kasra on the penultimate (with the special cases of the hollow verb — إخلاص الكسر، إخلاص الضم، الإشمام — the doubled verb, the verb beginning with the quasi-passive tāʾ or with the",
+   "rulings": [
+    {
+     "id": "بناء-فعل-معتل-ما-قبل-اخر-للمجهول",
+     "en": "Passive of the weak-penultimate verb",
+     "ar": "بِناءُ الفِعْلِ المعتل ما قبلَ الآخرِ للمجهول",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا كانَ ماضيًا قبلَ آخِرِه أَلِفٌ قلَبْتَها ياءً وكسَرْتَ ما قَبْلَها ... وإذا كانَ مُضارِعًا قَبْلَ آخِرهِ واوٌ أو ياءٌ قَلَبْتَهُما أَلِفًا وضَمَمْتَ أوَّلَ الفِعْلِ",
+     "definition_en": "Perfect with penult alif: alif becomes ya with preceding kasra; imperfect with penult waw/ya: becomes alif with initial damma.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "بناء-ما-قبل-اخره-حرف-عله-للمجهول",
+     "en": "Passive of verbs with a weak penultimate letter",
+     "ar": "بناء ما قبل آخره حرف علة للمجهول",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا أُريدَ بناءُ الماضي الذي قبلَ آخره ألفٌ للمجهول (إن لم يكن سُداسيًّا) تُقلبُ ألفه ياءً، ويُكسَرُ كلُّ متحرَّكٍ قبلَها. وإذا اريدَ بناءُ المضارع الذي قبلَ آخرِه حرفُ مدٍّ للمجهول، يُقلَب حرفُ المدِّ ألفا",
+     "definition_en": "To make passive a perfect whose penultimate is alif (if not six-lettered), the alif becomes ya' and every vowelled letter before it takes kasra; in the imperfect the long vowel before the last letter becomes alif.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:137",
+   "en": "Emphasis of the verb with the nūn",
+   "ar": "توكيد الفعل بالنون",
+   "type": "kind",
+   "page": "The heavy nūn (المشددة) and the light nūn (الخفيفة, 9904), the separating alif (الألف الفاصلة before the nūn of women), the ending of the emphasised verb by its attached pronoun (the final vowel of the sound verb; the weak final returns or drops; the dual alif",
+   "rulings": [
+    {
+     "id": "اصل-اول",
+     "en": "First principle",
+     "ar": "الأصل الأول",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "أن آخر المؤكد يفتح؛ ويستثنى من ذلك أن يكون مسندا إلى ضمير ذي لين؛ فإنه يحرك آخره -حينئذ- بحركة تجانس ذلك اللين",
+     "definition_en": "The final letter of the emphasized verb takes fatḥa, except when attached to a soft-letter pronoun, in which case it takes the vowel matching that soft letter.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اصل-ثاني",
+     "en": "Second principle",
+     "ar": "الأصل الثاني",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "أن ذلك اللين يجب حذفه؛ إن كان ياء أو واوا؛ ويستثنى من ذلك أن يكون آخر الفعل ألفا؛ فإنك تحذف آخر الفعل، وتثبت الواو مضمومة، والياء مكسورة",
+     "definition_en": "That soft letter must be deleted if it is yāʾ or wāw, except when the verb ends in alif: then the verb's final letter is deleted and the wāw kept with ḍamma, the yāʾ with kasra.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "معتل-اخر",
+     "en": "Weak-ending word",
+     "ar": "معتل الآخر",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وهو يشمل الناقص، واللفيف بنوعيه، ثم المعتل إما أن يكون معتلا بالألف، أو بالواو، أو بالياء",
+     "definition_en": "This includes the defective verb and both kinds of doubly-weak verb; it is weak by alif, wāw or yāʾ.",
+     "cases": 1,
+     "sub_rulings": 2,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "الف-فارقه",
+     "en": "Separating alif",
+     "ar": "الألف الفارقة",
+     "group": "part",
+     "books": 1,
+     "definition_ar": "ألف فارقة بين النونين: نون النسوة، ونون التوكيد الثقيلة",
+     "definition_en": "An alif separating the two nūns: the feminine plural nūn and the heavy emphatic nūn.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:151",
+   "en": "Attaching the nominative pronouns",
+   "ar": "إسناد الفعل إلى الضمائر",
+   "type": "kind",
+   "page": "The overt subject pronouns (ضمائر الرفع البارزة) that attach to the perfect — التاء، نا، ألف الاثنين، واو الجماعة، نون النسوة — and to the imperfect and imperative — ياء المخاطبة، ألف الاثنين، واو الجماعة، نون النسوة (10018); the vowelled ones (التاء، نا، نون ",
+   "rulings": [
+    {
+     "id": "تصاريف-مضارع",
+     "en": "Conjugated forms of the imperfect",
+     "ar": "تصاريف المضارع",
+     "group": "part",
+     "books": 1,
+     "definition_ar": "وللمضارع في تصاريفه ثلاثة عشر وجها أيضا: اثنان للمتكلم، وخمسة للمخاطب، وستة للغائب",
+     "definition_en": "The imperfect also has thirteen forms: two for the first person, five for the second, six for the third.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تصاريف-امر",
+     "en": "Conjugated forms of the imperative",
+     "ar": "تصاريف الأمر",
+     "group": "part",
+     "books": 1,
+     "definition_ar": "وللأمر من هذه التصاريف خمسة أوجه لا غير، وذلك لأنه لا يكون إلا للمخاطب",
+     "definition_en": "The imperative has only five forms, because it exists only for the second person.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "نون-نسوه",
+     "en": "Feminine plural nūn",
+     "ar": "نون النسوة",
+     "group": "part",
+     "books": 3,
+     "definition_ar": "نون تدل على جماعة الإناث، وتسمى \"نون النسوة\"",
+     "definition_en": "A nun indicating a group of females; it is called the nun of women.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تاء-فاعل",
+     "en": "tāʾ of the doer",
+     "ar": "تاء الفاعل",
+     "group": "part",
+     "books": 4,
+     "definition_ar": "والمراد بها تاء الفاعل وهي المضمومة للمتكلم نحو فعلت والمفتوحة للمخاطب نحو تباركت والمكسورة للمخاطبة نحو فعلت",
+     "definition_en": "The subject ta: with damma for the first person, fatha for the masculine addressee, kasra for the feminine addressee.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ما-هو-مشترك-بين-ثلاثه",
+     "en": "Attached pronoun common to the three positions",
+     "ar": "ما هو مشترك بين الثلاثة",
+     "group": "part",
+     "books": 5,
+     "definition_ar": "ما يشترك فيه الرفع والنصب والجر وهو نا، صلح لفظ نا للرفع نحو نلنا وللنصب نحو فإننا وللجر نحو بنا",
+     "definition_en": "The form shared by nominative, accusative and genitive is na: it serves the nominative as in nilna, the accusative as in fa-innana, and the genitive as in bina.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 16,
+ "unit": "i-080"
+}

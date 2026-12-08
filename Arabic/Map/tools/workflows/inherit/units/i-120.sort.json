@@ -1,0 +1,35 @@
+{
+ "unit": "i-120",
+ "owner": "sarf:330",
+ "moves": [
+  {
+   "ruling": "تصحيح-واو-فعله-وجهان-في-فعل",
+   "from": "sarf:330",
+   "to": "sarf:334",
+   "action": "push",
+   "why": "Its condition is a broken plural on فِعَلة (عِوَدة، كِوَزة), with the two-way فِعَل (حِوَل/حِيَل). A plural on these patterns is a noun on no verb pattern and not running on the verb, so it can be neither the verb (sarf:332) nor a noun matching the verb (sarf:333); the condition picks out sarf:334 alone, whose own page cites حِوَل، صِيَر as its examples of the kept ʿayn."
+  },
+  {
+   "ruling": "اعلال-جمع-معتل-عين",
+   "from": "sarf:330",
+   "to": "sarf:334",
+   "action": "push",
+   "why": "The Alfiyya line is about the plural of a hollow word: فِعال (ثياب، ديار) takes the wāw-to-yāʾ change, فِعَلة is kept sound, فِعَل has two ways (حِيَل). Broken plurals on فِعال، فِعَلة، فِعَل are nouns on no verb pattern and not running on the verb, so the ruling holds for sarf:334 alone. It is the general statement of which the فِعَلة/فِعَل ruling is the detailed one; the two are kept separate, not merged."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "Three owner rulings are stated of the noun only and hold for both noun kinds but not for the verb: ḍamma to kasra before vowelless yāʾ ('singular or plural noun': مَبِيع is a noun running on the verb, sarf:333, and بِيض a noun on no verb pattern, sarf:334), the condition for the non-triliteral noun, and the noun of more than three letters. They presuppose a verb/noun split above the resemblance split: a 'hollow noun' node between sarf:330 and sarf:333/sarf:334 would be their proper home. As it stands they stay on sarf:330, where the verb kind sarf:332 inherits noun-only rules."
+  },
+  {
+   "note": "The topic 'noun of more than three letters' (with its 4 sub-rulings) is this very division restated for the longer noun (it 'either agrees with the verb in its pattern or does not'), and 'condition for second-radical change in the non-triliteral noun' is that division's criterion for such nouns (matching the verb in vowels and sukūn while differing by an augment or pattern peculiar to the noun). So the classification of the hollow noun by length (triliteral vs longer) crosses this one; if the length split sat above, the resemblance split would be repeated beneath each length kind."
+  },
+  {
+   "note": "'First radical other than hamza' and 'first radical hamza' belong to a classification of the hollow word by its other radicals: the passage treats hollow words whose lām is hamza and subdivides them by the fāʾ. The hamza-fāʾ ruling states that such a word occurs only as a noun (آء), never as a verb, so beneath that other classification's hamza-fāʾ kind only the noun kinds of this division would occur."
+  },
+  {
+   "note": "The two pushed plural rulings are governed by a classification of the hollow noun by number and plural pattern (فِعال، فِعَلة، فِعَل) and by the kasra-before/alif-after environment, not by resemblance to the verb. They fall beneath sarf:334 only because those plural patterns are no verb pattern; the wāw-to-yāʾ of ثياب، ديار is itself a change of the ʿayn, one of the 'listed exceptions' to that kind's kept-sound rule."
+  }
+ ],
+ "stays": 7
+}

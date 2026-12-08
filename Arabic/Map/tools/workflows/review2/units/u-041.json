@@ -1,0 +1,870 @@
+{
+ "unit": "u-041",
+ "entries": [
+  {
+   "k": "node",
+   "id": "sarf:47",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "مباحث تصريف الفعل",
+   "en": "Topics of verb morphology",
+   "parent": {
+    "ar": "تصريف الأفعال",
+    "en": "Verb morphology"
+   },
+   "beneath": [
+    "Kinds of the verb",
+    "Rules of the verb",
+    "Meanings of the verb patterns"
+   ],
+   "on_record": [],
+   "question_en": "The topics of verb morphology by whether they classify the verb, operate on it, or give the meanings of its patterns",
+   "criterion_en": "By whether the topic is a classification of the verb, an operation performed on it, or an account of what its patterns mean; the books order the divisions first, then the rules (11243, 3284), and 8667 gives the meanings of the verb patterns, bare and augmented, a section of its own in the first division",
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "sarf:49",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الماضي والمضارع والأمر",
+   "en": "Verbs by tense",
+   "parent": {
+    "ar": "أقسام الفعل",
+    "en": "Kinds of the verb"
+   },
+   "beneath": [
+    "Perfect verb",
+    "Imperfect verb",
+    "Imperative verb"
+   ],
+   "on_record": [],
+   "question_en": "The verb by its time",
+   "criterion_en": "by the time it denotes: perfect, imperfect, imperative; here the ṣarf side (how each form is built from the other)",
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "sarf:53",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الصحيح والمعتل",
+   "en": "Sound and weak verbs",
+   "parent": {
+    "ar": "أقسام الفعل",
+    "en": "Kinds of the verb"
+   },
+   "beneath": [
+    "Sound verb",
+    "Weak verb"
+   ],
+   "on_record": [],
+   "question_en": "The verb by soundness of its radicals",
+   "criterion_en": "whether any radical is a weak letter",
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "sarf:55",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أقسام الفعل الصحيح",
+   "en": "Kinds of the sound verb",
+   "parent": {
+    "ar": "الفعل الصحيح",
+    "en": "Sound verb"
+   },
+   "beneath": [
+    "Fully sound verb",
+    "Hamzated verb",
+    "Doubled verb"
+   ],
+   "on_record": [],
+   "question_en": "The sound verb by hamza and doubling",
+   "criterion_en": "whether its radicals are free of hamza and of two identical letters",
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "sarf:60",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أقسام الفعل المعتل",
+   "en": "Kinds of the weak verb",
+   "parent": {
+    "ar": "الفعل المعتل",
+    "en": "Weak verb"
+   },
+   "beneath": [
+    "Assimilated verb",
+    "Hollow verb",
+    "Defective verb",
+    "Doubly weak verb"
+   ],
+   "on_record": [],
+   "question_en": "The weak verb by position of the weak radical",
+   "criterion_en": "which radical (fāʾ, ʿayn, lām, or two of them) is a weak letter",
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "sarf:65",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "اللفيف المقرون والمفروق",
+   "en": "Contiguous and separated doubly weak verbs",
+   "parent": {
+    "ar": "اللفيف",
+    "en": "Doubly weak verb"
+   },
+   "beneath": [
+    "Contiguous doubly weak verb",
+    "Separated doubly weak verb"
+   ],
+   "on_record": [],
+   "question_en": "The doubly weak verb by adjacency of the weak letters",
+   "criterion_en": "whether the two weak radicals are adjacent (ʿayn and lām) or separated by the ʿayn (fāʾ and lām)",
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "sarf:68",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الفعل المجرد والمزيد",
+   "en": "Bare and augmented verbs",
+   "parent": {
+    "ar": "أقسام الفعل",
+    "en": "Kinds of the verb"
+   },
+   "beneath": [
+    "Bare verb",
+    "Augmented verb"
+   ],
+   "on_record": [],
+   "question_en": "The verb by bare vs augmented",
+   "criterion_en": "whether all its letters are radicals or some are additional letters",
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "sarf:70",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الثلاثي والرباعي",
+   "en": "Bare verbs by number of radicals",
+   "parent": {
+    "ar": "الفعل المجرد",
+    "en": "Bare verb"
+   },
+   "beneath": [
+    "Bare triliteral verb",
+    "Bare quadriliteral"
+   ],
+   "on_record": [],
+   "question_en": "The bare verb by number of radicals",
+   "criterion_en": "whether it has three or four radicals",
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "sarf:71",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "الثلاثي المجرد",
+   "en": "Bare triliteral verb",
+   "parent": {
+    "ar": "الثلاثي والرباعي",
+    "en": "Bare verbs by number of radicals"
+   },
+   "beneath": [
+    "Patterns of the bare triliteral"
+   ],
+   "on_record": [],
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "sarf:75",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "باب نَصَرَ (فَعَلَ يَفْعُلُ)",
+   "en": "naṣara class (a–u)",
+   "parent": {
+    "ar": "أبواب فَعَلَ",
+    "en": "Vowel classes of faʿala"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "sarf:76",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "باب ضَرَبَ (فَعَلَ يَفْعِلُ)",
+   "en": "ḍaraba class (a–i)",
+   "parent": {
+    "ar": "أبواب فَعَلَ",
+    "en": "Vowel classes of faʿala"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "sarf:77",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "باب فَتَحَ (فَعَلَ يَفْعَلُ)",
+   "en": "fataḥa class (a–a)",
+   "parent": {
+    "ar": "أبواب فَعَلَ",
+    "en": "Vowel classes of faʿala"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "sarf:80",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "باب فَرِحَ (فَعِلَ يَفْعَلُ)",
+   "en": "fariḥa class (i–a)",
+   "parent": {
+    "ar": "أبواب فَعِلَ",
+    "en": "Vowel classes of faʿila"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "sarf:81",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "باب حَسِبَ (فَعِلَ يَفْعِلُ)",
+   "en": "ḥasiba class (i–i)",
+   "parent": {
+    "ar": "أبواب فَعِلَ",
+    "en": "Vowel classes of faʿila"
+   },
+   "beneath": [],
+   "on_record": [],
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "sarf:85",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "مزيد الثلاثي والرباعي",
+   "en": "Augmented verbs by number of radicals",
+   "parent": {
+    "ar": "الفعل المزيد فيه",
+    "en": "Augmented verb"
+   },
+   "beneath": [
+    "Augmented triliteral",
+    "Augmented quadriliteral"
+   ],
+   "on_record": [],
+   "question_en": "The augmented verb by its base",
+   "criterion_en": "whether the base is triliteral or quadriliteral",
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "sarf:87",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أبنية مزيد الثلاثي",
+   "en": "Augmented triliterals by number of additional letters",
+   "parent": {
+    "ar": "الثلاثي المزيد فيه",
+    "en": "Augmented triliteral"
+   },
+   "beneath": [
+    "Augmented by one letter",
+    "Augmented by two letters",
+    "Augmented by three letters"
+   ],
+   "on_record": [
+    {
+     "en": "Augmented triliterals by number of added letters",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "The augmented triliteral by number of additional letters",
+   "criterion_en": "by how many letters are added: one, two or three",
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "sarf:109",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أبنية مزيد الرباعي",
+   "en": "Augmented quadriliterals by number of additional letters",
+   "parent": {
+    "ar": "الرباعي المزيد فيه",
+    "en": "Augmented quadriliteral"
+   },
+   "beneath": [
+    "Augmented by one letter",
+    "Augmented by two letters"
+   ],
+   "on_record": [
+    {
+     "en": "Augmented quadriliterals by number of added letters",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "The augmented quadriliteral by number of additional letters",
+   "criterion_en": "By the number of added letters: one (tafaʿlala) or two (ifʿanlala, ifʿalalla) (9904, 11825, 11243)",
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "sarf:115",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الجامد والمتصرف",
+   "en": "Conjugable and non-conjugable verbs",
+   "parent": {
+    "ar": "أقسام الفعل",
+    "en": "Kinds of the verb"
+   },
+   "beneath": [
+    "Non-conjugable verb",
+    "Conjugable verb"
+   ],
+   "on_record": [
+    {
+     "en": "Frozen and conjugating verbs",
+     "src": "first review, accepted"
+    },
+    {
+     "en": "Conjugating and non-conjugating verbs",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "The verb by whether it can be conjugated",
+   "criterion_en": "whether the verb keeps one form or changes form for the different times",
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "sarf:117",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أقسام الفعل الجامد",
+   "en": "Kinds of the non-conjugable verb",
+   "parent": {
+    "ar": "الفعل الجامد",
+    "en": "Non-conjugable verb"
+   },
+   "beneath": [
+    "Confined to the perfect",
+    "Confined to the imperative",
+    "Confined to the imperfect"
+   ],
+   "on_record": [
+    {
+     "en": "Kinds of the frozen verb",
+     "src": "first review, refused"
+    },
+    {
+     "en": "Kinds of the non-conjugating verb",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "The non-conjugable verb by the form it is confined to",
+   "criterion_en": "By the form it keeps: fixed in the perfect, fixed in the imperative (11243)",
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "sarf:121",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "تام التصرف وناقصه",
+   "en": "Fully and partially conjugable verbs",
+   "parent": {
+    "ar": "الفعل المتصرف",
+    "en": "Conjugable verb"
+   },
+   "beneath": [
+    "Fully conjugable",
+    "Partially conjugable"
+   ],
+   "on_record": [
+    {
+     "en": "Fully and partly conjugating verbs",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "The conjugable verb by how fully it conjugates",
+   "criterion_en": "By how fully it conjugates: fully conjugable (perfect, imperfect, imperative) or partially conjugable (11243)",
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "sarf:124",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المتعدي واللازم",
+   "en": "Verbs by transitivity",
+   "parent": {
+    "ar": "أقسام الفعل",
+    "en": "Kinds of the verb"
+   },
+   "beneath": [
+    "Transitive verb",
+    "Intransitive verb"
+   ],
+   "on_record": [],
+   "question_en": "The verb by transitive vs intransitive (as a formal matter)",
+   "criterion_en": "whether it reaches its object by itself; here the formal side (signs and the devices that transitivise); government is in the naḥw outline",
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "sarf:127",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المعلوم والمجهول",
+   "en": "Active and passive verbs",
+   "parent": {
+    "ar": "أقسام الفعل",
+    "en": "Kinds of the verb"
+   },
+   "beneath": [
+    "Active verb",
+    "Passive verb"
+   ],
+   "on_record": [
+    {
+     "en": "Governing verbs by voice",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "Verbs by voice",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "The verb by voice",
+   "criterion_en": "whether the doer is expressed (active) or deleted and replaced (passive)",
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "sarf:431",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الفعل باعتبار عدد أصوله",
+   "en": "Verbs by number of radicals",
+   "parent": {
+    "ar": "أقسام الفعل",
+    "en": "Kinds of the verb"
+   },
+   "beneath": [
+    "Triliteral verb",
+    "Quadriliteral verb"
+   ],
+   "on_record": [],
+   "question_en": "Verbs by number of radicals",
+   "criterion_en": "how many radicals the verb has, additional letters not counted: three or four",
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "sarf:131",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أنواع العمليات",
+   "en": "Kinds of operation on the verb",
+   "parent": {
+    "ar": "أحكام الفعل",
+    "en": "Rules of the verb"
+   },
+   "beneath": [
+    "Forming the perfect, imperfect and imperative from one another",
+    "Formation of the passive",
+    "Emphasis of verbs with the nūn",
+    "Attaching the subject pronouns"
+   ],
+   "on_record": [],
+   "question_en": "The operation by its kind",
+   "criterion_en": "By the kind of operation: formation of the other tenses, the passive, emphasis, attachment of the subject pronouns",
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "sarf:134",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "بناء الماضي والمضارع للمجهول",
+   "en": "Passive of the perfect and the imperfect",
+   "parent": {
+    "ar": "بناء الفعل للمجهول",
+    "en": "Formation of the passive"
+   },
+   "beneath": [
+    "Passive of the perfect",
+    "Passive of the imperfect"
+   ],
+   "on_record": [],
+   "question_en": "Formation of the passive by the tense of the verb",
+   "criterion_en": "whether the verb made passive is a perfect or an imperfect, each with its own vowelling rule",
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "sarf:137",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "توكيد الفعل بالنون",
+   "en": "Emphasis of verbs with the nūn",
+   "parent": {
+    "ar": "أنواع العمليات",
+    "en": "Kinds of operation on the verb"
+   },
+   "beneath": [
+    "Which verbs take the nūn of emphasis",
+    "Heavy and light nūn of emphasis"
+   ],
+   "on_record": [
+    {
+     "en": "Verbs that take the nun of emphasis",
+     "src": "a reader's English for a concept of this name"
+    }
+   ],
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "sarf:138",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "قبول الفعل للتوكيد",
+   "en": "Which verbs take the nūn of emphasis",
+   "parent": {
+    "ar": "توكيد الفعل بالنون",
+    "en": "Emphasis of verbs with the nūn"
+   },
+   "beneath": [
+    "Can never be emphasized (the perfect)",
+    "Can always be emphasized (the imperative)",
+    "Can sometimes be emphasized (the imperfect)"
+   ],
+   "on_record": [
+    {
+     "en": "Verbs by whether they take the nūn of emphasis",
+     "src": "first review, accepted"
+    },
+    {
+     "en": "Verbs by acceptance of emphasis",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "The verb by whether it admits the nūn of emphasis",
+   "criterion_en": "By whether the verb admits the nūn of emphasis: never (the perfect), always (the imperative), sometimes (the imperfect) (3284, 9904, 11825); 11243's seventh division is instead by actual state, emphasised / not emphasised",
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "sarf:139",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "ما لا يؤكد أصلا (الماضي)",
+   "en": "Can never be emphasized (the perfect)",
+   "parent": {
+    "ar": "قبول الفعل للتوكيد",
+    "en": "Which verbs take the nūn of emphasis"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "Never emphasized (the perfect)",
+     "src": "family decision replaced it"
+    }
+   ],
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "sarf:140",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "ما يؤكد دائما (الأمر)",
+   "en": "Can always be emphasized (the imperative)",
+   "parent": {
+    "ar": "قبول الفعل للتوكيد",
+    "en": "Which verbs take the nūn of emphasis"
+   },
+   "beneath": [],
+   "on_record": [
+    {
+     "en": "May always be emphasized (the imperative)",
+     "src": "first review, accepted"
+    },
+    {
+     "en": "Always emphasized (the imperative)",
+     "src": "family decision replaced it"
+    }
+   ],
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "sarf:141",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "ما يؤكد أحيانا (المضارع)",
+   "en": "Can sometimes be emphasized (the imperfect)",
+   "parent": {
+    "ar": "قبول الفعل للتوكيد",
+    "en": "Which verbs take the nūn of emphasis"
+   },
+   "beneath": [
+    "When the imperfect is emphasized"
+   ],
+   "on_record": [
+    {
+     "en": "Sometimes emphasized (the imperfect)",
+     "src": "family decision replaced it"
+    }
+   ],
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "sarf:148",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "النون الثقيلة والخفيفة",
+   "en": "Heavy and light nūn of emphasis",
+   "parent": {
+    "ar": "توكيد الفعل بالنون",
+    "en": "Emphasis of verbs with the nūn"
+   },
+   "beneath": [
+    "Heavy nūn",
+    "Light nūn"
+   ],
+   "on_record": [],
+   "question_en": "The nūn of emphasis by doubling",
+   "criterion_en": "Heavy (doubled) or light (vowelless) (9904)",
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "sarf:152",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أحكام الأفعال عند الإسناد",
+   "en": "Attaching subject pronouns to each verb class",
+   "parent": {
+    "ar": "إسناد الفعل إلى الضمائر",
+    "en": "Attaching the subject pronouns"
+   },
+   "beneath": [
+    "Fully sound and hamzated verbs with the subject pronouns",
+    "Doubled verb with the subject pronouns",
+    "Assimilated verb with the subject pronouns",
+    "Hollow verb with the subject pronouns",
+    "Defective verb with the subject pronouns",
+    "Doubly weak verb with the subject pronouns"
+   ],
+   "on_record": [],
+   "question_en": "The verb attached to the subject pronouns, by the class of the verb",
+   "criterion_en": "By the class of the attached verb (fully sound and hamzated, doubled, assimilated, hollow, defective, doubly weak): the soundness partition reused to give each class its rule when the pronouns are attached (11243: حكم الأفعال عند إسنادها إلى الضمائر; 10018; 3284)",
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "sarf:160",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "معاني المجرد والمزيد",
+   "en": "Meanings of bare and augmented patterns",
+   "parent": {
+    "ar": "معاني أبنية الأفعال",
+    "en": "Meanings of the verb patterns"
+   },
+   "beneath": [
+    "Meanings of the bare patterns",
+    "Meanings of the augmented forms"
+   ],
+   "on_record": [],
+   "question_en": "The meanings of the patterns by bare vs augmented verb",
+   "criterion_en": "By whether the pattern is bare or augmented (8667 states the chapter as covering the bare patterns and the augmented ones)",
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "sarf:163",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المطاوعة وسائر المعاني",
+   "en": "Quasi-passive and the remaining meanings of augmentation",
+   "parent": {
+    "ar": "معاني صيغ الزوائد",
+    "en": "Meanings of the augmented forms"
+   },
+   "beneath": [
+    "Quasi-passive",
+    "Remaining meanings of augmentation"
+   ],
+   "on_record": [
+    {
+     "en": "Quasi-passive and other meanings of augmentation",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "Augmentation of the verb by its meaning (the meanings of the augmented forms)",
+   "criterion_en": "By the meaning the additional letter conveys: muṭāwaʿa (shared by forms VII, VIII, V, VI and tafaʿlala) and the remaining meanings (11243 and 121373 give the meanings of augmentation their own section; the two-way split is inferred)",
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "sarf:167",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الاسم المجرد والمزيد",
+   "en": "Bare and augmented nouns",
+   "parent": {
+    "ar": "تصريف الأسماء",
+    "en": "Noun morphology"
+   },
+   "beneath": [
+    "Bare noun",
+    "Augmented noun"
+   ],
+   "on_record": [],
+   "question_en": "The noun by bare vs augmented",
+   "criterion_en": "whether all its letters are radicals or some are additional letters; the bare noun has three to five radicals, the augmented up to seven letters",
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "sarf:169",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الثلاثي والرباعي والخماسي",
+   "en": "Bare nouns by number of radicals",
+   "parent": {
+    "ar": "الاسم المجرد",
+    "en": "Bare noun"
+   },
+   "beneath": [
+    "Bare triliteral",
+    "Bare quadriliteral",
+    "Bare quinqueliteral",
+    "Noun of fewer than three letters"
+   ],
+   "on_record": [],
+   "question_en": "The bare noun by number of radicals",
+   "criterion_en": "three, four or five radicals (five is the limit)",
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "sarf:174",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "مزيد الثلاثي والرباعي والخماسي",
+   "en": "Augmented nouns by number of radicals",
+   "parent": {
+    "ar": "الاسم المزيد فيه",
+    "en": "Augmented noun"
+   },
+   "beneath": [
+    "Augmented triliteral",
+    "Augmented quadriliteral",
+    "Augmented quinqueliteral"
+   ],
+   "on_record": [],
+   "question_en": "The augmented noun by number of radicals",
+   "criterion_en": "whether the root is triliteral, quadriliteral or quinqueliteral (11243, 3284, 8667); the alternative axis, by number of additional letters, is noted on each page",
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "sarf:178",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "عدد الزوائد",
+   "en": "Augmented nouns by number of additional letters",
+   "parent": {
+    "ar": "الاسم المزيد فيه",
+    "en": "Augmented noun"
+   },
+   "beneath": [
+    "Augmented by one letter",
+    "Augmented by two letters",
+    "Augmented by three letters",
+    "Augmented by four letters"
+   ],
+   "on_record": [
+    {
+     "en": "Number of augments",
+     "src": "family decision replaced it"
+    },
+    {
+     "en": "Augmented nouns by number of added letters",
+     "src": "family decision replaced it"
+    }
+   ],
+   "question_en": "The augmented noun by number of additional letters",
+   "criterion_en": "how many additional letters the noun carries, from one (إصبع، فاعل) to four (عاشوراء, the limit)",
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "sarf:183",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الجامد والمشتق",
+   "en": "Nouns by derivation",
+   "parent": {
+    "ar": "تصريف الأسماء",
+    "en": "Noun morphology"
+   },
+   "beneath": [
+    "Non-derived noun",
+    "Derived noun"
+   ],
+   "on_record": [],
+   "question_en": "The noun by primitive vs derived",
+   "criterion_en": "By whether the noun is taken from another word: primitive (jāmid) or derived (mushtaqq) (11243 second division of the noun; 10018; 3284) — the maṣdar is inside the primitive as its noun of meaning",
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "sarf:185",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "اسم الذات واسم المعنى",
+   "en": "Concrete and abstract non-derived nouns",
+   "parent": {
+    "ar": "الاسم الجامد",
+    "en": "Non-derived noun"
+   },
+   "beneath": [
+    "Concrete noun",
+    "Abstract noun"
+   ],
+   "on_record": [],
+   "question_en": "The primitive noun by denoting an entity or a meaning",
+   "criterion_en": "whether it names a concrete entity or an abstract meaning",
+   "i": 40
+  }
+ ]
+}

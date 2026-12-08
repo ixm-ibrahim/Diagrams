@@ -1,0 +1,43 @@
+{
+ "unit": "p-045",
+ "verdicts": [
+  {
+   "id": "sarf:456",
+   "field": "question_en",
+   "ok": true,
+   "reason": "'ways' is on the failing list and 'respect' is its exact word; 'classified in two respects' is the smallest grammatical form of that swap (the 'in' is forced by the noun). The fixed name 'The verb by its tense forms' and everything after the colon are untouched; the notion (two classifications of the same node) is unchanged."
+  },
+  {
+   "id": "sarf:456",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'keeps one' only gestures at يلزم واحدة; 'is confined to one' is the exact notion and is already this unit's own rendering of ملازم in the kinds 'Confined to the perfect / imperative / imperfect' and in sarf:116's statement 'by the form it is confined to', so the same notion is now named the same way throughout. 'retains' would wrongly imply the other forms once existed. 'formed from it' and the gloss 'frozen' rightly left alone."
+  },
+  {
+   "id": "sarf:49",
+   "field": "criterion_en",
+   "ok": false,
+   "reason": "'side' does fail the test (it stands for the respect in which tense is treated, like 'ways'), but the proposed 'its morphology' is not the smallest swap and shifts the sense: 'its' hangs between 'the verb' and 'the time' in the clause before it, and the verb's morphology is the whole of sarf:46, whereas what is meant is that this outline treats tense on its morphological side only, the building of one form from another. The one-word swap 'treatment' says exactly that; 'aspect' is rightly avoided, since it would read as verbal aspect right after 'perfect, imperfect'.",
+   "better": "by the time it denotes: perfect, imperfect, imperative; here the morphological treatment (how each form is built from the other)"
+  },
+  {
+   "id": "sarf:115",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'keeps one form' for ما لازم صورة واحدة; 'is confined to one form' is the exact notion, one swap, and the same wording as the kinds beneath the non-conjugable verb and as sarf:456's criterion, so the Conjugability row and its child row now use one word for ملازم. 'changes form for the different times' untouched."
+  },
+  {
+   "id": "sarf:116",
+   "field": "division_en",
+   "ok": true,
+   "reason": "'keeps' fails; 'The one form it is confined to' renders الصيغة التي يلازمها exactly and still reads as a natural noun phrase, and it now states the criterion in the words of its three kinds ('Confined to the perfect / imperative / imperfect') and of its own statement. Since the one field serves as the row heading, the node's division label and the label inside the Conjugability row, all three appearances change together, as the proposer notes."
+  },
+  {
+   "id": "sarf:116",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "Same swap for the same Arabic (ملازم): 'By the form it is confined to' matches the heading and the kinds; 'fixed in the perfect, fixed in the imperative' is exact, is the pages' wording, and is rightly kept; the citation is untouched."
+  }
+ ],
+ "missed": []
+}

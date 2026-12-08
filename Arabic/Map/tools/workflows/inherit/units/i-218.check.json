@@ -1,0 +1,41 @@
+{
+ "unit": "i-218",
+ "ok": true,
+ "reason": "All four moves hold, and on more than the one-line definitions in the unit: I checked the cases nested under each ruling in trees/nahw.md. (1) وجوب-واو-حال names no form in its definition ('the wāw of the ḥāl is obligatory in three cases'), but its four cases do: that the ḥāl clause be nominal without a linking pronoun, that it begin with its owner's pronoun, that it be a perfect-verb clause without its owner's pronoun, and the wāw before قد with an imperfect; a single word (جاء زيد راكبا) or an adverbial phrase (رأيت الهلال بين السحاب) never takes واو الحال, so inherited by nahw:343 or nahw:345 the rule would be false. (2) امتناع-واو-حال settles itself by its wording: its seven cases are seven clause types (الواقعة بعد عاطف and المؤكدة لمضمون الجملة are feminine, agreeing with الجملة; the rest describe the clause by its verb), and Ibn ʿAqīl's parallel list on the clausal kind says it outright (الجملة المعطوفة، الجملة المؤكدة، الجملة الواقعة بعد إلا، الفعلية الماضوية). (3) جواز-واو-حال-وتركها names الجملة. (4) The merge is a true restatement: the two lists are the same seven, case for case, one in Ibn ʿAqīl's words and one in Ibn Hishām's, and Ibn Hishām's is the fuller entry (two books, the qualification 'not with قد', the recorded disputes), so it is the right one to keep. No lift is possible (the single-word and quasi-sentence kinds carry nothing, and every clausal ruling names the clause: its conditions, its link, its wāw and pronoun, clauses after definites), and no move. Two moves were missed, which the sorter could not have seen from the unit because the entries are empty: the bare labels listed-واجب and listed-جائز on the owner are, by the data's own record (hung.json 'same' and rulings.json 'same_as' point them at وجوب-واو-حال and جواز-واو-حال-وتركها; the evidence file glosses them 'obligatory wāw before the ḥāl clause' and 'permissible wāw before the ḥāl clause'; they come from book 11825's three-way heading on the clause's wāw: obligatory in two positions, forbidden in seven, permitted elsewhere), the same two rulings the sorter pushed, and must go down with them; left behind, the owner would keep labels for rules it no longer carries, false of the single word and the phrase. On the sorter's dependency notes: the first (the linker classification belongs beneath nahw:344) and the third (the wāw cases sort the clause by its own type) are right; the second is half right: the derived / non-derived axis does sort the single word, but 'indefinite' is applied by the books to every form, a clause counting as indefinite, which is exactly what the clausal kind's own ruling 'clauses after definites are ḥāl, after indefinites adjectives' rests on, so leaving تنكير-حال and the derived condition on the owner was the right call. The owner also carries same-node duplicates that a kind-to-parent check does not touch: listed-ان-تكون-نكره-لا-معرفه with تنكير-حال; listed-ان-تكون-نفس-صاحبها-في-معني with كون-حال-نفس-صاحبها-في-معني; listed-مشتق with listed-ان-تكون-مشتقه-لا-جامده; تقديم-حال-علي-عاملها with تقدم-حال-علي-عاملها-وتاخرها-عنه (the same condition, a conjugable verb or a verb-like descriptive, from two books).",
+ "moves": [
+  {
+   "ruling": "وجوب-واو-حال",
+   "ok": true,
+   "reason": "Supported. The definition shown ('the wāw of the ḥāl is obligatory in three cases') names no form, so on the unit alone this would have to be left; but the ruling's own four cases settle it: أن تكون جملة الحال اسمية مجردة من ضمير يربطها بصاحبها, أن تكون مصدرة بضمير صاحبها, أن تكون ماضية غير مشتملة على ضمير صاحبها (جامع الدروس العربية), and وجوب الواو قبل قد داخلة على المضارع (أوضح المسالك). Every case is a type of clause, and the wāw itself is the clause's linker: the clausal kind already carries 'the link' and 'the wāw and the pronoun' as its parts, and its conditions include 'that it be linked'. A single word or an adverbial phrase never takes واو الحال, so the condition applies to the clausal kind alone. Push to nahw:344 is right."
+  },
+  {
+   "ruling": "امتناع-واو-حال",
+   "ok": true,
+   "reason": "Supported by the wording itself. Each of the seven cases is a kind of clause: الواقعة بعد عاطف and المؤكدة لمضمون الجملة are feminine participles agreeing with الجملة; الماضي التالي إلا, الماضي المتلو بأو, المضارع المنفي بلا / بما and المضارع المثبت describe the clause by its verb; Ibn ʿAqīl's parallel list on the clausal kind spells it out (الجملة المعطوفة على حال قبلها، الجملة المؤكدة لمضمون جملة قبلها، الجملة الواقعة بعد إلا، الفعلية الماضوية المسبوقة بأو). The confirming case could mislead, since a confirming ḥāl can also be a single word (زيد أبوك عطوفا), but the rule is about whether the wāw may enter, a question that only arises for a clause, and Ibn Hishām states it inside his treatment of the clause's linker; the two disputes recorded under it (the negated imperfect, the perfect after إلا) are about clauses too. Push to nahw:344 is right."
+  },
+  {
+   "ruling": "جواز-واو-حال-وتركها",
+   "ok": true,
+   "reason": "Supported: the wording names the kind, 'يجوز أن تقترن الجملة بواو الحال وأن لا تقترن بها', and it is the residual case after the obligatory and forbidden ones, which both go to the clausal kind with it. Push to nahw:344 is right."
+  },
+  {
+   "ruling": "ما-يمتنع-اقترانه-بالواو-من-جمل-حاليه",
+   "ok": true,
+   "reason": "Supported. The two rulings say the same thing, that a ḥāl clause may not take the wāw in seven cases, and the seven are the same seven case for case. Ibn ʿAqīl (under the clausal kind): المضارعية المثبتة، المنفية بلا، المنفية بما، الجملة المعطوفة على حال قبلها، المؤكدة لمضمون جملة قبلها، الواقعة بعد إلا، الفعلية الماضوية المسبوقة بأو. Ibn Hishām (on the owner): المضارع المثبت غير المقترن بقد، المنفي بلا، المنفي بما، الواقعة بعد عاطف، المؤكدة لمضمون الجملة، الماضي التالي إلا، الماضي المتلو بأو. This is not a general statement beside a detailed one: Ibn ʿAqīl's one-line definition is only the closing count ('so the total comes to seven') of a list whose seven items are nested under it. Keeping Ibn Hishām's entry is right, since it is the fuller (two books, the qualification 'not with قد', the recorded disputes), and because that entry is pushed to nahw:344 in the same sort the merged ruling lands where Ibn ʿAqīl's already sat, so nothing true of the clause is lost."
+  }
+ ],
+ "missed": [
+  {
+   "ruling": "listed-واجب",
+   "action": "push",
+   "to": "nahw:344",
+   "why": "A bare label with no definition in the unit, so the sorter could not judge it; the data settles it. hung.json records it as the same ruling as وجوب-واو-حال ('same'), rulings.json as same_as it, the tree note calls it 'a bare label for the obligatory wāw of the ḥāl clause', and the evidence file glosses it 'obligatory wāw before the ḥāl clause'; it is book 11825's heading 'obligatory (in two positions)' under its three-way section on joining the ḥāl clause to the wāw (obligatory, forbidden in seven, permitted elsewhere). It is the ruling the sorter pushed, under another book's heading, and must go down with it: left on the owner it would be a label for a rule the owner no longer carries, false of the single word and the phrase. Merge it into وجوب-واو-حال on nahw:344 if the pipeline does not already carry a same_as alias along with its target."
+  },
+  {
+   "ruling": "listed-جائز",
+   "action": "push",
+   "to": "nahw:344",
+   "why": "The same case as listed-واجب: hung.json and rulings.json record it as the same ruling as جواز-واو-حال-وتركها, the evidence file glosses it 'permissible wāw before the ḥāl clause', and it is the third member of book 11825's three-way heading on the ḥāl clause's wāw ('permitted in all other cases'). It goes down with the ruling it restates, which the sorter pushed to nahw:344 on wording that names الجملة; merge it into جواز-واو-حال-وتركها there if aliases are not carried along automatically."
+  }
+ ]
+}

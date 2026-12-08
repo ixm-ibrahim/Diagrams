@@ -1,0 +1,146 @@
+{
+ "divisions": [
+  {
+   "id": "sarf:120",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:122", "en": "Fully conjugable verb", "changed": true},
+    {"id": "sarf:123", "en": "Partially conjugable verb", "changed": true}
+   ],
+   "why": "'Fully' and 'Partially' already show the criterion (how fully the verb conjugates). The only change is to carry the head word 'verb', so that the names match the twin nahw:176 ('Fully conjugable verb' / 'Partially conjugable verb') and the same Arabic kind is named alike in both outlines, and so that each name stands on its own card as a kind of verb."
+  },
+  {
+   "id": "sarf:130",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:132", "en": "Formation of the imperfect and imperative", "changed": true},
+    {"id": "sarf:133", "en": "Formation of the passive", "changed": false},
+    {"id": "sarf:137", "en": "Emphasis of the verb with the nūn", "changed": false},
+    {"id": "sarf:151", "en": "Attachment of the nominative pronouns", "changed": true}
+   ],
+   "why": "What sorts these kinds is the operation performed on the verb, and each name is an operation, but they did not read in parallel: a ten-word gerund ('Forming the perfect, imperfect and imperative from one another'), a gerund ('Attaching ...') and two nominals ('Formation of ...', 'Emphasis of ...'). The page of sarf:132 forms the imperfect from the perfect and the imperative from the imperfect; nothing forms the perfect, so 'Formation of the imperfect and imperative' says exactly what the page covers in five words, parallel to 'Formation of the passive', and avoids calling the imperative a tense. 'Attachment of the nominative pronouns' puts the fourth in the same nominal shape; as it is the same id, this also renames the node of the division sarf:151 below. 'Formation of the passive' and 'Emphasis of the verb with the nūn' keep."
+  },
+  {
+   "id": "sarf:133",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:135", "en": "Passive of the perfect", "changed": false},
+    {"id": "sarf:136", "en": "Passive of the imperfect", "changed": false}
+   ],
+   "why": "'Passive of the perfect' / 'Passive of the imperfect' show the criterion directly: the tense of the verb made passive, each with its own vowelling."
+  },
+  {
+   "id": "sarf:141",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:143", "en": "Obligatory emphasis", "changed": false},
+    {"id": "sarf:144", "en": "Near-obligatory emphasis", "changed": false},
+    {"id": "sarf:145", "en": "Frequent emphasis", "changed": false},
+    {"id": "sarf:146", "en": "Rare emphasis", "changed": false},
+    {"id": "sarf:147", "en": "Impermissible emphasis", "changed": false}
+   ],
+   "why": "Obligatory / Near-obligatory / Frequent / Rare / Impermissible read in parallel and together reveal the criterion (how far the emphasis is required, and how often it occurs); each is the standard rendering of its Arabic (الواجب، القريب من الواجب، الكثير، القليل، الممتنع)."
+  },
+  {
+   "id": "sarf:151",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:153", "en": "Fully sound or hamzated verb with the nominative pronouns", "changed": true},
+    {"id": "sarf:154", "en": "Doubled verb with the nominative pronouns", "changed": false},
+    {"id": "sarf:155", "en": "Assimilated verb with the nominative pronouns", "changed": false},
+    {"id": "sarf:156", "en": "Hollow verb with the nominative pronouns", "changed": false},
+    {"id": "sarf:157", "en": "Defective verb with the nominative pronouns", "changed": false},
+    {"id": "sarf:158", "en": "Doubly weak verb with the nominative pronouns", "changed": false}
+   ],
+   "why": "The kinds are named by the verb's soundness class (fully sound and hamzated, doubled, assimilated, hollow, defective, doubly weak), which is the criterion, and the suffix 'with the nominative pronouns' keeps them distinct from the soundness kinds elsewhere in the outline. Only the first was out of step: plural 'verbs', where every kind in the map is singular. In the singular the two classes must be joined by 'or' (a verb is fully sound or hamzated, never both). It runs to nine words, past the six-word guide, because it names two classes that share one rule (no change before the pronouns); the other five keep."
+  },
+  {
+   "id": "sarf:159",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:161", "en": "Meanings of the bare patterns", "changed": false},
+    {"id": "sarf:162", "en": "Meanings of the augmented forms", "changed": false}
+   ],
+   "why": "'bare patterns' / 'augmented forms' show the criterion (whether the pattern is bare or augmented); 'forms' for the augmented follows the map's own naming of Form II, Form IV ... and the Arabic صيغ الزوائد, so the slight asymmetry is the right one."
+  },
+  {
+   "id": "sarf:162",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:164", "en": "Quasi-passive", "changed": false},
+    {"id": "sarf:165", "en": "Remaining meanings of augmentation", "changed": false}
+   ],
+   "why": "Beneath 'Meanings of the augmented forms', 'Quasi-passive' reads as the one meaning singled out (the one shared by forms V, VI, VII, VIII and tafaʿlala) and 'Remaining meanings of augmentation' as all the rest, which is the whole two-way split by meaning. 'Quasi-passive' is the standard term (Wright) for المطاوعة, and adding 'meaning' to it would gain nothing the node above does not already say."
+  },
+  {
+   "id": "sarf:168",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:170", "en": "Bare triliteral noun", "changed": true},
+    {"id": "sarf:171", "en": "Bare quadriliteral noun", "changed": true},
+    {"id": "sarf:172", "en": "Bare quinqueliteral noun", "changed": true},
+    {"id": "sarf:434", "en": "Noun of fewer than three letters", "changed": false}
+   ],
+   "why": "Triliteral / quadriliteral / quinqueliteral / fewer than three letters already show the criterion (the number of radicals), but 'Bare quadriliteral' is not unique in the outline: the verb's الرباعي المجرد (sarf:83) carries the same name, and the verb's triliteral is 'Bare triliteral verb'. The three list-kinds take the head 'noun' ('Bare triliteral noun' ...) so that they are unique and parallel the verb side. 'Noun of fewer than three letters' already carries the head and states its count (all its letters are radicals, so letters are radicals here), so it keeps."
+  },
+  {
+   "id": "sarf:184",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:186", "en": "Concrete noun", "changed": false},
+    {"id": "sarf:187", "en": "Abstract noun", "changed": false}
+   ],
+   "why": "'Concrete noun' / 'Abstract noun' show the criterion (whether the noun names an entity or a meaning) and match the twin nahw:102."
+  },
+  {
+   "id": "sarf:205",
+   "decision": "rename",
+   "kinds": [
+    {"id": "sarf:207", "en": "Active participle", "changed": false},
+    {"id": "sarf:214", "en": "Passive participle", "changed": false},
+    {"id": "sarf:218", "en": "Assimilated adjective", "changed": false},
+    {"id": "sarf:223", "en": "Elative", "changed": false},
+    {"id": "sarf:224", "en": "Noun of time or place", "changed": true},
+    {"id": "sarf:231", "en": "Noun of instrument", "changed": false}
+   ],
+   "why": "These are the standard names of the derivatives (Wright, Haywood and Nahmad), and the list itself shows the criterion: each is named for what it is coined to denote (the doer, the patient, a fixed quality, excess, the time and place, the instrument). Only 'Nouns of time and place' is out of step, the one plural kind in the map; the page defines it as a noun formed to denote the time of the action or its place, so the singular is 'Noun of time or place' ('or', not 'and': one such word names one or the other). As it is the same id, this also renames the node of the division sarf:224 below."
+  },
+  {
+   "id": "sarf:214",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:216", "en": "Passive participle of the triliteral", "changed": false},
+    {"id": "sarf:217", "en": "Passive participle of the non-triliteral", "changed": false}
+   ],
+   "why": "'Passive participle of the triliteral' / 'of the non-triliteral' show the criterion (whether the source verb is the bare triliteral or longer)."
+  },
+  {
+   "id": "sarf:218",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:220", "en": "From faʿila (fariḥa class)", "changed": false},
+    {"id": "sarf:221", "en": "From faʿula (karuma class)", "changed": false},
+    {"id": "sarf:222", "en": "From faʿala (rare)", "changed": false}
+   ],
+   "why": "'From faʿila' / 'From faʿula' / 'From faʿala' show the criterion (the pattern of the source verb) and name each class by its model verb as the books do (باب فرح، باب كرم). '(rare)' on the third is the books' own note (قليل) and tells the student something true about that class, so it stays rather than being forced into the shape of the other two."
+  },
+  {
+   "id": "sarf:224",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:226", "en": "From the triliteral", "changed": false},
+    {"id": "sarf:230", "en": "From the non-triliteral", "changed": false}
+   ],
+   "why": "'From the triliteral' / 'From the non-triliteral' show the criterion (the length of the source verb); the head is supplied by the node above, and carrying it in each name ('Noun of time or place from the non-triliteral') would run to eight words."
+  },
+  {
+   "id": "sarf:226",
+   "decision": "keep",
+   "kinds": [
+    {"id": "sarf:228", "en": "mafʿal", "changed": false},
+    {"id": "sarf:229", "en": "mafʿil", "changed": false}
+   ],
+   "why": "The kinds are the two patterns themselves, told apart visibly by the vowel of the ʿayn (mafʿal / mafʿil), as Form II / Form IV are told apart under the pattern. The condition that picks each (the vowel of the imperfect's ʿayn, with the defective verb taking mafʿal and the wāw-initial verb with a sound lām taking mafʿil whatever their imperfect) has exceptions that no six-word parenthesis states truly, and a shortened one ('imperfect in i') would misstate the rule, so it stays on the card."
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "outline": "inflection",
+ "owner": {
+  "id": "irab:134",
+  "en": "Vocative",
+  "ar": "المنادى",
+  "type": "kind",
+  "page": "المفعول به الذي حُذف ناصبه وجوباً (أدعو / أنادي); منصوب لفظاً أو محلاً (3284). Two axes: its case ruling (built or accusative) and the branches of the call (فروع النداء, 356: الاستغاثة والندبة والترخيم والمضاف إلى ياء المتكلم). The follower of the vocative (تابع المنادى: ضم أو نصب) is on this page; the vocative's meanings and particles' uses: synta",
+  "rulings": [
+   {
+    "id": "ما-يجب-نصبه-مراعاه-لمحل-منادي",
+    "en": "Obligatorily accusative by the vocative's position",
+    "ar": "ما يجب نصبه مراعاة لمحل المنادى",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "وهو ما اجتمع فيه أمران: أحدهما: أن يكون نعتا أو بيانا أو توكيدا. ثانيهما: أن يكون مضافا مجردا من \"أل\"",
+    "definition_en": "That which combines two conditions: being an adjective, explicative apposition or emphasis, and being annexed and free of al",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": [
+     "Annexed noun without the article"
+    ]
+   },
+   {
+    "id": "ما-يجوز-رفعه-ونصبه",
+    "en": "Optionally nominative or accusative",
+    "ar": "ما يجوز رفعه ونصبه",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "وهو نوعان: أحدهما: النعت المضاف المقرون بـ \"أل\". والثاني: ما كان مفردا من نعت، أو بيان، أو توكيد، أو كان معطوفا مقرونا بـ \"أل\"",
+    "definition_en": "Two types: the annexed adjective bearing al, and a single-word adjective, explicative apposition or emphasis, or a coordinated noun bearing al",
+    "cases": 2,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ما-يعطي-تابعا-ما-يستحقه-اذا-كان-منادي-مستقلا",
+    "en": "Follower treated as an independent vocative",
+    "ar": "ما يعطى تابعًا ما يستحقه إذا كان منادى مستقلا",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "وهو البدل والمنسوق المجرد من \"أل\"؛ وذلك لأن البدل في نية تكرار العامل، والعاطف كالنائب عن العامل",
+    "definition_en": "The substitute and the coordinated noun free of al, because the substitute implies repeating the governor and the conjunction stands in for the governor",
+    "cases": 1,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": [
+     "Coordination and substitute of the vocative"
+    ]
+   },
+   {
+    "id": "ما-يجب-رفعه-مراعاه-للفظ-منادي",
+    "en": "Obligatorily nominative by the vocative's wording",
+    "ar": "ما يجب رفعه مراعاة للفظ المنادى",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "وهو نعت \"أي\" و\"أية\" ونعت اسم الإشارة؛ إذا كان اسم الإشارة وصلة لندائه",
+    "definition_en": "The adjective of ayy and ayya and the adjective of a demonstrative, when the demonstrative is a link to calling it",
+    "cases": 2,
+    "sub_rulings": 1,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "تابع-منادي-معرب-منصوب",
+    "en": "Follower of the declinable accusative vocative",
+    "ar": "تابع المنادى المعرب المنصوب",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "وان كان المنادَى مُعرَبًا منصوبًا فتابعُهُ أبدًا منصوبٌ مُعربًا، إلا إذا كان بدَلًا، أو معطوفًا مجردًا من ألْ غيرَ مضافين، فهما مَبنيّان",
+    "definition_en": "If the vocative is declinable accusative, its appositive is always declinable accusative, except a substitute or coordinated noun free of al and not annexed, which are built.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ما-يجوز-فيه-وجهان-2",
+    "en": "Allowing both options",
+    "ar": "ما يجوز فيه الوجهان",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "الرفعُ مُعرَبًا للفظِ المنادَى، والنصبُ تبعًا لمحلِه وهو نوعان",
+    "definition_en": "Nominative declinable following the vocative's form, or accusative following its position; it is of two types.",
+    "cases": 0,
+    "sub_rulings": 2,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "حذف-حرف-نداء",
+    "en": "Deletion of the vocative particle",
+    "ar": "حذف حرف النداء",
+    "group": "rule",
+    "books": 8,
+    "definition_ar": "ويجوز حذف الحرف؛ إلا في ثماني مسائل: المندوب، والمستغاث، والمنادى البعيد؛ لأن المراد فيهن إطالة الصوت، والحذف ينافيه، واسم الجنس غير المعين، والمضمر، واسم الله تعالى إذا لم يعوض في آخره الميم المشددة، واسم الإشارة، واسم الجنس لمعين",
+    "definition_en": "The particle may be omitted except in eight cases: the lamented, the one called for help, the distant addressee, the unspecified generic noun, the pronoun, the name of God without the doubled mim, the demonstrative, and the specified generi",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "نداء-ما-فيه-ال",
+    "en": "Vocative of a noun with the article",
+    "ar": "نداء ما فيه \"أل\"",
+    "group": "rule",
+    "books": 5,
+    "definition_ar": "إذا أريْدَ نداءُ ما فيه أَلْ، يُؤتى قبلَهُ بكلمةِ أيُّها للمذكر، وأَيّتُها للمؤنث. وتَبقيانِ معَ التثنيةِ والجمع بلفظ واحدٍ، أو يؤتى باسم الإشارة",
+    "definition_en": "To call a noun bearing al, ayyuhā (masc.) or ayyatuhā (fem.) is placed before it, unchanged in dual and plural, or a demonstrative is used.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "حذف-منادي",
+    "en": "Deletion of the vocative",
+    "ar": "حَذْفُ المُنادى",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "قد يُحذّف المنادى بعد يا. والحقُّ أن يا أَصلُها حرفُ نداءٍ، فإن لم يكن مُنادَى بعدها كانت حرفًا يُقصَدُ به تنبيهُ السامع إلى ما بعدَها",
+    "definition_en": "The vocative noun may be omitted after yā; in truth yā is originally a vocative particle, and if no vocative follows it, it is a particle meant to alert the hearer to what follows.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "ايها",
+    "en": "Ayyuhā in the vocative",
+    "ar": "أيها",
+    "group": "rule",
+    "books": 4,
+    "definition_ar": "وَ«أَيُّهَا» مَصْحُوبُ «أَلْ» بَعْدُ صِفَهْ يَلْزَمُ بِالرَّفْعِ لَدَى ذِي الْمَعْرِفَهْ وَ«أَيُّهَاذَا، أَيُّهَا الَّذِي» وَرَدْ وَوَصْفُ «أَيٍّ» بِسِوَى هَذَا يُرَدّْ",
+    "definition_en": "After ayyuhā, a word with al is an obligatory nominative adjective; ayyuhādhā and ayyuhā alladhī occur, and other qualifiers of ayy are rejected.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "نداء-ضمير",
+    "en": "Pronoun as vocative",
+    "ar": "نِداءُ الضَّمير",
+    "group": "rule",
+    "books": 1,
+    "definition_ar": "نداءُ الضمير شاذ نادرُ الوقوع في كلامهم. والخلاف إنما هو في نداءِ ضمير الخطاب. أمّا نداءُ ضميريِ التكلم والغَيبة، فاتفقوا على أنهُ لا يجوز نداؤهما بَتَّةً",
+    "definition_en": "Calling a pronoun is anomalous and rare in their speech; the dispute concerns only the second-person pronoun, while all agree that first- and third-person pronouns are never called.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": true,
+    "also": []
+   },
+   {
+    "id": "اسماء-لازمت-نداء",
+    "en": "Nouns confined to the vocative",
+    "ar": "أسماء لازمت النداء",
+    "group": "topic",
+    "books": 4,
+    "definition_ar": "من الأسماء ما لا يستعمل إلا في النداء نحو يا فل أي يا رجل ويا لؤمان للعظيم اللؤم ويا نومان للكثير النوم وهو مسموع",
+    "definition_en": "Some nouns are used only in the vocative, such as yā ful (O man), yā luʾmān (very base one), yā nawmān (great sleeper); these are heard forms.",
+    "cases": 6,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ما-سواه",
+    "en": "Other followers",
+    "ar": "مَا سِوَاهُ",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "وَمَا سِوَاهُ ارْفَعْ أَوِ انْصِبْ",
+    "definition_en": "Other followers may take nominative or accusative.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ما-يجب-رفعه-معربا-تبعا-للفظ-منادي",
+    "en": "Obligatorily nominative by inflection following the vocative's wording",
+    "ar": "ما يجبُ رفعُهُ معرَبًا تَبَعًا لِلَفظِ المنادى",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "وهو تابعُ أيّ وأيَة واسمِ الإشارة",
+    "definition_en": "It is the appositive of ayy, ayya and the demonstrative.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ما-يجب-ضمه-للبناء",
+    "en": "Obligatorily indeclinable on ḍamma",
+    "ar": "ما يجبُ ضَمهُ للبناءِ",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "وهوَ البدَلُ، والمعطوفُ المجرَّدُ من أَلْ اللَّذانِ لم يضافا",
+    "definition_en": "It is the substitute and the coordinated noun free of al, when neither is annexed.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   },
+   {
+    "id": "ما-يجب-نصبه-تبعا-لمحل-منادي",
+    "en": "Obligatorily accusative following the vocative's position",
+    "ar": "ما يجبُ نصبُهُ تبعًا لمحلِّ المنادَى",
+    "group": "topic",
+    "books": 1,
+    "definition_ar": "وهو كلُّ تابعٍ اضيف مُجرَّدًا من أَل",
+    "definition_en": "It is every appositive that is annexed and free of al.",
+    "cases": 0,
+    "sub_rulings": 0,
+    "pointer": false,
+    "also": []
+   }
+  ]
+ },
+ "division": {
+  "id": "irab:135",
+  "en": "Vocative declinability",
+  "ar": "إعراب المنادى",
+  "question_en": "Vocative by its case ruling",
+  "criterion_en": "built on its nominative sign, or overtly accusative"
+ },
+ "kinds": [
+  {
+   "id": "irab:136",
+   "en": "Indeclinable vocative",
+   "ar": "المنادى المبني",
+   "type": "kind",
+   "page": "المفرد المعرفة والنكرة المقصودة: built on what it would be raised with (ضمة، ألف، واو) and في محل نصب (356: وابن المعرف المنادى المفردا).",
+   "rulings": [
+    {
+     "id": "منادي-مبني-قبل-نداء",
+     "en": "Vocative indeclinable before the call",
+     "ar": "المنادى المبني قبل النداء",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "إذا كان المنادَى، المُستحقُّ للبناء، مبنيًّا قبلَ النداءِ، فإنهُ يبقى على حركة بنائهِ. ويقالُ فيه إنهُ مبنيٌّ على ضمَّةٍ مُقدَّرةٍ، منعَ من ظهورها حركةُ البناءِ الأصليَّةُ",
+     "definition_en": "If the vocative due to be built was already indeclinable before the call, it keeps its original vowel and is said to be built on an implied ḍamma prevented from appearing by the original indeclinable vowel.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": [
+      "Noun indeclinable before the vocative"
+     ]
+    },
+    {
+     "id": "تنوين-منادي-مبني-للضروره",
+     "en": "Nunation of the indeclinable vocative by poetic necessity",
+     "ar": "تنوين المنادى المبني للضرورة",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "المنادَى المُستحقُّ البناءِ على الضمّ، إذا اضطُرَّ الشاعر إلى تنوينه جازَ تنوينُهُ مضمونًا أو منصوبًا. ويكونُ في الحالة الأولى مَبنيًّا، وفي الثانيةِ مُعربًا منصوبًا",
+     "definition_en": "When a poet is forced to nunate a vocative due to be built on ḍamma, it may be nunated with ḍamma (remaining built) or with fatḥa (becoming declinable accusative).",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تنوين-منادي-مضموم-للضروره",
+     "en": "Nunating the vocative on ḍamma by poetic necessity",
+     "ar": "تنوين المنادى المضموم للضرورة",
+     "group": "rule",
+     "books": 2,
+     "definition_ar": "إذا اضطر شاعر إلى تنوين هذا المنادى كان له تنوينه وهو مضموم وكان له نصبه",
+     "definition_en": "If a poet is forced to add tanwīn to this vocative, he may do so keeping the ḍamma, or put it in the accusative.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "ما-يجوز-ضمه-ونصبه",
+     "en": "Optionally on ḍamma or in the accusative",
+     "ar": "ما يجوز ضمه ونصبه",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وهو المنادى المستحق للضم إذا اضطر الشاعر إلى تنوينه",
+     "definition_en": "The vocative that deserves damma when the poet is compelled to add tanwin to it",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تعريف-2",
+     "en": "Definiteness",
+     "ar": "التعريف",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "التعريف؛ سواء كان ذلك التعريف سابقا على النداء؛ نحو: \"يا زيد\"، أو عارضا في النداء بسبب القصد والإقبال؛ نحو: \"يا رجل\" تريد به معينا",
+     "definition_en": "Definiteness, whether prior to the vocative (ya Zayd) or arising in the vocative through intention and address (ya rajul meaning a specific man).",
+     "cases": 2,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "افراد-2",
+     "en": "Single-word status",
+     "ar": "الإفراد",
+     "group": "condition",
+     "books": 1,
+     "definition_ar": "الإفراد، ونعني به ألا يكون مضافا ولا شبيها به؛ فيدخل في ذلك المركب المزجي، والمثنى، والمجموع",
+     "definition_en": "Singleness, by which we mean that it is neither annexed nor resembling the annexed; so the compound, dual and plural are included.",
+     "cases": 0,
+     "sub_rulings": 2,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "irab:137",
+   "en": "Accusative vocative",
+   "ar": "المنادى المنصوب (المعرب)",
+   "type": "kind",
+   "page": "المضاف وشبه المضاف والنكرة غير المقصودة: overtly accusative (96770: وإنما يظهر نصبه إذا كان مضافاً أو شبهه أو نكرة مجهولة).",
+   "rulings": []
+  }
+ ],
+ "rulings_in_play": 22,
+ "unit": "i-009"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "nahw:154",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "group",
+   "members": [
+    "nahw:155",
+    "nahw:175"
+   ],
+   "heading_en": "The verb in itself",
+   "heading_ar": "الفعل في ذاته",
+   "question_en": "The verb, classified two ways by what it is as a word on its own: by the time it signifies (tense) and by whether it takes more than one form (conjugability)",
+   "criterion_en": "what is classified is the verb by itself, apart from any doer or object: each row sorts verbs by their own time and form",
+   "criterion_ar": "ما يُقسَّم هنا هو الفعل في ذاته لا باعتبار ما يأخذه من فاعل أو مفعول: فينقسم باعتبار زمانه (ماضٍ ومضارع وأمر) وباعتبار قبوله التصرف (جامد ومتصرف)",
+   "why": "Both rows are true of a verb before it enters any sentence: ضَرَبَ is a perfect and a conjugable verb whether or not a doer or an object stands beside it. The books keep these two in the verb's own chapter: 3284 opens الفعل وأقسامه with 'ينقسم الفعل باعتبار زمانه' and closes its divisions with الجامد والمتصرف ('يقبل التحول من صورة إلى صورة لأداء المعاني في أزمنتها المختلفة'); 11243 numbers tense as التقسيم الأول and conjugability as التقسيم الرابع, among the word-level divisions (soundness, augmentation) that this map sends to the morphology outline; 121373 keeps الجامد والمتصرف in its morphology summary. The two are also tied: 10018 defines the conjugable verb as 'ما جاء منه الماضي والمضارع والأمر' and the non-conjugable as its opposite, so conjugability is counted over the tense forms. Order: tense first (every book's first division of the verb, 13 of the 14 books), then conjugability. The Arabic heading is a plain phrase (في ذاته rather than في نفسه, which the verb's definition on this page uses in another sense); no book names this group for the verb as the books do for the noun (باعتبار لفظه وباعتبار معناه)."
+  },
+  {
+   "kind": "group",
+   "members": [
+    "nahw:159",
+    "nahw:172"
+   ],
+   "heading_en": "The verb with its doer and object",
+   "heading_ar": "الفعل باعتبار فاعله ومفعوله",
+   "question_en": "The verb, classified two ways by the words it takes in the sentence: by whether it reaches an object (transitivity) and by whether its doer is named (voice)",
+   "criterion_en": "what is classified is the verb by its doer and its object: each row sorts verbs by a word the verb governs, not by the verb's own time or form",
+   "criterion_ar": "ما يُقسَّم هنا هو الفعل باعتبار معموليه، فاعله ومفعوله: فينقسم باعتبار تعدّيه إلى المفعول به ولزومه (متعدٍّ ولازم) وباعتبار ذكر فاعله وحذفه (معلوم ومجهول)",
+   "why": "Both rows name a governed word in their criterion: 'reaches an object', 'the doer is named'. The books phrase them that way (3284: المعلوم 'ما ذُكر فاعله في الكلام', المجهول 'ما لم يُذكر فاعله'; 11243: 'من حيث بناؤه للفاعل أو المفعول' and 'ما يجاوز الفاعل إلى المفعول به'; 10018: اللازم 'ما لا ينصب المفعول به', and the passive treated under نائب الفاعل), and they treat them where the governed words are treated: the Alfiyya tradition (356, 9904, 11825) has no verb chapter for either but a chapter of transitivity beside the objects (باب تعدي الفعل ولزومه in 356 and 9904, باب اللازم والمتعدي in 11825) and باب النائب عن الفاعل beside the doer; 121373 puts اللازم والمتعدي under the verb's 'إعرابه'; 38149 states transitivity inside 'الفعل المعروف ... يرفع الفاعل ... ينصب المفعول به'. These are the two divisions a parser needs: they decide what the verb raises (its doer or a deputy doer) and whether it sets an object, so the pages الفاعل، نائب الفاعل، المفعول به hang on them. Order inside the group follows the books that list the verb's divisions: transitivity before voice (3284: المتعدي، اللازم، then المعلوم والمجهول; 11243: الخامس التعدي واللزوم, السادس البناء للفاعل أو المفعول); the Alfiyya chapters run the other way (النائب عن الفاعل before تعدي الفعل ولزومه), so the user may reverse the pair on the ground that the verb's doer comes before its object. The group comes second because it presupposes the first (a verb has its tense before it has a doer or an object) and because 11243's numbering runs the word-level divisions first. The Arabic heading borrows the books' idiom (3284 'من حيث ذكر فاعله'; 356 'تعدي الفعل') since no book names the pair."
+  }
+ ],
+ "dependencies": [
+  {
+   "classification": "nahw:172",
+   "depends_on": "nahw:155",
+   "note": "Partial, not strict. Voice applies to the perfect and the imperfect only: the passive is built from those two forms, and the imperative is not built for the passive (there is no passive command). Because the row spans two of the three tense kinds it belongs beneath neither, so no move is suggested; the fact belongs on the Voice page or the Imperative page. The user decides."
+  },
+  {
+   "classification": "nahw:175",
+   "depends_on": "nahw:155",
+   "note": "Definitional, not a placement. Conjugability is counted over the tense forms: 10018 'المتصرف ما جاء منه الماضي والمضارع والأمر، وغيره الجامد كعسى، وليس، وهب، وتعلم'; 3284 'يقبل التحول من صورة إلى صورة لأداء المعاني في أزمنتها المختلفة'. A non-conjugable verb is frozen in one tense form, the perfect's (نعم، بئس، ليس، عسى) or the imperative's (هب، تعلّم), but the row sorts every verb, so it sits beside tense, not beneath any one tense kind. It is part of why the two share a group. Structure left as is."
+  },
+  {
+   "classification": "nahw:159",
+   "depends_on": "nahw:172",
+   "note": "One book's framing, not a move. 38149 states transitivity of the active verb only ('الفعل المعروف كان لازما أو متعديا يرفع الفاعل ... وأما الفعل المتعدي، فينصب المفعول به، بخلاف الفعل اللازم'), because once a transitive verb is made passive its object has become the deputy doer. The other books (3284, 11243, 10018, 356, 9904, 11825, 122234, 7840) divide the verb as such, and a passive verb keeps its transitivity (it decides whether the deputy doer is the former object or a prepositional phrase, adverb or verbal noun), so Transitivity should not go beneath Active verb. Reported so the user sees the one dissenting arrangement."
+  }
+ ],
+ "why": "Grouped, two groups of two, so the level pays for itself under the user's rule. Four criteria would read fine as a flat list, but these four are not four distinct subjects: two of them sort the verb by what it is as a word (the time it signifies; whether it has more than one form) and two sort it by a word it governs (whether it reaches an object; whether its doer is named). The split is self-evident from each row's own criterion, and the books draw it by placement if not by name: tense and conjugability live in the verb's own chapter (3284, 11243, 10018) and are shared with the morphology outline, while transitivity and voice are treated beside the doer and the object (the Alfiyya tradition's chapters of transitivity and of النائب عن الفاعل in 356, 9904, 11825; 'إعرابه' in 121373; 'الفعل المعروف ... يرفع الفاعل ... ينصب المفعول به' in 38149), and 11243 numbers the word-level divisions (1 to 4) before the doer/object ones (5 and 6). What the student gains: on a syntax map, the one thing to see at a glance about the verb's divisions is which of them decide what the verb raises and sets, and the flat list leaves the reader to reconstruct that from four criterion lines; the group names it, and its statement says why. The one debatable point does not bite: some books call transitivity a division 'by meaning' (3284 'باعتبار معناه'; 122234 'ما يتوقف فهمه على متعلق') and others a matter of government (10018 'ينصب المفعول به'), which is why the group is named by the doer and object rather than 'the verb in the sentence': 'by its object' holds under both readings, as 'by its doer' holds for voice whether one calls it a build (11243 'بناؤه للفاعل أو المفعول') or a deletion of the doer (3284). No group of one and no group of everything; the one-group variant (tense and conjugability left as singles beside a doer/object group) was rejected because those two share a stateable criterion and conjugability is counted over the tense forms, so two singles would show an incomplete grouping. Order: the verb-in-itself group first (it holds tense, the primary cut, and the books' word-level divisions come first), then the doer/object group; inside them tense then conjugability, transitivity then voice (3284, 11243). Cost to note: conjugability moves up beside tense from its present fourth place (Ghalayini had it last, after soundness and augmentation, which are not on this page). The classifications' own headings and kinds are untouched. If the user judges the level not worth two rows, the flat list in the present order is the fallback; nothing in the grouping is needed to make the four rows correct."
+}

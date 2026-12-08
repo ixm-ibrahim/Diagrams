@@ -1,0 +1,144 @@
+{
+ "outline": "morphology",
+ "owner": {
+  "id": "sarf:281",
+  "en": "Plurals of multitude",
+  "ar": "جموع الكثرة",
+  "type": "kind",
+  "page": "From three/eleven upward; sixteen patterns other than the ultimate plural pattern, each assigned to classes of singular (3284's rules), plus the ultimate plural itself; one pattern may stand in for a plural of paucity by coinage or by usage.",
+  "rulings": []
+ },
+ "division": {
+  "id": "sarf:281",
+  "en": "Ultimate plural status",
+  "ar": "أوزان جموع الكثرة",
+  "question_en": "The plural of multitude by whether it reaches the ultimate plural",
+  "criterion_en": "whether the plural has two letters (or three with a vowelless middle) after the alif of plurality — the ultimate plural, which is diptote — or is one of the shorter patterns"
+ },
+ "kinds": [
+  {
+   "id": "sarf:283",
+   "en": "Patterns other than the ultimate plural pattern",
+   "ar": "أوزان جمع الكثرة دون منتهى الجموع",
+   "type": "list",
+   "page": "The sixteen patterns with the classes of singular each serves (3284, 22391). Shared patterns: فُعُل and فَعْلان also appear among the forms of الصفة المشبهة; فُعَلَة is a plural pattern only.",
+   "rulings": [
+    {
+     "id": "ليس",
+     "en": "laysa",
+     "ar": "ليس",
+     "group": "part",
+     "books": 8,
+     "definition_ar": "استثن بليس وما بعدها ناصبا المستثنى فتقول قام القوم ليس زيدا، فزيدا منصوب على أنه خبر ليس ولا يكون واسمهما ضمير مستتر والمشهور أنه عائد على البعض المفهوم من القوم",
+     "definition_en": "Exception with laysa makes the excepted noun accusative as the predicate of laysa; its subject is a hidden pronoun, most commonly held to refer back to the part implied by the whole",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    },
+    {
+     "id": "لا-يكون",
+     "en": "Lā yakūnu",
+     "ar": "لا يكون",
+     "group": "part",
+     "books": 4,
+     "definition_ar": "لا يستعمل في الاستثناء من لفظ الكون غير يكون وأنها لا تستعمل فيه إلا بعد لا فلا تستعمل فيه بعد غيرها من أدوات النفي نحو لم وإن ولن ولما وما",
+     "definition_en": "Of the verb kāna only yakūnu is used for exception, and only after lā, not after other negative particles such as lam, in, lan, lammā or mā",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": true,
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "sarf:284",
+   "en": "Ultimate plural pattern",
+   "ar": "صيغة منتهى الجموع",
+   "type": "list",
+   "page": "Every plural with two letters after the alif of plurality, or three with a vowelless middle (فعالل، فعاليل and their likes); the quinqueliteral drops its fifth letter, the augmented drops its additional letter (with precedence rules); a tāʾ may be suffixed for",
+   "rulings": [
+    {
+     "id": "حذف-زائد-من-رباعي-مزيد",
+     "en": "Deletion of the additional letter from the augmented quadriliteral",
+     "ar": "حذف الزائد من الرباعي المزيد",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "وَزَائِدَ الْعَادِي الرُّبَاعِي احْذِفْهُ مَا لَمْ يَكُ لَيْنًا إِثْرَهُ اللَّذْ خَتَمَا وَالسِّينَ وَالتَّا مِنْ كَمُسْتَدْعٍ أَزِلْ إِذْ بِبِنَا الْجَمْعِ بَقَاهُمَا مُخِلّْ وَالْمِيمُ أَوْلَى مِنْ سِوَاهُ بِالْبَقَا وَالْهَمْزُ وَالْيَا ",
+     "definition_en": "Delete the augment of a word exceeding four letters unless it is a soft letter followed by the final letter; remove the sīn and tāʾ of words like mustadʿin, since keeping them spoils the plural form; mīm is worthier of being kept, and so ar",
+     "cases": 0,
+     "sub_rulings": 3,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تعويض-بالياء-قبل-طرف",
+     "en": "Compensation with yāʾ before the final letter",
+     "ar": "التعويض بالياء قبل الطرف",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "يجوز تعويض ياءً قبل الطَّرَف مما حُذِف، سواء كان المحذوف أصلًَا أو زائدًا",
+     "definition_en": "A ya may be inserted before the final letter in compensation for what was elided, whether the elided letter was original or augmentative.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "اعراب-جمع-متناهي-معتل",
+     "en": "Inflection of the weak-ending ultimate plural",
+     "ar": "إعراب الجمع المتناهي المعتل",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا كان هذا الجمع معتل الآخر أجريته في الجر والرفع مجرى المنقوص فتنونه وتقدر رفعه أو جره ويكون التنوين عوضا عن الياء المحذوفة وأما في النصب فتثبت الياء وتحركها بالفتح بغير تنوين",
+     "definition_en": "If this plural ends in a weak letter, treat it in genitive and nominative like the manqus: tanwin compensates the elided ya; in the accusative the ya stays with fatha and no tanwin.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "تسميه-بالجمع-متناهي",
+     "en": "Naming with the ultimate plural",
+     "ar": "التسمية بالجمع المتناهي",
+     "group": "rule",
+     "books": 1,
+     "definition_ar": "إذا سمى بالجمع المتناهى أو بما ألحق به لكونه على زنته كشراحيل فإنه يمنع من الصرف للعلمية وشبه العجمة لأن هذا ليس في الآحاد العربية ما هو على زنته",
+     "definition_en": "When something is named with an ultimate plural or what is assimilated to it, it is barred for proper-name status and quasi-foreignness, since no Arabic singular has that pattern.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "شبه-فعالل",
+     "en": "Quasi-faʿālil",
+     "ar": "شِبْه فَعَالِل",
+     "group": "property",
+     "books": 1,
+     "definition_ar": "وهو ما ماثله عَدَدًا وهيئة، وإن خالفه زِنَة، وذلك كمَفَاعِل، وفَوَاعِل، وفَيَاعِل، وأَفَاعِلة. ويطَّرد فى مزيد الثلاثى غير ما تقدم",
+     "definition_en": "What matches fa'alil in letter count and shape though differing in pattern, such as mafa'il, fawa'il, faya'il, afa'ila; regular for the augmented triliteral not covered earlier.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    },
+    {
+     "id": "سراويل",
+     "en": "sarāwīl",
+     "ar": "سراويل",
+     "group": "topic",
+     "books": 1,
+     "definition_ar": "سراويل لما كانت صيغته كصيغة منتهى الجموع امتنع من الصرف لشبهه به",
+     "definition_en": "Since sarawil has the form of the ultimate plural, it is barred from full declension by resemblance to it.",
+     "cases": 0,
+     "sub_rulings": 0,
+     "pointer": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "rulings_in_play": 8,
+ "unit": "i-112"
+}

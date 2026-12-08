@@ -1,0 +1,98 @@
+{
+ "unit": "v-016",
+ "lens": "consistency",
+ "verdicts": [
+  {
+   "id": "nahw:490",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'Government' is the glossary's one English for العمل (and 'Conditions of government' for the heading's شروط العمل); 'condition' is the word of the heading, the statement and the kind 'Governing unconditionally'; 'stipulated' renders اشتراط and is bound to nothing else in the glossary. No fixed name, sibling name or shape is touched; 'precedes' had named the negation's position, which the kinds 'Preceded by …' keep."
+  },
+  {
+   "id": "nahw:487",
+   "field": "question_en",
+   "verdict": "revert",
+   "reason": "The after-text names the notion differently from the glossary: الباب (النحو) is bound to 'Class' ('A verb class (باب ظن)'), باب ظن to 'ẓanna class', and the glossary's note on ما أصل مفعوليه مبتدأ وخبر says outright that the map 'names its verb classes (kāna, kāda, inna and its sisters)'; english.json has 'Second-object deputizing in the ẓanna class' and nahw:482's criterion 'kāna/inna-class governor'. 'Family' is bound to no Arabic term, appears in no glossary 'en' and no overlay name, and in the map's own notes means a family of terms, a different notion. The kinds beneath are exactly the three classes, so 'by class' does name the sorting property; it is the criterion's 'family' that strays, not the statement's 'class'. Reverted together with nahw:519 so the two sibling statements stay parallel."
+  },
+  {
+   "id": "nahw:481",
+   "field": "criterion_en",
+   "verdict": "amend",
+   "better": "by the part of speech of the first of its two pillars, the particles before it not counted (Ibn Hishām: المراد بصدر الجملة المسند أو المسند إليه فلا عبرة بما تقدم عليهما من الحروف): a noun, a verb, or an adverbial standing as predicate (38149 and 121373 count the adverbial sentence; the conditional sentence falls under the sibling classification 'Conditionality')",
+   "reason": "The change goes the right way ('classification' is the map's word and the conditional sentence is a kind, not a classification), but the classification it refers to has a fixed name, 'Conditionality', the sibling row of this one under 'Structure of the sentence', and the map names a notion by its name; 'its own classification' can still be read as a classification the conditional sentence has (the reading the sweep itself feared), whereas naming the row states the membership exactly. Only that clause changes; the rest of the criterion is as the sweep left it."
+  },
+  {
+   "id": "nahw:498",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "question_ar classifies كان وأخواتها, whose glossary English is 'kāna and its sisters', the name of the node above this row and of the iʿrāb statement irab:256; the unify pass (v-023) moves the two sibling statements nahw:490 and nahw:494 to the same form, so the three statements of one node name their subject alike and no Arabic is rendered two ways. Shape '<kinds> by <criterion>' kept."
+  },
+  {
+   "id": "nahw:501",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The glossary binds أفعال المقاربة to 'Verbs of proximity' (its note rejects 'nearness' as weaker) and أفعال الشروع to 'Verbs of beginning' (its note rejects 'commencement'); the three kinds beneath carry those names, and irab:264 now says 'proximity, hope or beginning' (p-008), so the criterion names the kinds as the kinds are named in both outlines."
+  },
+  {
+   "id": "nahw:506",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "أفعال القلوب is bound to 'Verbs of the heart' and the kind beneath carries that name; 'mental' was a second English for قلبي. 'An act of the heart' keeps the kind's word and stays parallel to 'a transformation' for the kind 'Verbs of transformation'; irab:270 says 'verbs of the heart or verbs of transformation' (p-008), so both outlines name the pair the same way."
+  },
+  {
+   "id": "nahw:509",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The heading ('Government of two objects'), the statement ('by whether they govern two objects') and both kinds ('Governing two objects', 'Not governing two objects') render نصب المفعولين with 'govern', the glossary's word for العمل; the criterion alone said 'takes', a second name in the same card. One word swapped, shape kept. (Its initial capital 'By' predates the sweep and is left alone.)"
+  },
+  {
+   "id": "nahw:573",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'Verbs of the heart' is the glossary's one English for أفعال القلوب, the node above this row, both kinds beneath ('Conjugable / Non-conjugable verbs of the heart', glossary entries) and the two sibling statements; 'Heart-verbs' was a second name. Shape '<kinds> by <criterion>' kept."
+  },
+  {
+   "id": "nahw:519",
+   "field": "question_en",
+   "verdict": "revert",
+   "reason": "Same ground as nahw:487: the glossary binds الباب (النحو) to 'Class' and names these groupings classes ('kāna, kāda, inna and its sisters'; nahw:482's 'kāna/inna-class governor'); 'family' is bound to no Arabic term, appears in no glossary or overlay name, and in the map's notes means a family of terms. The 'word class' the reason fears is not the map's term for part of speech (the glossary says 'Part of speech'), and the kinds beneath (Inna and its sisters, lā of absolute negation, Laysa-like particles) show which class is meant. Reverted with nahw:487 so the two sibling statements keep their parallel; the stray is the criterion's 'family'."
+  },
+  {
+   "id": "nahw:532",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The glossary's التعليق = 'Suspension' sits beside الإلغاء = 'Cancellation': it is the ẓanna chapter's suspension of government, a different notion from تعليق الجملة على شرط, so it is not the binding name here. 'Made dependent on a condition' names the notion as this row's own criterion does ('made to depend on a condition'); the fixed heading 'Conditionality' and the kinds 'Conditional sentence' / 'Non-conditional sentence' (glossary) are untouched, and the shape '<kinds> by <criterion>' holds."
+  },
+  {
+   "id": "nahw:617",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "'By its meaning' names the row as its fixed heading 'Meaning of the sentence' and its own criterion do; 'a declarative' is the glossary's English for الخبر (قسيم الإنشاء) and matches the kind 'Declarative sentence', parallel to 'a performative' (الإنشاء = Performative); 'statement' was a second name. 'Contains' is the literal فيه. The statement's shape and the fixed kind names 'Truth-aptness' and 'Affirmation' are untouched."
+  },
+  {
+   "id": "nahw:617",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'Its structure' names the sibling axis by its fixed name 'Structure of the sentence' (تركيبها); 'its inflectional position' is the fixed English of محل من الإعراب and parallels the sibling criterion nahw:616 as p-037 leaves it ('nor by its inflectional position'); 'pillar' is the fixed 'Opening pillar', and the opening element of a sentence is a pillar; 'classification' is the map's word for what 'cut' gestured at. No Arabic word is rendered two ways across the unit."
+  },
+  {
+   "id": "nahw:456",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "الطلب is bound to 'Request' (also 'Request performative', 'Answer to a request', 'Request words'), and the kinds beneath are 'Request performative' / 'Non-request performative'; 'demand' was a second name for the one notion. 'Performatives by whether they are requests' keeps the '<kinds> by <criterion>' shape."
+  },
+  {
+   "id": "nahw:456",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'Requested' follows the glossary's 'Request' for الطلب as the statement above it now does; 'a matter not yet realized' for ما ليس حاصلا is bound to no glossary term and is the same word the child row nahw:458 uses ('the kind of matter requested'), so the two changes of this unit render المطلوب / ما ليس حاصلا one way."
+  },
+  {
+   "id": "nahw:458",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "'Matter' is the word the parent criterion (nahw:456) now uses for what is requested, so the two rows name one notion one way; 'thing' named nothing. Heading 'What is requested', statement 'Requests by kind' and the eight kinds are untouched."
+  }
+ ],
+ "note": "Outside this unit's changes, three strays under the same lens: (1) the criteria of nahw:487 and nahw:519 ('by the abrogating verb family that entered', 'by the abrogating particle family that entered') are the only two fields in the map that call these groupings a 'family'; with the statements reverted to the glossary's 'class' they should read 'by the abrogating verb class that entered' / 'by the abrogating particle class that entered'. (2) nahw:617's statement keeps the pre-existing 'a question' for الاستفهام, which the glossary binds to 'Interrogation' and the kind nahw:462 names 'Interrogation'; not part of the change, so left for a later pass. (3) The iʿrāb outline capitalizes 'Kāna and its sisters' / 'Kāda and its sisters' where the glossary and the naḥw outline write the model word lowercase; pre-existing and untouched here."
+}

@@ -1,0 +1,61 @@
+{
+ "id": "sarf:48",
+ "decision": "group",
+ "layout": [
+  {
+   "kind": "single",
+   "id": "sarf:49",
+   "why": "Sorts the verb by the time it denotes, which is neither its letters nor its doer and object, so it shares no criterion with either group and stands on its own (never a group of one). It comes first because it is the primary cut everywhere: 11243's التقسيم الأول, 3284's first chapter ('ينقسم الفعل باعتبار زمانه'), 10018's 'تقسيم الفعل باعتبار زمنه'. Pairing it with Conjugability as 'the verb by its time' was considered and rejected; the dependency note on sarf:115 says why."
+  },
+  {
+   "kind": "group",
+   "members": [
+    "sarf:53",
+    "sarf:68",
+    "sarf:431"
+   ],
+   "heading_en": "The verb by its letters",
+   "heading_ar": "الفعل باعتبار حروفه",
+   "question_en": "The verb classified three ways by the letters it is made of: whether any of its radicals is a weak letter, whether all its letters are radicals or some are added, and whether its radicals are three or four",
+   "criterion_en": "each member sorts the verb by its letters alone (the soundness, augmentation or count of its radicals), without regard to its time, its doer or its object",
+   "criterion_ar": "ما يُقسَّم فيه الفعلُ بما تركّب منه من الحروف لا غير: أفي أصوله حرفُ علة (الصحيح والمعتل)، وأحروفُه كلها أصول أم فيها زائد (المجرد والمزيد)، وكم أصولُه (الثلاثي والرباعي)؛ من غير نظر إلى زمنه ولا إلى فاعله ومفعوله",
+   "why": "Soundness, augmentation and the count of radicals are all read off the verb's letters and off nothing else, and the books introduce them with that very aspect: al-Minhaj (121373) heads its sound / weak division 'للفعل من حيث ما تركّب منه من الحروف' (the verb by the letters composing it); Ghalayini (3284) states all three with one phrase, 'الفعل من حيث أحرفه الأصلية' (الصحيح والمعتل), 'من حيث عدد أحرفه الأصلية' (الثلاثي والرباعي: 'ما كانت أحرفه الأصلية ثلاثة ولا عبرة بالزائد') and 'من حيث التجريد والزيادة'; Hamlawi (11243) defines his second and third divisions by the letters ('ما خلت أصوله من أحرف العلة', 'ما كانت جميع حروفه أصلية'), keeps them adjacent, and applies the count inside the third (المجرد ثلاثي ورباعي); 9904 keeps مجرد / مزيد and صحيح / معتل together in its تكملة في تصريف الأفعال, apart from the divisions it states in its syntax; 22391 opens the verb's patterns with 'أبنية الفعل ثلاثية ورباعية' and then the bare / augmented cut. No book heads all three with one phrase, so the heading is a plain phrase condensing theirs ('حروف الفعل' / 'Letters of the verb' would serve as a shorter label if the user prefers the style of 'Signs of inflection'). Order inside the group follows 11243, the book the node's page is built on: soundness, then bare / augmented, then the count that 11243 applies inside it; this also keeps the three rows' present relative order. 3284 and 22391 state the count before bare / augmented, so the user may prefer Number of radicals first."
+  },
+  {
+   "kind": "single",
+   "id": "sarf:115",
+   "why": "Sorts the verb by whether it changes form at all ('ما لازم صورة واحدة / ما لا يلازم صورة واحدة', 11243; 'قبول التصريف', 121373): a property of the verb's own behaviour, not of its letters and not of its doer and object, so it stays on its own. Pairing it with Tense as 'the verb by its time' was considered, since the forms it counts are the three tense forms (11243: تام التصرف 'ما يأتي منه الماضي والمضارع والأمر'), but 121373 frames it as acceptance of تصريف at large, and the frozen verb is exactly what the science's own page excludes from its subject (الفعل المتصرف), so a 'by its time' heading would understate it; the pairing is debatable and rule 2 leaves it ungrouped. Its place after the letters group follows 11243 (التقسيم الرابع); 3284 puts it last."
+  },
+  {
+   "kind": "group",
+   "members": [
+    "sarf:124",
+    "sarf:127"
+   ],
+   "heading_en": "The verb by its doer and object",
+   "heading_ar": "الفعل باعتبار فاعله ومفعوله",
+   "question_en": "The verb classified two ways by how it stands to its doer and its object: whether it reaches an object by itself or not, and whether its doer is named with it or dropped and replaced",
+   "criterion_en": "each member sorts the verb by its relation to one of the two nouns it acts with, the object (transitivity) or the doer (voice), not by anything in the verb's own body",
+   "criterion_ar": "ما يُقسَّم فيه الفعلُ بنسبته إلى فاعله ومفعوله لا ببنيته: أيجاوز فاعلَه إلى المفعول به بنفسه أم لا (المتعدي واللازم)، وأيُذكر معه فاعله أم يُحذف ويُنوب عنه غيره (المبني للفاعل والمبني للمفعول)",
+   "why": "Transitivity and voice are the two divisions in which the verb is sorted not by anything in its own body but by how it stands to the nouns it acts with, and the books define both in exactly those terms: Hamlawi (11243) has 'ما يجاوز الفاعل إلى المفعول به بنفسه / ما لم يجاوز الفاعل إلى المفعول به' for the fifth division and 'ما ذُكر معه فاعله / ما حُذف فاعله وأنيب عنه غيره' for the sixth ('من حيث بناؤه للفاعل أو المفعول'); Ghalayini (3284) likewise, 'ما يصل إلى المفعول به' and 'ما ذُكر فاعله في الكلام / ما لم يُذكر فاعله'. The two are adjacent in both books (11243's fifth and sixth; 3284's المتعدي، اللازم، المعلوم والمجهول in a row), and the evidence pass marked both criteria syntactic, which is why this outline keeps only their formal side (the signs and devices of transitivising; the vowelling of the passive) and sends government to the syntax outline: the group heading tells the student at once that these two rows judge the verb by its company. No book heads the pair, so the heading is a plain phrase built from the books' own terms الفاعل والمفعول. Two other headings were rejected: 'The verb in the sentence', because the outline deliberately leaves the sentence to syntax and the phrase would send the student there; and 3284's 'باعتبار معناه', because 3284 uses it for transitivity alone and tense is as much a matter of meaning. Order: transitivity before voice, as in both books."
+  }
+ ],
+ "dependencies": [
+  {
+   "classification": "sarf:431",
+   "depends_on": "sarf:68",
+   "note": "Cross-cut, not a one-kind dependence. 11243 and 8667 do not divide the verb at large by its count of radicals but apply the count inside each kind of augmentation (المجرد: ثلاثي ورباعي؛ المزيد: مزيد الثلاثي ومزيد الرباعي), and the outline already carries it there: Bare verb (sarf:69) is 'divided by: الثلاثي والرباعي' and Augmented verb (sarf:84) by 'مزيد الثلاثي والرباعي'. 3284 ('الفعل من حيث عدد أحرفه الأصلية', stated inside its chapter المجرد والمزيد فيه) and 22391 ('أبنية الفعل ثلاثية ورباعية', its first cut of the verb's patterns, with bare / augmented beneath each) keep it as a division of the whole verb, which is what sarf:431 records. Since it applies to both kinds of augmentation it belongs beneath neither; no move proposed. The user may fold sarf:431 into the two sub-classifications or keep it as the whole-verb row of 3284 and 22391; the group places it beside Augmentation either way."
+  },
+  {
+   "classification": "sarf:127",
+   "depends_on": "sarf:49",
+   "note": "Partial. The passive is formed from the perfect and the imperfect only (11243: 'بناء الماضي للمجهول ... بناء المضارع للمجهول'; the imperative has no passive), so Voice divides two of the three kinds of Tense and not the third. It applies to two kinds, so it belongs beneath neither, and the books state it over the verb at large; no move proposed."
+  },
+  {
+   "classification": "sarf:115",
+   "depends_on": "sarf:49",
+   "note": "Definitional, not a placement dependence. Conjugability is measured by the tense forms: 11243's تام التصرف 'ما يأتي منه الماضي والمضارع والأمر', ناقص التصرف 'ما يأتي منه الماضي والمضارع فقط', and the frozen verb 'الملازم للماضي' or 'الملازم للأمر'. But every verb, frozen included, stands in one of the three tense forms (ليس is a perfect in form, هب an imperative), so Tense applies to all verbs and neither row belongs under a kind of the other. Recorded because it is the reason the two were not grouped as 'the verb by its time'."
+  }
+ ],
+ "why": "Grouped: seven rows become four. Three classifications read the verb off its letters alone (soundness, augmentation, number of radicals) and two sort it by how it stands to its doer and its object (transitivity, voice); the remaining two, tense and conjugability, each sort it by something of its own (the time it denotes; whether it changes form at all) and stay ungrouped, in the shape of the user's root example, singles beside groups. Left flat, the seven read as seven unrelated cuts: Number of radicals sits at the end, far from Soundness and Augmentation, which it belongs with (11243 and 8667 even apply it inside the bare / augmented kinds), and Transitivity and Voice look like two more cuts of the same sort as Soundness, when they are the two in which the verb is judged by its company rather than its body, the very reason the outline keeps only their formal side here. Both grouping criteria are short phrases plainly true of each member and are the books' own aspects (121373: من حيث ما تركّب منه من الحروف; 3284: من حيث أحرفه الأصلية, من حيث عدد أحرفه الأصلية, من حيث التجريد والزيادة; 11243: من حيث التعدي واللزوم, من حيث بناؤه للفاعل أو المفعول), so the extra level pays for itself; the form / meaning frame was not used because this outline keeps transitivity and voice precisely for their formal side, so calling them 'meaning' would contradict their own headings. Order follows 11243, the book the node's page is built on (time; soundness, augmentation, count; conjugability; transitivity, voice), with the two groups closing ranks around rows that were already adjacent there; 3284's order (time; transitivity, voice; soundness, count, augmentation; conjugability) would give the same four rows in the sequence Tense, doer-and-object group, letters group, Conjugability, and the user may prefer it. The seven classifications' headings and kinds are untouched."
+}

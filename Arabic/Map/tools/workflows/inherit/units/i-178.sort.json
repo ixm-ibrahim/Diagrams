@@ -1,0 +1,35 @@
+{
+ "unit": "i-178",
+ "owner": "nahw:185",
+ "moves": [
+  {
+   "ruling": "حذف-ايصال",
+   "from": "nahw:185",
+   "to": "nahw:190",
+   "action": "push",
+   "why": "Its own wording defines the operation as dropping the preposition and connecting the verb directly to its object (حذف الجار وإيصال الفعل إلى المفعول بنفسه بلا واسطة), the noun then going accusative by analogy with the direct object: the deleted preposition was the link between a verb (its متعلق) and that object. Only the original preposition has a متعلق. Dropping a redundant preposition leaves the noun in its own case (ما جاء من أحدٍ becomes ما جاء أحدٌ, nominative, not accusative as an object), and rubba and its like connect no verb to anything; their deletion is the separate owner ruling حذف-حرف-جر, where the genitive is retained. So the condition this ruling states holds for the original kind alone; its sub-ruling goes with it."
+  },
+  {
+   "ruling": "جر-علي-توهم",
+   "from": "nahw:185",
+   "to": "nahw:191",
+   "action": "push",
+   "why": "The wording names the redundant preposition: the poet supposes he had added (زاد) the bāʾ to the predicate of ليس or of ما working like it, and conjoins in the genitive on that supposition. The bāʾ inserted in the predicate of ليس and ما is the redundant bāʾ, one of its listed مواضع الزيادة, and the supposed genitive exists only through supposing it. No original preposition and no rubba-like one is involved, so the ruling is true of the redundant kind only, not of all three kinds. It is a pointer and moves as one."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The owner's property محل-مجرور-من-اعراب (the syntactic position of the genitive word) is given by its book (3284) in three parts: the word governed by a redundant preposition, by a preposition resembling the redundant, and by an original preposition. Those are exactly the three kinds of this division, so the book states the maḥall through this classification. The property stays on the owner as what all three kinds share, but if its three parts are ever brought in as sub-rulings, each belongs to its own kind (nahw:191, nahw:192, nahw:190), not to the owner."
+  },
+  {
+   "note": "This division classifies uses of a preposition, not the particles. Its kinds' members (redundant: من، الباء، اللام، الكاف; resembling the redundant: رب، لولا، لعل، خلا وعدا وحاشا) are nodes of the sibling classification nahw:193 (each preposition and its meanings), and the four redundant ones are original prepositions in their other uses. So the redundant kind's ruling مواضع-زياده-جار says, particle by particle, where من، الباء، اللام and الكاف are redundant: the same content the particle nodes nahw:194, nahw:199, nahw:200 and nahw:201 carry under their meaning الزيادة. Decide whether the places of redundancy live once under nahw:191 with the particle nodes pointing there, or per particle. The pushed جر-علي-توهم hangs on one of those places (the bāʾ in the predicate of ليس and ما)."
+  },
+  {
+   "note": "The ruling pushed to the original kind, حذف-ايصال, presupposes the متعلق: the verb that an original preposition connects to its object. The owner's page sends the متعلق and the جار والمجرور to الفضلة in the function outline, so the original kind's ruling only reads together with that topic; the same holds for the division's own criterion (needing a governing term)."
+  },
+  {
+   "note": "Two owner rulings are, in their main clause, about single particles that are kinds of the sibling classification nahw:193: حذف-حرف-جر (رب elided after بل، الفاء، الواو with the genitive retained) is mostly about رب (nahw:203), and ما-زائده-بعد-رب-و-كاف is about رب and الكاف (nahw:203, nahw:201). They stay on the owner because each also covers other prepositions (the kāf is original in كما while رب resembles the redundant; other elided prepositions govern too), but nahw:203 and nahw:201 may want to point to them."
+  }
+ ],
+ "stays": 10
+}

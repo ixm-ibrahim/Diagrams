@@ -1,0 +1,98 @@
+{
+ "unit": "v-023",
+ "lens": "consistency",
+ "verdicts": [
+  {
+   "id": "nahw:578",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "'Step 2:' prefix untouched; 'the two pillars of the predication' untouched (الإسناد = 'Predication' in the glossary). ابحث عن is rendered 'identify' here exactly as p-guide-1 renders the same Arabic verb in the parsing guide's irab:362 ('Step 3: identify the governor'), and Step 1 of both guides already says 'identify', so the two guides and the steps of this one name the act one way. No glossary term is displaced and no fixed name is altered (the guide title keeps 'find')."
+  },
+  {
+   "id": "nahw:579",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "'Step 3:' prefix untouched. The three classes keep their glossary names (الفضلة = 'Non-essential element', الأداة = 'Function word', التابع = 'Follower'). 'the remaining words' for ما بقي is what the step's own page says ('Once the pillars are found, every other word is one of three things'); no notion is renamed and the step keeps its shape."
+  },
+  {
+   "id": "sarf:192",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "The heading is a short noun phrase, and the one Arabic criterion (باعتبار فعله: من الثلاثي وغيره) is now headed one way on all four cards that carry it (sarf:192, sarf:208, sarf:214, sarf:224). 'Number of letters in the source verb' follows the map's own naming of this count, 'Number of letters in the noun' (sarf:291), and stays distinct from 'Number of radicals' (the ثلاثي/رباعي axis), which 'length' blurred. 'Source verb length' is neither a glossary nor an overlay term; statement, criterion and kinds ('Verbal noun of the bare triliteral / of the non-triliteral', both glossary names) are untouched."
+  },
+  {
+   "id": "sarf:224",
+   "field": "division_en",
+   "verdict": "keep",
+   "reason": "Same heading as sarf:192 on the fourth of the four nodes; moving it with the others is what the lens asks for (one criterion, one heading). The kinds 'Noun of time or place from the triliteral / from the non-triliteral' and the statement are untouched, and 'Source verb pattern' (sarf:218), a different criterion, keeps its own name."
+  },
+  {
+   "id": "sarf:288",
+   "field": "criterion_en",
+   "verdict": "amend",
+   "better": "By diminution: the non-diminutive noun and the diminutive noun (inferred: the books treat التصغير as a chapter of noun morphology; 11243 counts the diminutive among the derived nouns)",
+   "reason": "The swap goes the right way: the glossary binds المكبر to 'Non-diminutive noun' with 'Base noun' rejected ('base' is المنسوب إليه), and the kind beneath this row is 'Non-diminutive noun'. But the criterion's Arabic names the pair المكبَّر والمصغَّر, and the second kind beneath the row is 'Diminutive noun' (the glossary's English of المصغر; 'Diminutive' alone is its English of التصغير). Naming the first member as its kind is named and the second by a different word leaves the pair half-aligned; 'the non-diminutive noun and the diminutive noun' names both as the kinds are named. The citation in parentheses is left as the sweep left it."
+  },
+  {
+   "id": "irab:290",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "اسم الفاعل is 'Active participle' in the glossary, the node is 'Active participle', and the kinds beneath are 'Active participle with / without the article'; the statement's Arabic is اسم الفاعل العامل, so 'the governing active participle' names the notion as its kinds and node do, where 'participle' alone was the genus. The twin statement nahw:586 takes the same text (p-023), so one Arabic classification carries one statement in both outlines. 'with or without al' is unchanged (the glossary prefers 'the article', but altering it here alone would split the twins; left for a pass that moves both)."
+  },
+  {
+   "id": "nahw:490",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "question_ar classifies كان وأخواتها, whose glossary English is 'kāna and its sisters', the name of the node these rows sit under. The three sibling statements of the node (nahw:490, nahw:494, nahw:498 via p-039) now name their subject alike; the '<kinds> by <criterion>' shape and the lowercase 'kāna' of the sibling statements and the node name are kept."
+  },
+  {
+   "id": "nahw:494",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "Same subject swap as nahw:490 and nahw:498, so the three statements of one node read alike; 'by how fully they conjugate' is untouched and matches the kinds ('Fully / Partially / Non-conjugable sisters') and the criterion. Shape kept."
+  },
+  {
+   "id": "nahw:492",
+   "field": "en",
+   "verdict": "keep",
+   "reason": "شبه النفي is 'Quasi-negation' in the glossary, the form the user fixed for شبه الجملة ('quasi-sentence'). The same Arabic kind in the inflection outline (irab:262, p-008) takes exactly this name, and the syntax criteria nahw:535 and nahw:537 (p-041, p-042) now say 'a negation or a quasi-negation', so the notion is named one way across the map. The kind keeps the shape of its siblings ('Governing unconditionally', 'Preceded by mā of duration')."
+  },
+  {
+   "id": "irab:161",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "الأداة is 'Function word' in the glossary with 'tool' rejected, and أدوات الاستثناء is 'Exception words', the name of the syntax node nahw:412; 'by its exception word' renders باعتبار أداته with that term and matches the row heading 'Exception word used' (restored by the unifier) and the twin nahw:392. '<kinds> by <criterion>' shape kept."
+  },
+  {
+   "id": "irab:161",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "One term swapped: 'tool' (the glossary's rejected rendering of الأداة) becomes 'exception word', the glossary's term and the heading's; the rest of the criterion, including the quasi-exceptions, is untouched. Statement, heading and criterion of the row now name the sort key one way."
+  },
+  {
+   "id": "nahw:392",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "Syntax twin of irab:161 (الاستثناء باعتبار أداته): the same glossary alignment ('Exception words', 'tool' rejected), the same shape, and the same words as the heading 'Exception word used' on this very node and p-036's statement 'Exception words by word class' on nahw:412."
+  },
+  {
+   "id": "nahw:392",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Same one-term swap as the statement above it (criterion_ar: باعتبار نوع كلمة الأداة), so the row's statement, heading and criterion all say 'exception word'. 'part of speech' is untouched."
+  },
+  {
+   "id": "nahw:398",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The node is 'Function word' (الأداة, glossary; 'tool' rejected) and its kinds are 'Interrogative words', 'Conditional words', 'Exception words', 'Negation words', 'Vocative words', 'Request words'; 'Function words by meaning' names the node as the node and its kinds are named, in the '<kinds> by <division>' shape with the division 'Meaning'. It was the last statement to call this node 'tools'."
+  },
+  {
+   "id": "nahw:403",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "أدوات الشرط is 'Conditional words' in the glossary, the name of the node this row sits under, and the kinds are 'Jussive / Non-jussive conditional words'; the sister statement on the same node became 'Conditional words by word class' (p-036), so the two statements now name their subject alike. One word swapped, shape kept."
+  }
+ ],
+ "note": "No fixed name is altered by any change in this unit (the guide title 'How to find each word's role in the sentence' and the 'Step N:' prefixes stand). Within the unit, each Arabic term is rendered one way: الأداة in the exception rows is 'exception word' (the glossary's 'Exception words') and on its own node 'function word'; كان وأخواتها is 'kāna and its sisters' on all three sibling rows; ابحث عن is 'identify', as in p-guide-1's irab:362. Two stragglers outside this unit still read 'a negation or its like' in the data ('Abrogator preceded by a negation or its like', 'Indefinite after a negation or its like') and the irab:161 page still says 'exception tool'; none of these is touched by the sweep, so they are missed changes, not grounds against the ones here."
+}

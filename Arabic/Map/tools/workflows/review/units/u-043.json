@@ -1,0 +1,735 @@
+{
+ "unit": "u-043",
+ "entries": [
+  {
+   "k": "node",
+   "id": "sarf:234",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "المؤنث",
+   "en": "Feminine noun",
+   "parent": {
+    "ar": "المذكر والمؤنث",
+    "en": "Nouns by gender"
+   },
+   "beneath": [
+    "True and figurative feminine nouns",
+    "Feminine nouns by form and meaning",
+    "Signs of the feminine"
+   ],
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "sarf:235",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المؤنث الحقيقي والمجازي",
+   "en": "True and figurative feminine nouns",
+   "parent": {
+    "ar": "المؤنث",
+    "en": "Feminine noun"
+   },
+   "beneath": [
+    "True feminine",
+    "Figurative feminine"
+   ],
+   "question_en": "The feminine by real vs figurative",
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "sarf:238",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المؤنث اللفظي والمعنوي",
+   "en": "Feminine nouns by form and meaning",
+   "parent": {
+    "ar": "المؤنث",
+    "en": "Feminine noun"
+   },
+   "beneath": [
+    "Formal feminine",
+    "Semantic feminine",
+    "Feminine in form and meaning"
+   ],
+   "question_en": "The feminine by marker and meaning",
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "sarf:246",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "المؤنث بلا علامة (التاء المقدرة)",
+   "en": "Feminine without a sign (implied tāʾ)",
+   "parent": {
+    "ar": "علامات التأنيث",
+    "en": "Signs of the feminine"
+   },
+   "beneath": [],
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "sarf:247",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أواخر الأسماء",
+   "en": "Nouns by ending",
+   "parent": {
+    "ar": "تصريف الأسماء",
+    "en": "Noun morphology"
+   },
+   "beneath": [
+    "Sound-ending noun",
+    "Quasi-sound-ending noun",
+    "Shortened noun",
+    "Extended noun",
+    "Defective noun"
+   ],
+   "question_en": "The noun by its ending",
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "sarf:251",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المقصور القياسي والسماعي",
+   "en": "Shortened nouns by regularity",
+   "parent": {
+    "ar": "الاسم المقصور",
+    "en": "Shortened noun"
+   },
+   "beneath": [
+    "Regular shortened noun",
+    "Attested shortened noun"
+   ],
+   "question_en": "The maqṣūr by regularity",
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "sarf:436",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "ألف المقصور باعتبار أصلها",
+   "en": "Origin of the shortened noun's alif",
+   "parent": {
+    "ar": "الاسم المقصور",
+    "en": "Shortened noun"
+   },
+   "beneath": [
+    "Changed from wāw",
+    "Changed from yāʾ",
+    "Added for the feminine",
+    "Added for ilḥāq"
+   ],
+   "question_en": "Alif of the maqṣūr by origin",
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "sarf:255",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الممدود القياسي والسماعي",
+   "en": "Extended nouns by regularity",
+   "parent": {
+    "ar": "الاسم الممدود",
+    "en": "Extended noun"
+   },
+   "beneath": [
+    "Regular extended noun",
+    "Attested extended noun"
+   ],
+   "question_en": "The mamdūd by regularity",
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "sarf:258",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أصل همزة الممدود",
+   "en": "Origin of the extended noun's hamza",
+   "parent": {
+    "ar": "الاسم الممدود",
+    "en": "Extended noun"
+   },
+   "beneath": [
+    "Radical hamza",
+    "Feminine hamza",
+    "Hamza changed from a radical",
+    "Ilḥāq hamza"
+   ],
+   "question_en": "The hamza of the mamdūd by its origin",
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "sarf:264",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المفرد والمثنى والجمع",
+   "en": "Nouns by number",
+   "parent": {
+    "ar": "تصريف الأسماء",
+    "en": "Noun morphology"
+   },
+   "beneath": [
+    "Singular",
+    "Dual",
+    "Plural"
+   ],
+   "question_en": "The noun by number",
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "sarf:273",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "جمع السلامة وجمع التكسير",
+   "en": "Sound and broken plurals",
+   "parent": {
+    "ar": "الجمع",
+    "en": "Plural"
+   },
+   "beneath": [
+    "Sound plural",
+    "Broken plural"
+   ],
+   "question_en": "The plural by whether the singular's form is kept",
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "sarf:275",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "جمعا السلامة",
+   "en": "Sound plurals by gender",
+   "parent": {
+    "ar": "جمع السلامة (جمع التصحيح)",
+    "en": "Sound plural"
+   },
+   "beneath": [
+    "Sound masculine plural",
+    "Sound feminine plural"
+   ],
+   "question_en": "The sound plural by gender",
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "sarf:279",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "جموع القلة والكثرة",
+   "en": "Broken plurals of paucity and multitude",
+   "parent": {
+    "ar": "جمع التكسير",
+    "en": "Broken plural"
+   },
+   "beneath": [
+    "Plurals of paucity",
+    "Plurals of multitude"
+   ],
+   "question_en": "The broken plural by paucity and multitude",
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "sarf:283",
+   "outline": "morphology",
+   "type": "list",
+   "ar": "أوزان جمع الكثرة دون منتهى الجموع",
+   "en": "Patterns short of the ultimate plural",
+   "parent": {
+    "ar": "أوزان جموع الكثرة",
+    "en": "Patterns of the plurals of multitude"
+   },
+   "beneath": [],
+   "members": [
+    "fuʿl",
+    "fuʿul",
+    "fuʿal",
+    "fiʿal",
+    "fuʿala",
+    "faʿala",
+    "faʿlā",
+    "fiʿala"
+   ],
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "sarf:285",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "التغيير الظاهر والمقدر",
+   "en": "Apparent and implied change in broken plurals",
+   "parent": {
+    "ar": "جمع التكسير",
+    "en": "Broken plural"
+   },
+   "beneath": [
+    "Apparent change",
+    "Implied change"
+   ],
+   "question_en": "The broken plural by the kind of change",
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "sarf:288",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المكبر والمصغر",
+   "en": "Nouns by diminution",
+   "parent": {
+    "ar": "تصريف الأسماء",
+    "en": "Noun morphology"
+   },
+   "beneath": [
+    "Undiminished noun",
+    "Diminutive noun"
+   ],
+   "question_en": "The noun by diminution",
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "sarf:291",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أبنية المصغر",
+   "en": "Patterns of the diminutive",
+   "parent": {
+    "ar": "المصغَّر (التصغير)",
+    "en": "Diminutive noun"
+   },
+   "beneath": [
+    "fuʿayl",
+    "fuʿayʿil",
+    "fuʿayʿīl"
+   ],
+   "question_en": "The diminutive patterns by the noun's number of letters",
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "sarf:295",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "التصغير القياسي والشاذ",
+   "en": "Diminutives by regularity",
+   "parent": {
+    "ar": "المصغَّر (التصغير)",
+    "en": "Diminutive noun"
+   },
+   "beneath": [
+    "Regular diminutive",
+    "Diminutive by apocopation",
+    "Irregular diminutives"
+   ],
+   "question_en": "The diminutive by regularity",
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "sarf:299",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "المنسوب والمنسوب إليه",
+   "en": "The relative adjective and its base",
+   "parent": {
+    "ar": "تصريف الأسماء",
+    "en": "Noun morphology"
+   },
+   "beneath": [
+    "Base of the relative adjective",
+    "Relative adjective"
+   ],
+   "question_en": "The noun by relation (nisba)",
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "sarf:304",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "تغير المنسوب إليه",
+   "en": "Changed and unchanged bases of the relative adjective",
+   "parent": {
+    "ar": "النسب بياء النسب",
+    "en": "Relative adjective with the yāʾ of relation"
+   },
+   "beneath": [
+    "Bases left unchanged",
+    "Bases changed"
+   ],
+   "question_en": "The base by whether it changes in the nisba",
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "sarf:313",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "فَعِيلة وفُعَيْلة",
+   "en": "faʿīla and fuʿayla",
+   "parent": {
+    "ar": "أحكام النسب",
+    "en": "Rules of the relative adjective"
+   },
+   "beneath": [],
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "sarf:314",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "الثنائي والمحذوف اللام",
+   "en": "Biliterals and nouns with an elided third radical",
+   "parent": {
+    "ar": "أحكام النسب",
+    "en": "Rules of the relative adjective"
+   },
+   "beneath": [],
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "sarf:316",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "المثنى والجمع",
+   "en": "Dual and plural",
+   "parent": {
+    "ar": "أحكام النسب",
+    "en": "Rules of the relative adjective"
+   },
+   "beneath": [],
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "sarf:319",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "تغيير الحروف والنطق",
+   "en": "Changes to the letters and to pronunciation",
+   "parent": {
+    "ar": "تغييرات الكلمة لغير معنى",
+    "en": "Changes to the word not for a meaning"
+   },
+   "beneath": [
+    "Changes to the letters",
+    "Pronunciation phenomena"
+   ],
+   "question_en": "Changes to the word by where the change falls",
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "sarf:321",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أنواع تغيير الحروف",
+   "en": "Kinds of letter change",
+   "parent": {
+    "ar": "تغيير الحروف",
+    "en": "Changes to the letters"
+   },
+   "beneath": [
+    "Weak-letter change",
+    "Letter substitution",
+    "Assimilation",
+    "Lightening of the hamza",
+    "Elision"
+   ],
+   "question_en": "Change of the letters by its kind (the books' chapters)",
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "sarf:328",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "إعلال الفاء والعين واللام",
+   "en": "Weak-letter change by which radical is weak",
+   "parent": {
+    "ar": "الإعلال",
+    "en": "Weak-letter change"
+   },
+   "beneath": [
+    "Weak-letter change in the first radical",
+    "Weak-letter change in the second radical",
+    "Weak-letter change in the third radical",
+    "Weak-letter change with more than one weak radical"
+   ],
+   "question_en": "Iʿlāl by the position of the weak radical",
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "sarf:331",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "إعلال عين الفعل والاسم",
+   "en": "Second-radical change in verbs and nouns",
+   "parent": {
+    "ar": "إعلال العين",
+    "en": "Weak-letter change in the second radical"
+   },
+   "beneath": [
+    "Second-radical change in the verb",
+    "Second-radical change in a noun matching or modelled on a verb",
+    "Second radical kept in a noun neither matching nor modelled on a verb"
+   ],
+   "question_en": "Alteration of the ʿayn by the kind of word and whether it runs on the verb",
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "sarf:338",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "إبدال الصحيح والمعتل",
+   "en": "Substitution of sound and weak letters",
+   "parent": {
+    "ar": "الإبدال",
+    "en": "Letter substitution"
+   },
+   "beneath": [
+    "Sound letter for sound letter",
+    "Sound letter for weak letter",
+    "Weak letter for sound letter"
+   ],
+   "question_en": "Substitution by the soundness of the two letters",
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "sarf:344",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "حروف الإبدال",
+   "en": "Letters of substitution",
+   "parent": {
+    "ar": "الإبدال لغير الإدغام",
+    "en": "Substitution not for assimilation"
+   },
+   "beneath": [
+    "Hamza as substitute",
+    "Alif as substitute",
+    "Yāʾ as substitute",
+    "Wāw as substitute",
+    "Mīm as substitute",
+    "Nūn as substitute"
+   ],
+   "question_en": "Substitution by the substitute letter (the letters of هدأت موطيا)",
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "sarf:357",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "إدغام المثلين والمتقاربين",
+   "en": "Assimilation of identical and proximate letters",
+   "parent": {
+    "ar": "الإدغام",
+    "en": "Assimilation"
+   },
+   "beneath": [
+    "Assimilation of identical letters",
+    "Assimilation of proximate letters"
+   ],
+   "question_en": "Assimilation by the two letters",
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "sarf:362",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "الإخفاء (إخفاء الحركة)",
+   "en": "Concealment of the vowel",
+   "parent": {
+    "ar": "ما يجري على المثلين",
+    "en": "Treatment of identical letters"
+   },
+   "beneath": [],
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "sarf:364",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "مواضع إدغام المتقاربين",
+   "en": "Where proximate letters assimilate",
+   "parent": {
+    "ar": "إدغام المتقاربين",
+    "en": "Assimilation of proximate letters"
+   },
+   "beneath": [
+    "Assimilation of quiescent nūn and nunation",
+    "Assimilation of the lām of the article",
+    "Assimilation of the tāʾ of Form VIII",
+    "Assimilation of the other proximate letters"
+   ],
+   "question_en": "Assimilation of proximate letters by the letter assimilated",
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "sarf:369",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "أحكام الإدغام",
+   "en": "Obligatory, optional and prohibited assimilation",
+   "parent": {
+    "ar": "الإدغام",
+    "en": "Assimilation"
+   },
+   "beneath": [
+    "Obligatory assimilation",
+    "Optional assimilation",
+    "Prohibited assimilation"
+   ],
+   "question_en": "Assimilation by its ruling",
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "sarf:373",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "الإدغام الصغير والكبير",
+   "en": "Minor and major assimilation",
+   "parent": {
+    "ar": "الإدغام",
+    "en": "Assimilation"
+   },
+   "beneath": [
+    "Minor assimilation",
+    "Major assimilation"
+   ],
+   "question_en": "Assimilation by whether the first letter was quiescent",
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "sarf:377",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "وجوه تخفيف الهمزة",
+   "en": "Ways of lightening the hamza",
+   "parent": {
+    "ar": "تخفيف الهمزة",
+    "en": "Lightening of the hamza"
+   },
+   "beneath": [
+    "Lightening by substitution",
+    "Lightening by elision",
+    "Lightening by softening"
+   ],
+   "question_en": "Lightening of the hamza by its method",
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "sarf:381",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "اجتماع الهمزتين",
+   "en": "Two hamzas meeting in one word or in two",
+   "parent": {
+    "ar": "تخفيف الهمزة",
+    "en": "Lightening of the hamza"
+   },
+   "beneath": [
+    "Two hamzas in one word",
+    "Two hamzas in two words"
+   ],
+   "question_en": "Two hamzas by where they meet",
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "sarf:390",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "العوض عن المحذوف",
+   "en": "Elision with and without compensation",
+   "parent": {
+    "ar": "الحذف",
+    "en": "Elision"
+   },
+   "beneath": [
+    "Uncompensated elision",
+    "Compensated elision"
+   ],
+   "question_en": "Deletion by whether the deleted letter is compensated",
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "sarf:394",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "عوارض النطق",
+   "en": "Kinds of pronunciation phenomena",
+   "parent": {
+    "ar": "ما يعرض للكلمة في النطق",
+    "en": "Pronunciation phenomena"
+   },
+   "beneath": [
+    "imāla",
+    "Meeting of two quiescents",
+    "Beginning the word (hamza of connection)",
+    "Pause"
+   ],
+   "question_en": "The pronunciation phenomenon by its kind",
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "sarf:400",
+   "outline": "morphology",
+   "type": "axis",
+   "ar": "حكم التقاء الساكنين",
+   "en": "When two quiescents may and may not meet",
+   "parent": {
+    "ar": "التقاء الساكنين",
+    "en": "Meeting of two quiescents"
+   },
+   "beneath": [
+    "Tolerated meeting",
+    "Meeting that must be resolved"
+   ],
+   "question_en": "Two quiescents by whether the meeting is tolerated",
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "sarf:401",
+   "outline": "morphology",
+   "type": "kind",
+   "ar": "المغتفر منه (التقاء الساكنين على حده)",
+   "en": "Tolerated meeting",
+   "parent": {
+    "ar": "حكم التقاء الساكنين",
+    "en": "When two quiescents may and may not meet"
+   },
+   "beneath": [],
+   "i": 40
+  }
+ ]
+}

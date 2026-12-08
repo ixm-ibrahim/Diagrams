@@ -1,0 +1,43 @@
+{
+ "unit": "i-064",
+ "ok": true,
+ "reason": "All seven moves are supported by the definitions. The two lifts rest on rulings whose own wording names both kinds (والملحقِ به / وما لحق به). The merge joins two accounts of one process in one case (the plural annexed to the first-person yāʾ in the nominative: wāw becomes yāʾ, the ḍamma before it becomes kasra) that differ only in one giving the reason and the other the assimilation step; no exception, disagreement or extra condition separates them. The four pushes carry the conditions and the three formation rules to the genuine plural: each is framed on what is pluralized with this plural (كل ما يجمع هذا الجمع / ما يُراد جمعه هذا الجمع / يجمعان جمعا سالما), which the appended words by the division's own criterion are not, and the sound-ending rule's 'without change' is even false of أرَضون، سنون، بنون. The seven stays are right: the five listed dialect entries and the wāw-to-yāʾ rule hold for both kinds (the dialects ruling says وما لحق به; بنيّ, from the appended بنون, is the owner's own example), and the transferred-name ruling's wording (صيغة المثنى أو الجمع السالم علما) settles neither kind. The sorter's dependency note is well taken and worth passing to the user: a plural form used as a proper name (زيدون) is neither a plural that meets the conditions nor one of the listed appended words, and some books count ما سمي به among the appended, so that ruling's final home depends on whether the map adds a 'plural / named with its form' split. Nothing missed.",
+ "moves": [
+  {
+   "ruling": "حذف-نون-عند-اضافه",
+   "ok": true,
+   "reason": "Lift supported by the ruling's own wording, which names both kinds outright: تُحْذَفُ النون من جمع المذكر السالم والملحقِ به عند الإضافة (the nūn is dropped from the sound masculine plural and from what is appended to it). True of every kind of the division by its words, not merely by inference; the appended kind carries no restatement to merge, and the owner's page already states it."
+  },
+  {
+   "ruling": "لغات-جمع-مذكر-سالم",
+   "ok": true,
+   "reason": "Lift supported by the wording: للعرب خمس لغات في جمع المذكر السالم وما لحق به (five dialects in the plural and in what is appended to it) holds for both kinds by its own words. The five listed- rulings already on the owner (wāw/yāʾ declension; invariable wāw with implied vowels; invariable wāw with overt vowels on a nunated or a non-nunated nūn; invariable yāʾ with a vowelled nunated nūn) are exactly the five dialects this ruling counts, so the summary belongs beside its members."
+  },
+  {
+   "ruling": "جمع-مذكر-سالم-مضاف-الي-ياء-متكلم",
+   "ok": true,
+   "reason": "Merge into قلب-واو-جمع-ياء supported: both definitions describe the same process in the same case, the plural annexed to the first-person yāʾ in the nominative. Owner: تقلب واو الجمع ياء ثم تدغم ... وإن كان قبلها ضمة قلبت كسرة, examples بنيّ ومسلميّ; kind: الأصل زيدوي ... فقلبت الواو ياء ثم قلبت الضمة كسرة لتصح الياء فصار زيديّ. Same two changes, same outcome; the kind's entry adds only the reason (wāw and yāʾ meet, the first quiescent) and the owner's only the assimilation step, so this is one ruling in two books' words, not a general statement beside a detailed one. The kept entry's example بنيّ (from the appended بنون) shows it sits rightly on the owner. The reason should survive the fold, as the sorter says."
+  },
+  {
+   "ruling": "شروط-جمع-مذكر-سالم",
+   "ok": true,
+   "reason": "Push to irab:51 supported: the definition lays its conditions on كل ما يجمع هذا الجمع (everything pluralized with this plural): no feminine tāʾ, male, rational, then a non-compound proper noun or an adjective that takes tāʾ or denotes comparison. The appended kind is, by the division's criterion and its own page, what is declined like the plural without meeting these conditions (عشرون and أولو have no singular, سنة has the tāʾ, أهل is neither proper noun nor adjective), so the ruling is false of that kind and true of the genuine kind alone. The pointer flag does not bar the push."
+  },
+  {
+   "ruling": "جمع-صحيح-اخر-وشبهه",
+   "ok": true,
+   "reason": "Push supported: a formation rule framed on المراد جمعه جمع المذكر السالم (a noun to be given this plural), which only a qualifying singular is; it says wāw-nūn or yāʾ-nūn is added بلا تغيير فيه. The appended words are not produced by pluralizing a qualifying singular, and several alter the singular (أرض → أرَضون, سنة → سنون, ابن → بنون), so 'without change' is not even incidentally true of them. Holds for the genuine kind only."
+  },
+  {
+   "ruling": "جمع-ممدود",
+   "ok": true,
+   "reason": "Push supported: same frame, إن كان ما يُراد جمعه هذا الجمع ممدودًا (a mamdūd noun to be given this plural, its hamza treated as in the dual). It is a rule for forming the genuine plural; no appended word is mamdūd and none is formed by rule, so for the appended kind it is at most vacuously true, which the unit's own rule discounts. Belongs with the conditions and the other formation rules on the genuine kind."
+  },
+  {
+   "ruling": "جمع-منقوص-مقصور-جمعا-سالما",
+   "ok": true,
+   "reason": "Push supported: المنقوص والمقصور يجمعان جمعا سالما بحذف آخرهما ... describes how a defective or shortened singular takes the sound plural (قاضون، مصطفون), which presupposes a singular that qualifies for it. No appended word is derived from a manqūṣ or maqṣūr singular, so the rule is about the genuine kind alone. The pointer flag does not bar the push."
+  }
+ ],
+ "missed": []
+}

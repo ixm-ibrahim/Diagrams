@@ -1,0 +1,13 @@
+{
+ "unit": "i-046",
+ "ok": true,
+ "reason": "The sorter's one move is supported and nothing was missed. The owner's only ruling, Alfiyya's chapter 'the shortened and the lengthened noun' (المقصور والممدود), is a noun-only topic: its name says nouns, its two listed kinds are المقصور and الممدود, which the books define as the declinable noun ending in a fixed alif or in a hamza after an added alif, and its full card sits in the ṣarf outline under 'the noun by its ending' (sarf:247), a classification of the noun. No imperfect verb is ever called maqṣūr or mamdūd (a verb ending in alif such as يخشى is 'weak-ending'), so the topic is false of the second kind and cannot stay on the declinable word; it goes down to the declinable noun (irab:5), which is also what the i-047 sorter's dependency note concluded. The two rulings left on the declinable imperfect verb (how the imperfect is formed from the perfect, and the prefixes أ ن ي ت) are about verbs alone and have no counterpart on the noun, so they stay. Note for the user: the apply log (applied.tsv) records this push as skipped because the ruling is a pointer; the check still finds the push correct.",
+ "moves": [
+  {
+   "ruling": "مقصور-ممدود",
+   "ok": true,
+   "reason": "Push to irab:5 is supported. The card carries no definition text, but its wording still settles it: the name is 'the shortened and the lengthened noun', its listed kinds are المقصور and الممدود, and in the ṣarf outline where it is shown in full it sits under 'the noun by its ending' (sarf:247). The books define both terms as a declinable noun (one ending in a fixed alif, one in a hamza after an added alif); an imperfect verb ending in alif (يخشى) is called weak-ending, never maqṣūr, and no verb is called mamdūd. So the topic holds for the declinable noun alone and not for the declinable imperfect verb, which is exactly a push."
+  }
+ ],
+ "missed": []
+}

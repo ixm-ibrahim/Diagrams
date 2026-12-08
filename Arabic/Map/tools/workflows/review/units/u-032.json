@@ -1,0 +1,710 @@
+{
+ "unit": "u-032",
+ "entries": [
+  {
+   "k": "node",
+   "id": "irab:251",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "الفعل الناسخ وغير الناسخ",
+   "en": "Abrogating and non-abrogating verbs",
+   "parent": {
+    "ar": "الأفعال العاملة",
+    "en": "Governing verbs"
+   },
+   "beneath": [
+    "Non-abrogating verb",
+    "Abrogating verb"
+   ],
+   "question_en": "Governing verbs by whether they abrogate the nominal sentence",
+   "i": 1
+  },
+  {
+   "k": "node",
+   "id": "irab:254",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أقسام الأفعال الناسخة",
+   "en": "Kinds of abrogating verb",
+   "parent": {
+    "ar": "الفعل الناسخ",
+    "en": "Abrogating verb"
+   },
+   "beneath": [
+    "Kāna and its sisters",
+    "Kāda and its sisters",
+    "Ẓanna and its sisters"
+   ],
+   "question_en": "Abrogating verbs by their effect",
+   "i": 2
+  },
+  {
+   "k": "node",
+   "id": "irab:256",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "كان التامة والناقصة",
+   "en": "Complete, incomplete and redundant kāna",
+   "parent": {
+    "ar": "كان وأخواتها",
+    "en": "Kāna and its sisters"
+   },
+   "beneath": [
+    "Incomplete kāna",
+    "Complete kāna",
+    "Redundant kāna"
+   ],
+   "question_en": "Kāna and its sisters by whether they need a predicate",
+   "i": 3
+  },
+  {
+   "k": "node",
+   "id": "irab:260",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "شروط العمل",
+   "en": "Conditions under which kāna's sisters govern",
+   "parent": {
+    "ar": "كان وأخواتها",
+    "en": "Kāna and its sisters"
+   },
+   "beneath": [
+    "Governing unconditionally",
+    "Preceded by negation or its like",
+    "Preceded by temporal mā"
+   ],
+   "question_en": "By the condition of their government",
+   "i": 4
+  },
+  {
+   "k": "node",
+   "id": "irab:262",
+   "outline": "inflection",
+   "type": "list",
+   "ar": "ما يعمل بشرط تقدم نفي أو شبهه",
+   "en": "Preceded by negation or its like",
+   "parent": {
+    "ar": "شروط العمل",
+    "en": "Conditions under which kāna's sisters govern"
+   },
+   "beneath": [],
+   "members": [
+    "zāla",
+    "bariḥa",
+    "fatiʾa",
+    "infakka"
+   ],
+   "i": 5
+  },
+  {
+   "k": "node",
+   "id": "irab:263",
+   "outline": "inflection",
+   "type": "list",
+   "ar": "ما يعمل بشرط تقدم ما المصدرية الظرفية",
+   "en": "Preceded by temporal mā",
+   "parent": {
+    "ar": "شروط العمل",
+    "en": "Conditions under which kāna's sisters govern"
+   },
+   "beneath": [],
+   "members": [
+    "dāma"
+   ],
+   "i": 6
+  },
+  {
+   "k": "node",
+   "id": "irab:265",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أفعال المقاربة والرجاء والشروع",
+   "en": "Verbs of approach, hope and beginning",
+   "parent": {
+    "ar": "كاد وأخواتها",
+    "en": "Kāda and its sisters"
+   },
+   "beneath": [
+    "Verbs of approach",
+    "Verbs of hope",
+    "Verbs of beginning"
+   ],
+   "question_en": "By their meaning",
+   "i": 7
+  },
+  {
+   "k": "node",
+   "id": "irab:270",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أفعال القلوب والتحويل",
+   "en": "Verbs of the heart and of transformation",
+   "parent": {
+    "ar": "ظن وأخواتها",
+    "en": "Ẓanna and its sisters"
+   },
+   "beneath": [
+    "Verbs of the heart",
+    "Verbs of transformation"
+   ],
+   "question_en": "By their meaning",
+   "i": 8
+  },
+  {
+   "k": "node",
+   "id": "irab:273",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "الإلغاء والتعليق",
+   "en": "Exercise, cancellation and suspension of government",
+   "parent": {
+    "ar": "ظن وأخواتها",
+    "en": "Ẓanna and its sisters"
+   },
+   "beneath": [
+    "Exercise of government",
+    "Cancellation",
+    "Suspension"
+   ],
+   "question_en": "By the state of their government",
+   "i": 9
+  },
+  {
+   "k": "node",
+   "id": "irab:277",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "المعلوم والمجهول",
+   "en": "Governing verbs by voice",
+   "parent": {
+    "ar": "الأفعال العاملة",
+    "en": "Governing verbs"
+   },
+   "beneath": [
+    "Active verb",
+    "Passive verb"
+   ],
+   "question_en": "Governing verbs by active or passive voice",
+   "i": 10
+  },
+  {
+   "k": "node",
+   "id": "irab:281",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "وجوه عمل الاسم",
+   "en": "Grounds on which a noun governs",
+   "parent": {
+    "ar": "الأسماء العاملة",
+    "en": "Governing nouns"
+   },
+   "beneath": [
+    "Verb-like noun",
+    "Annexed noun",
+    "Complete noun",
+    "Jussive conditional nouns",
+    "Subject"
+   ],
+   "question_en": "Governing nouns by the ground of their government",
+   "i": 11
+  },
+  {
+   "k": "node",
+   "id": "irab:283",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أنواع شبه الفعل",
+   "en": "Kinds of verb-like noun",
+   "parent": {
+    "ar": "ما يعمل عمل الفعل (شبه الفعل)",
+    "en": "Verb-like noun"
+   },
+   "beneath": [
+    "Government of the verbal interjection",
+    "Verbal noun and quasi-verbal noun",
+    "Active participle",
+    "Intensive forms",
+    "Passive participle",
+    "Verbal adjective"
+   ],
+   "question_en": "Verb-like governors by the kind of noun",
+   "i": 12
+  },
+  {
+   "k": "node",
+   "id": "irab:285",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "المصدر واسم المصدر",
+   "en": "Verbal noun and quasi-verbal noun",
+   "parent": {
+    "ar": "أنواع شبه الفعل",
+    "en": "Kinds of verb-like noun"
+   },
+   "beneath": [
+    "Verbal nouns: annexed, nunated or with the article"
+   ],
+   "i": 13
+  },
+  {
+   "k": "node",
+   "id": "irab:286",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أحوال المصدر العامل",
+   "en": "Verbal nouns: annexed, nunated or with the article",
+   "parent": {
+    "ar": "المصدر واسم المصدر",
+    "en": "Verbal noun and quasi-verbal noun"
+   },
+   "beneath": [
+    "Annexed verbal noun",
+    "Nunated verbal noun",
+    "Verbal noun with the article"
+   ],
+   "question_en": "The governing maṣdar by its state: annexed, nunated, or with al",
+   "i": 14
+  },
+  {
+   "k": "node",
+   "id": "irab:291",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "اقتران اسم الفاعل بأل",
+   "en": "Active participles with and without the article",
+   "parent": {
+    "ar": "اسم الفاعل",
+    "en": "Active participle"
+   },
+   "beneath": [
+    "Active participle with the article",
+    "Active participle without the article"
+   ],
+   "question_en": "The governing participle: with or without al",
+   "i": 15
+  },
+  {
+   "k": "node",
+   "id": "irab:352",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "الظرف والجار والمجرور المعتمدان",
+   "en": "Supported adverb and prepositional phrase",
+   "parent": {
+    "ar": "أنواع شبه الفعل",
+    "en": "Kinds of verb-like noun"
+   },
+   "beneath": [],
+   "i": 16
+  },
+  {
+   "k": "node",
+   "id": "irab:299",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "الإضافة المعنوية واللفظية",
+   "en": "Semantic and formal annexation",
+   "parent": {
+    "ar": "المضاف (الإضافة)",
+    "en": "Annexed noun"
+   },
+   "beneath": [
+    "Semantic annexation",
+    "Formal annexation"
+   ],
+   "question_en": "Annexation by whether it defines or specifies",
+   "i": 17
+  },
+  {
+   "k": "node",
+   "id": "irab:306",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أقسام العامل المعنوي",
+   "en": "Kinds of abstract governor",
+   "parent": {
+    "ar": "العامل المعنوي",
+    "en": "Abstract governor"
+   },
+   "beneath": [
+    "Inception",
+    "Absence of a subjunctive or jussive governor"
+   ],
+   "question_en": "Abstract governor by what it raises",
+   "i": 18
+  },
+  {
+   "k": "node",
+   "id": "irab:310",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "المعمول بالأصالة والتبعية",
+   "en": "Elements governed directly or by following",
+   "parent": {
+    "ar": "المعمول (المتأثر)",
+    "en": "Governed element"
+   },
+   "beneath": [
+    "Governed directly",
+    "Governed by following"
+   ],
+   "question_en": "Governed elements by direct or mediated government",
+   "i": 19
+  },
+  {
+   "k": "node",
+   "id": "irab:312",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أحوال العامل",
+   "en": "Elided, competing and preoccupied governors",
+   "parent": {
+    "ar": "المعمول بالأصالة",
+    "en": "Governed directly"
+   },
+   "beneath": [
+    "With its governor elided",
+    "Contested element",
+    "Noun with a preoccupied governor"
+   ],
+   "question_en": "Directly governed elements by the state of their governor",
+   "i": 20
+  },
+  {
+   "k": "node",
+   "id": "irab:317",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أنواع التوابع",
+   "en": "The five kinds of follower",
+   "parent": {
+    "ar": "المعمول بالتبعية (التوابع)",
+    "en": "Governed by following"
+   },
+   "beneath": [
+    "Adjective",
+    "Emphasis",
+    "Explicative apposition",
+    "Coordination",
+    "Substitute"
+   ],
+   "question_en": "Followers by kind",
+   "i": 21
+  },
+  {
+   "k": "node",
+   "id": "irab:327",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أقسام العاطل",
+   "en": "Kinds of inert word",
+   "parent": {
+    "ar": "العاطل",
+    "en": "Inert word"
+   },
+   "beneath": [
+    "Non-governing particles",
+    "Nunation and its kinds"
+   ],
+   "question_en": "Inert elements by kind",
+   "i": 22
+  },
+  {
+   "k": "node",
+   "id": "irab:329",
+   "outline": "inflection",
+   "type": "list",
+   "ar": "التنوين (أنواعه)",
+   "en": "Nunation and its kinds",
+   "parent": {
+    "ar": "أقسام العاطل",
+    "en": "Kinds of inert word"
+   },
+   "beneath": [],
+   "members": [
+    "tanwīn of full declinability",
+    "tanwīn of indefiniteness",
+    "tanwīn of compensation",
+    "tanwīn of correspondence",
+    "tanwīn of chanting",
+    "the other heard tanwīns"
+   ],
+   "i": 23
+  },
+  {
+   "k": "node",
+   "id": "irab:396",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "الجملة",
+   "en": "The sentence",
+   "parent": {
+    "ar": "المفرد والجملة",
+    "en": "Inflection of words and of sentences"
+   },
+   "beneath": [
+    "Sentences with and without a syntactic position"
+   ],
+   "i": 24
+  },
+  {
+   "k": "node",
+   "id": "irab:330",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "إعراب الجمل",
+   "en": "Sentences with and without a syntactic position",
+   "parent": {
+    "ar": "الجملة",
+    "en": "The sentence"
+   },
+   "beneath": [
+    "Sentences with a syntactic position",
+    "Sentences with no syntactic position"
+   ],
+   "question_en": "Sentences by syntactic position",
+   "i": 25
+  },
+  {
+   "k": "node",
+   "id": "irab:332",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "مواقع الجملة من الإعراب",
+   "en": "Syntactic positions a sentence can fill",
+   "parent": {
+    "ar": "الجمل التي لها محل من الإعراب",
+    "en": "Sentences with a syntactic position"
+   },
+   "beneath": [
+    "As predicate",
+    "As circumstantial accusative",
+    "As direct object",
+    "As second term of annexation",
+    "As adjective",
+    "As apodosis of a jussive condition joined by fāʾ or idhā"
+   ],
+   "question_en": "Positioned sentences by the position they fill",
+   "i": 26
+  },
+  {
+   "k": "node",
+   "id": "irab:333",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "الواقعة خبراً",
+   "en": "As predicate",
+   "parent": {
+    "ar": "مواقع الجملة من الإعراب",
+    "en": "Syntactic positions a sentence can fill"
+   },
+   "beneath": [],
+   "i": 27
+  },
+  {
+   "k": "node",
+   "id": "irab:334",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "الواقعة حالاً",
+   "en": "As circumstantial accusative",
+   "parent": {
+    "ar": "مواقع الجملة من الإعراب",
+    "en": "Syntactic positions a sentence can fill"
+   },
+   "beneath": [],
+   "i": 28
+  },
+  {
+   "k": "node",
+   "id": "irab:335",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "الواقعة مفعولاً به",
+   "en": "As direct object",
+   "parent": {
+    "ar": "مواقع الجملة من الإعراب",
+    "en": "Syntactic positions a sentence can fill"
+   },
+   "beneath": [],
+   "i": 29
+  },
+  {
+   "k": "node",
+   "id": "irab:336",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "الواقعة مضافاً إليها",
+   "en": "As second term of annexation",
+   "parent": {
+    "ar": "مواقع الجملة من الإعراب",
+    "en": "Syntactic positions a sentence can fill"
+   },
+   "beneath": [],
+   "i": 30
+  },
+  {
+   "k": "node",
+   "id": "irab:337",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "الواقعة صفةً",
+   "en": "As adjective",
+   "parent": {
+    "ar": "مواقع الجملة من الإعراب",
+    "en": "Syntactic positions a sentence can fill"
+   },
+   "beneath": [],
+   "i": 31
+  },
+  {
+   "k": "node",
+   "id": "irab:338",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "الواقعة جواباً لشرط جازم مقرونة بالفاء أو إذا",
+   "en": "As apodosis of a jussive condition joined by fāʾ or idhā",
+   "parent": {
+    "ar": "مواقع الجملة من الإعراب",
+    "en": "Syntactic positions a sentence can fill"
+   },
+   "beneath": [],
+   "i": 32
+  },
+  {
+   "k": "node",
+   "id": "irab:339",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "التابعة لجملة لها محل أو لمفرد",
+   "en": "Following a positioned sentence or a single word",
+   "parent": {
+    "ar": "مواقع الجملة من الإعراب",
+    "en": "Syntactic positions a sentence can fill"
+   },
+   "beneath": [],
+   "i": 33
+  },
+  {
+   "k": "node",
+   "id": "irab:341",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "أنواع الجمل بلا محل",
+   "en": "Kinds of sentence with no syntactic position",
+   "parent": {
+    "ar": "الجمل التي لا محل لها من الإعراب",
+    "en": "Sentences with no syntactic position"
+   },
+   "beneath": [
+    "Initial sentence",
+    "Resumptive sentence",
+    "Parenthetical sentence",
+    "Explanatory sentence",
+    "Relative clause",
+    "Answer to the oath"
+   ],
+   "question_en": "Unpositioned sentences by kind",
+   "i": 34
+  },
+  {
+   "k": "node",
+   "id": "irab:348",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "جواب الشرط غير الجازم، أو الجازم غير المقترن بالفاء أو إذا",
+   "en": "Apodosis of a non-jussive condition, or of a jussive one not joined by fāʾ or idhā",
+   "parent": {
+    "ar": "أنواع الجمل بلا محل",
+    "en": "Kinds of sentence with no syntactic position"
+   },
+   "beneath": [],
+   "i": 35
+  },
+  {
+   "k": "node",
+   "id": "irab:349",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "التابعة لجملة لا محل لها",
+   "en": "Following an unpositioned sentence",
+   "parent": {
+    "ar": "أنواع الجمل بلا محل",
+    "en": "Kinds of sentence with no syntactic position"
+   },
+   "beneath": [],
+   "i": 36
+  },
+  {
+   "k": "node",
+   "id": "irab:108",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "المرفوعات",
+   "en": "Positions of the nominative",
+   "parent": {
+    "ar": "الرفع",
+    "en": "Nominative"
+   },
+   "beneath": [
+    "Agent",
+    "Deputy agent",
+    "Subject",
+    "Predicate",
+    "Nominatives of the abrogators",
+    "Imperfect in the indicative"
+   ],
+   "question_en": "Nominative by the position that takes it (al-marfūʿāt)",
+   "i": 37
+  },
+  {
+   "k": "node",
+   "id": "irab:114",
+   "outline": "inflection",
+   "type": "axis",
+   "ar": "مرفوع كل ناسخ",
+   "en": "The nominative of each abrogator",
+   "parent": {
+    "ar": "مرفوعات النواسخ",
+    "en": "Nominatives of the abrogators"
+   },
+   "beneath": [
+    "Noun of kāna and its sisters",
+    "Noun of kāda and its sisters",
+    "Noun of the laysa-like particles",
+    "Predicate of inna and its sisters",
+    "Predicate of lā of generic negation"
+   ],
+   "question_en": "Nominatives of the abrogators by which abrogator governs them",
+   "i": 38
+  },
+  {
+   "k": "node",
+   "id": "irab:115",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "اسم كان وأخواتها",
+   "en": "Noun of kāna and its sisters",
+   "parent": {
+    "ar": "مرفوع كل ناسخ",
+    "en": "The nominative of each abrogator"
+   },
+   "beneath": [],
+   "i": 39
+  },
+  {
+   "k": "node",
+   "id": "irab:116",
+   "outline": "inflection",
+   "type": "kind",
+   "ar": "اسم كاد وأخواتها",
+   "en": "Noun of kāda and its sisters",
+   "parent": {
+    "ar": "مرفوع كل ناسخ",
+    "en": "The nominative of each abrogator"
+   },
+   "beneath": [],
+   "i": 40
+  }
+ ]
+}

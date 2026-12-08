@@ -1,0 +1,13 @@
+{
+ "unit": "i-005",
+ "ok": false,
+ "reason": "The sorter's one move is refuted: listed-مفاعيل is not a stray name of the Objects kind but جامع الدروس's point that the ḥāl may come from any of the objects (its owner), a part of the ḥāl's own topic; it stays on irab:153. The 44 stays are right: the owner carries no rulings, so nothing can be merged into it or pushed down from it; the only rulings worded alike on two kinds ('the ḥāl takes naṣb', 'the tamyīz takes naṣb') are two of five, only trivially true of accusative complements, and the specifier's version is also about its governor; 'may be deleted because it is a فضلة' is the owner's defining property and comes bound to ḥāl-only exceptions; the comparison of ḥāl and tamyīz is about both and cannot go to either; nothing on irab:177 is about another kind, it is about the assimilated adjective's governed word in all three endings. No lift, merge, push or move was missed. The sorter's dependency notes stand.",
+ "moves": [
+  {
+   "ruling": "listed-مفاعيل",
+   "ok": false,
+   "reason": "Not supported. In the unit this entry has only its short name, 'Objects', and no definition, so its wording settles nothing and the check's default (not ok) applies. The concept's own record settles it the other way: data/tree.json names it 'The objects (maf'ul bihi and the other maf'uls) as owner of the hal', from جامع الدروس (book 3284), and data/hung.json keeps its disputed point, 'من المفاعيل كلها على الأصح لا من المفعول به وحده' (the ḥāl may come from any of the objects on the sounder view, not from the direct object alone), placed on the ḥāl card as a part beside 'ḥāl from the agent' and 'ḥāl from the direct object' with the note that the objects as owners of the ḥāl belong to the discussion of صاحب الحال. It is a point about the ḥāl's owner, like 'Indefinite owner of the circumstantial accusative' and 'Deletion of the subject of the circumstantial accusative' on the same card, and says nothing about the objects as accusative complements, so it is not about irab:126; there it would only repeat the node's own name, which the sorter itself expects to be dropped later. STAY on irab:153. Its short English name is what misled the sort; the fuller name already in english_alts.json ('The objects ... as owner of the hal') would prevent this."
+  }
+ ],
+ "missed": []
+}

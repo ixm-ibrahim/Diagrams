@@ -1,0 +1,48 @@
+{
+ "unit": "i-063",
+ "ok": true,
+ "reason": "All eight moves are pushes of the owner's formation rulings to the true dual (irab:47), and each is carried by its own wording. Seven of them describe the act of تثنية applied to a base word (its conditions, what cannot undergo it, and how it goes for a compound, a plural, a sound-final or defective base, a mamdūd, and a noun missing its last radical). The true dual's page defines it as what denotes two by adding alif-nūn or yāʾ-nūn to its end, i.e. the product of that act; the appended list is defined as words declined like the dual without being a true dual, so they are not its product, and the conditions in شروط-تثنيه (must have a singular, not compound) are the very ones اثنان and كلا fail. The eighth (plural in place of the dual) is a usage rule, but its mechanism, a noun's own plural standing in for its own dual, exists only for a noun with a singular, dual and plural, which no appended word has. The two stays are right: one names المثنى وملحقاته, the other states a property اثنان/اثنتان share. The pushes do not rest on the bare word المثنى, which is also the parent's short name; they rest on the content. The sorter's dependency notes stand, with one imprecision: كلا and كلتا are always annexed, but to an overt noun as well as to a pronoun, and are declined like the dual only in the latter case; no move turns on it. Kinds carry no rulings, so no lift or merge was possible and none was missed.",
+ "moves": [
+  {
+   "ruling": "شروط-تثنيه",
+   "ok": true,
+   "reason": "Wording: لإمكان تثنية اللفظ وجمعه شروط, conditions for a word to be MADE dual. The true dual's page is the product of that act (two denoted by adding alif-nūn / yāʾ-nūn to the end); the appended words are by their page not true duals and are not formed from a base. The listed conditions (الإفراد, عدم التركيب, اتفاق اللفظ) are exactly what اثنان (no singular of its own form) and كلا (singular in form) fail, so the ruling is false of irab:48, not merely silent about it. Push to irab:47 holds."
+  },
+  {
+   "ruling": "ما-لا-يثني-من-كلمات",
+   "ok": true,
+   "reason": "Wording: لا يثنى المركب... ولا المثنى ولا الجمع ولا ما لا ثاني له, a list of bases that cannot undergo تثنية. It bounds the formation of the true dual and says nothing that holds of the closed list of appended words, which are not formed from any base. Push holds."
+  },
+  {
+   "ruling": "تثنيه-مركب",
+   "ok": true,
+   "reason": "Wording: إذا أريد تثنية المركب الإضافي يثنى جزؤه الأول... جئت قبلهما بكلمة ذوا, a recipe for forming a dual. Its products (عبدا الله; ذوا بعلبك, where ذوا is itself the dual of ذو) are true duals by the kind's definition; no appended word is produced this way. Push holds."
+  },
+  {
+   "ruling": "تثنيه-جمع",
+   "ok": true,
+   "reason": "Wording: قد يثنى الجمع على تأويل الجماعتين, forming a dual from a plural base by attaching the dual sign, on the sense of two groups. The product is a true dual; the ruling has no application to اثنان, كلا, كلتا. Push holds."
+  },
+  {
+   "ruling": "جمع-مكان-مثني",
+   "ok": true,
+   "reason": "The wording names only المثنى, which alone would not settle it (it is also the parent's short name), but the condition it states does: a plural put in place of a dual, when the two things are each joined to its companion (قلوبكما for قلباكما), needs a noun whose own plural can stand in for its own dual. Only a true dual belongs to such a noun; اثنان, اثنتان, كلا, كلتا have no plural of their lexeme, so the rule can never apply to the appended kind and would be false of it if inherited. Push holds."
+  },
+  {
+   "ruling": "تثنيه-صحيح-اخر-وشبهه-منقوص",
+   "ok": true,
+   "reason": "Wording: إذا ثنيت... ألحقت بآخره علامة التثنية بلا تغيير, attaching the dual sign to a base ending. That is the formation of a true dual and nothing else in this unit; the appended words have no base to which a sign is attached. Push holds."
+  },
+  {
+   "ruling": "تثنيه-ممدود",
+   "ok": true,
+   "reason": "Wording: يثنى الممدود بزيادة ألف ونون أو ياء ونون في آخره, which is the true dual's own definition (two by addition of alif-nūn / yāʾ-nūn at the end) applied to a mamdūd base, plus what happens to its hamza. No appended word is a mamdūd made dual. Push holds."
+  },
+  {
+   "ruling": "تثنيه-محذوف-اخر",
+   "ok": true,
+   "reason": "Wording: رُدّ إليه عند التثنية... يثنى على لفظه, whether a deleted radical returns when the base is made dual. A rule of forming a true dual from a base; the appended words have no base and no radical to restore. Push holds."
+  }
+ ],
+ "missed": []
+}

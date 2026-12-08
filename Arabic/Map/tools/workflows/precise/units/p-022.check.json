@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "id": "nahw:149",
+   "field": "division_en",
+   "ok": true,
+   "reason": "'contain' is the map's one English for تضمّن معنى: the glossary entry for المتضمن معنى الحرف ('Noun containing a particle's meaning') records that 'contains the meaning of' is the Alfiyya classes' and the translators' phrase (Lane: comprised, contained) and names 'carrying / carry' as the second English it dropped so that the construction has one word. The node this heading sits on is itself 'Noun containing a particle's meaning', the identical heading in the inflection outline (irab:79) is moved to 'Particle meaning contained' by p-004's check, and p-021 moves the parent axis to 'Containing a verb's or particle's meaning', so one notion is named one way across both outlines. One word swapped, the heading stays a noun phrase parallel to 'Meaning denoted' in this unit, no standard term or fixed name touched; 'carried' was the figure of speech the glossary removed, not an exact word, so this is not churn. The 'old' text matches the unit and the live spine.",
+   "better": ""
+  },
+  {
+   "id": "nahw:149",
+   "field": "question_en",
+   "ok": true,
+   "reason": "Same decision as the heading: 'carry' → 'contain' is the glossary's word for تضمّن and the verb its note says the question lines need; the statement keeps its '<nouns> by <criterion>' shape and now agrees with the heading, the criterion, the node name and the inflection outline's statement for the same division ('whose meaning the noun contains'). The ellipsis 'the particle they contain' (for 'the particle whose meaning they contain') is the Arabic statement's own (الحرف المتضمن) and stood in the old text; widening it would be more than the smallest change. The 'old' text matches the unit.",
+   "better": ""
+  },
+  {
+   "id": "nahw:149",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "The third place the same heading word appears; 'contained' for تضمّن as above, the enumeration 'interrogation, condition, or allusion to speech' untouched and exact (the three kinds Interrogative nouns, Conditional nouns, Allusive nouns for speech). One word swapped; the 'old' text matches the unit.",
+   "better": ""
+  },
+  {
+   "id": "nahw:114",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "The Arabic is صفة ثابتة, and the map's word for ثابت / لازم is 'permanent' everywhere: 'Permanent indeclinability' (البناء اللازم) and 'Permanent circumstantial accusative' (الحال الثابتة) in the glossary, 'Transient rather than permanent quality' in english.json, 'Adjective of permanent quality' among the alternatives, and this very kind's page ('Permanent quality'); it is also the standard English for what the assimilated adjective denotes (Wright I §232: a permanent quality as against a transient state). 'lasting' was the one everyday word in an otherwise exact enumeration. One word swapped, the four-item list and its order kept, no standard term touched; the 'old' text matches the unit.",
+   "better": ""
+  }
+ ],
+ "missed": [
+  {
+   "id": "nahw:114",
+   "field": "question_en",
+   "old": "Governing derivatives by kind",
+   "new": "Governing derivatives by the meaning denoted",
+   "why": "'by kind' only gestures at the sort key (every classification sorts into kinds); the English statement is meant to name the criterion, which is the ruling p-004's check applied to 'Indeclinable verb by its type' → 'by its tense'. This row already names its criterion twice, in the heading 'Meaning denoted' and the criterion 'by what the descriptive denotes: the doer, the done-to, a permanent quality, or a superiority', so the statement names the one notion the way the row does. The Arabic statement (باعتبار نوعه) is untouched; the statement keeps its '<nouns> by <criterion>' shape beside 'Nouns by derivation' and 'Derivatives by government'. The sibling statement 'Non-governing derivatives by kind' (nahw:128, same heading 'Meaning denoted') lies outside this unit and should move the same way when its unit is reviewed."
+  }
+ ],
+ "note": "Re-read every English field of the six classifications (nahw:145, 149, 110, 112, 114, 117) after judging the proposal. Kept as exact: 'Nouns of sound' and its heading 'Purpose' (user-reviewed criterion-form heading), 'by what they are used for' and 'by use' (ما وضع له; the two kinds are two uses, as the node's page and the books say, so 'use' is the notion, not a gesture), 'addressing the non-rational' (ما لا يعقل) and 'imitating a sound' (حكاية); 'Interrogative nouns', 'Conditional nouns', 'Allusive nouns for speech' (glossary; their plural number is the user's open question, not a precision matter); 'Derivation', 'by whether the noun is derived from a verb', 'Non-derived noun', 'Derived noun'; 'Governing power' (the capacity to govern, العمل, with the statement 'by government' exact) and 'governs like its verb' ('like' is a comparison, as its verb does, not 'such as'); 'Meaning denoted', 'the descriptive', 'the done-to', 'a superiority' (the map's terms) and the four standard kinds (Active participle, Passive participle, Assimilated adjective, Elative); 'Intensification', 'by whether the form intensifies' (names المبالغة), 'Plain active participle' and 'Intensive forms' (both glossary terms: اسم الفاعل المجرد عن المبالغة and صيغ المبالغة, Wright's term, so 'Plain' is not the everyday word here and 'Bare' is reserved for المجرد in the augmentation sense). 'Article and annexation' appears only as the Elative's division; its classification is outside this unit. Nothing in this unit is named 'Case and mood' or 'Inflectional state', so the user's late question about 'signs of inflection' does not act on p-022."
+}

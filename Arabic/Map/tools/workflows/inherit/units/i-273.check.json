@@ -1,0 +1,18 @@
+{
+ "unit": "i-273",
+ "ok": false,
+ "reason": "One of the sorter's two lifts stands and one does not. The lift of تنوين الترنم to Word is supported by the card's own words (it says the chanting nunation attaches to nouns, verbs and particles). The lift of التنوين الغالي is not: its card names no part of speech, only a position (the restricted rhyme, beyond the metre); the sorter's case comes from pairing it with ترنم and from what the books say elsewhere, not from the card, so by the default it stays on Noun until the card carries the books' statement that it is not specific to the noun. The 35 stays are right: no ruling is repeated on every kind; no kind ruling restates a Word ruling (Noun patterns and Verb patterns are the detail beneath Word's general 'Word patterns' and 'Augmented word', a general statement and a detailed one, not the same ruling); no Word ruling belongs to one kind alone (the two hamza rulings cover nouns, verbs and the article al; 'Augmented word' holds for nouns and verbs, two kinds, so there is nothing to push it to); no kind ruling is about another kind (the three compensation nunations attach to إذ, كل and جوار, all nouns; the Verb's listed jussive particles and the Particle's governing particles are the same fact seen from each side, and the Verb card has no wording to move on). The sorter's dependency notes are sound. Two further notes for the user, both for other units: 'Complete verbs' on Verb holds only for the complete kind of the verb's complete/deficient split (كان and its sisters mark the time without the event), so it is a push-down candidate for the Verb unit like the jussive particles; and on Particle, 'Governing particles' and 'Governing particle' (one book each, four cases each) read as one ruling in two books' words, a within-node duplicate that this check's moves do not cover.",
+ "moves": [
+  {
+   "ruling": "تنوين-ترنم",
+   "ok": true,
+   "reason": "Supported by the wording alone. The card says 'وتنوين الترنُّم متصل بالاسم والفعل والحروف': the chanting nunation attaches to the noun, the verb and the particles, which is exactly the lift test (stated on one kind, true of all three by its own words). It is not a trivial truth: it is the reason the books leave this nunation out of the noun's signs. No Verb or Particle card restates it, so the Noun card is the one kept and there is nothing to merge. One consequence for the user: the other kinds of nunation (the three compensations, الغالي, الضرورة, الشاذ, الحكاية) stay on Noun, so the family of nunations is now split between Word and Noun; that is the principle working, not a fault, but the Noun page's nunation list is no longer the whole family."
+  },
+  {
+   "ruling": "تنوين-غالي",
+   "ok": false,
+   "reason": "Not settled by the wording, so not ok by default. The card says only 'اللاحق للقوافي المقيدة زيادة على الوزن، ومن ثم سمي غاليا': it names a position (a restricted rhyme, in excess of the metre), not a part of speech, and unlike ترنم it never says it attaches to verbs or particles. The sorter's two grounds are outside the card: that it is ترنم's pair, and that the books group the two as the nunations not specific to the noun. The second is probably true of the books, and if so the ruling does belong on Word beside ترنم; but the check asks whether the definition supports the lift, and it does not. It stays on Noun unless the card's definition is extended with the books' statement that it is not peculiar to the noun, after which the lift would stand on wording."
+  }
+ ],
+ "missed": []
+}

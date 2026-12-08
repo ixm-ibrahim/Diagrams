@@ -1,0 +1,41 @@
+{
+ "unit": "i-273",
+ "owner": "nahw:6",
+ "moves": [
+  {
+   "ruling": "تنوين-ترنم",
+   "from": "nahw:8",
+   "to": "nahw:6",
+   "action": "lift",
+   "same_as": "",
+   "why": "Kept; the skeptic confirms it. The card's own wording settles the lift: 'وتنوين الترنُّم متصل بالاسم والفعل والحروف', the chanting nunation attaches to the noun, the verb and the particles. That is the lift test exactly (stated on one kind, true of all three by its own words), and it is not a trivial truth: it is the reason the books leave this nunation out of the noun's signs. No Verb or Particle card restates it, so the Noun entry is the one kept and nothing merges into it."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The lift of التنوين الغالي (Excessive nunation) from Noun to Word is withdrawn: the skeptic is right. Its card says only that it attaches to restricted rhymes in excess of the metre (اللاحق للقوافي المقيدة زيادة على الوزن، ومن ثم سمي غاليا); that names a position in the verse, not a part of speech, and unlike الترنم it never says it attaches to verbs or particles. My grounds were its pairing with الترنم and the books' grouping of the two as the nunations not peculiar to the noun, which lies outside the card; by the rule that an unsettled wording leaves a ruling where it is, it stays on Noun. If the card's definition is extended with the books' statement (the Alfiyya commentaries make it when explaining why neither الترنم nor الغالي counts as a sign of the noun), the lift would stand on wording and it would join الترنم on Word. Until then the family of nunations is split: الترنم on Word, the other seven (the three compensations, الغالي، الضرورة، الشاذ، الحكاية) on Noun. That is the principle working, but the Noun page's list of nunations is no longer the whole family."
+  },
+  {
+   "note": "Most of the Noun's inflection rulings presuppose Word's other classification, declinable / indeclinable (it sits on Word as the ruling 'Declinable and indeclinable words'). 'Inflection of the noun' (three cases), 'Genitive' (kasra, or yāʾ / fatḥa in its place), 'Accusative nouns', 'Genitive nouns' and 'Causes of diptote status' hold only for the declinable noun, and the 'Diminutive' starts its rule from 'the fully declinable' (المتمكن). An indeclinable noun (هذا، الذي، أين) has no case ending, so these rulings would belong beneath the declinable kind of that classification, the inflection outline's axis as the Noun page itself says, rather than on Noun as a whole."
+  },
+  {
+   "note": "'Accusative nouns' and 'Genitive nouns' are lists of sentence functions (direct object, circumstantial, predicate of كان, noun of إن, the follower of an accusative; the annexed-to). They cut the noun by Word's second classification, the place it takes in predication (pillar / complement / follower / tool), not by part of speech: they belong with the sentence-function nodes and only point back to Noun."
+  },
+  {
+   "note": "The Verb's 'Jussive particles' (listed there as a sign of the verb, with no wording of its own) and the Particle's 'Governing particles' ('those governing the imperfect') both presuppose the verb's own division by time: only the imperfect takes a jussive particle; the perfect and the imperative never do. They are the same fact seen from each side, and the Verb card has no wording to move on, so both stay here; on the Verb side it is a ruling of the imperfect kind alone, for the Verb unit to push down."
+  },
+  {
+   "note": "'Complete verbs' (الأفعال التامة: the verb indicates the event and the time together) on Verb holds only for the complete kind of the verb's own complete / deficient split: كان and its sisters mark the time without the event. Within this unit it stays on Verb (its contrast is a kind of verb, not a part of speech), but for the Verb unit it is a push-down candidate like the jussive particles."
+  },
+  {
+   "note": "'Augmented word' on Word speaks of augmentation beyond the radicals فاء، عين، لام, which only nouns and verbs have; a particle has no radicals. It holds for two of the three kinds, so there is no single kind to push it to and it stays on Word, but a student should read it as not applying to particles. 'Noun patterns' and 'Verb patterns' beneath it are the detail of that general statement, not restatements of it, so they stay on their kinds."
+  },
+  {
+   "note": "'Letter' (حرف المبنى) on Particle is not a ruling about the particle but the contrast term for the homonym حرف: the letter of the alphabet ('what belongs to the structure of the word') against the particle of meaning. Its wording mentions 'the word', but that does not make it a Word ruling; it stays on Particle as a disambiguation."
+  },
+  {
+   "note": "On Particle, 'Governing particles' (الحروف العاملة: two sections, those governing the noun and those governing the imperfect; four cases) and 'Governing particle' (الحرف العامل: what produces inflection at the end of other words; four cases) read as one ruling in two books' words, and 'Non-governing particles' and 'Idle particle' (هل، هلا، نعم، لولا) are the same pair for the other side. These are duplicates within one node, which this check's moves (lift, merge into the parent, push, move to a sibling) do not cover; they are for a within-node pass."
+  }
+ ],
+ "stays": 36
+}

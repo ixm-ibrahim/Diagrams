@@ -1,0 +1,71 @@
+{
+ "unit": "p-029",
+ "verdicts": [
+  {
+   "id": "nahw:271",
+   "field": "question_en",
+   "ok": false,
+   "reason": "The swap 'Predicate' → 'Predicate terms' is right and stands: the glossary fixes المسند as 'Predicate term' with the note that 'predicate' alone is الخبر, the very kind listed beneath (nahw:275), so 'Predicate by kind' sent the student to the wrong notion; the plural matches the sibling statements ('Predicates by form', p-028's proposed 'Subject terms by kind'). But the field still carries 'by kind', which fails the test: it names no criterion (every classification sorts into kinds), while the row's own heading 'Construction type' and criterion 'by the construction it occurs in' name it. This run has already ruled so for 'Vocatives by kind' → 'Vocatives by form and definiteness' (p-031, accepted, the heading's words) and 'Non-governing derivatives by kind' → 'by the meaning denoted' (p-023), whose skeptic asked for one decision over all the 'X by kind' statements; p-030 already says 'Direct objects by their construction' under the same heading 'Construction type'. One final text for the field, the heading's words, 'X by Y' shape kept, nothing fixed or standard touched. The sister statement in p-028 (nahw:255, proposed 'Subject terms by kind', heading 'Governing construction') should move in step: 'Subject terms by governing construction'.",
+   "better": "Predicate terms by construction type"
+  },
+  {
+   "id": "nahw:276",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "شبه الجملة is fixed as 'quasi-sentence' and 'phrase' stays only inside 'prepositional phrase'; the old 'an adverbial / prepositional phrase' called the adverb (الظرف) a phrase and named the notion a second way against the kind beneath ('Quasi-sentence predicate'). The glossary's own gloss of quasi-sentence is 'a prepositional phrase or adverb', so the parenthesis is exact and keeps what the old wording told the student; 'a single word' is the fixed name for المفرد (الخبر المفرد) and 'a clause' matches 'Clausal predicate'. The sentence keeps its 'by whether … is X, Y, or Z' shape; no standard term is replaced.",
+   "better": ""
+  },
+  {
+   "id": "nahw:280",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'one' is a prop-word whose antecedent is clear, so the old line was not wrong, but naming the abrogator makes the criterion read exactly as the kind beneath ('Predicate of an abrogator', خبر الناسخ) and as the twin criterion of the subject (nahw:268, p-028 proposal: 'the noun of an abrogator'); this run has accepted the same swap for prop-word 'one' in p-021 (nahw:105), p-026 and p-027. 'bare of' (المجرد) rightly stays. Smallest change, shape kept.",
+   "better": ""
+  },
+  {
+   "id": "nahw:283",
+   "field": "division_en",
+   "ok": true,
+   "reason": "The Arabic criterion is باعتبار نسبتها إلى الفعل أو الجملة and criterion_en already says 'by their relation to the verb or sentence'; 'Meaning added to the sentence' was an invented sort key that echoes الفضلة's definition (تتميم معنى الجملة) rather than the criterion, so the student could not tell from the card how the kinds are sorted. The new heading uses the criterion's own words ('relation' is the map's word for نسبة here, as in the child heading 'Relation to the verb', nahw:285), stays a natural noun phrase, and is not a duplicate of the child's. The row heading 'en' shows the same string, so division_en is the right field to change (as p-010 decided for irab:326).",
+   "better": ""
+  },
+  {
+   "id": "nahw:283",
+   "field": "question_en",
+   "ok": false,
+   "reason": "'Complements' → 'Non-essential elements' is right and stands: the glossary fixes الفضلة as 'Non-essential element' and rejects 'complement' outright ('in English a complement is required', which the فضلة is precisely not), so the old statement told the student something a grammarian would call wrong, and the statement now names the node as the node is named; the sibling 'Pillars by side of predication' (p-028) keeps a word the page itself uses for العمدة, so the two still read in parallel. (p-027's criterion for nahw:252 still lists 'complement' for فضلة; the unifier should see the pair.) But the field still carries 'by kind', which names no criterion, while the row's heading (now 'Relation to the verb or sentence') and its criterion do; same test and same precedent as nahw:271 above. One final text for the field, the heading's words.",
+   "better": "Non-essential elements by relation to the verb or sentence"
+  },
+  {
+   "id": "nahw:285",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "'done with' in English reads first as the instrument (cut with a knife), which in Arabic is a prepositional phrase, not المفعول معه; مع is 'together with', the accompaniment that the kind 'Object of accompaniment' names (the noun after a wāw meaning مع), so the gloss now tells the student the right notion. One word added; the books' own glosses (ما فُعل، ما وقع عليه الفعل، ما فُعل لأجله، ما فُعل فيه) are untouched.",
+   "better": ""
+  },
+  {
+   "id": "nahw:288",
+   "field": "question_en",
+   "ok": true,
+   "reason": "The Arabic statement is المفعول به باعتبار الصراحة, the property explicitness, whose two values are the kinds ('Explicit direct object', 'Non-explicit direct object') and whose name is the row's own heading 'Explicitness'; 'by being explicit' named one value only. One word swapped, the 'X by Y' shape kept, parallel to 'Predicates by form'.",
+   "better": ""
+  },
+  {
+   "id": "nahw:288",
+   "field": "criterion_en",
+   "ok": true,
+   "reason": "The old second limb, 'governed through a preposition / a clause', said that an object is governed through a clause, which no grammarian would say, and left unsaid what the clause is. 3284 defines the non-explicit object as مجرور لفظا بحرف الجر, and its kinds in p-030 (nahw:290) are a clause read as a verbal noun, a clause read as a single word, or a prepositional phrase, so 'a noun governed by a preposition or a clause standing as object' is what the books mean and what the kind's own page says; 'explicit accusative noun' for الصريح (منصوب) is kept. The sentence keeps its 'by being X or Y' shape, and 'standing as object' binds to 'a clause', so the limbs parse cleanly.",
+   "better": ""
+  }
+ ],
+ "missed": [
+  {
+   "id": "nahw:285",
+   "field": "question_en",
+   "old": "Objects by kind",
+   "new": "Objects by relation to the verb",
+   "why": "'by kind' names no criterion (every classification sorts into kinds), so a student learns nothing from it, while the row's own heading 'Relation to the verb' and criterion 'by the noun's relation to the verb' (باعتبار نسبة الاسم إلى الفعل) name it. The same swap was accepted in p-031 ('Vocatives by kind' → 'Vocatives by form and definiteness') and asked for in p-023, and the two other 'by kind' statements of this unit (nahw:271, nahw:283) are given their heading's words in the verdicts above, so the unit is of one pattern. Same 'X by Y' shape; no standard term or fixed name touched."
+  }
+ ],
+ "note": "Read all six classifications and their kinds again. Left as exact: 'Predicate term', 'Construction type' (the map's heading in p-012 and p-030 too) and 'by the construction it occurs in', 'Verb as predicate term', 'Verbal interjection as predicate term' (glossary), 'Predicate', 'Form' / 'Predicates by form' (صورة), 'Single-word predicate', 'Clausal predicate', 'Quasi-sentence predicate', 'Presence of an abrogator', 'Predicates by whether an abrogator has entered' (دخول, as p-028 kept it), 'bare of', 'Predicate of the subject without an abrogator', 'Predicate of an abrogator', 'Non-essential element', the enumeration 'the objects, the circumstantial accusative, the specifier, the excepted, the vocative, the prepositional phrase' ('the excepted' is the grammarian's word for المستثنى), 'Object', 'Vocative', 'Circumstantial accusative', 'Specifier', 'Exception', 'Prepositional phrase', 'Relation to the verb', the books' glosses 'what was done', 'what it was done to', 'what it was done for', 'when/where it was done', 'Direct object', 'Absolute object', 'Object of purpose', 'Adverbial object (adverb of time or place)', 'Object of accompaniment', 'Explicitness', 'Explicit direct object', 'Non-explicit direct object'. The kinds' own divisions ('What is specified', 'Article and annexation', 'Form') belong to the units that hold those rows."
+}

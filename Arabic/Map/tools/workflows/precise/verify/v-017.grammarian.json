@@ -1,0 +1,97 @@
+{
+ "unit": "v-017",
+ "lens": "accuracy (grammarian)",
+ "verdicts": [
+  {
+   "id": "nahw:468",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "الإنشاء غير الطلبي is 'Non-request performative' in the glossary, and الطلب is 'Request'; 'demand' overstated it. The sort key is what the map's own Arabic criterion names (باعتبار الغرض: التعجب أو المدح والذم أو القسم) and what the row's heading says ('Speaker's purpose'); wonder, praise and blame, oath and the contract formulas are indeed told apart by what the speaker performs, so 'by the speaker's purpose' names the criterion accurately where 'by kind' named nothing."
+  },
+  {
+   "id": "nahw:535",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "غير الموجب in the books is ما فيه نفي أو شبه نفي, the quasi-negation being النهي والاستفهام (Ibn Hishām on the exception, Ibn Mālik on الابتداء بالنكرة); the Arabic criterion lists exactly النفي أو النهي أو الاستفهام. 'Quasi-negation' is the glossary's English for شبه النفي and the name of nahw:540, so the criterion now names the books' own grouping instead of gesturing at it."
+  },
+  {
+   "id": "nahw:537",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The row sorts by النفي أو شبه النفي, i.e. which of the two forms of non-affirmation the sentence carries; 'form of non-affirmation' is the row's own heading and names that sort key accurately. 'Carries' renders ما يشتمل عليه correctly."
+  },
+  {
+   "id": "nahw:537",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "شبه النفي = 'Quasi-negation' (glossary; the kind nahw:540 beneath this row). 'Negation proper or a quasi-negation' is exactly النفي أو شبه النفي; 'its like' named the notion only by resemblance."
+  },
+  {
+   "id": "nahw:590",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "The rule is the books' own: الجملة إن صح تأويلها بمفرد كان لها محل من الإعراب (Ibn Hishām, Mughnī). محل من الإعراب is the user-fixed 'Inflectional position', the name of the row and of both kinds; 'a position' alone could be read as a place in the word order, which the glossary records as a real misreading of مواقع الجملة."
+  },
+  {
+   "id": "nahw:541",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Ghalāyīnī's المركب البياني is كل كلمتين كانت ثانيتهما موضحة معنى الأولى; 'clarification' renders موضحة and matches the kind 'Clarifying compound', while 'explanation' is the map's word for التفسير and 'explicative' for عطف البيان, the one follower that is not among this compound's kinds. The عطفي relation is العطف / عطف النسق = 'Coordination' in the glossary; 'conjunction' is reserved for حرف العطف, the particle, so 'conjunction' named the particle where the Arabic names the relation. Annexation, mixing and numeral are unchanged and correct."
+  },
+  {
+   "id": "nahw:544",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The Arabic statement is الإضافة باعتبار كون المضاف وصفا عاملا, and that is the books' criterion for الإضافة اللفظية (Ibn Mālik: وإن يشابه المضاف يفعل وصفا; the commentaries: اسم فاعل أو اسم مفعول أو صفة مشبهة مضافا إلى معموله). الوصف is 'Adjective' in the glossary (participle or verbal adjective), so 'governing adjective' names the notion exactly; 'nature' named no property."
+  },
+  {
+   "id": "nahw:544",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "معمولها is the glossary's 'Governed word' (المعمول). In the books the false annexation is the وصف annexed to its معمول, the doer or object it would govern (ضارب زيد = ضارب زيدا); 'complement' names a different notion in English grammar and the glossary rejects it, so 'governed word' is the accurate term and the old wording was the less exact one."
+  },
+  {
+   "id": "sarf:1",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "8667 (al-Mumtiʿ) divides التصريف into جعل الكلمة على صيغ مختلفة لضروب من المعاني and تغيير الكلمة عن أصلها من غير أن يكون ذلك دلالة على معنى طارئ; the map's criterion_ar states it as لمعنى طارئ أو لغير معنى. 'For a cause other than meaning' is that second division as the criterion beneath already words it; 'for the sake of the letters' was a figure the book does not use. Same shape, exact phrase."
+  },
+  {
+   "id": "sarf:5",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "مخرجا وصفة: المخرج is the point of articulation (the sixteen مخارج of Sībawayhi, as the card of The Arabic letters already says), not articulation in general, which would also cover the manner that صفة names; 'point of articulation' is the exact term and the name of the kind sarf:37. 'Attribute' for صفة stays accurate here."
+  },
+  {
+   "id": "sarf:13",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "مواضع زيادة كل حرف in 8667 and 22391 are the positions in the word (initial, medial, final, with so many certain radicals) in which each letter is judged augmentative, which is what the kinds' pages state ('initial with three certain radicals', 'except initially'); 'positions' is the exact word and the map's rendering of مواضع elsewhere (مواضع الضمير). 'Proceed letter by letter' states what يذكران ... كل حرف على حدة says."
+  },
+  {
+   "id": "sarf:25",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "Checked against 8667 heading 34: الزيادة للإمكان is defined there as همزة الوصل, زيدت ليُتوصَّل بها إلى النطق بالساكن, and the hāʾ added in pause to one-letter verbs (قِهْ), so what is made possible is pronunciation; 'form' named nothing. لبيان الحركة is the pausal hāʾ (and the alif of أنا) making the vowel evident, which 'make a vowel evident' states exactly. لتكثير الكلمة is the alif of قبعثرى and the nūn of كنهبل, added only to increase the word's letters; 'enlarge the word' says that and no longer reads like المد ('for lengthening'), a different purpose two items earlier. All three new phrases name what the book defines."
+  },
+  {
+   "id": "sarf:35",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "المخرج is the point of articulation, not articulation itself; الصفة here is صفات الحروف, whose decided English is 'Characteristics of the letters' (glossary, the kind sarf:38 beneath this row), so the statement names each of the three مباحث by its own name: point of articulation, characteristic, original or secondary (التفرع)."
+  },
+  {
+   "id": "sarf:35",
+   "field": "criterion_en",
+   "verdict": "keep",
+   "reason": "صفته = the letter's characteristic, the glossary's term for صفات الحروف and the name of the kind beneath; one word changed, the notion unchanged and accurate."
+  },
+  {
+   "id": "sarf:40",
+   "field": "question_en",
+   "verdict": "keep",
+   "reason": "The scale represents what befalls the weighed word: an additional letter by its own letter, a deleted letter by its deletion from the scale (قُل = فُل), the tāʾ of افتعل by tāʾ even when changed, metathesis by reordering (عَفَل); 'represents' states that relation exactly, as the page of the node does."
+  }
+ ],
+ "note": "No change in this unit says what the books do not say; all fifteen are kept. Two follow-ups outside the changed fields: (1) sarf:25 now says 'to make a vowel evident' and 'to enlarge the word', but the member list of sarf:28 (data/hung.json) and data/english.json still name the same purposes 'to show the vowel' / 'Augmentation to show a vowel' and 'to lengthen the word' / 'Augmentation to lengthen the word', so one notion carries two Englishes until they follow; and the page of sarf:28 describes الزيادة للإمكان as 'the alif of the lengthened noun that makes a rhyme possible', which 8667 does not say: its examples under heading 34 are همزة الوصل and the pausal hāʾ of one-letter verbs (the rhyme alif is ألف الإطلاق, a different matter). (2) sarf:5's criterion and the page of sarf:35 still say 'attribute' for صفة where sarf:35's statement and criterion now say 'characteristic'; both words are accurate, so this is consistency, not accuracy."
+}

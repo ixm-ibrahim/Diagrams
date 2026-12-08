@@ -1,0 +1,48 @@
+{
+ "unit": "i-172",
+ "owner": "nahw:160",
+ "moves": [
+  {
+   "ruling": "صوغ-فعل-للمفعول",
+   "from": "nahw:167",
+   "to": "nahw:160",
+   "action": "lift",
+   "same_as": "",
+   "why": "Kept; the skeptic agreed. Its own wording is general: passivizing any verb takes away one of the objects it was transitive to before (صوغ الفعل للمفعول يجعله قاصرا عن مفعول كان متعديا إليه قبل الصوغ), and the causative hamza does the reverse (أما دخول همزة النقل على الفعل فبالعكس); the three-object verb enters only with فـ as the worked example (فالمتعدي إلى ثلاثة صار متعديا إلى اثنين). It holds non-trivially of each kind: the singly transitive loses its only object to the agent's place (ضُرب زيدٌ), the doubly keeps one, the triply keeps two, and the hamza raises each count by one. So it belongs on the transitive verb, the highest node in this unit. Not merged into نصب-فعل-متعدي-مفعوله, which is about the object's case (accusative, or nominative when it stands for the agent), not about how many objects survive the passive."
+  },
+  {
+   "ruling": "همزه-نقل",
+   "from": "nahw:167",
+   "to": "nahw:160",
+   "action": "lift",
+   "same_as": "",
+   "why": "Kept; the skeptic agreed. By its wording it names every kind of this division as input or product (لازم → متعديا إلى واحد → إلى اثنين → إلى ثلاثة) and states one mechanism for all of them (تصير ما كان فاعلا مفعولا). Nothing in it is special to the three-object verb, which appears only as the last product, so it is true of every kind and belongs on the transitive verb. Kept as its own ruling beside the owner's تعديه-فعل-بالهمز-تضعيف rather than merged into it: that ruling covers hamza and doubling of the triliteral and stops at two objects, while this one covers the hamza alone, names the mechanism (subject becomes object) and reaches three; a general statement and a detailed one are not the same ruling."
+  },
+  {
+   "ruling": "اري-واعلم-منقولتان-من-متعدي-لواحد",
+   "from": "nahw:167",
+   "to": "nahw:163",
+   "action": "move",
+   "same_as": "",
+   "why": "Added; the skeptic is right. By its wording this is a rule of two-object verbs: when أرى and أعلم come from single-object bases (رأى 'to see', علم 'to know a thing') they take two objects (تعدتا لاثنين) and their objects follow the rules of كسا's objects (وحكمهما حكم مفعولي كسا): omissible with or without evidence, no ilghāʾ or taʿlīq. Everything it states is true of a doubly transitive verb of the أعطى/كسا family and of no triply transitive verb; left on the three-object kind it reads as a ruling of a verb it is not about. The doubly transitive page (nahw:163) already houses the أعطى/كسا family and lists علّم, the doubled counterpart of this very case (from single-object علم), so the hamza counterpart belongs beside it. I had kept it as a boundary marker of the three-object kind (it says when أرى and أعلم fall out of that kind), but under the user's principle a ruling sits where it is true of what lies beneath, and the three-object page's own description (أعلم وأرى and what carries their meaning, that is, the cognitive ones) still marks that boundary without it. No ruling of nahw:163 is in this unit for it to merge into, so it moves as its own entry."
+  }
+ ],
+ "dependencies": [
+  {
+   "note": "The triply transitive kind's rulings presuppose a classification of the transitive verb by whether its transitivity is original or transferred by the hamza (منقول بالهمزة): the first object is defined as 'the one that was the subject before the hamza entered' (مفعول-اول), the kind is limited to أعلم and أرى transferred from the cognitive علم and رأى (نقل-اخوات-راي-وعلم-قلبيه-بالهمزه, and the moved اري-واعلم-منقولتان-من-متعدي-لواحد), and the two lifted rulings count objects by that transfer. If the transitive verb were also divided by original versus hamza-transferred transitivity, the triply transitive kind would sit wholly beneath the transferred kind."
+  },
+  {
+   "note": "The triply transitive's second and third objects are defined through the division beneath the sibling kind Doubly transitive (nahw:163): مفعول-ثاني, مفعول-ثالث and الغاء-تعليق-في-باب-اعلم-واري give them exactly what the two objects of the ظن family have (originally subject and predicate, ilghāʾ and taʿlīq, omission of one or both with evidence), and the moved اري-واعلم-منقولتان-من-متعدي-لواحد sends the non-cognitive أرى and أعلم to the كسا/أعطى family. So the triply transitive kind reads as the hamza-derived extension of the ظن family, and the division 'by number of objects' is not independent of nahw:163's division by the origin of its two objects (مبتدأ وخبر or not). Within nahw:163 the moved ruling belongs with the أعطى/كسا family (ما ليس أصل مفعوليه مبتدأ وخبرا); if that family has its own node beneath nahw:163, the ruling should settle there."
+  },
+  {
+   "note": "Outside this unit: the owner's تعديه-فعل-بالهمز-تضعيف and اسباب-لزوم-فعل-متعدي, and the two rulings lifted here, all describe crossing between intransitive and transitive (an intransitive verb becoming transitive, a transitive verb becoming intransitive). By their wording they are rulings of the verb under its division by transitivity rather than of the transitive verb alone, so the unit for that division should consider lifting them once more."
+  },
+  {
+   "note": "From the skeptic, agreed: the part مفعول-اول is defined as 'the one that was the subject before the hamza entered', and نقل-اخوات-راي-وعلم-قلبيه-بالهمزه speaks of transfer by the hamza only, yet the kind's own member list includes نبّأ، خبّر، حدّث, which reach three objects by doubling (or by being carried onto the meaning of أعلم and أرى), not by the hamza. So these two rulings presuppose a division of the triply transitive by the means of transfer (hamza or doubling), or their wording needs 'hamza or doubling'. Not a move; a note for the user."
+  },
+  {
+   "note": "From the skeptic, agreed: the parts مفعول-ثاني and مفعول-ثالث carry one identical definition that summarises الغاء-تعليق-في-باب-اعلم-واري and حذف-ثاني-ثالث-اختصارا. All sit on the same node, so nothing moves under this check, but the user may prefer the two parts to point at those rulings rather than repeat them."
+  }
+ ],
+ "stays": 11
+}
