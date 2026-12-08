@@ -1,3 +1,12 @@
+## 0. Summary
+
+Deduction is sound because it preserves its premises' truth - but it doesn't actually generate truth itself, only working with previously established truth.
+
+As a result, the truth mechanism is fundamentally adeductive, meaning a form of reasoning that isn't deduction is what actually generates/identifies truth. And because all information begins with awareness, the truth mechanism's purpose is to translate awareness into statements that are true or false.
+
+Truth can't be known without first understanding what a statement actually means - and once we get that understanding, it can then be somehow assessed as a "true" or "false" statement. This exposes two things: meaningfulness (the occurrence of understanding) is a prerequisite for truth, and that the truth mechanism is composed of two parts: a process that turns awareness into understanding, and a process that turns understandings into truth.
+
+
 ## 1. Motivation
 
 Deduction is heavily advertised as the standard for any legitimate reasoning - often being presented as the solution against faith, in which the former is reasoning based on real evidence (where you have peace of heart that the conclusion will be sound) and the latter is based on hopes and feelings (where any peace of heart is really only blissful ignorance and rejection of proper reason). And this seems intuitive: faith is generally understood as blindly believing in something that can't be seen (and so the odds of being wrong about it are massive), whereas deduction guarantees that a resulting conclusion can't be false if the premises are true together (and so here the belief is based on objective evidence). Unfortunately, however, this advertised narrative breaks down once we investigate what deduction truly is.
@@ -173,113 +182,197 @@ With this in place, our next lead is investigating the truth mechanism: how does
 
 ## 3. Distinguishing the mechanisms that derive truth
 
-<outline of section 3 (working title: "Distinguishing the mechanisms within the truth mechanism"). The section divides the truth mechanism into two mechanisms, with a meaningful concept between them. Entries 1-3 are drafted below as 3.1, and entries 4-6 as 3.2.
-
-  1. Statements about what we haven't directly seen (or tasted) are already understood, without knowing whether or not they are true. (the old project: "Suppose someone points to something you can't see")
-  2. So understanding what a statement means doesn't, by itself, establish it as "true" or "false" - while establishing it first requires understanding it. (the old project: "understanding a claim does not itself establish its truth"; 2.3: "awareness of what the statement means")
-  3. One understood statement is then established as "true", as "false", or not at all (the box opened on a square, on a triangle, or left closed), so what is understood gets a name of its own: a meaningful concept. (your words: "meaningful concepts"; the tables of 1.2)
-  4. A meaningful concept is formed from the awareness we do have, and only then assessed to be true or false: two transitions, each with its own mechanism - the concept mechanism and the assessment mechanism. (the old project: "one produces meaningful concepts, and the other assesses their truth"; 2.1: any form of reasoning has a mechanism)
-  5. The constraints of the new parts, and then the formula: {adeductive}, {meaningful, unassessed}, {adeductive, truth-generating}. (the old project: *o* --[*c_m*]--> *c* --[*a_m*]--> *d_a*)
-  6. Turn: the question of how the truth mechanism works divides into two, the question of 1.3 goes under the assessment mechanism, and the next lead is the concept mechanism. (the old project: T2 and T3, and its section 5)
->
-
-### 3.1. Understanding a statement before establishing it as "true" or "false" <I actually think section 3 can just be its own section, without individual headers, unless we add more to it before section 4>
-
-How then does the truth mechanism convert awareness into true (or false) conclusions? Consider the following statements being told to us, before we make the observations ourselves:
+How then does the truth mechanism convert observations into true (or false) conclusions? Consider the following statements being told to us, before we make the observations ourselves:
 
   1. "The object in this box is a square."
   2. "The soup in this pot is salty."
   3. "The apple in this bag is green."
 
-Without being able to directly observe whether or not these statements are true, notice what we can still do:
+Without being able to directly observe whether or not these statements are true, we still:
 
   1. Understand what it means for the object in this box to be a square (without seeing inside the box)
   2. Understand what it means for the soup in this pot to be salty (without tasting the soup)
   3. Understand what it means for the apple in this bag to be green (without seeing inside the bag)
 
-Notice how each statement is already understood without being established as "true" or "false" - revealing that understanding is required before knowing whether something is true or false. Let's verify this by considering the opposite case, where we hear true statements without understanding what they mean:
+Notice how each statement is already understood without being established as "true" or "false" - revealing that understanding is required before knowing a thing's truth-value. Let's verify this by considering the opposite case, where we hear true statements without understanding what they mean:
 
-<3 examples of like profound phd-level true statements, maybe as complex phd-level versions of the above 3 statements to maintain the same thoughts>
+  1. "The symmetry group of a square is the dihedral group of order 8."
+  2. "The salt dissolved in a salty soup lowers the chemical potential of its water."
+  3. "The skin of a green apple gets its green from cyclic tetrapyrroles that chelate a magnesium ion."
 
-<explaining how we, as outside observers, know that they are true (or idk how to frame this, as we know it's true but most readers wouldn't understand what they are saying - maybe it's better to use statements we know are true but pretend like we don't understand - but then this will lose the effectiveness of the exercise), but without understanding what they mean, we can't actually know what is true or false to begin with>
+Each of these statements has been established as "true" by those educated in those topics, who do understand what it means. We, on the other hand, don't understand what is being said - preventing us from knowing for ourselves whether or not they are even true. Consider the following modifications of the above statements, making them false:
 
-<and then, testing what happens when we do know if the statements are true or false, how does that affect the initial understanding - using the first example above with the square>
+  1. "The symmetry group of a square is the dihedral group of order 6."
+  2. "The salt dissolved in a salty soup increases the chemical potential of its water."
+  3. "The skin of a green apple gets its green from cyclic tetrapyrroles that chelate an iron ion."
 
-  1. The box is opened and we directly see a square: the statement is understood as before, and is now established as "true"
-  2. The box is opened and we directly see a triangle: the statement is understood as before, and is now established as "false"
-  3. The box stays closed: the statement is understood as before, and is still not established as "true" or "false"
+Notice how we can't tell the difference between the false statements and the true ones - even if we are able to see these objects right in front of us. This confirms that, without understanding what a statement means, we can't actually know *what* is true or false to begin with.
 
-Notice how the statement is understood by us the same way in all three cases, regardless of its truth-value. <some transition that validates the earlier observation about understanding - and I would think that meaninfulness comes later, when we dive into the understanding mechanism. on that point, the ending of this section should expose that the truth mechanism requires the transition from observation to understanding (where one of the constraints of understanding is meaningfulness), which seamlessly allows us to question what happens between understanding and a true conclusion>
+What then happens to our initial understanding of a statement once we discover its truth-value? Let's test this with our first example, "The object in this box is a square", in three cases:
 
-<the following sections will need to be rewritten to follow the new direction>
+  1. The box is opened and we directly see a square (it is now "true")
+  2. The box is opened and we directly see a triangle (it is now "false")
+  3. The box stays closed (unknown whether "true" or "false")
 
-Where then does a meaningful concept come from? Notice that we have direct awareness of what "square" and "box" mean, but we do not directly see a square in this box - and likewise for the salty soup and the green apple. And since direct awareness must be the start of any reasoning towards truth, what each statement means had to be formed from the awareness we do have. And only once it is formed can it be assessed to be true or false (ie. established as "true" or "false"), as with the opened box.
+Notice how, by opening the box and seeing the object, we only establish the statement's truth-value: we still understand the statement the same way regardless. This confirms what the exercises above revealed: understanding a statement doesn't, by itself, establish it as "true" or "false" - but establishing it as "true" or "false" first requires understanding it.
 
-This means that there are two transitions between awareness and a true conclusion, one after the other - and as with any form of reasoning, each has its own mechanism. Let's call the first the *concept mechanism* (it forms a meaningful concept from awareness), and the second the *assessment mechanism* (it assesses that concept to be true or false). A concept that is assessed to be true is then the true conclusion of our formula.
+This also reveals that, once a statement is understood, the next step is somehow assessing that understanding - the outcome being a statement with a truth-value. And this covers the same space the truth mechanism does: if any reasoning towards truth starts from observations and turns them into statements with truth-values, then that is composed of two steps:
 
-What then are the constraints of these new parts? Based on the above, we already know:
+  1. First: turning those observations into understanding
+  2. Second: turning that understanding into a statement with a truth-value
 
-  1. A meaningful concept is not yet established as "true" or "false" (let's call this "unassessed")
-  2. The concept mechanism forms a concept that is still unassessed - so of the two mechanisms, only the assessment mechanism is truth-generating
-  3. Neither transition starts from premises that are already true, as a deduction must - so both mechanisms are adeductive
+Let's call this first half the "understanding mechanism", and the other half the "assessment mechanism". Substituting this for the truth mechanism, we now get:
 
-As such, we can now expand the truth mechanism into its two mechanisms, with the meaningful concept between them:
+                                                                     __________________________[truth mechanism]______________________________
+                                                                    |               {understanding-generating, truth-generating}              |
+                                                                    |                                                                         |
+                                                                    |                                                                         |
+  Reasoning Towards Truth =     observation ------[??? understanding mechanism]----------------> understanding --------------[??? assessment mechanism]-------> true conclusion
+                             {phenomenological}     {understanding-generating}     {meaningful, independent of truth-value}      {truth-generating}                 {true}
 
-  Reasoning Towards Truth =     awareness ----------[concept mechanism]----------> meaningful concept ----------[assessment mechanism]----------> true conclusion
-                    {adeductive, phenomenological}      {adeductive}            {meaningful, unassessed}    {adeductive, truth-generating}      {true, adeductive}
+Note that each of these still has the {adeductive} constraint, which is removed from this view for simplicity. Also note how we now have a clearer picture of what the truth mechanism does: it doesn't just generate truth, but understanding as well - with meaningfulness being a prerequisite for truth.
 
-With this in place, our question of how the truth mechanism works divides into two: how the concept mechanism forms meaningful concepts from awareness, and how the assessment mechanism assesses those concepts to be true or false. Note that our earlier question of what actually makes *anything* true (especially for truths that we can't see directly) now applies to the assessment mechanism, since only that mechanism is truth-generating. But a concept can't be assessed before it is formed, so our next lead is the concept mechanism: how does it work?
+With this in place, we have our next two leads: how does the understanding mechanism work, converting observations into understanding? And how does the assessment mechanism work, assigning truth-values to understanding? We'll start by investigating the understanding mechanism in the following section.
+
+
+## 4. From observations to understanding
+
+### 4.1. Observation without understanding
+
+How then do observations become understanding? Let's consider the same earlier three statements, but this time written without spaces and in both English and a language we don't know:
+
+       In Sanskrit                        In English
+       -----------------------------      ---------------------------
+    1. asyāṃpeṭikāyāṃvastucaturasram      theobjectinthisboxisasquare
+    2. asyāṃsthālyāṃyūṣolavaṇaḥ           thesoupinthispotissalty
+    3. asminsyūtesevaphalaṃharitam        theappleinthisbagisgreen
+
+Even though we can observe the letters in both sets of statements, we are only able to understand the English statements - revealing that observing something doesn't, by itself, establish understanding it. What then do the English lines have that the Sanskrit ones don't?
+
+Even though both sets of lines are a jumble of letters, the English can be split into distinct words ("the", "object", "in", "this", "box", etc.), while the Sanskrit remains a jumble. This suggests that understanding an observation has something to do with its parts coming apart - let's test this again but with a single line whose letters can be split apart differently:
+
+    theobjectisnowhere
+
+  1. Read as "the object is nowhere" (we understand that the object is absent)
+  2. Read as "the object is now here" (we understand that the object is present)
+  3. Read as "theobj ectisn owhere" (we understand nothing)
+
+Notice how the letters are the same in all three cases, yet our understanding changes by where one part ends and the next begins - indicating that understanding an observation requires telling its parts apart. Let's call what makes one thing different from another a "distinction".
+
+Also notice how making distinctions doesn't, by itself, establish understanding, since we still make them in statements that we don't understand:
+
+  1. With the Sanskrit: we can still distinguish each letter from the next
+  2. With "theobj ectisn owhere": we can still distinguish each jumble of letters from the next
+  3. With "The symmetry group of a square is the dihedral group of order 8" (or "order 6"): we can still distinguish the words in the sentence
+
+Putting all this together: observations are turned into distinctions (a distinction mechanism), and distinctions somehow get turned into understanding (a ??? mechanism, for now).Substituting this for the understanding mechanism, we now get:
+
+                                        _________________[understanding mechanism]_________________
+                                        |    {distinction-generating, understanding-generating}    |
+                                        |                                                          |
+                                        |                                                          |
+     observation -------[??? distinction mechanism]-----------> distinctions ------------------[??? mechanism]---------------------> understanding
+  {phenomenological}     {distinction-generating}     {independent of understanding}      {understanding-generating}   {meaningful, independent of truth-value}
+
+With this in place, we now have two leads inside the understanding mechanism: how does the distinction mechanism work, converting observations into distinctions? And how does the "???" mechanism work, converting distinctions into understanding? We'll start by investigating the distinction mechanism in the following section.
+
+### 4.2. From observations to distinctions
+
+With the Sanskrit lines, we had observations without understanding - let's see if we can also have an observation without distinctions, by trying to observe the first of those lines without the distinctions that we still make in it:
+
+    asyāṃpeṭikāyāṃvastucaturasram
+
+  1. Observe "a" and "ā" as the same shape (they remain different)
+  2. Observe any two letters next to each other as one letter (they remain apart)
+  3. Observe the line as no different from the page around it (it remains different)
+
+Notice how each distinction remains - revealing that what we want doesn't dictate whether these distinctions occur as we observe the line. Let's call what occurs regardless of what we want "involuntary".
+
+Also notice how we didn't find an observation of the line without distinctions: if the line weren't different from the page around it, there would be no line to observe at all. This reveals that observing the line does, by itself, establish distinctions (whereas it didn't, by itself, establish understanding). Let's call distinctions that observing something establishes by itself "direct".
+
+As such, the distinction mechanism can't be split the way the truth mechanism and the understanding mechanism were: there is no other part of reasoning towards truth for us to find between an observation and its direct distinctions. An explanation of how our eyes and brain tell "a" apart from "ā" doesn't give us such a part either: it can certainly explain the physics of how that occurs, but it still requires telling apart the things that it describes (an eye from a brain, one nerve from the next) beforehand - and we told the two letters apart without that explanation. This exposes direct distinctions as the most fundamental part of reasoning towards truth: they don't come before an observation, but with it. Adding "involuntary" to the distinction mechanism and "direct" to its distinctions, we now get:
+
+                                         _______________________[understanding mechanism]________________________
+                                        |           {distinction-generating, understanding-generating}           |
+                                        |                                                                        |
+                                        |                                                                        |
+     observation ------------[distinction mechanism]--------------------> distinctions -------------------[??? mechanism]-------------------> understanding
+  {phenomenological}  {distinction-generating, involuntary}  {direct, independent of understanding}  {understanding-generating}  {meaningful, independent of truth-value}
+
+With this in place, we're left with the second lead inside the understanding mechanism: how does the "???" mechanism work, converting distinctions into understanding? We'll investigate that in the following section.
+
+### 4.3. From distinctions to understanding
+
+How then does the "???" mechanism convert distinctions into understanding? We already know that making distinctions doesn't, by itself, establish understanding, since we still make them in statements that we don't understand. What then do the statements we understand have that these don't?
+
+Does a simulation then have to be of something that exists? Consider the following descriptions:
+
+  1. "A square that is the size of a city."
+  2. "A soup that is salty and blue."
+  3. "An apple that is green with blue stripes."
+
+Notice how we can still tell what we would observe with each one, without any such square, soup or apple existing - revealing that simulating something doesn't, by itself, establish that it exists. This is why we understood the statement about the box in the same way whether the box held a square or a triangle: the simulation is the same either way, and something else has to establish whether it matches what is actually there.
+
+Can any distinctions then be simulated together? Let's test this with the following descriptions, wanting the two distinctions in each to become one observation:
+
+  1. "A shape with exactly 3 sides and exactly 4 sides."
+  2. "A sip of soup that tastes only salty and only sweet."
+  3. "An apple that is green all over and red all over."
+
+Here, we can only:
+
+  1. Tell what we would observe with "exactly 3 sides" and "exactly 4 sides" individually (without the two becoming one shape)
+  2. Tell what we would observe with "only salty" and "only sweet" individually (without the two becoming one sip)
+  3. Tell what we would observe with "green all over" and "red all over" individually (without the two becoming one apple)
+
+Notice how the two distinctions in each description still don't become one observation, regardless of what we want - revealing that not all distinctions can be simulated together. Let's call distinctions that can be simulated together "coherent".
+
+Together, these exercises reveal that, once distinctions are found in observations, the next step is simulating the coherent ones together - the outcome being understanding. Let's then call the "???" mechanism the "simulation mechanism". Adding this to the formula, with "coherent" as a constraint of what that mechanism simulates together, we now get:
+
+                                          _________________________[understanding mechanism]___________________________
+                                         |             {distinction-generating, understanding-generating}              |
+                                         |                                                                             |
+                                         |                                                                             |
+     observation ------------[distinction mechanism]--------------------> distinctions ---------------------[simulation mechanism]--------------------> understanding
+  {phenomenological}  {distinction-generating, involuntary}  {direct, independent of understanding}  {understanding-generating, coherent}  {meaningful, independent of truth-value}
+
+Note how we now have a clearer picture of what the understanding mechanism does: it doesn't just generate understanding, but distinctions as well, with distinctions and coherence being prerequisites for meaningfulness.
+
+With both halves of the understanding mechanism in place, we're left with the second lead inside the truth mechanism: how does the assessment mechanism work, assigning truth-values to understanding? Or, in terms of what we just found: if a simulation is the same whether or not what it simulates exists, what makes one simulation true of reality, and another only imagined? We'll investigate that in the following section.
+
 
 <notes for later,add when appropriate:>
+Is this then only the case with words? Let's test this with an observation that has no words at all - a single line, in three cases:
+
+    1. ____________________
+    2. ___________ ________
+    3. ___ _________ ______
+
+With each case, we can observe:
+
+  1. It appears to have no parts, besides the whole line itself being distinct from the space around it
+  2. A left longer segment, and a right shorter one
+  3. A short left part, a long middle part, and a medium right part
+
+<this section starts to lose me in terms of interest, like it feels like I'm talking about something foolish, like "duh" a reader could say> Notice how the properties of each line ("left", "right", "middle", "longer", "shorter", "two parts", "three parts") only become available with a break, while nothing can be told about its parts without one - confirming that understanding requires distinctions, with or without words. This applies to anything else we understand: "white" through what makes it different from other colors, "tasty" through what makes it different from other tastes, "2" through what makes one thing different from another. Even the unbroken line is only seen as a "line" through what makes it different from the page around it.
+
+<this section feels more appropriate for later> Note that distinctions aren't dictated by what we want (as in the earlier form of reasoning where "my liking of something dictates what I accept"): wanting the Sanskrit lines to split into words doesn't split them, and wanting the breaks in the line to go away doesn't remove them. Also note that distinctions are what every exercise so far has relied on - each one put cases side by side (true premises and false ones, a statement we understand and one we don't) and revealed something through what made one case different from the other.
+
+
 
 ===============================================================
 
-## Old Project ##
+# Old Project #
 
 ===============================================================
 
-# 4. Distinguishing the operations within *t_m*
-
-Suppose someone points to something you can't see and says, "this shape is a square." Even without knowing whether or not that person said a correct statement, you can still understand what the claim conceptually means: you can perfectly represent that statement in your mind. And only when you see it yourself can you now assess whether that statement is true or false.
-
-This exposes a key distinction within *t_m*: understanding a claim does not itself establish its truth, but assessing its truth requires understanding what it claims. This distinction lets us investigate the mechanisms on either side of that boundary: one produces meaningful concepts, and the other assesses their truth.
-
-Since our starting point is observations available in awareness, the first mechanism must account for how those observations give rise to meaningful content. Let *c_m* name this mechanism, with *c* being the resulting concept about reality. We can represent this with the following:
-
-```text
-o --[c_m]--> c
-```
-
-Where *o* is the set of observations that *c_m* converts into a concept about reality. Once that operation occurs, we can now begin assessing whether the claim is true or false. Let *a_m* name that second part of *t_m*'s mechanism, which converts the content produced by *c_m* into the *d_a* we started out with. We can represent that with:
-
-```text
-c --[a_m]--> d_a
-```
-
-We can now explicitly expand *t_m* into its components, where it encompasses both concept formation (through *c_m*) and truth assessment (through *a_m*). What we previously represented as:
-
-```text
-o --[t_m]--> d_a
-```
-
-Can now become:
-
-```text
-o --[c_m]--> c --[a_m]--> d_a
-```
-
-Thus, if T1 asked what occurs within *t_m* such that it produces *d_a* as {true, a-deductive}, then answering that question divides its response into two confluential questions:
-
-- **T2:** How does *c_m* produce meaningful concepts from observations available in awareness?
-- **T3:** How does *a_m* assess that content to produce *d_a* as {true, a-deductive}?
-
-# 5. From observations to meaningful concepts
+## 5. From observations to meaningful concepts
 
 Consider looking at a red ball beside a blue ball. You can direct your attention toward either one, look away, or imagine them differently. But having already seen the difference, you can't make that awareness or understanding disappear simply by deciding that they are the same color.
 
 Several things are occurring here. There is an experience of color, a recognition of difference, the inability to undo that recognition by will alone, and then expressing that recognition in your head as a statement about reality: "these colors are different." To answer T2 in understanding how observations become meaningful claims about reality, we need to examine what makes that transition possible.
 
-## 5.1. Identifying something through awareness
+### 5.1. Identifying something through awareness
 
 If our starting point is what occurs in awareness, then reflecting on it brings us into the study of *phenomenology*. Using that experience to form concepts about what exists brings us into *ontology* = the study of what actually exists. To investigate how *c_m* produces concepts about reality, we must therefore ask: **what is reality, in terms of awareness?**
 
@@ -319,7 +412,7 @@ Where:
 
 The next question is therefore about that remaining gap: **how do these distinctions build a concept about reality?**
 
-## 5.2. From distinctions to concepts about reality
+### 5.2. From distinctions to concepts about reality
 
 Consider the difference between feeling pressure against your hand and understanding “something is obstructing my hand.” The pressure-feeling is directly available in awareness, while the pressure-understanding models or represents what is happening in reality. And that representation itself is also another piece of awareness.
 
@@ -345,7 +438,7 @@ Thus, our next task is to investigate the structure of *p_m*. If one of the cons
 - T5 - What is reality?
 - T6 - How does understanding reality allow *p_m* to model reality?
 
-## 5.3. Understanding and phenomenological grounding
+### 5.3. Understanding and phenomenological grounding
 
 Consider four equal straight lines, separated from each other. Now, arrange them into a closed shape, each connection being a right angle. Suddenly, we recognize a "square" when we didn't before, even though both are consisted of 4 equal lines. What changed?
 
@@ -407,7 +500,7 @@ This allows us to answer **T4**: understanding is the occurrence of meaning in a
 -----
 
 
-# Motivation
+## Motivation
 
 Deduction offers a strong guarantee: if its premises are true and its rules valid, then its conclusion cannot be false. As a result, this form of reasoning is heavily advertised as the standard for all legitimate reasoning, with other forms of reasoning marketed as incomplete or invalid because they do not offer the same kind of proof.
 
@@ -417,11 +510,11 @@ This exposes the fundamental concern: where does truth first enter the chain? An
 
 ---
 
-# Constraints
+## Constraints
 
 To investigate these questions, we need to state our starting assumptions and constraints.
 
-## 1. Reasoning can be examined through experiments in the mind
+### 1. Reasoning can be examined through experiments in the mind
 
 We can investigate reasoning just as we investigate any other physical process: perform an operation, examine what happens, and vary the conditions to identify what makes a difference. Here, we perform the science experiment within our own awareness. This examination of awareness is called *phenomenological inquiry*.
 
@@ -429,7 +522,7 @@ For example, read a sentence whose words you recognize but whose meaning you do 
 
 The gaps in understanding give us something to examine, and we must distinguish our proposed explanations from what actually happens in reality. Anyone can repeat the exercise; if their results differ, the difference becomes something to investigate.
 
-## 2. Awareness and deduction are the endpoints of this exercise
+### 2. Awareness and deduction are the endpoints of this exercise
 
 We begin with deduction and trace what it depends on. At the other end is what becomes available in awareness: experiences, thoughts, distinctions, and understood relationships.
 
@@ -437,7 +530,7 @@ The exercise is then to explain the connections and mechanisms between them. Whe
 
 Note that this doesn't assume that deduction is the highest form of reasoning. Whether there are further forms of reasoning beyond deduction can be investigated afterward, once the underlying structure behind reasoning is established.
 
-## 3. All things originate from the not-thing
+### 3. All things originate from the not-thing
 
 The ultimate origin of something must require what is not already that same thing. A house is constructed from materials that are not already a house; a loaf is made from ingredients that are not already a loaf; the first chicken came from a not-chicken; the first life from not-life; first planet from not-planet; etc.
 
@@ -445,7 +538,7 @@ Note that this principle is about how patterns ultimately originate, not merely 
 
 Its application to this exercise is immediate: if we ask where deduction receives its initial support and answer only with "another deduction," we have moved the question backward without identifying its ultimate source. We will therefore investigate an *a-deductive* source of support: one whose contribution is not itself another deduction (with the prefix *a-* being used in this exercise as marking that absence, at the fundamental level).
 
-## 4. Names are placeholders for representing what occurs in reality
+### 4. Names are placeholders for representing what occurs in reality
 
 We may identify the role of an operation and some of its constraints, even before fully understanding how it works. Giving it a name allows us to track it as a placeholder, distinguish it from neighboring operations, and investigate its dependencies.
 
@@ -453,17 +546,17 @@ For example, suppose one key unlocks a door while another does not. Even without
 
 The progress comes from identifying the role and its constraints. Naming an unexplained operation does not explain its mechanism.
 
-## 5. Truth is correspondence with reality
+### 5. Truth is correspondence with reality
 
 A claim is true when what it says corresponds with reality. Accepting a claim and its being true are therefore distinct: acceptance is what we do with a claim, while correspondence is what we are trying to assess. Acceptance alone does not establish correspondence.
 
 This definition depends on more fundamental concepts that themselves need defining, for even if we expose their relationship, we still need to establish what they really mean. What does "truth" mean? What makes something "true"? How does "reality" first become meaningful to us? How can we recognize "correspondence"? What enables an experience to support a claim? Considering how fundamental to reasoning all these concepts are, this exercise can be expected to expose the answers to these questions.
 
-## 6. The results must be self-consistent with the reasoning used to reach them
+### 6. The results must be self-consistent with the reasoning used to reach them
 
 We are using reasoning to investigate reasoning. The resulting account must therefore be consistent with, and explain, the reasoning used to reach it - including the assumptions and constraints stated here. This also means that we should expect this principle of self-consistency itself to show up in the results.
 
-## 7. Ignorance does not answer the original question
+### 7. Ignorance does not answer the original question
 
 Before a question is answered, we lack the knowledge needed to answer it. That absence does not establish that a proposed answer is true, false, impossible, or unknowable.
 
@@ -471,7 +564,7 @@ For example, suppose a lamp lights up when you press its switch, but you do not 
 
 Note that an investigation can legitimately conclude that the available information does not answer a question. But this only describes the state of the investigation; it does not actually supply the missing answer. We should identify what remains unknown (where the line between what is known and unknown are those constraints) and, where possible, what information or operation would be needed to proceed. An unanswered question does not erase what has already been established about a different question.
 
-## 8. Familiarity and doubt are not evidence by themselves
+### 8. Familiarity and doubt are not evidence by themselves
 
 Familiar or popular philosophical language and standards can help us formulate questions, but familiarity does not establish their correctness. A position presented as neutral must face the same examination as the positions it assesses. This applies to our own assumptions as well.
 
@@ -479,14 +572,12 @@ Likewise, the possibility of error is not evidence that an error occurred. An ob
 
 We will assess objections by the specific problem they reveal and the support they provide for identifying it: an observation that conflicts with the claim, incompatible requirements, or a demonstrated gap in the reasoning. Merely being skeptical and proposing an alternative does not establish any of these. The same standard applies to familiar and unfamiliar positions, without granting either automatic authority or automatic rejection.
 
-## 9. The two starting questions
+### 9. The two starting questions
 
 Where does truth ultimately come from, if not from deduction? And, if the rules of deduction are truths themselves, then where do they come from?
 
 
-
-
-# 1. Defining "reason"
+## 1. Defining "reason"
 
 Consider the following:
 
@@ -514,7 +605,8 @@ R = p --[m]--> c
 
 Where *p* is the premises, *c* is the conclusion, and *m* is the mechanism that transforms *p* into *c*. Let's call this an *inference*: a single set of premises, conclusions and the link between them. Note how this representation is completely independent of truth and falsehood: it does not, by itself, tell us whether the premises or conclusions are true, or whether the mechanism justifies the conclusion. This advantage allows us to represent both successful and unsuccessful reasoning in the same form. The following sections will then investigate what enables a mechanism to successfully distinguish between truth and falsehood.
 
-# 2. The foundation for deduction
+
+## 2. The foundation for deduction
 
 Consider a simple deduction:
 
@@ -545,7 +637,8 @@ This allows us to refine the two questions above into:
 1. How is *d_a* produced, such that it is {true, a-deductive}? Let's call this **D1** - our first question about deduction, with its discovered constraints so far.
 2. How is *d_m* produced, such that it is {truth-preserving}? Let's call this **D2**.
 
-# 3. From awareness to deduction
+
+## 3. From awareness to deduction
 
 We've already established from D1 that *d_a* is produced such that it must be {true, a-deductive}. Now the question becomes: what comes before *d_a*?
 
@@ -582,3 +675,39 @@ We have now established the structure of the route from awareness to deduction w
 - *d*: the resulting deduction or deductive chain, which must also be true.
 
 And considering that D1 asks how d_a is produced, and t_m is the placeholder for that mechanism, then we now have the constraints by which D1 can be answered: **what occurs within *t_m* such that it distinguishes truth from falsehood and produces *d_a* as {true, a-deductive}?** Let's call this T1.
+
+
+## 4. Distinguishing the operations within *t_m*
+
+Suppose someone points to something you can't see and says, "this shape is a square." Even without knowing whether or not that person said a correct statement, you can still understand what the claim conceptually means: you can perfectly represent that statement in your mind. And only when you see it yourself can you now assess whether that statement is true or false.
+
+This exposes a key distinction within *t_m*: understanding a claim does not itself establish its truth, but assessing its truth requires understanding what it claims. This distinction lets us investigate the mechanisms on either side of that boundary: one produces meaningful concepts, and the other assesses their truth.
+
+Since our starting point is observations available in awareness, the first mechanism must account for how those observations give rise to meaningful content. Let *c_m* name this mechanism, with *c* being the resulting concept about reality. We can represent this with the following:
+
+```text
+o --[c_m]--> c
+```
+
+Where *o* is the set of observations that *c_m* converts into a concept about reality. Once that operation occurs, we can now begin assessing whether the claim is true or false. Let *a_m* name that second part of *t_m*'s mechanism, which converts the content produced by *c_m* into the *d_a* we started out with. We can represent that with:
+
+```text
+c --[a_m]--> d_a
+```
+
+We can now explicitly expand *t_m* into its components, where it encompasses both concept formation (through *c_m*) and truth assessment (through *a_m*). What we previously represented as:
+
+```text
+o --[t_m]--> d_a
+```
+
+Can now become:
+
+```text
+o --[c_m]--> c --[a_m]--> d_a
+```
+
+Thus, if T1 asked what occurs within *t_m* such that it produces *d_a* as {true, a-deductive}, then answering that question divides its response into two confluential questions:
+
+- **T2:** How does *c_m* produce meaningful concepts from observations available in awareness?
+- **T3:** How does *a_m* assess that content to produce *d_a* as {true, a-deductive}?
