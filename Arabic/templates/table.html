@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% block main %}
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ href('') }}">Map</a></li>{% if table.concept %}<li><a href="{{ url(table.concept) }}">{{ table.title_en }}</a></li>{% endif %}<li aria-current="page">Table</li></ol></nav>
+<header class="title-block">
+<h1 class="title"><span lang="ar" dir="rtl">{{ table.title_ar }}</span> <span class="en">{{ table.title_en }}</span></h1>
+<p class="meta">{{ table.rows|length }} rows · {{ table.columns|length }} columns{% if table.concept %} · <a href="{{ url(table.concept) }}">Concept page</a>{% endif %}</p>
+</header>
+<section class="sec">{{ m.data_table(table) }}</section>
+{% if table.sources %}<footer class="sec concept-sources"><h2>Sources</h2>{{ m.sources(table.sources) }}</footer>{% endif %}
+{% endblock %}

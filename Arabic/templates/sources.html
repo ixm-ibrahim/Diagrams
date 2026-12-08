@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% block main %}
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ href('') }}">Map</a></li><li aria-current="page">Sources</li></ol></nav>
+<header class="title-block"><h1>Sources</h1>
+<p class="summary">Every concept cites its sources by Turath book and record or by a key in this list. The excerpt policy follows DECISIONS §10: public-domain matns may be quoted in full, classical commentaries in short excerpts, modern and web works only paraphrased. Web addresses are given as text; the published pages make no third-party requests.</p></header>
+{% for t in tiers %}
+<section class="sec"><h2>{{ t.label }}</h2>
+<ul class="bib">
+{% for e in t.entries %}
+<li id="src-{{ e.key }}">
+<p class="bib-title">{% if e.title_ar %}<span lang="ar" dir="rtl">{{ e.title_ar }}</span> {% endif %}<cite>{{ e.title_en }}</cite>{% if e.author_en %}, {{ e.author_en }}{% if e.died_ah %} (d. {{ e.died_ah }} AH){% endif %}{% endif %}</p>
+<p class="bib-meta"><code>{{ e.key }}</code> · {{ e.kind }}{% if e.turath_id %} · Turath book {{ e.turath_id }}{% endif %} · {{ e.policy }} · cited by {{ e.used }} concept{{ 's' if e.used != 1 }}</p>
+<p class="bib-licence">Licence: {{ e.licence }}</p>
+{% if e.url %}<p class="bib-url">URL: <span class="url" dir="ltr">{{ e.url|bi }}</span>{% if e.retrieved %} (retrieved {{ e.retrieved }}){% endif %}{% if e.wayback %}; Wayback: <span class="url" dir="ltr">{{ e.wayback|bi }}</span>{% endif %}</p>{% endif %}
+{% if e.note %}<p class="bib-note">{{ e.note|bi }}</p>{% endif %}
+</li>
+{% endfor %}
+</ul></section>
+{% endfor %}
+{% if unlisted %}
+<section class="sec"><h2>Turath books cited but not yet listed</h2>
+<p>These book ids appear in concept sources without an entry above; add them to <code>data/sources.yaml</code> with their <code>turath_id</code>.</p>
+<p>{% for b in unlisted %}<code>{{ b }}</code>{% if not loop.last %}, {% endif %}{% endfor %}</p>
+</section>
+{% endif %}
+{% endblock %}

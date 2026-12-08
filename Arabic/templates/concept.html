@@ -1,0 +1,58 @@
+{#
+  Concept page. Disclosure rule (DECISIONS §8, design 2.4): Definition and Examples
+  are always open, because learners infer rules from examples. Rules, Types, Contexts,
+  Caveats, Steps, Iʿrāb, Notes, Khilāf, Mnemonics and See also are <details> that
+  render OPEN on level-1 concepts (a beginner should not have to hunt) and CLOSED on
+  level 2 and 3 (c.open = level == 1, computed in build.py). Particle meanings follow
+  the same rule. The review pages force everything open.
+#}
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% block main %}
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+<li><a href="{{ href('') }}">Map</a></li>
+{% for n in c.spine %}<li><a href="{{ url(n.id) }}">{{ m.ar_en(n) }}</a></li>{% endfor %}
+<li aria-current="page">{{ c.en }}</li>
+</ol></nav>
+{% if c.also_under or c.facets %}
+<p class="chips-row">
+{% if c.also_under %}<span class="row-label">Also under</span> {% for n in c.also_under %}{{ m.chip(n) }}{% endfor %}{% endif %}
+{% for f in c.facets %}<a class="chip facet" href="{{ href(f.path) }}" title="{{ f.facet }}">{{ f.facet }}: {{ f.en }}</a>{% endfor %}
+</p>
+{% endif %}
+<article class="concept kind-{{ KIND_GROUP[c.kind] }} status-{{ STATUS_GROUP[c.status] }}">
+<header class="title-block">
+<h1 class="title"><span lang="ar" dir="rtl">{{ c.ar }}</span> <span class="en">{{ c.en }}</span></h1>
+<p class="translit"><i lang="ar-Latn">{{ c.translit }}</i>{% if c.alt_en %} <span class="alt">· also: {{ c.alt_en|join('; ') }}</span>{% endif %}</p>
+{{ m.badges(c.kind, c.status, c.level) }}
+{% if c.summary %}<p class="summary">{{ c.summary|bi }}</p>{% endif %}
+{% if c.summary_ar %}<p class="summary" lang="ar" dir="rtl">{{ c.summary_ar }}</p>{% endif %}
+</header>
+{{ m.concept_body(c) }}
+{% if c.children %}
+<section class="sec children" id="children"><h2>Children <small>({{ c.children|length }})</small></h2>
+<ul class="cards">
+{% for k in c.children %}
+<li><a href="{{ url(k.id) }}" class="card kind-{{ KIND_GROUP[k.kind] }} status-{{ STATUS_GROUP[k.status] }}"><span class="card-title">{{ m.ar_en(k) }}</span>{% if k.also %} <small class="also-tag">also under</small>{% endif %}{% if k.summary %}<small class="sum">{{ k.summary|bi }}</small>{% endif %}</a></li>
+{% endfor %}
+</ul></section>
+{% endif %}
+<nav class="prevnext" aria-label="Previous and next">
+{% if c.prev %}<a rel="prev" href="{{ url(c.prev.id) }}"><span class="arrow" aria-hidden="true">←</span> {{ m.ar_en(c.prev) }}</a>{% else %}<span></span>{% endif %}
+{% if c.parent %}<a class="up" href="{{ url(c.parent.id) }}"><span class="arrow" aria-hidden="true">↑</span> {{ c.parent.en }}</a>{% endif %}
+{% if c.next %}<a rel="next" href="{{ url(c.next.id) }}">{{ m.ar_en(c.next) }} <span class="arrow" aria-hidden="true">→</span></a>{% else %}<span></span>{% endif %}
+</nav>
+<section class="sec neighbourhood" id="neighbourhood"><h2>Around this concept</h2>
+{% for key, label in [('parents', 'Parents'), ('children', 'Children'), ('siblings', 'Siblings'), ('related', 'Related')] %}
+<div class="nb-row"><span class="nb-label">{{ label }}</span>{% for n in c.neighbourhood[key] %}{{ m.chip(n) }}{% else %}<span class="none">—</span>{% endfor %}</div>
+{% if key == 'parents' %}<div class="nb-row nb-here"><span class="nb-label">Here</span><span class="chip here kind-{{ KIND_GROUP[c.kind] }}"><span lang="ar" dir="rtl">{{ c.ar }}</span> <span class="en">{{ c.en }}</span></span></div>{% endif %}
+{% endfor %}
+</section>
+<footer class="sec concept-sources" id="sources"><h2>Sources</h2>
+{% if c.sources %}{{ m.sources(c.sources) }}{% else %}<p>No sources recorded yet.</p>{% endif %}
+{% if c.quran %}<p class="quran-refs">Qurʾān cited: {% for q in c.quran %}{{ m.refchip(q) }} {% endfor %}</p>{% endif %}
+{% if c.alfiyya %}<p class="alfiyya">Alfiyya, bayt {{ c.alfiyya|join(', ') }}.</p>{% endif %}
+<p class="meta">Status: {{ STATUS_LABELS[c.status] }}{% if c.reviewed_by %}, reviewed by {{ c.reviewed_by }}{% endif %}{% if c.verified_on %}, verified {{ c.verified_on }}{% endif %}. Id <code>{{ c.id }}</code>. <a href="{{ href('sources/') }}">Bibliography and excerpt policy</a>.</p>
+</footer>
+</article>
+{% endblock %}

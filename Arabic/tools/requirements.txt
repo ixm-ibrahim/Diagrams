@@ -1,0 +1,12 @@
+# Arabic Map build toolchain. Install with:
+#   python -I -X utf8 -m pip install -r Arabic/tools/requirements.txt
+# Versions pinned to what was present and tested on 2026-10-30.
+Jinja2==3.1.6
+PyYAML==6.0.3
+pydantic==2.13.5
+lxml==6.1.3
+mistletoe==1.5.1
+pytest==9.0.3
+# One-time font subsetting (pyftsubset --flavor=woff2):
+fonttools==4.68.0
+brotli==1.2.1

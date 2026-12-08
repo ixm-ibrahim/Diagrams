@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% block main %}
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ href('') }}">Map</a></li><li aria-current="page">Glossary</li></ol></nav>
+<header class="title-block"><h1>Glossary</h1>
+<p class="summary">One English gloss per Arabic term (DECISIONS §5). The map uses the classical convention; the Western and Indo-Pak columns record the alternatives so a reader can translate between schools. {{ terms|length }} terms.</p></header>
+<div class="table-wrap"><table class="data glossary">
+<thead><tr><th scope="col">Arabic</th><th scope="col">Transliteration</th><th scope="col">Gloss (classical)</th><th scope="col">Western</th><th scope="col">Indo-Pak</th><th scope="col">Note</th><th scope="col">Concept</th></tr></thead>
+<tbody>
+{% for t in terms %}
+<tr id="{{ t.anchor }}"><td lang="ar" dir="rtl">{{ t.ar }}</td><td><i lang="ar-Latn">{{ t.translit }}</i></td><td>{{ t.en }}{% if t.forbidden %}<br><small class="forbidden">not: {{ t.forbidden|join('; ')|bi }}</small>{% endif %}</td><td>{{ t.western or '' }}</td><td>{{ t.indo_pak or '' }}</td><td>{% if t.note %}{{ t.note|bi }}{% endif %}</td><td>{% if t.concept %}<a href="{{ url(t.concept.id) }}">{{ t.concept.en }}</a>{% endif %}</td></tr>
+{% endfor %}
+</tbody></table></div>
+{% endblock %}

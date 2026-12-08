@@ -1,0 +1,184 @@
+{
+  "$defs": {
+    "BibEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "title_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Title Ar"
+        },
+        "title_en": {
+          "title": "Title En",
+          "type": "string"
+        },
+        "author_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Author Ar"
+        },
+        "author_en": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Author En"
+        },
+        "died_ah": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Died Ah"
+        },
+        "turath_id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turath Id"
+        },
+        "kind": {
+          "enum": [
+            "matn",
+            "sharh",
+            "classical",
+            "modern",
+            "handout",
+            "web",
+            "encyclopedia"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "tier": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "title": "Tier",
+          "type": "string"
+        },
+        "licence": {
+          "title": "Licence",
+          "type": "string"
+        },
+        "excerpt_policy": {
+          "enum": [
+            "full",
+            "short",
+            "paraphrase",
+            "none"
+          ],
+          "title": "Excerpt Policy",
+          "type": "string"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "retrieved": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retrieved"
+        },
+        "wayback": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Wayback"
+        },
+        "note_en": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note En"
+        }
+      },
+      "required": [
+        "title_en",
+        "kind",
+        "tier",
+        "licence",
+        "excerpt_policy"
+      ],
+      "title": "BibEntry",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "sources": {
+      "additionalProperties": {
+        "$ref": "#/$defs/BibEntry"
+      },
+      "title": "Sources",
+      "type": "object"
+    }
+  },
+  "required": [
+    "sources"
+  ],
+  "title": "Arabic Map sources",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

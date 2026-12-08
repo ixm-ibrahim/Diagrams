@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% macro box(n) -%}
+<li class="box depth-{{ n.depth }} kind-{{ KIND_GROUP[n.kind] }}{% if STATUS_GROUP[n.status] == 'stub' %} is-stub{% endif %}">
+<a href="{{ url(n.id) }}">{{ m.ar_en(n) }}</a>
+{% if n.children %}<ul class="map">{% for k in n.children %}{{ box(k) }}{% endfor %}</ul>{% elif n.more %}<a class="more" href="{{ url(n.id) }}">+{{ n.more }} below</a>{% endif %}
+</li>
+{%- endmacro %}
+{% block main %}
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ href('') }}">Map</a></li><li aria-current="page">{{ domain.en }}</li></ol></nav>
+<header class="title-block">
+<h1 class="title"><span lang="ar" dir="rtl">{{ domain.ar }}</span> <span class="en">{{ domain.en }}: chapter map</span></h1>
+{% if summary %}<p class="summary">{{ summary|bi }}</p>{% endif %}
+<p class="meta">{{ domain.count }} concepts · <a href="{{ url(domain.id) }}">Domain page</a> · <a href="{{ href('review/' ~ domain.id ~ '.html') }}">Review copy</a> · <a href="{{ href('outline.html') }}?expand={{ domain.id }}">In the outline</a></p>
+</header>
+<section class="sec chapter-map" aria-label="Chapter map">
+<ul class="map root">{{ box(tree) }}</ul>
+</section>
+{% endblock %}

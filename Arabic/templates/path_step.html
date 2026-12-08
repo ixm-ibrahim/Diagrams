@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% block main %}
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ href('') }}">Map</a></li><li><a href="{{ href(p.path) }}">{{ p.title_en }}</a></li><li aria-current="page">Step {{ step.n }} of {{ p.steps|length }}</li></ol></nav>
+<header class="title-block">
+<p class="step-label">Step {{ step.n }} of {{ p.steps|length }}</p>
+<h1 class="title"><span lang="ar" dir="rtl">{{ step.node.ar }}</span> <span class="en">{{ step.node.en }}</span></h1>
+{% if step.note %}<p class="summary">{{ step.note|bi }}</p>{% endif %}
+</header>
+<section class="sec definition"><h2>Definition</h2>
+{% if step.definition_ar %}<p class="def-ar" lang="ar" dir="rtl">{{ step.definition_ar }}</p>{% endif %}
+{% if step.definition_en %}<p class="def-en">{{ step.definition_en|bi }}</p>{% endif %}
+{% if not step.definition_ar and not step.definition_en %}<p>This concept has no definition yet.</p>{% endif %}
+<p><a class="button" href="{{ url(step.node.id) }}">Read the full page: {{ step.node.en }}</a></p>
+</section>
+{% if step.check %}
+<section class="sec self-check"><h2>Check yourself</h2>
+<ol>
+{% for q in step.check %}
+<li><p class="q">{{ q.q|bi }}</p><details class="answer"><summary>Show the answer</summary><p>{{ q.a|bi }}</p></details></li>
+{% endfor %}
+</ol></section>
+{% endif %}
+<nav class="prevnext" aria-label="Path steps">
+{% if prev %}<a rel="prev" href="{{ href(prev.path) }}"><span class="arrow" aria-hidden="true">←</span> {{ prev.n }}. {{ prev.node.en }}</a>{% else %}<a href="{{ href(p.path) }}"><span class="arrow" aria-hidden="true">←</span> Path overview</a>{% endif %}
+<a class="up" href="{{ href(p.path) }}">{{ p.title_en }}</a>
+{% if next %}<a rel="next" href="{{ href(next.path) }}">{{ next.n }}. {{ next.node.en }} <span class="arrow" aria-hidden="true">→</span></a>{% else %}<a href="{{ href('') }}">Finished: back to the map <span class="arrow" aria-hidden="true">→</span></a>{% endif %}
+</nav>
+{% endblock %}

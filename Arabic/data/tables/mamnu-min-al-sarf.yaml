@@ -1,0 +1,140 @@
+# The causes that bar a noun from full declension. Rendered as the table page
+# for the concept mamnu-min-al-sarf; rows follow Ibn Aqil's summary of the
+# chapter ma la yansarif in the Alfiyya (bayt 649-675).
+id: mamnu-min-al-sarf
+title_ar: المَمْنُوعُ مِنَ الصَّرْف
+title_en: Diptotes
+legend_en: "A noun is a diptote when two of the nine causes combine, or when one cause that counts as two is present. A diptote takes no tanwīn and shows a fatḥa in the genitive in place of the kasra; the kasra returns when the noun is annexed or takes the article. The contrast column gives a similar word that the rule excludes or treats otherwise, and why."
+provenance_en: "Author synthesis from the Alfiyya (ما لا ينصرف, bayt 649-675) with Ibn ʿAqīl's commentary and the Ājurrūmiyya's note on the fatḥa as the sign of jarr."
+columns:
+  - {key: n, label_ar: الرَّقْم, label_en: "No."}
+  - {key: cause_ar, label_ar: السَّبَب, label_en: Cause (Arabic), rtl: true}
+  - {key: cause_en, label_en: Cause}
+  - {key: condition_en, label_en: Condition}
+  - {key: example, label_ar: مِثَال, label_en: Example, rtl: true}
+  - {key: example_jarr, label_ar: مِثَالُ الجَرّ, label_en: Example in jarr (fatḥa in place of kasra), rtl: true}
+  - {key: counterexample, label_ar: مَا يُخَالِفُ الحُكْم, label_en: "Contrast (what the rule excludes or treats otherwise)", rtl: true}
+  - {key: note_en, label_en: Note}
+rows:
+  - n: "1"
+    cause_ar: العَلَمِيَّةُ وَالتَّأْنِيث
+    cause_en: Proper noun and femininity
+    condition_en: "Any proper noun ending in tāʾ marbūṭa, even a man's name; or a feminine name of more than three letters; or of three letters with a vowelled middle (saqar), of foreign origin (jūr), or transferred from a masculine (Zayd as a woman's name). A three-letter feminine name with a quiescent middle (Hind) may be declined either way, barring preferred."
+    example: فَاطِمَةُ، طَلْحَةُ، زَيْنَبُ، سَقَرُ
+    example_jarr: مَرَرْتُ بِفَاطِمَةَ وَزَيْنَبَ
+    counterexample: هِنْدُ (وَيَجُوزُ هِنْدٌ، وَالمَنْعُ أَحَقّ)
+    note_en: "Alfiyya 664-666; Ibn ʿAqīl vol. 3 p. 331."
+  - n: "2"
+    cause_ar: العَلَمِيَّةُ وَالعُجْمَة
+    cause_en: Proper noun and foreign origin
+    condition_en: "The word must be a proper noun already in its own language and have more than three letters; three-letter foreign names (Nūḥ, Lūṭ) and foreign common nouns later used as names (lijām) are triptotes."
+    example: إِبْرَاهِيمُ، إِسْمَاعِيلُ، إِسْحَاقُ
+    example_jarr: اتَّبِعْ مِلَّةَ إِبْرَاهِيمَ
+    counterexample: نُوحٌ، لُوطٌ
+    note_en: "Alfiyya 667; Qurʾān 16:123, 2:136; Ibn ʿAqīl vol. 3 p. 332."
+  - n: "3"
+    cause_ar: العَلَمِيَّةُ وَالتَّرْكِيبُ المَزْجِيّ
+    cause_en: Proper noun and blended compound
+    condition_en: "Two words fused into one name and declined on the second element; compounds ending in -wayhi (Sībawayhi) are indeclinable instead."
+    example: مَعْدِيكَرِبُ، بَعْلَبَكُّ، حَضْرَمَوْتُ
+    example_jarr: مَرَرْتُ بِمَعْدِيكَرِبَ
+    counterexample: سِيبَوَيْهِ (مَبْنِيٌّ عَلَى الكَسْر)
+    note_en: "Alfiyya 662; Ibn ʿAqīl vol. 3 p. 329."
+  - n: "4"
+    cause_ar: العَلَمِيَّةُ وَزِيَادَةُ الأَلِفِ وَالنُّون
+    cause_en: Proper noun and added alif and nūn
+    condition_en: "The alif and nūn must be additions to the root, not root letters."
+    example: عُثْمَانُ، سُلَيْمَانُ، غَطَفَانُ
+    example_jarr: وَلِسُلَيْمَانَ الرِّيحَ
+    counterexample: حَسَّانٌ (إِذَا جُعِلَ مِنَ الحِسِّ فَالنُّونُ أَصْلِيَّة)
+    note_en: "Alfiyya 663; Qurʾān 34:12; Ibn ʿAqīl vol. 3 p. 330. Ḥassān is a diptote if derived from ḥusn (alif and nūn added) and a triptote if derived from ḥass (the nūn is a root letter)."
+  - n: "5"
+    cause_ar: العَلَمِيَّةُ وَوَزْنُ الفِعْل
+    cause_en: Proper noun and verbal pattern
+    condition_en: "Either a pattern peculiar to verbs, found in nouns only rarely (fuʿʿila and fuʿila: Ḍurriba, Kullima as names), or a pattern predominant in verbs: one frequent in verbs and rare in nouns (ithmid, iṣbaʿ, matching the imperatives iḍrib, ismaʿ), or one opening with an added letter that carries a meaning in the verb and none in the noun (aḥmad, yazīd, yashkur, taghlib). A pattern shared equally by nouns and verbs (Ḍarab as a name, like ḥajar and ḍaraba) does not bar."
+    example: أَحْمَدُ، يَزِيدُ، يَشْكُرُ
+    example_jarr: مَرَرْتُ بِأَحْمَدَ وَيَزِيدَ
+    counterexample: صَالِحٌ (وَزْنُهُ مُشْتَرَكٌ بَيْنَ الاِسْمِ وَالفِعْل)
+    note_en: "Alfiyya 668; Ibn ʿAqīl vol. 3 p. 333."
+  - n: "6"
+    cause_ar: العَلَمِيَّةُ وَالعَدْل
+    cause_en: Proper noun and deviation
+    condition_en: "A name turned away from its expected form: fuʿal from fāʿil (ʿUmar from ʿĀmir, Zufar from Zāfir, Jusham from Jāshim); saḥar when it means the dawn of a specific day; faʿāli names such as Ḥadhāmi in the usage of Tamīm."
+    example: عُمَرُ، زُفَرُ، جُشَمُ
+    example_jarr: مَرَرْتُ بِعُمَرَ وَزُفَرَ
+    counterexample: عَامِرٌ، زَافِرٌ
+    note_en: "Alfiyya 670-673; Ibn ʿAqīl vol. 3 pp. 335-337."
+  - n: "7"
+    cause_ar: العَلَمِيَّةُ وَأَلِفُ الإِلْحَاقِ المَقْصُورَة
+    cause_en: Proper noun and shortened alif of ilḥāq
+    condition_en: "A word whose final alif was added only to match a longer pattern (arṭá, ʿalqá on the pattern of jaʿfar) becomes a diptote when used as a proper noun, because the alif then resembles the feminine alif in refusing the tāʾ (no ʿalqāh, as no ḥublāh); as a common noun it keeps its tanwīn (arṭan), and the extended alif of ilḥāq (ʿilbāʾ) never bars, name or not. The genitive fatḥa is implied on the alif."
+    example: أَرْطَى، عَلْقَى (عَلَمَيْنِ)
+    example_jarr: مَرَرْتُ بِعَلْقَى
+    counterexample: أَرْطًى (نَكِرَةً)، عِلْبَاءٌ
+    note_en: "Alfiyya 669; Ibn ʿAqīl vol. 3 p. 334."
+  - n: "8"
+    cause_ar: الوَصْفِيَّةُ وَوَزْنُ الفِعْل
+    cause_en: Adjective and verbal pattern
+    condition_en: "An original adjective on the pattern afʿal whose feminine is not formed with tāʾ (aḥmar, feminine ḥamrāʾ). Armal (feminine armala) is a triptote; arbaʿ, an adjective only by accident, is a triptote; adham as a name for a shackle stays a diptote because it was coined as an adjective."
+    example: أَحْمَرُ، أَفْضَلُ، أَكْبَرُ
+    example_jarr: مَرَرْتُ بِرَجُلٍ أَحْمَرَ
+    counterexample: أَرْمَلٌ (مُؤَنَّثُهُ أَرْمَلَةٌ)
+    note_en: "Alfiyya 652-655; Qurʾān 12:8 (aḥabbu without tanwīn); Ibn ʿAqīl vol. 3 pp. 323-325."
+  - n: "9"
+    cause_ar: الوَصْفِيَّةُ وَزِيَادَةُ الأَلِفِ وَالنُّون
+    cause_en: Adjective and added alif and nūn
+    condition_en: "An adjective on the pattern faʿlān whose feminine is faʿlā, not faʿlāna (sakrān, feminine sakrā)."
+    example: سَكْرَانُ، عَطْشَانُ، غَضْبَانُ
+    example_jarr: مَرَرْتُ بِرَجُلٍ سَكْرَانَ
+    counterexample: سَيْفَانٌ (مُؤَنَّثُهُ سَيْفَانَةٌ)
+    note_en: "Alfiyya 651; Ibn ʿAqīl vol. 3 pp. 322-323."
+  - n: "10"
+    cause_ar: الوَصْفِيَّةُ وَالعَدْل
+    cause_en: Adjective and deviation
+    condition_en: "Number adjectives on fuʿāl and mafʿal turned away from repeated cardinals (mathná for two by two, thulātha for three by three), and ukhar as the plural of ukhrā."
+    example: مَثْنَى، ثُلَاثُ، رُبَاعُ، أُخَرُ
+    example_jarr: أُولِي أَجْنِحَةٍ مَثْنَى وَثُلَاثَ وَرُبَاعَ
+    note_en: "Alfiyya 656-657; Qurʾān 35:1 and 4:3; Ibn ʿAqīl vol. 3 p. 326. Mathná ends in an alif, so its genitive fatḥa is implied; thulātha and rubāʿa show it."
+  - n: "11"
+    cause_ar: صِيغَةُ مُنْتَهَى الجُمُوع
+    cause_en: Ultimate plural pattern (counts as two causes)
+    condition_en: "A broken plural with an alif followed by two letters (mafāʿil) or by three letters with a quiescent middle (mafāʿīl); sarāwīl is treated likewise. A plural of this pattern ending in yāʾ (jawārin) follows the deficient noun in rafʿ and jarr and shows its fatḥa in naṣb."
+    example: مَسَاجِدُ، مَصَابِيحُ، قَبَائِلُ
+    example_jarr: مِنْ أَسَاوِرَ مِنْ ذَهَبٍ
+    counterexample: جَوَارٍ (رَفْعًا وَجَرًّا كَالمَنْقُوص)
+    note_en: "Alfiyya 658-661, 674; Qurʾān 18:31, 9:18, 49:13; Ibn ʿAqīl vol. 3 p. 327."
+  - n: "12"
+    cause_ar: أَلِفُ التَّأْنِيثِ المَمْدُودَة
+    cause_en: Extended feminine alif (counts as two causes)
+    condition_en: "The final hamza must be the feminine ending (ḥamrāʾ, ṣaḥrāʾ, ashyāʾ), not a root letter or one converted from wāw or yāʾ (samāʾ, bināʾ, qurrāʾ)."
+    example: حَمْرَاءُ، صَحْرَاءُ، أَشْيَاءُ
+    example_jarr: لَا تَسْأَلُوا عَنْ أَشْيَاءَ
+    counterexample: سَمَاءٌ، بِنَاءٌ
+    note_en: "Alfiyya 650; Qurʾān 5:101 and 2:69; Ibn ʿAqīl vol. 3 p. 322."
+  - n: "13"
+    cause_ar: أَلِفُ التَّأْنِيثِ المَقْصُورَة
+    cause_en: Shortened feminine alif (counts as two causes)
+    condition_en: "The final alif must be the feminine ending (ḥublá, dhikrá, dunyā), whether the word is a proper noun or not; the genitive fatḥa is implied on the alif, so the barring shows only in the absence of tanwīn."
+    example: حُبْلَى، ذِكْرَى، الدُّنْيَا
+    example_jarr: مَرَرْتُ بِامْرَأَةٍ حُبْلَى
+    counterexample: فَتًى (أَلِفُهُ مُنْقَلِبَةٌ عَنْ أَصْل)
+    note_en: "Alfiyya 650; Ibn ʿAqīl vol. 3 p. 322. With the article (as in 2:85) the kasra returns, so the barring is visible only on an indefinite word; compare hudan with tanwīn beside bushrá without it in 2:97."
+sources:
+  - {book_id: 356, record_id: 295, volume: 1, printed_page: 297, kind: quoted, note: "Alfiyya 649-654"}
+  - {book_id: 356, record_id: 296, volume: 1, printed_page: 298, kind: quoted, note: "Alfiyya 655-658"}
+  - {book_id: 356, record_id: 297, volume: 1, printed_page: 299, kind: quoted, note: "Alfiyya 659-663"}
+  - {book_id: 356, record_id: 298, volume: 1, printed_page: 300, kind: quoted, note: "Alfiyya 664-666"}
+  - {book_id: 356, record_id: 299, volume: 1, printed_page: 301, kind: quoted, note: "Alfiyya 667-670"}
+  - {book_id: 356, record_id: 300, volume: 1, printed_page: 302, kind: quoted, note: "Alfiyya 671-674"}
+  - {book_id: 356, record_id: 301, volume: 1, printed_page: 303, kind: quoted, note: "Alfiyya 675"}
+  - {book_id: 9904, record_id: 991, volume: 3, printed_page: 321, kind: paraphrased, note: "two of nine causes or one that counts as two; the return of the kasra"}
+  - {book_id: 9904, record_id: 993, volume: 3, printed_page: 323, kind: paraphrased, note: "falan and afal adjectives and their feminine test"}
+  - {book_id: 9904, record_id: 999, volume: 3, printed_page: 329, kind: paraphrased, note: "the blended compound"}
+  - {book_id: 9904, record_id: 1000, volume: 3, printed_page: 330, kind: paraphrased, note: "added alif and nun"}
+  - {book_id: 9904, record_id: 1001, volume: 3, printed_page: 331, kind: paraphrased, note: "femininity"}
+  - {book_id: 9904, record_id: 1002, volume: 3, printed_page: 332, kind: paraphrased, note: "foreign origin"}
+  - {book_id: 9904, record_id: 1003, volume: 3, printed_page: 333, kind: paraphrased, note: "verbal pattern"}
+  - {book_id: 9904, record_id: 1004, volume: 3, printed_page: 334, kind: paraphrased, note: "the shortened alif of ilhaq"}
+  - {book_id: 9904, record_id: 1005, volume: 3, printed_page: 335, kind: paraphrased, note: "deviation"}
+  - {book_id: 9904, record_id: 1008, volume: 3, printed_page: 338, kind: paraphrased, note: "summary of the causes that combine with proper-noun status"}
+  - {book_id: 11371, record_id: 4, volume: 1, printed_page: 7, kind: quoted, note: "the fatha as the sign of jarr in the noun that is not fully declined"}

@@ -1,0 +1,104 @@
+{
+  "$defs": {
+    "CheckQuestion": {
+      "additionalProperties": false,
+      "properties": {
+        "q": {
+          "title": "Q",
+          "type": "string"
+        },
+        "a": {
+          "title": "A",
+          "type": "string"
+        }
+      },
+      "required": [
+        "q",
+        "a"
+      ],
+      "title": "CheckQuestion",
+      "type": "object"
+    },
+    "PathStep": {
+      "additionalProperties": false,
+      "properties": {
+        "concept": {
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "title": "Concept",
+          "type": "string"
+        },
+        "note_en": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note En"
+        },
+        "check": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/CheckQuestion"
+          },
+          "maxItems": 2,
+          "title": "Check",
+          "type": "array"
+        }
+      },
+      "required": [
+        "concept"
+      ],
+      "title": "PathStep",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "title": "Id",
+      "type": "string"
+    },
+    "title_ar": {
+      "title": "Title Ar",
+      "type": "string"
+    },
+    "title_en": {
+      "title": "Title En",
+      "type": "string"
+    },
+    "description_en": {
+      "title": "Description En",
+      "type": "string"
+    },
+    "level": {
+      "default": 1,
+      "maximum": 3,
+      "minimum": 1,
+      "title": "Level",
+      "type": "integer"
+    },
+    "steps": {
+      "items": {
+        "$ref": "#/$defs/PathStep"
+      },
+      "minItems": 2,
+      "title": "Steps",
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "title_ar",
+    "title_en",
+    "description_en",
+    "steps"
+  ],
+  "title": "Arabic Map path",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% block main %}
+<header class="title-block">
+<h1 class="title"><span lang="ar" dir="rtl">خَرِيطَةُ النَّحْوِ وَالصَّرْف</span> <span class="en">Arabic Map</span></h1>
+<p class="summary">A map of Arabic grammar: one page per concept, Arabic first, every claim sourced. Start with a guided path, browse a domain, or search for a term.</p>
+</header>
+<section class="doors">
+<div class="door" id="start">
+<h2>Start here</h2>
+{% for p in paths %}
+<p><a class="door-link" href="{{ href(p.path) }}"><span lang="ar" dir="rtl">{{ p.title_ar }}</span> <span class="en">{{ p.title_en }}</span></a> <small>{{ p.steps|length }} steps · Level {{ p.level }}</small></p>
+<p class="door-desc">{{ p.description|bi }}</p>
+{% else %}
+<p>No guided path yet.</p>
+{% endfor %}
+</div>
+<div class="door" id="browse">
+<h2>Browse</h2>
+<ul class="domain-list">
+{% for d in domain_cards %}
+<li><a class="door-link" href="{{ href('d/' ~ d.id ~ '/') }}">{{ m.ar_en(d) }}</a> <small>{{ d.count }} concept{{ 's' if d.count != 1 }}</small>
+{% if d.chapters %}<p class="chapter-chips">{% for ch in d.chapters %}{{ m.chip(ch) }}{% endfor %}</p>{% endif %}</li>
+{% endfor %}
+</ul>
+<p><a href="{{ href('outline.html') }}">Full outline</a> · <a href="{{ href('f/') }}">By facet</a> · <a href="{{ href('glossary/') }}">Glossary</a></p>
+</div>
+<div class="door" id="search">
+<h2>Search</h2>
+<form class="search page-search" role="search" aria-label="Search the map" action="{{ href('search/') }}" method="get">
+<label for="q-home">Arabic term, English gloss or transliteration</label>
+<input id="q-home" type="search" name="q" placeholder="e.g. مقصور, maqsur, shortened" autocomplete="off" spellcheck="false" data-src="{{ asset('search.json') }}" data-rel="{{ rel }}">
+<p class="count" aria-live="polite"></p>
+<div class="search-out" hidden><ul class="results" role="listbox" aria-label="Search results"></ul></div>
+</form>
+<p class="hint">Diacritics and the article are ignored; type without them. Press <kbd>/</kbd> anywhere to search.</p>
+</div>
+</section>
+<section class="status-summary">
+<h2>Where the map stands</h2>
+<p>{{ counts.total }} concepts: {% for s, n in counts.status.items() if n %}<span class="badge status-{{ STATUS_GROUP[s] }}">{{ n }} {{ STATUS_LABELS[s]|lower }}</span> {% endfor %}</p>
+<p><a href="{{ href('_status.html') }}">Status dashboard</a> · <a href="{{ href('sources/') }}">Sources</a></p>
+</section>
+{% endblock %}

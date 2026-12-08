@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% block main %}
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ href('') }}">Map</a></li><li aria-current="page">Status</li></ol></nav>
+<header class="title-block"><h1>Status</h1>
+<p class="summary">{{ counts.total }} concepts, {{ n_tables }} tables, {{ n_lists }} lists, {{ n_paths }} paths, {{ n_glossary }} glossary terms, {{ n_sources }} bibliography entries.</p></header>
+<section class="sec"><h2>By status</h2>
+<p>{% for s, n in counts.status.items() %}<span class="badge status-{{ STATUS_GROUP[s] }}">{{ STATUS_LABELS[s] }} {{ n }}</span> {% endfor %}</p>
+<h2>By kind</h2>
+<p>{% for k, n in counts.kind.items() %}<span class="badge kind-{{ KIND_GROUP[k] }}">{{ KIND_LABELS[k] }} {{ n }}</span> {% endfor %}</p>
+</section>
+<section class="sec"><h2>Concepts</h2>
+<div class="table-wrap"><table class="data status">
+<thead><tr><th scope="col">Concept</th><th scope="col">Kind</th><th scope="col">Status</th><th scope="col">Level</th><th scope="col">Sources</th><th scope="col">Examples</th><th scope="col">Iʿrāb</th><th scope="col">Warnings</th><th scope="col">To do</th></tr></thead>
+<tbody>
+{% for r in rows %}
+<tr><td><a href="{{ url(r.id) }}" style="padding-inline-start:{{ '%.1f'|format(r.depth * 0.8) }}em">{{ m.ar_en(r) }}</a>{% if not r.has_summary %} <small class="warn">no summary</small>{% endif %}{% if not r.has_definition %} <small class="warn">no definition</small>{% endif %}</td><td><span class="badge kind-{{ KIND_GROUP[r.kind] }}">{{ KIND_LABELS[r.kind] }}</span></td><td><span class="badge status-{{ STATUS_GROUP[r.status] }}">{{ STATUS_LABELS[r.status] }}</span></td><td>{{ r.level }}</td><td>{{ r.sources }}</td><td>{{ r.examples }}</td><td>{{ r.irab }}</td><td>{{ r.warnings or '' }}</td><td>{{ r.todo or '' }}</td></tr>
+{% endfor %}
+</tbody></table></div>
+</section>
+<section class="sec"><h2>Problems <small>({{ problems|length }})</small></h2>
+{% if problems %}<ul class="problems">{% for p in problems %}<li><span class="badge {{ 'status-draft' if p.level == 'warning' else 'status-stub' }}">{{ p.level }}</span> <code>{{ p.code }}</code> {{ p.path }}{% if p.line %}:{{ p.line }}{% endif %}: {{ p.message|bi }}</li>{% endfor %}</ul>{% else %}<p>None.</p>{% endif %}
+</section>
+<section class="sec"><h2>To do <small>({{ todos|length }})</small></h2>
+{% if todos %}<ul>{% for t in todos %}<li>{{ m.chip(t.node) }} {{ t.text|bi }}</li>{% endfor %}</ul>{% else %}<p>Nothing recorded in <code>todo:</code> fields.</p>{% endif %}
+</section>
+<section class="sec"><h2>Missing summaries <small>({{ missing|length }})</small></h2>
+{% if missing %}<p>{% for n in missing %}{{ m.chip(n) }} {% endfor %}</p>{% else %}<p>Every concept has a <code>summary_en</code>.</p>{% endif %}
+</section>
+{% endblock %}

@@ -160,3 +160,13 @@ body {
   color: darkred !important;
   text-decoration: underline !important;
 }
+
+/****************************************************
+ * SMALL SCREENS (added 2026-10-30)
+ * The 10rem desktop gutter leaves no room for content on phones.
+ ****************************************************/
+@media (max-width: 768px) {
+  body {
+    padding: 0 1rem;
+  }
+}

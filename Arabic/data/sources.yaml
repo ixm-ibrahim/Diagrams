@@ -1,0 +1,313 @@
+# Bibliography. Keys are referenced from concept front matter as {ref: <key>}.
+# Turath books are cited by turath_id; see DECISIONS.md §10 for excerpt policy.
+sources:
+  ajurrumiyya:
+    title_ar: مَتْنُ الآجُرُّومِيَّة
+    title_en: al-Ajurrumiyya (the matn)
+    author_ar: ابْنُ آجُرُّوم
+    author_en: Ibn Ajurrum
+    died_ah: 723
+    turath_id: 11371
+    kind: matn
+    tier: A
+    licence: public domain (matn text; edition apparatus excluded)
+    excerpt_policy: full
+  alfiyya:
+    title_ar: أَلْفِيَّةُ ابْنِ مَالِك
+    title_en: Alfiyyat Ibn Malik
+    author_ar: ابْنُ مَالِك
+    author_en: Ibn Malik
+    died_ah: 672
+    turath_id: 356
+    kind: matn
+    tier: A
+    licence: public domain (matn text; al-Qasim edition apparatus excluded)
+    excerpt_policy: full
+    note_en: Book 356 carries a bayt-number map (1..1002) to records.
+  qatr-al-nada:
+    title_ar: مَتْنُ قَطْرِ النَّدَى وَبَلِّ الصَّدَى
+    title_en: Qatr al-Nada (the matn)
+    author_ar: ابْنُ هِشَام
+    author_en: Ibn Hisham
+    died_ah: 761
+    turath_id: 11376
+    kind: matn
+    tier: A
+    licence: public domain
+    excerpt_policy: full
+  sharh-qatr:
+    title_ar: شَرْحُ قَطْرِ النَّدَى
+    title_en: Sharh Qatr al-Nada
+    author_ar: ابْنُ هِشَام
+    author_en: Ibn Hisham
+    died_ah: 761
+    turath_id: 6970
+    kind: sharh
+    tier: A
+    licence: public domain (edition apparatus excluded)
+    excerpt_policy: short
+  ibn-aqil:
+    title_ar: شَرْحُ ابْنِ عَقِيل عَلَى الأَلْفِيَّة
+    title_en: Sharh Ibn Aqil on the Alfiyya
+    author_ar: ابْنُ عَقِيل
+    author_en: Ibn Aqil
+    died_ah: 769
+    turath_id: 9904
+    kind: sharh
+    tier: A
+    licence: public domain (edition apparatus excluded)
+    excerpt_policy: short
+  mughni:
+    title_ar: مُغْنِي اللَّبِيب
+    title_en: Mughni al-Labib
+    author_ar: ابْنُ هِشَام
+    author_en: Ibn Hisham
+    died_ah: 761
+    turath_id: 6972
+    kind: classical
+    tier: A
+    licence: public domain (edition apparatus excluded)
+    excerpt_policy: short
+  jami-al-durus:
+    title_ar: جَامِعُ الدُّرُوسِ العَرَبِيَّة
+    title_en: Jami al-Durus al-Arabiyya
+    author_ar: مُصْطَفَى الغَلَايِينِي
+    author_en: Mustafa al-Ghalayini
+    died_ah: 1364
+    turath_id: 3284
+    kind: modern
+    tier: B
+    licence: copyrighted edition; paraphrase and cite the page
+    excerpt_policy: paraphrase
+  nahw-wafi:
+    title_ar: النَّحْوُ الوَافِي
+    title_en: al-Nahw al-Wafi
+    author_ar: عَبَّاس حَسَن
+    author_en: Abbas Hasan
+    died_ah: 1398
+    turath_id: 10641
+    kind: modern
+    tier: B
+    licence: copyrighted; paraphrase and cite the page
+    excerpt_policy: paraphrase
+  hidayat-al-nahw:
+    title_ar: هِدَايَةُ النَّحْو
+    title_en: Hidayat al-Nahw (English outline, ejtaal.net FreeMind export)
+    kind: web
+    tier: A
+    licence: outline of a classical text; the English wording is the site's, paraphrase only
+    excerpt_policy: paraphrase
+    url: https://ejtaal.net/hidayatun-nahw/hidayatu-nahw.mm.html
+    retrieved: 2026-10-27
+    note_en: Evident backbone of the old map's i'rab regions; about 35 TODO placeholders of its own.
+  lao-grammar-intro:
+    title_en: learnarabiconline.com, Arabic Grammar Introduction
+    kind: web
+    tier: C
+    licence: copyrighted tutorial; paraphrase only
+    excerpt_policy: paraphrase
+    url: https://www.learnarabiconline.com/arabic-grammar-introduction/
+    retrieved: 2026-10-27
+  lao-plurals:
+    title_en: learnarabiconline.com, Arabic Plurals
+    kind: web
+    tier: C
+    licence: copyrighted tutorial; paraphrase only
+    excerpt_policy: paraphrase
+    url: https://www.learnarabiconline.com/arabic-plurals/
+    retrieved: 2026-10-27
+  lao-patterns:
+    title_en: learnarabiconline.com, Patterns in Arabic (reference list)
+    kind: web
+    tier: C
+    licence: copyrighted tutorial; paraphrase only
+    excerpt_policy: paraphrase
+    url: https://www.learnarabiconline.com/patterns-reference/
+    retrieved: 2026-10-27
+  wikipedia-harf-mana:
+    title_ar: حَرْفُ مَعْنًى (ويكيبيديا العربية)
+    title_en: Arabic Wikipedia, Harf ma'na (navbox taxonomy used as a checklist)
+    kind: encyclopedia
+    tier: D
+    licence: CC BY-SA 4.0
+    excerpt_policy: paraphrase
+    url: https://ar.wikipedia.org/wiki/حرف_معنى
+    retrieved: 2026-10-27
+  sarf-families-handout:
+    title_en: Sarf Families (2018 teaching handout, Forms II–X by weak-letter type)
+    kind: handout
+    tier: B
+    licence: unknown author; paraphrase only, do not embed
+    excerpt_policy: paraphrase
+    note_en: Arabic/Sources/sarf-families.pdf; text not extractable, re-type.
+  dar-ul-huda-sarf-summary:
+    title_en: Arabic Morphology Summary (Dar-ul-Huda handout, 2018)
+    author_en: Mohammed Ougradar
+    kind: handout
+    tier: B
+    licence: institutional handout; paraphrase only, do not embed
+    excerpt_policy: paraphrase
+    note_en: Arabic/Sources/sarf-summary-table.pdf; Indo-Pak terminology (gardaan, pesh/zabar/zer).
+  # ---- matns and classical works added with the first hand-written concepts ----
+  shudhur:
+    title_ar: مَتْنُ شُذُورِ الذَّهَب
+    title_en: Shudhur al-Dhahab (the matn)
+    author_ar: ابْنُ هِشَام
+    author_en: Ibn Hisham
+    died_ah: 761
+    turath_id: 96770
+    kind: matn
+    tier: A
+    licence: public domain
+    excerpt_policy: full
+    note_en: Record 2 (p. 2) defines declension as an explicit or implied effect brought by the governing word to the end of the declinable noun and the imperfect verb.
+  sharh-shudhur:
+    title_ar: شَرْحُ شُذُورِ الذَّهَب
+    title_en: Sharh Shudhur al-Dhahab
+    author_ar: ابْنُ هِشَام
+    author_en: Ibn Hisham
+    died_ah: 761
+    turath_id: 6969
+    kind: sharh
+    tier: A
+    licence: public domain (al-Daqr edition apparatus excluded)
+    excerpt_policy: short
+    note_en: Records 67-69 (pp. 85-87) cover implied declension of the maqsur, manqus and weak verbs with Quranic examples.
+  shafiya:
+    title_ar: الشَّافِيَةُ فِي عِلْمِ التَّصْرِيف
+    title_en: al-Shafiya fi ilm al-tasrif
+    author_ar: ابْنُ الحَاجِب
+    author_en: Ibn al-Hajib
+    died_ah: 646
+    turath_id: 22391
+    kind: matn
+    tier: A
+    licence: public domain
+    excerpt_policy: full
+  mulha:
+    title_ar: مُلْحَةُ الإِعْرَاب
+    title_en: Mulhat al-Irab
+    author_ar: الحَرِيرِي
+    author_en: al-Hariri
+    died_ah: 516
+    turath_id: 7840
+    kind: matn
+    tier: A
+    licence: public domain
+    excerpt_policy: full
+  lumha-sharh-mulha:
+    title_ar: اللُّمْحَةُ فِي شَرْحِ المُلْحَة
+    title_en: al-Lumha fi sharh al-Mulha
+    author_ar: ابْنُ الصَّائِغ
+    author_en: Ibn al-Sa'igh
+    died_ah: 720
+    turath_id: 7341
+    kind: sharh
+    tier: A
+    licence: public domain (edition apparatus excluded)
+    excerpt_policy: short
+  jazuliyya:
+    title_ar: المُقَدِّمَةُ الجَزُولِيَّةُ فِي النَّحْو
+    title_en: al-Muqaddima al-Jazuliyya
+    author_ar: الجَزُولِي
+    author_en: al-Jazuli
+    died_ah: 607
+    turath_id: 124338
+    kind: classical
+    tier: A
+    licence: public domain (edition apparatus excluded)
+    excerpt_policy: short
+  tawdih-al-maqasid:
+    title_ar: تَوْضِيحُ المَقَاصِدِ وَالمَسَالِكِ بِشَرْحِ أَلْفِيَّةِ ابْنِ مَالِك
+    title_en: Tawdih al-Maqasid wa-l-Masalik
+    author_ar: المُرَادِي (ابْنُ أُمِّ قَاسِم)
+    author_en: al-Muradi (Ibn Umm Qasim)
+    died_ah: 749
+    turath_id: 9988
+    kind: sharh
+    tier: A
+    licence: public domain (edition apparatus excluded)
+    excerpt_policy: short
+  dalil-al-talibin:
+    title_ar: دَلِيلُ الطَّالِبِينَ لِكَلَامِ النَّحْوِيِّين
+    title_en: Dalil al-Talibin li-kalam al-nahwiyyin
+    author_ar: مَرْعِي الكَرْمِي
+    author_en: Mar'i al-Karmi
+    died_ah: 1033
+    turath_id: 254
+    kind: classical
+    tier: A
+    licence: public domain (edition apparatus excluded)
+    excerpt_policy: short
+  insaf:
+    title_ar: الإِنْصَافُ فِي مَسَائِلِ الخِلَاف
+    title_en: al-Insaf fi Masa'il al-Khilaf bayn al-Nahwiyyin al-Basriyyin wa-l-Kufiyyin
+    author_ar: أَبُو البَرَكَاتِ الأَنْبَارِيّ
+    author_en: Abu l-Barakat al-Anbari
+    died_ah: 577
+    turath_id: 7362
+    kind: classical
+    tier: A
+    licence: public domain (al-Maktaba al-Asriyya 2003 edition apparatus and Muhyi al-Din Abd al-Hamid's hashiya excluded)
+    excerpt_policy: short
+    note_en: Mas'ala 28 (vol. 1 pp. 190-192) is the Basran-Kufan dispute on the origin of derivation cited in masdar.md.
+  ibn-al-wardi-tahrir:
+    title_ar: تَحْرِيرُ الخَصَاصَةِ فِي تَيْسِيرِ الخُلَاصَة
+    title_en: Tahrir al-Khasasa fi Taysir al-Khulasa (sharh on the Alfiyya)
+    author_ar: زَيْنُ الدِّينِ ابْنُ الوَرْدِيّ
+    author_en: Zayn al-Din Ibn al-Wardi
+    died_ah: 749
+    turath_id: 17715
+    kind: sharh
+    tier: A
+    licence: public domain (edition apparatus excluded)
+    excerpt_policy: short
+    note_en: Record 112 (vol. 1 p. 120) gives the compact sahih / maqsur / manqus summary quoted in ism-sahih.md.
+  maqasid-shafiya:
+    title_ar: المَقَاصِدُ الشَّافِيَةُ فِي شَرْحِ الخُلَاصَةِ الكَافِيَة
+    title_en: al-Maqasid al-Shafiya (al-Shatibi's sharh on the Alfiyya)
+    author_ar: الشَّاطِبِيّ
+    author_en: al-Shatibi
+    died_ah: 790
+    turath_id: 20562
+    kind: sharh
+    tier: A
+    licence: public domain (edition apparatus excluded)
+    excerpt_policy: short
+  # ---- modern manuals (paraphrase only) ----
+  shadha-al-arf:
+    title_ar: شَذَا العَرْفِ فِي فَنِّ الصَّرْف
+    title_en: Shadha al-Arf fi fann al-sarf
+    author_ar: أَحْمَد الحَمَلَاوِي
+    author_en: Ahmad al-Hamalawi
+    died_ah: 1351
+    turath_id: 11243
+    kind: modern
+    tier: B
+    licence: author died 1932; treated as paraphrase-only until the edition's status is confirmed
+    excerpt_policy: paraphrase
+    note_en: Standard beginners' sarf manual; used for the three tenses, the imperfect prefixes and the derivation of the imperative.
+  nahw-wadih:
+    title_ar: النَّحْوُ الوَاضِح
+    title_en: al-Nahw al-Wadih fi Qawa'id al-Lugha al-Arabiyya
+    author_ar: عَلِيّ الجَارِم وَمُصْطَفَى أَمِين
+    author_en: Ali al-Jarim and Mustafa Amin
+    died_ah: 1368
+    turath_id: 10018
+    kind: modern
+    tier: B
+    licence: copyrighted school grammar; paraphrase and cite the page
+    excerpt_policy: paraphrase
+    note_en: Numbered rules (e.g. 41-42 on the manqus, 103-104 on jamid and mushtaqq) are convenient teaching statements.
+  mujaz-afghani:
+    title_ar: المُوجَزُ فِي قَوَاعِدِ اللُّغَةِ العَرَبِيَّة
+    title_en: al-Mujaz fi Qawa'id al-Lugha al-Arabiyya
+    author_ar: سَعِيد الأَفْغَانِيّ
+    author_en: Sa'id al-Afghani
+    died_ah: 1417
+    turath_id: 8570
+    kind: modern
+    tier: B
+    licence: copyrighted; paraphrase and cite the page
+    excerpt_policy: paraphrase
+    note_en: Record 197 (p. 197) lists the seven derived nouns and states that the masdar is the origin of all of them.

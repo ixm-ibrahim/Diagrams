@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% block main %}
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ href('') }}">Map</a></li><li aria-current="page">Search</li></ol></nav>
+<header class="title-block"><h1>Search</h1>
+<p class="summary">Type an Arabic term with or without ḥarakāt, an English gloss or a transliteration. Results update as you type; use ↑ ↓ and Enter.</p></header>
+<form class="search page-search" role="search" aria-label="Search the map" action="" method="get">
+<label class="visually-hidden" for="q-page">Search the map</label>
+<input id="q-page" type="search" name="q" placeholder="مقصور · maqsur · shortened noun" autocomplete="off" spellcheck="false" autofocus data-src="{{ asset('search.json') }}" data-rel="{{ rel }}">
+<p class="count" aria-live="polite"></p>
+<div class="search-out" hidden><ul class="results" role="listbox" aria-label="Search results"></ul></div>
+</form>
+<noscript><p>Search needs JavaScript. Without it, use the <a href="{{ href('outline.html') }}">outline</a>, the <a href="{{ href('glossary/') }}">glossary</a> or <a href="{{ href('f/') }}">the facet views</a>.</p></noscript>
+{% endblock %}

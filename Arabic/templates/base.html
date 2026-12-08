@@ -1,0 +1,49 @@
+{% import '_macros.html' as m with context %}
+<!doctype html>
+<html lang="en" class="lang-bi"{% if concept_id %} data-concept="{{ concept_id }}"{% endif %}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}{% if title != 'Arabic Map' %} · Arabic Map{% endif %}</title>
+{% if description %}<meta name="description" content="{{ description }}">{% endif %}
+<link rel="stylesheet" href="{{ asset('site.css') }}">
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('am.theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);var l=localStorage.getItem('am.lang');if(l==='ar'||l==='en'){d.classList.remove('lang-bi');d.classList.add('lang-'+l);}}catch(e){}})();</script>
+</head>
+<body{% if body_class %} class="{{ body_class }}"{% endif %}>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="brand-line" aria-hidden="true"></div>
+<nav class="site-nav" aria-label="Site">
+<a class="home" href="{{ href('') }}">Arabic Map</a>
+<a href="{{ href('outline.html') }}">Outline</a>
+<a href="{{ href('glossary/') }}">Glossary</a>
+{# The live region sits outside the hidden results box so screen readers hear the count change. #}
+<form class="search header-search" role="search" aria-label="Site search" action="{{ href('search/') }}" method="get">
+<label class="visually-hidden" for="q-head">Search the map</label>
+<input id="q-head" type="search" name="q" placeholder="Search … ( / )" autocomplete="off" spellcheck="false" data-src="{{ asset('search.json') }}" data-rel="{{ rel }}">
+<p class="count visually-hidden" aria-live="polite"></p>
+<div class="search-out" hidden><ul class="results" role="listbox" aria-label="Search results"></ul></div>
+</form>
+<button type="button" class="toggle" data-toggle="theme" title="Theme (auto, light, dark)">Theme</button>
+<button type="button" class="toggle" data-toggle="lang" title="Language order (bilingual, Arabic first, English first)">AR·EN</button>
+</nav>
+</header>
+<div class="layout">
+<aside class="sidebar">
+<details class="outline-drawer" id="outline" data-src="{{ asset('graph.json') }}" data-rel="{{ rel }}">
+<summary>Outline</summary>
+<nav aria-label="Outline">{{ m.tree(outline) }}<p class="outline-foot"><a href="{{ href('outline.html') }}">Full outline</a></p></nav>
+</details>
+</aside>
+<main id="main" tabindex="-1">
+{% block main %}{% endblock %}
+</main>
+</div>
+<footer class="site-footer">
+<nav aria-label="Footer"><a href="{{ href('') }}">Home</a> · <a href="{{ href('outline.html') }}">Outline</a> · <a href="{{ href('search/') }}">Search</a> · <a href="{{ href('f/') }}">Facets</a> · <a href="{{ href('sources/') }}">Sources</a> · <a href="{{ href('glossary/') }}">Glossary</a> · <a href="{{ href('_status.html') }}">Status</a></nav>
+<p>Arabic Map: a map of Arabic grammar. Arabic first, every term vocalised, every claim sourced.</p>
+</footer>
+<script src="{{ asset('tree.js') }}" defer></script>
+<script src="{{ asset('search.js') }}" defer></script>
+</body>
+</html>
