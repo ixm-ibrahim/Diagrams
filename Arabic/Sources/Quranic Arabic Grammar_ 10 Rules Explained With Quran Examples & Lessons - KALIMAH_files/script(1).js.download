@@ -1,0 +1,37 @@
+(function($){
+	$( '.entry-header' ).remove();
+    $( '#goog-gt-tt .top' ).remove();
+	let kalimahScrollIndex = 0;
+	let kalimahScrollWidth = $( '#kalimah-custom-teachers-slider .kalimah-teacher' ).outerWidth();
+	let kalimahSlidesNumber = $( '#kalimah-custom-teachers-slider .kalimah-teacher' ).length;
+	$( '#kalimah-custom-teachers-slider .kalimah-teacher' ).each(function(){
+		$(this).clone().appendTo( '#kalimah-custom-teachers-slider-inner' );
+	});
+	$( '#kalimah-custom-teachers-slider .kalimah-teacher:first-child' ).attr( 'id', 'kalimah-teachers-first-slide' );
+	function kalimahSliderInit(){
+		kalimahScrollIndex++;
+		if ( kalimahScrollIndex > kalimahSlidesNumber ) kalimahScrollIndex = 1;
+		if ( kalimahScrollIndex == kalimahSlidesNumber ) {
+			$( '#kalimah-teachers-first-slide' ).one( 'transitionend', function(){
+				$( '#kalimah-teachers-first-slide' ).css({
+					'margin-left': 0,
+					'transition' : 'none',
+				});
+			});
+		}
+		$( '#kalimah-teachers-first-slide' ).css({
+			'margin-left': -kalimahScrollWidth * kalimahScrollIndex,
+			'transition' : 'margin-left .3s ease',
+		});
+	}
+	setInterval( kalimahSliderInit, 5000 );
+	$( '#kalimah-teachers-slider-next-btn' ).on( 'click', kalimahSliderInit );
+	$( '#kalimah-teachers-slider-prev-btn' ).on( 'click', function(){
+		kalimahScrollIndex--;
+		if ( kalimahScrollIndex < 0 ) kalimahScrollIndex = 0;
+		$( '#kalimah-teachers-first-slide' ).css({
+			'margin-left': -kalimahScrollWidth * kalimahScrollIndex,
+			'transition' : 'margin-left .3s ease',
+		});
+	});
+})(jQuery);

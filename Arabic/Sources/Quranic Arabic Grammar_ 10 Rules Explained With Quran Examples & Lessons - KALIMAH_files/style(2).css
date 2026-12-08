@@ -1,0 +1,159 @@
+/*
+ Theme Name:   GeneratePress Child
+ Theme URI:    https://generatepress.com
+ Description:  Default GeneratePress child theme
+ Author:       Tom Usborne
+ Author URI:   https://tomusborne.com
+ Template:     generatepress
+ Version:      0.1
+*/
+.footer-widgets a {
+	color: #fff !important;
+}
+#kalimah-custom-teachers-slider {
+	padding: 0 50px;
+  position: relative;
+}
+#kalimah-custom-teachers-slider-inner {
+	display: flex;
+  overflow: hidden;
+}
+#kalimah-custom-teachers-slider .kalimah-teacher {
+	display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+	flex: 25% 1 0;
+    padding: 0 15px;
+}
+#kalimah-custom-teachers-slider .kalimah-teacher-image {
+	height: 200px;
+    width: 200px;
+	border-radius: 100%;
+    border: 8px solid #fff;
+    box-shadow: 0 0 15px rgb(0 0 0 / 15%);
+    margin-bottom: 15px;
+}
+#kalimah-custom-teachers-slider .kalimah-teacher-name {
+	margin-bottom: 5px;
+    font-weight: 600;
+    color: var(--e-global-color-secondary);
+    text-align: center;
+}
+#kalimah-custom-teachers-slider .kalimah-teacher-title {
+	margin-bottom: 5px;
+	font-size: 14px;
+    text-align: center;
+}
+#kalimah-custom-teachers-slider .kalimah-teacher-desc {
+	margin: 0;
+    color: #333;
+    font-weight: 500;
+    font-size: 10px;
+	text-align: center;
+}
+#kalimah-custom-teachers-slider .kalimah-teachers-slider-btn {
+	position: absolute;
+    top: 30%;
+    background-color: #fff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    box-shadow: 0 0 10px rgb(0 0 0 / 25%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+	border: none;
+	color: var(--e-global-color-primary);
+}
+#kalimah-custom-teachers-slider .kalimah-teachers-slider-btn:focus {
+	outline: none;
+}
+#kalimah-custom-teachers-slider .kalimah-teachers-slider-btn i {
+	font-style: normal;
+}
+#kalimah-teachers-slider-next-btn {
+	right: 0;
+}
+#kalimah-teachers-slider-prev-btn {
+	left: 0;
+}
+#kalimah-teachers-slider-next-btn i::before,
+#kalimah-teachers-slider-prev-btn i::before {
+	font-family: "Font Awesome 5 Free";
+	font-weight: 600;
+}
+#kalimah-teachers-slider-next-btn i::before {
+	content: "\f054";
+}
+#kalimah-teachers-slider-prev-btn i::before {
+	content: "\f053";
+}
+@media(max-width: 768px){
+	#kalimah-custom-teachers-slider .kalimah-teacher {
+		flex: 50% 1 0;
+	}
+	#kalimah-custom-teachers-slider .kalimah-teacher-name {
+		font-size: 14px;
+	}
+    #kalimah-custom-teachers-slider .kalimah-teacher-title,
+	#kalimah-custom-teachers-slider .kalimah-teacher-desc {
+		font-size: 12px;
+	}
+}
+@media(max-width: 426px){
+	#kalimah-custom-teachers-slider .kalimah-teacher {
+		flex: 100% 1 0;
+	}
+	#kalimah-custom-teachers-slider .kalimah-teachers-slider-btn {
+		top: 40%;
+	}
+	#kalimah-teachers-slider-next-btn {
+		right: 10px;
+	}
+	#kalimah-teachers-slider-prev-btn {
+		left: 10px;
+	}
+}
+
+/* Custom */
+@media (max-width:768px) {
+    #mobile-header {
+        padding-top: 25px;
+    }
+
+    .mobile-header-navigation .site-logo.mobile-header-logo img {
+        height: 60px;
+        width: 120px;
+        padding: 0;
+        object-fit: cover;
+    }
+}
+
+@media (min-width:769px) {
+    .menu-bar-item.account-item {
+        display: none;
+    }
+}
+
+.gt_switcher_wrapper {
+    right: 0 !important;
+}
+
+a.fixed-btn-sm {
+    display: none;
+}
+@media (max-width:768px) {
+    a.fixed-btn-sm {
+        position: fixed;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        top: 0px;
+        left: 30px;
+        font-size: 14px;
+        padding: 2px 15px;
+        color: #fff;
+        background-color: #0bf;
+    }
+}
