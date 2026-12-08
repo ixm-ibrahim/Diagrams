@@ -1,5 +1,7 @@
 # The Arabic Map: the vision and how development has gone
 
+Note, 2026-12-08: this file will most likely need to be redrafted entirely. In the user's words, it "has a lot of baggage that is not needed and information that will slow down progress".
+
 Written by Claude on 2026-12-08 from the project's own records, for the user to correct. Words in quotation marks are the user's. A line that begins "Reading:" is Claude's own conclusion and not something the user said.
 
 ## The short answer
@@ -27,7 +29,7 @@ What the user asked for, as the project's notes record it between 2026-10-30 and
 
 - The drawing, February to March 2025. One draw.io page of about 2,740 boxes, with about 350 topic titles and about 110 finished cards. It was slow to open and to zoom, could not be searched, and stalled after a month. What it leaves: the shape and the quality the user expects. By the user's decision it is inspiration, not content to copy.
 - The website plan, 2026-10-30. A plan in eight phases for a website with one page per topic. The first two phases were built the same day on an accidental go-ahead: the build tools, 247 tests and 29 hand-written topic pages. The user had not read the plan yet and judged the work premature, so it was set aside on a branch the next day. What it leaves: a working way to build pages, if it is wanted.
-- The outline from the books, 2026-10-31 to 2026-11-06. Sixteen books were read and merged into 7,349 topics, each with every book's wording. The first merge came out as the books' tables of contents joined together, and the user rejected its structure: "you're supposed to be streamlining this effort to make my job easier". It was rebuilt as three designed outlines with one question per step, shown in a viewer with an Arabic and English switch. On 2026-11-04 the user wrote "the general classifications seem to be really good", and the rounds on names ran until 2026-11-06. It stopped with nine decisions open, when the user's questions turned from the names to the grammar itself: "I'm still confused". None of it was ever committed. What it leaves: the three outlines, the topics with the books' wording, a glossary of 1,150 terms, and the viewer.
+- The outline from the books, 2026-10-31 to 2026-11-06. Sixteen books were read and merged into 7,349 topics, each with every book's wording. The first merge came out as the books' tables of contents joined together, and the user rejected its structure: "you're supposed to be streamlining this effort to make my job easier". It was rebuilt as three designed outlines with one question per step, shown in a viewer with an Arabic and English switch. On 2026-11-04 the user wrote "the general classifications seem to be really good", and the rounds on names ran until 2026-11-06. It stopped with nine decisions open, when the user's questions turned from the names to the grammar itself: "I'm still confused". None of it was committed while the work went on. What it leaves: the three outlines, the topics with the books' wording, a glossary of 1,150 terms, and the viewer.
 
 Between the third attempt and today came the understanding outline, 2026-11-06 to 2026-12-08. The user wrote the grammar's logic in their own words, from the two necessary parts of a sentence down to why a word ends the way it does. They called it settled on 2026-12-01. On 2026-12-08 they closed the question that was still open in it, why the imperfect verb has three classifications.
 
@@ -36,7 +38,7 @@ Reading: each attempt built the structure before the logic behind it was settled
 ## 3. The restart begins from the understanding outline, and the rest is still to be decided
 
 - Settled: this branch, arabic-map, begins with two files, understanding.md and this one. The user's words on 2026-12-08: "we're going to effectively start over, but we can use that as a stash for older work".
-- Settled: the older work is kept. The website plan is on the branch arabic-map-old-work. As of 2026-12-08 the outline from the books is in the folder Arabic/Map on the user's machine and in no commit.
+- Settled: the older work is kept on the branch arabic-map-old-work. That branch holds the website plan, and the outline from the books as it stood on 2026-12-08.
 - Settled, as rules for the work: nothing is committed or pushed without the user's word, Map work stays on its own branch and off main, the work is judged by what a reader sees and not by what the files hold, and everything is written in plain language.
 - Open: how the new Map is to be built out of the understanding outline.
 - Open: which parts of the older work are reused, and in what order.
@@ -53,4 +55,4 @@ Reading: each attempt built the structure before the logic behind it was settled
 - 2026-11-06: a deck of 78 flashcards on inflection.
 - 2026-11-11: understanding.md begun.
 - 2026-12-01: the full outline called settled; the compact version written.
-- 2026-12-08: the verb's three classifications closed; the branch arabic-map begun with this file and understanding.md.
+- 2026-12-08: the verb's three classifications closed; the branch arabic-map begun with this file and understanding.md; the older work put on the branch arabic-map-old-work.
