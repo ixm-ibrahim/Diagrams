@@ -5,18 +5,30 @@
  *   - swap the nutrient bound to that axis (other axes' nutrients are
  *     disabled so each nutrient is used at most once)
  *   - flip the direction (↓ low is best  /  ↑ high is best)
- *   - set a min/max constraint range in raw nutrient units, with a reset
- *     button that pulls the range back to the dataset envelope
+ *   - set a min/max constraint range in the unit the header toggle selects
+ *     (per 100g or per serving), with a reset button that pulls the range
+ *     back to that unit's default window
  *
- * Changing the nutrient also resets the constraint to the new nutrient's
- * dataset envelope (units would be meaningless otherwise — 100 kcal vs
- * 100 mg sodium are not the same value).
+ * Changing the nutrient brings back the window that nutrient last had on an
+ * axis IN THE SAME UNIT, or the unit's default window if it never had one
+ * (a per-100g window on a per-serving axis is the wrong scale: fibre runs to
+ * 100 g per 100g but only about 50 g per serving).
  *
- * The popover closes on Esc, click-outside, or camera move.
+ * The popover closes on Esc, click-outside, or a click on the empty canvas.
  */
 
 import * as THREE from 'three';
 import { NUTRIENT_META, NUTRIENT_FIELDS, NUTRIENT_DEFAULTS } from '../data/schema.js';
+import { normalizeUnit } from '../core/unit.js';
+
+/* state.nutrientPrefs[nutrient] keeps one window per unit. `constraint` is
+ * the per-100g one: it is the field main.js seeds at boot and that saved
+ * settings already carry. The per-serving window sits beside it. */
+const PREF_WINDOW_KEY = { '100g': 'constraint', serving: 'constraintServing' };
+
+function isWindow(c) {
+  return !!c && Number.isFinite(c.min) && Number.isFinite(c.max) && c.max > c.min;
+}
 
 export function mountAxisPicker({ getCamera, renderer, controls, state, getAxisNameSprites, getAxisDefault }) {
   const dom = renderer.domElement;
@@ -56,7 +68,55 @@ export function mountAxisPicker({ getCamera, renderer, controls, state, getAxisN
     return String(Math.round(v * 10) / 10);
   }
 
+  function activeUnit() {
+    return normalizeUnit(state.get('nutrientUnit'));
+  }
+
+  /* The window an axis gets when nothing better is known: the active unit's
+   * default from main.js, else the dataset envelope. */
+  function unitDefaultWindow(nutrient) {
+    if (typeof getAxisDefault === 'function') {
+      const d = getAxisDefault(nutrient);
+      if (isWindow(d)) return { min: d.min, max: d.max };
+    }
+    const range = state.get('normalized').ranges[nutrient];
+    return { min: range.min, max: range.max };
+  }
+
+  /* A selector that finds the same control in the next rendering of the
+   * popover, or null for anything outside it. */
+  function focusKeyOf(el) {
+    if (!el || !popover.contains(el)) return null;
+    if (el.matches('input[type="radio"]')) return `input[name="${el.name}"][value="${el.value}"]`;
+    const cls = ['axis-picker-nutrient', 'axis-picker-range-min', 'axis-picker-range-max', 'axis-picker-reset']
+      .find(c => el.classList.contains(c));
+    return cls ? `.${cls}` : null;
+  }
+
+  /* Every change redraws the popover, which replaces its fields. By then the
+   * user has usually moved on to the next field (a click or Tab is what
+   * committed the change), so that field gets the keyboard back, with
+   * anything typed into it and not yet committed. Left on the page, the
+   * next digits would go to the one-key shortcuts and turn the camera. */
   function renderPopover(axisIndex) {
+    const focused = document.activeElement;
+    const focusKey = focusKeyOf(focused);
+    const typed = focusKey && focused.dataset.typed === 'true'
+      ? { value: focused.value, start: focused.selectionStart, end: focused.selectionEnd }
+      : null;
+    drawPopover(axisIndex);
+    if (!focusKey) return;
+    const next = popover.querySelector(focusKey);
+    if (!next) return;
+    if (typed) {
+      next.value = typed.value;
+      next.dataset.typed = 'true';
+      try { next.setSelectionRange(typed.start, typed.end); } catch { /* number fields have no caret API */ }
+    }
+    next.focus({ preventScroll: true });
+  }
+
+  function drawPopover(axisIndex) {
     const axes = state.get('axes');
     const ranges = state.get('normalized').ranges;
     const current = axes[axisIndex];
@@ -67,8 +127,12 @@ export function mountAxisPicker({ getCamera, renderer, controls, state, getAxisN
       axes.filter((_, i) => i !== axisIndex).map(a => a.nutrient)
     );
 
-    const unitLong = NUTRIENT_META[current.nutrient].unitLong;
+    /* NUTRIENT_META.unitLong is fixed text ("g per 100g"); the numbers shown
+     * here follow the header toggle, so the unit wording has to as well. */
+    const unitPhrase = activeUnit() === 'serving' ? 'per serving' : 'per 100g';
     const unitShort = NUTRIENT_META[current.nutrient].unit;
+    const unitLong = `${unitShort} ${unitPhrase}`;
+    const resetTarget = unitDefaultWindow(current.nutrient);
 
     popover.innerHTML = `
       <div class="axis-picker-title">Axis ${axisIndex + 1}</div>
@@ -81,7 +145,7 @@ export function mountAxisPicker({ getCamera, renderer, controls, state, getAxisN
             const sel  = n === current.nutrient ? ' selected' : '';
             const dis  = used ? ' disabled' : '';
             const suffix = used ? ' — in use' : '';
-            return `<option value="${n}"${sel}${dis}>${meta.label} (${meta.unitLong})${suffix}</option>`;
+            return `<option value="${n}"${sel}${dis}>${meta.label} (${meta.unit} ${unitPhrase})${suffix}</option>`;
           }).join('')}
         </select>
       </label>
@@ -128,7 +192,7 @@ export function mountAxisPicker({ getCamera, renderer, controls, state, getAxisN
           </label>
         </div>
         <button type="button" class="axis-picker-reset btn btn-ghost"
-                title="Reset to dataset range (${fmtNumberInputValue(range.min)}–${fmtNumberInputValue(range.max)} ${unitShort})">
+                title="Reset to the default range (${fmtNumberInputValue(resetTarget.min)}–${fmtNumberInputValue(resetTarget.max)} ${unitLong})">
           <span aria-hidden="true">↻</span>
           <span>Reset to full range</span>
         </button>
@@ -143,31 +207,36 @@ export function mountAxisPicker({ getCamera, renderer, controls, state, getAxisN
       const oldAxis = allAxes[axisIndex];
       const oldNutrient = oldAxis.nutrient;
       const prefs = state.get('nutrientPrefs') || {};
+      /* Only the active unit's window is written or read: the leaving
+       * nutrient keeps the window it had in the other unit, and the
+       * incoming one never inherits a window measured in the other unit. */
+      const windowKey = PREF_WINDOW_KEY[activeUnit()];
 
       const updatedPrefs = {
         ...prefs,
         [oldNutrient]: {
+          ...(prefs[oldNutrient] || {}),
           direction: oldAxis.direction,
           orientation: oldAxis.orientation,
-          constraint: oldAxis.constraint,
+          [windowKey]: oldAxis.constraint,
         },
       };
-      const target = updatedPrefs[newNutrient] || {
-        direction: NUTRIENT_DEFAULTS[newNutrient].direction,
-        orientation: NUTRIENT_DEFAULTS[newNutrient].orientation,
-        constraint: { min: ranges[newNutrient].min, max: ranges[newNutrient].max },
-      };
+      const saved = updatedPrefs[newNutrient] || {};
+      const defaults = NUTRIENT_DEFAULTS[newNutrient] || {};
+      const savedWindow = saved[windowKey];
 
       const newAxes = allAxes.map((a, i) =>
         i === axisIndex ? {
           nutrient: newNutrient,
-          direction: target.direction,
-          orientation: target.orientation,
-          constraint: target.constraint,
+          direction: saved.direction || defaults.direction,
+          orientation: saved.orientation || defaults.orientation,
+          constraint: isWindow(savedWindow)
+            ? { min: savedWindow.min, max: savedWindow.max }
+            : unitDefaultWindow(newNutrient),
         } : a);
 
       state.set({ nutrientPrefs: updatedPrefs, axes: newAxes });
-      reanchorPopover(axisIndex);
+      reanchorPopover();
     });
     popover.querySelectorAll('input[name="ax-dir"]').forEach(input => {
       input.addEventListener('change', () => {
@@ -193,19 +262,16 @@ export function mountAxisPicker({ getCamera, renderer, controls, state, getAxisN
     }
     minInput.addEventListener('change', commitRange);
     maxInput.addEventListener('change', commitRange);
+    for (const input of [minInput, maxInput]) {
+      input.addEventListener('input', () => { input.dataset.typed = 'true'; });
+      input.addEventListener('change', () => { delete input.dataset.typed; });
+    }
 
     popover.querySelector('.axis-picker-reset').addEventListener('click', () => {
-      // Phase 13.75 round 6: reset to the canonical per-nutrient
-      // default (e.g. calories 0–1000, protein 0–100) rather than the
-      // dataset envelope. The envelope was the original behavior but
-      // gave ragged values like 0–902 kcal; defaults keep the axis
-      // cube on round numbers and matches first-load.
-      const def = typeof getAxisDefault === 'function'
-        ? getAxisDefault(current.nutrient)
-        : { min: range.min, max: range.max };
-      updateAxis(axisIndex, {
-        constraint: { min: def.min, max: def.max },
-      });
+      // The unit's default window (calories 0–1000 per 100g), not the
+      // dataset envelope: the envelope has ragged ends such as 0–902 kcal,
+      // the default keeps the cube on round numbers and matches first load.
+      updateAxis(axisIndex, { constraint: unitDefaultWindow(current.nutrient) });
     });
   }
 
@@ -213,16 +279,27 @@ export function mountAxisPicker({ getCamera, renderer, controls, state, getAxisN
     const axes = state.get('axes').map((a, i) =>
       i === axisIndex ? { ...a, ...patch } : a);
     state.set({ axes });
-    reanchorPopover(axisIndex);
+    reanchorPopover();
   }
 
   // Axes rebuild drops our sprite reference. Re-anchor to the freshly-built
   // sprite on the next frame and re-render the popover so its values reflect
   // the committed state. The popover stays open until the user dismisses it
   // (Esc, click-outside, or click on empty canvas).
-  function reanchorPopover(axisIndex) {
+  //
+  // One refresh per frame however many changes ask for one: a unit switch
+  // changes the unit and the axes in the same tick, and a drag on an axis
+  // line changes the axes on every pointer move.
+  let refreshQueued = false;
+  function reanchorPopover() {
+    if (refreshQueued) return;
+    refreshQueued = true;
     requestAnimationFrame(() => {
-      if (openAxisIndex !== axisIndex) return;
+      refreshQueued = false;
+      // It may have been closed since the refresh was asked for. If it was
+      // reopened on another axis, that axis is the one to show.
+      if (popover.hidden || openAxisIndex < 0) return;
+      const axisIndex = openAxisIndex;
       if (openAnchorEl) {
         renderPopover(axisIndex);
         positionAtElement(openAnchorEl);
@@ -284,10 +361,10 @@ export function mountAxisPicker({ getCamera, renderer, controls, state, getAxisN
   function spriteUnderPointer() {
     const sprites = getAxisNameSprites();
     if (!sprites || sprites.length === 0) return null;
-    // Phase 13.5 round 7: three.js's raycaster doesn't walk ancestor
-    // visibility, so an axis-name sprite under labelsGroup.visible=false
-    // would still open the picker. Mirror the visibility filter from
-    // scene/picking.js so a hidden label is truly inert.
+    // three.js's raycaster doesn't walk ancestor visibility, so an
+    // axis-name sprite under labelsGroup.visible=false would still open
+    // the picker. Mirror the visibility filter from scene/picking.js so a
+    // hidden label is truly inert.
     const visibleSprites = sprites.filter(s => {
       let o = s;
       while (o) {
@@ -297,17 +374,32 @@ export function mountAxisPicker({ getCamera, renderer, controls, state, getAxisN
       return true;
     });
     if (visibleSprites.length === 0) return null;
-    raycaster.setFromCamera(pointer, getCamera());
+    /* OrbitControls turns the camera inside its own pointer handlers and
+     * leaves the matrices half-updated until the next frame; a ray cast
+     * before then would start from a pose the camera never had. */
+    const camera = getCamera();
+    camera.updateMatrixWorld();
+    raycaster.setFromCamera(pointer, camera);
     const hits = raycaster.intersectObjects(visibleSprites, false);
     return hits.length ? hits[0].object : null;
   }
+
+  /* How far a press may travel and still be a tap. A finger or a pen slides
+   * more during a tap than a mouse does during a click; with the mouse's
+   * allowance a tap on an axis name was read as a drag and dropped. The
+   * same two allowances as scene/picking.js gives a tap on a dot. */
+  const DRAG_THRESHOLD_PX = 4;
+  const COARSE_DRAG_THRESHOLD_PX = 10;
+  const dragThreshold = (ev) => (ev.pointerType === 'touch' || ev.pointerType === 'pen'
+    ? COARSE_DRAG_THRESHOLD_PX : DRAG_THRESHOLD_PX);
 
   let downX = 0, downY = 0, isDrag = false;
   dom.addEventListener('pointerdown', (ev) => {
     downX = ev.clientX; downY = ev.clientY; isDrag = false;
   });
   dom.addEventListener('pointermove', (ev) => {
-    if (ev.buttons !== 0 && (Math.abs(ev.clientX - downX) > 4 || Math.abs(ev.clientY - downY) > 4)) {
+    const limit = dragThreshold(ev);
+    if (ev.buttons !== 0 && (Math.abs(ev.clientX - downX) > limit || Math.abs(ev.clientY - downY) > limit)) {
       isDrag = true;
     }
     setPointer(ev);
@@ -350,7 +442,21 @@ export function mountAxisPicker({ getCamera, renderer, controls, state, getAxisN
     else if (openSprite) positionPopover(openSprite);
   });
 
-  // Phase 13.75: open the picker programmatically for a given axis
+  /* The unit and the axes can change while the popover is open without going
+   * through it: the Keto view button or the unit toggle reached from the
+   * keyboard, a drag on an axis line in the scene. Its unit wording and the
+   * values it shows would then be stale, and it would stay anchored to an
+   * axis label that no longer exists. Re-rendering waits a frame, like every
+   * other refresh here, so it runs after main.js has swapped state.axes to
+   * the new unit's copy. The unit is watched as well as the axes because a
+   * unit switch leaves state.axes alone when both units hold the same list. */
+  function refreshIfOpen() {
+    if (!popover.hidden && openAxisIndex >= 0) reanchorPopover();
+  }
+  state.subscribe(s => s.nutrientUnit, refreshIfOpen);
+  state.subscribe(s => s.axes, refreshIfOpen);
+
+  // Open the picker programmatically for a given axis
   // index. If an anchor element is passed (the user clicked the row in
   // the Axes panel), anchor to that DOM element so the popover appears
   // next to what was clicked. Without an anchor (called from another
@@ -373,7 +479,11 @@ export function mountAxisPicker({ getCamera, renderer, controls, state, getAxisN
   }
 
   function positionAtElement(el) {
-    if (!el) return;
+    /* The Axes panel rebuilds its rows whenever the axes change, which
+     * detaches the button the popover was opened from. A detached element
+     * measures as a zero box at the origin, so the popover would jump to the
+     * corner after every change made in it; it stays where it is instead. */
+    if (!el || !el.isConnected) return;
     const rect = el.getBoundingClientRect();
     popover.style.left = '0px';
     popover.style.top  = '0px';

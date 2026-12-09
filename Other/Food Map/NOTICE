@@ -1,0 +1,70 @@
+Food Map: notices
+=================
+
+Software
+--------
+
+three.js 0.170.0 (src/vendor/three.module.js and src/vendor/addons)
+  The MIT License. Copyright (c) 2010-2024 three.js authors.
+  Full text: src/vendor/LICENSE-three.txt
+
+Nothing else is bundled. The app has no build step and no other dependency.
+
+
+Data
+----
+
+Where an ingredient row cites a source, the citation is on the row itself
+(the "source" field in src/data/ingredients.json, shown in the detail panel).
+
+USDA FoodData Central
+  U.S. Department of Agriculture, Agricultural Research Service.
+  https://fdc.nal.usda.gov/  Public domain (CC0 1.0).
+  208 ingredient rows cite an FDC record by its id, and so does every row of
+  the potassium and magnesium table (src/data/micronutrients.json).
+
+McCance and Widdowson's The Composition of Foods Integrated Dataset 2021
+  Contains public sector information licensed under the Open Government
+  Licence v3.0.
+  Used for five rows: whelk, pheasant, lamb-breast, smoked-salmon-lox,
+  malt-vinegar.
+
+Tabela da Composicao de Alimentos, INSA, v 7.1 (2026)
+  Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de
+  Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026
+  Used for one row: salt-cod-bacalao.
+
+Tabela Brasileira de Composicao de Alimentos (TACO), 4th edition
+  NEPA / UNICAMP, 2011.
+  Used for one row: cassava-yuca.
+
+Standard Tables of Food Composition in Japan, 8th revised edition
+  (2023 supplement), Ministry of Education, Culture, Sports, Science and
+  Technology, Japan.
+  Used for one row: ikura.
+
+Product labels
+  About forty rows hold the figures printed on a product's label (most of
+  them through FoodData Central's branded records). Each names the product in
+  its source note.
+
+Rows without a citation
+  About 1,195 of the 1,450 ingredient rows hold values compiled when the
+  project began and carry no per-row citation. `python -X utf8
+  tools/validate.py` lists the ones whose energy does not fit their
+  macronutrients.
+
+Recipes
+  The 607 hand-written meals are estimates of a typical single serving,
+  written for this project. The 92 cookbook recipes are generated from the
+  owner's own cookbook by tools/build_cookbook_pack.py. The corpus patterns
+  are estimates from category averages and say so in the app.
+
+
+A caution
+---------
+
+The numbers and the dietary filters are an aid, not a guarantee. A product on
+a shelf can differ from the row that stands for it: recipes vary, brands
+change, and a tag can be missing. For an allergy, a religious rule or a
+medical diet, read the label of the thing in your hand.

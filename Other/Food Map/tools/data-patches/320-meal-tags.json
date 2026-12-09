@@ -1,0 +1,2168 @@
+{
+  "id": "320-meal-tags",
+  "description": "Restriction tags on meals: the meals whose own name or notes state pork, alcohol or gelatin now say so in contains; a pork-tagged meal is also tagged meat and a gelatin-tagged one animal_byproduct, so the vegetarian filters see them; one pork tag with nothing behind it is removed; example ingredients that were simply the wrong food and carried a restricted tag are replaced; and the wheat bakes that Gluten-free hid only through the tag baking powder carried by mistake now list their flour.",
+  "meals": {
+    "set": {
+      "lobster-roll": {
+        "example_ingredients": [
+          "lobster",
+          "butter",
+          "onion",
+          "lemon",
+          "salt-table",
+          "parsley",
+          "hoagie-roll"
+        ]
+      },
+      "kids-lunchbox": {
+        "example_ingredients": [
+          "white-bread",
+          "deli-turkey",
+          "cheddar",
+          "apple"
+        ]
+      },
+      "bistro-plate": {
+        "example_ingredients": [
+          "cheddar",
+          "graham-crackers",
+          "french-bread"
+        ]
+      },
+      "bakso-indonesian": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "egg-noodle",
+          "beef-broth",
+          "garlic",
+          "fish-sauce",
+          "cilantro"
+        ]
+      },
+      "corpus-titled-minestrone": {
+        "example_ingredients": [
+          "green-beans",
+          "tomato",
+          "spaghetti-squash",
+          "white-pasta",
+          "pandan-leaf",
+          "garlic-salt",
+          "lima-beans",
+          "vegetable-oil-blend",
+          "cabbage-green",
+          "parmesan",
+          "ground-beef-80-20",
+          "chicken-breast",
+          "minestrone"
+        ]
+      },
+      "corpus-titled-chop-suey": {
+        "example_ingredients": [
+          "bean-sprouts",
+          "soy-sauce",
+          "beef-flank-steak",
+          "rice-noodles",
+          "celery-salt",
+          "mushroom-white",
+          "white-sugar",
+          "tomato"
+        ]
+      },
+      "corpus-titled-wild-rice-casserole": {
+        "example_ingredients": [
+          "celery",
+          "mushroom-white",
+          "white-rice",
+          "chicken-breast",
+          "celery-salt",
+          "beef-tallow",
+          "ground-beef-80-20",
+          "tomato"
+        ]
+      },
+      "corpus-titled-champagne-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "cream-cheese",
+          "white-sugar",
+          "strawberry",
+          "almond"
+        ]
+      },
+      "corpus-titled-cream-cheese-squares": {
+        "example_ingredients": [
+          "white-sugar",
+          "cream-cheese",
+          "egg-whole",
+          "baking-mix",
+          "butter",
+          "margarine-stick"
+        ]
+      },
+      "corpus-titled-raisin-cake": {
+        "example_ingredients": [
+          "white-sugar",
+          "raisin",
+          "cake-flour",
+          "baking-soda",
+          "nutmeg",
+          "salt-table",
+          "allspice",
+          "egg-whole",
+          "shortening",
+          "whole-milk"
+        ]
+      },
+      "yuxiang-eggplant": {
+        "example_ingredients": [
+          "eggplant",
+          "soy-sauce",
+          "onion"
+        ]
+      },
+      "pretzels-mustard": {
+        "example_ingredients": [
+          "graham-crackers",
+          "mustard-dijon",
+          "mustard-whole-grain"
+        ]
+      },
+      "gumbo-southern": {
+        "example_ingredients": [
+          "shrimp",
+          "andouille",
+          "white-rice",
+          "okra",
+          "tomato-sauce-canned",
+          "cajun-seasoning",
+          "mustard-oil"
+        ]
+      },
+      "jerk-chicken": {
+        "example_ingredients": [
+          "garlic",
+          "chicken-thigh-skin-on",
+          "allspice",
+          "garlic-salt",
+          "thyme",
+          "cayenne",
+          "scotch-bonnet",
+          "olive-oil",
+          "white-sugar",
+          "soy-sauce",
+          "lemon",
+          "pickled-ginger"
+        ],
+        "ingredient_categories": [
+          "Other vegetables",
+          "Poultry",
+          "Whole spices",
+          "Salt & seasonings",
+          "Fresh herbs",
+          "Ground spices",
+          "Peppers & nightshades",
+          "Oils",
+          "Sugar & sweeteners",
+          "Sauces",
+          "Citrus",
+          "Dressings & dips"
+        ]
+      },
+      "corpus-b-chamel-oat-bake": {
+        "example_ingredients": [
+          "baking-powder",
+          "butter",
+          "oat-flour",
+          "all-purpose-flour",
+          "whole-milk",
+          "salt-table",
+          "oats-rolled"
+        ]
+      },
+      "corpus-sweet-potato-fritter": {
+        "example_ingredients": [
+          "baking-powder",
+          "egg-whole",
+          "potato-starch",
+          "all-purpose-flour",
+          "paprika",
+          "olive-oil",
+          "salt-table",
+          "sweet-potato",
+          "white-sugar"
+        ]
+      },
+      "corpus-titled-breakfast-muffins": {
+        "example_ingredients": [
+          "egg-whole",
+          "oat-flour",
+          "all-purpose-flour",
+          "white-sugar",
+          "baking-powder",
+          "whole-milk",
+          "salt-table",
+          "olive-oil",
+          "black-pepper"
+        ]
+      },
+      "corpus-titled-brownies": {
+        "example_ingredients": [
+          "egg-whole",
+          "chocolate-bar-milk",
+          "coconut-sugar",
+          "coconut-flour",
+          "all-purpose-flour",
+          "vanilla-extract",
+          "salt-table",
+          "butter",
+          "margarine-stick",
+          "baking-powder"
+        ]
+      },
+      "corpus-titled-butter-cookies": {
+        "example_ingredients": [
+          "almond-flour",
+          "all-purpose-flour",
+          "simple-syrup",
+          "butter",
+          "vanilla-extract",
+          "almond-extract",
+          "egg-yolk",
+          "salt-table",
+          "baking-powder"
+        ]
+      },
+      "corpus-titled-corn-muffins": {
+        "example_ingredients": [
+          "egg-whole",
+          "cornmeal",
+          "all-purpose-flour",
+          "corn-syrup",
+          "whole-milk",
+          "baking-powder",
+          "baking-soda",
+          "salt-table",
+          "corn-oil",
+          "corn",
+          "butter"
+        ]
+      },
+      "corpus-titled-fruit-bars": {
+        "example_ingredients": [
+          "chocolate-syrup",
+          "almond-flour",
+          "all-purpose-flour",
+          "egg-whole",
+          "salt-table",
+          "almond-extract",
+          "baking-powder",
+          "margarine-stick",
+          "raisin",
+          "cherry",
+          "dragon-fruit",
+          "butter"
+        ]
+      },
+      "corpus-titled-potato-puffs": {
+        "example_ingredients": [
+          "potato-russet",
+          "egg-whole",
+          "salt-table",
+          "potato-starch",
+          "all-purpose-flour",
+          "baking-powder"
+        ]
+      },
+      "corpus-titled-raspberry-bars": {
+        "example_ingredients": [
+          "coconut-sugar",
+          "coconut-flour",
+          "all-purpose-flour",
+          "raspberry",
+          "butter",
+          "baking-powder",
+          "salt-table",
+          "brown-rice",
+          "margarine-stick",
+          "egg-whole",
+          "coconut-cream"
+        ]
+      },
+      "corpus-apple-walnut-sweet-potato-bread": {
+        "example_ingredients": [
+          "baking-powder",
+          "egg-whole",
+          "potato-starch",
+          "all-purpose-flour",
+          "paprika",
+          "walnut",
+          "walnut-oil",
+          "salt-table",
+          "sweet-potato",
+          "white-sugar",
+          "cherry",
+          "apple"
+        ]
+      },
+      "corpus-date-nut-sweet-potato-bread": {
+        "example_ingredients": [
+          "baking-powder",
+          "date-medjool",
+          "egg-whole",
+          "potato-starch",
+          "all-purpose-flour",
+          "paprika",
+          "pine-nut",
+          "olive-oil",
+          "salt-table",
+          "sweet-potato",
+          "date-syrup"
+        ]
+      },
+      "corpus-sweet-potato-apple-bread": {
+        "example_ingredients": [
+          "baking-powder",
+          "egg-whole",
+          "vanilla-extract",
+          "potato-starch",
+          "all-purpose-flour",
+          "paprika",
+          "olive-oil",
+          "salt-table",
+          "sweet-potato",
+          "brown-sugar",
+          "cherry",
+          "apple"
+        ]
+      },
+      "corpus-sweet-potato-muffins": {
+        "example_ingredients": [
+          "egg-whole",
+          "white-sugar",
+          "potato-starch",
+          "all-purpose-flour",
+          "paprika",
+          "baking-powder",
+          "sweet-potato",
+          "salt-table",
+          "whole-milk",
+          "raisin",
+          "butter",
+          "almond"
+        ]
+      },
+      "corpus-sweet-potato-raisin-bread": {
+        "example_ingredients": [
+          "baking-powder",
+          "raisin",
+          "egg-whole",
+          "potato-starch",
+          "all-purpose-flour",
+          "paprika",
+          "olive-oil",
+          "salt-table",
+          "sweet-potato",
+          "white-sugar"
+        ]
+      },
+      "corpus-titled-sweet-potato-bread": {
+        "example_ingredients": [
+          "brown-sugar",
+          "potato-starch",
+          "all-purpose-flour",
+          "sweet-potato",
+          "egg-whole",
+          "baking-powder",
+          "baking-soda",
+          "paprika",
+          "salt-table",
+          "olive-oil",
+          "raisin",
+          "almond",
+          "cinnamon-stick"
+        ]
+      },
+      "corpus-titled-poppy-seed-bread": {
+        "example_ingredients": [
+          "egg-whole",
+          "poppy-seed",
+          "coconut-oil",
+          "coconut-sugar",
+          "coconut-flour",
+          "all-purpose-flour",
+          "whole-milk",
+          "baking-powder",
+          "salt-table",
+          "butter"
+        ]
+      },
+      "corpus-titled-cream-cheese-brownies": {
+        "example_ingredients": [
+          "egg-whole",
+          "chocolate-syrup",
+          "cream-cheese",
+          "baking-chocolate-unsweetened",
+          "vanilla-extract",
+          "almond-extract",
+          "almond-flour",
+          "all-purpose-flour",
+          "butter",
+          "salt-table",
+          "baking-powder"
+        ]
+      },
+      "corpus-titled-dream-bars": {
+        "example_ingredients": [
+          "brown-sugar",
+          "coconut-flour",
+          "all-purpose-flour",
+          "butter",
+          "egg-whole",
+          "mango",
+          "salt-table",
+          "vanilla-extract",
+          "baking-powder",
+          "pecan"
+        ]
+      },
+      "corpus-titled-white-fruit-cake": {
+        "example_ingredients": [
+          "white-sugar",
+          "egg-white",
+          "coconut-flour",
+          "all-purpose-flour",
+          "pineapple",
+          "apple",
+          "butter",
+          "coconut-cream",
+          "baking-powder",
+          "lemon",
+          "vanilla-extract",
+          "dried-pineapple"
+        ]
+      },
+      "corpus-titled-candy-cane-cookies": {
+        "example_ingredients": [
+          "powdered-sugar",
+          "almond-flour",
+          "all-purpose-flour",
+          "vanilla-extract",
+          "egg-whole",
+          "salt-table",
+          "baking-powder",
+          "half-and-half",
+          "shortening",
+          "parsley"
+        ]
+      },
+      "corpus-titled-carrot-cookies": {
+        "example_ingredients": [
+          "coconut-flour",
+          "all-purpose-flour",
+          "carrot",
+          "coconut-sugar",
+          "baking-powder",
+          "egg-whole",
+          "salt-table",
+          "shortening",
+          "vanilla-extract",
+          "orange"
+        ]
+      },
+      "corpus-titled-coconut-cookies": {
+        "example_ingredients": [
+          "mango",
+          "coconut-sugar",
+          "egg-whole",
+          "coconut-flour",
+          "all-purpose-flour",
+          "vanilla-extract",
+          "baking-powder",
+          "salt-table",
+          "shortening",
+          "butter"
+        ]
+      },
+      "corpus-titled-chinese-almond-cookies": {
+        "example_ingredients": [
+          "almond-flour",
+          "all-purpose-flour",
+          "white-sugar",
+          "baking-powder",
+          "egg-whole",
+          "almond",
+          "salt-table",
+          "almond-extract",
+          "margarine-stick",
+          "butter"
+        ]
+      }
+    },
+    "contains_add": {
+      "cobb-salad": [
+        "pork",
+        "meat"
+      ],
+      "club-sandwich": [
+        "pork",
+        "meat"
+      ],
+      "crepes-savory": [
+        "pork",
+        "meat"
+      ],
+      "paella": [
+        "pork",
+        "meat"
+      ],
+      "raclette-platter": [
+        "pork",
+        "meat"
+      ],
+      "stuffed-cabbage": [
+        "pork",
+        "meat"
+      ],
+      "swedish-meatballs": [
+        "pork",
+        "meat"
+      ],
+      "souvlaki-plate": [
+        "pork",
+        "meat"
+      ],
+      "mapo-tofu": [
+        "pork",
+        "meat"
+      ],
+      "dim-sum-platter": [
+        "pork",
+        "meat"
+      ],
+      "xiao-long-bao": [
+        "pork",
+        "meat"
+      ],
+      "wonton-soup": [
+        "pork",
+        "meat"
+      ],
+      "lions-head-meatball": [
+        "pork",
+        "meat"
+      ],
+      "yuxiang-eggplant": [
+        "pork",
+        "meat"
+      ],
+      "dan-dan-noodles": [
+        "pork",
+        "meat"
+      ],
+      "ramen-shoyu": [
+        "pork",
+        "meat"
+      ],
+      "ramen-miso": [
+        "pork",
+        "meat"
+      ],
+      "okonomiyaki": [
+        "pork",
+        "meat"
+      ],
+      "kimchi-jjigae": [
+        "pork",
+        "meat"
+      ],
+      "korean-bbq": [
+        "pork",
+        "meat"
+      ],
+      "banh-mi": [
+        "pork",
+        "meat"
+      ],
+      "bun-bo-hue": [
+        "pork",
+        "meat"
+      ],
+      "bun-cha": [
+        "pork",
+        "meat"
+      ],
+      "com-tam": [
+        "pork",
+        "meat"
+      ],
+      "sinigang": [
+        "pork",
+        "meat"
+      ],
+      "lumpia": [
+        "pork",
+        "meat"
+      ],
+      "tacos-al-pastor": [
+        "pork",
+        "meat"
+      ],
+      "tacos-carnitas": [
+        "pork",
+        "meat"
+      ],
+      "pozole-rojo": [
+        "pork",
+        "meat"
+      ],
+      "mofongo": [
+        "pork",
+        "meat"
+      ],
+      "brunch-platter": [
+        "pork",
+        "meat"
+      ],
+      "bunless-bacon-cheeseburger": [
+        "pork",
+        "meat"
+      ],
+      "pork-rind-chicken-tenders": [
+        "pork",
+        "meat"
+      ],
+      "corpus-loaded-broccoli-salad": [
+        "pork",
+        "meat"
+      ],
+      "corpus-loaded-broccoli-salad-2": [
+        "pork",
+        "meat"
+      ],
+      "corpus-titled-chicken-gumbo": [
+        "pork",
+        "meat"
+      ],
+      "corpus-titled-rice-dressing": [
+        "pork",
+        "meat"
+      ],
+      "corpus-titled-sour-cream-potato-salad": [
+        "pork",
+        "meat"
+      ],
+      "asado-plate": [
+        "pork",
+        "meat"
+      ],
+      "charcuterie-board": [
+        "pork",
+        "meat"
+      ],
+      "antipasto-platter": [
+        "pork",
+        "meat"
+      ],
+      "lecso-hungarian": [
+        "pork",
+        "meat"
+      ],
+      "boerewors-roll": [
+        "pork",
+        "meat"
+      ],
+      "corpus-lentil-meat-salad-with-greens": [
+        "pork",
+        "meat"
+      ],
+      "corpus-loaded-bean-cheese-salad": [
+        "pork",
+        "meat"
+      ],
+      "corpus-loaded-sub-sandwich": [
+        "pork",
+        "meat"
+      ],
+      "corpus-loaded-green-sandwich": [
+        "pork",
+        "meat"
+      ],
+      "corpus-titled-crustless-quiche": [
+        "pork",
+        "meat"
+      ],
+      "beef-bourguignon": [
+        "pork",
+        "meat",
+        "alcohol"
+      ],
+      "coq-au-vin": [
+        "pork",
+        "meat",
+        "alcohol"
+      ],
+      "shrimp-pasta": [
+        "alcohol"
+      ],
+      "donburi-gyudon": [
+        "alcohol"
+      ],
+      "sukiyaki": [
+        "alcohol"
+      ],
+      "nikujaga": [
+        "alcohol"
+      ],
+      "corpus-titled-chicken-divan": [
+        "alcohol"
+      ],
+      "corpus-titled-chicken-divine": [
+        "alcohol"
+      ],
+      "corpus-titled-chicken-tetrazzini": [
+        "alcohol"
+      ],
+      "corpus-titled-chicken-a-la-king": [
+        "alcohol"
+      ],
+      "corpus-titled-chicken-ala-king": [
+        "alcohol"
+      ],
+      "corpus-titled-chicken-delight": [
+        "alcohol"
+      ],
+      "corpus-titled-teriyaki-chicken": [
+        "alcohol"
+      ],
+      "corpus-titled-chicken-teriyaki": [
+        "alcohol"
+      ],
+      "corpus-titled-teriyaki-chicken-wings": [
+        "alcohol"
+      ],
+      "corpus-titled-seafood-pasta": [
+        "alcohol"
+      ],
+      "beef-noodle-soup-taiwan": [
+        "alcohol"
+      ],
+      "bistro-plate": [
+        "alcohol"
+      ],
+      "corpus-titled-mincemeat-cookies": [
+        "alcohol"
+      ],
+      "risotto-mushroom": [
+        "alcohol"
+      ],
+      "rabo-de-toro": [
+        "alcohol"
+      ],
+      "tiramisu": [
+        "alcohol"
+      ],
+      "crepe-suzette": [
+        "alcohol"
+      ],
+      "corpus-titled-rouladen": [
+        "alcohol",
+        "meat"
+      ],
+      "chocolate-fondue": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "panna-cotta": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-cranberry-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-watergate-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-pretzel-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-strawberry-cake": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-jello-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-orange-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-blueberry-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-pistachio-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-cherry-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-strawberry-pretzel-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-apricot-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-ambrosia": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-lime-jello-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-mandarin-orange-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-heavenly-hash": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-pineapple-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-congealed-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-orange-jello-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-buttermilk-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-five-cup-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-shrimp-mold": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-popcorn-cake": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-strawberry-jello-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-7-up-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-christmas-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-pink-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-5-cup-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-jello-cake": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-apricot-nectar-cake": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-grasshopper-pie": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-lime-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-pumpkin-chiffon-pie": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-snowball-cake": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-sweet-potato-balls": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-sunshine-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-ambrosia-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-rocky-road-candy": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-coca-cola-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-glorified-rice": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-finger-jello": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-lemon-jello-cake": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-peach-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-cranberry-jello-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-tomato-aspic": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-corned-beef-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-s-mores": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-cranberry-mold": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-rice-krispies-treats": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-raspberry-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-orange-delight": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-yum-yum-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-sawdust-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-lemon-chiffon-pie": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-strawberry-congealed-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-pink-stuff": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-orange-sherbet-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-strawberry-nut-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-shrimp-mousse": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-apricot-jello-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-ribbon-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-rocky-road-fudge": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-cherry-coke-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-coke-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-strawberry-cream-pie": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-jello-dessert": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-almond-joy-cake": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-church-windows": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-frog-eye-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-rhubarb-upside-down-cake": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-rocky-road": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-russian-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-rocky-road-brownies": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-strawberry-mousse": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-hawaiian-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-strawberry-pretzel-dessert": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-shoney-s-strawberry-pie": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-seafoam-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-bing-cherry-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-orange-congealed-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-pineapple-cheese-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-salmon-mousse": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-crab-mold": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-jello-punch": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-lemon-bisque": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-marshmallows": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-cherry-jello-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-jello-pie": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-lemon-jello-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-heavenly-hash-cake": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-blueberry-jello-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-lime-congealed-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-strawberry-jello-cake": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-seven-up-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-pistachio-pudding": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-cherry-fluff": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-marshmallow-treats": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-party-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-strawberry-surprise": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-mounds-cake": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-orange-fluff": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-dirt-cups": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "bacon-and-eggs": [
+        "meat"
+      ],
+      "biscuits-and-gravy": [
+        "meat"
+      ],
+      "full-english-breakfast": [
+        "meat"
+      ],
+      "bangers-and-mash": [
+        "meat"
+      ],
+      "ploughmans-lunch": [
+        "meat"
+      ],
+      "toad-in-the-hole": [
+        "meat"
+      ],
+      "croque-monsieur": [
+        "meat"
+      ],
+      "quiche-lorraine": [
+        "meat"
+      ],
+      "cassoulet": [
+        "meat"
+      ],
+      "pasta-carbonara": [
+        "meat"
+      ],
+      "pasta-amatriciana": [
+        "meat"
+      ],
+      "currywurst": [
+        "meat"
+      ],
+      "sweet-and-sour-pork": [
+        "meat"
+      ],
+      "jiaozi-pork-cabbage": [
+        "meat"
+      ],
+      "twice-cooked-pork": [
+        "meat"
+      ],
+      "char-siu-pork-rice": [
+        "meat"
+      ],
+      "ramen-tonkotsu": [
+        "meat"
+      ],
+      "donburi-katsudon": [
+        "meat"
+      ],
+      "tonkatsu-plate": [
+        "meat"
+      ],
+      "vindaloo-pork": [
+        "meat"
+      ],
+      "feijoada": [
+        "meat"
+      ],
+      "cuban-sandwich": [
+        "meat"
+      ],
+      "haitian-griot": [
+        "meat"
+      ],
+      "pernil-puerto-rican": [
+        "meat"
+      ],
+      "arroz-con-gandules": [
+        "meat"
+      ],
+      "moros-y-cristianos": [
+        "meat"
+      ],
+      "bigos-polish": [
+        "meat"
+      ],
+      "kotlet-schabowy": [
+        "meat"
+      ],
+      "zurek-polish": [
+        "meat"
+      ],
+      "frikadeller-danish": [
+        "meat"
+      ],
+      "sauerkraut-and-wurst": [
+        "meat"
+      ],
+      "caldo-verde": [
+        "meat"
+      ],
+      "lu-rou-fan": [
+        "meat"
+      ],
+      "gua-bao": [
+        "meat"
+      ],
+      "shrimp-and-grits": [
+        "meat"
+      ],
+      "fabada-asturiana": [
+        "meat"
+      ],
+      "migas-spanish": [
+        "meat"
+      ],
+      "cocido-madrileno": [
+        "meat"
+      ],
+      "croquetas-de-jamon": [
+        "meat"
+      ],
+      "francesinha": [
+        "meat"
+      ],
+      "golabki-polish": [
+        "meat"
+      ],
+      "toltott-kaposzta": [
+        "meat"
+      ],
+      "paprikas-krumpli": [
+        "meat"
+      ],
+      "schweinshaxe": [
+        "meat"
+      ],
+      "rouladen-german": [
+        "meat"
+      ],
+      "flammkuchen": [
+        "meat"
+      ],
+      "eintopf-german": [
+        "meat"
+      ],
+      "wiener-frankfurter": [
+        "meat"
+      ],
+      "vepro-knedlo-zelo": [
+        "meat"
+      ],
+      "halusky-czech": [
+        "meat"
+      ],
+      "sarmale-romanian": [
+        "meat"
+      ],
+      "char-kway-teow": [
+        "meat"
+      ],
+      "banh-xeo-vietnamese": [
+        "meat"
+      ],
+      "xoi-vietnamese": [
+        "meat"
+      ],
+      "jjajangmyeon-korean": [
+        "meat"
+      ],
+      "bossam-korean": [
+        "meat"
+      ],
+      "soondae": [
+        "meat"
+      ],
+      "feijao-tropeiro": [
+        "meat"
+      ],
+      "feijoada-completa": [
+        "meat"
+      ],
+      "jerk-pork-jamaican": [
+        "meat"
+      ],
+      "locro-argentino": [
+        "meat"
+      ],
+      "sisig-filipino": [
+        "meat"
+      ],
+      "lechon-filipino": [
+        "meat"
+      ],
+      "kalua-pig": [
+        "meat"
+      ],
+      "lau-lau": [
+        "meat"
+      ],
+      "boeuf-bourguignon-2": [
+        "meat"
+      ],
+      "crawfish-boil": [
+        "meat"
+      ],
+      "jambalaya": [
+        "meat"
+      ],
+      "gumbo-southern": [
+        "meat"
+      ],
+      "corpus-cheese-charcuterie": [
+        "meat"
+      ],
+      "corpus-bacon-stewed-greens": [
+        "meat"
+      ],
+      "corpus-carbonara": [
+        "meat"
+      ],
+      "corpus-bacon-with-ricotta": [
+        "meat"
+      ],
+      "corpus-bacon-beef-salad": [
+        "meat"
+      ],
+      "corpus-bacon-hash": [
+        "meat"
+      ],
+      "corpus-bacon-raisin-broccoli-salad": [
+        "meat"
+      ],
+      "corpus-bacon-spinach-salad": [
+        "meat"
+      ],
+      "corpus-ham-cheese-on-bread": [
+        "meat"
+      ],
+      "corpus-ham-sandwich": [
+        "meat"
+      ],
+      "corpus-bacon-cheese-broccoli": [
+        "meat"
+      ],
+      "corpus-bacon-wrapped-meatloaf": [
+        "meat"
+      ],
+      "corpus-cheese-ham-roll": [
+        "meat"
+      ],
+      "corpus-bacon-cheese-veg-bake": [
+        "meat"
+      ],
+      "corpus-bacon-wrapped-apple": [
+        "meat"
+      ],
+      "corpus-ham-potato-fritters": [
+        "meat"
+      ],
+      "corpus-bacon-pasta": [
+        "meat"
+      ],
+      "corpus-cheese-ham-melt": [
+        "meat"
+      ],
+      "corpus-creamy-pasta-carbonara": [
+        "meat"
+      ],
+      "corpus-prosciutto-mozzarella": [
+        "meat"
+      ],
+      "corpus-ham-mac-cheese": [
+        "meat"
+      ],
+      "corpus-beans-bacon": [
+        "meat"
+      ],
+      "corpus-bacon-with-egg": [
+        "meat"
+      ],
+      "corpus-bacon-mac-cheese": [
+        "meat"
+      ],
+      "corpus-cheesy-ham-potato-bake": [
+        "meat"
+      ],
+      "corpus-bacon-grain-bowl": [
+        "meat"
+      ],
+      "corpus-ham-pasta-bake": [
+        "meat"
+      ],
+      "corpus-chicken-with-bacon": [
+        "meat"
+      ],
+      "corpus-loaded-ham-cheese-bake": [
+        "meat"
+      ],
+      "corpus-ham-cheese-sandwich": [
+        "meat"
+      ],
+      "corpus-chicken-cordon-bleu": [
+        "meat"
+      ],
+      "corpus-bacon-quiche": [
+        "meat"
+      ],
+      "corpus-bean-potato-bacon-stew": [
+        "meat"
+      ],
+      "corpus-bacon-buttered-veg": [
+        "meat"
+      ],
+      "corpus-bacon-potatoes": [
+        "meat"
+      ],
+      "corpus-pasta-with-bacon": [
+        "meat"
+      ],
+      "corpus-bacon-with-ricotta-3": [
+        "meat"
+      ],
+      "corpus-bacon-broccoli": [
+        "meat"
+      ],
+      "corpus-cheesy-bacon-potato-bake": [
+        "meat"
+      ],
+      "corpus-loaded-carbonara": [
+        "meat"
+      ],
+      "corpus-cheesy-bacon-potato-bake-2": [
+        "meat"
+      ],
+      "corpus-ham-cheese-sub": [
+        "meat"
+      ],
+      "corpus-titled-baked-beans": [
+        "meat"
+      ],
+      "corpus-titled-broccoli-salad": [
+        "meat"
+      ],
+      "corpus-titled-sausage-balls": [
+        "meat"
+      ],
+      "corpus-titled-breakfast-casserole": [
+        "meat"
+      ],
+      "corpus-titled-pizza-casserole": [
+        "meat"
+      ],
+      "corpus-titled-pork-chop-casserole": [
+        "meat"
+      ],
+      "corpus-titled-german-potato-salad": [
+        "meat"
+      ],
+      "corpus-titled-sausage-casserole": [
+        "meat"
+      ],
+      "corpus-titled-spinach-salad": [
+        "meat"
+      ],
+      "corpus-titled-corn-chowder": [
+        "meat"
+      ],
+      "corpus-titled-breakfast-pizza": [
+        "meat"
+      ],
+      "corpus-titled-quiche": [
+        "meat"
+      ],
+      "corpus-titled-seven-layer-salad": [
+        "meat"
+      ],
+      "corpus-titled-layered-salad": [
+        "meat"
+      ],
+      "corpus-titled-jambalaya": [
+        "meat"
+      ],
+      "corpus-titled-calico-beans": [
+        "meat"
+      ],
+      "corpus-titled-cauliflower-salad": [
+        "meat"
+      ],
+      "corpus-titled-clam-chowder": [
+        "meat"
+      ],
+      "corpus-titled-red-beans-and-rice": [
+        "meat"
+      ],
+      "corpus-titled-pizza": [
+        "meat"
+      ],
+      "corpus-titled-brunswick-stew": [
+        "meat"
+      ],
+      "corpus-titled-pea-salad": [
+        "meat"
+      ],
+      "corpus-titled-cornbread-salad": [
+        "meat"
+      ],
+      "corpus-titled-ham-loaf": [
+        "meat"
+      ],
+      "corpus-titled-twice-baked-potatoes": [
+        "meat"
+      ],
+      "corpus-titled-split-pea-soup": [
+        "meat"
+      ],
+      "corpus-titled-pork-chops": [
+        "meat"
+      ],
+      "corpus-titled-barbecue": [
+        "meat"
+      ],
+      "corpus-titled-stromboli": [
+        "meat"
+      ],
+      "corpus-titled-7-layer-salad": [
+        "meat"
+      ],
+      "corpus-titled-bean-soup": [
+        "meat"
+      ],
+      "corpus-titled-baked-potato-soup": [
+        "meat"
+      ],
+      "corpus-titled-new-england-clam-chowder": [
+        "meat"
+      ],
+      "corpus-titled-baked-pork-chops": [
+        "meat"
+      ],
+      "corpus-titled-egg-rolls": [
+        "meat"
+      ],
+      "corpus-titled-broccoli-and-cauliflower-salad": [
+        "meat"
+      ],
+      "corpus-titled-sausage-cheese-balls": [
+        "meat"
+      ],
+      "corpus-titled-corn-dogs": [
+        "meat"
+      ],
+      "corpus-titled-hot-german-potato-salad": [
+        "meat"
+      ],
+      "corpus-titled-24-hour-salad": [
+        "meat"
+      ],
+      "corpus-titled-hot-potato-salad": [
+        "meat"
+      ],
+      "corpus-titled-bean-casserole": [
+        "meat"
+      ],
+      "corpus-titled-egg-casserole": [
+        "meat"
+      ],
+      "corpus-titled-swedish-meat-balls": [
+        "meat"
+      ],
+      "corpus-titled-sausage-bread": [
+        "meat"
+      ],
+      "corpus-titled-pizza-burgers": [
+        "meat"
+      ],
+      "corpus-titled-pizza-dip": [
+        "meat"
+      ],
+      "corpus-titled-barbecued-spareribs": [
+        "meat"
+      ],
+      "corpus-titled-corn-bread-salad": [
+        "meat"
+      ],
+      "corpus-titled-pork-chops-and-rice": [
+        "meat"
+      ],
+      "corpus-titled-ham-rolls": [
+        "meat"
+      ],
+      "corpus-titled-brunch-casserole": [
+        "meat"
+      ],
+      "corpus-titled-cavatini": [
+        "meat"
+      ],
+      "corpus-titled-ham-casserole": [
+        "meat"
+      ],
+      "corpus-titled-breakfast-burritos": [
+        "meat"
+      ],
+      "corpus-titled-italian-meatballs": [
+        "meat"
+      ],
+      "corpus-titled-stuffed-pork-chops": [
+        "meat"
+      ],
+      "corpus-titled-italian-pasta-salad": [
+        "meat"
+      ],
+      "corpus-titled-green-beans": [
+        "meat"
+      ],
+      "corpus-titled-ham-roll-ups": [
+        "meat"
+      ],
+      "corpus-titled-party-chicken": [
+        "meat"
+      ],
+      "corpus-titled-pigs-in-a-blanket": [
+        "meat"
+      ],
+      "corpus-titled-cowboy-beans": [
+        "meat"
+      ],
+      "corpus-titled-barbecue-beans": [
+        "meat"
+      ],
+      "corpus-titled-creamy-potato-soup": [
+        "meat"
+      ],
+      "corpus-titled-pulled-pork": [
+        "meat"
+      ],
+      "corpus-titled-sausage-and-egg-casserole": [
+        "meat"
+      ],
+      "corpus-titled-pepperoni-bread": [
+        "meat"
+      ],
+      "corpus-titled-boston-baked-beans": [
+        "meat"
+      ],
+      "corpus-titled-broccoli-cauliflower-salad": [
+        "meat"
+      ],
+      "corpus-titled-gumbo": [
+        "meat"
+      ],
+      "corpus-titled-sausage-rolls": [
+        "meat"
+      ],
+      "corpus-titled-fried-cabbage": [
+        "meat"
+      ],
+      "corpus-titled-spaghetti-carbonara": [
+        "meat"
+      ],
+      "corpus-titled-ham-balls": [
+        "meat"
+      ],
+      "corpus-titled-tortellini-salad": [
+        "meat"
+      ],
+      "corpus-titled-green-pea-salad": [
+        "meat"
+      ],
+      "corpus-titled-beans": [
+        "meat"
+      ],
+      "corpus-titled-sausage-quiche": [
+        "meat"
+      ],
+      "corpus-titled-sausage-and-rice-casserole": [
+        "meat"
+      ],
+      "corpus-titled-baked-potato-salad": [
+        "meat"
+      ],
+      "corpus-titled-company-chicken": [
+        "meat"
+      ],
+      "corpus-titled-manhattan-clam-chowder": [
+        "meat"
+      ],
+      "corpus-titled-overnight-salad": [
+        "meat"
+      ],
+      "corpus-titled-hoppin-john": [
+        "meat"
+      ],
+      "corpus-titled-antipasto-salad": [
+        "meat"
+      ],
+      "corpus-titled-smothered-pork-chops": [
+        "meat"
+      ],
+      "corpus-titled-baked-bean-casserole": [
+        "meat"
+      ],
+      "corpus-titled-baked-ham": [
+        "meat"
+      ],
+      "corpus-titled-barbecue-ribs": [
+        "meat"
+      ],
+      "corpus-titled-mini-pizzas": [
+        "meat"
+      ],
+      "corpus-titled-layered-lettuce-salad": [
+        "meat"
+      ],
+      "corpus-titled-shrimp-gumbo": [
+        "meat"
+      ],
+      "corpus-titled-ham-ball": [
+        "meat"
+      ],
+      "corpus-titled-shrimp-jambalaya": [
+        "meat"
+      ],
+      "corpus-titled-sausage-pinwheels": [
+        "meat"
+      ],
+      "corpus-titled-barbecued-ribs": [
+        "meat"
+      ],
+      "corpus-titled-venison-roast": [
+        "meat"
+      ],
+      "corpus-titled-cheese-strata": [
+        "meat"
+      ],
+      "corpus-titled-collard-greens": [
+        "meat"
+      ],
+      "corpus-titled-sausage-dip": [
+        "meat"
+      ],
+      "corpus-titled-fried-corn": [
+        "meat"
+      ],
+      "corpus-titled-pork-roast": [
+        "meat"
+      ],
+      "corpus-titled-stuffed-potatoes": [
+        "meat"
+      ],
+      "corpus-titled-chinese-fried-rice": [
+        "meat"
+      ],
+      "corpus-titled-salami": [
+        "meat"
+      ],
+      "corpus-titled-impossible-quiche": [
+        "meat"
+      ],
+      "corpus-titled-ham-salad": [
+        "meat"
+      ],
+      "corpus-titled-sauerkraut-balls": [
+        "meat"
+      ],
+      "corpus-titled-sausage-breakfast-casserole": [
+        "meat"
+      ],
+      "corpus-titled-ham-and-potato-casserole": [
+        "meat"
+      ],
+      "corpus-titled-navy-bean-soup": [
+        "meat"
+      ],
+      "corpus-titled-cocktail-wieners": [
+        "meat"
+      ],
+      "corpus-titled-red-rice": [
+        "meat"
+      ],
+      "corpus-titled-pizza-bread": [
+        "meat"
+      ],
+      "corpus-titled-potato-skins": [
+        "meat"
+      ],
+      "corpus-titled-scotch-eggs": [
+        "meat"
+      ],
+      "corpus-titled-barbecued-pork-chops": [
+        "meat"
+      ],
+      "corpus-titled-layer-salad": [
+        "meat"
+      ],
+      "corpus-titled-eggs-benedict": [
+        "meat"
+      ],
+      "corpus-titled-ham-delights": [
+        "meat"
+      ],
+      "corpus-titled-pizza-hot-dish": [
+        "meat"
+      ],
+      "corpus-titled-rumaki": [
+        "meat"
+      ],
+      "corpus-titled-pea-soup": [
+        "meat"
+      ],
+      "corpus-titled-wilted-lettuce": [
+        "meat"
+      ],
+      "corpus-titled-pinto-beans": [
+        "meat"
+      ],
+      "corpus-titled-green-bean-bundles": [
+        "meat"
+      ],
+      "corpus-titled-pork-fried-rice": [
+        "meat"
+      ],
+      "corpus-titled-breakfast-quiche": [
+        "meat"
+      ],
+      "corpus-titled-sweet-and-sour-pork-chops": [
+        "meat"
+      ],
+      "corpus-titled-pork-tenderloin": [
+        "meat"
+      ],
+      "corpus-titled-skillet-cabbage": [
+        "meat"
+      ],
+      "corpus-titled-egg-and-sausage-casserole": [
+        "meat"
+      ],
+      "corpus-titled-sausage-and-cheese-balls": [
+        "meat"
+      ],
+      "corpus-titled-blt-dip": [
+        "meat"
+      ],
+      "corpus-titled-carnitas": [
+        "meat"
+      ],
+      "corpus-titled-pizza-cups": [
+        "meat"
+      ],
+      "corpus-titled-three-bean-casserole": [
+        "meat"
+      ],
+      "corpus-titled-barbecue-spareribs": [
+        "meat"
+      ],
+      "corpus-titled-armadillo-eggs": [
+        "meat"
+      ],
+      "corpus-titled-scalloped-potatoes-and-ham": [
+        "meat"
+      ],
+      "corpus-titled-okra-and-tomatoes": [
+        "meat"
+      ],
+      "corpus-titled-sausage-stuffing": [
+        "meat"
+      ],
+      "corpus-titled-spaghetti-pizza": [
+        "meat"
+      ],
+      "corpus-titled-breakfast-souffle": [
+        "meat"
+      ],
+      "corpus-titled-breakfast": [
+        "meat"
+      ],
+      "corpus-titled-fresh-broccoli-salad": [
+        "meat"
+      ],
+      "corpus-titled-pork-chop-dinner": [
+        "meat"
+      ],
+      "corpus-titled-crunchy-pea-salad": [
+        "meat"
+      ],
+      "corpus-titled-pork-barbecue": [
+        "meat"
+      ],
+      "corpus-titled-ranch-beans": [
+        "meat"
+      ],
+      "corpus-titled-sausage-stuffed-mushrooms": [
+        "meat"
+      ],
+      "corpus-titled-breakfast-pie": [
+        "meat"
+      ],
+      "corpus-titled-breaded-pork-chops": [
+        "meat"
+      ],
+      "corpus-titled-spaghetti-bolognese": [
+        "meat"
+      ],
+      "corpus-titled-barbecue-pork-chops": [
+        "meat"
+      ],
+      "corpus-titled-sweet-and-sour-cabbage": [
+        "meat"
+      ],
+      "corpus-titled-chili-verde": [
+        "meat"
+      ],
+      "corpus-titled-baked-potato-casserole": [
+        "meat"
+      ],
+      "corpus-titled-shrimp-and-grits": [
+        "meat"
+      ],
+      "corpus-titled-barbecued-beans": [
+        "meat"
+      ],
+      "corpus-titled-pizza-snacks": [
+        "meat"
+      ],
+      "corpus-titled-baked-lima-beans": [
+        "meat"
+      ],
+      "corpus-titled-sausage-biscuits": [
+        "meat"
+      ],
+      "corpus-titled-bacon-roll-ups": [
+        "meat"
+      ],
+      "corpus-titled-green-chili": [
+        "meat"
+      ],
+      "corpus-titled-sauerkraut-casserole": [
+        "meat"
+      ],
+      "corpus-titled-pork-chop-bake": [
+        "meat"
+      ],
+      "corpus-titled-antipasto": [
+        "meat"
+      ],
+      "corpus-titled-stuffed-jalapenos": [
+        "meat"
+      ],
+      "corpus-titled-black-eyed-peas": [
+        "meat"
+      ],
+      "corpus-titled-posole": [
+        "meat"
+      ],
+      "corpus-titled-baked-eggs": [
+        "meat"
+      ],
+      "corpus-titled-italian-salad": [
+        "meat"
+      ],
+      "corpus-titled-tourtiere": [
+        "meat"
+      ],
+      "corpus-titled-ham-and-cheese-rolls": [
+        "meat"
+      ],
+      "corpus-titled-chicken-and-sausage-gumbo": [
+        "meat"
+      ],
+      "corpus-titled-italian-sausage-soup": [
+        "meat"
+      ],
+      "corpus-titled-breakfast-sausage-casserole": [
+        "meat"
+      ],
+      "corpus-titled-chuck-wagon-beans": [
+        "meat"
+      ],
+      "corpus-titled-chicken-saltimbocca": [
+        "meat"
+      ],
+      "corpus-titled-ribs": [
+        "meat"
+      ],
+      "corpus-titled-rotel-dip": [
+        "meat"
+      ],
+      "corpus-titled-white-bean-soup": [
+        "meat"
+      ],
+      "corpus-titled-sweet-and-sour-green-beans": [
+        "meat"
+      ],
+      "corpus-titled-chicken-jambalaya": [
+        "meat"
+      ],
+      "corpus-titled-cauliflower-and-broccoli-salad": [
+        "meat"
+      ],
+      "corpus-titled-breakfast-bake": [
+        "meat"
+      ],
+      "corpus-titled-calzone": [
+        "meat"
+      ],
+      "corpus-titled-hopping-john": [
+        "meat"
+      ],
+      "corpus-titled-ham-and-cheese-quiche": [
+        "meat"
+      ],
+      "corpus-titled-sausage": [
+        "meat"
+      ],
+      "corpus-titled-calzones": [
+        "meat"
+      ],
+      "corpus-titled-clams-casino": [
+        "meat"
+      ],
+      "corpus-titled-polish-mistakes": [
+        "meat"
+      ],
+      "corpus-titled-okra-gumbo": [
+        "meat"
+      ],
+      "corpus-titled-bacon-wrapped-water-chestnuts": [
+        "meat"
+      ],
+      "corpus-titled-sausage-and-peppers": [
+        "meat"
+      ],
+      "corpus-titled-chile-verde": [
+        "meat"
+      ],
+      "corpus-titled-seven-layer-casserole": [
+        "meat"
+      ],
+      "corpus-titled-pork-chops-supreme": [
+        "meat"
+      ],
+      "corpus-titled-barbecue-baked-beans": [
+        "meat"
+      ],
+      "corpus-titled-pepperoni-pizza-dip": [
+        "meat"
+      ],
+      "corpus-titled-ham-and-noodle-casserole": [
+        "meat"
+      ],
+      "corpus-titled-frogmore-stew": [
+        "meat"
+      ],
+      "corpus-titled-chicken-and-sausage-jambalaya": [
+        "meat"
+      ],
+      "corpus-titled-breakfast-burrito": [
+        "meat"
+      ],
+      "corpus-titled-blt-salad": [
+        "meat"
+      ],
+      "corpus-titled-hanky-panky": [
+        "meat"
+      ],
+      "corpus-titled-potato-chowder": [
+        "meat"
+      ],
+      "corpus-titled-sausage-roll": [
+        "meat"
+      ],
+      "corpus-titled-sausage-pie": [
+        "meat"
+      ],
+      "corpus-titled-ham-and-bean-soup": [
+        "meat"
+      ],
+      "corpus-titled-saucy-pork-chops": [
+        "meat"
+      ],
+      "corpus-titled-fresh-spinach-salad": [
+        "meat"
+      ]
+    },
+    "contains_remove": {
+      "corpus-titled-deep-dish-pizza": [
+        "pork"
+      ]
+    }
+  }
+}

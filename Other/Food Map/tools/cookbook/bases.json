@@ -1,0 +1,23 @@
+{
+  "about": [
+    "Doughs and blends that one cookbook card makes and other cards build on. Read by tools/build_cookbook_pack.py.",
+    "'match' is the name the other cards use ('1 batch loaf dough', '2 cups (205 g) master blend'); 'card' is the id of the card that makes it. A batch is that card's whole ingredient list; a weight is that share of it.",
+    "'variants' are the versions the base card describes in its notes instead of its ingredient list. 'leave_out' lists Food Map ids to drop from the batch and 'add' lists lines to add, written the way the book writes an ingredient.",
+    "What a card says after the name is read by the tool itself: 'made with 1/4 cup less water', 'with 1 tbsp granular sweetener added', 'swapping 1/4 cup of the water for 1/4 cup yogurt', 'without the garlic', 'with 1 cup (100 g) almond flour' (which sets the amount)."
+  ],
+  "bases": [
+    { "match": "master blend", "card": "master-blend" },
+    { "match": "loaf dough", "card": "sandwich-loaf" },
+    { "match": "fathead dough", "card": "fathead-dough",
+      "variants": [
+        { "match": "savou?ry" },
+        { "match": "sweet",
+          "leave_out": ["salt-table", "garlic-powder"],
+          "add": ["2 tbsp granular sweetener", "1/2 tsp vanilla"],
+          "from": "the card's note: 'Sweet version: leave out the salt and seasonings, add 2 tbsp granular sweetener and 1/2 tsp vanilla.'" }
+      ] },
+    { "match": "pasta dough", "card": "pasta-dough" },
+    { "match": "cauliflower crust mixture", "card": "cauliflower-pizza-crust" },
+    { "match": "almond flour tortilla dough", "card": "almond-tortillas" }
+  ]
+}

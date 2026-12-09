@@ -1,21 +1,11 @@
 /* Entry point.
  *
- * Phase 1: scaffolded; logged ready.
- * Phase 2: dataset + ranges.
- * Phase 3: Three.js scene + axes + arcball controls.
- * Phase 3.5: configurable axes (nutrient + direction + constraint).
- * Phase 4: ingredient points (InstancedMesh, RGB-blended group colors, fade-in).
- * Phase 4.5: view options — Ingredients/Categories toggle, Perspective/Orthographic
- *            camera, snap-to-axis buttons; axes now emanate from the Best corner.
- * Phase 5: hover scale + tooltip, click → selectedIngredientId, right-rail / bottom-sheet
- *          detail panel.
- * Phase 6: left-rail ingredient filter (3-level checkbox tree). Inactive ingredients
- *          are blended toward gray in the scene to keep spatial context.
- * Phase 7: nutrient threshold section (Filter / Highlight / Score modes), per-
- *          ingredient gradient coloring in Score mode, URL-hash sync.
- * Phase 8: 3D ↔ table view toggle; sortable table with sortable columns,
- *          column picker + composite-score weights (localStorage), row
- *          click → detail panel, shared filter composition with the 3D view.
+ * boot() loads the data, seeds and hydrates the state, builds the 3D scene,
+ * and mounts every panel with the functions it needs from here. Two things
+ * live in this file because every view reads them and they must not
+ * disagree: which items are plotted (activeDataset, the meal sources) and
+ * which of those the filters hide (hiddenPipeline). The rules themselves are
+ * in src/core; the panels are in src/ui; the scene is in src/scene.
  */
 
 const LS_TABLE_COLUMNS = 'foodMap.tableColumns';
@@ -25,14 +15,21 @@ const LS_USER_MEALS    = 'foodMap.userMeals';
 import * as THREE from 'three';
 
 import { state } from './state.js';
+/* The namespace as well: setErrorReporter is looked up at run time, so a
+ * state module without it still links. */
+import * as stateModule from './state.js';
 import { computeRanges, DEFAULT_AXES } from './core/normalize.js';
 import {
   NUTRIENT_FIELDS, NUTRIENT_DEFAULTS, effectiveTags,
-  NUTRIENT_TAG_RULES, NUTRIENT_TAG_KEYS, TAGS,
+  NUTRIENT_TAG_RULES, NUTRIENT_TAG_KEYS, DIETS, deriveNutrients,
 } from './data/schema.js';
 import { makeScaleGetter } from './core/unit.js';
-import { aggregateByCategory, aggregateAllMeals, aggregateUserMeal, aggregateIngredientDraft } from './core/aggregations.js';
-import { createScene, readCssColor } from './scene/setup.js';
+import {
+  aggregateByCategory, aggregateMeals, aggregateAllMeals, aggregateUserMeal, aggregateIngredientDraft,
+} from './core/aggregations.js';
+import { attachMicronutrients } from './core/micronutrients.js';
+import { createScene, readCssColor, isSceneUnavailable } from './scene/setup.js';
+import { clientProjector } from './scene/pointer-math.js';
 import { attachControls } from './scene/controls.js';
 import { buildAxes, disposeAxes } from './scene/axes.js';
 import { buildPoints } from './scene/points.js';
@@ -47,10 +44,14 @@ import { mountDetailPanel } from './ui/detail-panel.js';
 import { mountLeftRail } from './ui/left-rail.js';
 import { mountIngredientFilter } from './ui/ingredient-filter.js';
 import { mountNutrientThresholds } from './ui/nutrient-thresholds.js';
-import { mountMealBuilder, isMealFiltersEmpty } from './ui/meal-builder.js';
+import { mountMealBuilder } from './ui/meal-builder.js';
 import { mountCategoryFilter } from './ui/category-filter.js';
 import { mountFoodGroupFilter } from './ui/food-group-filter.js';
 import { mountDietCuisineFilter } from './ui/diet-cuisine-filter.js';
+import { mountMealSources, resolveMealSources } from './ui/meal-sources.js';
+import { mountDayPlan } from './ui/day-plan.js';
+import { mountKetoView } from './ui/keto-view.js';
+import { beginLoading } from './ui/loading.js';
 import { mountComposeMealsSection } from './ui/compose-meals.js';
 import { mountActiveFilters } from './ui/active-filters.js';
 import { mountSearch } from './ui/search.js';
@@ -63,18 +64,28 @@ import { mountShortcuts } from './ui/shortcuts.js';
 import { attachRailResize } from './ui/rail-resize.js';
 import { mountConfigMenu } from './ui/config-menu.js';
 import { mountTutorial } from './ui/tutorial.js';
-import { computeActiveSet, isFilterEmpty, isTagFilterEmpty, tagActiveSet } from './core/filters.js';
 import {
-  thresholdActiveSet, computeScores, defaultThresholds, isThresholdsBaseline,
-  isThresholdsAtDefaults,
-} from './core/scoring.js';
-import { hydratePatch, attachAutoSave } from './core/persistence.js';
-import { passingIngredientIds, excludedTagsFor } from './core/restrictions.js';
+  computeActiveSet, isFilterEmpty, isTagFilterEmpty, tagsPassFilter,
+  ingredientFilterIntent, mealPassesIngredientFilter, mealCategoryFilterFailure,
+  foodGroupsFailFilter, movedThresholds, outsideThresholds, rebaseUntouchedThresholds,
+  dietCuisinePasses,
+} from './core/filters.js';
+import { computeScores, scoredNutrients } from './core/scoring.js';
+import { hydratePatch, attachAutoSave, debouncedSave } from './core/persistence.js';
+import { passingIngredientIds, excludedTagsFor, isRestricted } from './core/restrictions.js';
+import {
+  mealRestrictionStatus, mealIngredientIds, mealTags, mealFoodGroups, mealSourceKey, isCorpusMealId,
+} from './core/meal-rules.js';
+import { mealCategoryNames, computeDiets } from './core/diet-compatibility.js';
+import { RULE_FILTERS, ruleFilterHiddenIds, resolveKetoSettings } from './core/keto.js';
+import { setInactiveReasonContext } from './core/inactive-reasons.js';
 import { mountRestrictions } from './ui/restrictions.js';
 import { mountTagFilter } from './ui/tag-filter.js';
 import { isAggregateView, isIndividualView } from './core/view-levels.js';
 import { loadJson, loadJsonSafe, loadArraySafe } from './util/load.js';
-import { showBootError, hideBootOverlay, wireBootResetButton } from './boot-error.js';
+import {
+  showBootError, showRuntimeNotice, markBooted, hideBootOverlay, wireBootResetButton,
+} from './boot-error.js';
 import {
   defaultConstraintFor, defaultConstraintForServing,
   AXIS_CONSTRAINT_DEFAULTS, AXIS_CONSTRAINT_DEFAULTS_SERVING,
@@ -86,6 +97,127 @@ const SNAP_POSITIONS = {
   z:    new THREE.Vector3(0.5, 0.5, 3.5),
   free: new THREE.Vector3(2.4, 1.9, 2.4),
 };
+
+/* Every state slice the set of hidden items depends on, besides the dataset
+ * itself. The filter pipeline in boot() re-runs when one of them changes and
+ * keys its cache on them, so a slice added to a filter belongs here too. */
+const PIPELINE_STATE_KEYS = [
+  'viewLevel', 'categoryGroupBy',
+  'nutrientUnit', 'thresholds', 'thresholdsServing',
+  'restrictions', 'ruleFilters', 'ketoSettings',
+  'ingredientFilter', 'ingredientFilterMatch', 'ingredientFilterScope',
+  'categoryFilter', 'categoryFilterMatch', 'categoryFilterScope',
+  'foodGroupFilter', 'foodGroupFilterMatch', 'foodGroupFilterScope',
+  'tagFilter', 'tagFilterMatch', 'tagFilterScope',
+  'dietFilter', 'cuisineFilter', 'dietCuisineFilterMatch', 'dietCuisineFilterScope',
+  'legendHidden', 'colorScheme',
+];
+
+// Saved or imported state can hold anything; a filter list is read as a list or as empty.
+const listOf = (value) => (Array.isArray(value) ? value : []);
+// A match / scope switch: 'any' or 'all'.
+const switchOf = (key, fallback = 'any') => state.get(key) || fallback;
+const activeRestrictions = () => listOf(state.get('restrictions'));
+// Keys arrive from saved state; "constructor" must not pass for a diet or a rule.
+const hasOwn = (object, key) => Object.prototype.hasOwnProperty.call(object, key);
+const isPlainRecord = (value) => !!value && typeof value === 'object' && !Array.isArray(value);
+const fileName = (path) => path.slice(path.lastIndexOf('/') + 1);
+
+// The one layout breakpoint (see src/styles/layout.css).
+const NARROW_SCREEN = '(max-width: 1150px)';
+
+/* Where the version before this one left an untouched per-100 g slider when
+ * that was not the preset: the largest value of each nutrient in its data,
+ * which its guided tour reset every slider to. A save of that version holding
+ * exactly these numbers holds no limit the user chose. */
+const PREVIOUS_VERSION_SLIDER_RESTS = Object.freeze({
+  calories: { max: 902 },
+  protein:  { max: 86 },
+  fiber:    { max: 80 },
+  sodium:   { max: 38758 },
+  iron:     { max: 66.4 },
+});
+
+/* The meal files fetched only while the corpus source is switched on.
+ * Together they are most of what the app would otherwise download, and every
+ * record in them is an estimate. */
+const CORPUS_MEAL_FILES = ['src/data/compositional-meals.json', 'src/data/corpus-titled-meals.json'];
+
+/* Fetch a data file the app can start without. Resolves to { value, problem }
+ * and never rejects; `value` is `empty` whenever the file could not be used.
+ *
+ * A file that is not there at all (404) is what a copy of the app without
+ * that data looks like, and is not a problem. Anything else is: a server
+ * error, a file cut short, the wrong shape. The caller reports it, because
+ * the app would otherwise run with less than it was given and say nothing.
+ * Every problem names the file, as loadJson's errors do: "Failed to fetch"
+ * alone does not say which of the data files to look at. */
+async function loadOptionalData(path, empty, hasShape) {
+  const unusable = (what, cause) => ({
+    value: empty,
+    problem: new Error(`${path} ${what}`, cause === undefined ? undefined : { cause }),
+  });
+  const reason = (err) => ((err && err.message) ? err.message : String(err));
+  let response;
+  try {
+    response = await fetch(path);
+  } catch (err) {
+    return unusable(`fetch failed: ${reason(err)}`, err);
+  }
+  if (response.status === 404) return { value: empty, problem: null };
+  if (!response.ok) return unusable(`fetch failed: ${response.status}`);
+  let value;
+  try {
+    value = await response.json();
+  } catch (err) {
+    return unusable(`is not valid JSON: ${reason(err)}`, err);
+  }
+  if (!hasShape(value)) return unusable('does not hold what the app expects');
+  return { value, problem: null };
+}
+
+/* A data file that could not be read does not stop the app, but the app then
+ * shows less than it should, so it says what is missing. The reason goes
+ * along as the cause and is shown under the notice's Details. */
+function reportDataProblem(message, cause) {
+  showRuntimeNotice(new Error(message, { cause }));
+}
+
+/* The corpus files, each on its own so that one failing does not cost the
+ * other. Resolves to { lists, problems }: a list per file in CORPUS_MEAL_FILES
+ * order (null for one that failed) and the errors of those that did. */
+async function fetchCorpusMeals() {
+  const problems = [];
+  const lists = await Promise.all(CORPUS_MEAL_FILES.map(async (path) => {
+    try {
+      const list = await loadJson(path);
+      if (!Array.isArray(list)) throw new Error(`${path} does not hold a list of meals`);
+      return list;
+    } catch (err) {
+      problems.push({ path, error: err });
+      return null;
+    }
+  }));
+  return { lists, problems };
+}
+
+/* A Map that empties itself once any value it was filled under has been
+ * replaced. State slices are replaced, never mutated, so comparing them by
+ * reference is enough; and because the check is made when the cache is read,
+ * it cannot be stale for a caller that happens to run before whichever
+ * subscriber would otherwise have cleared it. */
+function cacheKeyedOn(readInputs) {
+  let inputs = null;
+  let entries = new Map();
+  return () => {
+    const current = readInputs();
+    if (!inputs || current.some((value, i) => value !== inputs[i])) {
+      inputs = current;
+      entries = new Map();
+    }
+    return entries;
+  };
+}
 
 function buildFloorGrid(scene) {
   // Slightly larger than the unit cube + a small y-offset so the grid
@@ -113,19 +245,23 @@ function buildFloorGrid(scene) {
 async function boot() {
   window.__foodMapState = state;
 
-  /* Phase 40 round 5: `let` declared at the top of boot() so the
-   * updateEmptyFilterOverlay function (defined later but invoked by
-   * the very first applyFilterToScene during boot) can read it
-   * without hitting the TDZ. Mutated by the OK button handler and by
-   * updateEmptyFilterOverlay itself. */
+  /* Declared at the top of boot() because updateEmptyFilterOverlay, defined
+   * much further down, is first called by the pipeline pass that runs as
+   * soon as the points are built; a `let` next to that function would still
+   * be uninitialised then. Set by the dialog's OK button, cleared when items
+   * come back. */
   let emptyOverlayAcknowledged = false;
 
-  /* Phase 40 round 7: rawMealById Map declared up here for the same
-   * reason — getRawMealForFilter / mealDietCuisineHidden run during
-   * the first applyFilterToScene before the original later
-   * initialization site would have executed. Assigned in the data
-   * load block once meals.json is available. */
+  /* Declared up here for the same reason: the first pipeline pass reads the
+   * meal records before a later declaration would have run. All three are
+   * filled by indexMealRecords() once meal files have arrived. */
   let rawMealById = new Map();
+  // Every shipped meal record in memory, whatever its source.
+  let shippedMeals = [];
+  let shippedCounts = { curated: 0, cookbook: 0, corpus: 0 };
+  /* Goes up each time the set of records in memory changes, so that anything
+   * worked out from the earlier set can tell it is out of date. */
+  let mealRecordsVersion = 0;
 
   const title = document.querySelector('.app-title');
   if (title) title.textContent = 'Food Map';
@@ -142,41 +278,102 @@ async function boot() {
   }
 
   let ingredients;
+  // Shipped meal records as they came from their files.
   let meals;
-  let compositionalMeals = [];
-  let corpusTitledMeals = [];
+  let cookbookMeals = [];
+  /* One list per corpus file, null until that file has arrived: at boot when
+   * the corpus source was left on, otherwise when it is first asked for. */
+  const corpusLists = CORPUS_MEAL_FILES.map(() => null);
   let ranges;
+
+  function indexMealRecords() {
+    shippedMeals = [...meals, ...cookbookMeals, ...corpusLists.flatMap(list => list || [])]
+      .filter(meal => meal && typeof meal === 'object');
+    rawMealById = new Map();
+    shippedCounts = { curated: 0, cookbook: 0, corpus: 0 };
+    for (const meal of shippedMeals) {
+      rawMealById.set(meal.id, meal);
+      const source = mealSourceKey(meal);
+      if (hasOwn(shippedCounts, source)) shippedCounts[source] += 1;
+    }
+    mealRecordsVersion += 1;
+  }
+
+  /* Take in what a corpus fetch brought and say what it did not bring.
+   * Returns whether any file arrived. */
+  function adoptCorpusMeals({ lists, problems }) {
+    let arrived = false;
+    lists.forEach((list, i) => {
+      if (!list) return;
+      corpusLists[i] = list;
+      arrived = true;
+    });
+    if (arrived) indexMealRecords();
+    if (problems.length > 0) {
+      reportDataProblem(
+        `Corpus meal patterns could not be loaded (${problems.map(p => fileName(p.path)).join(', ')}). `
+          + 'Switch that source off and on to try again.',
+        problems[0].error,
+      );
+    }
+    return arrived;
+  }
+
+  // The shipped records of the sources switched on under "Meal sources".
+  function shippedMealsInUse(sources) {
+    return shippedMeals.filter(meal => sources[mealSourceKey(meal)]);
+  }
+
+  /* Boot-time indexes: ingredients grouped by category and by food_group.
+   * Declared here, outside the data-load `try` block, because the category
+   * and food-group filter helpers further down in boot() read them. Inside
+   * that block they were out of scope, so any use of "Filter by category"
+   * or "Filter by food group" threw a ReferenceError. Filled once the
+   * dataset has loaded; the dataset is immutable at runtime so they never
+   * need rebuilding. */
+  const ingredientsByCategory = new Map();
+  const ingredientsByFoodGroup = new Map();
+  /* The saved settings are read first: whether the corpus source was left on
+   * decides which files are fetched, and reading them needs no data. They
+   * are applied further down, on top of the defaults the data seeds. */
+  const persistedPatch = hydratePatch();
+  // Saved keys the load re-read into something other than what storage holds.
+  const rewrittenAtBoot = [];
   try {
-    [ingredients, meals, compositionalMeals, corpusTitledMeals] = await Promise.all([
+    const corpusAtBoot = resolveMealSources(persistedPatch.mealSources).corpus
+      ? fetchCorpusMeals() : null;
+    let cookbook;
+    let micronutrients;
+    [ingredients, meals, cookbook, micronutrients] = await Promise.all([
       loadJson('src/data/ingredients.json'),
       loadJson('src/data/meals.json'),
-      // Phase 36: compositional (corpus-derived) meal patterns. If the
-      // file is missing (e.g., dev environment without the corpus), fall
-      // back to an empty list so the rest of the app still boots.
-      loadJson('src/data/compositional-meals.json').catch(() => []),
-      // Corpus-titled meals: recognizable dish names lifted from the
-      // RecipeNLG corpus that aren't already represented in the curated
-      // or compositional sets. Each has an inferred ingredient_categories
-      // list and a frequency reflecting how many corpus recipes it covers.
-      loadJson('src/data/corpus-titled-meals.json').catch(() => []),
+      loadOptionalData('src/data/cookbook-meals.json', [], Array.isArray),
+      loadOptionalData('src/data/micronutrients.json', {}, isPlainRecord),
     ]);
-    /* Phase 40 round 7: recompute the four nutrient-derived tags from
-     * each ingredient's actual per-100g values. Curated identity tags
-     * (breakfast, snack, etc.) survive unchanged. Tester reported a
-     * "high-fiber" check still surfacing 0.9 g/100g items — the stored
-     * tags had drifted from the documented thresholds, and the only
-     * honest fix is to re-derive at runtime so the data file never
-     * outvotes the numbers. */
+    cookbookMeals = cookbook.value;
+    if (cookbook.problem) {
+      reportDataProblem('The cookbook recipes could not be loaded, so the Meals view is missing them.',
+        cookbook.problem);
+    }
+    if (micronutrients.problem) {
+      reportDataProblem('Potassium and magnesium values could not be loaded, so they show as having no data.',
+        micronutrients.problem);
+    }
+    /* The nutrient tags (high-protein, low-cal, …) are worked out again from
+     * each ingredient's own numbers, so a tag stored in the data file can
+     * never contradict them. Tags that describe the food itself (breakfast,
+     * snack, fermented, …) are kept as stored. */
     for (const ing of ingredients) {
+      // Derived nutrients (net carbs) must exist before computeRanges below
+      // discovers the nutrient fields.
+      deriveNutrients(ing);
       ing.tags = effectiveTags(ing);
     }
-    /* Boot-time indexes: ingredients grouped by category and food_group.
-     * The category/food-group filter helpers were scanning all 1,362
-     * ingredients per call; with these maps they iterate only the
-     * categories (~66) or food groups (12) that actually matter. The
-     * dataset is immutable at runtime so these maps never need rebuilding. */
-    const ingredientsByCategory = new Map();
-    const ingredientsByFoodGroup = new Map();
+    // Before anything is aggregated: a gram recipe's totals read these fields.
+    attachMicronutrients(ingredients, micronutrients.value);
+    /* Fill the boot-time indexes declared above the `try`. With these maps
+     * the category/food-group filter helpers iterate only the categories
+     * or food groups that matter instead of scanning every ingredient. */
     for (const ing of ingredients) {
       if (ing.category) {
         let list = ingredientsByCategory.get(ing.category);
@@ -189,15 +386,9 @@ async function boot() {
         list.push(ing);
       }
     }
-    /* Phase 40 round 7: raw-meal lookup built early so the Diet +
-     * Cuisine filter can resolve meal aggregates back to their source
-     * entries during the very first applyFilterToScene that runs
-     * during boot. Re-populated for user meals dynamically via the
-     * helper below the Map definition. */
-    rawMealById = new Map();
-    for (const m of meals)              rawMealById.set(m.id, m);
-    for (const m of compositionalMeals) rawMealById.set(m.id, m);
-    for (const m of corpusTitledMeals)  rawMealById.set(m.id, m);
+    /* The corpus is waited for when it was left on, so the first Meals view
+     * drawn is the complete one. Its failure is reported, never fatal. */
+    if (!(corpusAtBoot && adoptCorpusMeals(await corpusAtBoot))) indexMealRecords();
     ranges = computeRanges(ingredients);
     // Axis constraint defaults are module-scope (see top of file). The
     // per-call helper passes in `ranges` so we can fall back to the
@@ -218,19 +409,18 @@ async function boot() {
       ...a,
       constraint: defaultConstraint(a.nutrient),
     }));
-    /* Phase 40 round 13: per-serving axis-constraint defaults stored
-     * in their own slot. State.axes mirrors the slot matching the
-     * current nutrientUnit; a subscription below keeps them in sync. */
+    /* Each unit has its own axes, because a window sized for 100 g is the
+     * wrong size for a serving. state.axes is the list of the unit in use;
+     * a pair of subscriptions further down keeps it and the two stored
+     * lists in step. */
     const initialAxesServing = DEFAULT_AXES.map(a => ({
       ...a,
       constraint: defaultConstraintForServing(a.nutrient, ranges),
     }));
-    // Restore table preferences from localStorage if present; fall back to
-    // defaults (all columns visible, all composite weights = 1).
-    // Phase 13.5 round 3: removed the "group" (animal/plant/dairy) column
-    // — the colored dot next to the Name cell already conveys it, and the
-    // legend (now visible in table view too) is the canonical key.
-    // Subcategory stays off by default; food_group is on.
+    // Table preferences, seeded from their own storage keys when present.
+    // There is no animal / plant / dairy column: the coloured dot beside
+    // each name says it, and the Color guide is its key. Subcategory starts
+    // hidden; food group starts shown.
     const defaultTableColumns = Object.fromEntries([
       ['food_group',  true],
       ['category',    true],
@@ -238,33 +428,29 @@ async function boot() {
       ...NUTRIENT_FIELDS.map(n => [n, true]),
       ['composite',   true],
     ]);
+    /* Net carbs starts at weight 0: it is carbs minus fiber, so weighting
+     * both would count carbohydrate twice in the default Score. The Keto
+     * view swaps the two (net carbs on, total carbs off). */
     const defaultCompositeWeights = Object.fromEntries(
-      NUTRIENT_FIELDS.map(n => [n, 1])
+      NUTRIENT_FIELDS.map(n => [n, n === 'net_carbs' ? 0 : 1])
     );
     const tableColumns     = loadJsonSafe(LS_TABLE_COLUMNS, defaultTableColumns);
     const compositeWeights = loadJsonSafe(LS_TABLE_WEIGHTS, defaultCompositeWeights);
     const userMeals        = loadArraySafe(LS_USER_MEALS, []);
 
     const defaultConstraintServing = (nutrient) => defaultConstraintForServing(nutrient, ranges);
-    /* Batch 14 fix: the slider bar size per unit IS the threshold default.
+    /* Where a slider's handles rest, per unit, IS that threshold's default.
+     * A track wider than the default would start every handle part-way
+     * along it, and a handle away from the end of its track reads as a
+     * limit somebody set.
      *
-     * Earlier the slider bar was unit-agnostic (max of envelope + 100g
-     * default + serving default) but the initial threshold value was the
-     * per-unit preset — narrower than the bar. The handle started at the
-     * bar's midpoint in many nutrients (calories+carbs in 100g, fiber/
-     * sodium/saturated_fat/iron in serving), which violated the user's
-     * mental model that "the default IS at the slider edges". Now the
-     * slider resizes per unit, and the handle is always at the bar's
-     * edges on boot.
+     * defaultThresholdsMap / defaultThresholdsMapServing hold the same
+     * numbers: the filter pipeline, the URL hash and the filter chips all
+     * compare against them, so a slider nobody moved is not a filter.
      *
-     * defaultThresholdsMap / defaultThresholdsMapServing back this:
-     * isThresholdsAtDefaults uses them, so the filter is dormant when
-     * the user hasn't moved any handle off its bar edge.
-     *
-     * `var` declaration so the function is hoisted out of the try block
-     * — mountNutrientThresholds (post-try) closes over it. A plain
-     * `function` declaration would be block-scoped in strict mode and
-     * unreachable from the outer code. */
+     * `var`, so that the function is visible outside this try block:
+     * mountNutrientThresholds, further down, closes over it, and a function
+     * declaration here would be scoped to the block. */
     var sliderBaselineFor = function (nutrient, unit) {
       if (unit === 'serving') {
         const b = defaultConstraintForServing(nutrient, ranges);
@@ -286,6 +472,21 @@ async function boot() {
       defaultThresholdsMap[nutrient]      = { ...b100g };
       defaultThresholdsMapServing[nutrient] = { ...bServ };
     }
+    /* Thresholds from storage, an import or a link, re-read against today's
+     * defaults (rebaseUntouchedThresholds in core/filters.js says how).
+     * `fromPreviousVersion` adds the values the version before this one left
+     * an untouched per-100 g slider at: its guided tour reset every slider to
+     * the largest value in its own data, and those maxima have since grown.
+     * `var` for the same reason as sliderBaselineFor. */
+    var rebaseSavedThresholds = function (saved, unit, { fromPreviousVersion = false } = {}) {
+      const serving = unit === 'serving';
+      return rebaseUntouchedThresholds(
+        saved,
+        serving ? defaultThresholdsMapServing : defaultThresholdsMap,
+        serving ? AXIS_CONSTRAINT_DEFAULTS_SERVING : AXIS_CONSTRAINT_DEFAULTS,
+        fromPreviousVersion && !serving ? PREVIOUS_VERSION_SLIDER_RESTS : null,
+      );
+    };
     state.set({
       ingredients,
       normalized: { ranges },
@@ -300,44 +501,55 @@ async function boot() {
       userMeals,
     });
 
-    // Phase 12: hydrate persisted state on top of the just-seeded
-    // defaults. Anything the user saved last session overrides; new
-    // fields (added in future versions) fall back to defaults.
-    const persistedPatch = hydratePatch();
+    /* The saved settings go on top of the defaults just seeded: what the
+     * user left last time wins, and a key the save does not hold keeps its
+     * default. */
     if (Object.keys(persistedPatch).length > 0) {
-      /* Tester feedback: thresholds must survive a refresh as the user
-       * set them. The earlier "expand to envelope" safety net silently
-       * widened any narrowed window back to the default — a user who
-       * dragged carbs to [0, 30] would reload and find [0, 100] again.
-       * We now backfill any missing nutrient from defaults, but never
-       * widen a persisted range. The empty-filter overlay already
-       * handles the case where a stale narrow range hides everything. */
+      /* Saved thresholds are kept as the user left them: a safety net that
+       * widened every range on load undid each narrowed slider (a stale
+       * narrow range that hides everything is what the empty-filter dialog
+       * is for). Only a side that was resting at a default of its day is
+       * moved to today's default. A nutrient the saved copy does not hold,
+       * one added since it was written, starts where its slider starts, so
+       * that it does not read as a filter the user set. Every save of this
+       * version holds ketoView; one without it was written by the version
+       * before. */
+      const savedByPreviousVersion = !Object.prototype.hasOwnProperty.call(persistedPatch, 'ketoView');
       for (const slotKey of ['thresholds', 'thresholdsServing']) {
         if (!persistedPatch[slotKey]) continue;
-        const next = { ...persistedPatch[slotKey] };
-        const def = slotKey === 'thresholdsServing'
-          ? defaultConstraintServing : defaultConstraint;
+        const savedText = JSON.stringify(persistedPatch[slotKey]);
+        const next = rebaseSavedThresholds(persistedPatch[slotKey],
+          slotKey === 'thresholdsServing' ? 'serving' : '100g',
+          { fromPreviousVersion: savedByPreviousVersion });
+        const defaults = slotKey === 'thresholdsServing'
+          ? defaultThresholdsMapServing : defaultThresholdsMap;
         for (const nutrient of NUTRIENT_FIELDS) {
-          if (!next[nutrient]) next[nutrient] = def(nutrient);
+          if (!next[nutrient]) next[nutrient] = { ...defaults[nutrient] };
         }
+        /* The first save of this version adds ketoView, after which the
+         * load can no longer tell the old rests apart from limits the user
+         * set. So the re-read windows are written back at once rather than
+         * left for a save that only writes what the user changed. */
+        if (JSON.stringify(next) !== savedText) rewrittenAtBoot.push(slotKey);
         persistedPatch[slotKey] = next;
       }
-      /* Tester feedback: axis ranges (and nutrientPrefs) must persist
-       * verbatim, same as thresholds. The earlier safety net widened
-       * every persisted constraint to the default envelope on hydration,
-       * undoing any narrowing the user had applied (e.g. zooming
-       * calories to 0–300 reverted to 0–1000 on reload). We now only
-       * backfill missing constraints; existing windows ride through
-       * untouched. */
+      /* Saved axis windows are kept exactly as the user left them, like
+       * the thresholds: widening them to the default on load undid every
+       * zoom (calories 0–300 came back as 0–1000). Only a window that is
+       * missing or unusable is filled in. */
       function backfillConstraint(c, nutrient, defFn) {
         if (c && Number.isFinite(c.min) && Number.isFinite(c.max)) return c;
         return defFn(nutrient);
       }
       const fill100g    = (c, n) => backfillConstraint(c, n, defaultConstraint);
       const fillServing = (c, n) => backfillConstraint(c, n, defaultConstraintServing);
+      // state.axes holds the windows of the unit in use, whichever that is.
+      const savedUnit = (persistedPatch.nutrientUnit || state.get('nutrientUnit')) === 'serving'
+        ? 'serving' : '100g';
+      const fillInUse = savedUnit === 'serving' ? fillServing : fill100g;
       if (Array.isArray(persistedPatch.axes)) {
         persistedPatch.axes = persistedPatch.axes.map(a => a
-          ? { ...a, constraint: fill100g(a.constraint, a.nutrient) }
+          ? { ...a, constraint: fillInUse(a.constraint, a.nutrient) }
           : a);
       }
       if (Array.isArray(persistedPatch.axes100g)) {
@@ -361,23 +573,71 @@ async function boot() {
         }
         persistedPatch.nutrientPrefs = np;
       }
+      /* state.axes is the list of the unit in use. Every save the app writes
+       * holds it; a trimmed or hand-made one that names the unit and no axes
+       * would otherwise leave the per-100 g windows on screen under "per
+       * serving". */
+      if (!persistedPatch.axes) {
+        const slot = savedUnit === 'serving' ? 'axesServing' : 'axes100g';
+        persistedPatch.axes = persistedPatch[slot] || state.get(slot);
+      }
       state.set(persistedPatch);
     }
+    /* On a phone the Color guide and the Axes panel open on top of the map
+     * and cover most of it. They start closed there until the user has
+     * opened or closed one, which is what a saved value records. */
+    if (matchMedia(NARROW_SCREEN).matches) {
+      const closed = {};
+      for (const key of ['legendOpen', 'axisControlsOpen']) {
+        if (typeof state.get(key) !== 'boolean') closed[key] = false;
+      }
+      if (Object.keys(closed).length > 0) state.set(closed);
+    }
     // eslint-disable-next-line no-console
-    console.log(`[ingredient-map] loaded ${ingredients.length} ingredients and ${meals.length} meal patterns`);
+    console.log(`[ingredient-map] loaded ${ingredients.length} ingredients and ${shippedMeals.length} meal records`);
   } catch (err) {
     // Re-throw so the outer boot overlay surfaces this to the user.
     throw new Error(`Dataset load failed: ${err.message || err}`, { cause: err });
   }
 
-  const scn = createScene(container);
+  /* A browser without WebGL cannot draw the 3D view, and nothing the app
+   * stores causes or cures that; the table, the filters, the meal builder
+   * and the day plan do not need it. So the app starts anyway: the scene is
+   * built and never drawn (every module that reads it keeps working), the
+   * place of the 3D view says why, and the table is the view and stays it. */
+  let sceneUnavailable = null;
+  let scn;
+  try {
+    scn = createScene(container);
+  } catch (err) {
+    if (!isSceneUnavailable(err)) throw err;
+    sceneUnavailable = err;
+    scn = createScene(container, { draw: false });
+    showSceneUnavailable(container, err);
+    if (state.get('view') !== 'table') state.set({ view: 'table' });
+    state.subscribe(s => s.view, (view) => {
+      if (view !== 'table') state.set({ view: 'table' });
+    });
+  }
   const controls = attachControls(scn.getActiveCamera(), scn.renderer.domElement);
 
   let axesHandle = buildAxes(scn.scene, state.get('axes'), ranges);
+  /* What the axis-label fade last worked from (see updateAxisLabelOpacity).
+   * Declared beside axesHandle because a rebuild has to forget it: the fade
+   * skips frames whose camera has not moved, and new label sprites start
+   * fully visible, so a remembered pose would leave an end-on axis's labels
+   * showing until the camera next moved. */
+  let _lastAxisLabelMode = null;
+  function replaceAxes(axes) {
+    disposeAxes(axesHandle.group);
+    axesHandle = buildAxes(scn.scene, axes, ranges);
+    _lastAxisLabelMode = null;
+    applyAxisLabelsVisibility();
+  }
 
-  // Phase 13.5 round 3: axis labels (tick values, axis names, Best/Worst
-  // markers) can be toggled off so they don't obscure dots underneath.
-  // Keep the labelsGroup.visible in sync with state on every rebuild.
+  // The axis labels (tick values, axis names, the Best marker) can be
+  // switched off so they do not cover the dots behind them. The axes are
+  // rebuilt often, so the setting is applied again after every rebuild.
   function applyAxisLabelsVisibility() {
     if (axesHandle && axesHandle.labelsGroup) {
       axesHandle.labelsGroup.visible = state.get('axisLabelsVisible') !== false;
@@ -386,9 +646,8 @@ async function boot() {
   applyAxisLabelsVisibility();
   state.subscribe(s => s.axisLabelsVisible, applyAxisLabelsVisibility);
 
-  // Phase 11: subtle floor grid for spatial reference. Sits just below
-  // the unit cube on the XZ plane; theme-driven color via readCssColor
-  // so it flips with dark/light mode like everything else in the scene.
+  // A faint floor grid just below the cube gives the eye a ground plane.
+  // Its colour is read from the style sheet so it follows the theme.
   const floorGrid = buildFloorGrid(scn.scene);
   state.subscribe(s => s.theme, () => floorGrid.refreshColor());
 
@@ -402,30 +661,55 @@ async function boot() {
     set.add(ing.food_group);
   }
 
+  /* Lookups and caches for the filter pipeline. They sit here, ahead of the
+   * first pipeline pass (run as soon as the points are built, a few lines
+   * down), because a `const` declared next to the pipeline itself would
+   * still be uninitialised at that moment. */
+  const ingredientById = new Map(ingredients.map(f => [f.id, f]));
+  const NUTRIENT_TAG_SET = new Set(NUTRIENT_TAG_KEYS);
+  // Ingredients grouped by each field the Categories level can group on.
+  const membersByGrouping = new Map([
+    ['category', ingredientsByCategory],
+    ['food_group', ingredientsByFoodGroup],
+  ]);
+  // Category names per meal aggregate; entries go when the dataset is rebuilt.
+  const mealCategoryCache = new WeakMap();
+  let hiddenCache = null;
+  let applyFilterPending = false;
+
+  /* With a restriction on, a category average, and so an estimated meal, is
+   * built from the foods the restriction allows: under Halal "Processed
+   * meat" is the average of what is not pork, not of all of it. */
+  let aggregationMemo = null;
+  function aggregationOptions() {
+    // Asked once per meal by getMealAggregate; the answer only changes with the restrictions.
+    const restrictions = state.get('restrictions');
+    if (!aggregationMemo || aggregationMemo.restrictions !== restrictions) {
+      const allowed = passingIngredientIds(ingredients, activeRestrictions());
+      aggregationMemo = { restrictions, options: allowed ? { allowedIngredientIds: allowed } : undefined };
+    }
+    return aggregationMemo.options;
+  }
+
   function activeDataset() {
     const level = state.get('viewLevel');
-    if (level === 'category') return aggregateByCategory(ingredients, state.get('categoryGroupBy'));
+    if (level === 'category') {
+      return aggregateByCategory(ingredients, state.get('categoryGroupBy'), aggregationOptions());
+    }
     if (level === 'meal') {
-      // Phase 35: pass the composition overlay through to aggregateAllMeals
-      // so each curated meal's plotted position reflects the user's added
-      // / removed categories. Empty composition leaves positions unchanged.
+      // The "Modify all meals" overlay: categories added to or removed from
+      // every shipped meal before it is aggregated.
       const composition = state.get('mealComposition') || { added: [], removed: [] };
-      // Phase 36 (revised in Phase 40): plot named (curated + user) meals
-      // alongside corpus-derived compositional patterns. The dedicated
-      // source toggle was removed; both source kinds always render and
-      // the user disambiguates via the existing visual treatment
-      // (curated dots full-size, corpus dots smaller + dimmed).
-      let mealsForAgg = [...meals, ...compositionalMeals, ...corpusTitledMeals];
-      let userMealsForAgg = state.get('userMeals') || [];
+      const sources = resolveMealSources(state.get('mealSources'));
+      let mealsForAgg = shippedMealsInUse(sources);
+      let userMealsForAgg = sources.mine ? listOf(state.get('userMeals')) : [];
 
-      // Phase 37: when the user is actively remixing a meal, splice in
-      // a draft version with the edited category list. The draft's id
-      // matches the original so the selection stays anchored as the dot
-      // shifts. Applies to curated/corpus meals AND category-shaped user
-      // meals; ingredient-shaped user meals (whose identity is a gram
-      // mixture) are not draftable here.
+      /* A remix in progress replaces the meal's category list with the
+       * draft's. The draft keeps the meal's id, so the selection stays on the
+       * dot while it moves. A draft left with no category at all is ignored:
+       * it would aggregate to nothing and take the meal off the map. */
       const draft = state.get('mealDraft');
-      if (draft && draft.mealId && Array.isArray(draft.categories)) {
+      if (draft && draft.mealId && Array.isArray(draft.categories) && draft.categories.length > 0) {
         mealsForAgg = mealsForAgg.map(m => m.id === draft.mealId
           ? { ...m, ingredient_categories: draft.categories.slice() }
           : m);
@@ -443,11 +727,10 @@ async function boot() {
         mealsForAgg,
         userMealsForAgg,
         composition,
+        aggregationOptions(),
       );
-      /* Batch 4 ingredient-level remix: when the draft carries an explicit
-       * ingredient id list, recompute just that meal's dot from those specific
-       * ingredients (gram-weighted) instead of its category means. Done after
-       * aggregation since the meal aggregates by category by default. */
+      /* An ingredient-mode draft names specific ingredients, so that one
+       * meal is recomputed from them after the rest has been aggregated. */
       if (draft && draft.mealId && Array.isArray(draft.ingredients)) {
         for (let i = 0; i < all.length; i++) {
           if (all[i].id === draft.mealId) {
@@ -456,186 +739,9 @@ async function boot() {
           }
         }
       }
-      const f = state.get('mealFilters');
-      const restrictions = state.get('restrictions') || [];
-      if (isMealFiltersEmpty(f) && restrictions.length === 0) return all;
-      return filterMealsByMealFilters(all, ingredients, mealsForAgg, userMealsForAgg, f, restrictions);
+      return all;
     }
     return ingredients;
-  }
-
-  function filterMealsByMealFilters(aggregates, ingredients, curatedMeals, userMeals, filters, restrictions = []) {
-    const ingredientById = new Map(ingredients.map(ingredient => [ingredient.id, ingredient]));
-    // category -> [ingredient]; the category-shape restriction check below needs
-    // to know whether a referenced category is ENTIRELY restricted (no in-category
-    // substitution would make the meal acceptable).
-    const ingredientsByCategory = new Map();
-    for (const ing of ingredients) {
-      if (!ing.category) continue;
-      let list = ingredientsByCategory.get(ing.category);
-      if (!list) { list = []; ingredientsByCategory.set(ing.category, list); }
-      list.push(ing);
-    }
-    const curatedById = new Map(curatedMeals.map(m => [m.id, m]));
-    const userById = new Map(userMeals.map(m => [m.id, m]));
-    const ingredientIds         = filters.ingredientIds         || [];
-    const ingredientIdsExcluded = filters.ingredientIdsExcluded || [];
-    const categories            = filters.categories            || [];
-    const categoriesExcluded    = filters.categoriesExcluded    || [];
-    // Phase 40.2: nutrients is now a { nutrient: { min, max } } map.
-    const nutrientsRaw = filters.nutrients;
-    const nutrients = (nutrientsRaw && typeof nutrientsRaw === 'object' && !Array.isArray(nutrientsRaw))
-      ? nutrientsRaw : {};
-    const nutrientKeys = Object.keys(nutrients);
-    const foodGroupsExcluded    = filters.foodGroupsExcluded    || [];
-    const restrictedAllowed     = passingIngredientIds(ingredients, restrictions);
-
-    const excludedSet = foodGroupsExcluded.length > 0 ? new Set(foodGroupsExcluded) : null;
-
-    // Phase 37: category-shape user meals (saved remixes) carry an
-    // ingredient_categories array and must be filtered against the
-    // curated path, not the ingredient-grams path.
-    const isCategoryRaw = raw => Array.isArray(raw.ingredient_categories) && raw.ingredient_categories.length > 0;
-
-    return aggregates.filter(agg => {
-      const src = agg.isUserMade ? 'user' : 'curated';
-      const raw = src === 'user' ? userById.get(agg.id) : curatedById.get(agg.id);
-      if (!raw) return true;
-      const useCategoryShape = src === 'curated' || isCategoryRaw(raw);
-
-      if (ingredientIds.length > 0) {
-        let matches = false;
-        if (!useCategoryShape) {
-          matches = (raw.ingredients || []).some(ing => ingredientIds.includes(ing.ingredientId));
-        } else {
-          const cats = new Set(raw.ingredient_categories || []);
-          matches = ingredientIds.some(fid => {
-            const f = ingredientById.get(fid);
-            return f && cats.has(f.category);
-          });
-        }
-        if (!matches) return false;
-      }
-      // Phase 33: ingredient-level EXCLUDE.
-      if (ingredientIdsExcluded.length > 0) {
-        if (!useCategoryShape) {
-          const has = (raw.ingredients || []).some(ing => ingredientIdsExcluded.includes(ing.ingredientId));
-          if (has) return false;
-        } else {
-          const cats = new Set(raw.ingredient_categories || []);
-          const has = ingredientIdsExcluded.some(fid => {
-            const f = ingredientById.get(fid);
-            return f && cats.has(f.category);
-          });
-          if (has) return false;
-        }
-      }
-      if (categories.length > 0) {
-        let matches = false;
-        if (!useCategoryShape) {
-          matches = (raw.ingredients || []).some(ing => {
-            const f = ingredientById.get(ing.ingredientId);
-            return f && categories.includes(f.category);
-          });
-        } else {
-          matches = (raw.ingredient_categories || []).some(c => categories.includes(c));
-        }
-        if (!matches) return false;
-      }
-      // Phase 33: category-level EXCLUDE.
-      if (categoriesExcluded.length > 0) {
-        if (!useCategoryShape) {
-          const has = (raw.ingredients || []).some(ing => {
-            const f = ingredientById.get(ing.ingredientId);
-            return f && categoriesExcluded.includes(f.category);
-          });
-          if (has) return false;
-        } else {
-          const has = (raw.ingredient_categories || []).some(c => categoriesExcluded.includes(c));
-          if (has) return false;
-        }
-      }
-      if (nutrientKeys.length > 0) {
-        let allInRange = true;
-        for (const n of nutrientKeys) {
-          const entry = nutrients[n];
-          if (!entry || typeof entry !== 'object') continue;
-          const v = agg[n];
-          if (!Number.isFinite(v)) continue;
-          if (Number.isFinite(entry.min) && v < entry.min) { allInRange = false; break; }
-          if (Number.isFinite(entry.max) && v > entry.max) { allInRange = false; break; }
-        }
-        if (!allInRange) return false;
-      }
-      if (excludedSet) {
-        if (!useCategoryShape) {
-          const hit = (raw.ingredients || []).some(ing => {
-            const f = ingredientById.get(ing.ingredientId);
-            return f && excludedSet.has(f.food_group);
-          });
-          if (hit) return false;
-        } else {
-          const hit = (raw.ingredient_categories || []).some(cat => {
-            const groups = foodGroupsByCategory.get(cat);
-            if (!groups) return false;
-            for (const g of groups) if (excludedSet.has(g)) return true;
-            return false;
-          });
-          if (hit) return false;
-        }
-      }
-      if (restrictedAllowed) {
-        /* Batch 14: meal-level `contains` tags trump the category check.
-         * 'Sweet-and-sour pork' / 'Pasta carbonara' / 'Bangers and mash'
-         * etc. carry `contains: ["pork"]` because the category 'Red meat'
-         * (or 'Processed meat') alone can't distinguish pork from beef
-         * options. If ANY active restriction excludes any of the meal's
-         * own contains tags, hide. */
-        const mealContains = Array.isArray(raw.contains) ? raw.contains : [];
-        if (mealContains.length > 0) {
-          const excludedTags = excludedTagsFor(restrictions);
-          for (const t of mealContains) {
-            if (excludedTags.has(t)) return false;
-          }
-        }
-        if (!useCategoryShape) {
-          /* Ingredient-shape: every named ingredient must pass. */
-          const hit = (raw.ingredients || []).some(ing => {
-            const f = ingredientById.get(ing.ingredientId);
-            return f && !restrictedAllowed.has(f.id);
-          });
-          if (hit) return false;
-        } else {
-          /* Batch 13: category-shape meals are slot-templates — a
-           * referenced category like 'Red meat' is a slot the meal
-           * fills with SOME ingredient from that category, not a
-           * commitment to every member. The previous logic ("any
-           * restricted ingredient in any referenced category → hide")
-           * hid 49% of meals under halal: Burger, Steak dinner, Cobb
-           * salad, etc. all share 'Red meat' with pork variants and
-           * got incorrectly excluded even though they can clearly be
-           * made with beef.
-           *
-           * New rule: a meal is incompatible only if some referenced
-           * category is ENTIRELY restricted — no in-category
-           * substitution would make it acceptable. 'Alcoholic
-           * beverages' (33/33 restricted under halal) still hides the
-           * meal. 'Red meat' (9/39) does not.
-           *
-           * Strict restrictions (vegetarian, vegan, etc.) still hide
-           * meat-bearing meals correctly because every member of
-           * 'Red meat' / 'White meat' / 'Seafood' carries the 'meat'
-           * or 'fish' tag — the entire category is restricted. */
-          for (const cat of raw.ingredient_categories || []) {
-            const list = ingredientsByCategory.get(cat);
-            if (!list || list.length === 0) continue;
-            const anyAllowed = list.some(f => restrictedAllowed.has(f.id));
-            if (!anyAllowed) return false;
-          }
-        }
-      }
-      return true;
-    });
   }
 
   // Cache so pointermove (which calls getIngredients on every mouse pixel) doesn't
@@ -646,8 +752,8 @@ async function boot() {
     { animate: firstPointsBuild });
   firstPointsBuild = false;
 
-  // Phase 13.5 round 3: persisted color scheme applies immediately and
-  // on every rebuild.
+  // A rebuilt cloud starts in the default colour scheme, so the saved one
+  // is applied at the start and after every rebuild.
   function applyColorScheme() {
     if (pointsHandle && pointsHandle.setColorScheme) {
       pointsHandle.setColorScheme(state.get('colorScheme') || 'rgb');
@@ -656,11 +762,10 @@ async function boot() {
   applyColorScheme();
   state.subscribe(s => s.colorScheme, applyColorScheme);
 
-  // Phase 13.75: legend checkboxes filter ingredients by color
-  // category. An ingredient's dominant channel (A/P/D scheme) or
-  // dominant food_group (food_group scheme) is matched against the
-  // current hidden list; matches render dimmer + smaller via
-  // pointsHandle.setColorFilteredSet.
+  /* Ids of the plotted items whose row in the Color guide is unchecked. An
+   * item belongs to the row of its dominant channel (animal / plant / dairy
+   * scheme) or its dominant food group (food-group scheme). The ids are in
+   * the current dataset's id space, at every level. */
   function computeColorFilteredSet() {
     const scheme = state.get('colorScheme') || 'rgb';
     const lh = state.get('legendHidden') || {};
@@ -688,27 +793,16 @@ async function boot() {
     }
     return out;
   }
-  /* Phase 40 round 3: legend unchecks used to drive a separate
-   * "color-filtered" set on the InstancedMesh (smaller + dimmed). They
-   * now fold into the universal hiddenSet via applyFilterToScene, so
-   * this just clears the legacy slot and lets applyFilterToScene do the
-   * real work whenever legendHidden / colorScheme changes. */
-  function applyColorFilter() {
-    if (pointsHandle && pointsHandle.setColorFilteredSet) {
-      pointsHandle.setColorFilteredSet(null);
-    }
-    applyFilterToScene();
-  }
-  applyColorFilter();
-  state.subscribe(s => s.legendHidden, applyColorFilter);
-  state.subscribe(s => s.colorScheme,  applyColorFilter);
+  // First pipeline pass: the points were just built with nothing hidden.
+  applyFilterToScene();
 
-  // Phase 9 user-meal rings + connector lines. Always referenced against
-  // the ingredient-level positions (not the current viewLevel's aggregates),
-  // so visibility is gated to the individual viewLevel below.
+  // Rings and connector lines for the user's own meals. They are drawn
+  // from the positions of the meal's ingredients, which only mean something
+  // while the ingredients themselves are plotted, so they show at
+  // Ingredients level only.
   const mealsHandle = buildMeals(scn.scene, ingredients, state.get('axes'), ranges);
   function refreshMeals() {
-    mealsHandle.update(state.get('userMeals') || []);
+    mealsHandle.update(listOf(state.get('userMeals')));
     mealsHandle.setVisible(isIndividualView(state.get('viewLevel')));
   }
   refreshMeals();
@@ -716,60 +810,16 @@ async function boot() {
   // --- State subscriptions ---
 
   state.subscribe(s => s.axes, (axes) => {
-    disposeAxes(axesHandle.group);
-    axesHandle = buildAxes(scn.scene, axes, ranges);
-    applyAxisLabelsVisibility();
+    replaceAxes(axes);
     pointsHandle.setAxes(axes);
     mealsHandle.setAxes(axes);
     refreshMeals();
   });
 
-  state.subscribe(s => s.viewLevel, () => {
-    pointsHandle.dispose();
-    currentDataset = activeDataset();
-    pointsHandle = buildPoints(scn.scene, currentDataset, state.get('axes'), ranges,
-      { animate: false });
-    applyColorScheme();
-    applyColorFilter();
-    applyFilterToScene();
-    reapplyPointHandleState();
-    refreshMeals();
-    // Selection's id was meaningful only in the previous dataset.
-    if (state.get('selectedIngredientId') !== null) state.set({ selectedIngredientId: null });
-  });
+  // --- Dataset rebuilds ---
 
-  // Phase 13.5 round 7: switching the Categories grouping (food_group /
-  // category / subcategory) rebuilds the dataset just like a viewLevel
-  // change, but only while we're actually in category view.
-  state.subscribe(s => s.categoryGroupBy, () => {
-    if (state.get('viewLevel') !== 'category') return;
-    pointsHandle.dispose();
-    currentDataset = activeDataset();
-    pointsHandle = buildPoints(scn.scene, currentDataset, state.get('axes'), ranges,
-      { animate: false });
-    applyColorScheme();
-    applyColorFilter();
-    applyFilterToScene();
-    reapplyPointHandleState();
-    if (state.get('selectedIngredientId') !== null) state.set({ selectedIngredientId: null });
-  });
-
-  function rebuildMealsPointsIfActive() {
-    if (state.get('viewLevel') !== 'meal') return;
-    pointsHandle.dispose();
-    currentDataset = activeDataset();
-    pointsHandle = buildPoints(scn.scene, currentDataset, state.get('axes'), ranges,
-      { animate: false });
-    applyColorScheme();
-    applyColorFilter();
-    applyFilterToScene();
-    reapplyPointHandleState();
-  }
-
-  /* Phase 40.3 + 40.6: helper that re-pushes the slices the new
-   * pointsHandle doesn't carry across a dispose/rebuild (selection
-   * pulse target + size-axis config). Called from every rebuild
-   * subscriber so the pulsing dot doesn't vanish on view-level swap. */
+  /* A new pointsHandle starts blank: push back what the old one was showing
+   * (selection and preview pulse, size axis, unit). */
   function reapplyPointHandleState() {
     if (!pointsHandle) return;
     if (pointsHandle.setSelectedId) {
@@ -781,956 +831,188 @@ async function boot() {
     if (pointsHandle.setSizeAxis) {
       pointsHandle.setSizeAxis(state.get('sizeAxis'));
     }
-    /* Phase 40 round 10: nutrient unit drives positions — reapply
-     * after every rebuild so the per-serving setting survives a
-     * view-level swap. */
     if (pointsHandle.setNutrientUnit) {
       pointsHandle.setNutrientUnit(state.get('nutrientUnit') || '100g');
     }
   }
 
+  function rebuildPoints() {
+    pointsHandle.dispose();
+    currentDataset = activeDataset();
+    pointsHandle = buildPoints(scn.scene, currentDataset, state.get('axes'), ranges,
+      { animate: false });
+    applyColorScheme();
+    // Synchronous, so a freshly built cloud is never drawn unfiltered.
+    applyFilterToScene();
+    reapplyPointHandleState();
+  }
+
+  // An id only means something in the dataset it was picked from.
+  function clearSelection() {
+    if (state.get('selectedIngredientId') !== null) state.set({ selectedIngredientId: null });
+  }
+
+  state.subscribe(s => s.viewLevel, () => {
+    rebuildPoints();
+    refreshMeals();
+    clearSelection();
+  });
+
+  // The grouping (food group / category / subcategory) only shapes the
+  // Categories level.
+  state.subscribe(s => s.categoryGroupBy, () => {
+    if (state.get('viewLevel') !== 'category') return;
+    rebuildPoints();
+    clearSelection();
+  });
+
+  function rebuildMealsPointsIfActive() {
+    if (state.get('viewLevel') === 'meal') rebuildPoints();
+  }
+
+  /* The separate copy of the meals is written by core/persistence.js, after
+   * it has merged what other tabs saved; written here first, it would land
+   * before that merge and hide their meals from it. */
   state.subscribe(s => s.userMeals, () => {
     refreshMeals();
     rebuildMealsPointsIfActive();
-    try { localStorage.setItem(LS_USER_MEALS, JSON.stringify(state.get('userMeals'))); }
-    catch { /* localStorage full or unavailable — meals stay in memory */ }
   });
 
-  state.subscribe(s => s.mealFilters, () => {
-    rebuildMealsPointsIfActive();
-  });
+  /* A restriction changes the numbers, not only what is hidden: averages are
+   * rebuilt from the allowed foods (aggregationOptions), at both aggregate
+   * levels. */
   state.subscribe(s => s.restrictions, () => {
-    rebuildMealsPointsIfActive();
+    if (isAggregateView(state.get('viewLevel'))) rebuildPoints();
   });
-  // Phase 35: composition overlay reshapes every curated meal's effective
-  // category list, which moves dots in the Meals view.
-  state.subscribe(s => s.mealComposition, () => {
-    rebuildMealsPointsIfActive();
-  });
-  // Phase 37: per-meal remix draft. Each draft mutation rebuilds the
-  // meals points so the selected dot moves to the new centroid.
-  state.subscribe(s => s.mealDraft, () => {
-    rebuildMealsPointsIfActive();
-  });
-  // Phase 37: clear the draft when the user navigates away from the
-  // selected meal — the draft only makes sense while the panel is open
-  // on that meal. Switching selection to a different meal also clears.
+  state.subscribe(s => s.mealComposition, rebuildMealsPointsIfActive);
+  state.subscribe(s => s.mealDraft, rebuildMealsPointsIfActive);
+  // A remix draft belongs to the meal it was started on.
   state.subscribe(s => s.selectedIngredientId, (id) => {
     const draft = state.get('mealDraft');
     if (draft && draft.mealId !== id) state.set({ mealDraft: null });
   });
 
-  // --- Filter / threshold → scene reaction ---
-  //
-  // Ingredient filter (Phase 6) + nutrient thresholds (Phase 7) compose
-  // into the active/score state the scene shows:
-  //   mode=filter → activeSet = ingredientActive ∩ thresholdInRange
-  //   mode=score  → activeSet = ingredientActive;
-  //                 scoreMap = per-item gradient (color override)
-  //
-  // For category/meal views, the ingredient-level masks are translated to the
-  // aggregate dataset's ids — an aggregate is active iff any of its
-  // member ingredients is active.
+  /* ---- Meal sources ---------------------------------------------------- */
 
-  function translateSetToCurrent(ingredientIdSet) {
-    if (!ingredientIdSet) return null;
-    const level = state.get('viewLevel');
-    if (isIndividualView(level)) return ingredientIdSet;
-    // Phase 13.5 round 9: category view aggregates by the user-selected
-    // field (food_group / category / subcategory). To translate an
-    // ingredient-id set into the aggregate-id set, look up each
-    // ingredient by the SAME field that built the aggregate's name —
-    // otherwise every aggregate fails the lookup and renders inactive
-    // (greyed), which is what made Subcategory view look washed out.
-    const groupBy = level === 'category'
-      ? (state.get('categoryGroupBy') || 'category')
-      : 'category';
-    const activeGroupKeys = new Set();
-    for (const f of ingredients) {
-      if (!ingredientIdSet.has(f.id)) continue;
-      const key = f[groupBy];
-      if (key) activeGroupKeys.add(key);
-    }
-    const out = new Set();
-    if (level === 'category') {
-      for (const cat of currentDataset) {
-        if (activeGroupKeys.has(cat.name)) out.add(cat.id);
-      }
-    } else if (level === 'meal') {
-      // Meals reference categories (by ingredient.category), so build a
-      // separate category lookup here.
-      const byCategory = new Set();
-      for (const f of ingredients) {
-        if (ingredientIdSet.has(f.id) && f.category) byCategory.add(f.category);
-      }
-      for (const meal of currentDataset) {
-        const cats = meal.examples || [];
-        if (cats.some(c => byCategory.has(c))) out.add(meal.id);
-      }
-    }
-    return out;
+  /* The corpus files are fetched the first time they are wanted: when their
+   * source is switched on, or when a meal in them is asked for by id. A
+   * fetch that failed leaves a file missing, so switching the source on
+   * again tries again. */
+  let corpusFetch = null;
+  function ensureCorpusMeals() {
+    if (corpusFetch || corpusLists.every(Boolean)) return;
+    const indicator = beginLoading('Loading corpus meal patterns…');
+    corpusFetch = fetchCorpusMeals()
+      .then((result) => {
+        if (!adoptCorpusMeals(result)) return;
+        rebuildMealsPointsIfActive();
+        // After the rebuild: whoever hears this reads the meal list afresh.
+        state.set({ mealDataVersion: mealRecordsVersion });
+      })
+      .finally(() => {
+        corpusFetch = null;
+        indicator.finish();
+      });
   }
 
-  /* Shared first-pass of the filter pipeline: reads all filter inputs
-   * and builds the six ingredient-id "passing" sets that both the 3D
-   * scene (applyFilterToScene) and the table view (tableHiddenSet) need.
-   * Previously these two functions independently rebuilt all six sets
-   * on every filter change — same work, twice. Centralizing here cuts
-   * the per-mutation cost in half and ensures the two surfaces never
-   * drift in their filter semantics.
+  state.subscribe(s => s.mealSources, () => {
+    if (resolveMealSources(state.get('mealSources')).corpus) ensureCorpusMeals();
+    rebuildMealsPointsIfActive();
+  });
+
+  // Records per source, for the counts beside the "Meal sources" switches.
+  function getSourceCounts() {
+    return { ...shippedCounts, mine: listOf(state.get('userMeals')).filter(Boolean).length };
+  }
+
+  /* The records of the sources that are on, the user's own included: what
+   * the cuisine list is drawn from. */
+  function mealRecordsInUse() {
+    const sources = resolveMealSources(state.get('mealSources'));
+    const records = shippedMealsInUse(sources);
+    return sources.mine ? records.concat(listOf(state.get('userMeals')).filter(Boolean)) : records;
+  }
+
+  /* ---- Any meal by id -----------------------------------------------------
    *
-   * Phase 40 round 8 note: at aggregate views, tagActive is null — the
-   * aggregate-direct tag pass below handles tags honestly using the
-   * aggregate's own per-100g values rather than lifting "any member
-   * carries the tag".
+   * getMealAggregate(id) is the aggregate of a shipped, cookbook or user meal
+   * as the Meals view would plot it, whatever level is showing and whichever
+   * sources are on: the day plan adds up meals that are not on the map, and
+   * the detail panel can be pointed at one. A remix draft is not applied; it
+   * belongs to the plotted dot. Null for an id no record answers to, and for
+   * a meal with nothing in it that can be counted.
    *
-   * Phase 40 round 11 note: thresholds are read from whichever set
-   * matches the active nutrientUnit, and ingredient values are scaled
-   * accordingly via getNutrientScale. */
-  function computeAllFilterSets() {
-    const level             = state.get('viewLevel');
-    const isAggregate       = isAggregateView(level);
-    const filter            = state.get('ingredientFilter');
-    const thresholds        = activeThresholds();
-    const restrictions      = state.get('restrictions') || [];
-    const tagFilter         = state.get('tagFilter');
-    const categoryFilter    = state.get('categoryFilter');
-    const foodGroupFilter   = state.get('foodGroupFilter');
-    const getNutrientScale  = nutrientScaleGetter();
+   * One estimate costs a pass over the ingredient list (its category
+   * averages) and the day plan asks for the same few meals on every repaint,
+   * so an answer is kept for as long as what it was worked out from stands. */
+  const shippedAggregates = cacheKeyedOn(() => [
+    mealRecordsVersion, state.get('mealComposition'), state.get('restrictions'),
+  ]);
+  // The "Modify all meals" overlay leaves a user's own meal alone.
+  const userAggregates = cacheKeyedOn(() => [state.get('userMeals'), state.get('restrictions')]);
+  // One fetch per visit on a lookup's behalf: a fetch that failed is not
+  // tried again on every repaint of whoever asked.
+  let corpusFetchedOnRequest = false;
 
-    const ingredientActive = isFilterEmpty(filter) ? null : computeActiveSet(ingredients, filter);
-    /* Batch 14: only enforce nutrient thresholds that the user has
-     * actually moved off the bar edge. Some items legitimately exceed
-     * the per-unit baseline (e.g. nut butters at ~50 g fat / serving
-     * blow past the serving-fat default 100 g when one drag activates
-     * the global threshold filter). Filtering only on the user's
-     * actually-moved nutrients matches their mental model: "I dragged
-     * calories, so calories should narrow — fat shouldn't kick in." */
-    const effectiveThresholds = activeThresholdSlots(thresholds);
-    const thresholdActive  = !effectiveThresholds
-      ? null : thresholdActiveSet(ingredients, effectiveThresholds, getNutrientScale);
-    const restrictionActive = passingIngredientIds(ingredients, restrictions);
-    const tagActive = (isTagFilterEmpty(tagFilter) || isAggregate)
-      ? null : tagActiveSet(ingredients, tagFilter, state.get('tagFilterMatch') || 'any');
-    const categoryActive  = categoryFilterPassingIngredients(categoryFilter);
-    const foodGroupActive = foodGroupFilterPassingIngredients(foodGroupFilter);
-
-    return {
-      level, isAggregate,
-      filter, thresholds, restrictions, tagFilter, categoryFilter, foodGroupFilter,
-      getNutrientScale,
-      ingredientActive, thresholdActive, restrictionActive,
-      tagActive, categoryActive, foodGroupActive,
-    };
+  function getMealAggregate(id) {
+    if (id == null || id === '') return null;
+    const key = String(id);
+    // The user's own meals first, as getRawMeal reads them.
+    const own = listOf(state.get('userMeals')).find(meal => meal && String(meal.id) === key);
+    if (own) {
+      const cache = userAggregates();
+      if (!cache.has(key)) {
+        cache.set(key, aggregateUserMeal(own, ingredients, aggregationOptions()) || null);
+      }
+      return cache.get(key);
+    }
+    const raw = rawMealById.get(key);
+    if (!raw) {
+      /* A corpus pattern can be asked for while its files are not in memory:
+       * a day plan keeps its entry whether or not that source is still on,
+       * and the day's total must not depend on what the map shows. The files
+       * are fetched for it, once; the answer follows when mealDataVersion
+       * changes, and until then the caller treats the meal as unavailable. */
+      if (isCorpusMealId(key) && !corpusFetchedOnRequest) {
+        corpusFetchedOnRequest = true;
+        ensureCorpusMeals();
+      }
+      return null;
+    }
+    const cache = shippedAggregates();
+    if (!cache.has(key)) {
+      const composition = state.get('mealComposition') || { added: [], removed: [] };
+      cache.set(key, aggregateMeals(ingredients, [raw], composition, aggregationOptions())[0] || null);
+    }
+    return cache.get(key);
   }
 
-  function applyFilterToScene() {
-    const mode = state.get('thresholdMode') || 'filter';
-    const {
-      level, ingredientActive, thresholdActive, restrictionActive,
-      tagActive, categoryActive, foodGroupActive,
-      thresholds, getNutrientScale,
-    } = computeAllFilterSets();
-
-    /* Phase 40 round 3: per tester feedback, ALL filters now HIDE
-     * non-matching dots rather than greying them. Build a single
-     * "hiddenIngredientIds" set that's the union of every filter's
-     * non-matching items, then translate it to the current view level
-     * and feed it to pointsHandle.setHiddenSet. */
-    /* Tester feedback: Score mode used to keep every dot visible
-     * (only the gradient changed). The user wants the threshold
-     * range to act as a filter AND drive the gradient — items
-     * outside the range disappear, items inside get a green→red
-     * tint reflecting their distance from the midpoint. So we
-     * always include thresholdActive in the passing-set
-     * combination, regardless of mode. */
-    /* Batch 3: at meal view the ingredient filter is handled separately by
-     * ingredientMealHidden (matches each meal's specific example_ingredients,
-     * not its categories), so it's dropped from the category-based combine /
-     * translateHiddenToCurrent path here. Category + individual views keep the
-     * member-based behavior. */
-    const ingredientActiveForCombine = level === 'meal' ? null : ingredientActive;
-    const passingActiveCombined = combinePassingSets([
-      ingredientActiveForCombine,
-      restrictionActive,
-      tagActive,
-      categoryActive,
-      foodGroupActive,
-      thresholdActive,
-    ]);
-    const hiddenIngredientIds = passingActiveCombined
-      ? new Set(ingredients.filter(f => !passingActiveCombined.has(f.id)).map(f => f.id))
-      : null;
-
-    /* Color-guide unchecks contribute to the hidden set. Tester
-     * feedback: at Categories / Meals view the legend filter looked
-     * dead because computeColorFilteredSet returns ids from the
-     * CURRENT dataset (aggregate ids at aggregate views), but the
-     * code path used to merge those into hiddenIngredientIds and run
-     * the result through translateHiddenToCurrent — which expects
-     * INGREDIENT ids and produced an empty set. We now fold
-     * colorFilteredIds in AFTER translation so the ids stay in the
-     * right space and the filter actually fires. */
-    const colorFilteredIds = computeColorFilteredSet();
-
-    // activeSet is now null — there's no greying treatment anymore.
-    pointsHandle.setActiveSet(null);
-
-    /* Phase 40 round 3: match-all override for aggregate views. When
-     * ingredientFilterMatch === 'all' and viewLevel is meal/category,
-     * an aggregate is required to contain EVERY checked ingredient's
-     * category — not just ANY. This produces an extra set of
-     * aggregate ids to hide on top of the universal translation. */
-    let hiddenInCurrent = translateHiddenToCurrent(hiddenIngredientIds);
-    /* Color-guide unchecks: fold AFTER translation so the ids are in
-     * the current dataset's namespace (aggregate ids at aggregate
-     * views, ingredient ids at individual view). */
-    if (colorFilteredIds && colorFilteredIds.size > 0) {
-      if (!hiddenInCurrent) hiddenInCurrent = new Set();
-      for (const id of colorFilteredIds) hiddenInCurrent.add(id);
-    }
-    const matchAllHidden = computeMatchAllHidden(ingredientActive);
-    if (matchAllHidden && matchAllHidden.size > 0) {
-      if (!hiddenInCurrent) hiddenInCurrent = new Set();
-      for (const id of matchAllHidden) hiddenInCurrent.add(id);
-    }
-    /* Batch 3: meal-level ingredient filter via specific example_ingredients. */
-    const ingMealHidden = ingredientMealHidden(level);
-    if (ingMealHidden && ingMealHidden.size > 0) {
-      if (!hiddenInCurrent) hiddenInCurrent = new Set();
-      for (const id of ingMealHidden) hiddenInCurrent.add(id);
-    }
-    /* Phase 40 round 4: same idea for categoryFilter — when match-all
-     * is on, EVERY included category must appear in the aggregate. */
-    const categoryMatchAllHidden = computeCategoryMatchAllHidden(state.get('categoryFilter'));
-    if (categoryMatchAllHidden && categoryMatchAllHidden.size > 0) {
-      if (!hiddenInCurrent) hiddenInCurrent = new Set();
-      for (const id of categoryMatchAllHidden) hiddenInCurrent.add(id);
-    }
-    /* Aggregate-level threshold filtering. Same as the ingredient-
-     * level threshold filter above: applies in BOTH filter and score
-     * modes so the threshold range honestly hides out-of-range items
-     * everywhere. */
-    {
-      const aggThresholdHidden = aggregateLevelThresholdHidden(thresholds, level);
-      if (aggThresholdHidden && aggThresholdHidden.size > 0) {
-        if (!hiddenInCurrent) hiddenInCurrent = new Set();
-        for (const id of aggThresholdHidden) hiddenInCurrent.add(id);
-      }
-    }
-    /* Phase 40 round 7: Diet + Cuisine — meal-only. */
-    const dietCuisineHidden = mealDietCuisineHidden(level);
-    if (dietCuisineHidden && dietCuisineHidden.size > 0) {
-      if (!hiddenInCurrent) hiddenInCurrent = new Set();
-      for (const id of dietCuisineHidden) hiddenInCurrent.add(id);
-    }
-    /* Phase 40 round 8: tag filter at aggregate views uses the
-     * aggregate's own values for nutrient tags. */
-    const aggTagHidden = aggregateLevelTagHidden(level);
-    if (aggTagHidden && aggTagHidden.size > 0) {
-      if (!hiddenInCurrent) hiddenInCurrent = new Set();
-      for (const id of aggTagHidden) hiddenInCurrent.add(id);
-    }
-    /* Batch 4: aggregate-level food-group filter (stricter exclude +
-     * AND/OR match) layered on top of the soft ingredient-level path. */
-    const fgAggHidden = aggregateFoodGroupHidden(level);
-    if (fgAggHidden && fgAggHidden.size > 0) {
-      if (!hiddenInCurrent) hiddenInCurrent = new Set();
-      for (const id of fgAggHidden) hiddenInCurrent.add(id);
-    }
-    /* Phase 40 round 9: SCOPE='all' hides — extras-not-allowed mode
-     * per filter section. Composes with the inner AND/OR match logic. */
-    for (const scopeFn of [
-      ingredientScopeHidden, categoryScopeHidden, tagScopeHidden,
-      dietCuisineScopeHidden, foodGroupScopeHidden,
-    ]) {
-      const h = scopeFn(level);
-      if (h && h.size > 0) {
-        if (!hiddenInCurrent) hiddenInCurrent = new Set();
-        for (const id of h) hiddenInCurrent.add(id);
-      }
-    }
-
-    /* Tester feedback: Score mode renormalizes the green→red gradient.
-     * Previously this used the full currentDataset as the basis, so when
-     * a filter hid the worst items (low protein, high sodium, etc.) the
-     * surviving dots collapsed into the green end of the gradient — no
-     * red visible in 3D even though the table view (which renormalizes
-     * over its visible rows) showed red. The fix: pass a predicate so
-     * computeScores only uses items the user can actually see when
-     * computing min/max. Score is computed after hiddenInCurrent is
-     * finalized for this reason. */
-    let scoreMap = null;
-    if (mode === 'score') {
-      const visiblePredicate = (hiddenInCurrent && hiddenInCurrent.size > 0)
-        ? (item) => !hiddenInCurrent.has(item.id)
-        : null;
-      scoreMap = computeScores(currentDataset, thresholds, ranges, getNutrientScale, visiblePredicate);
-    }
-    pointsHandle.setScoreMap(scoreMap);
-
-    pointsHandle.setHiddenSet(hiddenInCurrent);
-
-    // Phase 11 / 40 round 5: empty-filter detection. The overlay below
-    // appears once on the transition from "some visible" → "none visible"
-    // and is dismissed by the user via OK. The persistent warning lives
-    // on the active-filters panel so the user can't forget that filters
-    // are eating their dataset.
-    const total = (currentDataset || []).length;
-    const visibleCount = hiddenInCurrent
-      ? Math.max(0, total - hiddenInCurrent.size)
-      : total;
-    const isEmpty = visibleCount === 0 && total > 0;
-    updateEmptyFilterOverlay(isEmpty);
-    if (isEmpty !== state.get('filtersHideAll')) {
-      state.set({ filtersHideAll: isEmpty });
-    }
-  }
-
-  /* Phase 40 round 5: the overlay is now a one-shot dialog the user
-   * dismisses with OK. We track whether they've already acknowledged
-   * the current empty state — once acknowledged, it stays dismissed
-   * until the visible count climbs back up and falls again.
+  /* ---- Filter pipeline ----------------------------------------------------
    *
-   * The `emptyOverlayAcknowledged` `let` lives near the top of boot()
-   * to avoid a TDZ trap: applyColorFilter() runs applyFilterToScene
-   * during boot, which calls updateEmptyFilterOverlay before this point
-   * would have executed if the let were declared here. */
-  function updateEmptyFilterOverlay(isEmpty) {
-    const overlay = document.getElementById('empty-filter');
-    if (!overlay) return;
-    if (!isEmpty) {
-      // Visible items came back — reset the ack so the next descent to
-      // zero will surface a fresh dialog.
-      emptyOverlayAcknowledged = false;
-      overlay.hidden = true;
-      return;
-    }
-    overlay.hidden = emptyOverlayAcknowledged;
-  }
-
-  /* Phase 40 round 3: build the set of aggregate ids that fail the
-   * match-all check (i.e. aggregates missing one or more of the
-   * required categories derived from currently-checked ingredients).
-   * Returns null when match-all is off or the current view doesn't
-   * use the override (individual view). */
-  /* Phase 40 round 4: match-all for the explicit Categories filter.
-   * When match-all is on and the user includes multiple categories,
-   * an aggregate must reference EVERY included one.
+   * hiddenPipeline() works out which items of the dataset on screen the
+   * active filters hide. The 3D scene, the table, the detail panel, search
+   * and "fit axes" all read that one result, so they cannot disagree.
    *
-   * Phase 40 round 6: now uses its OWN categoryFilterMatch state slot
-   * so the user can set category-filter AND independently of
-   * ingredient-filter AND. */
-  function computeCategoryMatchAllHidden(cf) {
-    if (!cf) return null;
-    const match = state.get('categoryFilterMatch') || 'any';
-    if (match !== 'all') return null;
-    const included = Array.isArray(cf.included) ? cf.included : [];
-    if (included.length === 0) return null;
-    const level = state.get('viewLevel');
-    if (isIndividualView(level)) return null;
-    const reqSet = new Set(included);
-    const toHide = new Set();
-    if (level === 'category') {
-      // A single category aggregate can carry only one category — so
-      // if the user requires multiple, none satisfy.
-      if (reqSet.size > 1) {
-        for (const agg of currentDataset) toHide.add(agg.id);
-      }
-    } else if (level === 'meal') {
-      for (const meal of currentDataset) {
-        const mealCats = new Set(meal.examples || []);
-        let ok = true;
-        for (const req of reqSet) {
-          if (!mealCats.has(req)) { ok = false; break; }
-        }
-        if (!ok) toHide.add(meal.id);
-      }
-    }
-    return toHide;
-  }
-
-  function computeMatchAllHidden(ingredientActive) {
-    const match = state.get('ingredientFilterMatch') || 'any';
-    if (match !== 'all' || !ingredientActive) return null;
-    const level = state.get('viewLevel');
-    if (isIndividualView(level)) return null;
-
-    const requiredCats = new Set();
-    for (const f of ingredients) {
-      if (ingredientActive.has(f.id) && f.category) requiredCats.add(f.category);
-    }
-    if (requiredCats.size === 0) return null;
-
-    const toHide = new Set();
-    if (level === 'category') {
-      // Each category aggregate carries one category name. With
-      // requiredCats > 1, no single aggregate can satisfy match-all,
-      // so all of them hide. With requiredCats == 1, only aggregates
-      // whose name matches that one stay visible.
-      const required = requiredCats.size === 1 ? [...requiredCats][0] : null;
-      for (const agg of currentDataset) {
-        if (required == null || agg.name !== required) toHide.add(agg.id);
-      }
-    }
-    // Batch 3: meal view's match-all is handled by ingredientMealHidden using
-    // each meal's specific example_ingredients, not its categories.
-    return toHide;
-  }
-
-  /* Tester-feedback Batch 3: the meal-level ingredient filter, keyed off each
-   * meal's specific `example_ingredients` (the actual ingredients it uses)
-   * rather than its categories — so "show meals that use bagels" returns only
-   * meals that actually list a bagel, not every refined-grain meal. The
-   * existing toggles carry over, with "selected" = the checked (non-excluded)
-   * ingredients:
-   *   match OR  — meal must contain at least one selected ingredient
-   *   match AND — meal must contain every selected ingredient
-   *   scope ALL — meal must contain ONLY selected ingredients (no extras),
-   *               which is the "what can I make with just what I have" case
-   * Meals with an empty example_ingredients list (e.g. a category-shape user
-   * remix) are never constrained here. Category + individual views keep their
-   * existing member/category-based semantics elsewhere. */
-  function ingredientMealHidden(level) {
-    if (level !== 'meal') return null;
-    const filter = state.get('ingredientFilter');
-    if (isFilterEmpty(filter)) return null;
-    const selected = computeActiveSet(ingredients, filter);
-    const match = state.get('ingredientFilterMatch') || 'any';
-    const scope = state.get('ingredientFilterScope') || 'any';
-    const out = new Set();
-    for (const meal of (currentDataset || [])) {
-      const E = meal.example_ingredients;
-      if (!Array.isArray(E) || E.length === 0) continue;
-      let pass;
-      if (match === 'all') {
-        // Every selected ingredient must be present. Impossible the moment the
-        // selection outnumbers the meal's short ingredient list — bail early.
-        if (selected.size > E.length) {
-          pass = false;
-        } else {
-          pass = true;
-          for (const s of selected) { if (!E.includes(s)) { pass = false; break; } }
-        }
-      } else {
-        pass = false;
-        for (const id of E) { if (selected.has(id)) { pass = true; break; } }
-      }
-      if (pass && scope === 'all') {
-        for (const id of E) { if (!selected.has(id)) { pass = false; break; } }
-      }
-      if (!pass) out.add(meal.id);
-    }
-    return out.size > 0 ? out : null;
-  }
-
-  /* Intersect every non-null "passing" set into one. Returns null when
-   * every input is null (= no filter is active). */
-  function combinePassingSets(sets) {
-    const real = sets.filter(Boolean);
-    if (real.length === 0) return null;
-    return real.reduce((acc, s) => acc ? intersectSets(acc, s) : s, null);
-  }
-
-  /* Phase 40 round 4: global Categories filter → set of passing
-   * ingredient ids. An ingredient passes iff its category is in
-   * `included` (or included is empty) AND not in `excluded`. Empty
-   * filter → null = no constraint. */
-  function categoryFilterPassingIngredients(cf) {
-    if (!cf) return null;
-    const included = Array.isArray(cf.included) ? cf.included : [];
-    const excluded = Array.isArray(cf.excluded) ? cf.excluded : [];
-    if (included.length === 0 && excluded.length === 0) return null;
-    const excSet = new Set(excluded);
-    const out = new Set();
-    if (included.length > 0) {
-      // Iterate only the included categories' ingredient lists.
-      for (const cat of included) {
-        if (excSet.has(cat)) continue;
-        const list = ingredientsByCategory.get(cat);
-        if (!list) continue;
-        for (const f of list) out.add(f.id);
-      }
-    } else {
-      // Include everything except the excluded categories.
-      for (const [cat, list] of ingredientsByCategory) {
-        if (excSet.has(cat)) continue;
-        for (const f of list) out.add(f.id);
-      }
-    }
-    return out;
-  }
-
-  /* Phase 40 round 4 / Batch 4: global Food groups filter is now tri-
-   * state (included + excluded), matching the categories filter.
-   * Returns the set of ingredient ids that pass the include AND exclude
-   * checks. Empty filter → null = no constraint.
+   * The result is a list of steps, { cause, ids }: the ids one filter family
+   * hides. The hidden set is their union; the causes feed the "why is this
+   * hidden" text (core/inactive-reasons.js).
    *
-   * The aggregate-level AND/OR + ANY/ALL semantics live in
-   * aggregateFoodGroupHidden / foodGroupScopeHidden below — this
-   * function only enforces the ingredient-level membership check, which
-   * the shared translateHiddenToCurrent then lifts to aggregates with
-   * the historical "every member hidden" semantic. The new aggregate-
-   * level functions add the stricter hides on top. */
-  function foodGroupFilterPassingIngredients(gf) {
-    if (!gf) return null;
-    const inc = Array.isArray(gf.included) ? gf.included : [];
-    const exc = Array.isArray(gf.excluded) ? gf.excluded : [];
-    if (inc.length === 0 && exc.length === 0) return null;
-    const incSet = new Set(inc);
-    const excSet = new Set(exc);
-    const out = new Set();
-    for (const [group, list] of ingredientsByFoodGroup) {
-      if (excSet.has(group)) continue;
-      if (incSet.size > 0 && !incSet.has(group)) continue;
-      for (const f of list) out.add(f.id);
-    }
-    return out;
-  }
-
-  /* Batch 4: aggregate-level food-group filter for Meals and Categories
-   * views. Tester feedback wanted the filter to compose like the diet+
-   * cuisine and category filters — AND/OR for "which selected groups
-   * must be present" and ANY/ALL for "extras allowed vs subset only".
+   * What a filter tests depends on the level:
+   *   Ingredients — the ingredient itself.
+   *   Categories  — a dot stands for its member foods, so the membership
+   *                 filters (ingredient tree, restrictions, category, food
+   *                 group) remove it only when every member is hidden; the
+   *                 match / scope switches, tags, thresholds and rule filters
+   *                 test the aggregate.
+   *   Meals       — the meal itself: the ingredients it lists, its own tags,
+   *                 its own numbers. Nothing is inferred from the other foods
+   *                 that happen to share its categories.
    *
-   * Excluded is stricter here than the soft translateHiddenToCurrent
-   * path: if a meal references ANY excluded food_group it's hidden.
-   * That matches user intuition ("I don't want Dairy in any of my
-   * meals") even if the meal also contains permitted groups. */
-  function aggregateFoodGroupHidden(level) {
-    if (isIndividualView(level)) return null;
-    const gf = state.get('foodGroupFilter') || {};
-    const inc = Array.isArray(gf.included) ? gf.included : [];
-    const exc = Array.isArray(gf.excluded) ? gf.excluded : [];
-    if (inc.length === 0 && exc.length === 0) return null;
-    const incArr = inc;
-    const incSet = new Set(inc);
-    const excSet = new Set(exc);
-    const match = state.get('foodGroupFilterMatch') || 'any';
+   * Thresholds always test an item's own values. Passing them through member
+   * ingredients as well meant a per-serving minimum hid meals that met it,
+   * because no single ingredient did at its own serving size.
+   */
 
-    function aggGroups(agg) {
-      if (level === 'meal') {
-        const cats = agg.examples || [];
-        const groups = new Set();
-        for (const cat of cats) {
-          const cg = foodGroupsByCategory.get(cat);
-          if (cg) for (const g of cg) groups.add(g);
-        }
-        return groups;
-      }
-      // category view: aggregate-name → food_groups (typically one).
-      const cg = foodGroupsByCategory.get(agg.name);
-      return cg || new Set();
-    }
-
-    const out = new Set();
-    for (const agg of (currentDataset || [])) {
-      const groups = aggGroups(agg);
-      // Excluded: ANY excluded group in the aggregate → hide.
-      if (excSet.size > 0) {
-        let hit = false;
-        for (const g of groups) if (excSet.has(g)) { hit = true; break; }
-        if (hit) { out.add(agg.id); continue; }
-      }
-      // Included: AND requires every selected group present; OR (default)
-      // requires at least one.
-      if (incSet.size > 0) {
-        let pass;
-        if (match === 'all') {
-          pass = incArr.every(g => groups.has(g));
-        } else {
-          pass = incArr.some(g => groups.has(g));
-        }
-        if (!pass) out.add(agg.id);
-      }
-    }
-    return out.size > 0 ? out : null;
-  }
-
-  /* Batch 4: scope='all' (subset) constraint for the food-group filter.
-   * An aggregate passes only when every food_group it references is in
-   * the included set. Composes with the inner match (AND/OR) logic via
-   * union of hide sets. */
-  function foodGroupScopeHidden(level) {
-    if (isIndividualView(level)) return null;
-    if ((state.get('foodGroupFilterScope') || 'any') !== 'all') return null;
-    const gf = state.get('foodGroupFilter') || {};
-    const inc = Array.isArray(gf.included) ? gf.included : [];
-    if (inc.length === 0) return null;
-    const incSet = new Set(inc);
-
-    function aggGroups(agg) {
-      if (level === 'meal') {
-        const cats = agg.examples || [];
-        const groups = new Set();
-        for (const cat of cats) {
-          const cg = foodGroupsByCategory.get(cat);
-          if (cg) for (const g of cg) groups.add(g);
-        }
-        return groups;
-      }
-      const cg = foodGroupsByCategory.get(agg.name);
-      return cg || new Set();
-    }
-
-    const out = new Set();
-    for (const agg of (currentDataset || [])) {
-      const groups = aggGroups(agg);
-      let pass = true;
-      for (const g of groups) {
-        if (!incSet.has(g)) { pass = false; break; }
-      }
-      if (!pass) out.add(agg.id);
-    }
-    return out.size > 0 ? out : null;
-  }
-
-  /* Phase 40 round 9: SCOPE = 'all' helpers. An item passes the scope
-   * constraint when its full attribute set is a SUBSET of the user's
-   * selection. Used in concert with the existing match (AND/OR) logic
-   * to give the user four distinct semantics per filter.
-   *
-   * Returns a set of item ids to HIDE because they carry attributes
-   * outside the selection. Returns null when the constraint doesn't
-   * apply (scope='any', filter empty, or wrong view level). */
-
-  function ingredientScopeHidden(level) {
-    if ((state.get('ingredientFilterScope') || 'any') !== 'all') return null;
-    if (isIndividualView(level)) return null; // each ingredient is itself
-    // Batch 3: meal scope='all' (no extras) is handled inside
-    // ingredientMealHidden against example_ingredients; this category-based
-    // path now only applies to the Categories view.
-    if (level === 'meal') return null;
-    const filter = state.get('ingredientFilter');
-    if (isFilterEmpty(filter)) return null;
-    const excluded = new Set(filter.excludedIds || []);
-    const selectedCats = new Set();
-    for (const f of ingredients) {
-      if (!excluded.has(f.id) && f.category) selectedCats.add(f.category);
-    }
-    if (selectedCats.size === 0) return null;
-    return aggregateCategorySubsetHidden(level, selectedCats);
-  }
-
-  function categoryScopeHidden(level) {
-    if ((state.get('categoryFilterScope') || 'any') !== 'all') return null;
-    const cf = state.get('categoryFilter') || {};
-    const included = Array.isArray(cf.included) ? cf.included : [];
-    if (included.length === 0) return null;
-    return aggregateCategorySubsetHidden(level, new Set(included));
-  }
-
-  /* Generic helper: hide aggregates whose category set is NOT a subset
-   * of `allowed`. At meal view we check meal.examples; at categories
-   * view we check the aggregate's own name (one-category set). */
-  function aggregateCategorySubsetHidden(level, allowed) {
-    const out = new Set();
-    if (level === 'meal') {
-      for (const meal of (currentDataset || [])) {
-        const mealCats = meal.examples || [];
-        for (const c of mealCats) {
-          if (!allowed.has(c)) { out.add(meal.id); break; }
-        }
-      }
-    } else if (level === 'category') {
-      for (const agg of (currentDataset || [])) {
-        if (!allowed.has(agg.name)) out.add(agg.id);
-      }
-    }
-    return out.size > 0 ? out : null;
-  }
-
-  function tagScopeHidden(level) {
-    if ((state.get('tagFilterScope') || 'any') !== 'all') return null;
-    const tagF = state.get('tagFilter') || [];
-    if (!Array.isArray(tagF) || tagF.length === 0) return null;
-    const allowed = new Set(tagF);
-    const out = new Set();
-    if (isIndividualView(level)) {
-      for (const ing of ingredients) {
-        const itags = ing.tags || [];
-        let ok = itags.length > 0;
-        for (const t of itags) {
-          if (!allowed.has(t)) { ok = false; break; }
-        }
-        if (!ok) out.add(ing.id);
-      }
-    } else {
-      // Aggregate view — use effective aggregate tags.
-      const identityTagSet = new Set(TAGS.filter(t => !NUTRIENT_TAG_KEYS.includes(t)));
-      for (const agg of (currentDataset || [])) {
-        const atags = effectiveAggregateTags(agg, level, identityTagSet);
-        let ok = atags.length > 0;
-        for (const t of atags) {
-          if (!allowed.has(t)) { ok = false; break; }
-        }
-        if (!ok) out.add(agg.id);
-      }
-    }
-    return out.size > 0 ? out : null;
-  }
-
-  /* Batch 4 (revised flat-selection semantics): the user said the
-   * AND/OR shouldn't care about diet vs cuisine — selected items
-   * across both sub-filters form one flat set. ANY/ALL (scope) still
-   * applies per-sub-set when that sub-set is non-empty (selecting only
-   * a diet shouldn't suddenly forbid all cuisines). Concretely:
-   *
-   *   ALL/AND — meal contains EVERY selected attribute AND has no
-   *             extras within sub-sets the user has restricted.
-   *   ALL/OR  — meal contains AT LEAST ONE selected attribute AND has
-   *             no extras within restricted sub-sets.
-   *   ANY/AND — meal contains every selected attribute; extras allowed.
-   *   ANY/OR  — meal contains at least one selected attribute; extras
-   *             allowed.
-   *
-   * The "no extras" subset constraint lives in dietCuisineScopeHidden
-   * (this function) and the AND/OR match lives in mealDietCuisineHidden
-   * — they layer via union of hide sets, same pattern as every other
-   * filter pair in this file. */
-  function dietCuisineScopeHidden(level) {
-    if (level !== 'meal') return null;
-    if ((state.get('dietCuisineFilterScope') || 'any') !== 'all') return null;
-    const dietInc    = ((state.get('dietFilter')    || {}).included) || [];
-    const cuisineInc = ((state.get('cuisineFilter') || {}).included) || [];
-    if (dietInc.length === 0 && cuisineInc.length === 0) return null;
-    const allowedDiets    = new Set(dietInc);
-    const allowedCuisines = new Set(cuisineInc);
-    const out = new Set();
-    for (const meal of (currentDataset || [])) {
-      const raw = getRawMealForFilter(meal.id);
-      if (!raw) continue;
-      let bad = false;
-      // Diets sub-set: when the user has restricted diets, the meal's
-      // diet_compatibility must be a subset of the allowed list.
-      if (dietInc.length > 0) {
-        const dc = Array.isArray(raw.diet_compatibility) ? raw.diet_compatibility : [];
-        for (const d of dc) {
-          if (!allowedDiets.has(d)) { bad = true; break; }
-        }
-      }
-      // Cuisine sub-set: a meal has one cuisine. When the user has
-      // restricted cuisines, the meal's cuisine must be in the list.
-      // Empty meal.cuisine passes (treated as "no cuisine claim").
-      if (!bad && cuisineInc.length > 0) {
-        const c = raw.cuisine || '';
-        if (c && !allowedCuisines.has(c)) bad = true;
-      }
-      if (bad) out.add(meal.id);
-    }
-    return out.size > 0 ? out : null;
-  }
-
-  /* Phase 40 round 8: aggregate-level tag filter. At Categories or
-   * Meals view, computes each aggregate's effective tag set (nutrient
-   * tags from the aggregate's own values, identity tags lifted from
-   * any member ingredient) and hides aggregates failing the
-   * AND/OR semantic. Only fires when at least one tag is selected
-   * AND we're not in the individual view. */
-  function aggregateLevelTagHidden(level) {
-    if (isIndividualView(level)) return null;
-    const tagFilter = state.get('tagFilter');
-    if (!Array.isArray(tagFilter) || tagFilter.length === 0) return null;
-    const matchMode = state.get('tagFilterMatch') || 'any';
-
-    const identityTagSet = new Set(TAGS.filter(t => !NUTRIENT_TAG_KEYS.includes(t)));
-
-    const out = new Set();
-    for (const agg of (currentDataset || [])) {
-      const aggTags = effectiveAggregateTags(agg, level, identityTagSet);
-      const aggTagSet = new Set(aggTags);
-      let pass;
-      if (matchMode === 'all') {
-        pass = tagFilter.every(t => aggTagSet.has(t));
-      } else {
-        pass = tagFilter.some(t => aggTagSet.has(t));
-      }
-      if (!pass) out.add(agg.id);
-    }
-    return out;
-  }
-
-  /* Build the effective tag set for an aggregate. Nutrient tags come
-   * from the aggregate's per-100g values via NUTRIENT_TAG_RULES (so
-   * "high-fiber" on a Meals aggregate means meal.fiber ≥ 6, not "one
-   * ingredient is high-fiber"). Identity tags come from any member
-   * ingredient — they don't have a numeric definition so the lift is
-   * the honest answer.
-   *
-   * Batch 5b: meals also carry direct identity tags on the meal itself
-   * (lunch/dinner/breakfast — meal-as-composed tags that don't fall out
-   * of any one ingredient). Those merge in alongside the lifted member
-   * tags so "Filter by tag → lunch" surfaces the curated lunch meals. */
-  function effectiveAggregateTags(agg, level, identityTagSet) {
-    const tags = [];
-    for (const t of NUTRIENT_TAG_KEYS) {
-      if (NUTRIENT_TAG_RULES[t](agg)) tags.push(t);
-    }
-    const memberTags = new Set();
-    // Meal-direct identity tags (Batch 5b). Drop nutrient tags here — those
-    // are recomputed from agg's own values above and we don't want stored
-    // values to outvote the numeric definitions.
-    if (Array.isArray(agg.tags)) {
-      for (const t of agg.tags) {
-        if (identityTagSet.has(t)) memberTags.add(t);
-      }
-    }
-    if (level === 'category') {
-      // category aggregates are derived by aggregating ingredients
-      // whose `category` (or categoryGroupBy field) equals agg.name.
-      const groupBy = state.get('categoryGroupBy') || 'category';
-      for (const ing of ingredients) {
-        if (ing[groupBy] !== agg.name) continue;
-        for (const t of (ing.tags || [])) {
-          if (identityTagSet.has(t)) memberTags.add(t);
-        }
-      }
-    } else if (level === 'meal') {
-      // meal aggregates reference categories via .examples; any
-      // ingredient in any of those categories contributes.
-      const cats = new Set(agg.examples || []);
-      if (cats.size === 0) return tags;
-      for (const ing of ingredients) {
-        if (!cats.has(ing.category)) continue;
-        for (const t of (ing.tags || [])) {
-          if (identityTagSet.has(t)) memberTags.add(t);
-        }
-      }
-    }
-    for (const t of memberTags) tags.push(t);
-    return tags;
-  }
-
-  /* Batch 4 (revised): meal-only Diet + Cuisine match. Treats selected
-   * diets ∪ cuisines as a single flat selection — the AND/OR toggle
-   * controls how many of those flat selections the meal must satisfy:
-   *   match='all' (AND) — every selected item present in the meal's
-   *                       attributes (diet_compatibility ∪ {cuisine})
-   *   match='any' (OR)  — at least one selected item present
-   *
-   * A meal carries multiple diets but only one cuisine, so AND with
-   * multiple selected cuisines is unsatisfiable (correctly returning
-   * "no meals"). The user's example (one diet + one cuisine selected)
-   * works naturally — AND means meal has both, OR means at least one.
-   *
-   * The ANY/ALL (scope) constraint that says "no extras" lives in
-   * dietCuisineScopeHidden — see the comment block there for the
-   * full ANY+AND / ALL+OR / etc. truth table. */
-  function mealDietCuisineHidden(level) {
-    if (level !== 'meal') return null;
-    const dietInc    = ((state.get('dietFilter')    || {}).included) || [];
-    const cuisineInc = ((state.get('cuisineFilter') || {}).included) || [];
-    if (dietInc.length === 0 && cuisineInc.length === 0) return null;
-    const dietSet    = new Set(dietInc);
-    const cuisineSet = new Set(cuisineInc);
-    const match = state.get('dietCuisineFilterMatch') || 'all';
-
-    const out = new Set();
-    for (const meal of (currentDataset || [])) {
-      const raw = getRawMealForFilter(meal.id);
-      if (!raw) continue;
-      const mealDiets = Array.isArray(raw.diet_compatibility) ? raw.diet_compatibility : [];
-      const mealCuisine = raw.cuisine || '';
-      const mealDietSet = new Set(mealDiets);
-
-      // Flat AND/OR over the union of selected diets and cuisines.
-      // A selected diet matches if it's in mealDiets; a selected cuisine
-      // matches if it equals mealCuisine.
-      let pass;
-      if (match === 'all') {
-        const allDietsMatch    = dietInc.every(d => mealDietSet.has(d));
-        const allCuisinesMatch = cuisineInc.every(c => c === mealCuisine);
-        pass = allDietsMatch && allCuisinesMatch;
-      } else {
-        const anyDiet    = dietInc.some(d => mealDietSet.has(d));
-        const anyCuisine = cuisineInc.some(c => c === mealCuisine);
-        pass = anyDiet || anyCuisine;
-      }
-      if (!pass) out.add(meal.id);
-    }
-    return out;
-  }
-
-  /* Helper: look up the raw meal record (curated / corpus / user) by id.
-   * Defined inline so we don't have to thread the lookup map through
-   * every consumer; the rawMealById Map is built once after data load. */
-  function getRawMealForFilter(id) {
-    const userMeal = (state.get('userMeals') || []).find(m => m.id === id);
-    if (userMeal) return userMeal;
-    return rawMealById.get(id) || null;
-  }
-
-  /* Phase 40 round 4 + round 11: aggregate-level threshold check.
-   * Tests aggregate's own per-100g values, scaled by the aggregate's
-   * serving size when nutrientUnit === 'serving'.
-   *
-   * Batch 14: only enforce nutrients the user has moved off the bar
-   * edge (activeThresholdSlots strips defaults). Same logic as the
-   * ingredient pipeline. */
-  function aggregateLevelThresholdHidden(thresholds, level) {
-    if (!thresholds) return null;
-    if (isIndividualView(level)) return null;
-    const effective = activeThresholdSlots(thresholds);
-    if (!effective) return null;
-    const getScale = nutrientScaleGetter();
-    const out = new Set();
-    for (const agg of (currentDataset || [])) {
-      const scale = getScale(agg) || 1;
-      for (const n of NUTRIENT_FIELDS) {
-        const t = effective[n];
-        if (!t) continue;
-        const v = (agg[n] || 0) * scale;
-        if (!Number.isFinite(v)) continue;
-        if (v < t.min - 1e-9 || v > t.max + 1e-9) { out.add(agg.id); break; }
-      }
-    }
-    return out;
-  }
-
-  /* Bug-fix: "at-defaults" check used wherever the threshold filter
-   * would otherwise treat user-default values as an active filter.
-   * Returns true when the supplied thresholds match either the dataset
-   * envelope (legacy baseline) OR the user-default map for the current
-   * unit. The user-default check is what stops the per-serving sodium
-   * default (0-5000 mg) from hiding 28 high-sodium meals after a
-   * "reset to defaults". */
-  function thresholdsActAsFilter(thresholds) {
-    if (!thresholds) return false;
-    if (isThresholdsBaseline(thresholds, ranges)) return false;
-    const unit = state.get('nutrientUnit') || '100g';
-    const defaults = unit === 'serving' ? defaultThresholdsMapServing : defaultThresholdsMap;
-    if (isThresholdsAtDefaults(thresholds, defaults)) return false;
-    return true;
-  }
-
-  /* Batch 14: return a thresholds-shaped map containing ONLY nutrients
-   * the user has moved off the bar edge. At-default nutrients are
-   * dropped, so isWithinThresholds short-circuits past them — moving
-   * a single handle no longer kicks every other nutrient's default
-   * range into the filter. Returns null when no nutrient is off-default
-   * (caller uses that to skip filtering entirely). */
-  function activeThresholdSlots(thresholds) {
-    if (!thresholds) return null;
-    const unit = state.get('nutrientUnit') || '100g';
-    const defaults = unit === 'serving' ? defaultThresholdsMapServing : defaultThresholdsMap;
-    const out = {};
-    let any = false;
-    for (const nutrient of NUTRIENT_FIELDS) {
-      const t = thresholds[nutrient];
-      const d = defaults && defaults[nutrient];
-      if (!t) continue;
-      if (d && Math.abs(t.min - d.min) < 1e-6 && Math.abs(t.max - d.max) < 1e-6) {
-        continue; // at default for this nutrient — no filter contribution
-      }
-      out[nutrient] = t;
-      any = true;
-    }
-    return any ? out : null;
-  }
-
-  /* Phase 40 round 11: return the active threshold set based on the
-   * current nutrient-unit toggle. Falls back to the per-100g set if
-   * the per-serving slot hasn't been initialized yet. */
   function activeThresholds() {
     const unit = state.get('nutrientUnit') || '100g';
     if (unit === 'serving') {
@@ -1739,206 +1021,522 @@ async function boot() {
     return state.get('thresholds');
   }
 
-  /* Returns a function (item) => scale. In per-serving mode this is
-   * servingGramsFor(item)/100 (per-item). In per-100g mode it's always
-   * 1. Thin wrapper around the central core/unit helper so the threshold
-   * filter, aggregate-level threshold filter, and scene scaling all
-   * read from the same source. */
+  function activeThresholdDefaults() {
+    return thresholdDefaultsFor(state.get('nutrientUnit') || '100g');
+  }
+
+  // (item) => the factor that turns its per-100 g values into the active unit.
   function nutrientScaleGetter() {
     return makeScaleGetter(state.get('nutrientUnit') || '100g');
   }
 
-  /* Phase 40.1: lift an ingredient-id "hidden" set to the current
-   * dataset. At meal/category levels we hide an aggregate iff EVERY
-   * member ingredient is restricted — partial overlap (e.g. a meal
-   * with one pork category, three permitted) should still render. */
-  function translateHiddenToCurrent(hiddenIngredientIds) {
-    if (!hiddenIngredientIds || hiddenIngredientIds.size === 0) return null;
-    const level = state.get('viewLevel');
-    if (isIndividualView(level)) return hiddenIngredientIds;
-    const out = new Set();
-    if (level === 'category') {
-      const groupBy = state.get('categoryGroupBy') || 'category';
-      // Group ingredients by the grouping field, then mark a group
-      // hidden iff all of its members are hidden.
-      const byGroup = new Map();
+  function currentKetoSettings() {
+    return resolveKetoSettings(state.get('ketoSettings'));
+  }
+
+  function currentGrouping() {
+    const groupBy = state.get('categoryGroupBy');
+    return ['food_group', 'category', 'subcategory'].includes(groupBy) ? groupBy : 'category';
+  }
+
+  // Map(group value → member ingredients) for one grouping field.
+  function groupMembers(groupBy) {
+    let groups = membersByGrouping.get(groupBy);
+    if (!groups) {
+      groups = new Map();
       for (const f of ingredients) {
         const key = f[groupBy];
-        if (!key) continue;
-        let arr = byGroup.get(key);
-        if (!arr) { arr = []; byGroup.set(key, arr); }
-        arr.push(f);
+        if (key == null || key === '') continue;
+        let list = groups.get(key);
+        if (!list) { list = []; groups.set(key, list); }
+        list.push(f);
       }
-      for (const agg of currentDataset) {
-        const members = byGroup.get(agg.name);
-        if (!members || members.length === 0) continue;
-        const allHidden = members.every(f => hiddenIngredientIds.has(f.id));
-        if (allHidden) out.add(agg.id);
-      }
-    } else if (level === 'meal') {
-      // category → has any non-hidden ingredient
-      const categoryHasAllowed = new Map();
+      membersByGrouping.set(groupBy, groups);
+    }
+    return groups;
+  }
+
+  /* The category names a meal is made of. For a meal defined by ingredients
+   * (a gram recipe, a user-built meal) these are looked up from the
+   * ingredients; reading `examples` there would treat ingredient names as
+   * categories. */
+  function categoriesOfMeal(meal) {
+    let names = mealCategoryCache.get(meal);
+    if (!names) {
+      names = mealCategoryNames(meal, ingredientById);
+      mealCategoryCache.set(meal, names);
+    }
+    return names;
+  }
+
+  function foodGroupsOfMeal(meal) {
+    return mealFoodGroups(meal, { ingredientById, foodGroupsByCategory });
+  }
+
+  /* The raw record behind a meal aggregate: the user's own meals first (they
+   * change at runtime), then the shipped files. */
+  function getRawMeal(id) {
+    const userHit = listOf(state.get('userMeals')).find(m => m && m.id === id);
+    return userHit || rawMealById.get(id) || null;
+  }
+
+  /* Ids of the ingredients each membership filter hides. At Ingredients level
+   * these are steps as they stand; at Categories level they decide which
+   * members of a group are left. */
+  function ingredientLevelSteps() {
+    const steps = [];
+
+    const filter = state.get('ingredientFilter');
+    if (!isFilterEmpty(filter)) {
+      // Saved ids of foods no longer in the data must not count as hidden items.
+      const ids = new Set(filter.excludedIds.filter(id => ingredientById.has(id)));
+      if (ids.size > 0) steps.push({ cause: 'ingredient-filter', ids });
+    }
+
+    const excludedTags = excludedTagsFor(activeRestrictions());
+    if (excludedTags.size > 0) {
+      const ids = new Set();
+      for (const f of ingredients) if (isRestricted(f, excludedTags)) ids.add(f.id);
+      steps.push({ cause: 'restriction', ids });
+    }
+
+    const categoryFilter = state.get('categoryFilter') || {};
+    const includedCategories = new Set(listOf(categoryFilter.included));
+    const excludedCategories = new Set(listOf(categoryFilter.excluded));
+    if (includedCategories.size > 0 || excludedCategories.size > 0) {
+      const ids = new Set();
       for (const f of ingredients) {
-        const has = !hiddenIngredientIds.has(f.id);
-        const cur = categoryHasAllowed.get(f.category);
-        if (cur === undefined) categoryHasAllowed.set(f.category, has);
-        else if (has) categoryHasAllowed.set(f.category, true);
+        const passes = !excludedCategories.has(f.category)
+          && (includedCategories.size === 0 || includedCategories.has(f.category));
+        if (!passes) ids.add(f.id);
       }
-      for (const meal of currentDataset) {
-        const cats = meal.examples || [];
-        if (cats.length === 0) continue;
-        const allFullyHidden = cats.every(c => categoryHasAllowed.get(c) === false);
-        if (allFullyHidden) out.add(meal.id);
+      steps.push({ cause: 'category-filter', ids });
+    }
+
+    const foodGroupFilter = state.get('foodGroupFilter') || {};
+    const includedGroups = new Set(listOf(foodGroupFilter.included));
+    const excludedGroups = new Set(listOf(foodGroupFilter.excluded));
+    if (includedGroups.size > 0 || excludedGroups.size > 0) {
+      const ids = new Set();
+      for (const f of ingredients) {
+        const passes = !excludedGroups.has(f.food_group)
+          && (includedGroups.size === 0 || includedGroups.has(f.food_group));
+        if (!passes) ids.add(f.id);
+      }
+      steps.push({ cause: 'food-group-filter', ids });
+    }
+
+    return steps;
+  }
+
+  function tagSwitches() {
+    return { match: switchOf('tagFilterMatch'), scope: switchOf('tagFilterScope') };
+  }
+
+  function individualLevelSteps() {
+    const steps = ingredientLevelSteps();
+    const tagFilter = state.get('tagFilter');
+    if (!isTagFilterEmpty(tagFilter)) {
+      const switches = tagSwitches();
+      const ids = new Set();
+      for (const f of ingredients) {
+        if (!tagsPassFilter(f.tags, tagFilter, switches)) ids.add(f.id);
+      }
+      steps.push({ cause: 'tag-filter', ids });
+    }
+    return steps;
+  }
+
+  /* Tags of a category aggregate: nutrient tags from its own averages, the
+   * rest from its members (a category "is" fermented if it holds a fermented
+   * food; there is no number to derive that from). */
+  function categoryAggregateTags(agg, members) {
+    const tags = [];
+    for (const key of NUTRIENT_TAG_KEYS) {
+      if (NUTRIENT_TAG_RULES[key](agg)) tags.push(key);
+    }
+    for (const member of members) {
+      for (const tag of member.tags || []) {
+        if (!NUTRIENT_TAG_SET.has(tag) && !tags.includes(tag)) tags.push(tag);
       }
     }
-    return out;
+    return tags;
   }
 
-  function intersectSets(a, b) {
-    const out = new Set();
-    const [small, large] = a.size <= b.size ? [a, b] : [b, a];
-    for (const id of small) if (large.has(id)) out.add(id);
-    return out;
+  function categoryLevelSteps(dataset) {
+    const steps = [];
+    const groups = groupMembers(currentGrouping());
+    const membersOf = (agg) => groups.get(agg.name) || [];
+    /* What a group is made of, by member. With the default grouping that is
+     * the group's own name; under the food-group or subcategory grouping it
+     * is whatever its members say, which a lookup by the group's name in a
+     * category-keyed table cannot answer. */
+    const categoriesOf = (agg) => new Set(membersOf(agg).map(f => f.category).filter(Boolean));
+    const foodGroupsOf = (agg) => new Set(membersOf(agg).map(f => f.food_group).filter(Boolean));
+
+    const membership = ingredientLevelSteps();
+    if (membership.length > 0) {
+      const ids = new Set();
+      for (const agg of dataset) {
+        const members = membersOf(agg);
+        if (members.length === 0) continue;
+        if (members.every(f => membership.some(step => step.ids.has(f.id)))) ids.add(agg.id);
+      }
+      steps.push({ cause: 'members', ids });
+    }
+
+    /* Ingredient tree switches: "every checked food's category" / "nothing
+     * else". A saved id of a food that has left the data unchecks nothing,
+     * here as at the other levels, so it does not switch them on either.
+     * They act only when the tree is read as "what I have" (most foods
+     * unchecked), as at Meals level. With a few foods unchecked the tree says
+     * "not these", and then nearly every category still has a checked food:
+     * AND would ask a dot to hold all of them and hide every dot. The
+     * membership step above already hides a dot whose foods are all
+     * unchecked, which is what "not these" means for a group. */
+    const filter = state.get('ingredientFilter');
+    const unchecked = new Set(isFilterEmpty(filter) ? [] : filter.excludedIds.filter(id => ingredientById.has(id)));
+    const requireAllChecked = switchOf('ingredientFilterMatch') === 'all';
+    const onlyChecked = switchOf('ingredientFilterScope') === 'all';
+    const readAsHave = ingredientFilterIntent(unchecked.size, ingredients.length) === 'have';
+    if (unchecked.size > 0 && readAsHave && (requireAllChecked || onlyChecked)) {
+      const checkedCategories = new Set();
+      for (const f of ingredients) {
+        if (!unchecked.has(f.id) && f.category) checkedCategories.add(f.category);
+      }
+      if (checkedCategories.size > 0) {
+        const ids = new Set();
+        for (const agg of dataset) {
+          const own = categoriesOf(agg);
+          const hasAll = () => [...checkedCategories].every(name => own.has(name));
+          const hasOnly = () => [...own].every(name => checkedCategories.has(name));
+          if ((requireAllChecked && !hasAll()) || (onlyChecked && !hasOnly())) ids.add(agg.id);
+        }
+        steps.push({ cause: 'ingredient-filter', ids });
+      }
+    }
+
+    // Category filter switches, on the "+" list.
+    const included = listOf((state.get('categoryFilter') || {}).included);
+    const requireAllIncluded = switchOf('categoryFilterMatch') === 'all';
+    const onlyIncluded = switchOf('categoryFilterScope') === 'all';
+    if (included.length > 0 && (requireAllIncluded || onlyIncluded)) {
+      const ids = new Set();
+      for (const agg of dataset) {
+        const own = categoriesOf(agg);
+        const hasAll = () => included.every(name => own.has(name));
+        const hasOnly = () => [...own].every(name => included.includes(name));
+        if ((requireAllIncluded && !hasAll()) || (onlyIncluded && !hasOnly())) ids.add(agg.id);
+      }
+      steps.push({ cause: 'category-filter', ids });
+    }
+
+    /* Food-group filter switches, on the "+" list, like the category
+     * filter's. Plain "+" and "−" are membership filters, handled in the
+     * first step: a dot goes once none of its foods is left, not as soon as
+     * one of them is in an excluded group. */
+    const includedGroups = listOf((state.get('foodGroupFilter') || {}).included);
+    const groupSwitches = { match: switchOf('foodGroupFilterMatch'), scope: switchOf('foodGroupFilterScope') };
+    if (includedGroups.length > 0 && (groupSwitches.match === 'all' || groupSwitches.scope === 'all')) {
+      const plusList = { included: includedGroups, excluded: [] };
+      const ids = new Set();
+      for (const agg of dataset) {
+        if (foodGroupsFailFilter(foodGroupsOf(agg), plusList, groupSwitches)) ids.add(agg.id);
+      }
+      steps.push({ cause: 'food-group-filter', ids });
+    }
+
+    const tagFilter = state.get('tagFilter');
+    if (!isTagFilterEmpty(tagFilter)) {
+      const switches = tagSwitches();
+      const ids = new Set();
+      for (const agg of dataset) {
+        if (!tagsPassFilter(categoryAggregateTags(agg, membersOf(agg)), tagFilter, switches)) ids.add(agg.id);
+      }
+      steps.push({ cause: 'tag-filter', ids });
+    }
+
+    return steps;
   }
 
-  /* Coalesce filter-pipeline re-runs. 19 separate state slices below
-   * each subscribe to "re-run the pipeline when this slice changes".
-   * A single state.set({ keyA: x, keyB: y }) fires both subscribers
-   * synchronously inside one notify pass — each would otherwise call
-   * applyFilterToScene end-to-end. Routing the subscribers through a
-   * microtask-scheduled wrapper collapses any number of mutations in
-   * one tick to a single pipeline pass. The direct synchronous calls
-   * inside scene-rebuild handlers (viewLevel, categoryGroupBy, etc.)
-   * stay direct — they need to populate a freshly-built pointsHandle
-   * without a microtask gap that would render an unfiltered frame. */
-  let _applyFilterPending = false;
+  function mealLevelSteps(dataset) {
+    const steps = [];
+
+    const excludedTags = excludedTagsFor(activeRestrictions());
+    if (excludedTags.size > 0) {
+      const userMealById = new Map(listOf(state.get('userMeals')).filter(Boolean).map(m => [m.id, m]));
+      const lookups = { excludedTags, ingredientById, ingredientsByCategory };
+      const ids = new Set();
+      for (const meal of dataset) {
+        const raw = userMealById.get(meal.id) || rawMealById.get(meal.id) || null;
+        if (mealRestrictionStatus(raw, meal, lookups).hidden) ids.add(meal.id);
+      }
+      steps.push({ cause: 'restriction', ids });
+    }
+
+    const filter = state.get('ingredientFilter');
+    if (!isFilterEmpty(filter)) {
+      const unchecked = new Set(filter.excludedIds.filter(id => ingredientById.has(id)));
+      if (unchecked.size > 0) {
+        const intent = ingredientFilterIntent(unchecked.size, ingredients.length);
+        const options = {
+          intent,
+          unchecked,
+          checked: intent === 'have' ? computeActiveSet(ingredients, filter) : null,
+          match: switchOf('ingredientFilterMatch'),
+          scope: switchOf('ingredientFilterScope'),
+        };
+        const ids = new Set();
+        for (const meal of dataset) {
+          if (!mealPassesIngredientFilter(mealIngredientIds(null, meal), options)) ids.add(meal.id);
+        }
+        steps.push({ cause: intent === 'avoid' ? 'ingredient-unchecked' : 'ingredient-filter', ids });
+      }
+    }
+
+    const categoryFilter = state.get('categoryFilter') || {};
+    if (listOf(categoryFilter.included).length > 0 || listOf(categoryFilter.excluded).length > 0) {
+      const switches = { match: switchOf('categoryFilterMatch'), scope: switchOf('categoryFilterScope') };
+      const excluded = new Set();
+      const unmatched = new Set();
+      for (const meal of dataset) {
+        const failure = mealCategoryFilterFailure(categoriesOfMeal(meal), categoryFilter, switches);
+        if (failure === 'excluded') excluded.add(meal.id);
+        else if (failure === 'unmatched') unmatched.add(meal.id);
+      }
+      steps.push({ cause: 'category-excluded', ids: excluded });
+      steps.push({ cause: 'category-filter', ids: unmatched });
+    }
+
+    const foodGroupFilter = state.get('foodGroupFilter') || {};
+    if (listOf(foodGroupFilter.included).length > 0 || listOf(foodGroupFilter.excluded).length > 0) {
+      const switches = { match: switchOf('foodGroupFilterMatch'), scope: switchOf('foodGroupFilterScope') };
+      const ids = new Set();
+      for (const meal of dataset) {
+        if (foodGroupsFailFilter(foodGroupsOfMeal(meal), foodGroupFilter, switches)) ids.add(meal.id);
+      }
+      steps.push({ cause: 'food-group-filter', ids });
+    }
+
+    const tagFilter = state.get('tagFilter');
+    if (!isTagFilterEmpty(tagFilter)) {
+      const switches = tagSwitches();
+      const ids = new Set();
+      for (const meal of dataset) {
+        if (!tagsPassFilter(mealTags(meal, ingredientById), tagFilter, switches)) ids.add(meal.id);
+      }
+      steps.push({ cause: 'tag-filter', ids });
+    }
+
+    steps.push({ cause: 'diet-cuisine', ids: dietCuisineHiddenIds(dataset) });
+    return steps;
+  }
+
+  /* Diet & cuisine, Meals level only. The rule is dietCuisinePasses in
+   * core/filters.js: the ticked cuisines are always alternatives, and the
+   * switches join the diets and the cuisine group.
+   *
+   * A meal's diets are worked out from the aggregate as plotted, so a meal
+   * the user built or remixed qualifies on what it is now. */
+  function dietCuisineHiddenIds(dataset) {
+    /* A key no diet answers to matches no meal: left in, it would hide all of
+     * them, with no checkbox on screen to clear it. */
+    const diets = listOf((state.get('dietFilter') || {}).included).filter(key => hasOwn(DIETS, key));
+    const cuisines = listOf((state.get('cuisineFilter') || {}).included);
+    if (diets.length === 0 && cuisines.length === 0) return null;
+    const switches = {
+      match: switchOf('dietCuisineFilterMatch', 'all'),
+      scope: switchOf('dietCuisineFilterScope'),
+    };
+    const ketoSettings = currentKetoSettings();
+    const ids = new Set();
+    for (const meal of dataset) {
+      const mealDiets = diets.length > 0 ? computeDiets(meal, { ingredientById, ketoSettings }) : [];
+      if (!dietCuisinePasses(mealDiets, meal.cuisine || '', { diets, cuisines }, switches)) ids.add(meal.id);
+    }
+    return ids;
+  }
+
+  function thresholdHiddenIds(dataset) {
+    const slots = movedThresholds(activeThresholds(), activeThresholdDefaults(), NUTRIENT_FIELDS);
+    if (!slots) return null;
+    const getScale = nutrientScaleGetter();
+    const ids = new Set();
+    for (const item of dataset) {
+      if (outsideThresholds(item, slots, getScale(item) || 1)) ids.add(item.id);
+    }
+    return ids;
+  }
+
+  function activeRuleFilters() {
+    return listOf(state.get('ruleFilters')).filter(key => hasOwn(RULE_FILTERS, key));
+  }
+
+  function hiddenPipeline() {
+    const inputs = [currentDataset];
+    for (const key of PIPELINE_STATE_KEYS) inputs.push(state.get(key));
+    /* The scene, the table and the detail panel each ask after one change.
+     * State slices are replaced, never mutated, so identical references mean
+     * an identical answer. */
+    if (hiddenCache && hiddenCache.inputs.every((value, i) => value === inputs[i])) {
+      return hiddenCache;
+    }
+
+    const level = state.get('viewLevel');
+    const dataset = currentDataset || [];
+    const steps = [];
+    const add = (cause, ids) => { if (ids && ids.size > 0) steps.push({ cause, ids }); };
+
+    const levelSteps = level === 'meal' ? mealLevelSteps(dataset)
+      : level === 'category' ? categoryLevelSteps(dataset)
+        : individualLevelSteps();
+    for (const step of levelSteps) add(step.cause, step.ids);
+    add('threshold', thresholdHiddenIds(dataset));
+    add('rule', ruleFilterHiddenIds(activeRuleFilters(), level, dataset, {
+      settings: currentKetoSettings(),
+      categoriesOf: categoriesOfMeal,
+    }));
+    // Rows unchecked in the Color guide.
+    add('legend', computeColorFilteredSet());
+
+    let hidden = null;
+    if (steps.length > 0) {
+      hidden = new Set();
+      for (const step of steps) for (const id of step.ids) hidden.add(id);
+    }
+    hiddenCache = { inputs, level, steps, hidden };
+    return hiddenCache;
+  }
+
+  /** Ids the active filters hide, in the current dataset's id space; null when nothing is hidden. */
+  function computeHiddenIds() {
+    return hiddenPipeline().hidden;
+  }
+
+  /* What search leaves out: only what a dietary restriction hides. The other
+   * filters narrow the view; they do not make a food impossible to look up. */
+  function restrictionHiddenIds() {
+    const { level, steps } = hiddenPipeline();
+    if (level !== 'category') {
+      const step = steps.find(s => s.cause === 'restriction');
+      return step ? step.ids : null;
+    }
+    // At Categories level restrictions are folded into the membership step.
+    const excludedTags = excludedTagsFor(activeRestrictions());
+    if (excludedTags.size === 0) return null;
+    const groups = groupMembers(currentGrouping());
+    const ids = new Set();
+    for (const agg of currentDataset || []) {
+      const members = groups.get(agg.name) || [];
+      if (members.length > 0 && members.every(f => isRestricted(f, excludedTags))) ids.add(agg.id);
+    }
+    return ids;
+  }
+
+  /* What the "why is this hidden" text needs beyond the item itself: which
+   * filter families hide it, and the details only the pipeline can name. */
+  function hiddenReasonContext(item) {
+    if (!item) return null;
+    const { level, steps } = hiddenPipeline();
+    const causes = [];
+    for (const step of steps) {
+      if (step.ids.has(item.id) && !causes.includes(step.cause)) causes.push(step.cause);
+    }
+    const context = { level, causes };
+    if (causes.includes('rule')) {
+      const settings = currentKetoSettings();
+      context.ketoSettings = settings;
+      context.failedRules = activeRuleFilters().filter((key) => (level === 'meal'
+        ? !RULE_FILTERS[key].meal(item, settings, categoriesOfMeal(item))
+        : !RULE_FILTERS[key].item(item, settings)));
+    }
+    if (level === 'meal') {
+      if (causes.includes('restriction')) {
+        context.mealRestriction = mealRestrictionStatus(getRawMeal(item.id), item, {
+          excludedTags: excludedTagsFor(activeRestrictions()),
+          ingredientById,
+          ingredientsByCategory,
+        });
+      }
+      if (causes.includes('category-excluded')) {
+        const excluded = listOf((state.get('categoryFilter') || {}).excluded);
+        context.excludedCategories = categoriesOfMeal(item).filter(name => excluded.includes(name));
+      }
+      if (causes.includes('ingredient-unchecked')) {
+        const unchecked = new Set(listOf((state.get('ingredientFilter') || {}).excludedIds));
+        context.uncheckedIngredients = mealIngredientIds(null, item)
+          .filter(id => unchecked.has(id))
+          .map(id => (ingredientById.get(id) || {}).name || id);
+      }
+    }
+    return context;
+  }
+  setInactiveReasonContext(hiddenReasonContext);
+
+  function applyFilterToScene() {
+    const { hidden } = hiddenPipeline();
+
+    let scoreMap = null;
+    if ((state.get('thresholdMode') || 'filter') === 'score') {
+      const thresholds = activeThresholds();
+      const defaults = activeThresholdDefaults();
+      /* Only the sliders the user moved are scored. With none moved there is
+       * nothing to rank by, and every dot painted the "best fit" green would
+       * say otherwise; the dots keep their own colours, as the table's rows
+       * do. */
+      if (scoredNutrients(thresholds, defaults).length > 0) {
+        /* The gradient is spread over the dots that are visible. Spread over
+         * everything, hiding the worst items squeezed the rest into green. */
+        const visiblePredicate = hidden ? (item) => !hidden.has(item.id) : null;
+        scoreMap = computeScores(currentDataset, thresholds, ranges, nutrientScaleGetter(),
+          visiblePredicate, { defaults });
+      }
+    }
+    pointsHandle.setScoreMap(scoreMap);
+    pointsHandle.setHiddenSet(hidden);
+
+    const dataset = currentDataset || [];
+    const isEmpty = dataset.length > 0 && !!hidden && dataset.every(item => hidden.has(item.id));
+    updateEmptyFilterOverlay(isEmpty);
+    if (isEmpty !== state.get('filtersHideAll')) {
+      state.set({ filtersHideAll: isEmpty });
+    }
+  }
+
+  /* The "nothing matches" dialog is shown once per descent to zero visible
+   * items and dismissed with OK; the active-filters panel keeps a standing
+   * warning. `emptyOverlayAcknowledged` lives at the top of boot() because
+   * the first pipeline pass runs before this point is reached. */
+  function updateEmptyFilterOverlay(isEmpty) {
+    const overlay = document.getElementById('empty-filter');
+    if (!overlay) return;
+    if (!isEmpty) {
+      // Items came back: the next descent to zero gets a fresh dialog.
+      emptyOverlayAcknowledged = false;
+      overlay.hidden = true;
+      return;
+    }
+    overlay.hidden = emptyOverlayAcknowledged;
+  }
+
+  /* One state.set can touch several slices, and each would run the pipeline.
+   * The subscribers below go through a microtask so a tick's worth of changes
+   * costs one pass. Rebuild handlers call applyFilterToScene directly. */
   function scheduleApplyFilterToScene() {
-    if (_applyFilterPending) return;
-    _applyFilterPending = true;
+    if (applyFilterPending) return;
+    applyFilterPending = true;
     queueMicrotask(() => {
-      _applyFilterPending = false;
+      applyFilterPending = false;
       applyFilterToScene();
     });
   }
-  state.subscribe(s => s.ingredientFilter,      scheduleApplyFilterToScene);
-  state.subscribe(s => s.ingredientFilterMatch, scheduleApplyFilterToScene); // Phase 40 round 3
-  state.subscribe(s => s.thresholds,            scheduleApplyFilterToScene);
-  state.subscribe(s => s.thresholdsServing,     scheduleApplyFilterToScene); // Phase 40 round 11
-  state.subscribe(s => s.nutrientUnit,          scheduleApplyFilterToScene); // Phase 40 round 11 — unit drives which set is active + scale
-  state.subscribe(s => s.thresholdMode,         scheduleApplyFilterToScene);
-  state.subscribe(s => s.restrictions,          scheduleApplyFilterToScene);
-  state.subscribe(s => s.tagFilter,             scheduleApplyFilterToScene);  // Phase 26
-  state.subscribe(s => s.tagFilterMatch,        scheduleApplyFilterToScene);  // Phase 40 round 6
-  state.subscribe(s => s.categoryFilter,        scheduleApplyFilterToScene);  // Phase 40 round 4
-  state.subscribe(s => s.categoryFilterMatch,   scheduleApplyFilterToScene);  // Phase 40 round 6
-  state.subscribe(s => s.foodGroupFilter,       scheduleApplyFilterToScene);  // Phase 40 round 4
-  state.subscribe(s => s.foodGroupFilterMatch,  scheduleApplyFilterToScene);  // Batch 4
-  state.subscribe(s => s.foodGroupFilterScope,  scheduleApplyFilterToScene);  // Batch 4
-  state.subscribe(s => s.dietFilter,            scheduleApplyFilterToScene);  // Phase 40 round 7
-  state.subscribe(s => s.cuisineFilter,         scheduleApplyFilterToScene);  // Phase 40 round 7
-  state.subscribe(s => s.dietCuisineFilterMatch,scheduleApplyFilterToScene);  // Phase 40 round 8
-  state.subscribe(s => s.ingredientFilterScope, scheduleApplyFilterToScene);  // Phase 40 round 9
-  state.subscribe(s => s.categoryFilterScope,   scheduleApplyFilterToScene);  // Phase 40 round 9
-  state.subscribe(s => s.tagFilterScope,        scheduleApplyFilterToScene);  // Phase 40 round 9
-  state.subscribe(s => s.dietCuisineFilterScope,scheduleApplyFilterToScene);  // Phase 40 round 9
-
-  // --- Phase 8 table view: shared active-set, view-switch, localStorage ---
-
-  function tableActiveSet() {
-    // The table mirrors the 3D scene's hide-not-grey policy. Returning
-    // null here means "no active-set filter"; everything goes through
-    // tableHiddenSet() below.
-    return null;
+  for (const key of PIPELINE_STATE_KEYS) {
+    // These two rebuild the dataset, which runs the pipeline itself.
+    if (key === 'viewLevel' || key === 'categoryGroupBy') continue;
+    state.subscribe(s => s[key], scheduleApplyFilterToScene);
   }
-
-  /* Phase 40 round 4: hidden ids that the table view must filter OUT
-   * entirely. Mirrors applyFilterToScene's combinedHidden logic so the
-   * table stays consistent with the 3D view (every filter hides; no
-   * greying anywhere). */
-  function tableHiddenSet() {
-    const {
-      level, ingredientActive, thresholdActive, restrictionActive,
-      tagActive, categoryActive, foodGroupActive,
-      thresholds, categoryFilter,
-    } = computeAllFilterSets();
-
-    // Batch 3: meal-level ingredient filter handled by ingredientMealHidden
-    // (specific example_ingredients), so drop it from the category-based path.
-    const ingredientActiveForCombine = level === 'meal' ? null : ingredientActive;
-    const passing = combinePassingSets([
-      ingredientActiveForCombine, thresholdActive, restrictionActive,
-      tagActive, categoryActive, foodGroupActive,
-    ]);
-
-    const hidden = passing
-      ? new Set(ingredients.filter(f => !passing.has(f.id)).map(f => f.id))
-      : null;
-
-    let inCurrent = translateHiddenToCurrent(hidden);
-
-    /* Color-guide unchecks (legendHidden): fold AFTER translation so
-     * aggregate-view ids stay in the right namespace. See the matching
-     * fix in applyFilterToScene above for the bug this was hiding. */
-    const colorFilteredIds = computeColorFilteredSet();
-    if (colorFilteredIds && colorFilteredIds.size > 0) {
-      if (!inCurrent) inCurrent = new Set();
-      for (const id of colorFilteredIds) inCurrent.add(id);
-    }
-
-    // Match-all extra hides (ingredient and category) — aggregate-only.
-    const matchAllHidden = computeMatchAllHidden(ingredientActive);
-    if (matchAllHidden && matchAllHidden.size > 0) {
-      if (!inCurrent) inCurrent = new Set();
-      for (const id of matchAllHidden) inCurrent.add(id);
-    }
-    // Batch 3: meal-level ingredient filter via specific example_ingredients.
-    const ingMealHidden = ingredientMealHidden(level);
-    if (ingMealHidden && ingMealHidden.size > 0) {
-      if (!inCurrent) inCurrent = new Set();
-      for (const id of ingMealHidden) inCurrent.add(id);
-    }
-    const categoryMatchAllHidden = computeCategoryMatchAllHidden(categoryFilter);
-    if (categoryMatchAllHidden && categoryMatchAllHidden.size > 0) {
-      if (!inCurrent) inCurrent = new Set();
-      for (const id of categoryMatchAllHidden) inCurrent.add(id);
-    }
-    // Aggregate-level threshold filter.
-    const aggThresholdHidden = aggregateLevelThresholdHidden(thresholds, level);
-    if (aggThresholdHidden && aggThresholdHidden.size > 0) {
-      if (!inCurrent) inCurrent = new Set();
-      for (const id of aggThresholdHidden) inCurrent.add(id);
-    }
-    // Phase 40 round 7: diet + cuisine (meal-only).
-    const dietCuisineHidden = mealDietCuisineHidden(level);
-    if (dietCuisineHidden && dietCuisineHidden.size > 0) {
-      if (!inCurrent) inCurrent = new Set();
-      for (const id of dietCuisineHidden) inCurrent.add(id);
-    }
-    // Phase 40 round 8: tag filter aggregate-direct test.
-    const aggTagHidden = aggregateLevelTagHidden(level);
-    if (aggTagHidden && aggTagHidden.size > 0) {
-      if (!inCurrent) inCurrent = new Set();
-      for (const id of aggTagHidden) inCurrent.add(id);
-    }
-    // Batch 4: aggregate-level food-group filter (mirrors the scene path).
-    const fgAggHidden = aggregateFoodGroupHidden(level);
-    if (fgAggHidden && fgAggHidden.size > 0) {
-      if (!inCurrent) inCurrent = new Set();
-      for (const id of fgAggHidden) inCurrent.add(id);
-    }
-    // Phase 40 round 9 / Batch 4: scope='all' hides — extras-not-allowed.
-    for (const scopeFn of [
-      ingredientScopeHidden, categoryScopeHidden, tagScopeHidden,
-      dietCuisineScopeHidden, foodGroupScopeHidden,
-    ]) {
-      const h = scopeFn(level);
-      if (h && h.size > 0) {
-        if (!inCurrent) inCurrent = new Set();
-        for (const id of h) inCurrent.add(id);
-      }
-    }
-    return inCurrent;
-  }
+  // Not an input to the hidden set, but Score mode repaints the dots.
+  state.subscribe(s => s.thresholdMode, scheduleApplyFilterToScene);
 
   function applyViewToggle(view, prevView) {
     const canvasEl   = document.getElementById('canvas-container');
@@ -1948,17 +1546,16 @@ async function boot() {
     const is3D = view !== 'table';
     if (canvasEl)  canvasEl.hidden  = !is3D;
     if (tableEl)   tableEl.hidden   =  is3D;
-    // Phase 13.75 refinement: axis controls panel is 3D-only (no axes
-    // in the table view to pan/zoom).
+    // The Axes panel belongs to the 3D view: a table has no axes to pan
+    // or zoom.
     if (axisCtrls) axisCtrls.hidden = !is3D;
     // Camera/snap controls apply only to the 3D view. Level
     // (Ingredients/Categories/Meals) and 3D↔Table toggle stay visible
     // in both views. The corner legend stays visible in both, so it
     // can guide table-row color dots as well as 3D spheres.
     if (camera3D)  camera3D.hidden  = !is3D;
-    // Phase 13.5 round 3: replay the fade-in whenever the 3D view
-    // becomes visible after being hidden, so re-entering the scene from
-    // the table view re-creates the pop-in animation.
+    // Coming back from the table, the dots fade in again, as they do when
+    // the app starts.
     if (is3D && prevView === 'table' && pointsHandle && pointsHandle.replayFadeIn) {
       pointsHandle.replayFadeIn();
     }
@@ -1977,45 +1574,174 @@ async function boot() {
     try { localStorage.setItem(LS_TABLE_WEIGHTS, JSON.stringify(w)); } catch {}
   });
 
-  // --- Phase 7 URL hash sync (thresholds + mode) ---
+  // --- URL hash: a link that carries the threshold settings ---
   //
-  // The hash carries a JSON blob of `{ m: mode, t: { nutrient: [min, max] } }`
-  // — compact enough to share via link. Reads run before any user input so a
-  // pasted URL lands on the right configuration. Writes are debounced so
-  // dragging a slider doesn't spam the browser history.
+  // The hash is a JSON object { m, u, t, ts }: threshold mode, unit, and the
+  // per-100 g and per-serving thresholds that differ from their defaults, as
+  // { nutrient: [min, max] }. The app keeps it in step with its settings, so
+  // the address can be copied at any moment. Nothing is written while the
+  // mode and both threshold sets are at their defaults, so an untouched app
+  // keeps a clean URL.
+  //
+  // The hash is read when the page is opened from a link, and when the user
+  // pastes or edits one in the address bar, on top of the saved state: a link
+  // wins over what this browser last had. A reload does not read it (see
+  // arrivedByLink).
+  //
+  // Older links hold only { m, t }. They are applied to the per-100 g set and
+  // leave the unit and the per-serving set as saved.
 
-  function applyHashFromUrl() {
+  function thresholdDefaultsFor(unit) {
+    return unit === 'serving' ? defaultThresholdsMapServing : defaultThresholdsMap;
+  }
+
+  function copyThresholds(map) {
+    const out = {};
+    for (const nutrient of NUTRIENT_FIELDS) {
+      if (map && map[nutrient]) out[nutrient] = { min: map[nutrient].min, max: map[nutrient].max };
+    }
+    return out;
+  }
+
+  /* Slider bounds for one nutrient in one unit: the per-unit baseline (where
+   * the handles rest by default), widened so a meal the user built that
+   * exceeds it still fits on the track. The widening uses the value in that
+   * unit, so a meal with 60 g fiber per serving stretches the per-serving
+   * slider and leaves the per-100 g one alone. */
+  /* The largest value of each nutrient among the user's meals, per unit:
+   * { '100g': { nutrient: max }, serving: { … } }. Worked out once per change
+   * of the meal list. The thresholds panel asks for the bounds of every
+   * slider on each step of any of them, and aggregating every saved meal on
+   * each of those asks made a drag slower with every meal saved. */
+  const userMealPeaks = cacheKeyedOn(() => [state.get('userMeals')]);
+  function userMealPeak(nutrient, unit) {
+    const cache = userMealPeaks();
+    if (!cache.has('peaks')) {
+      const peaks = { '100g': {}, serving: {} };
+      for (const meal of listOf(state.get('userMeals'))) {
+        const agg = aggregateUserMeal(meal, ingredients);
+        if (!agg) continue;
+        const sg = +agg.serving_grams || 100;
+        for (const field of NUTRIENT_FIELDS) {
+          const v100g = +agg[field];
+          if (!Number.isFinite(v100g)) continue;
+          const perServing = v100g * (sg / 100);
+          if (!(v100g <= peaks['100g'][field])) peaks['100g'][field] = v100g;
+          if (!(perServing <= peaks.serving[field])) peaks.serving[field] = perServing;
+        }
+      }
+      cache.set('peaks', peaks);
+    }
+    const value = cache.get('peaks')[unit === 'serving' ? 'serving' : '100g'][nutrient];
+    return Number.isFinite(value) ? value : -Infinity;
+  }
+
+  function sliderBoundsFor(nutrient, unit) {
+    const base = sliderBaselineFor(nutrient, unit);
+    const maxFromUserMeals = userMealPeak(nutrient, unit);
+    let max = base.max;
+    if (maxFromUserMeals > base.max) {
+      // 5% headroom, rounded up to a tidy number so the track-fill math
+      // doesn't produce odd partial-pixel positions.
+      const padded = maxFromUserMeals * 1.05;
+      const step = padded > 500 ? 50 : padded > 100 ? 10 : 1;
+      max = Math.ceil(padded / step) * step;
+    }
+    return { min: base.min, max };
+  }
+
+  /* A threshold set read from a link: the defaults, overlaid with the link's
+   * ranges as written. Widening them to the default window, as an earlier
+   * version did, reset every narrowed slider on reload, because the app's own
+   * hash was read back that way. A range is only pulled inside the slider
+   * track, so a hand-edited link cannot park a handle off its end. A range
+   * whose side rested at a default of an earlier day is read against today's
+   * (rebaseSavedThresholds): the version before this one wrote an untouched
+   * iron slider into its links as 0–100, and a bookmark of such a link would
+   * otherwise set a limit on every visit. */
+  function thresholdsFromHash(entries, unit, { fromPreviousVersion = false } = {}) {
+    const next = copyThresholds(thresholdDefaultsFor(unit));
+    for (const nutrient of NUTRIENT_FIELDS) {
+      const entry = entries[nutrient];
+      if (!Array.isArray(entry) || entry.length !== 2) continue;
+      const [lo, hi] = entry;
+      if (!Number.isFinite(lo) || !Number.isFinite(hi) || lo > hi) continue;
+      const bounds = sliderBoundsFor(nutrient, unit);
+      const clamp = (v) => Math.min(bounds.max, Math.max(bounds.min, v));
+      next[nutrient] = { min: clamp(lo), max: clamp(hi) };
+    }
+    return rebaseSavedThresholds(next, unit, { fromPreviousVersion });
+  }
+
+  /* The settings a hash carries, as a state patch, or null when it carries
+   * none. Never throws: a hash this app did not write is simply not a link,
+   * and must not get in the way of boot. */
+  function patchFromHash() {
     try {
       const raw = window.location.hash.replace(/^#/, '');
-      if (!raw) return;
+      if (!raw) return null;
       const decoded = JSON.parse(decodeURIComponent(raw));
-      if (!decoded || typeof decoded !== 'object') return;
+      if (!isPlainRecord(decoded)) return null;
       const patch = {};
-      if (decoded.m && ['filter', 'score'].includes(decoded.m)) {
-        patch.thresholdMode = decoded.m;
+      if (decoded.m === 'filter' || decoded.m === 'score') patch.thresholdMode = decoded.m;
+      // This version always writes the unit; the one before wrote { m, t } only.
+      const fromPreviousVersion = !hasOwn(decoded, 'u');
+      if (isPlainRecord(decoded.t)) {
+        patch.thresholds = thresholdsFromHash(decoded.t, '100g', { fromPreviousVersion });
       }
-      if (decoded.t && typeof decoded.t === 'object') {
-        const next = { ...defaultThresholds(ranges) };
-        for (const nutrient of NUTRIENT_FIELDS) {
-          const entry = decoded.t[nutrient];
-          if (Array.isArray(entry) && entry.length === 2) {
-            const lo = Number(entry[0]);
-            const hi = Number(entry[1]);
-            if (Number.isFinite(lo) && Number.isFinite(hi) && lo <= hi) {
-              // Phase 13.5 round 5: expand hash-loaded ranges to the
-              // axis-defaults envelope so stale URLs can't clamp
-              // ingredients out via narrow ranges.
-              const d = defaultConstraintFor(nutrient, ranges);
-              next[nutrient] = { min: Math.min(lo, d.min), max: Math.max(hi, d.max) };
-            }
-          }
-        }
-        patch.thresholds = next;
-      }
-      if (Object.keys(patch).length) state.set(patch);
+      if (isPlainRecord(decoded.ts)) patch.thresholdsServing = thresholdsFromHash(decoded.ts, 'serving');
+      if (decoded.u === '100g' || decoded.u === 'serving') patch.nutrientUnit = decoded.u;
+      return Object.keys(patch).length > 0 ? patch : null;
     } catch {
-      // Bad hash → ignore; never block boot on URL parsing.
+      return null;
     }
+  }
+
+  /* Whether the page was opened from a link, a bookmark or a typed address,
+   * as opposed to a reload or a step through the tab's history. On a reload
+   * the hash is only what the app last wrote there, and the saved state holds
+   * the same settings. Reading it back would also undo "Reset settings",
+   * which clears the saved state and reloads: the thresholds just reset would
+   * return from the address bar. */
+  function arrivedByLink() {
+    try {
+      const [entry] = performance.getEntriesByType('navigation');
+      return !entry || (entry.type !== 'reload' && entry.type !== 'back_forward');
+    } catch {
+      return true;
+    }
+  }
+
+  /* Apply the link in the address bar; true when it changed anything.
+   * `axesFollowUnit` says whether the subscribers that swap state.axes to the
+   * new unit's copy are wired yet. During boot they are not, so the swap is
+   * made here. Once they are, an axes entry in the same patch would be filed
+   * under the unit being left. */
+  function applyLink({ axesFollowUnit }) {
+    const patch = patchFromHash();
+    if (!patch) return false;
+    if (patch.nutrientUnit === (state.get('nutrientUnit') || '100g')) {
+      delete patch.nutrientUnit;
+    } else if (patch.nutrientUnit && !axesFollowUnit) {
+      const axes = state.get(patch.nutrientUnit === 'serving' ? 'axesServing' : 'axes100g');
+      if (axes) patch.axes = axes;
+    }
+    if (Object.keys(patch).length === 0) return false;
+    state.set(patch);
+    return true;
+  }
+
+  /* The ranges of one threshold set that the user narrowed, in hash form.
+   * Which ones count is asked of movedThresholds, so the link carries exactly
+   * the sliders that filter; each range is written as it stands, both ends. */
+  function hashEntries(thresholds, unit) {
+    const moved = movedThresholds(thresholds, thresholdDefaultsFor(unit), NUTRIENT_FIELDS) || {};
+    const out = {};
+    for (const nutrient of Object.keys(moved)) {
+      const range = thresholds[nutrient];
+      if (Number.isFinite(range.min) && Number.isFinite(range.max)) out[nutrient] = [range.min, range.max];
+    }
+    return out;
   }
 
   let writeHashTimer = null;
@@ -2024,52 +1750,34 @@ async function boot() {
     writeHashTimer = setTimeout(writeHashToUrl, 200);
   }
   function writeHashToUrl() {
-    const mode = state.get('thresholdMode');
-    const thresholds = state.get('thresholds');
-    const baseline = isThresholdsBaseline(thresholds, ranges);
-    const isDefault = (mode === 'filter' || !mode) && baseline;
-    if (isDefault) {
-      // Drop the hash entirely so the URL stays clean when nothing's set.
-      history.replaceState(null, '', window.location.pathname + window.location.search);
-      return;
+    const mode = state.get('thresholdMode') === 'score' ? 'score' : 'filter';
+    const t = hashEntries(state.get('thresholds'), '100g');
+    const ts = hashEntries(state.get('thresholdsServing'), 'serving');
+    let hash = '';
+    if (mode !== 'filter' || Object.keys(t).length > 0 || Object.keys(ts).length > 0) {
+      const unit = state.get('nutrientUnit') === 'serving' ? 'serving' : '100g';
+      hash = '#' + encodeURIComponent(JSON.stringify({ m: mode, u: unit, t, ts }));
     }
-    const t = {};
-    for (const nutrient of NUTRIENT_FIELDS) {
-      const e = thresholds && thresholds[nutrient];
-      if (!e) continue;
-      const r = ranges[nutrient];
-      if (Math.abs(e.min - r.min) < 1e-6 && Math.abs(e.max - r.max) < 1e-6) continue;
-      t[nutrient] = [e.min, e.max];
+    if (hash === window.location.hash) return;
+    try {
+      history.replaceState(history.state, '', window.location.pathname + window.location.search + hash);
+    } catch {
+      // A sandboxed page may refuse. The saved state does not depend on the URL.
     }
-    const payload = { m: mode, t };
-    const hash = '#' + encodeURIComponent(JSON.stringify(payload));
-    history.replaceState(null, '', window.location.pathname + window.location.search + hash);
   }
-  state.subscribe(s => s.thresholds,    scheduleWriteHash);
-  state.subscribe(s => s.thresholdMode, scheduleWriteHash);
-  applyHashFromUrl();
-
-  /* Tester feedback: thresholds must persist verbatim across reloads.
-   * The earlier safety net here unconditionally widened narrow ranges
-   * to the default envelope, undoing every user-narrowed slider. We
-   * now only backfill nutrients that are missing entirely (e.g. a new
-   * nutrient added in a later version of the app); existing windows
-   * are left exactly as the user set them. */
-  (function backfillMissingThresholdNutrients() {
-    for (const slotKey of ['thresholds', 'thresholdsServing']) {
-      const t = state.get(slotKey);
-      if (!t) continue;
-      const next = { ...t };
-      let changed = false;
-      const defFor = slotKey === 'thresholdsServing'
-        ? (n) => defaultConstraintForServing(n, ranges)
-        : (n) => defaultConstraintFor(n, ranges);
-      for (const n of NUTRIENT_FIELDS) {
-        if (!next[n]) { next[n] = defFor(n); changed = true; }
-      }
-      if (changed) state.set({ [slotKey]: next });
-    }
-  })();
+  for (const key of ['thresholds', 'thresholdsServing', 'thresholdMode', 'nutrientUnit']) {
+    state.subscribe(s => s[key], scheduleWriteHash);
+  }
+  /* A link's settings are saved like any change the user makes. Without this
+   * they would be gone after a reload, which reads the saved state only. */
+  if (arrivedByLink() && applyLink({ axesFollowUnit: false })) debouncedSave(state);
+  // Whatever the address held on arrival, it now describes the settings in use.
+  writeHashToUrl();
+  // replaceState raises no hashchange, so this hears the user's edits only.
+  window.addEventListener('hashchange', () => {
+    applyLink({ axesFollowUnit: true });
+    writeHashToUrl();
+  });
 
   function applyCameraMode(mode) {
     const next = scn.setCameraMode(mode);
@@ -2077,12 +1785,9 @@ async function boot() {
     controls.update();
   }
   state.subscribe(s => s.cameraMode, applyCameraMode);
-  /* Tester feedback: cameraMode is in PERSISTABLE_KEYS, but the
-   * persistedPatch state.set above ran BEFORE this subscription was
-   * wired — the hydrated value never reached scn.setCameraMode and
-   * the scene kept the default 'perspective' camera. Apply the
-   * current value once here so reloading in orthographic actually
-   * lands in orthographic. */
+  /* The saved camera mode was put into the state before this subscription
+   * existed, so nothing has told the scene about it yet. Without this call
+   * a reload in orthographic came back in perspective. */
   applyCameraMode(state.get('cameraMode') || 'perspective');
 
   // --- Snap-to-axis (no state — fires camera moves directly) ---
@@ -2099,7 +1804,12 @@ async function boot() {
 
   // --- UI ---
 
-  mountViewToggle(document.getElementById('view-toggle'), { state });
+  mountViewToggle(document.getElementById('view-toggle'), {
+    state,
+    unavailable: sceneUnavailable
+      ? { '3d': `${sceneUnavailable.message} The table, the filters, the meal builder and the day plan still work.` }
+      : null,
+  });
 
   mountViewLevel(document.getElementById('view-level'), { state });
 
@@ -2111,10 +1821,14 @@ async function boot() {
   mountTableView(document.getElementById('table-container'), {
     state,
     getCurrentIngredients: () => currentDataset,
-    getActiveSet: () => translateSetToCurrent(tableActiveSet()),
-    getHiddenSet: () => tableHiddenSet(),
+    getHiddenSet: computeHiddenIds,
     ranges,
+    // So the table's Score tint counts the same moved sliders the 3D view does.
+    getThresholdDefaults: thresholdDefaultsFor,
   });
+  if (sceneUnavailable) {
+    showSceneUnavailableLine(document.getElementById('table-container'), sceneUnavailable);
+  }
 
   /* Unit-aware axis default. Reset buttons (axis picker popover, Axes
    * panel row, size axis) all need to land on the unit-appropriate
@@ -2134,9 +1848,9 @@ async function boot() {
     getAxisDefault: getAxisDefaultForUnit,
   });
 
-  // Phase 13.75 refinement: manual axis controls panel (pan / zoom /
-  // capture as threshold). Stacks above the legend. Clicking the axis
-  // name row opens the same picker as clicking the 3D axis-name sprite.
+  // The Axes panel: pan and zoom each axis by hand, or turn the windows
+  // into thresholds. A click on an axis row opens the same picker as a
+  // click on that axis's name in the scene.
   mountAxisControls(document.getElementById('axis-controls'), {
     state,
     openAxisPicker: (axisIndex, anchorEl) => {
@@ -2146,20 +1860,22 @@ async function boot() {
     // Size axis is unit-agnostic — its values aren't scaled by the
     // per-serving toggle — so its reset always uses per-100g defaults.
     getSizeAxisDefault: (nutrient) => defaultConstraintFor(nutrient, ranges),
-    /* Tester feedback: after applying filters that cluster every dot
-     * into a small region, the user wants a one-click "zoom the axes
-     * to fit what I'm actually looking at." We reuse the same hidden
-     * set the table view computes, walk the visible items, and snap
-     * each axis to that envelope with 5% padding. Per-serving scales
-     * each item's nutrient by its own serving size, matching the
-     * scene's projection. */
+    /* "Zoom the axes to what I am looking at": after filters have gathered
+     * the dots into a corner, snap each axis to the visible items' envelope
+     * with 5% padding. Per-serving scales each item by its own serving size,
+     * matching the scene's projection. */
     onFitToVisible: () => fitAxesToVisible(),
   });
+  /* The panel shows itself when it mounts. Started in the table view (a
+   * reload while the table was up) it would sit over the table until the
+   * view was switched once, so the view is applied again now that the panel
+   * exists. */
+  applyViewToggle(lastView);
 
   function fitAxesToVisible() {
     const dataset = currentDataset || [];
     if (dataset.length === 0) return;
-    const hidden = tableHiddenSet();
+    const hidden = computeHiddenIds();
     const visible = hidden ? dataset.filter(d => !hidden.has(d.id)) : dataset;
     if (visible.length === 0) return;
     const axes = state.get('axes') || [];
@@ -2182,8 +1898,8 @@ async function boot() {
     state.set({ axes: nextAxes });
   }
 
-  // Phase 40.5: ray-disambiguation menu. Sits at body level; opens on
-  // multi-hit clicks routed from picking.js.
+  // When a click lands on several dots at once, this menu asks which one
+  // was meant.
   const pickMenu = attachPickMenu({ state });
 
   attachPicking({
@@ -2195,17 +1911,15 @@ async function boot() {
     state,
     ranges,
     onMultiHit: (candidates, anchor) => pickMenu.open(candidates, anchor),
-    /* Batch 14: per-unit defaults so the hover tooltip's threshold
-     * reasons skip at-default nutrients, matching the filter pipeline. */
-    getThresholdDefaults: (unit) =>
-      unit === 'serving' ? defaultThresholdsMapServing : defaultThresholdsMap,
+    /* Per-unit defaults, so the hover tooltip's threshold reasons skip the
+     * sliders nobody moved, as the filter pipeline does. */
+    getThresholdDefaults: thresholdDefaultsFor,
   });
 
-  // Phase 13.75: drag an axis line to pan its min/max window. The
-  // capture-phase handler in axis-drag.js pre-empts the OrbitControls
-  // pointerdown listener on an axis hit and disables `controls.enabled`
-  // for the duration of the drag, so the camera doesn't orbit at the
-  // same time. The axes group ref tracks rebuilds (theme/axes change).
+  // Dragging an axis line pans its window. axis-drag.js takes the pointer
+  // before OrbitControls does and switches the controls off for the length
+  // of the drag, so the camera does not orbit at the same time. The axes
+  // are rebuilt on every change, hence a getter rather than the group.
   attachAxisDrag({
     renderer: scn.renderer,
     getCamera: () => scn.getActiveCamera(),
@@ -2214,117 +1928,71 @@ async function boot() {
     state,
   });
 
-  // Phase 37: detail-panel's Remix needs to know the full category
-  // vocabulary (for the "Add category" autocomplete) and to resolve a
-  // selected meal aggregate back to its raw source entry (so it can
-  // read the ORIGINAL category list — the aggregate's `examples` would
-  // reflect any active draft).
+  /* The detail panel's Remix needs the full category vocabulary (for the
+   * "Add category" autocomplete) and the raw record behind a meal aggregate:
+   * the aggregate's `examples` reflect a draft in progress, the raw record
+   * holds the list the meal started with. */
   const allCategoriesSorted = Array.from(new Set(ingredients.map(i => i.category))).sort();
-  // rawMealById is initialized at the top of boot() (Phase 40 round 7);
-  // here we just expose the lookup helper for the detail panel.
-  function getRawMeal(id) {
-    // userMeals can change at runtime — look those up dynamically.
-    const userHit = (state.get('userMeals') || []).find(m => m.id === id);
-    if (userHit) return userHit;
-    return rawMealById.get(id) || null;
-  }
 
   mountDetailPanel(document.getElementById('rail-right'), {
     state,
     getCurrentIngredients: () => currentDataset,
     ranges,
     getAllCategories: () => allCategoriesSorted,
-    // Batch 4: the ingredient-level Remix needs the raw ingredient list for
-    // its add-ingredient autocomplete and id→name chip labels.
+    // For the ingredient-level Remix: add-ingredient search and chip labels.
     getAllIngredients: () => ingredients,
     getRawMeal,
-    /* Tester feedback: when the selected item is filtered out, the
-     * detail panel should say so with a banner. The hidden-id set is
-     * already computed for the table view; reuse it so the banner
-     * fires whenever the same set hides the selected item. */
-    getHiddenSet: () => tableHiddenSet(),
-    /* Batch 14: per-unit defaults so inactiveReasons can skip nutrients
-     * still at the bar's edge. Without this, the banner reports
-     * "Fat above max 100g" for items that exceed the default-bar even
-     * when the user only touched a different nutrient. */
-    getThresholdDefaults: (unit) =>
-      unit === 'serving' ? defaultThresholdsMapServing : defaultThresholdsMap,
+    // The same hidden set the scene and the table use, for the "filtered
+    // out" banner on a selected item.
+    getHiddenSet: computeHiddenIds,
+    /* Per-unit defaults, so the banner does not report "Fat above max 100g"
+     * for a slider the user never touched. */
+    getThresholdDefaults: thresholdDefaultsFor,
+    /* So the panel can show a meal that is not on the map: one picked from
+     * the day plan, or one whose source is switched off. */
+    getMealAggregate,
   });
 
   // Boot the left rail open on desktop, closed (drawer) on mobile so the
   // first paint on a phone doesn't cover the canvas with a filter panel.
-  if (matchMedia('(max-width: 768px)').matches) {
+  if (matchMedia(NARROW_SCREEN).matches) {
     state.set({ leftRailOpen: false });
   }
 
   const leftRail = mountLeftRail(document.getElementById('rail-left'), { state });
-  /* Left-rail order. Tester feedback (batch 10) elevated Dietary
-   * restrictions to the top — it's the most identity-anchored filter
-   * (allergies / lifestyle), so framing the rest of the rail with it
-   * already locked in matches how users actually shop the panel.
+  /* Left-rail order, top to bottom: what you cannot eat, then the numeric
+   * dials, then which meals are in play and of what kind, then the taxonomy
+   * from broad to narrow, then the tools that work with meals.
    *
-   *   GROUP 1 — "What can you eat?" (identity-anchored)
-   *     1. Dietary restrictions       (ingredient-level: what you AVOID)
-   *
-   *   GROUP 2 — "Numeric lens" (the dial users adjust most)
-   *     2. Nutrient thresholds        (numeric range sliders)
-   *
-   *   GROUP 3 — "What kind of food?" (preferences)
-   *     3. Filter by diet & cuisine   (meal-level: what you PREFER)
-   *
-   *   GROUP 4 — "Drill into content" (taxonomy + attributes)
-   *     4. Filter by food group       (broadest taxonomy)
-   *     5. Filter by category
-   *     6. Filter by ingredient       (narrowest taxonomy)
-   *     7. Filter by tag              (cross-cutting attribute)
-   *
-   *   GROUP 5 — "Work with meals" (meal-only operations)
-   *     8. Modify all meals           (global composition overlay)
-   *     9. Your meals                 (user-meal editor)
+   *    1. Dietary restrictions
+   *    2. Nutrient thresholds
+   *    3. Meal sources               (Meals view: which kinds of meal are plotted)
+   *    4. Filter by diet & cuisine   (Meals view)
+   *    5. Filter by food group
+   *    6. Filter by category
+   *    7. Filter by ingredient
+   *    8. Filter by tag
+   *    9. Modify all meals
+   *   10. Your meals
+   *   11. Today                      (the day plan: last, where things get added to)
    */
   mountRestrictions(leftRail.getContentEl(), { state });
   mountNutrientThresholds(leftRail.getContentEl(), {
     state, ranges,
-    /* Batch 14 fix: per-unit slider baseline IS the default. Match this
-     * to initialThresholds / defaultThresholdsMap above so the per-row
-     * ↻ fallback target (when Batch 12's slider-bounds path can't be
-     * reached) stays consistent. */
-    getDefaultThreshold: (nutrient) =>
-      sliderBaselineFor(nutrient, state.get('nutrientUnit') || '100g'),
-    /* Slider bounds = per-unit baseline (matches the default position
-     * of the threshold handles) PLUS expansion to fit user meals that
-     * exceed the baseline. The expansion uses the current unit's
-     * gram-scaled value so a user meal contributing 60 g fiber/serving
-     * pushes the per-serving slider up but the per-100g slider stays
-     * sized to the per-100g envelope. */
-    getSliderBounds: (nutrient) => {
-      const unit = state.get('nutrientUnit') || '100g';
-      const base = sliderBaselineFor(nutrient, unit);
-      let maxFromUserMeals = -Infinity;
-      const userMeals = state.get('userMeals') || [];
-      for (const meal of userMeals) {
-        const agg = aggregateUserMeal(meal, ingredients);
-        if (!agg) continue;
-        const v100g = +agg[nutrient];
-        if (!Number.isFinite(v100g)) continue;
-        const sg = +agg.serving_grams || 100;
-        const val = unit === 'serving' ? v100g * (sg / 100) : v100g;
-        if (val > maxFromUserMeals) maxFromUserMeals = val;
-      }
-      let max = base.max;
-      if (maxFromUserMeals > base.max) {
-        // 5% headroom, rounded up to a tidy number so the track-fill math
-        // doesn't produce odd partial-pixel positions.
-        const padded = maxFromUserMeals * 1.05;
-        const step = padded > 500 ? 50 : padded > 100 ? 10 : 1;
-        max = Math.ceil(padded / step) * step;
-      }
-      return { min: base.min, max };
-    },
+    /* The per-unit slider baseline IS the default: the same numbers as
+     * defaultThresholdsMap / defaultThresholdsMapServing, so a row's reset
+     * lands where the filter pipeline reads "not moved". Both answer for the
+     * unit in use unless the caller names one. */
+    getDefaultThreshold: (nutrient, unit = state.get('nutrientUnit') || '100g') =>
+      sliderBaselineFor(nutrient, unit),
+    getSliderBounds: (nutrient, unit = state.get('nutrientUnit') || '100g') =>
+      sliderBoundsFor(nutrient, unit),
   });
+  mountMealSources(leftRail.getContentEl(), { state, getSourceCounts });
   mountDietCuisineFilter(leftRail.getContentEl(), {
     state,
-    meals: [...meals, ...compositionalMeals, ...corpusTitledMeals],
+    // The cuisine list offers what the meals of the sources in use have.
+    getMeals: mealRecordsInUse,
   });
   mountFoodGroupFilter(leftRail.getContentEl(), { state });
   mountCategoryFilter(leftRail.getContentEl(), { state, ingredients });
@@ -2332,6 +2000,18 @@ async function boot() {
   mountTagFilter(leftRail.getContentEl(), { state });
   mountComposeMealsSection(leftRail.getContentEl(), { state, ingredients });
   mountMealBuilder(leftRail.getContentEl(), { state, ingredients });
+  mountDayPlan(leftRail.getContentEl(), {
+    state,
+    ingredients,
+    getMealAggregate,
+    /* The shipped records of the sources switched on under "Meal sources",
+     * whatever level the map is showing. Every record in memory would make
+     * the list depend on what happens to be loaded: once the corpus files
+     * had been fetched for any reason, its estimates (pork dishes among
+     * them) crowded the recipes and foods out of the box with the source
+     * switched off, and a reload gave another list. */
+    getMeals: () => shippedMealsInUse(resolveMealSources(state.get('mealSources'))),
+  });
 
   const railToggle = document.getElementById('rail-toggle');
   if (railToggle) {
@@ -2373,19 +2053,37 @@ async function boot() {
       updateScrollCue();
     }, { passive: true });
     window.addEventListener('resize', updateScrollCue);
+
+    /* With a mouse the strip cannot be scrolled sideways by hand: its
+     * scrollbar is hidden and a plain wheel turn scrolls up and down, where
+     * it has nowhere to go. While controls are out of sight, a vertical turn
+     * over the strip moves it sideways instead. A list inside the strip that
+     * scrolls up and down itself (the search results) keeps the wheel. */
+    const LINE_PX = 16;
+    appHeader.addEventListener('wheel', (ev) => {
+      if (ev.ctrlKey || ev.deltaY === 0 || Math.abs(ev.deltaX) >= Math.abs(ev.deltaY)) return;
+      const room = appHeader.scrollWidth - appHeader.clientWidth;
+      if (room <= 1) return;
+      for (let el = ev.target; el && el !== appHeader; el = el.parentElement) {
+        if (el.scrollHeight > el.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(el).overflowY)) return;
+      }
+      const scale = ev.deltaMode === 1 ? LINE_PX : (ev.deltaMode === 2 ? appHeader.clientWidth : 1);
+      const next = Math.max(0, Math.min(room, appHeader.scrollLeft + ev.deltaY * scale));
+      if (Math.abs(next - appHeader.scrollLeft) < 0.5) return;
+      ev.preventDefault();
+      appHeader.scrollLeft = next;
+    }, { passive: false });
     // Initial pass, plus one after async control mounts settle the layout.
     updateScrollCue();
     setTimeout(updateScrollCue, 400);
   }
 
-  mountLegend(document.getElementById('legend'), { state });
+  // The Score-mode panel names the sliders in play; it asks the same defaults the filter does.
+  mountLegend(document.getElementById('legend'), { state, getThresholdDefaults: thresholdDefaultsFor });
 
-  // Phase 38 + 40.{9,11}: active-filters chip rail. Always visible; chips
-  // diff against the user-default thresholds map (not the dataset envelope)
-  // so an untouched config has no chips. Per-unit maps so per-serving
-  // chips diff against the per-serving defaults, not the per-100g ones.
-  // (Maps are defined earlier in boot() so the filter code can also use
-  // them — see the threshold init block above.)
+  // The active-filters chips. A threshold chip is decided against the
+  // slider defaults of the unit in use, not against the dataset's own
+  // minimum and maximum, so a setup nobody touched shows no chip.
   mountActiveFilters(document.getElementById('active-filters'), {
     state,
     ingredients,
@@ -2407,9 +2105,14 @@ async function boot() {
     // open at first paint (enforceOnMobile keeps the first match): favor
     // the color guide, then axes, then the (often-empty) active filters.
     const CORNER_OPEN_KEYS = ['legendOpen', 'axisControlsOpen', 'activeFiltersOpen'];
-    const mq = matchMedia('(max-width: 768px)');
+    const mq = matchMedia(NARROW_SCREEN);
     const isOpenVal = (v) => v !== false; // these default-open slices use !== false
     let guard = false;
+    /* The panels this accordion closed and the user has not touched since.
+     * A window narrowed into the phone range and widened again (a laptop
+     * window snapped to half the screen and back) gets them open again:
+     * nothing the user did closed them. */
+    const closedForRoom = new Set();
 
     function collapseOthers(openedKey) {
       if (guard) return;
@@ -2419,16 +2122,29 @@ async function boot() {
         if (k !== openedKey && isOpenVal(state.get(k))) patch[k] = false;
       }
       if (Object.keys(patch).length) state.set(patch);
+      for (const k of Object.keys(patch)) closedForRoom.add(k);
       guard = false;
     }
 
     for (const key of CORNER_OPEN_KEYS) {
       state.subscribe(s => s[key], (val) => {
+        if (!guard) closedForRoom.delete(key);
         if (!mq.matches) return;
         if (!isOpenVal(val)) return; // only react to a panel OPENING
         collapseOthers(key);
       });
     }
+
+    function reopenOnWide() {
+      if (mq.matches || closedForRoom.size === 0) return;
+      const patch = {};
+      for (const k of closedForRoom) patch[k] = true;
+      closedForRoom.clear();
+      guard = true;
+      state.set(patch);
+      guard = false;
+    }
+    mq.addEventListener('change', reopenOnWide);
 
     /* Enforce the invariant at first paint (and whenever we cross into the
      * mobile breakpoint): if several corner panels are open at once, keep
@@ -2443,53 +2159,34 @@ async function boot() {
     mq.addEventListener('change', enforceOnMobile);
   })();
 
-  // Phase 40.4: 3D search dropdown. Mounted in the header center,
-  // shares the same hidden-set logic the scene uses so restricted
-  // items don't show up in results.
+  // Header search over the plotted dataset.
   const searchSlot = document.getElementById('search-slot');
   if (searchSlot) {
-    // Batch 3: id -> name lookup so the search box can match a meal by the
-    // specific ingredients it uses (typing "bagel" surfaces bagel meals).
-    const ingredientNameById = new Map(ingredients.map(f => [f.id, f.name]));
     mountSearch(searchSlot, {
       state,
       getCurrentIngredients: () => currentDataset,
-      getIngredientName: (id) => ingredientNameById.get(id) || '',
-      /* Batch 7: return the FULL hidden-id set once per open() call so
-       * search.js can do O(1) `.has()` lookups in the per-item loop.
-       * The previous `isHidden(id)` shape re-ran the entire filter
-       * pipeline per item (N × heavy ≈ a visible hang per keystroke).
-       *
-       * Semantics preserved from the old code: search only hides items
-       * blocked by DIETARY RESTRICTIONS (Phase 40.1's hidden set). Other
-       * filters (thresholds, food groups, categories, etc.) DON'T hide
-       * search rows — the user expects to be able to search the whole
-       * dataset, with restricted (allergen / ethical) items excluded. */
-      getHiddenIds: () => {
-        const restrictions = state.get('restrictions') || [];
-        if (restrictions.length === 0) return null;
-        if (isIndividualView(state.get('viewLevel'))) {
-          const allowed = passingIngredientIds(ingredients, restrictions);
-          if (!allowed) return null;
-          const hidden = new Set();
-          for (const f of ingredients) {
-            if (!allowed.has(f.id)) hidden.add(f.id);
-          }
-          return hidden;
-        }
-        return tableHiddenSet();
-      },
+      // So a meal can be found by an ingredient it uses ("bagel").
+      getIngredientName: (id) => (ingredientById.get(id) || {}).name || '',
+      // And by any other name of that ingredient ("courgette" finds the zucchini dishes).
+      getIngredientAliases: (id) => listOf((ingredientById.get(id) || {}).aliases),
+      /* One Set per search, not a test per row. Search leaves out what a
+       * dietary restriction hides and nothing else, at every level: the user
+       * can look up a food that the thresholds or a category filter have
+       * taken off the map, but not one they must not eat. */
+      getHiddenIds: restrictionHiddenIds,
     });
   }
 
-  /* Phase 40 round 8: global per-100g / per-serving toggle in the
-   * header so it's visible in both 3D and table views. Replaces the
-   * detail-panel and table-toolbar duplicates that earlier rounds
-   * introduced — single source of truth via state.nutrientUnit. */
+  /* One unit switch for the whole app, in the header where both the 3D view
+   * and the table can reach it: every surface reads state.nutrientUnit. */
   mountUnitToggle(document.getElementById('unit-toggle-slot'), { state });
 
-  // Phase 40.3: selection halo. The scene's setSelectedId drives the
-  // pulse + tint; we just relay state changes.
+  /* A page cached from before this slot existed has none for a few minutes
+   * after an update; mountKetoView does nothing when handed null. */
+  mountKetoView(document.getElementById('keto-view-slot'), { state, ranges });
+
+  // The selected dot pulses; the scene draws that, this only tells it
+  // which dot.
   function applySelectionToPoints() {
     if (pointsHandle && pointsHandle.setSelectedId) {
       pointsHandle.setSelectedId(state.get('selectedIngredientId'));
@@ -2498,8 +2195,8 @@ async function boot() {
   applySelectionToPoints();
   state.subscribe(s => s.selectedIngredientId, applySelectionToPoints);
 
-  // Phase 40 round 2: preview pulse (search-result hover). Same wiring
-  // pattern as selection; the scene paints both simultaneously when set.
+  // The dot of the search result under the pointer pulses too, alongside
+  // the selection.
   function applyPreviewToPoints() {
     if (pointsHandle && pointsHandle.setPreviewId) {
       pointsHandle.setPreviewId(state.get('previewIngredientId'));
@@ -2508,7 +2205,7 @@ async function boot() {
   applyPreviewToPoints();
   state.subscribe(s => s.previewIngredientId, applyPreviewToPoints);
 
-  // Phase 40.6: Size axis → per-instance dot radius.
+  // The optional fourth axis: a nutrient shown as dot size.
   function applySizeAxisToPoints() {
     if (pointsHandle && pointsHandle.setSizeAxis) {
       pointsHandle.setSizeAxis(state.get('sizeAxis'));
@@ -2517,10 +2214,9 @@ async function boot() {
   applySizeAxisToPoints();
   state.subscribe(s => s.sizeAxis, applySizeAxisToPoints);
 
-  /* Phase 40 round 10: per-100g ↔ per-serving toggle drives dot
-   * positions in 3D. Both the InstancedMesh and the user-meal rings
-   * use the same scale factor (servingGramsFor(ing)/100 in serving
-   * mode), so they stay co-located. */
+  /* The unit moves the dots: per serving, each item is placed by its
+   * values times its own serving size. The meal rings take the same unit so
+   * they stay on the dots they connect. */
   function applyNutrientUnitToScene() {
     const unit = state.get('nutrientUnit') || '100g';
     if (pointsHandle && pointsHandle.setNutrientUnit) {
@@ -2536,12 +2232,12 @@ async function boot() {
   applyNutrientUnitToScene();
   state.subscribe(s => s.nutrientUnit, applyNutrientUnitToScene);
 
-  /* Phase 40 round 13: per-unit axis defaults. Mirror state.axes ↔
-   * state.axes<currentUnit>. When user adjusts axes (picker / drag /
-   * pan / zoom / capture button), the mirror writes the change back
-   * to whichever stored slot matches the current unit. When the user
-   * toggles the unit, the swap pulls the OTHER unit's stored axes
-   * into state.axes. The two stored slots persist independently. */
+  /* The axes of each unit are kept in a slot of their own (axes100g,
+   * axesServing) and state.axes is the one in use. A change to state.axes,
+   * from the picker, a drag or the Axes panel, is copied into the slot of
+   * the unit in use; a change of unit brings the other slot's list into
+   * state.axes. Whoever changes both must change the unit first: an axes
+   * list set in the same step would be filed under the unit being left. */
   let axesMirrorUnit = state.get('nutrientUnit') || '100g';
   state.subscribe(s => s.axes, (axes) => {
     if (!axes) return;
@@ -2560,16 +2256,14 @@ async function boot() {
     }
   });
 
-  // Phase 11: theme toggle drives <html data-theme>; the scene re-reads
-  // CSS-driven colors below, and the axes get rebuilt so their tick /
-  // label colors flip in lockstep.
+  // The theme lives on <html data-theme>. The scene's colours are read
+  // from the style sheet, so on a change the background is read again and
+  // the axes are rebuilt with the new tick and label colours.
   mountThemeToggle(document.getElementById('theme-toggle-slot'), { state });
 
   state.subscribe(s => s.theme, () => {
     scn.scene.background = readCssColor('--color-bg', '#0e1014');
-    disposeAxes(axesHandle.group);
-    axesHandle = buildAxes(scn.scene, state.get('axes'), ranges);
-    applyAxisLabelsVisibility();
+    replaceAxes(state.get('axes'));
     // Pulse glow's blending mode + halo color depend on theme — additive
     // disappears against a white background, so we switch to normal
     // blending and dial the white-mix down in light mode.
@@ -2581,54 +2275,71 @@ async function boot() {
     onSnap: snapToAxis,
   });
 
-  // Phase 11 polish: rails are drag-resizable on desktop (non-persistent).
+  // On a desktop the side panels can be dragged wider or narrower; the
+  // width is not saved.
   attachRailResize();
-  // Phase 13.5 round 4: the .rail-fade gradient (round 2) was tied to the
-  // header overlapping the rail. With the rail now extending top-to-bottom
-  // and the header offset to start at left: var(--left-rail-w), there's
-  // no overlap to fade through — chrome row provides the visual boundary.
 
-  // Phase 12: config menu + auto-save. attachAutoSave subscribes to every
-  // persistable state slice and debounces the write — after this call,
-  // any state change is durable on the next reload.
-  mountConfigMenu(document.getElementById('config-menu-slot'), { state });
-  attachAutoSave(state);
+  // From attachAutoSave on, every change to a saved state key is written
+  // to storage (the user's meals and day plan at once, settings after a
+  // short pause).
+  /* An imported file is read like the saved settings at boot: a threshold
+   * side resting at a default of the day it was written is moved to today's.
+   * `applied` is the list of keys the import set; every export of this
+   * version holds ketoView, so a file without it is from the version before. */
+  function rebaseImportedThresholds(applied) {
+    const keys = Array.isArray(applied) ? applied : [];
+    const fromPreviousVersion = !keys.includes('ketoView');
+    const patch = {};
+    for (const [slotKey, unit] of [['thresholds', '100g'], ['thresholdsServing', 'serving']]) {
+      if (!keys.includes(slotKey)) continue;
+      const current = state.get(slotKey);
+      const next = rebaseSavedThresholds(current, unit, { fromPreviousVersion });
+      if (JSON.stringify(next) !== JSON.stringify(current)) patch[slotKey] = next;
+    }
+    if (Object.keys(patch).length > 0) state.set(patch);
+  }
+  mountConfigMenu(document.getElementById('config-menu-slot'), {
+    state,
+    onImported: rebaseImportedThresholds,
+  });
+  attachAutoSave(state, { unsavedKeys: rewrittenAtBoot });
 
-  // First-run guided tour. Auto-fires once for new users; relaunchable
-  // from the ⋯ menu via a custom event the tutorial listens for.
-  // Batch 9: scene refs let the tutorial anchor callouts to 3D
-  // elements (axis-name sprites) by re-projecting world coords each
-  // frame. Getters not direct handles so swapping the scene rebuild
-  // (axesHandle reassigned during axis changes) stays correct.
+  // The guided tour: starts by itself on a first visit and again from the
+  // ⋯ menu. It points at things inside the 3D scene (the axis names) by
+  // projecting them to the screen each frame, so it is handed getters: the
+  // camera and the axes are replaced while it runs.
   mountTutorial({
     state,
     getCamera: () => scn.getActiveCamera(),
     getCanvas: () => scn.renderer.domElement,
     getAxisNameSprites: () => axesHandle && axesHandle.axisNameSprites,
-    // Tutorial polish round 3: the guided flows need to start from a clean
-    // scene so each demo is intuitive (no leftover filters/score-mode/hidden
-    // groups from a previous slide), and the held-ingredient flow needs every
-    // ingredient id to start the filter from an empty selection.
+    // The guided flows start each demo from a clean scene, and the
+    // held-ingredient flow needs every id to start from an empty selection.
     getAllIngredientIds: () => ingredients.map(f => f.id),
-    resetScene: () => {
-      state.set({
-        ingredientFilter: { excludedIds: [] },
-        thresholds: defaultThresholds(ranges),
-        thresholdsServing: { ...defaultThresholdsMapServing },
-        thresholdMode: 'filter',
-        legendHidden: { rgb: [], food_group: [] },
-        tagFilter: [],
-        // Clear selection + draft so a use-case flow's "click a meal" /
-        // remix steps start from a known-empty baseline.
-        selectedIngredientId: null,
-        mealDraft: null,
-      });
-    },
+    resetScene,
   });
 
-  /* Phase 40 round 5: OK dismisses the dialog WITHOUT touching any
-   * filters. The persistent warning on the active-filters panel keeps
-   * the user oriented while the dataset stays empty. */
+  /* What the guided tour clears before a demo: leftover filters, Score mode,
+   * hidden Color-guide rows, the selection and a remix in progress. */
+  function resetScene() {
+    state.set({
+      ingredientFilter: { excludedIds: [] },
+      /* The slider defaults, not the dataset's own minimum and maximum: the
+       * two differ for five nutrients (calories 902 against 1000), and each
+       * difference showed up afterwards as a filter the user never set. */
+      thresholds: copyThresholds(defaultThresholdsMap),
+      thresholdsServing: copyThresholds(defaultThresholdsMapServing),
+      thresholdMode: 'filter',
+      legendHidden: { rgb: [], food_group: [] },
+      tagFilter: [],
+      selectedIngredientId: null,
+      mealDraft: null,
+    });
+  }
+
+  /* OK closes the "nothing matches" dialog and changes no filter. The
+   * active-filters panel keeps its warning up for as long as the view stays
+   * empty. */
   const emptyOkBtn = document.querySelector('#empty-filter .empty-filter-ok');
   if (emptyOkBtn) {
     emptyOkBtn.addEventListener('click', () => {
@@ -2638,21 +2349,11 @@ async function boot() {
     });
   }
 
-  window.__foodMap = {
-    scene: scn.scene, controls,
-    get camera() { return scn.getActiveCamera(); },
-    get axes() { return axesHandle; },
-    points: () => pointsHandle,
-    snapToAxis,
-  };
-
-  /* Tester feedback: in orthographic mode, snapping the camera to
-   * an X/Y/Z view collapses the corresponding axis to a single
-   * point on screen — its name label sits right at the origin and
-   * reads as noise. Fade the label's opacity by the dot product of
-   * the view direction with each axis. Tight thresholds so the
-   * label disappears only when the axis is genuinely edge-on, and
-   * comes back smoothly with the slightest rotation. */
+  /* In orthographic mode, looking straight down an axis collapses it to a
+   * point, and its name and tick labels pile up on that point. They are
+   * faded out by how closely the view direction lines up with the axis. The
+   * band is narrow so that a label only goes when its axis really is
+   * end-on and returns with the slightest turn. */
   const FADE_EDGE_LOW  = Math.cos(5 * Math.PI / 180);  // ~5° off-axis → start fading
   const FADE_EDGE_HIGH = Math.cos(1 * Math.PI / 180);  // ~1° off-axis → fully faded
   const AXIS_DIRS_WORLD = [
@@ -2662,10 +2363,9 @@ async function boot() {
   ];
   const _viewDir = new THREE.Vector3();
   function setAxisGroupOpacity(axisIndex, opacity) {
-    /* Tester feedback: once an axis fades fully out, it shouldn't be
-     * pickable in 3D and its row in the Axes panel should grey out.
-     * Visibility flips at opacity < 0.005; picking.js already filters
-     * by Object3D.visible, so non-pickable comes for free. */
+    /* A label that has faded out must not take clicks either. Hiding the
+     * sprite does that: picking skips objects that are not visible. The
+     * Axes panel greys the row of the axis reported as hidden. */
     const visible = opacity > 0.005;
     const nameSprite = axesHandle.axisNameSprites[axisIndex];
     if (nameSprite) {
@@ -2689,8 +2389,8 @@ async function boot() {
   /* Per-frame cache: in perspective mode the opacity is always 1, and
    * in orthographic mode the dot products only change when the camera
    * moves. Skip the per-sprite material writes when neither input has
-   * changed since the last frame. */
-  let _lastAxisLabelMode = null;
+   * changed since the last frame (_lastAxisLabelMode is declared beside
+   * axesHandle). */
   const _lastAxisLabelCamPos = new THREE.Vector3();
   const _lastAxisLabelCamQuat = new THREE.Quaternion();
   function updateAxisLabelOpacity() {
@@ -2737,45 +2437,189 @@ async function boot() {
     publishHiddenAxisIndex(hidden);
   }
 
+  /* Drawing is the costly part of a frame: without a graphics card it keeps
+   * many processor cores busy, and with one it keeps the chip awake on a
+   * laptop. So the scene is drawn at the full frame rate only while
+   * something can be changing it (the camera moving or settling, the dots
+   * animating, a touch, a key, a resize or a state change in the last
+   * second), and at rest at most twice a second. That slow tick is a safety
+   * net: a change that reaches the scene some other way still shows within
+   * half a second. The per-frame updates keep running every frame, so the
+   * camera, the dots and the label fade are always current for picking and
+   * for projectItem. */
+  const ACTIVITY_WINDOW_MS = 1000;
+  const IDLE_REDRAW_MS = 500;
+  let lastActivityAt = -Infinity;
+  let lastDrawAt = -Infinity;
+  const markActivity = () => { lastActivityAt = performance.now(); };
+  for (const type of ['pointerdown', 'pointermove', 'pointerup', 'wheel', 'keydown', 'keyup',
+    'touchstart', 'touchmove', 'touchend', 'resize']) {
+    // Capture, so a control that stops the event still counts as a touch.
+    window.addEventListener(type, markActivity, { capture: true, passive: true });
+  }
+  /* A selector that never returns the same value is called once per
+   * state.set, which makes this a listener for every change of state. */
+  state.subscribe(() => ({}), markActivity);
+
+  const _drawnCamPos = new THREE.Vector3();
+  const _drawnCamQuat = new THREE.Quaternion();
+  let _drawnCam = null;
+  let _drawnCamZoom = NaN;
+  function cameraMovedSinceLastFrame(cam) {
+    const moved = cam !== _drawnCam
+      || cam.zoom !== _drawnCamZoom
+      || !_drawnCamPos.equals(cam.position)
+      || !_drawnCamQuat.equals(cam.quaternion);
+    if (moved) {
+      _drawnCam = cam;
+      _drawnCamZoom = cam.zoom;
+      _drawnCamPos.copy(cam.position);
+      _drawnCamQuat.copy(cam.quaternion);
+    }
+    return moved;
+  }
+
   function animate(now) {
     requestAnimationFrame(animate);
     controls.update();
-    pointsHandle.update(now);
+    // A points module that does not say whether it is animating is taken to be.
+    const dotsAnimating = pointsHandle.update(now) !== false;
     updateAxisLabelOpacity();
-    scn.renderer.render(scn.scene, scn.getActiveCamera());
+    const cam = scn.getActiveCamera();
+    const cameraMoved = cameraMovedSinceLastFrame(cam);
+    if (cameraMoved || dotsAnimating
+        || now - lastActivityAt < ACTIVITY_WINDOW_MS
+        || now - lastDrawAt >= IDLE_REDRAW_MS) {
+      scn.renderer.render(scn.scene, cam);
+      lastDrawAt = now;
+    }
   }
-  requestAnimationFrame(animate);
+  // A scene that is never drawn needs no frames.
+  if (!sceneUnavailable) requestAnimationFrame(animate);
+
+  /* Where a plotted item's dot is on screen, in the page's client pixels:
+   * { x, y, drawn }, or null when the id is not plotted or the camera cannot
+   * show that point. `drawn` is false while the filters hide the dot. */
+  function projectItem(id) {
+    const index = pointsHandle.getIndexById(id);
+    const position = index >= 0 ? pointsHandle.getInstancePosition(index) : null;
+    if (!position) return null;
+    const camera = scn.getActiveCamera();
+    // OrbitControls leaves the matrices half-updated between a camera move
+    // and the next frame.
+    camera.updateMatrixWorld();
+    const point = { x: 0, y: 0 };
+    const project = clientProjector(camera, scn.renderer.domElement);
+    if (!project(position.x, position.y, position.z, point)) return null;
+    return { x: point.x, y: point.y, drawn: pointsHandle.isInstanceVisible(index) };
+  }
+
+  /* Handles for the automated tests under tests/e2e (and for poking at the
+   * app from the console). Not used by the app itself. */
+  window.__foodMap = {
+    state,
+    getDataset: () => currentDataset,
+    getIngredients: () => ingredients,
+    getHiddenIds: computeHiddenIds,
+    getMealAggregate,
+    getSourceCounts,
+    // The shipped meal records in memory, of every source, as loaded.
+    getMealRecords: () => shippedMeals,
+    resetScene,
+    scene: scn.scene,
+    renderer: scn.renderer,
+    controls,
+    get camera() { return scn.getActiveCamera(); },
+    get axes() { return axesHandle; },
+    points: () => pointsHandle,
+    projectItem,
+    snapToAxis,
+    // What the settings menu calls after an import (see rebaseImportedThresholds).
+    rebaseImportedThresholds,
+    // Null, or the error that kept the 3D view from being drawn.
+    sceneUnavailable,
+  };
 
   // eslint-disable-next-line no-console
   console.log('[ingredient-map] ready');
 }
 
-// --- Boot orchestration with a visible loading/error overlay ---
+/* What the place of the 3D view says when the browser cannot draw it.
+ * Written as text, so nothing in the message can become markup. */
+function showSceneUnavailable(container, err) {
+  const notice = document.createElement('div');
+  notice.className = 'scene-unavailable';
+  notice.setAttribute('role', 'status');
+  const what = document.createElement('p');
+  what.textContent = String((err && err.message) || err);
+  const rest = document.createElement('p');
+  rest.textContent = 'The table, the filters, the meal builder and the day plan still work.';
+  notice.append(what, rest);
+  container.appendChild(notice);
+}
+
+/* The same, where it is read. Without a scene the view is the table, and the
+ * place of the 3D view is hidden along with it; this line sits between the
+ * table's toolbar and its rows. */
+function showSceneUnavailableLine(tableHost, err) {
+  const rows = tableHost && tableHost.querySelector('.table-scroll');
+  if (!rows) return;
+  const line = document.createElement('p');
+  line.className = 'scene-unavailable-line';
+  line.setAttribute('role', 'status');
+  line.textContent = `${String((err && err.message) || err)} The table, the filters, the meal builder and the day plan still work.`;
+  rows.before(line);
+}
+
+// --- Boot orchestration and error routing ---
 //
-// The overlay (#boot-overlay) starts visible and is removed on successful
-// boot. Any error inside boot(), or any later unhandled rejection / global
-// error, surfaces in the overlay with a stack trace and a "clear settings
-// and reload" affordance so a stale localStorage shape doesn't soft-brick
-// the app.
+// The overlay (#boot-overlay) starts visible and goes away once boot() has
+// finished. An error before that leaves nothing to use, so it takes the
+// overlay over, with ways out (showBootError). Once the app is up an error
+// must not take the working app away: it becomes a small notice that can be
+// dismissed (showRuntimeNotice).
+
+let appIsUp = false;
+
+function showError(err) {
+  if (appIsUp) showRuntimeNotice(err);
+  else showBootError(err);
+}
 
 async function runBoot() {
   wireBootResetButton();
   try {
     await boot();
+    /* One synchronous step: the load watchdog in index.html and the error
+     * module agree on "the app is up" only because nothing can run between
+     * these lines. */
     hideBootOverlay();
+    markBooted();
+    appIsUp = true;
   } catch (err) {
     console.error('[ingredient-map] boot failed', err);
     showBootError(err);
   }
 }
 
-// Catch errors that happen *after* boot — async tasks, render-loop crashes.
 window.addEventListener('error', (ev) => {
-  showBootError(ev.error || new Error(ev.message || 'unknown error'));
+  showError(ev.error || new Error(ev.message || 'unknown error'));
 });
 window.addEventListener('unhandledrejection', (ev) => {
-  showBootError(ev.reason || new Error('unhandled promise rejection'));
+  showError(ev.reason || new Error('unhandled promise rejection'));
 });
+
+/* A state subscriber that throws is caught by the state module, one
+ * subscriber at a time, and handed to this reporter. The browser's
+ * reportError() logs it like any uncaught exception and raises the window
+ * "error" event handled above, which is also where the automated tests look
+ * for errors. Where that function does not exist the error is shown directly. */
+if (typeof stateModule.setErrorReporter === 'function') {
+  stateModule.setErrorReporter((err) => {
+    if (typeof window.reportError === 'function') window.reportError(err);
+    else showError(err);
+  });
+}
 
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', runBoot, { once: true });

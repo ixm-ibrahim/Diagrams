@@ -135,8 +135,7 @@ export const FORMS = [
  *   cured            bacon / ham / prosciutto / salami / cured fish
  *   smoked           items processed with smoke
  *   omega3-rich      salmon / mackerel / sardines / chia / flax / hemp / walnut
- *   iron-rich        liver / heart / kidney / red meat / dark leafy greens / lentils
- *                    (NOTE: now derived from iron value ≥ 3.5 mg/100g; see NUTRIENT_TAG_RULES)
+ *   iron-rich        worked out from the iron value; see NUTRIENT_TAG_RULES
  *
  * lunch/dinner tags are unusual in that they only apply to whole meals
  * (curated meals.json), not individual ingredients — most foods aren't
@@ -150,17 +149,32 @@ export const TAGS = [
   'omega3-rich', 'iron-rich',
 ];
 
-/* Phase 40 round 7: predicates that re-derive the four nutrient-based
- * tags from an ingredient's actual values. Stored tags drift over time
- * (a tester correctly noticed "high-fiber" items with 0.9g fiber); we
- * recompute these at boot so the filter is always honest. Identity
- * tags (breakfast/snack/etc.) stay as curated since they're qualitative.
+/* Tags worked out from an item's own numbers rather than kept as curated
+ * (stored tags drift: "high-fiber" was once found on a food with 0.9 g).
+ * main.js recomputes them at load, and meals and category averages get them
+ * from their own numbers.
  *
- * Batch 5: iron-rich was a hand-curated tag; now that iron is a
- * first-class nutrient field, derive iron-rich from the actual value.
- * Threshold: ≥ 3.5 mg/100g (FDA "high" cutoff for iron, equivalent to
- * ≥ 20% DV per RACC for a typical serving size). */
-export const NUTRIENT_TAG_RULES = {
+ * The "high" tags say what a serving gives, so they are judged per serving:
+ * 3 g of protein in a serving of crackers is not high protein, however
+ * dense the cracker, and 60 g in a dinner is. A single food (or a category
+ * average) needs 20% of the US Daily Value in its serving, the "high in"
+ * line of a food label; a meal serving is several times a food's, so it
+ * needs about a third of a day's amount (the same figures as the
+ * per-serving presets of the thresholds panel). An item without a serving
+ * of its own falls back to the per-100 g figures.
+ *
+ * Low-cal stays per 100 g: it describes how energy-dense a food is, and per
+ * serving a teaspoon of sugar would count as low in calories. */
+export const NUTRIENT_TAG_SERVING_LIMITS = Object.freeze({
+  'high-protein': Object.freeze({ nutrient: 'protein', food: 10,  meal: 25 }),
+  'high-fiber':   Object.freeze({ nutrient: 'fiber',   food: 5,   meal: 8 }),
+  'high-sodium':  Object.freeze({ nutrient: 'sodium',  food: 460, meal: 770 }),
+  'iron-rich':    Object.freeze({ nutrient: 'iron',    food: 3.6, meal: 6 }),
+});
+
+/* Per 100 g: the rule for an item with no serving of its own, and the
+ * only rule for low-cal. Iron 3.5 mg is the "high" line for iron per 100 g. */
+const NUTRIENT_TAG_PER_100G = {
   'high-protein': (ing) => {
     const cals = +ing.calories || 0;
     const prot = +ing.protein  || 0;
@@ -173,6 +187,41 @@ export const NUTRIENT_TAG_RULES = {
   'high-sodium':  (ing) => (+ing.sodium  || 0) >= 600,
   'iron-rich':    (ing) => (+ing.iron    || 0) >= 3.5,
 };
+
+/* The item's own serving in grams, or null when it states none. */
+function ownServingGrams(item) {
+  const grams = item ? item.serving_grams : null;
+  return typeof grams === 'number' && Number.isFinite(grams) && grams > 0 ? grams : null;
+}
+
+/* The one rule behind every nutrient tag: per serving where the tag says
+ * what a serving gives and the item has a serving, per 100 g otherwise. */
+function nutrientTagRule(key) {
+  const perServing = NUTRIENT_TAG_SERVING_LIMITS[key];
+  const per100g = NUTRIENT_TAG_PER_100G[key];
+  if (!perServing) return per100g;
+  return (item) => {
+    const grams = ownServingGrams(item);
+    if (grams === null) return per100g(item || {});
+    const limit = item.category === 'Meal' ? perServing.meal : perServing.food;
+    return (+item[perServing.nutrient] || 0) * grams / 100 >= limit;
+  };
+}
+
+export const NUTRIENT_TAG_RULES = Object.freeze(Object.fromEntries(
+  Object.keys(NUTRIENT_TAG_PER_100G).map(key => [key, nutrientTagRule(key)]),
+));
+
+/** One sentence on how a nutrient tag is decided, for hover texts. */
+export function nutrientTagRuleText(key) {
+  const perServing = NUTRIENT_TAG_SERVING_LIMITS[key];
+  if (!perServing) return key === 'low-cal' ? 'Under 100 kcal per 100 g.' : '';
+  const meta = NUTRIENT_META[perServing.nutrient];
+  const unit = meta ? meta.unit : '';
+  const name = meta ? meta.label.toLowerCase() : perServing.nutrient;
+  return `At least ${perServing.food} ${unit} ${name} in a serving of a single food, `
+    + `${perServing.meal} ${unit} in a serving of a meal.`;
+}
 
 export const NUTRIENT_TAG_KEYS = Object.keys(NUTRIENT_TAG_RULES);
 
@@ -197,13 +246,22 @@ export function effectiveTags(ingredient) {
  *
  * Categories override the broader food_group default. The override
  * map is consulted first; food_group fall-back picks up anything that
- * doesn't have a category-level entry. Meals get a fixed 350g plate.
+ * doesn't have a category-level entry. Meals have no entry: a meal's
+ * serving is worked out with the meal (one serving of a recipe by
+ * weight; for an estimate the record's own figure, else the sum of its
+ * categories' servings).
  *
  * Why a per-category map instead of food_group alone: Dairy spans
  * milk (240g) and butter (14g); Beverages span tea/coffee (240g),
- * soda (360g), wine (150g), and spirits (45g); Grains span dry oats
- * (40g) and cooked pasta (140g). One number per food_group can't
- * represent all of those honestly. */
+ * soda (360g), wine (150g), and spirits (42g); Grains span a slice of
+ * bread (45g) and a cup of cooked rice (158g). One number per
+ * food_group can't represent all of those honestly.
+ *
+ * A category's number is the weight at which the category enters an
+ * estimated meal, and the serving of its dot in the Categories view.
+ * It multiplies the plain average of the category's rows, so a category
+ * that mixes unlike foods needs the weight of its average row, not of
+ * its most familiar one. Every ingredient carries its own serving. */
 export const SERVING_GRAMS_BY_CATEGORY = {
   // --- Vegetables ---
   'Leafy greens':              30,   // 1 cup raw
@@ -219,12 +277,17 @@ export const SERVING_GRAMS_BY_CATEGORY = {
   'Tropical fruits':          140,
   'Temperate fruits':         140,
   'Dried fruits':              40,
-  // --- Grains (DRY measure for staples; cooked-form items in their own group) ---
-  'Whole grains':              45,   // 1/4 cup dry rice/oats
-  'Refined grains':            45,
+  // --- Grains ---
+  // Both grain categories hold cooked rows (a cup, 140-250 g) beside dry
+  // pasta and bread rows (45 g). At these weights the category average
+  // comes to one average member serving, about 185 and 165 kcal; the
+  // dry-measure 45 g would read a bowl of rice as a third of one.
+  'Whole grains':             100,
+  'Refined grains':            65,
   'Bread & rolls':             55,   // 1-2 slices
   'Baked snacks & pastries':   40,
-  'Flours':                    30,
+  'Flours':                    30,   // grain flours, starches, root flours
+  'Nut & seed flours':         30,   // almond / coconut flour, flax meal, psyllium, oat fiber
   'Prepared mixes':            55,
   'Noodle & rice alternatives':115,  // hydrated shirataki / konjac / kelp portion
   // --- Protein (animal), all cooked weights ---
@@ -242,8 +305,10 @@ export const SERVING_GRAMS_BY_CATEGORY = {
   'Legumes':                  130,   // 1/2 cup cooked
   'Soy products':              85,   // tofu / tempeh
   'Meat alternatives':         85,
+  'Protein powders':           32,   // 1 scoop
   // --- Dairy ---
   'Milk':                     240,   // 1 cup (8 fl oz)
+  'Concentrated & flavoured milks': 40, // condensed / evaporated / powdered; each row carries its own serving
   'Plant milks':              240,
   'Yogurt':                   170,   // 6 oz container
   'Fermented dairy':          170,
@@ -259,8 +324,10 @@ export const SERVING_GRAMS_BY_CATEGORY = {
   // --- Fats & oils ---
   'Oils':                      14,   // 1 tbsp
   'Margarine & shortening':    14,
+  'Fatty fruits':             100,   // half an avocado
   // --- Sweets ---
   'Sugar & sweeteners':         4,   // 1 tsp added sugar
+  'Sugar substitutes':          4,   // 1 tsp erythritol / allulose; a pinch of stevia
   'Jams & preserves':          20,   // 1 tbsp
   'Candy & desserts':          40,
   // --- Herbs & spices ---
@@ -281,7 +348,12 @@ export const SERVING_GRAMS_BY_CATEGORY = {
   'Coffee & tea':             240,   // 1 cup
   'Juices':                   240,
   'Soft drinks':              355,   // 12 fl oz can
-  'Alcoholic beverages':      150,   // 5 fl oz wine baseline
+  'Water & sugar-free drinks':355,   // 12 fl oz can or bottle
+  // Wine (150 g), beer (355 g) and spirits (42 g) share this category. At
+  // 80 g its average is one standard drink, about 145 kcal; at a glass of
+  // wine's 150 g the spirits in the average would make every dish cooked
+  // with alcohol read as nearly two drinks.
+  'Alcoholic beverages':       80,
 };
 
 /* food_group fall-back, used when a category-level entry isn't set
@@ -306,20 +378,21 @@ export const SERVING_GRAMS_DEFAULT = 100;
 
 /* Pick a sensible serving size for any ingredient / category / meal
  * aggregate. Resolution order:
- *   1. Item has its own `serving_grams` (set per-ingredient by
- *      scripts/backfill_serving_grams.py from USDA SR / FDA RACC)
- *      → use that. THIS is the most accurate path and covers every
- *      ingredient after the backfill ran.
- *   2. Meal aggregate  → 350g fixed plate
- *   3. Category lookup → SERVING_GRAMS_BY_CATEGORY (for aggregates
- *      whose `.name` equals a category)
- *   4. Dominant food_group (for category/meal aggregates that have
+ *   1. Item has its own `serving_grams` → use that. Every ingredient
+ *      row has one (its own household measure where one was set, else
+ *      its category's figure), and core/aggregations.js puts one on
+ *      every aggregate it builds: a category's from the table above, a
+ *      recipe's from its finished weight ÷ servings, an estimated
+ *      meal's from the record or the sum of its categories' servings.
+ *   The rest only serves a record that carries none:
+ *   2. Meal-shaped record → the 350g plate (a pattern made of a single
+ *      category reads at that category's serving instead)
+ *   3. Category lookup → SERVING_GRAMS_BY_CATEGORY (by `.category`,
+ *      then by `.name` for an aggregate named after its category)
+ *   4. Dominant food_group (for aggregates that have
  *      `food_group_weights`) → SERVING_GRAMS_BY_FOOD_GROUP
  *   5. Own food_group field → SERVING_GRAMS_BY_FOOD_GROUP
- *   6. Fallback 100g
- *
- * In practice every raw ingredient now hits step 1; aggregates
- * (Category / Meal view) flow through step 2 / 3. */
+ *   6. Fallback 100g */
 export function servingGramsFor(item) {
   if (!item) return SERVING_GRAMS_DEFAULT;
   if (typeof item.serving_grams === 'number' && Number.isFinite(item.serving_grams)) {
@@ -358,55 +431,100 @@ export function servingGramsFor(item) {
   return SERVING_GRAMS_DEFAULT;
 }
 
-/* Phase 34: diet definitions.
+/* Diet definitions.
  *
- * Each diet maps to:
- *   excludedCategories:    a meal is incompatible if its ingredient_categories
- *                          intersects this list.
- *   nutrientMin / nutrientMax: per-100g aggregate-nutrient thresholds the
- *                          meal must satisfy to be compatible.
+ * `computeDiets(aggregate, …)` in core/diet-compatibility.js evaluates
+ * these rules at runtime against the meal as plotted. Keto is the
+ * exception: it is an amount per serving and is decided in core/keto.js.
+ * The `diet_compatibility` arrays stored in the meal JSON are not read.
  *
- * `computeDietCompatibility(meal, categoryAggregates)` in
- * core/diet-compatibility.js runs each meal through these rules and
- * returns the array of compatible diet keys. The same rules drive the
- * Phase 34 backfill script so meals.json carries a precomputed
- * `diet_compatibility` array.
+ * A meal is judged by its ingredients when its full ingredient list is
+ * known (a gram recipe, a meal the user built, an ingredient remix), and
+ * by its category list otherwise (an estimate). Each ingredient fails a
+ * diet when
+ *   - its category is in `excludedCategories`,
+ *   - it `contains` one of `excludedContains` (gluten, soy, …), or
+ *   - its id is in `excludedIngredients`,
+ * unless its id is in `allowedIngredients`: a category such as Flours
+ * holds wheat flour and cassava flour alike, and only the foods
+ * themselves can tell them apart. An estimate fails when it lists an
+ * excluded category, or an example ingredient that fails. A diet with
+ * `needsIngredientList` cannot be judged from categories at all, so an
+ * estimate never carries it. `tag` makes a diet the same test as a
+ * nutrient tag (see NUTRIENT_TAG_RULES), so the two cannot disagree.
+ * `ingredientSummary` names the ingredient rules in words for the hover
+ * text; keep it in step with the lists.
  *
  * The category lists are deliberately broad — diets are family of rules,
  * not strict definitions. A meal that passes here is "compatible enough to
  * surface in a diet-filter"; the user can drill in for nuance.
+ *
+ * A category carved out of another keeps its parent's place in these
+ * lists, so that a split does not make a food pass a diet it failed
+ * before: 'Concentrated & flavoured milks' stands wherever 'Milk' does,
+ * and 'Sugar substitutes' wherever 'Sugar & sweeteners' does. Keto is
+ * the exception by design: its list guards against carbohydrate, and
+ * the low-carb categories ('Sugar substitutes', 'Nut & seed flours',
+ * 'Fatty fruits') were split off to get past it. 'Water & sugar-free
+ * drinks' is in no list although 'Soft drinks' is in four: it holds
+ * plain water, which any recipe may contain, at the price of letting
+ * its one diet soft drink through. A list may only name categories some
+ * ingredient uses.
  */
+
+/* Grain-free flours and starches (cassava, plantain, arrowroot, maca) and
+ * ghee, which both diets allow although their categories are excluded. */
+const PALEO_ALLOWED = Object.freeze([
+  'tapioca-flour', 'arrowroot-starch', 'plantain-flour', 'garri', 'fufu-flour', 'maca', 'ghee',
+]);
+
+/* Corn is a grain to both diets, though the data files it under starchy
+ * vegetables and baking ingredients. */
+const PALEO_EXCLUDED_INGREDIENTS = Object.freeze(['corn', 'cornstarch']);
+
+const PALEO_SUMMARY = 'anything with gluten, soy, peanut or dairy (ghee excepted), and corn; '
+  + 'cassava, plantain and arrowroot flours are allowed';
+
 export const DIETS = {
   keto: {
     key: 'keto',
     label: 'Keto',
+    /* Keto is judged per serving at runtime by isKetoMeal() in
+     * src/core/keto.js: net carbs per serving at or under the user's
+     * per-meal limit. These categories are an extra guard for meals whose
+     * numbers are ESTIMATES from category averages, where sugar, flour and
+     * grains enter at nominal portions (a teaspoon, 30 g) and the carb figure
+     * alone cannot be trusted. A meal with real gram quantities is judged on
+     * its numbers only. */
     excludedCategories: [
-      'Whole grains', 'Refined grains', 'Bread & rolls', 'Pasta & noodles',
-      'Baked snacks & pastries', 'Legumes', 'Soy products',
+      'Whole grains', 'Refined grains', 'Bread & rolls',
+      'Baked snacks & pastries', 'Flours', 'Prepared mixes', 'Legumes',
       'Starchy vegetables', 'Sugar & sweeteners', 'Candy & desserts',
-      'Jams & preserves', 'Juices', 'Soft drinks',
+      'Jams & preserves', 'Frozen dairy', 'Juices', 'Soft drinks',
       'Tropical fruits', 'Temperate fruits', 'Dried fruits',
-      'Prepared mixes',
     ],
-    // Batch 14: nutrient floor catches berry-heavy parfaits and other
-    // category-permissive items that exceed real keto carb budgets.
-    // 15 g carbs / 100g of plate ≈ ≤45g per typical 300g serving.
-    nutrientMax: { carbs: 15, sugar: 8 },
   },
   paleo: {
     key: 'paleo',
     label: 'Paleo',
     excludedCategories: [
-      'Whole grains', 'Refined grains', 'Bread & rolls', 'Pasta & noodles',
-      'Baked snacks & pastries', 'Legumes', 'Soy products',
-      'Milk', 'Yogurt', 'Aged cheese', 'Fresh cheese', 'Processed cheese',
+      'Whole grains', 'Refined grains', 'Bread & rolls',
+      'Baked snacks & pastries', 'Flours', 'Legumes', 'Soy products',
+      'Meat alternatives',
+      'Milk', 'Concentrated & flavoured milks',
+      'Yogurt', 'Aged cheese', 'Fresh cheese', 'Processed cheese',
       'Fermented dairy', 'Frozen dairy', 'Cream & butter',
-      'Sugar & sweeteners', 'Candy & desserts', 'Jams & preserves',
+      'Sugar & sweeteners', 'Sugar substitutes',
+      'Candy & desserts', 'Jams & preserves',
       'Alcoholic beverages', 'Soft drinks', 'Prepared mixes',
       'Margarine & shortening',
       'Processed meat',
       'Noodle & rice alternatives',  // konjac/processed; not paleo
     ],
+    excludedContains: ['gluten', 'soy', 'peanut', 'dairy'],
+    excludedIngredients: PALEO_EXCLUDED_INGREDIENTS,
+    allowedIngredients: PALEO_ALLOWED,
+    ingredientSummary: PALEO_SUMMARY,
   },
   mediterranean: {
     key: 'mediterranean',
@@ -422,46 +540,111 @@ export const DIETS = {
     key: 'whole30',
     label: 'Whole30',
     excludedCategories: [
-      'Whole grains', 'Refined grains', 'Bread & rolls', 'Pasta & noodles',
-      'Baked snacks & pastries', 'Legumes', 'Soy products',
-      'Milk', 'Yogurt', 'Aged cheese', 'Fresh cheese', 'Processed cheese',
+      'Whole grains', 'Refined grains', 'Bread & rolls',
+      'Baked snacks & pastries', 'Flours', 'Legumes', 'Soy products',
+      'Meat alternatives',
+      'Milk', 'Concentrated & flavoured milks',
+      'Yogurt', 'Aged cheese', 'Fresh cheese', 'Processed cheese',
       'Fermented dairy', 'Frozen dairy', 'Cream & butter',
-      'Sugar & sweeteners', 'Candy & desserts', 'Jams & preserves',
+      'Sugar & sweeteners', 'Sugar substitutes',
+      'Candy & desserts', 'Jams & preserves',
       'Alcoholic beverages', 'Soft drinks', 'Juices',
       'Prepared mixes', 'Processed meat',
       'Noodle & rice alternatives',  // konjac/processed; not whole30
     ],
+    excludedContains: ['gluten', 'soy', 'peanut', 'dairy'],
+    excludedIngredients: PALEO_EXCLUDED_INGREDIENTS,
+    allowedIngredients: PALEO_ALLOWED,
+    ingredientSummary: PALEO_SUMMARY,
   },
   lowfodmap: {
     key: 'lowfodmap',
     label: 'Low FODMAP',
+    /* The main FODMAP sources are single foods in mixed categories (onion
+     * and garlic sit in "Other vegetables" beside carrots), so this diet is
+     * judged only where the ingredients are known. */
+    needsIngredientList: true,
     excludedCategories: [
       'Legumes', 'Soy products',
-      'Milk', 'Yogurt',
-      'Sugar & sweeteners', 'Jams & preserves',
+      'Milk', 'Concentrated & flavoured milks', 'Yogurt',
+      'Sugar & sweeteners', 'Sugar substitutes', 'Jams & preserves',
       'Dried fruits',
     ],
+    // Wheat, rye and barley foods are the ones marked as containing gluten.
+    excludedContains: ['gluten', 'honey'],
+    excludedIngredients: [
+      'onion', 'onion-red', 'shallot', 'leek', 'garlic',
+      'onion-powder', 'garlic-powder', 'onion-salt', 'garlic-salt', 'french-onion-soup',
+      'cauliflower', 'asparagus', 'artichoke', 'snap-peas', 'snow-peas',
+      'mushroom-white', 'mushroom-portobello', 'mushroom-cremini', 'mushroom-shiitake', 'mushroom-porcini',
+      'apple', 'apple-granny-smith', 'apple-fuji', 'apple-gala', 'apple-honeycrisp', 'apple-pink-lady',
+      'applesauce-unsweetened', 'apple-juice',
+      'pear', 'pear-bartlett', 'pear-bosc', 'pear-asian',
+      'mango', 'watermelon', 'watermelon-yellow', 'cherry', 'cherry-bing', 'cherry-sour',
+      'peach', 'nectarine', 'plum', 'plum-damson', 'apricot-fresh', 'fig-fresh', 'blackberry',
+      'cashew', 'cashew-butter', 'cashew-milk', 'pistachio', 'pistachio-paste',
+    ],
+    ingredientSummary: 'onion, shallot, leek and garlic (with their powders and salts), wheat, rye and barley '
+      + '(anything with gluten), honey, apples, pears, mango, watermelon, cherries, stone fruit, figs, '
+      + 'blackberries, cauliflower, asparagus, artichoke, snap and snow peas, most mushrooms, '
+      + 'cashews and pistachios',
   },
   high_protein: {
     key: 'high_protein',
     label: 'High protein',
-    // ≥15 g protein per 100g of meal-aggregate. Aggregates are equal-
-    // weighted means of constituent category averages, so this lands the
-    // bar at "meal centered on at least one substantive protein source".
-    nutrientMin: { protein: 15 },
+    // Per serving, the same test as the high-protein tag.
+    tag: 'high-protein',
   },
 };
 
 export const DIET_KEYS = Object.keys(DIETS);
 
 export const NUTRIENT_FIELDS = [
-  'calories', 'carbs', 'protein', 'fiber', 'fat', 'sodium', 'sugar', 'saturated_fat',
+  'calories', 'carbs',
+  // Derived, not stored: carbs − fiber − non_impact_carbs (see deriveNutrients
+  // below). Listed here so it surfaces everywhere the stored nutrients do
+  // (axis picker, table, detail panel, thresholds, score weights).
+  'net_carbs',
+  'protein', 'fiber', 'fat', 'sodium', 'sugar', 'saturated_fat',
   // Batch 5: iron added as a first-class nutrient field. Stored in mg per
-  // 100g; surfaces everywhere the other nutrients do (axis picker, table,
-  // detail panel, thresholds, score weights). Backfilled from USDA-aligned
-  // category defaults via scripts/backfill_iron.py.
+  // 100g. Most values are category defaults, not per-food measurements.
   'iron',
 ];
+
+/* Nutrients computed at load time from stored fields. Never written to the
+ * JSON files and never required by the validators. */
+export const DERIVED_NUTRIENT_FIELDS = ['net_carbs'];
+
+/* Fill in the derived nutrients on one ingredient (mutates and returns it).
+ *
+ * net_carbs = carbs − fiber − non_impact_carbs, floored at zero.
+ * `non_impact_carbs` is an optional per-100g field for carbohydrate that is
+ * counted in `carbs` but, by the usual low-carb convention, not in net carbs:
+ * erythritol and allulose in full, other sugar alcohols in part. "Net carbs"
+ * is a convention, not a regulated term; this is the one place it is defined.
+ *
+ * main.js calls this for every ingredient before the dataset ranges are
+ * computed. Aggregates (categories, meals) get net_carbs through the same
+ * NUTRIENT_FIELDS loops as every other nutrient. */
+export function deriveNutrients(ingredient) {
+  if (!ingredient) return ingredient;
+  const carbs = +ingredient.carbs || 0;
+  const fiber = +ingredient.fiber || 0;
+  const nonImpact = +ingredient.non_impact_carbs || 0;
+  ingredient.net_carbs = Math.max(0, carbs - fiber - nonImpact);
+  return ingredient;
+}
+
+/* Optional nutrients: known for only part of the dataset (loaded from
+ * src/data/micronutrients.json, each value with its USDA record id). They are
+ * shown where a total is useful (detail panel, built meals, the day plan) and
+ * always with how many items the figure covers. They are NOT in
+ * NUTRIENT_FIELDS: axes, sliders and scores need a value for every item. */
+export const OPTIONAL_NUTRIENT_FIELDS = ['potassium', 'magnesium'];
+export const OPTIONAL_NUTRIENT_META = {
+  potassium: { label: 'Potassium', unit: 'mg', format: v => `${Math.round(v)} mg` },
+  magnesium: { label: 'Magnesium', unit: 'mg', format: v => `${Math.round(v)} mg` },
+};
 
 /* Per-nutrient display metadata: label for UI, unit, and a tick/cell formatter.
  * Anywhere a nutrient appears in the UI (axis tick labels, axis-picker, table
@@ -492,6 +675,7 @@ function formatIron(v) {
 export const NUTRIENT_META = {
   calories:      { label: 'Calories', unit: 'kcal', unitLong: 'kcal per 100g', format: v => `${Math.round(v)} kcal` },
   carbs:         { label: 'Carbs',    unit: 'g',    unitLong: 'g per 100g',    format: formatGrams },
+  net_carbs:     { label: 'Net carbs', unit: 'g',   unitLong: 'g per 100g',    format: formatGrams },
   protein:       { label: 'Protein',  unit: 'g',    unitLong: 'g per 100g',    format: formatGrams },
   fiber:         { label: 'Fiber',    unit: 'g',    unitLong: 'g per 100g',    format: formatGrams },
   fat:           { label: 'Fat',      unit: 'g',    unitLong: 'g per 100g',    format: formatGrams },
@@ -509,6 +693,7 @@ export const NUTRIENT_META = {
 export const NUTRIENT_DEFAULTS = {
   calories:      { direction: 'min', orientation: 'descending' },
   carbs:         { direction: 'min', orientation: 'descending' },
+  net_carbs:     { direction: 'min', orientation: 'descending' },
   protein:       { direction: 'max', orientation: 'ascending'  },
   fiber:         { direction: 'max', orientation: 'ascending'  },
   fat:           { direction: 'min', orientation: 'descending' },
@@ -523,7 +708,7 @@ export const NUTRIENT_DEFAULTS = {
 const REQUIRED_FIELDS = [
   'id', 'name', 'category', 'subcategory', 'food_group',
   'contains', 'group_weights', 'examples',
-  ...NUTRIENT_FIELDS,
+  ...NUTRIENT_FIELDS.filter(field => !DERIVED_NUTRIENT_FIELDS.includes(field)),
   'notes',
 ];
 

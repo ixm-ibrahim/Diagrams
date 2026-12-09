@@ -1,0 +1,212 @@
+{
+  "id": "920-verified-sources",
+  "description": "Rows that were checked against a USDA FoodData Central record and hold exactly that record's figures (every stored nutrient equal to the record's at the row's own rounding) now say so: the record id is written as their source. No value changes. Rows that differ from the record they were compared with in any stored nutrient are left without a source.",
+  "ingredients": {
+    "set": {
+      "gouda": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171241
+        }
+      },
+      "brie": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172177
+        }
+      },
+      "camembert": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172178
+        }
+      },
+      "colby": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173416
+        }
+      },
+      "fontina": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170843
+        }
+      },
+      "hazelnut": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170581
+        }
+      },
+      "brazil-nut": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170569
+        }
+      },
+      "cashew": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170162
+        }
+      },
+      "pine-nut": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170591
+        }
+      },
+      "sunflower-seed": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170562
+        }
+      },
+      "sesame-seed": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170150
+        }
+      },
+      "peanut": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172430
+        }
+      },
+      "coconut-shredded": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170170
+        }
+      },
+      "cucumber": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168409
+        }
+      },
+      "celery": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169988
+        }
+      },
+      "asparagus": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168389
+        }
+      },
+      "bell-pepper-green": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170427
+        }
+      },
+      "tomato": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170457
+        }
+      },
+      "mushroom-white": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169251
+        }
+      },
+      "romaine-lettuce": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169247
+        }
+      },
+      "eggplant": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169228
+        }
+      },
+      "brussels-sprouts": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170383
+        }
+      },
+      "olives-green": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169096
+        }
+      },
+      "radish": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169276
+        }
+      },
+      "arugula": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169387
+        }
+      },
+      "iceberg-lettuce": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169248
+        }
+      },
+      "jalapeno": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168576
+        }
+      },
+      "bok-choy": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170390
+        }
+      },
+      "blackberry": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173946
+        }
+      },
+      "blueberry": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171711
+        }
+      },
+      "soy-sauce": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174277
+        }
+      },
+      "tamari": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174278
+        }
+      },
+      "fish-sauce": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174531
+        }
+      },
+      "sauerkraut": {
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169279
+        }
+      }
+    }
+  }
+}

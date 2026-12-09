@@ -1,0 +1,87 @@
+/* Guided tour (src/ui/tutorial.js): rules added on top of the tour block in
+ * components.css, two for panels that can open over the tour (the shortcut
+ * help, the Keto settings), and one for the color guide (src/ui/legend.js).
+ * Loaded after components.css and the other area sheets, so a rule here
+ * wins over one of theirs. */
+
+/* The toasts are centered with left: 50%, which leaves a shrink-to-fit box
+ * only the right half of the screen to size itself in: on a phone a short
+ * sentence wrapped into three lines. Sizing to the content (still capped by
+ * max-width) gives it the whole width to work with. */
+.tutorial-toast {
+  width: max-content;
+}
+
+/* The note shown once the tour has gone. The tour's own toast sits at the
+ * top of the screen; this one would then cover the header controls the user
+ * reaches for next, so it sits low instead, just above the corner pills. */
+.tutorial-toast.tutorial-toast-after {
+  top: auto;
+  bottom: calc(var(--space-7) + var(--space-4) + env(safe-area-inset-bottom));
+  max-width: min(460px, calc(100vw - 2 * var(--space-4)));
+  font-family: var(--font-family);
+  text-align: center;
+}
+
+/* A long step must not push Back and Next off the bottom of a short window:
+ * the card scrolls instead. (components.css does this for phones only.) */
+.tutorial-card {
+  max-height: calc(100vh - 2 * var(--space-3));
+  overflow-y: auto;
+}
+
+/* The keyboard-shortcut help (src/ui/shortcuts.js) can be opened while the
+ * tour is up, and the tour's last step suggests it. Left at the ordinary
+ * modal level it would open underneath the tour's dim layer (z-index 5000
+ * in components.css), where it can be neither read nor clicked. */
+.shortcut-help {
+  z-index: 5001;
+}
+
+/* The same for the Keto settings (src/ui/keto-view.js): the tour points at
+ * the ▾ that opens them, and the panel drops down right where the card of
+ * that step sits. Raised only while the tour is on the page; outside it the
+ * panel keeps its ordinary level. */
+body:has(> .tutorial) .keto-settings {
+  z-index: 5001;
+}
+
+/* And for the ⋯ menu with its import dialog (src/ui/config-menu.js). An
+ * import made during the tour is kept when the tour ends, so both have to be
+ * readable and clickable above the tour's dim layer and its card. */
+body:has(> .tutorial) .config-menu,
+body:has(> .tutorial) .config-modal {
+  z-index: 5001;
+}
+
+/* Color guide in Score mode while no slider has been moved: the dots are not
+ * colored by the gradient then, so its bar is drained of color instead of
+ * standing there as if it applied. The labels stay readable; the note under
+ * them says what to do. */
+.legend-gradient.is-idle {
+  filter: grayscale(1);
+  opacity: 0.55;
+}
+
+@media (max-width: 1150px) {
+  .tutorial-actions .btn { min-height: 44px; }
+
+  /* The card header and the collapsed bar stay compact. An invisible margin
+   * around each of their small controls brings the touch area up to 44 px
+   * without making the control itself any bigger. */
+  .tutorial-skip-x.is-hide,
+  .tutorial-collapsed-next,
+  .tutorial-collapsed-expand {
+    position: relative;
+  }
+  .tutorial-skip-x.is-hide::after,
+  .tutorial-collapsed-next::after,
+  .tutorial-collapsed-expand::after {
+    content: '';
+    position: absolute;
+    inset: -4px;
+  }
+  .tutorial-skip-x.is-hide::after {
+    inset: -8px -4px;
+  }
+}

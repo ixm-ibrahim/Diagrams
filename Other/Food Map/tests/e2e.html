@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Food Map — end-to-end tests</title>
+  <style>
+    body { font: 13px/1.5 ui-monospace, Consolas, monospace; margin: 16px; }
+    pre { white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <!-- Whole-app tests: each test opens the real app in an iframe (see
+       lib/app-driver.js), changes its state or clicks its controls, and
+       checks what the app shows.
+       Run with:  python -X utf8 tools/run_tests.py e2e -->
+  <h1>Food Map — end-to-end tests</h1>
+  <pre id="log"></pre>
+  <script type="module">
+    import { runSuite } from './lib/harness.js';
+    runSuite('e2e', { defaultTimeout: 120000 });
+  </script>
+</body>
+</html>

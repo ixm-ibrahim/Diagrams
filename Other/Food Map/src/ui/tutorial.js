@@ -1,57 +1,131 @@
-/* First-run guided tour.
+/* Guided tour.
  *
- * Nine steps walk a new user through the top-level concept and the
- * highest-leverage controls. After each step the user can hit Next,
- * Back, or Skip.
+ * A short walk through the app: what it is for, the 3D map, the level and
+ * unit switches, the filters, the axes, the color guide, the table and two
+ * "try it" flows. A step can carry a checklist of things to try; Next, Back
+ * and Skip work whether or not the checklist is done.
  *
- * First-time detection (Batch 9.1):
- *   - localStorage key `foodMap.tutorialSeen` set to "1" means the
- *     tour was completed or dismissed. maybeAutoStart() checks this
- *     and bails when set.
- *   - Existing users (anyone with a persisted `foodMap.state.v1`
- *     config blob from a prior session) are GRANDFATHERED IN: the
- *     tour silently marks itself seen on first boot so it never
- *     ambushes them.
- *   - The ⋯ config menu's "Reset to defaults" clears the seen flag
- *     (and the persisted config) before reloading the page, so the
- *     tour auto-fires again on the next load. Its "Show tutorial"
- *     entry and any other in-app caller can dispatch the
- *     `food-map:start-tutorial` CustomEvent to re-run mid-session;
- *     start() ignores the seen flag.
+ * The tour is a sandbox. Its slides switch views, clear filters and open
+ * panels so that each demonstration starts from a known scene, and they ask
+ * the user to change things as well. None of that may outlive the tour:
+ *   - start() records the user's setup: the saved state (core/persistence.js)
+ *     plus the few unsaved slices the slides overwrite;
+ *   - end() puts it back, whichever way the tour ends;
+ *   - while the tour is open, the copy saved in the browser and the URL hash
+ *     are held at that setup, so a page closed, reloaded or discarded
+ *     mid-tour comes back the way the user left it, not the way the tour did.
+ * What the user made during the tour (meals, the day plan, typed targets and
+ * carb limits) is not rolled back, and neither are the theme, the dietary
+ * restrictions or what an import replaced: no slide touches those.
  *
- * Spotlight strategy: four absolutely-positioned dim panels sit
- * around the target's bounding rect, leaving the target itself
- * fully visible AND fully interactive (clicks pass through the
- * gap to the real element). A pulsing ring traces the target.
- * A tooltip card auto-positions below the target with viewport
- * fallback to above / side / centered.
+ * When it runs:
+ *   - localStorage `foodMap.tutorialSeen` = "1" means the tour was finished
+ *     or dismissed; maybeAutoStart() then does nothing.
+ *   - A browser that already holds saved settings (`foodMap.state.v1`)
+ *     belongs to a returning user, who is not ambushed: the tour marks itself
+ *     seen instead of starting.
+ *   - "Reset settings" in the ⋯ menu clears both, so the tour runs again on
+ *     the next load.
+ *   - startTutorial(), or a `food-map:start-tutorial` event on document,
+ *     starts it at any time, seen or not.
  *
- * Batch 9 additions:
- *   - Per-slide `callouts`: small pulsing dots anchored to either a
- *     DOM selector or one of the three 3D axis-name sprites. 3D
- *     anchors are re-projected on every animation frame so they
- *     track the sprite as the camera rotates.
- *   - Per-slide `sectionStates`: programmatic open/close of the axes
- *     panel and color guide so they're only visible on their slides.
- *   - Per-slide `canvasInteractive`: when true, the dim panels are
- *     pointer-events: none so dot clicks pass through to picking.
+ * Spotlight: four dim panels surround the target's rectangle and leave the
+ * target itself visible and clickable; a pulsing ring traces it; the card
+ * sits beside it, or in a corner when it would cover what the step needs.
+ * A checklist step can point a pulsing dot at a DOM element or at one of
+ * the 3D axis names, which is re-projected every frame so the dot follows
+ * the camera.
  */
 
 import { worldToClient } from '../scene/pointer-math.js';
+/* A namespace import because savePersisted and USER_DATA_KEYS are not among
+ * the names the other modules are promised: looked up when they are needed,
+ * a missing one costs a safeguard instead of failing the whole page at load. */
+import * as persistence from '../core/persistence.js';
+import { isTypingTarget } from './shortcuts.js';
+
+const { PERSISTABLE_KEYS, snapshotPersistable, applySnapshot } = persistence;
 
 const LS_KEY = 'foodMap.tutorialSeen';
 
 const RING_PADDING = 6;
 const CARD_GAP     = 14;
 const VIEWPORT_PAD = 12;
-const MOBILE_BP    = 768;
+const MOBILE_BP    = 1150;
 
-/* A "smart" indicator point for a collapsible corner panel (color guide,
- * axes, active filters). While the panel is expanded its inner control
- * exists, so the dot points at that; once the panel is collapsed to a pill
- * the inner control is gone from the DOM, so the dot points at the expand
- * button instead — telling the user to open the panel first. Re-evaluated
- * every frame by positionCallouts(), so it hops as the panel opens/closes. */
+/* What the user made or typed in, rather than how the app is set up: the
+ * meals and the day plan, and the numbers entered as targets and carb
+ * limits. The tour never writes these, so whatever changes in them while it
+ * is open is the user's own work and is not rolled back with the rest.
+ * The theme and the dietary restrictions are kept for the same reason: no
+ * slide touches them, so a change made during the tour can only be the
+ * user's own. A restriction switched off again behind their back would
+ * bring back exactly the foods they meant to hide. */
+const KEPT_KEYS = [
+  ...(persistence.USER_DATA_KEYS || ['userMeals', 'dayPlan']),
+  'dayTargets', 'ketoSettings', 'theme', 'restrictions',
+];
+
+/* Raised by the ⋯ menu's "Import (replace everything)" (ui/config-menu.js)
+ * with the keys it changed. Named here rather than imported: the menu
+ * imports this module. */
+const SETTINGS_REPLACED_EVENT = 'food-map:settings-replaced';
+
+/* Slices the slides overwrite that are not, or have not always been, among
+ * the saved keys: the flows clear the selection and any remix draft, and the
+ * table step asks for a sort. They go back with the saved ones. */
+const SESSION_KEYS = ['selectedIngredientId', 'mealDraft', 'tableSort'];
+
+/* A subscriber may answer one restored slice by moving another (a unit
+ * switch swaps the axes, a level change clears the selection, entering Score
+ * mode opens the color guide), so one pass is not always enough. The cap only
+ * stops two such reactions from fighting forever. */
+const RESTORE_PASSES = 4;
+
+/* Has to land after the app's own debounced save (300 ms after a change),
+ * which would otherwise leave the tour's state as the saved copy. */
+const GUARD_SAVE_MS = 400;
+
+/* Things that close themselves on Escape. While one is showing, the key is
+ * theirs and must not also end the tour. */
+const ESCAPE_LAYERS = [
+  '[role="menu"]', '[role="dialog"]', '[role="alertdialog"]', '[aria-modal="true"]',
+  '.axis-picker', '.pick-menu', '.zoom-anchor-menu', '.config-modal', '.shortcut-help',
+  '.profile-dropdown-panel',
+].join(', ');
+
+/* The ones among them that cover the whole page while they are open. */
+const APP_MODALS = '[aria-modal="true"], .config-modal, .shortcut-help';
+
+/* Where a key belongs to whatever it was pressed inside. Besides the layers
+ * above this takes in the error notice, which answers Escape only while the
+ * focus is in it: an Escape pressed anywhere else does not close it, so it
+ * is no reason for that Escape to spare the tour. */
+const KEY_OWNERS = `${ESCAPE_LAYERS}, .runtime-notice`;
+
+/* Widgets that move through their own items with the arrow keys. */
+const ARROW_KEY_WIDGETS =
+  '[role="tablist"], [role="menu"], [role="menubar"], [role="listbox"], ' +
+  '[role="radiogroup"], [role="tree"], [role="grid"], [role="toolbar"]';
+
+/* Inputs that are pressed, not typed into. Ticking a row of the color guide
+ * or of the ingredient list (both are steps of the tour) leaves the focus on
+ * a checkbox, and the tour's keys should go on working from there. A radio is
+ * left out on purpose: the arrow keys move between the radios of its group. */
+const PRESS_ONLY_INPUTS = new Set(['checkbox', 'button', 'submit', 'reset', 'image']);
+
+/* True when a key pressed on `target` is input for that control and must be
+ * left to it. */
+function takesTypedKeys(target) {
+  if (!isTypingTarget(target)) return false;
+  return !(target.tagName === 'INPUT' && PRESS_ONLY_INPUTS.has(target.type));
+}
+
+/* Where a checklist step points for a control inside a collapsible corner
+ * panel (color guide, axes). While the panel is open the control exists, so
+ * the dot sits on it; collapsed to a pill, the control is gone from the DOM,
+ * so the dot sits on the pill and tells the user to open the panel first.
+ * Read again every frame, so the dot hops as the panel opens or closes. */
 function cornerTaskPoint(panelSel, expandSel, innerSel) {
   return () => {
     if (document.querySelector(innerSel)) return { dom: innerSel };
@@ -60,14 +134,38 @@ function cornerTaskPoint(panelSel, expandSel, innerSel) {
   };
 }
 
+/* The same idea for a control inside a collapsible section of the left rail:
+ * the section's header until the section is open, then the control. */
+function railSectionPoint(sectionSel, innerSel) {
+  return () => (document.querySelector(sectionSel)?.dataset.collapsed === 'true'
+    ? { dom: `${sectionSel} .rail-section-toggle` }
+    : { dom: innerSel });
+}
+
+/* One tour per page. mountTutorial() registers it here so that a caller with
+ * no reference to it (a menu item, a help link) can still start it. */
+let mountedTour = null;
+
+/** Start the tour. Returns false when it is not mounted yet or is already open. */
+export function startTutorial() {
+  return mountedTour ? mountedTour.start() : false;
+}
+
+/** True while the tour is on screen. */
+export function isTutorialOpen() {
+  return mountedTour ? mountedTour.isOpen() : false;
+}
+
 export function mountTutorial({
   state,
-  /* Optional refs for 3D-anchored callouts. Each is a getter so the
-   * tutorial doesn't capture stale handles when the scene rebuilds. */
+  /* Getters rather than handles: the scene replaces its camera and its axis
+   * sprites when it rebuilds. */
   getCamera = null,
   getCanvas = null,
   getAxisNameSprites = null,
-  /* Round 3: clean-slate helpers for the guided use-case flows. */
+  /* Supplied by the app for the "try it" flows, which need a scene with no
+   * leftover filter in the way and, for one of them, an ingredient list with
+   * nothing checked. */
   getAllIngredientIds = () => [],
   resetScene = () => {},
 } = {}) {
@@ -78,7 +176,6 @@ export function mountTutorial({
   let calloutEls = [];   // reusable pool of indicator-dot DOM nodes
   let currentPoint = null; // active indicator source (spec | fn | array), resolved per frame
   let onResize = null;
-  let savedRailOpen = null;
   /* Mobile: the × collapses the tour to a slim bar (header + the current
    * step's instruction) instead of ending it — the full card eats most of
    * a phone screen, so the user needs a way to tuck it aside and actually
@@ -86,17 +183,26 @@ export function mountTutorial({
    * ends the tour. The bar auto-advances its step text as checklist tasks
    * complete and surfaces a Next button once the slide is done. */
   let collapsed = false;
-  /* Batch 5: per-slide interactive checklist. A slide may declare `tasks`
-   * (1–3 actions). They gate sequentially — only the first not-yet-done task
-   * is "active" and shows an on-screen indicator; later ones stay locked
-   * (greyed) until the ones before them complete. Completion is detected two
-   * ways: a state-slice predicate (`watch`+`equals`) / change (`changed`), or a
-   * DOM event (`dom`) for actions that fire no state change (Fit visible,
-   * orbit/zoom, axis snap, the table Columns menu). */
+  /* Per-slide checklist. A slide may declare `tasks` (1–3 actions). They
+   * gate sequentially — only the first not-yet-done task is "active" and
+   * shows an on-screen indicator; later ones stay locked (greyed) until the
+   * ones before them complete. Completion is detected two ways: a state-slice
+   * predicate (`watch`+`equals`) / change (`changed`), or a DOM event (`dom`)
+   * on a control, for actions whose state change is not one a task can watch
+   * (Zoom to fit, turning and zooming the map, the table's Columns menu, the
+   * AND / OR switch of the ingredient filter). */
   let taskDone = [];          // bool per task on the current slide
   let taskBaselines = [];     // snapshot for `changed` tasks (slide-entry value)
   let taskStateUnsubs = [];   // global state subscriptions (set up in start)
   let taskDomCleanup = [];    // per-slide DOM listener removers
+  /* The user's setup while a tour is open (see recordSetup); null otherwise. */
+  let setup = null;
+  let guardUnsubs = [];
+  let guardTimer = 0;
+  /* True only on the slide where the tour itself has unchecked every
+   * ingredient (see watchEmptyViewDialog). */
+  let tourEmptiedView = false;
+  let emptyDialogWatch = null;
 
   function maybeAutoStart() {
     const seen = safeRead(LS_KEY) === '1';
@@ -123,31 +229,36 @@ export function mountTutorial({
   }
 
   function start() {
-    if (root) return; // already open
+    if (root) return false; // already open
     stepIdx = 0;
     collapsed = false;
+    // Before the first slide: rendering it already closes panels.
+    recordSetup();
+    watchEmptyViewDialog();
     steps = buildSteps();
     buildDom();
-    if (state && isMobile()) {
-      savedRailOpen = state.get('leftRailOpen');
-    }
     wireTaskStateWatchers();
     renderStep();
     /* A persistent rAF loop keeps the spotlight ring, dim panels, card, and
      * indicator dots aligned with their targets EVERY frame. The bottom-right
      * Axes / Color-guide panels reflow when one collapses, the left rail and
      * table appear/disappear, the camera orbits — a one-shot measurement goes
-     * stale immediately (the slide-5 misalignment). Re-measuring per frame is
-     * cheap while a modal tour is up and self-corrects against any layout. */
+     * stale immediately. Re-measuring per frame is cheap while a modal tour
+     * is up and self-corrects against any layout. */
     startLiveLoop();
     onResize = () => scheduleReposition();
     window.addEventListener('resize', onResize);
     window.addEventListener('scroll', onResize, true);
-    document.addEventListener('keydown', onKey, true);
+    /* On window, capture phase: ahead of every other key listener on the
+     * page. onKey decides whether a key belongs to something else by looking
+     * at what is open, so it has to look before that something closes itself
+     * on the same key press. */
+    window.addEventListener('keydown', onKey, true);
     // Mobile: fade the card whenever the user reaches past it to touch the
     // app (orbit/pinch the map, drag a slider, etc.) so the live result is
     // visible under the instructions. See onGlobalPointerDown.
     document.addEventListener('pointerdown', onGlobalPointerDown, true);
+    return true;
   }
 
   /* While the expanded card is up on a phone, the moment the user starts a
@@ -180,35 +291,314 @@ export function mountTutorial({
       window.removeEventListener('scroll', onResize, true);
       onResize = null;
     }
-    document.removeEventListener('keydown', onKey, true);
+    window.removeEventListener('keydown', onKey, true);
     document.removeEventListener('pointerdown', onGlobalPointerDown, true);
     document.body.classList.remove('tutorial-target-in-header');
     stopLiveLoop();
     calloutEls = [];
     currentPoint = null;
-    // Batch 5: tear down checklist watchers + per-slide DOM listeners.
     for (const un of taskStateUnsubs) { try { un(); } catch {} }
     taskStateUnsubs = [];
     teardownTaskDom();
     taskDone = [];
     taskBaselines = [];
+    tourEmptiedView = false;
+    if (emptyDialogWatch) {
+      emptyDialogWatch.disconnect();
+      emptyDialogWatch = null;
+    }
     root.classList.add('is-leaving');
     const node = root;
     root = null;
     setTimeout(() => { try { node.remove(); } catch {} }, 180);
-    // Restore left rail on mobile if we opened it for a step.
-    if (state && isMobile() && savedRailOpen === false) {
-      state.set({ leftRailOpen: false });
+    // Last, with the checklist watchers already gone: putting the setup back
+    // changes most of the slices they listen to.
+    const restrictionsAtStart = setup ? setup.restrictions : undefined;
+    const imported = setup ? setup.imported : false;
+    if (putSetupBack()) {
+      const restrictionsKept = state && restrictionsAtStart !== undefined
+        && JSON.stringify(state.get('restrictions')) !== restrictionsAtStart;
+      announceRestored({ restrictionsKept, imported });
     }
-    savedRailOpen = null;
   }
 
+  /* The app answers a view that its filters have emptied with a "nothing
+   * matches" dialog that waits for an OK. On the slide where the tour itself
+   * unchecks every ingredient, and says so on its card, that dialog would sit
+   * in the middle of the map asking the user to confirm something they did
+   * not do. It is answered for them, but only while the list is still the way
+   * the tour left it: once they have checked something, an empty view is
+   * their own result and the dialog is theirs to read. */
+  function watchEmptyViewDialog() {
+    const dialog = document.getElementById('empty-filter');
+    if (!dialog || !state || typeof MutationObserver !== 'function') return;
+    emptyDialogWatch = new MutationObserver(() => {
+      if (!tourEmptiedView || dialog.hidden) return;
+      const unchecked = ((state.get('ingredientFilter') || {}).excludedIds || []).length;
+      if (unchecked < getAllIngredientIds().length) return;
+      const ok = dialog.querySelector('.empty-filter-ok');
+      if (ok) ok.click();
+    });
+    emptyDialogWatch.observe(dialog, { attributes: true, attributeFilter: ['hidden'] });
+  }
+
+  /* ---- The user's setup: recorded at start, put back at end ---- */
+
+  function recordSetup() {
+    if (!state) return;
+    const snapshot = snapshotPersistable(state) || {};
+    const keys = PERSISTABLE_KEYS.filter(key => !KEPT_KEYS.includes(key));
+    for (const key of SESSION_KEYS) {
+      if (!keys.includes(key)) keys.push(key);
+    }
+    const values = {};
+    const json = {};
+    for (const key of keys) {
+      // The snapshot leaves an unset slice out. It is recorded as unset, so
+      // that it is cleared again if something sets it during the tour.
+      values[key] = key in snapshot ? snapshot[key] : state.get(key);
+      json[key] = JSON.stringify(values[key]);
+    }
+    const header = document.querySelector('.app-header');
+    const search = ingredientSearchBox();
+    setup = {
+      keys, values, json,
+      version: snapshot.version,
+      hash: window.location.hash,
+      headerScroll: header ? header.scrollLeft : 0,
+      railSections: Array.from(document.querySelectorAll('.left-rail .rail-section'))
+        .map(section => ({ section, collapsed: section.dataset.collapsed === 'true' })),
+      ingredientSearch: search ? search.value : '',
+      restrictions: JSON.stringify(state.get('restrictions')),
+      imported: false,
+    };
+    for (const key of PERSISTABLE_KEYS) {
+      guardUnsubs.push(state.subscribe(s => s[key], scheduleGuardSave));
+    }
+    window.addEventListener('pagehide', saveSetup);
+    document.addEventListener(SETTINGS_REPLACED_EVENT, adoptReplacedSettings);
+  }
+
+  /* An import made while the tour is open is the user's own act: what it
+   * changed becomes part of the setup the tour puts back, instead of being
+   * undone with the tour's changes. */
+  function adoptReplacedSettings(ev) {
+    if (!setup || !state) return;
+    const keys = ev && ev.detail && Array.isArray(ev.detail.keys) ? ev.detail.keys : [];
+    for (const key of keys) {
+      if (!setup.keys.includes(key)) continue;
+      setup.values[key] = state.get(key);
+      setup.json[key] = JSON.stringify(setup.values[key]);
+    }
+    setup.imported = true;
+    scheduleGuardSave();
+  }
+
+  /* The recorded value of one slice. State slices are replaced, not edited
+   * in place, so the recorded object is normally still intact; the JSON copy
+   * stands in for one that was edited after all. */
+  function recorded(key) {
+    const value = setup.values[key];
+    const json = setup.json[key];
+    if (JSON.stringify(value) === json) return value;
+    return json === undefined ? undefined : JSON.parse(json);
+  }
+
+  function driftedSlices() {
+    const patch = {};
+    for (const key of setup.keys) {
+      if (JSON.stringify(state.get(key)) !== setup.json[key]) patch[key] = recorded(key);
+    }
+    return patch;
+  }
+
+  /* Returns true when anything had to be put back. */
+  function restoreSetup() {
+    let restored = false;
+    for (let pass = 0; pass < RESTORE_PASSES; pass++) {
+      const patch = driftedSlices();
+      if (Object.keys(patch).length === 0) return restored;
+      restored = true;
+      // applySnapshot carries the saved slices. Whatever still differs after
+      // it (the unsaved slices, and anything a subscriber moved while it
+      // reacted) is set directly on the passes that follow.
+      if (pass === 0) applySnapshot(state, { version: setup.version, ...patch });
+      else state.set(patch);
+    }
+    const left = Object.keys(driftedSlices());
+    if (left.length > 0) {
+      // eslint-disable-next-line no-console
+      console.warn('[food-map] tour: could not put back ' + left.join(', '));
+    }
+    return restored;
+  }
+
+  function putSetupBack() {
+    if (!setup) return false;
+    clearTimeout(guardTimer);
+    guardTimer = 0;
+    for (const off of guardUnsubs) off();
+    guardUnsubs = [];
+    window.removeEventListener('pagehide', saveSetup);
+    document.removeEventListener(SETTINGS_REPLACED_EVENT, adoptReplacedSettings);
+    try {
+      const restored = restoreSetup();
+      for (const { section, collapsed: was } of setup.railSections) {
+        if (section.isConnected) setSectionCollapsed(section, was);
+      }
+      const header = document.querySelector('.app-header');
+      if (header && header.scrollLeft !== setup.headerScroll) header.scrollLeft = setup.headerScroll;
+      /* One flow points at the ingredient list's search box. Whatever was
+       * typed there would go on narrowing that list after the tour; the list
+       * follows the box through its input event. */
+      const search = ingredientSearchBox();
+      if (search && search.value !== setup.ingredientSearch) {
+        search.value = setup.ingredientSearch;
+        search.dispatchEvent(new Event('input', { bubbles: true }));
+      }
+      return restored;
+    } finally {
+      setup = null;
+    }
+  }
+
+  function ingredientSearchBox() {
+    return document.querySelector('#section-ingredient .ingredient-filter-search');
+  }
+
+  /* The state as it will be once the tour has ended: the recorded setup laid
+   * over whatever else is live, so the user's meals and plan are read as they
+   * are now. */
+  function setupView() {
+    return {
+      get(key) {
+        if (key === undefined) {
+          const all = { ...state.get() };
+          for (const k of setup.keys) all[k] = recorded(k);
+          return all;
+        }
+        return Object.prototype.hasOwnProperty.call(setup.json, key) ? recorded(key) : state.get(key);
+      },
+    };
+  }
+
+  /* The app saves on every change, and while the tour is open what it saves
+   * is the tour's cleared filters and switched views. Writing the recorded
+   * setup over that keeps the saved copy the user's own, so a page closed,
+   * reloaded or discarded mid-tour reopens as they left it. */
+  function saveSetup() {
+    if (!setup) return;
+    keepHash();
+    if (typeof persistence.savePersisted !== 'function') return;
+    try {
+      // Weighed against the page's own record, so that a list or a restriction
+      // another tab saved a moment ago is merged in rather than written over.
+      persistence.savePersisted(setupView(), { syncWith: state });
+    } catch {
+      /* Only a safeguard: end() puts the setup back without it. */
+    }
+  }
+
+  function scheduleGuardSave() {
+    clearTimeout(guardTimer);
+    guardTimer = setTimeout(saveSetup, GUARD_SAVE_MS);
+  }
+
+  /* The app mirrors the nutrient ranges, the mode and the unit into the URL
+   * hash, and reads a hash back over the saved copy when the page is opened
+   * from a link, a bookmark or a typed address (not on a plain reload). Left
+   * alone, the address would describe the tour's ranges for as long as the
+   * tour is open: copied or bookmarked then, or the tab closed and its
+   * address opened again, it would bring the tour's ranges back. */
+  function keepHash() {
+    if (!setup || window.location.hash === setup.hash) return;
+    try {
+      history.replaceState(history.state, '',
+        window.location.pathname + window.location.search + setup.hash);
+    } catch {
+      /* A sandboxed page may refuse; the saved copy is still guarded. */
+    }
+  }
+
+  /* A rail section's open or closed state lives on its data-collapsed
+   * attribute (the rail's own "Collapse all" writes it the same way); the
+   * toggle's aria-expanded and chevron follow whoever writes it. */
+  function setSectionCollapsed(section, isCollapsed) {
+    if ((section.dataset.collapsed === 'true') === isCollapsed) return;
+    section.dataset.collapsed = String(isCollapsed);
+    const toggle  = section.querySelector('.rail-section-toggle');
+    const chevron = section.querySelector('.rail-section-chevron');
+    if (toggle)  toggle.setAttribute('aria-expanded', String(!isCollapsed));
+    if (chevron) chevron.textContent = isCollapsed ? '▸' : '▾';
+  }
+
+  /* ---- Keys ---- */
+
   function onKey(ev) {
-    if (!root) return;
-    if (ev.key === 'Escape')      { ev.preventDefault(); end(); }
-    else if (ev.key === 'ArrowRight') { ev.preventDefault(); next(); }
-    else if (ev.key === 'ArrowLeft')  { ev.preventDefault(); back(); }
-    else if (ev.key === 'Enter')      { ev.preventDefault(); next(); }
+    if (!root || ev.defaultPrevented) return;
+    // Combinations are the browser's: Alt+Left is "back", not "previous step".
+    if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    const target = ev.target;
+    /* The listener hears every key press on the page so that the keys work
+     * wherever the focus is, which also puts it in front of every control. A
+     * key meant for a text field, a select or a slider is left to it. */
+    if (takesTypedKeys(target)) return;
+    const within = (selector) => !!(target && typeof target.closest === 'function' && target.closest(selector));
+    // So is a key pressed inside an open menu, dialog or popup of the app's.
+    if (within(KEY_OWNERS) && !root.contains(target)) return;
+    /* A modal of the app's opens over the tour (the shortcut help, which the
+     * last step suggests, and the import dialog). Until it has closed, no key
+     * is meant for the tour underneath it. */
+    if (showing(APP_MODALS)) return;
+    switch (ev.key) {
+      case 'Escape':
+        if (escapeBelongsElsewhere()) return;
+        ev.preventDefault();
+        /* The key press stops here. Listeners further along clear the
+         * selection and close the phone's filter drawer on Escape, and by the
+         * time they ran, those would be the selection and the drawer that
+         * end() has just put back. */
+        ev.stopPropagation();
+        end();
+        break;
+      case 'ArrowRight':
+      case 'ArrowLeft':
+        // A held key repeats, and would run through the whole tour.
+        if (ev.repeat || within(ARROW_KEY_WIDGETS)) return;
+        ev.preventDefault();
+        if (ev.key === 'ArrowRight') next(); else back();
+        break;
+      case 'Enter':
+        // Enter presses whatever has the focus, the tour's own Back and Skip
+        // included. It only means "next" while nothing has.
+        if (ev.repeat || (target !== document.body && target !== document.documentElement)) return;
+        ev.preventDefault();
+        next();
+        break;
+      default:
+    }
+  }
+
+  /* Escape closes the topmost thing first. While the detail panel, the phone's
+   * filter drawer or a popup is open, the app closes that with the same key
+   * press, and the tour stays; only an Escape with nothing else to close ends
+   * it. */
+  function escapeBelongsElsewhere() {
+    if (state) {
+      if (state.get('selectedIngredientId') != null) return true;
+      if (isMobile() && state.get('leftRailOpen')) return true;
+    }
+    return showing(ESCAPE_LAYERS);
+  }
+
+  /* True while something that matches `selector`, other than the tour's own
+   * card, is on screen. A closed menu or dialog stays in the page, hidden, so
+   * being in the document is not enough. */
+  function showing(selector) {
+    for (const el of document.querySelectorAll(selector)) {
+      if (!root.contains(el) && el.getClientRects().length > 0) return true;
+    }
+    return false;
   }
 
   function next() {
@@ -239,19 +629,19 @@ export function mountTutorial({
     if (!root || !collapsed) return;
     collapsed = false;
     root.classList.remove('is-collapsed');
-    /* Do NOT call renderStep() here: that re-fires the slide's beforeShow
-     * (which resets the scene / filters) and re-inits the checklist back to
-     * task 1 — the "collapsing resets me to step 1" bug. The card DOM still
-     * holds the current slide (it was only CSS-hidden), so we just refresh
-     * the live bits (checklist UI + indicator) and re-measure the spotlight. */
+    /* Not renderStep(): that would run the slide's beforeShow again (which
+     * resets the scene and the filters) and start its checklist over, so
+     * tucking the card away and bringing it back would cost the user their
+     * progress on the slide. The card still holds the slide (it was only
+     * hidden by CSS); the checklist, the dot and the spotlight are refreshed. */
     renderTasksUI();
     updateTaskIndicator();
     scheduleReposition();
   }
 
-  /* The collapsed bar's Next: advance to the next slide AND expand it so
-   * the user reads the new slide's full card, mirroring "expand into the
-   * next slide" from the spec. On the last slide it finishes the tour. */
+  /* The collapsed bar's Next opens the next slide as a full card, because a
+   * new slide has to be read before it can be acted on. On the last slide it
+   * finishes the tour. */
   function collapsedNext() {
     if (stepIdx >= steps.length - 1) { end(); return; }
     collapsed = false;
@@ -319,10 +709,10 @@ export function mountTutorial({
     document.body.classList.toggle('tutorial-target-in-header', inHeader.length > 0);
     if (!inHeader.length) {
       /* No header control spotlighted on this slide. Return the strip to
-       * its start so controls a PREVIOUS header slide scrolled away come
-       * back — most importantly the 3D/Table toggle on the table slide,
-       * which slide 8 (camera/theme/settings) leaves scrolled off to the
-       * left, hidden under the sticky ☰ + title cluster. */
+       * its start so controls that an earlier header slide scrolled away
+       * come back — most importantly the 3D / Table toggle, which the table
+       * slide tells the user to use and which would otherwise sit under the
+       * sticky ☰ + title cluster. */
       if (headerEl.scrollLeft !== 0) headerEl.scrollLeft = 0;
       return;
     }
@@ -343,42 +733,78 @@ export function mountTutorial({
   }
 
   function buildSteps() {
-    /* sectionStates lets a slide declare which collapsible panels
-     * should be open / closed while it's visible. Panels not named are
-     * left alone. The defaults below close the axes panel and color
-     * guide so they're hidden until the user reaches the slide that
-     * actually explains them (Batch 9.4). */
+    /* `sectionStates` names the collapsible corner panels a slide wants open
+     * or closed; panels it does not name are left alone. The axes panel and
+     * the color guide stay closed until the slide that explains them, so
+     * they do not compete with the card. */
     const SECTIONS_DEFAULT = { axisControlsOpen: false, legendOpen: false };
 
-    /* Mobile uses touch gestures and a bottom sheet instead of a mouse and
-     * a docked right rail, so a handful of steps phrase their instructions
-     * differently. Evaluated once when the steps are built. */
+    /* The narrow layout has a ☰ drawer and a bottom sheet where the wide one
+     * has docked side panels; that follows the width. The gestures follow the
+     * pointer instead: a laptop window narrow enough for the drawer still has
+     * a mouse, and a tablet wide enough for the side panels has none. Both
+     * are read once, when the steps are built. */
     const mob = isMobile();
+    const touch = hasTouchPointer();
+    const panel = mob ? 'the ☰ panel' : 'the left panel';
+
+    /* Controls mounted by other parts of the app. A step only describes one
+     * that is on the page, so the text cannot run ahead of the build. */
+    const ketoSlot = document.getElementById('keto-view-slot');
+    const hasKetoView    = !!(ketoSlot && ketoSlot.childElementCount > 0);
+    const hasMealSources = !!railSectionTitled(/^meal sources\b/i);
+    const hasToday       = !!railSectionTitled(/^(today|day plan)\b/i);
+
+    const show3d = () => {
+      if (state && state.get('view') !== '3d') state.set({ view: '3d' });
+    };
+    /* For the slides that send the user to the left panel. A phone keeps it
+     * in a drawer that every slide starts by closing; on a desktop the user
+     * may have collapsed it before starting the tour again. */
+    const showLeftPanel = () => {
+      if (state && !state.get('leftRailOpen')) state.set({ leftRailOpen: true });
+    };
+    /* A flow starts from a scene with nothing left over from an earlier
+     * slide, with every rail section closed so the dot can point at the one
+     * section the flow uses, and with the rail itself on screen. */
+    const startFlow = () => {
+      resetScene();
+      collapseLeftRailSections();
+      show3d();
+      showLeftPanel();
+    };
 
     return [
       {
         target: null,
         title: 'Welcome to Food Map',
         body:
-          'Foods plotted in 3D, where position tells you about their nutrients. ' +
-          'The closer a sphere sits to the corner labeled "Best", the lower its ' +
-          'calories and carbs and the higher its protein — by default. You can ' +
-          'pick any nutrients you like for the three axes.',
-        tip: 'Use Next to walk through the basics. Skip ends the tour any time.',
+          'Food Map helps you find foods and meals by their nutrients, see the ' +
+          'net carbs in a serving and whether a food fits the way you eat, and ' +
+          (hasToday ? 'build meals and add up a day.' : 'build your own meals.'),
+        bullets: [
+          'Each food is a dot in a 3D space. Where it sits shows three ' +
+            'nutrients you choose, and the corner marked "Best" is where all ' +
+            'three are at their best.',
+        ],
+        tip: (touch ? 'Next' : 'Next, or the → key,') + ' walks through the ' +
+             'basics. The tour switches a few views and filters as it goes; ' +
+             'when it ends, however it ends, your own setup comes back.',
         sectionStates: SECTIONS_DEFAULT,
       },
       {
         target: '#canvas-container',
         title: 'The 3D map',
         body:
-          'Every sphere is one food. Color hints at the food group — red for ' +
-          'animal, green for plant, blue for dairy (other groups blend in). ' +
-          (mob
-            ? 'Drag with one finger to orbit, pinch to zoom. Tap a sphere to open ' +
-              'its full nutrient breakdown in the panel that slides up from the bottom.'
-            : 'Drag to orbit, scroll to zoom (pinch on a trackpad). Click a sphere ' +
-              'to open its full nutrient breakdown in the right panel.'),
-        tip: (mob ? 'Tap' : 'Click') + ' an axis label to swap which nutrient that axis represents.',
+          'Each dot is one food, category or meal, and its color shows the ' +
+          'kind of food. ' +
+          (touch
+            ? 'Drag with one finger to turn the map and pinch to zoom. Tap a dot'
+            : 'Drag to turn the map and scroll to zoom. Click a dot') +
+          ' to open its details in ' +
+          (mob ? 'the panel that slides up from the bottom' : 'the right panel') +
+          ': every nutrient, net carbs included.',
+        tip: (touch ? 'Tap' : 'Click') + ' an axis name to put a different nutrient on that axis.',
         prefer: 'center',
         // Card pinned out of the way so the whole map stays clickable.
         cardCorner: 'bottom-left',
@@ -388,110 +814,117 @@ export function mountTutorial({
         sectionStates: SECTIONS_DEFAULT,
         // The whole map is the target, so these gestures need no point dot —
         // the spotlight ring already frames where to act.
-        // Mobile zoom is a pinch (no 'wheel' event fires), so the separate
+        // A touch screen zooms with a pinch (no 'wheel' event fires), so the separate
         // scroll-to-zoom task can't settle there — fold it into the orbit
         // task and use touch verbs.
-        tasks: mob ? [
-          { label: 'Drag to orbit; pinch to zoom', dom: { event: 'pointerdown', sel: '#canvas-container' } },
-          { label: 'Tap a sphere to open its details', changed: s => s.selectedIngredientId },
+        tasks: touch ? [
+          { label: 'Drag to turn the map; pinch to zoom', dom: { event: 'pointerdown', sel: '#canvas-container' } },
+          { label: 'Tap a dot to open its details', changed: s => s.selectedIngredientId },
         ] : [
-          { label: 'Drag to orbit the map', dom: { event: 'pointerdown', sel: '#canvas-container' } },
+          { label: 'Drag to turn the map', dom: { event: 'pointerdown', sel: '#canvas-container' } },
           { label: 'Scroll to zoom in and out', dom: { event: 'wheel', sel: '#canvas-container' } },
-          { label: 'Click a sphere to open its details', changed: s => s.selectedIngredientId },
+          { label: 'Click a dot to open its details', changed: s => s.selectedIngredientId },
         ],
-        beforeShow: () => {
-          if (state && state.get('view') !== '3d') state.set({ view: '3d' });
-        },
+        beforeShow: show3d,
       },
       {
-        /* Spotlight spans BOTH the level toggle and the per-100g /
-         * per-serving toggle — they're separate controls but logically
-         * one decision ("what am I plotting and in what unit?"). */
-        target: ['#view-level', '#unit-toggle-slot'],
+        /* One spotlight over neighbouring controls: together they answer
+         * "what am I plotting, and in which unit?". The Keto view slot sits
+         * beside them and is skipped while it is empty. */
+        target: ['#view-level', '#unit-toggle-slot', '#keto-view-slot'],
         title: 'Ingredients, categories, meals',
         body:
-          'Look at individual ingredients, broader category groups (like ' +
-          '"fruits"), or whole meals. Each level plots the same nutrient space ' +
-          'at a different granularity, and every filter you set works at all ' +
-          'three levels.',
+          'Plot single ingredients, the average of a whole category such as ' +
+          '"Poultry", or meals. The switch beside it shows every number per ' +
+          '100g or per serving.',
         bullets: [
-          'Try "Meals" to see hundreds of complete dishes positioned by their averages.',
-          'The per-100g / per-serving toggle next to it switches the unit every ' +
-          'nutrient threshold and table column reads against.',
-        ],
-        tip: 'Each level re-plots the same space; the unit toggle rescales every nutrient reading.',
+          'A meal is either a recipe with gram quantities or an estimate ' +
+            'from category averages.' +
+            (hasMealSources
+              ? ` At the Meals level, "Meal sources" in ${panel} picks which ` +
+                'kinds are shown; the corpus patterns, which are estimates, ' +
+                'start switched off.'
+              : ''),
+          hasKetoView &&
+            'Keto view shows everything per serving, puts net carbs, fat and ' +
+            'protein on the axes and keeps only what fits your carb limits ' +
+            '(the ▾ beside it sets them). Press it again to get your own ' +
+            'view back.',
+        ].filter(Boolean),
         prefer: 'bottom',
-        /* Batch 9.5: dim panels go pointer-events: none so the user
-         * can actually click dots while the spotlight calls out the
-         * level toggle. The card + ring + callouts stay clickable. */
+        // The dim panels let clicks through, so the dots can be tried while
+        // the spotlight is on the level switch.
         canvasInteractive: true,
         sectionStates: SECTIONS_DEFAULT,
         tasks: [
           { label: 'Switch to the Meals level', point: { dom: '#view-level' },
             watch: s => s.viewLevel, equals: 'meal' },
-          { label: 'Switch between per-serving and per-100g', point: { dom: '#unit-toggle-slot' },
+          { label: 'Switch between per 100g and per serving', point: { dom: '#unit-toggle-slot' },
             changed: s => s.nutrientUnit },
-        ],
+          hasKetoView &&
+            { label: 'Press Keto view, then press it again to come back', point: { dom: '#keto-view-slot' },
+              changed: s => s.ketoView },
+        ].filter(Boolean),
       },
       {
         target: '#rail-left',
-        title: 'Nutrient thresholds + filters',
+        title: 'Filters',
         body:
-          (mob
-            ? 'This panel (the ☰ menu, top-left) holds every filter. '
-            : 'The left rail holds every filter. ') +
-          'The very top section is Nutrient ' +
-          'thresholds — drag the min/max sliders to filter or score by nutrient. ' +
-          'Below it: dietary restrictions, diet & cuisine, food group, category, ' +
-          'ingredient, and tag filters. Everything composes.',
+          (mob ? 'This panel (the ☰ button, top left)' : 'The left panel') +
+          ' holds the filters, and they all combine. Dietary restrictions ' +
+          'hides what you do not eat. Nutrient thresholds has a slider for ' +
+          'each nutrient: drag its ends to keep only what falls inside your ' +
+          'range.',
         bullets: [
-          'Threshold modes: Filter (hide out-of-range) or Score (color visible items by closeness to target).',
-          'Per-100g vs per-serving (header toggle) keeps a SEPARATE threshold set for each — switching the unit swaps which set is active.',
-          'Threshold ranges (and almost every other setting) persist across reloads.',
+          '"Profile presets" in that section are shortcuts: Keto and Low-carb ' +
+            'switch on a rule, the others set a slider.',
+          'Filter hides what is out of range. Score also colors what is left ' +
+            'from green to red by how well it fits the sliders you moved.',
+          'Every active filter shows as a chip at the bottom left; the × on ' +
+            'a chip switches it off.',
         ],
-        tip: 'Open the top section and try narrowing one slider — the 3D map and the table both react.',
+        // Worded for after the tour: what is set during it is put back at
+        // the end, so "saved" would not hold for the slider just dragged.
+        // A restriction is the exception (KEPT_KEYS), and says so.
+        tip: 'A dietary restriction you switch on here stays on. The rest is ' +
+             'put back when the tour ends; after the tour, whatever you set ' +
+             'is saved in this browser and survives a reload.',
         prefer: 'right',
         sectionStates: SECTIONS_DEFAULT,
         tasks: [
-          // Smart dot: points at the section header until it's expanded, then
-          // hops onto the first slider.
-          { label: 'Drag a nutrient slider to narrow the range',
-            point: () => (document.querySelector('#section-thresholds')?.dataset.collapsed === 'true'
-              ? { dom: '#section-thresholds .rail-section-toggle' }
-              : { dom: '#section-thresholds .threshold-row' }),
+          { label: 'Drag a nutrient slider to narrow its range',
+            point: railSectionPoint('#section-thresholds', '#section-thresholds .threshold-row'),
             changed: s => (s.nutrientUnit === 'serving' ? s.thresholdsServing : s.thresholds) },
           { label: 'Switch the mode between Filter and Score',
-            point: () => (document.querySelector('#section-thresholds')?.dataset.collapsed === 'true'
-              ? { dom: '#section-thresholds .rail-section-toggle' }
-              : { dom: '#section-thresholds .threshold-modes' }),
+            point: railSectionPoint('#section-thresholds', '#section-thresholds .threshold-modes'),
             changed: s => s.thresholdMode },
         ],
         beforeShow: () => {
-          if (state && isMobile()) state.set({ leftRailOpen: true });
-          if (state && state.get('view') !== '3d') state.set({ view: '3d' });
+          showLeftPanel();
+          show3d();
         },
       },
       {
         target: '#axis-controls',
-        title: 'Axes + Zoom to fit',
+        title: 'Axes and Zoom to fit',
         body:
-          'The Axes panel in the bottom-right lets you pan, zoom, and reset each ' +
-          'axis. After you apply filters that cluster every dot into one corner, ' +
-          'click "Zoom to fit" to zoom the cube around just those visible dots — ' +
-          'the cluster suddenly fills the whole space.',
-        tip: '"Filter by axis ranges" sends each axis\'s current window to Nutrient thresholds — handy for converting a zoom into a filter.',
+          'The Axes panel, bottom right, pans and zooms each axis. When ' +
+          'filters leave the dots bunched in one corner, "Zoom to fit" ' +
+          'stretches the axes around what is still visible.',
+        tip: '"Filter by axis ranges" turns the current axis windows into ' +
+             'nutrient thresholds. The X / Y / Z buttons in the header look ' +
+             'straight down one axis.',
         prefer: 'left',
-        /* Batch 9.4: open the axes panel programmatically. The color
-         * guide stays closed — its own slide handles that. */
+        // The color guide stays closed here; it has its own slide.
         sectionStates: { axisControlsOpen: true, legendOpen: false },
         tasks: [
-          // Smart dot: sits on the X-axis label; once the user clicks it and
-          // the picker opens, it hops to the Nutrient dropdown, then returns
-          // to the label if they close the picker without choosing.
-          // Watches only the axis NUTRIENT identities — "Zoom to fit" changes
-          // each axis's constraint, so keying off the whole axes object would
-          // let step 2 inadvertently complete this one.
-          { label: 'Click any axis label, then pick a different nutrient',
+          // The dot sits on the three axis names; once one is clicked and the
+          // picker opens it hops to the Nutrient dropdown, and back if the
+          // picker is closed without a choice.
+          // Watches only WHICH nutrients are on the axes: "Zoom to fit"
+          // changes each axis's window, so keying off the whole axes object
+          // would let the second step complete this one.
+          { label: 'Click any axis name, then pick a different nutrient',
             point: () => (document.querySelector('.axis-picker:not([hidden])')
               ? { dom: '.axis-picker .axis-picker-nutrient' }
               : [{ axisIndex: 0 }, { axisIndex: 1 }, { axisIndex: 2 }]),
@@ -501,37 +934,26 @@ export function mountTutorial({
               '#axis-controls [data-action="fit-visible"]'),
             dom: { event: 'click', sel: '#axis-controls [data-action="fit-visible"]' } },
         ],
-        beforeShow: () => {
-          if (state && state.get('view') !== '3d') state.set({ view: '3d' });
-        },
+        beforeShow: show3d,
       },
-      /* Batch 9.7: new slide explaining the color scheme. The dual
-       * schemes (food_group hues vs additive RGB animal/plant/dairy)
-       * aren't obvious from the dots alone — a tester missed them. */
       {
         target: '#legend',
         title: 'Color guide',
         body:
-          'Open in the bottom-right. Two schemes — switch between them with the ' +
-          'A/P/D vs Food group toggle at the top of the panel:',
+          'The Color guide (the "Legend" button, bottom right) is the key to ' +
+          'the dot colors and can hide groups. It has two schemes:',
         bullets: [
-          'A/P/D: each sphere gets an additive RGB blend of three food-group ' +
-            'weights. Red = animal, green = plant, blue = dairy. A meal with ' +
-            'animal + dairy looks magenta; all three blends toward white.',
-          'Food group: each sphere takes its food group\'s single hue (Beverages, ' +
-            'Dairy, Fruits, Grains, Vegetables, etc.) — easier to scan when you ' +
-            'want to spot one group at a glance.',
-          'Unchecking a row in the legend hides every item in that channel / ' +
-            'group from the map, the table, and the active-filters chip rail.',
+          'A/P/D mixes red for animal, green for plant and blue for dairy, so ' +
+            'a meal with meat and cheese comes out magenta.',
+          'Food group gives each food group one color, which makes a single ' +
+            'group easy to spot.',
+          'Uncheck a row to hide that group on the map and in the table.',
         ],
-        tip: 'Try both schemes — the A/P/D blend reveals composite meals, ' +
-             'Food group is faster for "show me only the proteins".',
         prefer: 'left',
-        /* Batch 9.4: open the legend programmatically; the axes panel
-         * closes again so the user's attention isn't split. */
+        // The axes panel closes again so the two do not share the corner.
         sectionStates: { axisControlsOpen: false, legendOpen: true },
-        // This slide demos hiding groups, so don't let the cross-slide
-        // hygiene reset legendHidden while we're on it.
+        // This slide has the user hide groups, so the reset of hidden groups
+        // that every other slide does must not run here.
         keepLegend: true,
         tasks: [
           { label: 'Switch the color scheme (A/P/D or Food group)',
@@ -542,97 +964,33 @@ export function mountTutorial({
             changed: s => s.legendHidden },
         ],
         beforeShow: () => {
-          if (state && state.get('view') !== '3d') state.set({ view: '3d' });
-          // Score mode tints dots by score and overrides the color scheme, so
-          // the color guide wouldn't show. Turn it off and say so.
+          show3d();
+          // Score mode tints the dots by score and replaces the color guide
+          // with its own scale, so the guide would have nothing to show.
           if (state && state.get('thresholdMode') === 'score') {
             state.set({ thresholdMode: 'filter' });
             showToast('Switched off Score mode so the color guide shows.');
           }
         },
       },
-      /* Active-filters chip rail — the running tally of everything that's
-       * narrowing the view. It auto-hides when nothing's on, so we switch a
-       * filter on in beforeShow to give the user a chip to clear. */
-      {
-        target: '#active-filters',
-        title: 'Active filters',
-        body:
-          'Whenever a filter is on, it appears as a chip in the bottom-left — a ' +
-          'running list of everything currently narrowing the map and table. ' +
-          'We turned one on so you can see it; click the chip to switch it off.',
-        tasks: [
-          { label: 'Click the chip to clear that filter',
-            point: cornerTaskPoint('#active-filters', '#active-filters .active-filters-expand',
-              '#active-filters .active-filter-chip-x'),
-            changed: s => s.tagFilter },
-        ],
-        tip: "It's the quickest way to see — and undo — what's filtering your view.",
-        // Sit the card right above the bottom-left chip rail (target-relative,
-        // left-aligned with #active-filters) instead of pinning it to the far
-        // corner. `prefer: 'top'` because the rail hugs the bottom edge.
-        prefer: 'top',
-        sectionStates: SECTIONS_DEFAULT,
-        beforeShow: () => {
-          if (state && state.get('view') !== '3d') state.set({ view: '3d' });
-          // Put a filter on so the rail — and a chip to clear — is visible.
-          if (state) state.set({ tagFilter: ['high-protein'] });
-        },
-      },
-      /* Camera + appearance + settings — the right-side header cluster.
-       * One slide because the user reads them as one group ("everything
-       * controlling how the app looks and behaves globally"). Multi-
-       * target spotlight unions all three rects. */
-      {
-        target: ['#view-3d-controls', '#theme-toggle-slot', '#config-menu-slot'],
-        title: 'Camera, theme, and settings',
-        body:
-          'The right side of the header has the controls that govern HOW you ' +
-          'see the map, not what\'s in it:',
-        bullets: [
-          'Perspective vs orthographic: orthographic flattens depth so ' +
-            'distances along each axis read literally — useful when you\'re ' +
-            'comparing exact nutrient values instead of just shape.',
-          'X / Y / Z buttons snap the camera to look straight down that axis, ' +
-            'collapsing the cube into a 2D scatter of the other two nutrients.',
-          'Light / dark theme toggles instantly and persists across reloads.',
-          'The ⋯ menu holds Export / Import config as JSON, "Reset to ' +
-            'defaults", and "Show tutorial" — your way back to this tour ' +
-            'any time.',
-        ],
-        prefer: 'bottom-left',
-        sectionStates: SECTIONS_DEFAULT,
-        beforeShow: () => {
-          if (state && state.get('view') !== '3d') state.set({ view: '3d' });
-          // Clear the demo filter the previous (Active filters) slide turned on.
-          if (state && (state.get('tagFilter') || []).length) state.set({ tagFilter: [] });
-        },
-        tasks: [
-          { label: 'Switch between Perspective and Orthographic',
-            point: { dom: '#view-3d-controls [data-group="cameraMode"]' },
-            changed: s => s.cameraMode },
-          { label: 'Snap the camera to an axis with X, Y, or Z',
-            point: { dom: '#view-3d-controls [data-action="snap"]' },
-            dom: { event: 'click', sel: '#view-3d-controls [data-action="snap"]' } },
-          { label: 'Switch the light or dark theme', point: { dom: '#theme-toggle-slot' },
-            changed: s => s.theme },
-        ],
-      },
       {
         target: '#table-container',
         title: 'Or as a table',
         body:
-          'Here is the same data as a sortable table. Click any column header to ' +
-          'sort, open Columns to show/hide fields and tune the composite-score ' +
-          'weights, and every left-rail filter still applies. Use the 3D / Table ' +
-          'toggle in the header to switch back any time.',
-        tip: 'Switch back to 3D from the header toggle whenever you want the shape view again.',
+          'The same items as a table. Click a column heading to sort by it. ' +
+          '"Columns" shows or hides columns and sets how much each nutrient ' +
+          'counts towards the Score column. Every filter still applies.',
+        bullets: [
+          'On meal rows, "recipe" marks a recipe with gram quantities and ' +
+            '"est." an estimate.',
+        ],
+        tip: 'The 3D / Table switch in the header brings the map back.',
         // Card bottom-right so it never covers the Columns button or the
         // sortable headers (both along the top of the table).
         cardCorner: 'bottom-right',
         sectionStates: SECTIONS_DEFAULT,
         tasks: [
-          { label: 'Sort by a column (e.g. Protein)',
+          { label: 'Sort by a column (for example Protein)',
             point: { dom: '.data-table thead .data-th-btn' },
             changed: s => s.tableSort },
           { label: 'Open the Columns menu', point: { dom: '.table-columns-btn' },
@@ -643,159 +1001,94 @@ export function mountTutorial({
           if (state && state.get('view') !== 'table') state.set({ view: 'table' });
         },
       },
-      /* Guided use-case flows — gated, do-it-yourself checklists. Three in
-       * order: fit-nutrients (Batch 5), meals-from-held-ingredients and
-       * remix-a-meal (Batch 6). */
+      /* Two guided flows: checklists the user works through, each step
+       * unlocking the next. */
       {
         target: null,
         title: 'Try it: meals that fit your nutrients',
         body:
-          'A quick run-through of the most common goal — find whole meals that ' +
-          'match a nutrient target. Do each step in order; the next one unlocks ' +
-          'as you go, and the pulsing dot shows where to click.',
+          'The most common use: find meals that match a nutrient target. Do ' +
+          'the steps in order; each one unlocks the next, and the pulsing dot ' +
+          'shows where to click.',
         tasks: [
           { label: 'Switch to the Meals level', point: { dom: '#view-level' },
             watch: s => s.viewLevel, equals: 'meal' },
           { label: "Raise a nutrient's minimum on a slider",
-            point: () => (document.querySelector('#section-thresholds')?.dataset.collapsed === 'true'
-              ? { dom: '#section-thresholds .rail-section-toggle' }
-              : { dom: '#section-thresholds .threshold-row' }),
+            point: railSectionPoint('#section-thresholds', '#section-thresholds .threshold-row'),
             changed: s => (s.nutrientUnit === 'serving' ? s.thresholdsServing : s.thresholds) },
-          { label: 'Switch the mode to Score to rank meals by fit',
-            point: () => (document.querySelector('#section-thresholds')?.dataset.collapsed === 'true'
-              ? { dom: '#section-thresholds .rail-section-toggle' }
-              : { dom: '#section-thresholds .threshold-modes' }),
+          { label: 'Switch the mode to Score to rank the meals by fit',
+            point: railSectionPoint('#section-thresholds', '#section-thresholds .threshold-modes'),
             watch: s => s.thresholdMode, equals: 'score' },
         ],
-        tip: 'The surviving meals are now tinted green→red by how well they hit ' +
-             'your target — open one to see its ingredients.',
+        tip: 'The meals that remain are colored from green to red by how well ' +
+             'they fit the sliders you moved. Open one to see what is in it.',
         // Bottom-right keeps the header level toggle and the left rail clear.
         cardCorner: 'bottom-right',
         sectionStates: SECTIONS_DEFAULT,
-        beforeShow: () => {
-          // Start the demo from a clean scene (no leftover filters/score-mode).
-          resetScene();
-          collapseLeftRailSections();
-          if (state && state.get('view') !== '3d') state.set({ view: '3d' });
-          if (state && isMobile()) state.set({ leftRailOpen: true });
-        },
+        beforeShow: startFlow,
       },
-      /* Batch 6: use-case flow #2 — which meals can I make from the
-       * ingredients I have? Uses the meal-level ingredient filter (Batch 3),
-       * which matches each meal's specific example_ingredients. */
       {
         target: null,
         title: 'Try it: meals from ingredients you have',
         body:
-          'Got a few ingredients and want ideas? We have cleared the ingredient ' +
-          'list — select the ingredients you have in "Filter by ingredient", and ' +
-          'the map narrows to meals that actually use them (matched by specific ' +
-          'ingredient, not category).',
+          'Have a few ingredients and want ideas? The tour has unchecked ' +
+          'every ingredient for now. Check the ones you have in "Filter by ' +
+          'ingredient" and the map narrows to the meals that use them.',
         tasks: [
           { label: 'Switch to the Meals level', point: { dom: '#view-level' },
             watch: s => s.viewLevel, equals: 'meal' },
-          // Smart dot: section header until expanded, then the search box (the
-          // quick way to find an ingredient to click in the long tree).
-          { label: 'Select the ingredients you have',
-            point: () => (document.querySelector('#section-ingredient')?.dataset.collapsed === 'true'
-              ? { dom: '#section-ingredient .rail-section-toggle' }
-              : { dom: '#section-ingredient .ingredient-filter-search' }),
+          // The dot sits on the search box once the section is open: searching
+          // is the quick way to find an ingredient in the long tree.
+          { label: 'Check the ingredients you have',
+            point: railSectionPoint('#section-ingredient', '#section-ingredient .ingredient-filter-search'),
             changed: s => s.ingredientFilter },
-          { label: 'Choose AND (uses all) or OR (uses any)',
+          { label: 'Choose AND (uses all of them) or OR (uses any)',
             point: { dom: '#section-ingredient .filter-match-toggle' },
             dom: { event: 'click', sel: '.filter-match-toggle' } },
         ],
-        tip: 'Set "Allow extras" to ALL for meals you can make with ONLY what you have.',
+        tip: 'The switches above the list decide whether a meal needs every ' +
+             'checked ingredient or just one, and whether it may contain others.',
         // Bottom-right keeps the header level toggle and the left rail clear.
         cardCorner: 'bottom-right',
         sectionStates: SECTIONS_DEFAULT,
         beforeShow: () => {
-          // Clean slate, then start the ingredient filter from EMPTY so the
-          // single step "select the ingredients you have" is all it takes.
-          resetScene();
-          collapseLeftRailSections();
-          if (state) state.set({ ingredientFilter: { excludedIds: getAllIngredientIds() } });
-          if (state && state.get('view') !== '3d') state.set({ view: '3d' });
-          if (state && isMobile()) state.set({ leftRailOpen: true });
-        },
-      },
-      /* Use-case flow #3 — reshape meals. Primary tool is the left-rail
-       * "Modify all meals" overlay (Phase 35: inject/strip a category across
-       * EVERY meal, state.mealComposition); the per-meal right-rail Remix
-       * (Batch 4) is the final step as a one-dish alternative. */
-      {
-        target: null,
-        title: 'Try it: reshape meals to fit you',
-        body:
-          '"Modify all meals" (left rail) is a global what-if: inject or strip a ' +
-          'whole category across every meal at once — drop refined grains from ' +
-          'everything, or add leafy greens to every dish — and the meal dots ' +
-          'reposition together. Want to change just one dish instead? Remix it ' +
-          'per-meal as the final step.',
-        tasks: [
-          { label: 'Switch to the Meals level', point: { dom: '#view-level' },
-            watch: s => s.viewLevel, equals: 'meal' },
-          // Smart dot: section header until expanded, then the +/− list.
-          { label: 'In "Modify all meals", add (+) or remove (−) a category',
-            point: () => (document.querySelector('#section-modify-meals')?.dataset.collapsed === 'true'
-              ? { dom: '#section-modify-meals .rail-section-toggle' }
-              : { dom: '#section-modify-meals .compose-meals-list' }),
-            changed: s => s.mealComposition },
-          // Per-meal alternative. Smart dot: click a meal first (canvas), then
-          // the Remix controls once the detail panel exists.
-          { label: 'Or tweak one dish: open a meal and swap an ingredient in Remix',
-            point: () => (document.querySelector('.detail-remix')
-              ? { dom: '.detail-remix' }
-              : { dom: '#canvas-container' }),
-            changed: s => s.mealDraft },
-        ],
-        tip: 'Modify-all reshapes the whole set ("what if every meal were lower-' +
-             'carb?"); Remix saves a single custom dish to Your meals.',
-        // Bottom-center clears BOTH side rails — step 2 lives in the left rail,
-        // step 3 in the right-rail Remix panel.
-        cardCorner: 'bottom-center',
-        sectionStates: SECTIONS_DEFAULT,
-        beforeShow: () => {
-          // Clean slate — clears the held-ingredient filter from the previous
-          // flow so meals are visible/clickable here.
-          resetScene();
-          collapseLeftRailSections();
-          // Start the global overlay empty so step 2's baseline is empty and
-          // only a real +/− completes it.
-          if (state) state.set({ mealComposition: { added: [], removed: [] } });
-          if (state && state.get('view') !== '3d') state.set({ view: '3d' });
-          if (state && isMobile()) state.set({ leftRailOpen: true });
-          // Clear any stale remix draft so step 3 only completes on a real edit
-          // (selecting a meal clears the draft, so it can't false-complete).
-          if (state && state.get('mealDraft')) state.set({ mealDraft: null });
+          startFlow();
+          // Nothing checked to begin with, so that checking what you have is
+          // the only step it takes.
+          if (state) {
+            tourEmptiedView = true;
+            state.set({ ingredientFilter: { excludedIds: getAllIngredientIds() } });
+          }
         },
       },
       {
-        // Centered, no spotlight — a prominent wrap-up. (No tasks here, so
-        // nothing to point at; the ⋯ menu is referenced in the bullets.)
+        // Centered, no spotlight: there are no steps here, so nothing to
+        // point at.
         target: null,
         title: "You're set",
-        body:
-          'A few extras you\'ll probably want:',
+        body: 'A few more things worth knowing:',
         bullets: [
-          /* Batch 9.8: first bullet calls out when each view earns
-           * its keep. Tester didn't grok why 3D existed at all. */
-          '3D vs Table — 3D is the right tool for "show me the shape of ' +
-            'this dataset" (clusters, outliers, where the bulk of foods sit). ' +
-            'Table is the right tool for "rank these by X" or "show me a ' +
-            'precise nutrient column". Most workflows hop between them.',
-          'Search any food, category, or meal by name in the header search.',
-          'Color guide (bottom-right): uncheck rows to hide whole food groups.',
-          'Build your own meals in the left rail\'s "Your meals" section.',
-          'Toggle theme and per-serving vs per-100g from the header.',
-          'Active filters chip rail (bottom-left) shows everything currently on — click any chip to clear it.',
-          'Restart this tour any time from this menu.',
-        ],
-        tip: 'Hit "Got it" to start exploring.',
+          'The search box in the header looks through the level you are on: ' +
+            'foods, categories or meals.',
+          `Build your own meals under "Your meals" in ${panel}` +
+            (hasToday
+              ? ', and add foods and meals to "Today" to total a day against your targets.'
+              : '.'),
+          'Open a meal to see what is in it. A recipe can be copied to "Your ' +
+            'meals" and changed there; an estimate has Remix, which swaps ' +
+            'its parts.',
+          'The ⋯ menu exports and imports your meals and settings, resets the ' +
+            'settings, and starts this tour again.',
+          !touch && 'Press ? for the keyboard shortcuts.',
+        ].filter(Boolean),
+        tip: '"Got it" closes the tour and puts your own filters and view back.',
         isLast: true,
         sectionStates: SECTIONS_DEFAULT,
         beforeShow: () => {
-          if (state && state.get('view') !== '3d') state.set({ view: '3d' });
+          // The last flow leaves every ingredient unchecked, which empties
+          // the map behind this card.
+          resetScene();
+          show3d();
         },
       },
     ];
@@ -874,9 +1167,9 @@ export function mountTutorial({
     const skip  = root.querySelector('.tutorial-skip');
     const dots  = root.querySelector('.tutorial-dots');
 
-    /* Batch 9.4: apply per-slide section states (axes panel + color
-     * guide) BEFORE beforeShow so the slide's own beforeShow can still
-     * override on a case-by-case basis. */
+    /* Per-slide section states (axes panel + color guide) are applied
+     * BEFORE beforeShow so the slide's own beforeShow can still override
+     * them. */
     if (state && step.sectionStates) {
       for (const [key, want] of Object.entries(step.sectionStates)) {
         if (state.get(key) !== want) state.set({ [key]: want });
@@ -916,9 +1209,9 @@ export function mountTutorial({
       }
     }
 
-    /* Round 3: cross-slide hygiene — unless this slide is the color guide
-     * (which lets the user hide groups as a demo), clear any hidden legend
-     * rows so the scene isn't mysteriously empty on a later slide. */
+    /* Unless this slide is the color guide (which has the user hide groups),
+     * clear any hidden legend rows so the scene isn't mysteriously empty on
+     * a later slide. */
     if (state && !step.keepLegend) {
       const lh = state.get('legendHidden') || {};
       if ((lh.rgb && lh.rgb.length) || (lh.food_group && lh.food_group.length)) {
@@ -926,17 +1219,19 @@ export function mountTutorial({
       }
     }
 
+    // Only the slide that empties the view sets it again, in its beforeShow.
+    tourEmptiedView = false;
     if (step.beforeShow) {
       try { step.beforeShow(); } catch {}
     }
 
-    /* Batch 9.5 / Batch 5: slides that want clicks to pass through to the
-     * app (e.g. "click a dot", or any slide with interactive tasks) get
-     * pointer-events: none on the dim panels via this root-level class. */
+    /* Slides that want clicks to pass through to the app (e.g. "click a
+     * dot", or any slide with a checklist) get pointer-events: none on the
+     * dim panels via this root-level class. */
     const hasTasks = Array.isArray(step.tasks) && step.tasks.length > 0;
     root.classList.toggle('is-canvas-interactive', !!step.canvasInteractive || hasTasks);
 
-    /* Batch 5: (re)initialise this slide's checklist. initTasksForStep also
+    /* (Re)initialise this slide's checklist. initTasksForStep also
      * (re)builds the on-screen indicator — pointing at the active task, or
      * the slide's static callouts when it has none. */
     initTasksForStep(step);
@@ -989,6 +1284,9 @@ export function mountTutorial({
       if (!root) return;
       reposition();
       positionCallouts();
+      // Checked per frame rather than on a timer: the app rewrites the hash
+      // on its own delay, and this must win whatever that delay is.
+      keepHash();
       reposRAF = requestAnimationFrame(tick);
     };
     reposRAF = requestAnimationFrame(tick);
@@ -1046,8 +1344,8 @@ export function mountTutorial({
       return;
     }
 
-    /* Batch 9 follow-up: `target` may be a string OR an array of
-     * strings. Array form unions the bounding rects so a single
+    /* `target` may be a string OR an array of strings. Array form
+     * unions the bounding rects so a single
      * spotlight can span two adjacent header controls (the
      * Ingredients/Categories/Meals toggle and the per-100g/serving
      * toggle, in particular). Missing selectors are skipped; if none
@@ -1181,21 +1479,18 @@ export function mountTutorial({
     }
   }
 
-  /* ---- Batch 5: interactive checklist ---- */
+  /* ---- Checklist ---- */
 
-  // Slices any task might key off. A single change in any of these re-runs
-  // checkTasks for the current slide. (state.set mutates in place, so we can't
-  // subscribe to "any change" — this fixed list is the explicit surface.)
+  /* The slices a checklist step can key off. state.subscribe reports a
+   * change only in what its selector returns, so there is no "anything
+   * changed" subscription to lean on: a step that watches a slice not listed
+   * here would never notice it change. */
   const TASK_WATCH_SLICES = [
-    s => s.viewLevel, s => s.view, s => s.nutrientUnit,
+    s => s.viewLevel, s => s.nutrientUnit,
     s => s.thresholds, s => s.thresholdsServing, s => s.thresholdMode,
-    s => s.colorScheme, s => s.legendHidden, s => s.cameraMode, s => s.theme,
+    s => s.colorScheme, s => s.legendHidden,
     s => s.tableSort, s => s.selectedIngredientId, s => s.axes,
-    // Batch 6 use-case flows: ingredient filter + meal remix draft.
-    s => s.ingredientFilter, s => s.ingredientFilterMatch,
-    s => s.ingredientFilterScope, s => s.mealDraft,
-    s => s.tagFilter,   // active-filters slide
-    s => s.mealComposition, // slide 12: "Modify all meals" overlay
+    s => s.ingredientFilter, s => s.ketoView,
   ];
   function wireTaskStateWatchers() {
     if (!state) return;
@@ -1210,8 +1505,8 @@ export function mountTutorial({
   }
 
   /* The element the spotlight ring frames. Slides with an explicit `target`
-   * (the retrofitted 2–8) keep framing it. Task slides with no target (the
-   * use-case flows) ring the ACTIVE step's DOM point instead, so the blue
+   * keep framing it. Checklist slides with no target (the "try it" flows)
+   * ring the ACTIVE step's DOM point instead, so the blue
    * border wraps the left rail / right panel / header control for the step
    * you're on — and moves to the next as you complete each. Axis-anchored
    * points (3D sprites) have no DOM rect, so those fall back to no ring. */
@@ -1375,33 +1670,48 @@ export function mountTutorial({
     const canvas = typeof getCanvas === 'function' ? getCanvas() : null;
     const sprites = typeof getAxisNameSprites === 'function'
       ? getAxisNameSprites() : null;
+    /* A dot whose target lies under the card would sit on the card's own
+     * text and point at something that cannot be reached there. It comes
+     * back once the card is out of the way: collapsed to its bar, or faded
+     * while the user reaches past it. */
+    const cardInTheWay = !collapsed && !root.classList.contains('is-interacting');
+    const cover = cardInTheWay ? root.querySelector('.tutorial-card').getBoundingClientRect() : null;
+    const underCard = (x, y) => !!cover && cover.width > 0
+      && x >= cover.left && x <= cover.right && y >= cover.top && y <= cover.bottom;
     for (let i = 0; i < calloutEls.length; i++) {
       const node = calloutEls[i];
       const spec = i < specs.length ? specs[i] : null;
       if (!spec) { node.hidden = true; continue; }
+      // Where the middle of the dot goes: the target's top right corner, or
+      // the axis name itself.
+      let x;
+      let y;
       if (spec.dom) {
         const el = document.querySelector(spec.dom);
         if (!el) { node.hidden = true; continue; }
         const rect = el.getBoundingClientRect();
         if (rect.width === 0 && rect.height === 0) { node.hidden = true; continue; }
-        node.hidden = false;
-        node.style.left = `${Math.round(rect.right - 8)}px`;
-        node.style.top  = `${Math.round(rect.top - 8)}px`;
+        x = rect.right + 1;
+        y = rect.top + 1;
       } else if (typeof spec.axisIndex === 'number') {
         if (!camera || !canvas || !sprites || !sprites[spec.axisIndex]) {
           node.hidden = true; continue;
         }
-        const pos = sprites[spec.axisIndex].position;
-        const { x, y } = worldToClient(pos, camera, canvas);
-        if (!Number.isFinite(x) || !Number.isFinite(y)) {
+        ({ x, y } = worldToClient(sprites[spec.axisIndex].position, camera, canvas));
+        /* An axis name is clicked on the canvas. From most angles a panel
+         * lies over one of the three (the Axes panel, which the slide that
+         * points at the names opens itself), and a dot there would point at
+         * the panel's own buttons. */
+        if (Number.isFinite(x) && Number.isFinite(y) && document.elementFromPoint(x, y) !== canvas) {
           node.hidden = true; continue;
         }
-        node.hidden = false;
-        node.style.left = `${Math.round(x - 9)}px`;
-        node.style.top  = `${Math.round(y - 9)}px`;
-      } else {
-        node.hidden = true;
       }
+      if (!Number.isFinite(x) || !Number.isFinite(y) || underCard(x, y)) {
+        node.hidden = true; continue;
+      }
+      node.hidden = false;
+      node.style.left = `${Math.round(x - 9)}px`;
+      node.style.top  = `${Math.round(y - 9)}px`;
     }
   }
 
@@ -1493,26 +1803,26 @@ export function mountTutorial({
 
   function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
   function isMobile() { return matchMedia(`(max-width: ${MOBILE_BP}px)`).matches; }
+  function hasTouchPointer() { return matchMedia('(pointer: coarse)').matches; }
 
-  /* The use-case flows (slides 10–12) each guide the user to ONE left-rail
-   * section, so they start with every section collapsed — the smart dot then
-   * points at the right section's header to open. Mirrors the rail's own
-   * collapseAll(): data-collapsed is each section's source of truth, so write
-   * it and sync the chevron + aria. (The rail's MutationObserver picks this up
-   * to hide its "Collapse all" button.) */
+  /* Each flow sends the user to one section of the left rail, so it starts
+   * with all of them closed and the dot on the header of the one to open. */
   function collapseLeftRailSections() {
     document.querySelectorAll('.left-rail .rail-section[data-collapsed="false"]')
-      .forEach(section => {
-        section.dataset.collapsed = 'true';
-        const toggle  = section.querySelector('.rail-section-toggle');
-        const chevron = section.querySelector('.rail-section-chevron');
-        if (toggle)  toggle.setAttribute('aria-expanded', 'false');
-        if (chevron) chevron.textContent = '▸';
-      });
+      .forEach(section => setSectionCollapsed(section, true));
   }
 
-  /* Round 3: transient notice when a slide auto-adjusts app state (e.g. the
-   * color guide turning Score mode back off so colors are visible). */
+  /* A section of the left rail, found by its title: the sections mounted by
+   * other modules are only known here by the name the user sees. */
+  function railSectionTitled(pattern) {
+    for (const title of document.querySelectorAll('.left-rail .rail-section-title')) {
+      if (pattern.test((title.textContent || '').trim())) return title.closest('.rail-section');
+    }
+    return null;
+  }
+
+  /* A short notice for when a slide changes something by itself (the color
+   * guide step switching Score mode off so that the colors show). */
   function showToast(msg) {
     if (!root) return;
     const toast = document.createElement('div');
@@ -1523,18 +1833,38 @@ export function mountTutorial({
     setTimeout(() => { try { toast.remove(); } catch {} }, 3000);
   }
 
+  /* Said once the tour is gone, so that filters the user watched being
+   * cleared a moment ago do not come back unexplained. It hangs off <body>
+   * because the tour's own node is already on its way out. */
+  function announceRestored({ restrictionsKept = false, imported = false } = {}) {
+    document.querySelectorAll('.tutorial-toast-after').forEach(old => old.remove());
+    const note = document.createElement('div');
+    note.className = 'tutorial-toast tutorial-toast-after';
+    note.setAttribute('role', 'status');
+    // What stayed is named, so that "back as they were" is not read as
+    // covering it too.
+    const kept = [];
+    if (imported) kept.push('what you imported');
+    if (restrictionsKept) kept.push('the dietary restrictions you set');
+    note.textContent = kept.length
+      ? `Tour closed. The tour's changes to your filters and view are undone; ${kept.join(' and ')} ${kept.length === 1 && imported ? 'stays' : 'stay'}.`
+      : 'Tour closed. Your filters and view are back as they were.';
+    document.body.appendChild(note);
+    setTimeout(() => note.classList.add('is-leaving'), 3600);
+    setTimeout(() => note.remove(), 4000);
+  }
+
   function markSeen() { try { localStorage.setItem(LS_KEY, '1'); } catch {} }
 
-  // Listen for the relaunch event from the config menu.
-  document.addEventListener('food-map:start-tutorial', () => {
-    // Always (re)start regardless of seen flag.
-    if (root) return;
-    start();
-  });
+  /* The ⋯ menu's "Show the tour again" calls startTutorial(); this event is
+   * the way in for code that cannot import this module, and the menu's
+   * fallback when startTutorial is missing. */
+  document.addEventListener('food-map:start-tutorial', () => { start(); });
 
   maybeAutoStart();
 
-  return { start, end };
+  mountedTour = { start, end, isOpen: () => root !== null };
+  return mountedTour;
 }
 
 function safeRead(key) {

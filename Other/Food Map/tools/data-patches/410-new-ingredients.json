@@ -1,0 +1,1685 @@
+{
+  "id": "410-new-ingredients",
+  "description": "Adds the foods the audit found missing: pork-free and alcohol-free stand-ins for the processed pork items and vanilla extract, keto pantry items, water, and everyday components that gram recipes for ordinary dishes need in their as-eaten state. Every row carries the USDA record or product label its values were read from; potassium and magnesium are added for the rows whose record gives them.",
+  "ingredients": {
+    "add": [
+      {
+        "id": "turkey-bacon",
+        "name": "Turkey bacon",
+        "category": "Processed meat",
+        "subcategory": "Cured meat",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "meat"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "breakfast",
+          "BLT",
+          "club sandwich"
+        ],
+        "aliases": [
+          "halal bacon",
+          "turkey rashers"
+        ],
+        "calories": 368,
+        "carbs": 4.24,
+        "protein": 29.5,
+        "fiber": 0,
+        "fat": 25.9,
+        "sodium": 2020,
+        "sugar": 4.24,
+        "saturated_fat": 6.93,
+        "notes": "Cooked (microwaved), the cooked form USDA lists; a cooked slice is about 8 g. Pork-free stand-in for bacon, leaner and saltier. Halal only if the product is certified.",
+        "tags": [
+          "breakfast",
+          "cured",
+          "high-protein",
+          "high-sodium"
+        ],
+        "serving_grams": 16,
+        "iron": 2.63,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171639
+        }
+      },
+      {
+        "id": "beef-bacon",
+        "name": "Beef bacon",
+        "category": "Processed meat",
+        "subcategory": "Cured meat",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "meat"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "breakfast",
+          "burgers",
+          "wrapped dates"
+        ],
+        "aliases": [
+          "halal bacon",
+          "beef breakfast strips",
+          "beef rashers"
+        ],
+        "calories": 449,
+        "carbs": 1.4,
+        "protein": 31.3,
+        "fiber": 0,
+        "fat": 34.4,
+        "sodium": 2250,
+        "sugar": 0,
+        "saturated_fat": 14.4,
+        "notes": "Cooked. Cured, smoked beef sold in strips (USDA calls it beef breakfast strips); a cooked slice is about 11 g. Pork-free stand-in for bacon. Halal only if the product is certified.",
+        "tags": [
+          "breakfast",
+          "cured",
+          "high-protein",
+          "high-sodium"
+        ],
+        "serving_grams": 23,
+        "iron": 3.14,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170198
+        }
+      },
+      {
+        "id": "beef-breakfast-sausage",
+        "name": "Beef breakfast sausage",
+        "category": "Processed meat",
+        "subcategory": "Fresh sausage",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "meat"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "sausage patties",
+          "breakfast links",
+          "sausage gravy"
+        ],
+        "aliases": [
+          "beef sausage"
+        ],
+        "calories": 332,
+        "carbs": 0.35,
+        "protein": 18.2,
+        "fiber": 0,
+        "fat": 28.0,
+        "sodium": 813,
+        "sugar": 0,
+        "saturated_fat": 10.9,
+        "notes": "Cooked. Fresh beef sausage, patty or link; pork-free stand-in for breakfast sausage.",
+        "tags": [
+          "breakfast",
+          "high-sodium"
+        ],
+        "serving_grams": 43,
+        "iron": 1.57,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174618
+        }
+      },
+      {
+        "id": "chicken-sausage",
+        "name": "Chicken sausage",
+        "category": "Processed meat",
+        "subcategory": "Sausage",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "meat"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "sheet-pan dinner",
+          "pasta",
+          "breakfast links"
+        ],
+        "calories": 169,
+        "carbs": 2.8,
+        "protein": 18.3,
+        "fiber": 0,
+        "fat": 9.9,
+        "sodium": 803,
+        "sugar": 1.4,
+        "saturated_fat": 3.5,
+        "notes": "Fully cooked link, as sold. Brand-label values. Many brands use a pork casing; the one these come from uses beef collagen, so check the label.",
+        "tags": [
+          "breakfast",
+          "high-protein",
+          "high-sodium"
+        ],
+        "serving_grams": 71,
+        "iron": 1.0,
+        "source": {
+          "db": "label",
+          "note": "Select Cuts Uncured Cooked Chicken Sausage (FDC branded record 580403), 71 g link: 120 kcal, 7 g fat, 2.5 g saturated fat, 2 g carbohydrate, 1 g sugars, 13 g protein, 570 mg sodium; chicken, seasonings, beef collagen casing"
+        }
+      },
+      {
+        "id": "turkey-sausage",
+        "name": "Turkey sausage",
+        "category": "Processed meat",
+        "subcategory": "Fresh sausage",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "meat"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "breakfast patties",
+          "sausage and peppers",
+          "egg scramble"
+        ],
+        "calories": 196,
+        "carbs": 0,
+        "protein": 23.9,
+        "fiber": 0,
+        "fat": 10.4,
+        "sodium": 665,
+        "sugar": 0,
+        "saturated_fat": 2.27,
+        "notes": "Cooked. Fresh turkey sausage, patty or link.",
+        "tags": [
+          "breakfast",
+          "high-protein",
+          "high-sodium"
+        ],
+        "serving_grams": 57,
+        "iron": 1.49,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173871
+        }
+      },
+      {
+        "id": "beef-pepperoni",
+        "name": "Beef pepperoni",
+        "category": "Processed meat",
+        "subcategory": "Cured sausage",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "meat"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "pizza topping",
+          "calzone",
+          "snack plate"
+        ],
+        "aliases": [
+          "halal beef pepperoni",
+          "all-beef pepperoni"
+        ],
+        "calories": 487,
+        "carbs": 1.0,
+        "protein": 19.0,
+        "fiber": 0,
+        "fat": 44.0,
+        "sodium": 1581,
+        "sugar": 0,
+        "saturated_fat": 18.8,
+        "notes": "Cured, dried and sliced, as sold. Pepperoni made from beef only; brand-label values. Halal only if the product is certified.",
+        "tags": [
+          "cured",
+          "high-sodium"
+        ],
+        "serving_grams": 28,
+        "iron": 1.8,
+        "source": {
+          "db": "label",
+          "note": "Hormel Beef Pepperoni, sliced (FDC branded record 2699009), label per 100 g: 487 kcal, 44 g fat, 18.8 g saturated fat, 1 g carbohydrate, 0 g sugars, 19 g protein, 1581 mg sodium; beef, salt, dextrose, spices, curing agents"
+        }
+      },
+      {
+        "id": "chicken-skin-crisps",
+        "name": "Chicken skin crisps",
+        "category": "Processed meat",
+        "subcategory": "Fried poultry skin",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "meat",
+          "tree_nut"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "keto snack",
+          "breading crumb",
+          "salad topper"
+        ],
+        "aliases": [
+          "chicken skin chips",
+          "chicken cracklings",
+          "chicken chicharrones",
+          "gribenes"
+        ],
+        "calories": 643,
+        "carbs": 0,
+        "protein": 46.4,
+        "fiber": 0,
+        "fat": 50.0,
+        "sodium": 375,
+        "sugar": 0,
+        "saturated_fat": 21.4,
+        "notes": "Fried chicken skin, as sold: a zero-carb crunchy snack and breading that stands in for pork rinds. Brand-label values; this brand fries in coconut oil, so the row is tagged tree nut like the other coconut foods.",
+        "tags": [
+          "high-protein",
+          "iron-rich",
+          "snack"
+        ],
+        "serving_grams": 28,
+        "iron": 3.6,
+        "source": {
+          "db": "label",
+          "note": "Flock Original Chicken Skin Chips (FDC branded record 1996960), 28 g serving: 180 kcal, 14 g fat, 6 g saturated fat, 0 g carbohydrate, 13 g protein, 105 mg sodium; chicken skins, salt, coconut oil"
+        }
+      },
+      {
+        "id": "beef-gelatin",
+        "name": "Beef gelatin",
+        "category": "Organ meats",
+        "subcategory": "Other animal products",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "animal_byproduct"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "panna cotta",
+          "gummies",
+          "mousse"
+        ],
+        "aliases": [
+          "bovine gelatin",
+          "halal gelatin",
+          "beef gelatine"
+        ],
+        "calories": 335,
+        "carbs": 0,
+        "protein": 85.6,
+        "fiber": 0,
+        "fat": 0.1,
+        "sodium": 196,
+        "sugar": 0,
+        "saturated_fat": 0.07,
+        "notes": "Dry unflavored powder, as sold; a 7 g envelope sets about 2 cups of liquid. Its beef source is stated, so the Halal filter keeps it; it is halal only if the product is certified. Values are USDA's for unsweetened gelatin powder, whose source animal is not stated.",
+        "form": "powdered",
+        "tags": [
+          "high-protein"
+        ],
+        "serving_grams": 7,
+        "iron": 1.11,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169599
+        }
+      },
+      {
+        "id": "vanilla-flavoring-alcohol-free",
+        "name": "Vanilla flavoring (alcohol-free)",
+        "category": "Extracts & essences",
+        "subcategory": "Extracts",
+        "food_group": "Sweets",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "cookies",
+          "custard",
+          "whipped cream"
+        ],
+        "aliases": [
+          "alcohol-free vanilla",
+          "imitation vanilla",
+          "vanilla flavouring",
+          "vanilla essence"
+        ],
+        "calories": 56,
+        "carbs": 14.4,
+        "protein": 0.03,
+        "fiber": 0,
+        "fat": 0,
+        "sodium": 3,
+        "sugar": 14.4,
+        "saturated_fat": 0,
+        "notes": "As sold. Imitation vanilla flavoring made without alcohol; a teaspoon (4 g) has about 0.6 g carbohydrate.",
+        "tags": [
+          "dessert",
+          "low-cal"
+        ],
+        "serving_grams": 4.2,
+        "iron": 0.05,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172236
+        }
+      },
+      {
+        "id": "xylitol",
+        "name": "Xylitol",
+        "category": "Sugar substitutes",
+        "subcategory": "Sugar alcohols",
+        "food_group": "Sweets",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "keto baking",
+          "sweetening coffee",
+          "sugar-free gum"
+        ],
+        "aliases": [
+          "birch sugar"
+        ],
+        "calories": 250,
+        "carbs": 100,
+        "protein": 0,
+        "fiber": 0,
+        "fat": 0,
+        "sodium": 0,
+        "sugar": 0,
+        "saturated_fat": 0,
+        "notes": "Granulated, as sold. A sugar alcohol about as sweet as sugar with roughly 60% of its energy. By the usual convention half of it counts toward net carbs, so non-impact carbs are set to 50. Toxic to dogs.",
+        "tags": [],
+        "serving_grams": 4,
+        "iron": 0,
+        "non_impact_carbs": 50,
+        "source": {
+          "db": "label",
+          "note": "Now Foods Xylitol (FDC branded record 392084), 4 g teaspoon: 10 kcal, 4 g carbohydrate, 4 g xylitol, 0 g sugars, 0 mg sodium"
+        }
+      },
+      {
+        "id": "sucralose-sweetener",
+        "name": "Sucralose sweetener (packet)",
+        "category": "Sugar substitutes",
+        "subcategory": "High-intensity sweeteners",
+        "food_group": "Sweets",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "coffee",
+          "iced tea",
+          "yogurt"
+        ],
+        "aliases": [
+          "sucralose",
+          "splenda"
+        ],
+        "calories": 336,
+        "carbs": 91.2,
+        "protein": 0,
+        "fiber": 0,
+        "fat": 0,
+        "sodium": 0,
+        "sugar": 80.3,
+        "saturated_fat": 0,
+        "notes": "As sold: sucralose bulked with dextrose and maltodextrin, so by weight it is nearly all carbohydrate. A 1 g packet sweetens like 2 teaspoons of sugar and carries 0.9 g carbohydrate; liquid sucralose drops carry none.",
+        "tags": [],
+        "serving_grams": 1,
+        "iron": 0,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170257
+        }
+      },
+      {
+        "id": "collagen-peptides",
+        "name": "Collagen peptides",
+        "category": "Protein powders",
+        "subcategory": "Collagen protein",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "animal_byproduct"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "coffee",
+          "smoothies",
+          "keto baking"
+        ],
+        "aliases": [
+          "hydrolyzed collagen",
+          "collagen powder",
+          "collagen hydrolysate"
+        ],
+        "calories": 350,
+        "carbs": 0,
+        "protein": 90,
+        "fiber": 0,
+        "fat": 0,
+        "sodium": 250,
+        "sugar": 0,
+        "saturated_fat": 0,
+        "notes": "Unflavored dry powder, as sold; dissolves without gelling. Usually made from beef hide (fish and other sources exist, so check the label). It has no tryptophan, so it is not a complete protein. Brand-label values.",
+        "form": "powdered",
+        "tags": [
+          "high-protein"
+        ],
+        "serving_grams": 20,
+        "iron": 0,
+        "source": {
+          "db": "label",
+          "note": "Purely Inspired Unflavored Collagen Peptides (FDC branded record 2666386), 20 g scoop: 70 kcal, 0 g fat, 0 g carbohydrate, 18 g protein, 50 mg sodium; hydrolyzed collagen peptides, silicon dioxide"
+        }
+      },
+      {
+        "id": "lite-salt",
+        "name": "Lite salt (potassium blend)",
+        "category": "Salt & seasonings",
+        "subcategory": "Salt",
+        "food_group": "Herbs & spices",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "seasoning",
+          "electrolyte drink",
+          "broth"
+        ],
+        "aliases": [
+          "low-sodium salt",
+          "potassium salt",
+          "half salt",
+          "electrolyte salt"
+        ],
+        "calories": 0,
+        "carbs": 0,
+        "protein": 0,
+        "fiber": 0,
+        "fat": 0,
+        "sodium": 20700,
+        "sugar": 0,
+        "saturated_fat": 0,
+        "notes": "As sold. About half table salt and half potassium chloride: a quarter teaspoon (1.4 g) has 290 mg sodium and 350 mg potassium. Anyone with kidney disease or on a potassium-sparing medicine should ask a clinician before using it.",
+        "tags": [
+          "high-sodium",
+          "low-cal"
+        ],
+        "serving_grams": 1.4,
+        "iron": 0,
+        "source": {
+          "db": "label",
+          "note": "Morton Lite Salt (FDC branded record 2573378), 1.4 g quarter teaspoon: 0 kcal, 290 mg sodium, 350 mg potassium; salt, potassium chloride, calcium silicate, magnesium carbonate, dextrose, potassium iodide"
+        }
+      },
+      {
+        "id": "ketchup-no-sugar-added",
+        "name": "Ketchup (no sugar added)",
+        "category": "Sauces",
+        "subcategory": "Tomato condiments",
+        "food_group": "Condiments & sauces",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "burgers",
+          "meatloaf glaze",
+          "dipping sauce"
+        ],
+        "aliases": [
+          "sugar-free ketchup",
+          "keto ketchup",
+          "unsweetened ketchup"
+        ],
+        "calories": 62,
+        "carbs": 6.3,
+        "protein": 0,
+        "fiber": 0,
+        "fat": 0,
+        "sodium": 1190,
+        "sugar": 6.3,
+        "saturated_fat": 0,
+        "notes": "As sold. Ketchup sweetened with stevia instead of sugar: about 1 g carbohydrate a tablespoon against 4 to 5 g for regular. The label rounds to whole grams per 16 g tablespoon, so the per-100 g figures are coarse.",
+        "tags": [
+          "condiment",
+          "high-sodium",
+          "low-cal"
+        ],
+        "serving_grams": 16,
+        "iron": 0,
+        "source": {
+          "db": "label",
+          "note": "Heinz No Sugar Added Tomato Ketchup (FDC branded record 2594363), 16 g tablespoon: 10 kcal, 0 g fat, 1 g carbohydrate, 1 g sugars, 0 g protein, 190 mg sodium; tomato concentrate, vinegar, salt, natural flavoring, stevia leaf extract, onion powder"
+        }
+      },
+      {
+        "id": "dark-chocolate-sugar-free",
+        "name": "Dark chocolate (sugar-free)",
+        "category": "Candy & desserts",
+        "subcategory": "Chocolate",
+        "food_group": "Sweets",
+        "contains": [
+          "caffeine"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "keto dessert",
+          "chopped into baking",
+          "fat bombs"
+        ],
+        "aliases": [
+          "sugar-free chocolate",
+          "stevia chocolate",
+          "keto chocolate",
+          "no sugar added chocolate"
+        ],
+        "calories": 441,
+        "carbs": 44.1,
+        "protein": 10.1,
+        "fiber": 20.2,
+        "fat": 42.8,
+        "sodium": 6,
+        "sugar": 1,
+        "saturated_fat": 26.4,
+        "notes": "As sold. Dark chocolate (about 70% cacao) sweetened with erythritol and stevia, with chicory fiber. Non-impact carbs are the erythritol (5 g per serving on the label), leaving about 2 g net carbs in a 30 g serving. Bars sweetened with maltitol count for more.",
+        "tags": [
+          "dessert",
+          "high-fiber",
+          "iron-rich",
+          "snack"
+        ],
+        "serving_grams": 30,
+        "iron": 15.1,
+        "non_impact_carbs": 16,
+        "source": {
+          "db": "label",
+          "note": "Lily's Extra Dark Chocolate Style Bar, 70% cacao, 2.8 oz (79 g), maker's nutrition panel: per bar 350 kcal, 34 g fat, 21 g saturated fat, 35 g carbohydrate, 16 g fiber, under 1 g sugars, 8 g protein, 5 mg sodium, 12 mg iron; per serving (about 2.5 per bar) 13 g carbohydrate, 6 g fiber, 5 g erythritol, 2 g net carbs. Per-100 g values are the per-bar figures divided by 0.794"
+        }
+      },
+      {
+        "id": "dark-chocolate-85",
+        "name": "Dark chocolate (85% cocoa)",
+        "category": "Candy & desserts",
+        "subcategory": "Chocolate",
+        "food_group": "Sweets",
+        "contains": [
+          "caffeine"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "snack square",
+          "keto dessert",
+          "grated over yogurt"
+        ],
+        "aliases": [
+          "85% dark chocolate",
+          "extra dark chocolate"
+        ],
+        "calories": 567,
+        "carbs": 36.7,
+        "protein": 13.3,
+        "fiber": 13.3,
+        "fat": 46.7,
+        "sodium": 33,
+        "sugar": 13.3,
+        "saturated_fat": 26.7,
+        "notes": "As sold. About 23 g net carbs per 100 g, or 7 g in a 30 g serving of three squares; a 90% bar has about half the sugar. Brand-label values.",
+        "tags": [
+          "dessert",
+          "high-fiber",
+          "iron-rich",
+          "snack"
+        ],
+        "serving_grams": 30,
+        "iron": 10.0,
+        "source": {
+          "db": "label",
+          "note": "Lindt Excellence 85% Cocoa Dark Chocolate (FDC branded record 2019537), 30 g serving: 170 kcal, 14 g fat, 8 g saturated fat, 11 g carbohydrate, 4 g fiber, 4 g sugars, 4 g protein, 10 mg sodium; the 90% bar (FDC branded record 2528943) lists 9 g carbohydrate, 5 g fiber and 2 g sugars per 30 g"
+        }
+      },
+      {
+        "id": "hearts-of-palm",
+        "name": "Hearts of palm (canned)",
+        "category": "Other vegetables",
+        "subcategory": "Shoots",
+        "food_group": "Vegetables",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "salad",
+          "ceviche-style salad",
+          "low-carb pasta swap"
+        ],
+        "aliases": [
+          "palm hearts",
+          "palmito"
+        ],
+        "calories": 28,
+        "carbs": 4.62,
+        "protein": 2.52,
+        "fiber": 2.4,
+        "fat": 0.62,
+        "sodium": 426,
+        "sugar": 1,
+        "saturated_fat": 0.13,
+        "notes": "Canned, drained. About 2 g net carbs per 100 g. USDA gives no sugars figure for it; the 1 g shown is from a store-brand label (FDC branded record 1651825).",
+        "form": "canned",
+        "tags": [
+          "low-cal"
+        ],
+        "serving_grams": 73,
+        "iron": 3.13,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168569
+        }
+      },
+      {
+        "id": "butter-salted",
+        "name": "Butter (salted)",
+        "category": "Cream & butter",
+        "subcategory": "Butter",
+        "food_group": "Dairy",
+        "contains": [
+          "dairy"
+        ],
+        "group_weights": [
+          0,
+          0,
+          1
+        ],
+        "examples": [
+          "toast",
+          "pan sauce",
+          "finishing vegetables"
+        ],
+        "aliases": [
+          "salted butter"
+        ],
+        "calories": 717,
+        "carbs": 0.06,
+        "protein": 0.85,
+        "fiber": 0,
+        "fat": 81.1,
+        "sodium": 643,
+        "sugar": 0.06,
+        "saturated_fat": 51.4,
+        "notes": "As sold. The same fat as unsalted butter, with about 90 mg sodium a tablespoon.",
+        "tags": [
+          "high-sodium"
+        ],
+        "serving_grams": 14,
+        "iron": 0.02,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173410
+        }
+      },
+      {
+        "id": "whey-protein-isolate",
+        "name": "Whey protein isolate",
+        "category": "Protein powders",
+        "subcategory": "Whey protein",
+        "food_group": "Dairy",
+        "contains": [
+          "dairy"
+        ],
+        "group_weights": [
+          0,
+          0,
+          1
+        ],
+        "examples": [
+          "protein shakes",
+          "keto baking",
+          "protein pancakes"
+        ],
+        "aliases": [
+          "whey isolate",
+          "wpi",
+          "unflavored whey isolate"
+        ],
+        "calories": 393,
+        "carbs": 3.6,
+        "protein": 89.3,
+        "fiber": 0,
+        "fat": 1.8,
+        "sodium": 161,
+        "sugar": 0,
+        "saturated_fat": 0,
+        "notes": "Unflavored dry powder, as sold: about 90% protein, with 1 g carbohydrate a scoop. Flavored powders and whey concentrate carry more carbohydrate. Brand-label values.",
+        "form": "powdered",
+        "tags": [
+          "high-protein"
+        ],
+        "serving_grams": 28,
+        "iron": 0,
+        "source": {
+          "db": "label",
+          "note": "Now Foods Whey Protein Isolate, unflavored (FDC branded record 1744068), 28 g scoop: 110 kcal, 0.5 g fat, 1 g carbohydrate, 0 g sugars, 25 g protein, 45 mg sodium; whey protein isolate, sunflower lecithin"
+        }
+      },
+      {
+        "id": "water",
+        "name": "Water",
+        "category": "Water & sugar-free drinks",
+        "subcategory": "Still water",
+        "food_group": "Beverages",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "drinking",
+          "cooking liquid",
+          "dough"
+        ],
+        "aliases": [
+          "tap water",
+          "drinking water"
+        ],
+        "calories": 0,
+        "carbs": 0,
+        "protein": 0,
+        "fiber": 0,
+        "fat": 0,
+        "sodium": 4,
+        "sugar": 0,
+        "saturated_fat": 0,
+        "notes": "Tap water. No energy or carbohydrate and a trace of minerals; listed so a recipe can count the water it is made with.",
+        "tags": [
+          "low-cal"
+        ],
+        "serving_grams": 237,
+        "iron": 0,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173647
+        }
+      },
+      {
+        "id": "french-fries",
+        "name": "French fries",
+        "category": "Starchy vegetables",
+        "subcategory": "Potatoes",
+        "food_group": "Vegetables",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "burger and fries",
+          "fish and chips",
+          "poutine"
+        ],
+        "aliases": [
+          "fries",
+          "french fried potatoes",
+          "frites"
+        ],
+        "calories": 312,
+        "carbs": 41.4,
+        "protein": 3.43,
+        "fiber": 3.8,
+        "fat": 14.7,
+        "sodium": 210,
+        "sugar": 0.3,
+        "saturated_fat": 2.34,
+        "notes": "Deep-fried in vegetable oil, as eaten (fast-food style); the frying oil is already counted. A medium serving is about 117 g.",
+        "tags": [],
+        "serving_grams": 117,
+        "iron": 0.81,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170698
+        }
+      },
+      {
+        "id": "refried-beans",
+        "name": "Refried beans (canned, vegetarian)",
+        "category": "Legumes",
+        "subcategory": "Beans",
+        "food_group": "Protein (plant)",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "bean burrito",
+          "tostadas",
+          "huevos rancheros"
+        ],
+        "aliases": [
+          "frijoles refritos",
+          "refried pinto beans"
+        ],
+        "calories": 83,
+        "carbs": 13.5,
+        "protein": 5.28,
+        "fiber": 4.7,
+        "fat": 0.87,
+        "sodium": 430,
+        "sugar": 0.59,
+        "saturated_fat": 0.142,
+        "notes": "Canned, as sold, made without lard. Traditional-style cans are usually made with lard (pork) and are slightly richer: 90 kcal and 2 g fat per 100 g.",
+        "form": "canned",
+        "tags": [
+          "low-cal"
+        ],
+        "serving_grams": 121,
+        "iron": 1.7,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174296
+        }
+      },
+      {
+        "id": "green-peas",
+        "name": "Green peas (cooked)",
+        "category": "Starchy vegetables",
+        "subcategory": "Peas",
+        "food_group": "Vegetables",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "side dish",
+          "fried rice",
+          "shepherd's pie"
+        ],
+        "aliases": [
+          "garden peas",
+          "english peas",
+          "sweet peas",
+          "frozen peas"
+        ],
+        "calories": 78,
+        "carbs": 14.3,
+        "protein": 5.15,
+        "fiber": 4.5,
+        "fat": 0.27,
+        "sodium": 72,
+        "sugar": 4.4,
+        "saturated_fat": 0.049,
+        "notes": "Frozen peas, boiled and drained, no salt. About 10 g net carbs per 100 g, so they count as a starchy vegetable.",
+        "form": "cooked",
+        "tags": [
+          "low-cal"
+        ],
+        "serving_grams": 80,
+        "iron": 1.52,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170017
+        }
+      },
+      {
+        "id": "enchilada-sauce",
+        "name": "Enchilada sauce (red)",
+        "category": "Sauces",
+        "subcategory": "Cooking sauces",
+        "food_group": "Condiments & sauces",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "enchiladas",
+          "chilaquiles",
+          "burrito bowls"
+        ],
+        "aliases": [
+          "red enchilada sauce",
+          "red chile sauce"
+        ],
+        "calories": 30,
+        "carbs": 4.87,
+        "protein": 0.62,
+        "fiber": 0.5,
+        "fat": 0.91,
+        "sodium": 547,
+        "sugar": 1.83,
+        "saturated_fat": 0.111,
+        "notes": "Canned mild red sauce, ready to serve. A quarter cup is 56 g.",
+        "tags": [
+          "condiment",
+          "low-cal"
+        ],
+        "serving_grams": 56,
+        "iron": 0.67,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174074
+        }
+      },
+      {
+        "id": "marinara-sauce",
+        "name": "Marinara sauce",
+        "category": "Sauces",
+        "subcategory": "Cooking sauces",
+        "food_group": "Condiments & sauces",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "spaghetti",
+          "pizza",
+          "chicken parmigiana"
+        ],
+        "aliases": [
+          "pasta sauce",
+          "spaghetti sauce",
+          "pizza sauce",
+          "red sauce",
+          "tomato pasta sauce"
+        ],
+        "calories": 50,
+        "carbs": 7.43,
+        "protein": 1.39,
+        "fiber": 1.8,
+        "fat": 1.61,
+        "sodium": 437,
+        "sugar": 4.91,
+        "saturated_fat": 0.218,
+        "notes": "Jarred, ready to serve. About 5.6 g net carbs per 100 g, 7 g in a half cup; no-sugar-added jars run lower, so check the label.",
+        "tags": [
+          "condiment",
+          "low-cal"
+        ],
+        "serving_grams": 132,
+        "iron": 0.73,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171192
+        }
+      },
+      {
+        "id": "egg-noodle-cooked",
+        "name": "Egg noodles (cooked)",
+        "category": "Refined grains",
+        "subcategory": "Pasta",
+        "food_group": "Grains",
+        "contains": [
+          "gluten",
+          "eggs"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "beef stroganoff",
+          "chicken noodle soup",
+          "lo mein"
+        ],
+        "aliases": [
+          "cooked egg noodles"
+        ],
+        "calories": 138,
+        "carbs": 25.2,
+        "protein": 4.54,
+        "fiber": 1.2,
+        "fat": 2.07,
+        "sodium": 5,
+        "sugar": 0.4,
+        "saturated_fat": 0.419,
+        "notes": "Cooked: boiled without salt and drained. The dry noodle is a separate row. One cup is 160 g.",
+        "form": "cooked",
+        "tags": [],
+        "serving_grams": 160,
+        "iron": 1.47,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169732
+        }
+      },
+      {
+        "id": "mashed-potatoes",
+        "name": "Mashed potatoes",
+        "category": "Starchy vegetables",
+        "subcategory": "Potatoes",
+        "food_group": "Vegetables",
+        "contains": [
+          "dairy"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "meatloaf dinner",
+          "shepherd's pie topping",
+          "bangers and mash"
+        ],
+        "aliases": [
+          "mashed potato",
+          "potato mash",
+          "mash"
+        ],
+        "calories": 113,
+        "carbs": 16.8,
+        "protein": 1.86,
+        "fiber": 1.5,
+        "fat": 4.22,
+        "sodium": 317,
+        "sugar": 1.43,
+        "saturated_fat": 2.61,
+        "notes": "Home-prepared with whole milk and butter, as eaten; the sodium includes added salt. One cup is 210 g.",
+        "tags": [],
+        "serving_grams": 210,
+        "iron": 0.26,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168555
+        }
+      },
+      {
+        "id": "hash-browns",
+        "name": "Hash browns",
+        "category": "Starchy vegetables",
+        "subcategory": "Potatoes",
+        "food_group": "Vegetables",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "diner breakfast",
+          "breakfast burrito",
+          "full English breakfast"
+        ],
+        "aliases": [
+          "hashed browns",
+          "hash brown potatoes"
+        ],
+        "calories": 265,
+        "carbs": 35.1,
+        "protein": 3.0,
+        "fiber": 3.2,
+        "fat": 12.5,
+        "sodium": 342,
+        "sugar": 1.49,
+        "saturated_fat": 1.88,
+        "notes": "Home-prepared, pan-fried in oil, as eaten; the frying oil is already counted. One cup is 156 g.",
+        "tags": [
+          "breakfast"
+        ],
+        "serving_grams": 78,
+        "iron": 0.55,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170036
+        }
+      },
+      {
+        "id": "baked-beans",
+        "name": "Baked beans (canned)",
+        "category": "Legumes",
+        "subcategory": "Beans",
+        "food_group": "Protein (plant)",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "full English breakfast",
+          "beans on toast",
+          "barbecue side"
+        ],
+        "aliases": [
+          "canned baked beans",
+          "beans in tomato sauce"
+        ],
+        "calories": 94,
+        "carbs": 21.1,
+        "protein": 4.75,
+        "fiber": 4.1,
+        "fat": 0.37,
+        "sodium": 343,
+        "sugar": 7.96,
+        "saturated_fat": 0.071,
+        "notes": "Canned, plain or vegetarian, as sold, sauce included. The sauce is sweetened: 8 g sugars per 100 g.",
+        "form": "canned",
+        "tags": [
+          "low-cal"
+        ],
+        "serving_grams": 127,
+        "iron": 1.19,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 175182
+        }
+      },
+      {
+        "id": "lemon-juice",
+        "name": "Lemon juice",
+        "category": "Citrus",
+        "subcategory": "Citrus juice",
+        "food_group": "Fruits",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "vinaigrette",
+          "marinades",
+          "finishing fish"
+        ],
+        "aliases": [
+          "fresh lemon juice",
+          "juice of a lemon"
+        ],
+        "calories": 22,
+        "carbs": 6.9,
+        "protein": 0.35,
+        "fiber": 0.3,
+        "fat": 0.24,
+        "sodium": 1,
+        "sugar": 2.52,
+        "saturated_fat": 0.04,
+        "notes": "Raw, freshly squeezed. One lemon yields about 48 g; a tablespoon is 15 g with about 1 g carbohydrate.",
+        "tags": [
+          "low-cal"
+        ],
+        "serving_grams": 15,
+        "iron": 0.08,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 167747
+        }
+      },
+      {
+        "id": "lime-juice",
+        "name": "Lime juice",
+        "category": "Citrus",
+        "subcategory": "Citrus juice",
+        "food_group": "Fruits",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "ceviche",
+          "guacamole",
+          "pad thai"
+        ],
+        "aliases": [
+          "fresh lime juice",
+          "juice of a lime"
+        ],
+        "calories": 25,
+        "carbs": 8.42,
+        "protein": 0.42,
+        "fiber": 0.4,
+        "fat": 0.07,
+        "sodium": 2,
+        "sugar": 1.69,
+        "saturated_fat": 0.008,
+        "notes": "Raw, freshly squeezed. One lime yields about 44 g; a tablespoon is 15 g with about 1.3 g carbohydrate.",
+        "tags": [
+          "low-cal"
+        ],
+        "serving_grams": 15,
+        "iron": 0.09,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168156
+        }
+      },
+      {
+        "id": "grits-cooked",
+        "name": "Grits (cooked)",
+        "category": "Refined grains",
+        "subcategory": "Corn",
+        "food_group": "Grains",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "shrimp and grits",
+          "breakfast bowl",
+          "cheese grits"
+        ],
+        "aliases": [
+          "cooked grits",
+          "corn grits",
+          "hominy grits"
+        ],
+        "calories": 71,
+        "carbs": 14.8,
+        "protein": 1.71,
+        "fiber": 0.8,
+        "fat": 0.46,
+        "sodium": 2,
+        "sugar": 0.12,
+        "saturated_fat": 0.066,
+        "notes": "Cooked with water, no salt, as eaten. Dry grits are a separate row. One cup is 257 g.",
+        "form": "cooked",
+        "tags": [
+          "breakfast",
+          "low-cal"
+        ],
+        "serving_grams": 257,
+        "iron": 0.57,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171655
+        }
+      },
+      {
+        "id": "potato-chips",
+        "name": "Potato chips",
+        "category": "Baked snacks & pastries",
+        "subcategory": "Chips",
+        "food_group": "Grains",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "snack",
+          "sandwich side",
+          "crushed as a crust"
+        ],
+        "aliases": [
+          "crisps",
+          "potato crisps"
+        ],
+        "calories": 532,
+        "carbs": 53.8,
+        "protein": 6.39,
+        "fiber": 3.1,
+        "fat": 34.0,
+        "sodium": 527,
+        "sugar": 0.33,
+        "saturated_fat": 3.4,
+        "notes": "Plain, salted, as sold. A 28 g handful is about 22 chips.",
+        "tags": [
+          "snack"
+        ],
+        "serving_grams": 28,
+        "iron": 1.28,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169677
+        }
+      },
+      {
+        "id": "pancake",
+        "name": "Pancake (plain)",
+        "category": "Bread & rolls",
+        "subcategory": "Pancakes & waffles",
+        "food_group": "Grains",
+        "contains": [
+          "gluten",
+          "dairy",
+          "eggs"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "pancakes and syrup",
+          "short stack",
+          "breakfast platter"
+        ],
+        "aliases": [
+          "pancakes",
+          "hotcakes",
+          "buttermilk pancake"
+        ],
+        "calories": 233,
+        "carbs": 37.8,
+        "protein": 5.23,
+        "fiber": 1.0,
+        "fat": 6.83,
+        "sodium": 461,
+        "sugar": 8.32,
+        "saturated_fat": 1.16,
+        "notes": "Ready-to-heat frozen pancake (includes buttermilk), as sold; one is about 41 g. Home-made from a recipe is close in energy but lower in carbohydrate: 227 kcal, 28 g carbohydrate and 9.7 g fat per 100 g (FDC 175009).",
+        "tags": [
+          "breakfast",
+          "iron-rich"
+        ],
+        "serving_grams": 82,
+        "iron": 5.67,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172771
+        }
+      },
+      {
+        "id": "waffle",
+        "name": "Waffle (plain)",
+        "category": "Bread & rolls",
+        "subcategory": "Pancakes & waffles",
+        "food_group": "Grains",
+        "contains": [
+          "gluten",
+          "dairy",
+          "eggs"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "chicken and waffles",
+          "waffles with berries",
+          "breakfast platter"
+        ],
+        "aliases": [
+          "waffles",
+          "frozen waffle"
+        ],
+        "calories": 285,
+        "carbs": 43.0,
+        "protein": 6.47,
+        "fiber": 2.2,
+        "fat": 9.7,
+        "sodium": 638,
+        "sugar": 4.91,
+        "saturated_fat": 1.53,
+        "notes": "Ready-to-heat frozen waffle, as sold; a 4-inch square is about 35 g. Home-made from a recipe is richer: 291 kcal, 33 g carbohydrate and 14 g fat per 100 g (FDC 175039).",
+        "tags": [
+          "breakfast",
+          "high-sodium",
+          "iron-rich"
+        ],
+        "serving_grams": 70,
+        "iron": 5.61,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 175038
+        }
+      },
+      {
+        "id": "grape-leaves",
+        "name": "Grape leaves (canned)",
+        "category": "Pickled vegetables",
+        "subcategory": "Other pickled",
+        "food_group": "Condiments & sauces",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "dolma",
+          "dolmades",
+          "sarma"
+        ],
+        "aliases": [
+          "vine leaves",
+          "grape vine leaves",
+          "brined grape leaves"
+        ],
+        "calories": 69,
+        "carbs": 11.7,
+        "protein": 4.27,
+        "fiber": 9.9,
+        "fat": 1.97,
+        "sodium": 2850,
+        "sugar": 1.8,
+        "saturated_fat": 0.312,
+        "notes": "Canned in brine, as sold; a leaf is about 4 g. USDA gives no sugars figure for it: the 1.8 g shown is the most it can be (carbohydrate minus fiber).",
+        "form": "canned",
+        "tags": [
+          "high-fiber",
+          "high-sodium",
+          "low-cal"
+        ],
+        "serving_grams": 16,
+        "iron": 2.98,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169393
+        }
+      }
+    ]
+  },
+  "micronutrients": {
+    "turkey-bacon": {
+      "potassium": 666,
+      "magnesium": 30,
+      "fdc_id": 171639
+    },
+    "beef-bacon": {
+      "potassium": 412,
+      "magnesium": 27,
+      "fdc_id": 170198
+    },
+    "beef-breakfast-sausage": {
+      "potassium": 258,
+      "magnesium": 14,
+      "fdc_id": 174618
+    },
+    "turkey-sausage": {
+      "potassium": 298,
+      "magnesium": 21,
+      "fdc_id": 173871
+    },
+    "beef-pepperoni": {
+      "potassium": 190,
+      "fdc_id": 2699009
+    },
+    "chicken-skin-crisps": {
+      "potassium": 561,
+      "fdc_id": 1996960
+    },
+    "beef-gelatin": {
+      "potassium": 16,
+      "magnesium": 22,
+      "fdc_id": 169599
+    },
+    "vanilla-flavoring-alcohol-free": {
+      "potassium": 0,
+      "magnesium": 1,
+      "fdc_id": 172236
+    },
+    "sucralose-sweetener": {
+      "potassium": 4,
+      "magnesium": 0,
+      "fdc_id": 170257
+    },
+    "lite-salt": {
+      "potassium": 25000,
+      "fdc_id": 2573378
+    },
+    "dark-chocolate-85": {
+      "potassium": 373,
+      "fdc_id": 2019537
+    },
+    "hearts-of-palm": {
+      "potassium": 177,
+      "magnesium": 38,
+      "fdc_id": 168569
+    },
+    "butter-salted": {
+      "potassium": 24,
+      "magnesium": 2,
+      "fdc_id": 173410
+    },
+    "whey-protein-isolate": {
+      "potassium": 554,
+      "fdc_id": 1744068
+    },
+    "water": {
+      "potassium": 0,
+      "magnesium": 1,
+      "fdc_id": 173647
+    },
+    "french-fries": {
+      "potassium": 579,
+      "magnesium": 35,
+      "fdc_id": 170698
+    },
+    "refried-beans": {
+      "potassium": 344,
+      "magnesium": 38,
+      "fdc_id": 174296
+    },
+    "green-peas": {
+      "potassium": 110,
+      "magnesium": 22,
+      "fdc_id": 170017
+    },
+    "enchilada-sauce": {
+      "potassium": 101,
+      "magnesium": 6,
+      "fdc_id": 174074
+    },
+    "marinara-sauce": {
+      "potassium": 320,
+      "magnesium": 18,
+      "fdc_id": 171192
+    },
+    "egg-noodle-cooked": {
+      "potassium": 38,
+      "magnesium": 21,
+      "fdc_id": 169732
+    },
+    "mashed-potatoes": {
+      "potassium": 284,
+      "magnesium": 18,
+      "fdc_id": 168555
+    },
+    "hash-browns": {
+      "potassium": 576,
+      "magnesium": 35,
+      "fdc_id": 170036
+    },
+    "baked-beans": {
+      "potassium": 224,
+      "magnesium": 27,
+      "fdc_id": 175182
+    },
+    "lemon-juice": {
+      "potassium": 103,
+      "magnesium": 6,
+      "fdc_id": 167747
+    },
+    "lime-juice": {
+      "potassium": 117,
+      "magnesium": 8,
+      "fdc_id": 168156
+    },
+    "grits-cooked": {
+      "potassium": 27,
+      "magnesium": 7,
+      "fdc_id": 171655
+    },
+    "potato-chips": {
+      "potassium": 1200,
+      "magnesium": 63,
+      "fdc_id": 169677
+    },
+    "pancake": {
+      "potassium": 90,
+      "magnesium": 14,
+      "fdc_id": 172771
+    },
+    "waffle": {
+      "potassium": 125,
+      "magnesium": 23,
+      "fdc_id": 175038
+    },
+    "grape-leaves": {
+      "potassium": 29,
+      "magnesium": 14,
+      "fdc_id": 169393
+    }
+  }
+}

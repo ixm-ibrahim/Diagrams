@@ -1,0 +1,310 @@
+{
+  "about": "Ingredient rows that must carry a restriction tag, checked by tests/test_data.py. A restriction hides a food only through its tags, and no other test notices a tag that goes missing: the validator's word lists cover pork, alcohol and gelatin in names only, and the app's tests take their expectations from the tags themselves. Each row here was read for the tag (its label, its usual recipe or its own notes). To take a tag off one of these rows, remove the pair here in the same change and say why in the patch. A pair whose row does not carry the tag yet is waited for while a pending patch adds it.",
+  "carriers": {
+    "peanut-butter": [
+      "peanut"
+    ],
+    "peanut": [
+      "peanut"
+    ],
+    "shrimp": [
+      "shellfish"
+    ],
+    "all-purpose-flour": [
+      "gluten"
+    ],
+    "whole-milk": [
+      "dairy"
+    ],
+    "egg-whole": [
+      "eggs"
+    ],
+    "almond": [
+      "tree_nut"
+    ],
+    "tofu-firm": [
+      "soy"
+    ],
+    "tahini": [
+      "sesame"
+    ],
+    "salmon": [
+      "fish"
+    ],
+    "wild-boar": [
+      "pork"
+    ],
+    "head-cheese": [
+      "pork"
+    ],
+    "italian-sausage": [
+      "pork"
+    ],
+    "ale": [
+      "alcohol"
+    ],
+    "vanilla-extract": [
+      "alcohol"
+    ],
+    "teriyaki-sauce": [
+      "alcohol"
+    ],
+    "breakfast-sausage": [
+      "pork"
+    ],
+    "liverwurst": [
+      "pork"
+    ],
+    "summer-sausage": [
+      "pork"
+    ],
+    "xo-sauce": [
+      "pork"
+    ],
+    "liverwurst-braunschweiger": [
+      "pork"
+    ],
+    "ipa": [
+      "alcohol"
+    ],
+    "stout-beer": [
+      "alcohol"
+    ],
+    "lard": [
+      "pork"
+    ],
+    "bacon": [
+      "pork"
+    ],
+    "gelatin": [
+      "gelatin"
+    ],
+    "wine-red": [
+      "alcohol"
+    ],
+    "soy-sauce": [
+      "gluten",
+      "soy"
+    ],
+    "cashew": [
+      "tree_nut"
+    ],
+    "walnut": [
+      "tree_nut"
+    ],
+    "cod": [
+      "fish"
+    ],
+    "crab": [
+      "shellfish"
+    ],
+    "lobster": [
+      "shellfish"
+    ],
+    "parmesan": [
+      "dairy"
+    ],
+    "butter": [
+      "dairy"
+    ],
+    "sesame-seed": [
+      "sesame"
+    ],
+    "sesame-oil": [
+      "sesame"
+    ],
+    "mirin": [
+      "alcohol"
+    ],
+    "sake": [
+      "alcohol"
+    ],
+    "pork-belly": [
+      "pork"
+    ],
+    "ham": [
+      "pork"
+    ],
+    "prosciutto": [
+      "pork"
+    ],
+    "pepperoni": [
+      "pork"
+    ],
+    "salami": [
+      "pork"
+    ],
+    "marshmallow": [
+      "gelatin"
+    ],
+    "fish-sauce": [
+      "fish"
+    ],
+    "oyster-sauce": [
+      "shellfish"
+    ],
+    "pickled-herring": [
+      "alcohol"
+    ],
+    "mustard-dijon": [
+      "alcohol"
+    ],
+    "candy-corn": [
+      "gelatin",
+      "sesame",
+      "honey"
+    ],
+    "mole-paste": [
+      "peanut",
+      "sesame",
+      "gluten"
+    ],
+    "hoisin": [
+      "sesame"
+    ],
+    "mortadella": [
+      "tree_nut"
+    ],
+    "kimchi": [
+      "fish",
+      "shellfish"
+    ],
+    "miso-broth": [
+      "fish",
+      "gluten"
+    ],
+    "green-curry-paste": [
+      "shellfish"
+    ],
+    "massaman-paste": [
+      "shellfish"
+    ],
+    "okonomiyaki-sauce": [
+      "shellfish"
+    ],
+    "corn-flakes": [
+      "gluten"
+    ],
+    "rice-cereal": [
+      "gluten"
+    ],
+    "tomato-soup": [
+      "gluten"
+    ],
+    "chinese-black-vinegar": [
+      "gluten"
+    ],
+    "asafoetida": [
+      "gluten"
+    ],
+    "mustard-english": [
+      "gluten"
+    ],
+    "shaoxing-wine": [
+      "gluten"
+    ],
+    "doubanjiang": [
+      "gluten"
+    ],
+    "gulab-jamun": [
+      "gluten"
+    ],
+    "licorice-black": [
+      "gluten"
+    ],
+    "steak-sauce-heinz57": [
+      "gluten"
+    ],
+    "chocolate-chips-dark": [
+      "dairy",
+      "soy"
+    ],
+    "chicken-noodle-soup": [
+      "eggs",
+      "soy"
+    ],
+    "chili-crisp": [
+      "soy"
+    ],
+    "beef-jerky": [
+      "soy",
+      "gluten"
+    ],
+    "peanut-sauce": [
+      "soy",
+      "gluten"
+    ],
+    "mustard-whole-grain": [
+      "alcohol"
+    ],
+    "yogurt-fruit": [
+      "gelatin"
+    ],
+    "collagen-peptides": [
+      "gelatin"
+    ],
+    "chicken-sausage": [
+      "pork"
+    ],
+    "yellow-curry-paste": [
+      "shellfish"
+    ],
+    "nam-prik-pao": [
+      "fish"
+    ],
+    "margarine-stick": [
+      "dairy",
+      "soy"
+    ],
+    "margarine-tub": [
+      "dairy",
+      "soy"
+    ],
+    "margarine-light": [
+      "dairy",
+      "soy"
+    ],
+    "chocolate-chips-milk": [
+      "soy"
+    ],
+    "croissant": [
+      "eggs"
+    ],
+    "rice-cracker": [
+      "gluten"
+    ],
+    "ikura": [
+      "gluten"
+    ],
+    "muhammara": [
+      "gluten"
+    ],
+    "blood-sausage": [
+      "gluten"
+    ],
+    "doenjang": [
+      "gluten"
+    ],
+    "graham-crackers": [
+      "honey"
+    ],
+    "mincemeat": [
+      "meat"
+    ],
+    "frog-legs": [
+      "halal_disputed_animal"
+    ],
+    "alligator": [
+      "halal_disputed_animal"
+    ],
+    "injera": [
+      "gluten"
+    ],
+    "english-muffin": [
+      "dairy"
+    ],
+    "snails-escargot": [
+      "halal_disputed_animal"
+    ]
+  }
+}

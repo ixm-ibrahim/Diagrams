@@ -1,17 +1,37 @@
-/* Corner legend.
+/* Color guide: the corner panel that says what the dot colors mean.
  *
- * Phase 4 (original): additive RGB Animal/Plant/Dairy guide.
- * Phase 7: Score-mode gradient (green→red) overlays when Score mode is on.
- * Phase 13.5 rounds 3–5: secondary blends, food_group scheme toggle,
- *   hue-ordered list, fixed-shape body.
- * Phase 13.75: each row is a checkbox — unchecking filters ingredients
- *   in that channel/group out of the active set. Filtered ingredients
- *   render distinctly (smaller + dimmer) so they stay locatable but
- *   are obviously deprioritized.
+ * Two schemes, switched at the top of the panel: A/P/D (the animal / plant /
+ * dairy mix, with its blends listed for reference) and Food group (one color
+ * per group, listed in hue order). Each row is a checkbox. Unchecking one
+ * hides the items of that channel or group: the row's key goes into
+ * state.legendHidden, which the filter pipeline reads like any other filter.
+ * In Score mode the dots are colored by how well they fit the sliders the
+ * user moved, so the panel shows that gradient instead of the schemes. With
+ * no slider moved there is nothing to rank by and the dots keep their scheme
+ * colors; the panel then says so, because the gradient is a key to nothing.
+ *
+ * State: legendOpen (anything but false is open), colorScheme, legendHidden
+ * ({ rgb: [...], food_group: [...] }) and, read only, thresholdMode. In Score
+ * mode also, read only: nutrientUnit, thresholds, thresholdsServing and
+ * normalized.ranges.
  */
 
-import { FOOD_GROUPS_BY_HUE, FOOD_GROUP_COLORS } from '../data/schema.js';
+import { FOOD_GROUPS_BY_HUE, FOOD_GROUP_COLORS, NUTRIENT_FIELDS } from '../data/schema.js';
+import { scoredNutrients } from '../core/scoring.js';
+import { defaultConstraintFor, defaultConstraintForServing } from '../core/nutrient-defaults.js';
+import { normalizeUnit } from '../core/unit.js';
 import { escapeHtml, escapeAttr } from '../util/dom.js';
+
+/* The hover text of "Restore normal coloring" (here and in the thresholds
+ * section). It names the colors the dots go back to by the name the scheme
+ * has on its button in this panel. */
+const SCHEME_NAMES = { rgb: 'A/P/D', food_group: 'Food group' };
+
+export function restoreColoringTitle(scheme) {
+  const name = SCHEME_NAMES[scheme] || SCHEME_NAMES.rgb;
+  return `Back to Filter mode: the dots take their ${name} colors from the Color guide again. `
+    + 'Your slider ranges stay as they are.';
+}
 
 const RGB_PRIMARIES = [
   { key: 'animal', label: 'Animal', css: 'rgb(255, 0, 0)' },
@@ -26,9 +46,45 @@ const RGB_COMBINATIONS = [
   { label: 'All three (near-white)', css: null, swatchClass: 'legend-swatch-tri' },
 ];
 
-export function mountLegend(root, { state } = {}) {
+export function mountLegend(root, {
+  state,
+  /* (unit) => { nutrient: { min, max } }: where the sliders sit before the
+   * user moves them. Optional; without it the same windows are worked out
+   * here from the tables the app seeds its sliders from. */
+  getThresholdDefaults = null,
+} = {}) {
   if (!root) return;
   root.removeAttribute('hidden');
+
+  function thresholdDefaults(unit) {
+    const given = typeof getThresholdDefaults === 'function' ? getThresholdDefaults(unit) : null;
+    if (given) return given;
+    const ranges = (state.get('normalized') || {}).ranges;
+    if (!ranges) return null;
+    const defaults = {};
+    for (const nutrient of NUTRIENT_FIELDS) {
+      if (!ranges[nutrient]) continue;
+      defaults[nutrient] = unit === 'serving'
+        ? defaultConstraintForServing(nutrient, ranges)
+        : defaultConstraintFor(nutrient, ranges);
+    }
+    return defaults;
+  }
+
+  /* Whether Score mode has anything to rank by: only a slider the user moved
+   * counts (core/scoring.js). When the defaults cannot be told, the panel
+   * keeps to the general wording rather than claim that nothing is ranked. */
+  function scoreRanks() {
+    const unit = normalizeUnit(state.get('nutrientUnit'));
+    const thresholds = (unit === 'serving' && state.get('thresholdsServing')) || state.get('thresholds');
+    const defaults = thresholdDefaults(unit);
+    if (!thresholds || !defaults) return true;
+    return scoredNutrients(thresholds, defaults).length > 0;
+  }
+  /* What the Score panel on screen says about that; null while another panel
+   * is showing. Lets a slider drag repaint the panel only when the answer
+   * changes, not on every step of the drag. */
+  let shownRanks = null;
 
   function open()    { state && state.set({ legendOpen: true });  }
   function close()   { state && state.set({ legendOpen: false }); }
@@ -53,9 +109,9 @@ export function mountLegend(root, { state } = {}) {
     lh[sch] = arr;
     state.set({ legendHidden: lh });
   }
-  /* Phase 40 round 3: smart Check-all / Uncheck-all. Flips its label
-   * based on majority — "Uncheck all" when >=half are checked,
-   * "Check all" otherwise. Acts on whichever scheme is active. */
+  /* One bulk button serves both directions: it reads "Uncheck all" while at
+   * least half the rows are checked and "Check all" otherwise (see
+   * bulkToggleHtml). It acts on the scheme that is showing. */
   function setAllHidden(keys, hide) {
     if (!state) return;
     const lh = { ...(state.get('legendHidden') || {}) };
@@ -65,8 +121,13 @@ export function mountLegend(root, { state } = {}) {
   }
 
   function render() {
+    shownRanks = null;
     if (!isOpen()) { renderCollapsed(root, open); return; }
-    if (mode() === 'score') { renderScore(root, close, state); return; }
+    if (mode() === 'score') {
+      shownRanks = scoreRanks();
+      renderScore(root, close, state, shownRanks, scheme());
+      return;
+    }
     if (scheme() === 'food_group') {
       renderFoodGroups(root, close, setScheme, hiddenSet(), toggleHidden, setAllHidden);
     } else {
@@ -76,11 +137,10 @@ export function mountLegend(root, { state } = {}) {
 
   render();
   if (state) {
-    /* Batch 10: entering score mode auto-expands the legend if it was
-     * collapsed — the gradient + restore-coloring button only make
-     * sense when the user can see them. Only fires on the transition
-     * INTO score (not on every render) so a user who explicitly
-     * collapses the legend while in score mode isn't fought. */
+    /* Entering Score mode opens the panel if it was collapsed: the gradient
+     * and the button that leaves Score mode are no use unseen. Only on the
+     * change INTO Score mode, not on every render, so that a user who
+     * collapses the panel while in Score mode is not fought. */
     let lastMode = mode();
     state.subscribe(s => s.thresholdMode, (next) => {
       if (next === 'score' && lastMode !== 'score' && !isOpen()) {
@@ -92,13 +152,19 @@ export function mountLegend(root, { state } = {}) {
     state.subscribe(s => s.colorScheme,   render);
     state.subscribe(s => s.legendOpen,    render);
     state.subscribe(s => s.legendHidden,  render);
+    const onScoreInputs = () => {
+      if (shownRanks !== null && scoreRanks() !== shownRanks) render();
+    };
+    state.subscribe(s => s.thresholds,        onScoreInputs);
+    state.subscribe(s => s.thresholdsServing, onScoreInputs);
+    state.subscribe(s => s.nutrientUnit,      onScoreInputs);
   }
 
-  // Phase 13.75 round 6: publish the legend's actual rendered width as
-  // a CSS variable on :root. The axis-controls panel reads it to park
-  // flush against the legend's left edge — when the legend collapses
-  // from its 220px expanded form down to a small "Legend" pill, the
-  // axis-controls panel slides over to match instead of leaving a gap.
+  // The panel's rendered width is published as a CSS variable on :root. The
+  // axis-controls panel reads it to park flush against this panel's left
+  // edge: when this one collapses from its expanded form to the small
+  // "Legend" pill, the axis-controls panel slides over instead of leaving a
+  // gap.
   const ro = new ResizeObserver(() => {
     document.documentElement.style.setProperty(
       '--legend-width',
@@ -113,6 +179,25 @@ export function mountLegend(root, { state } = {}) {
     );
   });
   ro.observe(root);
+
+  /* The header's height, for the corner panels' height cap (layout.css):
+   * it wraps to a second row in a narrow desktop window, so no fixed number
+   * fits. The Axes panel shares the corner and the cap. */
+  const header = document.querySelector('.app-header');
+  if (header) {
+    /* Written in the next frame and only when it changes: a style written
+     * from inside a resize callback that moves the layout makes the browser
+     * report a ResizeObserver loop. */
+    let published = '';
+    const publishHeader = () => {
+      const value = `${Math.ceil(header.getBoundingClientRect().bottom)}px`;
+      if (value === published) return;
+      published = value;
+      document.documentElement.style.setProperty('--app-header-h', value);
+    };
+    new ResizeObserver(() => requestAnimationFrame(publishHeader)).observe(header);
+    publishHeader();
+  }
 }
 
 /* Mobile: a full-width collapse bar pinned at the BOTTOM of the expanded
@@ -131,12 +216,16 @@ function wireCollapseFoot(root, onClose) {
 }
 
 function schemeToggleHtml(current) {
+  // aria-pressed: the highlight alone tells only a sighted user which scheme
+  // is on.
   return `
     <div class="legend-scheme seg-group" role="group" aria-label="Color scheme">
       <button type="button" class="seg-btn ${current === 'rgb' ? 'is-active' : ''}"
-              data-scheme="rgb" title="Color by animal / plant / dairy mix">A/P/D</button>
+              data-scheme="rgb" aria-pressed="${current === 'rgb'}"
+              title="Color by animal / plant / dairy mix">A/P/D</button>
       <button type="button" class="seg-btn ${current === 'food_group' ? 'is-active' : ''}"
-              data-scheme="food_group" title="Color by food_group">Food group</button>
+              data-scheme="food_group" aria-pressed="${current === 'food_group'}"
+              title="Color by food group">Food group</button>
     </div>
   `;
 }
@@ -257,31 +346,38 @@ function wireBulkToggle(root, allKeys, setAllHidden) {
   });
 }
 
-function renderScore(root, onClose, state) {
+/* What Score mode ranks by, in the words of the panel's title ("targets"):
+ * each slider the user moved sets one, and the others set none. */
+const SCORE_NOTE_RANKED = 'Only the sliders you moved set a target: a lowered maximum means less is '
+  + 'better, a raised minimum more, both the middle of the range.';
+const SCORE_NOTE_IDLE = 'Move a slider to rank. With none moved there is no target, so the dots '
+  + 'keep their own colors.';
+
+function renderScore(root, onClose, state, ranks, scheme) {
   root.classList.remove('legend-collapsed');
   root.innerHTML = `
     <div class="legend-header">
       <strong class="legend-title">Distance from targets</strong>
       <button class="legend-close" type="button" aria-label="Hide color guide">×</button>
     </div>
-    <div class="legend-gradient" aria-hidden="true"></div>
+    <div class="legend-gradient${ranks ? '' : ' is-idle'}" aria-hidden="true"></div>
     <div class="legend-gradient-labels">
       <span>Close</span>
       <span class="muted">Far</span>
     </div>
-    <p class="legend-note muted">Score = RMS distance from each nutrient's target.</p>
+    <p class="legend-note legend-score-note muted" data-score-ranks="${ranks ? 'true' : 'false'}">${
+      escapeHtml(ranks ? SCORE_NOTE_RANKED : SCORE_NOTE_IDLE)}</p>
     <button class="threshold-restore-coloring btn-link" type="button"
-            title="Switch back to Filter mode so dots keep their food-group colors. Threshold values are preserved.">
+            title="${escapeAttr(restoreColoringTitle(scheme))}">
       ↻ Restore normal coloring
     </button>
     ${collapseFootHtml()}
   `;
   root.querySelector('.legend-close').addEventListener('click', onClose);
   wireCollapseFoot(root, onClose);
-  /* Batch 10: mirrors the same button in nutrient-thresholds.js — gives
-   * the user a one-click out from Score mode without having to scroll
-   * the rail to find the Filter tab. State guard kept defensive for
-   * the legend's no-state code path (used in tests / standalone). */
+  /* The same button as in the thresholds section: a way out of Score mode
+   * from here, without scrolling the left panel to find the Filter tab. The
+   * panel can be mounted without a state, hence the guard. */
   const restore = root.querySelector('.threshold-restore-coloring');
   if (restore && state) {
     restore.addEventListener('click', () => state.set({ thresholdMode: 'filter' }));
@@ -290,7 +386,10 @@ function renderScore(root, onClose, state) {
 
 function renderCollapsed(root, onExpand) {
   root.classList.add('legend-collapsed');
-  root.innerHTML = `<button class="legend-expand" type="button">Legend</button>`;
+  // The pill keeps its short label (the phone layout reserves room for it
+  // beside the Axes pill); the title ties it to the panel's own name.
+  root.innerHTML = `<button class="legend-expand" type="button"
+                            title="Show the color guide">Legend</button>`;
   root.querySelector('.legend-expand').addEventListener('click', onExpand);
 }
 

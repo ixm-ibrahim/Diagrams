@@ -1,0 +1,240 @@
+{
+  "id": "420-cookbook-ingredients",
+  "description": "Adds the five pantry ingredients the keto cookbook's recipes use and the table lacked: oat fiber, egg white protein powder, lupin flour, glucomannan powder and low-moisture part-skim mozzarella (the block that is grated at home). Every row carries the USDA record or the product label its values were read from; potassium and magnesium are added where that source gives them.",
+  "ingredients": {
+    "add": [
+      {
+        "id": "oat-fiber",
+        "name": "Oat fiber",
+        "category": "Nut & seed flours",
+        "subcategory": "Seed husks & meals",
+        "food_group": "Grains",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "keto bread",
+          "low-carb flour blend",
+          "extra fiber in a dough"
+        ],
+        "aliases": [
+          "oat fibre",
+          "oat hull fiber"
+        ],
+        "calories": 0,
+        "carbs": 94.4,
+        "protein": 0,
+        "fiber": 94.4,
+        "fat": 0,
+        "sodium": 0,
+        "sugar": 0,
+        "saturated_fat": 0,
+        "notes": "Dry powder, as sold: finely ground oat hulls, almost all of it insoluble fiber, so it adds bulk to a low-carb dough with no energy and no net carbs. Not oat flour or oat bran, which are mostly starch. Made from oats, so gluten-free only if the bag says so.",
+        "form": "powdered",
+        "tags": [
+          "high-fiber",
+          "low-cal"
+        ],
+        "serving_grams": 9,
+        "iron": 0,
+        "source": {
+          "db": "label",
+          "note": "NuNaturals Oat Fiber, 1 tsp (3 g): 0 kcal, 0 g fat, 3 g carbohydrate, 3 g dietary fiber, 0 g sugars, 0 g protein, 0 mg sodium; the label rounds to whole grams. Stored as 94.4 g of fiber per 100 g, the keto cookbook's working figure of 17 g in a quarter cup (18 g), which that label covers; the rest is moisture and ash"
+        }
+      },
+      {
+        "id": "egg-white-protein-powder",
+        "name": "Egg white protein powder",
+        "category": "Protein powders",
+        "subcategory": "Egg white protein",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "eggs"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "egg-white protein bread",
+          "angel food cake",
+          "protein shakes"
+        ],
+        "aliases": [
+          "egg white powder",
+          "dried egg whites",
+          "powdered egg whites",
+          "egg albumen powder"
+        ],
+        "calories": 376,
+        "carbs": 4.47,
+        "protein": 82.4,
+        "fiber": 0,
+        "fat": 0.04,
+        "sodium": 1240,
+        "sugar": 0,
+        "saturated_fat": 0,
+        "notes": "Unflavored dried egg white, as sold (dry powder). It sets when baked, which is what holds an egg-white loaf up; whey and collagen do not. The sodium is the egg white's own.",
+        "form": "powdered",
+        "tags": [
+          "high-protein",
+          "high-sodium"
+        ],
+        "serving_grams": 25,
+        "iron": 0.24,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173427
+        }
+      },
+      {
+        "id": "lupin-flour",
+        "name": "Lupin flour",
+        "category": "Nut & seed flours",
+        "subcategory": "Legume flours",
+        "food_group": "Protein (plant)",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "keto pasta",
+          "low-carb baking",
+          "flour substitute"
+        ],
+        "aliases": [
+          "lupine flour",
+          "lupini flour",
+          "sweet lupin flour"
+        ],
+        "calories": 333,
+        "carbs": 42.4,
+        "protein": 39.4,
+        "fiber": 36.4,
+        "fat": 6.06,
+        "sodium": 45,
+        "sugar": 3.03,
+        "saturated_fat": 0,
+        "notes": "Dry flour of ground sweet lupin beans, as sold: about 6 g net carbs per 100 g, under 2 g in a quarter cup. Lupin is a legume related to the peanut, and some people with a peanut allergy react to it. Brand-label values.",
+        "tags": [
+          "high-fiber",
+          "high-protein",
+          "iron-rich"
+        ],
+        "serving_grams": 30,
+        "iron": 3.94,
+        "source": {
+          "db": "label",
+          "note": "Carrington Farms Lupin Flour (FDC branded record 2508493), 33 g (1/3 cup): 110 kcal, 2 g fat, 0 g saturated fat, 14 g carbohydrate, 12 g fiber, 1 g sugars, 13 g protein, 15 mg sodium, 1.3 mg iron, 320 mg potassium; lupin bean flour only"
+        }
+      },
+      {
+        "id": "glucomannan-powder",
+        "name": "Glucomannan powder (konjac flour)",
+        "category": "Baking ingredients",
+        "subcategory": "Stabilizers",
+        "food_group": "Grains",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "homemade konjac noodles",
+          "thickening a sauce",
+          "binder in low-carb doughs"
+        ],
+        "aliases": [
+          "konjac flour",
+          "konjac powder",
+          "konjac root powder"
+        ],
+        "calories": 250,
+        "carbs": 100,
+        "protein": 0,
+        "fiber": 100,
+        "fat": 0,
+        "sodium": 0,
+        "sugar": 0,
+        "saturated_fat": 0,
+        "notes": "Dry powder, as sold: the soluble fiber of the konjac root, with no net carbs. A teaspoon thickens a pot of sauce, and it is what shirataki noodles are made of. It swells a great deal, so it is never swallowed dry. Brand-label values, which the label rounds to whole grams and to 5 kcal.",
+        "form": "powdered",
+        "tags": [
+          "high-fiber"
+        ],
+        "serving_grams": 2,
+        "iron": 0,
+        "source": {
+          "db": "label",
+          "note": "NOW Foods Glucomannan Pure Powder, half a level teaspoon (2 g): 5 kcal, 2 g carbohydrate, 2 g dietary fiber, 2.0 g glucomannan from konjac root; no other ingredients"
+        }
+      },
+      {
+        "id": "mozzarella-low-moisture-part-skim",
+        "name": "Mozzarella (low-moisture, part-skim)",
+        "category": "Aged cheese",
+        "subcategory": "Mozzarella",
+        "food_group": "Dairy",
+        "contains": [
+          "dairy"
+        ],
+        "group_weights": [
+          0,
+          0,
+          1
+        ],
+        "examples": [
+          "pizza",
+          "fathead dough",
+          "chaffles"
+        ],
+        "aliases": [
+          "part-skim mozzarella",
+          "low-moisture part-skim mozzarella"
+        ],
+        "calories": 295,
+        "carbs": 5.58,
+        "protein": 23.8,
+        "fiber": 0,
+        "fat": 19.8,
+        "sodium": 666,
+        "sugar": 1.9,
+        "saturated_fat": 11.3,
+        "notes": "Block, as sold: the firm, lower-fat pizza cheese, grated at home. Carbohydrate is USDA's by-difference figure (its newer analysis reads 4.4 g); labels usually show under 1 g per 28 g. A bag of pre-shredded cheese adds anti-caking starch and is the Shredded mozzarella row.",
+        "tags": [
+          "high-protein",
+          "high-sodium"
+        ],
+        "serving_grams": 28,
+        "iron": 0.22,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171244
+        }
+      }
+    ]
+  },
+  "micronutrients": {
+    "egg-white-protein-powder": {
+      "potassium": 1120,
+      "magnesium": 72,
+      "fdc_id": 173427
+    },
+    "lupin-flour": {
+      "potassium": 970,
+      "fdc_id": 2508493
+    },
+    "mozzarella-low-moisture-part-skim": {
+      "potassium": 188,
+      "magnesium": 27,
+      "fdc_id": 171244
+    }
+  }
+}

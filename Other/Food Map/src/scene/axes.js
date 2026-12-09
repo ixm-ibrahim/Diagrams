@@ -38,6 +38,36 @@ export const AXIS_DIRS = [
   new THREE.Vector3(0, 0, 1),
 ];
 
+/* The axes are rebuilt on every axis change, which during a Pan or Zoom drag
+ * is every pointer move. three.js deletes a shader program as soon as the
+ * last material using it is disposed, so throwing the axis materials away
+ * each time made it compile the axes' programs again on the next frame, and
+ * the drag stuttered. The materials therefore outlive the groups: line
+ * materials are shared per colour and opacity, and a label's material goes
+ * back to a pool with only its texture released. Both stay small: a few
+ * colours per theme, and as many labels as one set of axes has. */
+const lineMaterials = new Map();
+function lineMaterial(color, opacity = 1) {
+  const key = `${color.getHexString()}|${opacity}`;
+  let material = lineMaterials.get(key);
+  if (!material) {
+    material = new THREE.LineBasicMaterial({ color, transparent: opacity < 1, opacity });
+    lineMaterials.set(key, material);
+  }
+  return material;
+}
+
+const spareLabelMaterials = [];
+function labelMaterial(texture, alwaysOnTop) {
+  const material = spareLabelMaterials.pop()
+    || new THREE.SpriteMaterial({ transparent: true, depthWrite: false });
+  material.map = texture;
+  material.depthTest = !alwaysOnTop;
+  // The frame loop fades labels by opacity; a reused material starts afresh.
+  material.opacity = 1;
+  return material;
+}
+
 function makeTextSprite(text, {
   color = '#000',
   fontSize = 22,
@@ -77,13 +107,7 @@ function makeTextSprite(text, {
   texture.anisotropy = 4;
   texture.needsUpdate = true;
 
-  const material = new THREE.SpriteMaterial({
-    map: texture,
-    transparent: true,
-    depthTest: !alwaysOnTop,
-    depthWrite: false,
-  });
-  const sprite = new THREE.Sprite(material);
+  const sprite = new THREE.Sprite(labelMaterial(texture, alwaysOnTop));
   if (alwaysOnTop) sprite.renderOrder = 10;
 
   const worldWidth = worldHeight * (canvasW / canvasH);
@@ -155,8 +179,7 @@ export function buildAxes(scene, axes, ranges) {
       new THREE.Vector3(0, 0, 0),
       AXIS_DIRS[i].clone().multiplyScalar(AXIS_LEN),
     ]);
-    const mat = new THREE.LineBasicMaterial({ color: axisColors[i] });
-    const line = new THREE.Line(geom, mat);
+    const line = new THREE.Line(geom, lineMaterial(axisColors[i]));
     line.name = `axis-${'xyz'[i]}`;
     group.add(line);
   }
@@ -175,8 +198,7 @@ export function buildAxes(scene, axes, ranges) {
     tickPoints.push(new THREE.Vector3( TICK_HALF_LEN, 0, t));
   }
   const tickGeom = new THREE.BufferGeometry().setFromPoints(tickPoints);
-  const tickMat  = new THREE.LineBasicMaterial({ color: cTick });
-  const ticks = new THREE.LineSegments(tickGeom, tickMat);
+  const ticks = new THREE.LineSegments(tickGeom, lineMaterial(cTick));
   ticks.name = 'ticks';
   group.add(ticks);
 
@@ -266,10 +288,7 @@ export function buildAxes(scene, axes, ranges) {
     v(0,0,1), v(0,1,1),
   ];
   const cubeGeom = new THREE.BufferGeometry().setFromPoints(cubeEdgePoints);
-  const cubeMat = new THREE.LineBasicMaterial({
-    color: cTick, transparent: true, opacity: 0.28,
-  });
-  const cubeWire = new THREE.LineSegments(cubeGeom, cubeMat);
+  const cubeWire = new THREE.LineSegments(cubeGeom, lineMaterial(cTick, 0.28));
   cubeWire.name = 'unit-cube';
   group.add(cubeWire);
 
@@ -278,16 +297,23 @@ export function buildAxes(scene, axes, ranges) {
 }
 
 /**
- * Dispose all GPU resources owned by an axes group and detach it from its
- * parent. Use before rebuilding axes after an axis-config change.
+ * Release the GPU resources an axes group owns alone (its line geometry and
+ * label textures) and detach it from its parent. Use before rebuilding axes
+ * after an axis-config change. The materials are kept for the next group
+ * (see lineMaterial and labelMaterial above).
  */
 export function disposeAxes(group) {
   if (!group) return;
   group.traverse(obj => {
-    if (obj.geometry) obj.geometry.dispose();
-    if (obj.material) {
+    // three draws every sprite in the page with one shared quad (the
+    // selection glows use it too). It is not this group's to release, and
+    // releasing it would make the renderer delete and rebuild that quad on
+    // every axis change, which while a slider is dragged is every frame.
+    if (obj.geometry && !obj.isSprite) obj.geometry.dispose();
+    if (obj.isSprite && obj.material) {
       if (obj.material.map) obj.material.map.dispose();
-      obj.material.dispose();
+      obj.material.map = null;
+      if (!spareLabelMaterials.includes(obj.material)) spareLabelMaterials.push(obj.material);
     }
   });
   if (group.parent) group.parent.remove(group);

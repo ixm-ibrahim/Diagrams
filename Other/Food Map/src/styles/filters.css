@@ -1,0 +1,352 @@
+/* Filter panels of the left rail, the active-filters chips and the header
+ * segmented controls: everything those modules added after components.css
+ * was written. Loaded after components.css, so a rule here wins over a rule
+ * of equal specificity there. Colours and sizes come from tokens.css, which
+ * is what makes both themes work without a second set of rules. */
+
+/* --- Help text shared by the filter sections --- */
+
+.filter-help,
+.food-group-filter-help {
+  margin: 0;
+  font-size: var(--font-size-xs);
+  line-height: 1.4;
+}
+
+/* --- Category and food-group sections ---
+ * These two had no layout of their own, so their summary line fell back to
+ * body text size with paragraph margins. Same rhythm as the other sections. */
+
+.category-filter,
+.food-group-filter {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+.category-filter .filter-modes-row,
+.food-group-filter .filter-modes-row {
+  margin: 0;
+}
+.category-filter-bulk-row,
+.food-group-filter-bulk-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+.category-filter-summary,
+.food-group-filter-summary {
+  margin: 0;
+  font-size: var(--font-size-xs);
+  font-style: italic;
+}
+
+/* --- "Other foods / tags / …: allowed | not allowed" switch ---
+ * The buttons used to read ANY / ALL in spaced capitals; whole words need
+ * normal spacing and must not wrap inside a button. */
+
+.filter-scope-toggle .seg-btn {
+  letter-spacing: 0;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+/* --- Ingredient filter: what the tree means right now ---
+ * While the reading in force ignores the switches, their pressed button
+ * loses the accent fill: set, but not acting. They stay clickable (a choice
+ * can be made ahead of time), so nothing is faded: lowering the opacity
+ * would make them look disabled and cost the labels their contrast. */
+
+.ingredient-filter .filter-modes-row.is-idle .seg-btn.is-active {
+  background: var(--color-surface-2);
+  color: var(--color-text);
+}
+.ingredient-filter-reading {
+  padding: var(--space-1) var(--space-2);
+  color: var(--color-text);
+  background: var(--color-surface-2);
+  border-left: 3px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+}
+
+/* --- Notes that say why the view is empty ---
+ * Body text colour on a tinted ground: the danger colour alone is too dim
+ * for small text on the dark surface. The tint and the border carry the
+ * alarm. */
+
+.active-filters-warning,
+.active-filters.has-warning .active-filters-expand {
+  color: var(--color-text);
+}
+
+.meal-sources-empty {
+  margin: 0;
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--font-size-xs);
+  line-height: 1.4;
+  color: var(--color-text);
+  background: color-mix(in srgb, var(--color-danger) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-danger) 45%, transparent);
+  border-radius: var(--radius-sm);
+}
+.meal-sources-empty[hidden] {
+  display: none;
+}
+
+/* --- Dietary restrictions: help text and per-restriction note --- */
+
+/* The section stacks its blocks 12px apart. Paragraphs of the same help
+ * text, and the "show notes" button under them, sit closer than that. */
+.restrictions-help + .restrictions-help,
+.restrictions-notes-row {
+  margin-top: calc(-1 * var(--space-2));
+}
+
+.restriction-note {
+  margin: 0 0 var(--space-1);
+  /* Lines the note up under the label text: the label's 4px padding, a
+   * 13px checkbox and the gap between them. */
+  padding-left: calc(4px + 13px + var(--space-2));
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+/* --- Diet & cuisine: keto limit beside the Keto box --- */
+
+.diet-cuisine-item-keto {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: var(--space-2);
+}
+.diet-keto-limit {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+.diet-keto-limit-input {
+  width: 4.5em;
+  min-height: 28px;
+  padding: 2px 4px;
+  font-size: var(--font-size-xs);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.diet-cuisine-empty {
+  margin: var(--space-1) 0 0;
+  font-size: var(--font-size-xs);
+}
+/* components.css gives the list `display: flex`, which outranks the
+ * browser's own rule for the `hidden` attribute. */
+.diet-cuisine-list[hidden],
+.diet-cuisine-bulk[hidden],
+.diet-cuisine-search[hidden],
+.diet-cuisine-empty[hidden] {
+  display: none;
+}
+
+/* --- Meal sources --- */
+
+.meal-sources {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.meal-sources-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.meal-source-check {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 2px 0;
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+}
+.meal-source-check input[type="checkbox"] {
+  margin: 0;
+  flex: 0 0 auto;
+  accent-color: var(--color-accent);
+}
+.meal-source-label {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.meal-source-count {
+  flex: 0 0 auto;
+  font-size: var(--font-size-xs);
+  font-variant-numeric: tabular-nums;
+}
+.meal-sources-note {
+  margin: 0;
+  font-size: var(--font-size-xs);
+  line-height: 1.4;
+}
+
+/* --- Tag filter: a tag that only meals carry, seen outside Meals view --- */
+
+.tag-chip.is-meal-only {
+  opacity: 0.55;
+  border-style: dashed;
+}
+
+/* --- Active-filter chips for the newer kinds --- */
+
+.active-filter-chip[data-kind="rule"] {
+  background: color-mix(in srgb, var(--color-plant) 24%, var(--color-surface-2));
+  font-weight: var(--font-weight-medium);
+}
+.active-filter-chip[data-kind="keto-limit"] {
+  background: color-mix(in srgb, var(--color-plant) 12%, var(--color-surface-2));
+}
+.active-filter-chip[data-kind="meal-source"] {
+  background: var(--color-surface);
+  border-style: dashed;
+}
+
+/* --- Narrow screens: 44px touch targets ---
+ * components.css sized several of these controls for a mouse (24–30px) and
+ * its own mobile block is outranked by the two-class desktop rules, so the
+ * sizes are restated here with selectors that win. */
+
+@media (max-width: 1150px) {
+  #view-toggle .seg-btn,
+  #view-level .seg-btn,
+  #view-3d-controls .seg-btn,
+  .unit-toggle-group .seg-btn {
+    min-height: 44px;
+  }
+  .unit-toggle-group .seg-btn {
+    padding: 2px 12px;
+    font-size: var(--font-size-xs);
+  }
+
+  .filter-match-toggle .seg-btn,
+  .filter-scope-toggle .seg-btn {
+    min-height: 44px;
+    min-width: 44px;
+    padding: 2px 12px;
+    font-size: var(--font-size-xs);
+  }
+
+  .restriction-check,
+  .diet-cuisine-check,
+  .meal-source-check {
+    min-height: 44px;
+  }
+  .restriction-check input[type="checkbox"],
+  .diet-cuisine-check input[type="checkbox"],
+  .meal-source-check input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+  }
+  .restriction-note {
+    padding-left: calc(4px + 20px + var(--space-2));
+    font-size: var(--font-size-xs);
+  }
+
+  .tag-chip {
+    min-height: 44px;
+    padding: 4px 14px;
+  }
+  .tag-chip input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+  }
+
+  .tri-state-btn {
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+  }
+  .tri-state-controls {
+    gap: 6px;
+  }
+
+  .restrictions-bulk,
+  .restrictions-notes-toggle,
+  .tag-filter-bulk,
+  .ingredient-filter-bulk,
+  .category-filter-bulk,
+  .food-group-filter-bulk,
+  .diet-cuisine-bulk,
+  .ingredient-collapse-all-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 var(--space-2);
+    font-size: var(--font-size-sm);
+  }
+  .diet-cuisine-bulk[hidden] {
+    display: none;
+  }
+
+  /* Ingredient tree: the chevron and the leaf label are the tap targets.
+   * The label becomes a full-width row so a tap anywhere on the line
+   * reaches its checkbox. Only the vertical padding is set here, so the
+   * horizontal indentation stays as components.css left it. */
+  .ingredient-filter .filter-row {
+    padding-top: 0;
+    padding-bottom: 0;
+    min-height: 44px;
+  }
+  .ingredient-filter .filter-row > .filter-disclose {
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+  /* With 44px chevrons the category checkbox sits further right; the
+   * leaves are indented past it so they still read as its children. */
+  .ingredient-filter .filter-leaves {
+    padding-left: calc(var(--space-3) + 44px + var(--space-2));
+  }
+  .ingredient-filter .filter-leaf .filter-check {
+    display: flex;
+    min-height: 44px;
+    padding: 0;
+  }
+
+  .diet-cuisine-search,
+  .category-filter-search,
+  .ingredient-filter-search {
+    min-height: 44px;
+  }
+  .diet-keto-limit-input {
+    width: 5em;
+    min-height: 44px;
+    /* 16px keeps iOS from zooming the page when the field takes focus. */
+    font-size: var(--font-size-md);
+  }
+  /* The limit no longer fits beside "Keto" and wraps under it; the indent
+   * puts it under the label text so it still reads as part of that row. */
+  .diet-keto-limit {
+    padding-left: calc(20px + var(--space-2));
+  }
+
+  /* The × is the only way to remove a chip, so it gets the full target and
+   * the chip grows to hold it. */
+  .active-filter-chip {
+    padding: 0 0 0 12px;
+  }
+  .active-filter-chip-x {
+    width: 44px;
+    height: 44px;
+  }
+  .active-filters-expand,
+  .active-filters-clear {
+    min-height: 44px;
+  }
+  .active-filters-clear {
+    display: inline-flex;
+    align-items: center;
+  }
+}

@@ -52,8 +52,11 @@ export function buildMeals(scene, ingredients, axes, ranges) {
   let positionsByIngredientId = computePositionsByIngredientId(ingredients, currentAxes);
 
   function computePositionsByIngredientId(ingredients, axes) {
-    const { positions } = normalizeDataset(ingredients, axes, getScale);
     const m = new Map();
+    // The normaliser rejects an empty list; with no ingredients there is
+    // simply nowhere to put a ring.
+    if (!Array.isArray(ingredients) || ingredients.length === 0) return m;
+    const { positions } = normalizeDataset(ingredients, axes, getScale);
     for (const p of positions) m.set(p.id, p);
     return m;
   }
@@ -71,7 +74,11 @@ export function buildMeals(scene, ingredients, axes, ranges) {
     }
   }
 
-  function update(meals) {
+  function update(userMeals) {
+    // The list comes from saved or imported state; a missing list or a
+    // malformed entry must not take the scene down with it.
+    const meals = (Array.isArray(userMeals) ? userMeals : []).filter(m => m && m.id);
+
     // Remove rings whose meals are gone.
     for (const [id, entry] of meshesById) {
       if (!meals.find(m => m.id === id)) {
@@ -106,8 +113,8 @@ export function buildMeals(scene, ingredients, axes, ranges) {
           transparent: true,
           opacity: CONNECTOR_OPACITY,
         });
-        const lineGeometry = new THREE.BufferGeometry();
-        const lines = new THREE.LineSegments(lineGeometry, lineMaterial);
+        // Starts empty; the connector geometry is built below on every update.
+        const lines = new THREE.LineSegments(new THREE.BufferGeometry(), lineMaterial);
         lines.name = `meal-lines-${meal.id}`;
         group.add(lines);
 
@@ -125,15 +132,21 @@ export function buildMeals(scene, ingredients, axes, ranges) {
 
       // Connector lines: from centroid to each ingredient's position.
       const segmentVerts = [];
-      for (const ing of meal.ingredients) {
+      for (const ing of mealIngredients(meal)) {
         const p = positionsByIngredientId.get(ing.ingredientId);
         if (!p) continue;
         segmentVerts.push(centroid.x, centroid.y, centroid.z);
         segmentVerts.push(p.x, p.y, p.z);
       }
-      const positionAttr = new THREE.BufferAttribute(new Float32Array(segmentVerts), 3);
-      entry.lines.geometry.setAttribute('position', positionAttr);
-      entry.lines.geometry.computeBoundingSphere();
+      // A fresh geometry per update, with the old one disposed: swapping
+      // only the attribute would strand the previous vertex buffer on the
+      // GPU until the garbage collector happened to reach it.
+      entry.lines.geometry.dispose();
+      const lineGeometry = new THREE.BufferGeometry();
+      lineGeometry.setAttribute('position',
+        new THREE.BufferAttribute(new Float32Array(segmentVerts), 3));
+      lineGeometry.computeBoundingSphere();
+      entry.lines.geometry = lineGeometry;
     });
   }
 
@@ -167,16 +180,25 @@ export function buildMeals(scene, ingredients, axes, ranges) {
   return { group, update, setAxes, setVisible, setNutrientUnit, dispose };
 }
 
+/* A meal's gram-weighted ingredient list. Meals saved as a set of
+ * categories (a Remix saved in Categories mode) carry no `ingredients` at
+ * all; they have no ingredient dots to sit between, so they get no ring. */
+function mealIngredients(meal) {
+  return Array.isArray(meal.ingredients) ? meal.ingredients.filter(Boolean) : [];
+}
+
 function computeCentroid(meal, positionsByIngredientId) {
   let sumGrams = 0;
   let cx = 0, cy = 0, cz = 0;
-  for (const ing of meal.ingredients) {
+  for (const ing of mealIngredients(meal)) {
     const pos = positionsByIngredientId.get(ing.ingredientId);
-    if (!pos) continue;
-    cx += ing.grams * pos.x;
-    cy += ing.grams * pos.y;
-    cz += ing.grams * pos.z;
-    sumGrams += ing.grams;
+    // A non-numeric weight would turn the whole centroid into NaN.
+    const grams = Number(ing.grams);
+    if (!pos || !(grams > 0)) continue;
+    cx += grams * pos.x;
+    cy += grams * pos.y;
+    cz += grams * pos.z;
+    sumGrams += grams;
   }
   if (sumGrams <= 0) return null;
   return { x: cx / sumGrams, y: cy / sumGrams, z: cz / sumGrams };

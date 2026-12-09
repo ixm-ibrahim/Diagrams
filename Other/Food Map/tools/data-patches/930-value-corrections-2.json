@@ -1,0 +1,1283 @@
+{
+  "id": "930-value-corrections-2",
+  "description": "Second round of value corrections for existing ingredient rows. Rows whose figures were those of another state, another food or a superseded record now carry one record's figures with its id (USDA FoodData Central where it has the food in the state the row describes; the Portuguese, Brazilian, Japanese and UK food composition tables or a product label where it does not); iron and the potassium and magnesium rows follow the same record where the table can cite it. Rows for which only another state's record exists keep their numbers and now say in the note what they are.",
+  "ingredients": {
+    "set": {
+      "whelk": {
+        "calories": 89,
+        "carbs": 0,
+        "protein": 19.5,
+        "fiber": 0,
+        "fat": 1.2,
+        "sodium": 280,
+        "sugar": 0,
+        "saturated_fat": 0.2,
+        "iron": 3.3,
+        "notes": "Boiled (UK food composition table; boiled in salted water). Sea snail. USDA's cooked figure, 275 kcal, is its raw figure doubled and was not used.",
+        "source": {
+          "db": "label",
+          "note": "UK food composition table (McCance and Widdowson's Composition of Foods Integrated Dataset 2021, Public Health England), food 16-268 'Whelks, boiled' (10 samples from assorted outlets, boiled in salted water), per 100 g: 89 kcal, 19.5 g protein, 1.2 g fat, 0.2 g saturated fat, 0 g carbohydrate, 280 mg sodium, 3.3 mg iron, 190 mg potassium, 87 mg magnesium"
+        }
+      },
+      "hummus": {
+        "calories": 237,
+        "carbs": 15,
+        "protein": 7.78,
+        "fiber": 5.5,
+        "fat": 17.8,
+        "sodium": 426,
+        "sugar": 0.62,
+        "saturated_fat": 2.56,
+        "iron": 2.54,
+        "notes": "Commercial tub, as sold. Chickpea, tahini, lemon, garlic puree. Home-made with less oil it is leaner: 177 kcal and 8.6 g fat per 100 g.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174289
+        }
+      },
+      "beef-short-ribs": {
+        "calories": 305,
+        "carbs": 0,
+        "protein": 25.5,
+        "fiber": 0,
+        "fat": 22.6,
+        "sodium": 70,
+        "sugar": 0,
+        "saturated_fat": 10,
+        "iron": 2.7,
+        "notes": "Braised, boneless chuck short ribs, lean and fat. Rib short ribs braised with all their fat are far richer: 471 kcal and 42 g fat per 100 g.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171222
+        }
+      },
+      "lamb-shoulder": {
+        "calories": 338,
+        "carbs": 0,
+        "protein": 29.5,
+        "fiber": 0,
+        "fat": 23.6,
+        "sodium": 74,
+        "saturated_fat": 9.71,
+        "iron": 2.39,
+        "notes": "Braised, lean and fat. Fattier than leg, sweeter when slow-cooked.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172554
+        }
+      },
+      "bouillon-cube-beef": {
+        "calories": 170,
+        "carbs": 16.1,
+        "protein": 17.3,
+        "fiber": 0,
+        "fat": 4,
+        "sodium": 24000,
+        "sugar": 14.5,
+        "saturated_fat": 1.99,
+        "iron": 2.23,
+        "notes": "Dry beef-stock cube, as sold. Nearly a quarter sodium by weight: 1 g of cube carries 240 mg.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171561
+        }
+      },
+      "yellowtail-hamachi": {
+        "calories": 146,
+        "carbs": 0,
+        "protein": 23.1,
+        "fiber": 0,
+        "fat": 5.24,
+        "sodium": 39,
+        "saturated_fat": 1.28,
+        "iron": 0.49,
+        "notes": "Raw, as served for sushi and sashimi. Cooked (dry heat) it is 187 kcal and 29.7 g protein per 100 g.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 175163
+        }
+      },
+      "sole": {
+        "calories": 86,
+        "carbs": 0,
+        "protein": 15.2,
+        "fiber": 0,
+        "fat": 2.37,
+        "sodium": 363,
+        "sugar": 0,
+        "saturated_fat": 0.542,
+        "iron": 0.23,
+        "notes": "Cooked (dry heat). Delicate flatfish. USDA's one figure for flounder and sole; grilled lemon sole in the UK table is 91 kcal with 21.5 g protein and 151 mg sodium per 100 g.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174197
+        }
+      },
+      "flounder": {
+        "calories": 86,
+        "carbs": 0,
+        "protein": 15.2,
+        "fiber": 0,
+        "fat": 2.37,
+        "sodium": 363,
+        "sugar": 0,
+        "saturated_fat": 0.542,
+        "iron": 0.23,
+        "notes": "Cooked (dry heat). Mild flatfish, similar to sole. USDA's one figure for flounder and sole; grilled lemon sole in the UK table is 91 kcal with 21.5 g protein and 151 mg sodium per 100 g.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174197
+        }
+      },
+      "whole-wheat-pasta": {
+        "calories": 149,
+        "carbs": 30.1,
+        "protein": 5.99,
+        "fiber": 3.9,
+        "fat": 1.71,
+        "sodium": 4,
+        "sugar": 0.75,
+        "saturated_fat": 0.243,
+        "iron": 1.72,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168910
+        }
+      },
+      "soy-milk": {
+        "calories": 33,
+        "carbs": 1.74,
+        "protein": 2.86,
+        "fiber": 0.5,
+        "fat": 1.61,
+        "sodium": 37,
+        "sugar": 0.41,
+        "saturated_fat": 0.206,
+        "iron": 0.46,
+        "notes": "Unsweetened, fortified soybean milk. Highest-protein plant milk. Sweetened original soy milk is 54 kcal and 6.3 g carbohydrate per 100 g.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 175215
+        }
+      },
+      "chickpeas-canned": {
+        "calories": 139,
+        "carbs": 22.5,
+        "protein": 7.05,
+        "fiber": 6.4,
+        "fat": 2.77,
+        "sodium": 246,
+        "sugar": 4.01,
+        "saturated_fat": 0.214,
+        "iron": 1.07,
+        "notes": "Canned, drained. Higher sodium than home-cooked.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173800
+        }
+      },
+      "taro-leaves": {
+        "calories": 24,
+        "carbs": 4.02,
+        "protein": 2.72,
+        "fiber": 2,
+        "fat": 0.41,
+        "sodium": 2,
+        "saturated_fat": 0.083,
+        "iron": 1.18,
+        "notes": "Cooked (steamed, no salt). Raw leaves have irritating oxalates.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168488
+        }
+      },
+      "poblano": {
+        "calories": 28,
+        "carbs": 5.14,
+        "protein": 1.43,
+        "fiber": 2.1,
+        "fat": 0.19,
+        "sodium": 0,
+        "sugar": 2.68,
+        "iron": 0.12,
+        "notes": "Raw, seeded. Mild Mexican chili. Dried it becomes ancho.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 2747662
+        }
+      },
+      "tomato-canned-whole": {
+        "calories": 16,
+        "carbs": 3.47,
+        "protein": 0.79,
+        "fiber": 1.9,
+        "fat": 0.25,
+        "sodium": 115,
+        "sugar": 2.55,
+        "saturated_fat": 0.034,
+        "iron": 0.57,
+        "notes": "Canned in tomato juice, juice included. Lower sodium than canned tomato sauce.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170051
+        }
+      },
+      "chicken-broth": {
+        "calories": 6,
+        "carbs": 0.44,
+        "protein": 0.64,
+        "fiber": 0,
+        "fat": 0.21,
+        "sodium": 371,
+        "sugar": 0.43,
+        "saturated_fat": 0.013,
+        "iron": 0.07,
+        "notes": "Regular ready-to-serve broth, canned or boxed. Reduced-sodium broth has about 230 mg sodium per 100 g and low-sodium about 30 mg.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174536
+        }
+      },
+      "vegetable-broth": {
+        "calories": 5,
+        "carbs": 0.93,
+        "protein": 0.24,
+        "fiber": 0,
+        "fat": 0.07,
+        "sodium": 296,
+        "sugar": 0.55,
+        "saturated_fat": 0.028,
+        "iron": 0.06,
+        "notes": "Ready-to-serve broth, canned or boxed. Carrot/celery/onion-derived.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171583
+        }
+      },
+      "rutabaga": {
+        "calories": 30,
+        "carbs": 6.84,
+        "protein": 0.93,
+        "fiber": 1.8,
+        "fat": 0.18,
+        "sodium": 5,
+        "sugar": 3.95,
+        "saturated_fat": 0.029,
+        "iron": 0.18,
+        "notes": "Cooked (boiled, drained, no salt). Cross between turnip and cabbage.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168455
+        }
+      },
+      "mushroom-chanterelle": {
+        "calories": 32,
+        "carbs": 6.86,
+        "protein": 1.49,
+        "fiber": 3.8,
+        "fat": 0.53,
+        "sodium": 9,
+        "sugar": 1.16,
+        "iron": 3.47,
+        "notes": "Raw. Trumpet-shaped golden wild mushroom.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168422
+        }
+      },
+      "bell-pepper-red": {
+        "calories": 26,
+        "carbs": 6.03,
+        "protein": 0.99,
+        "fiber": 2.1,
+        "fat": 0.3,
+        "sodium": 4,
+        "sugar": 4.2,
+        "saturated_fat": 0.059,
+        "iron": 0.43,
+        "notes": "Raw. Sweeter than green bells. High vitamin C.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170108
+        }
+      },
+      "turkey-thigh": {
+        "calories": 159,
+        "carbs": 0.46,
+        "protein": 25.1,
+        "fiber": 0,
+        "fat": 6.25,
+        "sodium": 104,
+        "sugar": 0,
+        "saturated_fat": 2.02,
+        "iron": 1.59,
+        "notes": "Dark turkey meat. Cooked (roasted), skinless.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172877
+        }
+      },
+      "bacon": {
+        "calories": 468,
+        "carbs": 1.7,
+        "protein": 33.9,
+        "fiber": 0,
+        "fat": 35.1,
+        "sodium": 1680,
+        "sugar": 0,
+        "saturated_fat": 12,
+        "iron": 0.95,
+        "notes": "Cooked (pan-fried), drained. Very salty, very fatty.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168322
+        }
+      },
+      "chicken-wing": {
+        "calories": 254,
+        "carbs": 0,
+        "protein": 23.8,
+        "fiber": 0,
+        "fat": 16.9,
+        "sodium": 98,
+        "sugar": 0,
+        "saturated_fat": 4.98,
+        "iron": 0.84,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173630
+        }
+      },
+      "chicken-drumstick": {
+        "calories": 191,
+        "carbs": 0,
+        "protein": 23.4,
+        "fiber": 0,
+        "fat": 10.2,
+        "sodium": 123,
+        "sugar": 0,
+        "saturated_fat": 2.74,
+        "iron": 1.11,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173612
+        }
+      },
+      "pheasant": {
+        "calories": 220,
+        "carbs": 0,
+        "protein": 27.9,
+        "fiber": 0,
+        "fat": 12,
+        "sodium": 66,
+        "sugar": 0,
+        "saturated_fat": 4.1,
+        "iron": 2.2,
+        "notes": "Roasted, meat only, no skin (UK food composition table). Game bird. USDA's only cooked figure is for the whole edible portion: 239 kcal per 100 g.",
+        "source": {
+          "db": "label",
+          "note": "UK food composition table (McCance and Widdowson's Composition of Foods Integrated Dataset 2021, Public Health England), food 18-383 'Pheasant, meat only, roasted' (10 samples from dressed carcase), per 100 g: 220 kcal, 27.9 g protein, 12 g fat, 4.1 g saturated fat, 0 g carbohydrate, 66 mg sodium, 2.2 mg iron, 360 mg potassium, 26 mg magnesium"
+        }
+      },
+      "mustard-yellow": {
+        "calories": 60,
+        "carbs": 5.83,
+        "protein": 3.74,
+        "fiber": 4,
+        "fat": 3.34,
+        "sodium": 1100,
+        "sugar": 0.92,
+        "saturated_fat": 0.214,
+        "iron": 1.61,
+        "notes": "Mild yellow American mustard, prepared.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172234
+        }
+      },
+      "yeast-active-dry": {
+        "calories": 325,
+        "carbs": 41.2,
+        "protein": 40.4,
+        "fiber": 26.9,
+        "fat": 7.61,
+        "sodium": 51,
+        "sugar": 0,
+        "saturated_fat": 1,
+        "iron": 2.17,
+        "notes": "Dormant baker's yeast, dry, as sold; needs warm water to activate.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 175043
+        }
+      },
+      "yeast-instant": {
+        "notes": "Dry, as sold; mixed straight into dry ingredients. Values are close to USDA's active dry yeast figure, not equal to it: that record reads 325 kcal and 41.2 g carbohydrate per 100 g. At a few grams a loaf the difference does not show."
+      },
+      "ranch-dressing": {
+        "calories": 430,
+        "carbs": 5.9,
+        "protein": 1.32,
+        "fiber": 0,
+        "fat": 44.5,
+        "sodium": 901,
+        "sugar": 4.69,
+        "saturated_fat": 6.96,
+        "iron": 0.3,
+        "notes": "Regular bottled ranch, as sold. Buttermilk and herb dressing.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173592
+        }
+      },
+      "prosciutto": {
+        "calories": 195,
+        "carbs": 0.3,
+        "protein": 27.8,
+        "fiber": 0,
+        "fat": 8.32,
+        "sodium": 2695,
+        "sugar": 0,
+        "saturated_fat": 2.78,
+        "iron": 1.11,
+        "notes": "Italian dry-cured ham, as sold (USDA survey figure, built from dry-cured country ham).",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 2705879
+        }
+      },
+      "worcestershire": {
+        "calories": 77,
+        "carbs": 19.2,
+        "protein": 0,
+        "fiber": 0,
+        "fat": 0,
+        "sodium": 1300,
+        "sugar": 10,
+        "saturated_fat": 0,
+        "iron": 5.3,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171610
+        }
+      },
+      "pickle-dill": {
+        "calories": 12,
+        "carbs": 2.41,
+        "protein": 0.5,
+        "fiber": 1,
+        "fat": 0.3,
+        "sodium": 809,
+        "sugar": 1.07,
+        "saturated_fat": 0.079,
+        "iron": 0.26,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168558
+        }
+      },
+      "fresh-mozzarella": {
+        "calories": 299,
+        "carbs": 2.4,
+        "protein": 22.2,
+        "fiber": 0,
+        "fat": 22.1,
+        "sodium": 486,
+        "sugar": 0,
+        "saturated_fat": 13.9,
+        "iron": 0.44,
+        "notes": "Whole-milk mozzarella, USDA's figure for regular (not low-moisture) mozzarella. Balls sold in water usually read lower: about 250 kcal, 18 g protein, 18 g fat and 300 mg sodium per 100 g on US packs, 257 kcal and 395 mg in the UK table.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170845
+        }
+      },
+      "blue-cheese": {
+        "calories": 353,
+        "carbs": 2.34,
+        "protein": 21.4,
+        "fiber": 0,
+        "fat": 28.7,
+        "sodium": 1150,
+        "sugar": 0.5,
+        "saturated_fat": 18.7,
+        "iron": 0.31,
+        "notes": "Pungent veined cheese, as sold.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172175
+        }
+      },
+      "provolone": {
+        "calories": 351,
+        "carbs": 2.14,
+        "protein": 25.6,
+        "fiber": 0,
+        "fat": 26.6,
+        "sodium": 727,
+        "sugar": 0.56,
+        "saturated_fat": 17.1,
+        "iron": 0.52,
+        "notes": "Italian stretched-curd aged cheese, as sold.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170850
+        }
+      },
+      "pastrami": {
+        "calories": 147,
+        "carbs": 0.36,
+        "protein": 21.8,
+        "fiber": 0,
+        "fat": 5.82,
+        "sodium": 1080,
+        "sugar": 0.1,
+        "saturated_fat": 2.68,
+        "iron": 2.22,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170204
+        }
+      },
+      "hot-dog": {
+        "calories": 315,
+        "carbs": 2.97,
+        "protein": 11.7,
+        "fiber": 0,
+        "fat": 28.1,
+        "sodium": 865,
+        "sugar": 1.17,
+        "saturated_fat": 11.5,
+        "iron": 1.12,
+        "notes": "Beef frankfurter, as sold (not heated). Highly processed; low protein per calorie.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173862
+        }
+      },
+      "pepperoni": {
+        "calories": 504,
+        "carbs": 1.18,
+        "protein": 19.2,
+        "fiber": 0,
+        "fat": 46.3,
+        "sodium": 1580,
+        "sugar": 0,
+        "saturated_fat": 17.7,
+        "iron": 1.33,
+        "notes": "Cured, dried; beef and pork, sliced.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174575
+        }
+      },
+      "light-cream": {
+        "calories": 195,
+        "carbs": 3.66,
+        "protein": 2.96,
+        "fiber": 0,
+        "fat": 19.1,
+        "sodium": 72,
+        "sugar": 3.67,
+        "saturated_fat": 10.2,
+        "iron": 0.05,
+        "notes": "About 19% fat; for coffee and cooking.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170857
+        }
+      },
+      "half-and-half": {
+        "calories": 131,
+        "carbs": 4.3,
+        "protein": 3.13,
+        "fiber": 0,
+        "fat": 11.5,
+        "sodium": 61,
+        "sugar": 4.13,
+        "saturated_fat": 7.03,
+        "iron": 0.05,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171255
+        }
+      },
+      "sour-cream": {
+        "calories": 198,
+        "carbs": 4.63,
+        "protein": 2.44,
+        "fiber": 0,
+        "fat": 19.4,
+        "sodium": 31,
+        "sugar": 3.41,
+        "saturated_fat": 10.1,
+        "iron": 0.07,
+        "notes": "Cultured cream, regular (about 19% fat).",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171257
+        }
+      },
+      "olives-black": {
+        "calories": 116,
+        "carbs": 6.04,
+        "protein": 0.84,
+        "fiber": 1.6,
+        "fat": 10.9,
+        "sodium": 735,
+        "sugar": 0,
+        "saturated_fat": 2.28,
+        "iron": 6.28,
+        "notes": "Ripe olives, canned. Milder than green.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169094
+        }
+      },
+      "cranberry": {
+        "calories": 46,
+        "carbs": 12,
+        "protein": 0.46,
+        "fiber": 3.6,
+        "fat": 0.13,
+        "sodium": 2,
+        "sugar": 4.27,
+        "saturated_fat": 0.008,
+        "iron": 0.23,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171722
+        }
+      },
+      "ketchup": {
+        "calories": 101,
+        "carbs": 27.4,
+        "protein": 1.04,
+        "fiber": 0.3,
+        "fat": 0.1,
+        "sodium": 907,
+        "sugar": 21.3,
+        "saturated_fat": 0.014,
+        "iron": 0.35,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168556
+        }
+      },
+      "ham": {
+        "calories": 162,
+        "carbs": 2.28,
+        "protein": 18.3,
+        "fiber": 0,
+        "fat": 8.39,
+        "sodium": 1280,
+        "sugar": 0,
+        "saturated_fat": 2.7,
+        "iron": 0.9,
+        "notes": "Cured boneless ham, as sold (not heated). High sodium.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168295
+        }
+      },
+      "vanilla-bean": {
+        "calories": 288,
+        "carbs": 12.6,
+        "protein": 0.06,
+        "fiber": 0,
+        "fat": 0.06,
+        "sodium": 9,
+        "sugar": 12.6,
+        "saturated_fat": 0.01,
+        "iron": 0.12,
+        "notes": "Whole pod; seeds scraped out for use. Values are those of vanilla extract, the only vanilla figure USDA has, so the energy shown is too high for the pod. Used by the fraction of a gram.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173471
+        }
+      },
+      "malt-vinegar": {
+        "calories": 22,
+        "carbs": 0.6,
+        "protein": 0.4,
+        "fiber": 0,
+        "fat": 0,
+        "sodium": 5,
+        "sugar": 0.6,
+        "saturated_fat": 0,
+        "iron": 0.1,
+        "notes": "Barley malt vinegar; British staple. Values are the UK table's figure for vinegar (malt, cider and wine samples together).",
+        "source": {
+          "db": "label",
+          "note": "UK food composition table (McCance and Widdowson's Composition of Foods Integrated Dataset 2021, Public Health England), food 17-339 'Vinegar' (4 samples including malt, cider and wine vinegar), per 100 g: 22 kcal, 0.4 g protein, 0 g fat, 0 g saturated fat, 0.6 g carbohydrate, 0.6 g sugars, 5 mg sodium, 0.1 mg iron, 34 mg potassium, 4 mg magnesium"
+        }
+      },
+      "salt-cod-bacalao": {
+        "calories": 106,
+        "carbs": 0,
+        "protein": 26.2,
+        "fiber": 0,
+        "fat": 0.1,
+        "sodium": 1230,
+        "sugar": 0,
+        "saturated_fat": 0,
+        "iron": 0.6,
+        "notes": "Soaked, then boiled (Portuguese food composition table). Still salty: about 1.2 g of sodium per 100 g; soaked for 24 hours and boiled it reads about 400 mg in the UK table. The dry salted fish is 290 kcal and 7 g of sodium per 100 g.",
+        "source": {
+          "db": "label",
+          "note": "Portuguese food composition table (INSA, Tabela da Composição de Alimentos, v 7.1, 2026), food 805 'Bacalhau cozido' (soaked dried salted cod, boiled), per 100 g: 106 kcal, 26.2 g protein, 0.1 g fat, 0 g saturated fat, 0 g carbohydrate, 1230 mg sodium, 0.6 mg iron, 21 mg potassium, 31 mg magnesium. Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+        }
+      },
+      "mole-paste": {
+        "calories": 556,
+        "carbs": 44.4,
+        "protein": 11.1,
+        "fiber": 7.4,
+        "fat": 40.7,
+        "sodium": 1220,
+        "sugar": 18.5,
+        "saturated_fat": 5.56,
+        "notes": "Jarred mole paste, undiluted, as sold; it is thinned with broth to make the sauce. Brand-label values; other jars run from about 420 to 570 kcal, 13 to 43 g fat and 33 to 71 g carbohydrate per 100 g, so check yours. Chiles, seeds, nuts, chocolate, spices.",
+        "source": {
+          "db": "label",
+          "note": "Doña María Mexican Mole Sauce (paste in a jar) (FDC branded record 2569501), 27 g serving (1 1/2 tablespoons, which makes half a cup of sauce): 150 kcal, 11 g fat, 1.5 g saturated fat, 12 g carbohydrate, 2 g fiber, 5 g sugars, 3 g protein, 329 mg sodium, 94 mg potassium; soybean oil, crackers (wheat flour), chile peppers, sugar, sesame seeds, peanuts, wheat bran, salt, cacao. An earlier label of the same product (FDC branded record 2011148, 30 g serving) reads 170 kcal, 13 g fat, 10 g carbohydrate, 3 g protein, 399 mg sodium"
+        }
+      },
+      "grape-leaves": {
+        "notes": "Canned in brine, as sold; a leaf is about 4 g. The sodium is for leaves straight from the brine: recipes rinse or blanch them first and no figure is published for the rinsed leaf, so dishes made with them read saltier here than they are. USDA gives no sugars figure: the 1.8 g shown is the most it can be (carbohydrate minus fiber)."
+      },
+      "matcha": {
+        "notes": "Values are for the prepared drink (powder whisked into water), not for the dry powder, which is 237 kcal, 39.5 g carbohydrate (38.5 g of it fiber) and 29.6 g protein per 100 g in the Japanese food composition table.",
+        "form": null
+      },
+      "miso-broth": {
+        "calories": 24,
+        "carbs": 2.3,
+        "protein": 2.21,
+        "fiber": 0.6,
+        "fat": 0.85,
+        "sodium": 467,
+        "sugar": 0.77,
+        "saturated_fat": 0.154,
+        "iron": 0.47,
+        "notes": "Miso soup as served: miso dissolved in broth, with a little tofu and scallion (USDA survey figure).",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 2707455
+        }
+      },
+      "horchata-rice": {
+        "calories": 54,
+        "carbs": 11.5,
+        "protein": 0.48,
+        "fiber": 0,
+        "fat": 0.71,
+        "sodium": 14,
+        "sugar": 9.36,
+        "iron": 0.01,
+        "notes": "Mexican rice-and-cinnamon drink, as served in restaurants (USDA's analysed figure). Home recipes with more sugar run higher: about 90 kcal and 20 g carbohydrate per 100 g.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171941
+        }
+      },
+      "smoked-salmon-lox": {
+        "calories": 184,
+        "carbs": 0.5,
+        "protein": 22.8,
+        "fiber": 0,
+        "fat": 10.1,
+        "sodium": 1184,
+        "sugar": 0.5,
+        "saturated_fat": 2.15,
+        "iron": 0.23,
+        "notes": "Cold-smoked salmon, as sold (UK food composition table, 11 products). USDA's one lox figure is leaner and saltier: 117 kcal, 4.3 g fat and 2,000 mg sodium per 100 g. High sodium from the cure.",
+        "source": {
+          "db": "label",
+          "note": "UK food composition table (McCance and Widdowson's Composition of Foods Integrated Dataset 2021, Public Health England), food 16-412 'Salmon, smoked (cold-smoked)' (11 samples, 11 products. Salmon that is cured using salt and then smoked at low temperature; most smoked salmon is cold-smoked), per 100 g: 184 kcal, 22.8 g protein, 10.1 g fat, 2.15 g saturated fat, 0.5 g carbohydrate, 0.5 g sugars, 1184 mg sodium, 0.23 mg iron, 442 mg potassium, 31 mg magnesium"
+        }
+      },
+      "cassava-yuca": {
+        "calories": 125,
+        "carbs": 30.1,
+        "protein": 0.6,
+        "fiber": 1.6,
+        "fat": 0.3,
+        "sodium": 1,
+        "saturated_fat": 0.1,
+        "iron": 0.1,
+        "notes": "Boiled in water, nothing added (Brazilian food composition table). The raw peeled root is denser: 160 kcal and 38 g carbohydrate per 100 g. Tropical root; source of tapioca.",
+        "source": {
+          "db": "label",
+          "note": "Brazilian food composition table (TACO, Tabela Brasileira de Composição de Alimentos, 4th edition, NEPA/UNICAMP, 2011), food 129 'Mandioca, cozida' (cassava boiled in water, nothing added), per 100 g: 125 kcal, 0.6 g protein, 0.3 g fat, 0.1 g saturated fat, 30.1 g carbohydrate, 1.6 g fiber, 1 mg sodium, 0.1 mg iron, 100 mg potassium, 27 mg magnesium; the table has no sugars column"
+        }
+      },
+      "squid": {
+        "calories": 92,
+        "carbs": 3.08,
+        "protein": 15.6,
+        "fiber": 0,
+        "fat": 1.38,
+        "sodium": 44,
+        "sugar": 0,
+        "saturated_fat": 0.358,
+        "iron": 0.68,
+        "notes": "Raw. USDA has no plain cooked figure: its cooked entries are fried (175 kcal, 7.5 g fat) or cooked with fat and salt (155 kcal).",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174223
+        }
+      },
+      "abalone": {
+        "calories": 105,
+        "carbs": 6.01,
+        "protein": 17.1,
+        "fiber": 0,
+        "fat": 0.76,
+        "sodium": 301,
+        "sugar": 0,
+        "saturated_fat": 0.149,
+        "iron": 3.19,
+        "notes": "Raw. USDA has no plain cooked figure: its cooked entries are fried or cooked with fat (177 to 189 kcal). Prized in Chinese and Japanese cuisine; needs tenderizing.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174212
+        }
+      },
+      "lotus-seed": {
+        "calories": 89,
+        "carbs": 17.3,
+        "protein": 4.13,
+        "fat": 0.53,
+        "sodium": 1,
+        "saturated_fat": 0.088,
+        "iron": 0.95,
+        "notes": "Raw fresh seeds; USDA has no cooked figure and gives no fiber figure for them. Dried seeds are 332 kcal and 64.5 g carbohydrate per 100 g. Used in sweet and savory Chinese dishes.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168591
+        }
+      },
+      "ginkgo-nut": {
+        "calories": 182,
+        "carbs": 37.6,
+        "protein": 4.32,
+        "fat": 1.68,
+        "sodium": 7,
+        "saturated_fat": 0.319,
+        "iron": 1,
+        "notes": "Raw shelled nuts; USDA has no plain cooked figure (canned in brine: 111 kcal, 22 g carbohydrate, 307 mg sodium). Eaten cooked and in small amounts; slightly bitter.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170584
+        }
+      },
+      "watermelon-seeds": {
+        "calories": 557,
+        "carbs": 15.3,
+        "protein": 28.3,
+        "fat": 47.4,
+        "sodium": 99,
+        "saturated_fat": 9.78,
+        "iron": 7.28,
+        "notes": "Dried kernels: USDA has no roasted figure and gives no fiber figure for them. Roasted, a popular snack across the Middle East and Africa.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169407
+        }
+      },
+      "pepitas-shelled": {
+        "calories": 574,
+        "carbs": 14.7,
+        "protein": 29.8,
+        "fiber": 6.5,
+        "fat": 49,
+        "sodium": 18,
+        "sugar": 1.29,
+        "saturated_fat": 8.54,
+        "iron": 8.07,
+        "notes": "Shelled pumpkin seed kernels, roasted, no salt; Mexican.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170557
+        }
+      },
+      "plantain": {
+        "calories": 122,
+        "carbs": 31.9,
+        "protein": 1.3,
+        "fiber": 1.7,
+        "fat": 0.35,
+        "sodium": 4,
+        "sugar": 17.5,
+        "saturated_fat": 0,
+        "iron": 0.55,
+        "notes": "Ripe (yellow) plantain. Values are for the raw fruit, which USDA's survey table also uses for plantain boiled without fat. Baked it is denser (155 kcal), fried it takes up fat (236 kcal); green plantain is starchier, with little sugar.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169130
+        }
+      },
+      "chicken-liver": {
+        "calories": 172,
+        "carbs": 1.11,
+        "protein": 25.8,
+        "fiber": 0,
+        "fat": 6.43,
+        "sodium": 92,
+        "sugar": 0,
+        "saturated_fat": 2.03,
+        "iron": 12.9,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174491
+        }
+      },
+      "dungeness-crab": {
+        "calories": 110,
+        "carbs": 0.95,
+        "protein": 22.3,
+        "fiber": 0,
+        "fat": 1.24,
+        "sodium": 378,
+        "saturated_fat": 0.168,
+        "iron": 0.43,
+        "notes": "Cooked (moist heat). Pacific Northwest crab.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172007
+        }
+      },
+      "snow-crab": {
+        "calories": 115,
+        "carbs": 0,
+        "protein": 23.7,
+        "fiber": 0,
+        "fat": 1.51,
+        "sodium": 691,
+        "saturated_fat": 0.183,
+        "iron": 2.88,
+        "notes": "Cooked (moist heat). Cold-water Alaskan crab (queen crab); sweet meat.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172008
+        }
+      },
+      "cannellini-beans": {
+        "calories": 139,
+        "carbs": 25.1,
+        "protein": 9.73,
+        "fiber": 6.3,
+        "fat": 0.35,
+        "sodium": 6,
+        "sugar": 0.34,
+        "saturated_fat": 0.091,
+        "iron": 3.7,
+        "notes": "Cooked (boiled, no salt). Italian white kidney bean; values are USDA's white beans. Canned and drained they are lighter: 104 kcal and 15.9 g net carbohydrate per 100 g in the UK table.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 175203
+        }
+      },
+      "mint": {
+        "calories": 44,
+        "carbs": 8.41,
+        "protein": 3.29,
+        "fiber": 6.8,
+        "fat": 0.73,
+        "sodium": 30,
+        "saturated_fat": 0.191,
+        "iron": 11.9,
+        "notes": "Raw spearmint, the usual cooking mint. Peppermint is denser: 70 kcal and 14.9 g carbohydrate per 100 g.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173475
+        }
+      },
+      "duck-breast": {
+        "calories": 140,
+        "carbs": 0,
+        "protein": 27.6,
+        "fat": 2.5,
+        "sodium": 105,
+        "saturated_fat": 0.578,
+        "iron": 4.49,
+        "notes": "Cooked (broiled), meat only, no skin: lean. Roasted with its skin, a breast is 202 kcal and 10.8 g fat per 100 g.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171511
+        }
+      },
+      "foie-gras": {
+        "calories": 462,
+        "carbs": 4.67,
+        "protein": 11.4,
+        "fiber": 0,
+        "fat": 43.8,
+        "sodium": 697,
+        "saturated_fat": 14.4,
+        "iron": 5.5,
+        "notes": "Values are USDA's canned goose-liver pâté (pâté de foie gras, smoked), its only foie gras figure; it has none for the fresh fattened liver. Extraordinarily fatty.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171100
+        }
+      },
+      "chorizo-spanish": {
+        "notes": "Dry-cured pork sausage with smoked paprika, sliced like salami. These figures match no record USDA publishes today; packs of Spanish dry-cured chorizo list 430 to 500 kcal, 36 to 43 g fat and 1,040 to 1,680 mg sodium per 100 g, so they are in range."
+      },
+      "chorizo-mexican": {
+        "calories": 346,
+        "carbs": 2.63,
+        "protein": 19.3,
+        "fat": 28.1,
+        "sodium": 983,
+        "saturated_fat": 9.45,
+        "iron": 2.34,
+        "notes": "Cooked (pan-fried). Fresh pork sausage with vinegar and chiles; crumbles as it cooks. Raw it is 296 kcal and 25 g fat per 100 g.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 746781
+        }
+      },
+      "callaloo": {
+        "calories": 24,
+        "carbs": 4.02,
+        "protein": 2.72,
+        "fiber": 2,
+        "fat": 0.41,
+        "sodium": 2,
+        "saturated_fat": 0.083,
+        "iron": 1.18,
+        "notes": "Cooked. Values are for steamed taro (dasheen) leaves, the callaloo of Trinidad; Jamaican callaloo is amaranth, which boiled reads about the same (21 kcal and 4.1 g carbohydrate per 100 g).",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168488
+        }
+      },
+      "granola": {
+        "calories": 489,
+        "carbs": 53.9,
+        "protein": 13.7,
+        "fiber": 8.9,
+        "fat": 24.3,
+        "sodium": 26,
+        "sugar": 19.8,
+        "saturated_fat": 3.96,
+        "iron": 3.95,
+        "notes": "Oats baked with sweeteners, nuts and seeds (USDA's home-made granola). Boxed granola is often leaner and sweeter: USDA's survey figure is 420 kcal, 13 g fat and 67 g carbohydrate per 100 g.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171646
+        }
+      },
+      "lamb-breast": {
+        "calories": 359,
+        "carbs": 0,
+        "protein": 22.4,
+        "fiber": 0,
+        "fat": 29.9,
+        "sodium": 85,
+        "sugar": 0,
+        "saturated_fat": 14.3,
+        "iron": 1.4,
+        "notes": "Roasted, lean and fat (UK food composition table). Fatty cut; slow-roasted, riblets.",
+        "source": {
+          "db": "label",
+          "note": "UK food composition table (McCance and Widdowson's Composition of Foods Integrated Dataset 2021, Public Health England), food 18-114 'Lamb, breast, roasted, lean and fat' (Calculated from 62% lean and 36% fat), per 100 g: 359 kcal, 22.4 g protein, 29.9 g fat, 14.3 g saturated fat, 0 g carbohydrate, 85 mg sodium, 1.4 mg iron, 300 mg potassium, 21 mg magnesium"
+        }
+      },
+      "egusi-seeds": {
+        "calories": 557,
+        "carbs": 15.3,
+        "protein": 28.3,
+        "fat": 47.4,
+        "sodium": 99,
+        "saturated_fat": 9.78,
+        "iron": 7.28,
+        "notes": "Melon seeds, ground; thickens West African soups. Values are USDA's dried watermelon seed kernels, a melon seed of the same family: it has no egusi figure and gives no fiber for these seeds, so the 3.5 g of fiber shown is not from that record.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169407
+        }
+      },
+      "ikura": {
+        "calories": 252,
+        "carbs": 0.2,
+        "protein": 32.6,
+        "fiber": 0,
+        "fat": 15.6,
+        "sodium": 910,
+        "saturated_fat": 2.42,
+        "iron": 2,
+        "notes": "Salmon eggs cured in salt (some brands add soy), as sold. Values are the Japanese food composition table's salted salmon roe.",
+        "source": {
+          "db": "label",
+          "note": "Standard Tables of Food Composition in Japan, 8th revised edition, 2023 supplement (MEXT), food 10140 (chum salmon, ikura (salted roe)), per 100 g: 252 kcal, 32.6 g protein, 15.6 g fat, 2.42 g saturated fat, 0.2 g carbohydrate, 910 mg sodium, 2 mg iron, 210 mg potassium, 95 mg magnesium; the table has no sugars figure for it"
+        }
+      },
+      "duck-leg-confit": {
+        "calories": 336,
+        "carbs": 0.71,
+        "protein": 24.3,
+        "fiber": 0,
+        "fat": 26.4,
+        "sodium": 529,
+        "sugar": 0,
+        "saturated_fat": 9.29,
+        "iron": 1.93,
+        "notes": "Cured, then slow-cooked in its own fat; as sold, ready to heat. Brand-label values, at the salty end: two other packs list 238 and 304 kcal with 310 and 250 mg sodium per 100 g, so check yours.",
+        "source": {
+          "db": "label",
+          "note": "D'Artagnan Duck Leg Confit (FDC branded record 482930), 140 g leg: 470 kcal, 37 g fat, 13 g saturated fat, 1 g carbohydrate, 0 g fiber, 0 g sugars, 34 g protein, 741 mg sodium; duck leg, rendered duck fat, salt, garlic, spices"
+        }
+      },
+      "spelt-flour": {
+        "calories": 338,
+        "carbs": 70.2,
+        "protein": 14.6,
+        "fiber": 10.7,
+        "fat": 2.43,
+        "sodium": 8,
+        "sugar": 6.82,
+        "saturated_fat": 0.406,
+        "iron": 4.44,
+        "notes": "Whole-grain spelt flour; ancient wheat. Values are USDA's whole spelt grain (it lists no spelt flour).",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169745
+        }
+      },
+      "brain-calf": {
+        "calories": 136,
+        "carbs": 0,
+        "protein": 11.5,
+        "fiber": 0,
+        "fat": 9.63,
+        "sodium": 156,
+        "saturated_fat": 2.18,
+        "iron": 1.67,
+        "notes": "Cooked (braised) veal brain. Soft offal; French/Italian / Pakistani maghaz.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174352
+        }
+      },
+      "sticky-rice": {
+        "calories": 97,
+        "carbs": 21.1,
+        "protein": 2.02,
+        "fiber": 1,
+        "fat": 0.19,
+        "sodium": 5,
+        "sugar": 0.05,
+        "saturated_fat": 0.039,
+        "iron": 0.14,
+        "notes": "Cooked: values are USDA's cooked glutinous rice, a wet rice (77 percent water), and the serving is 1 cup of it. Glutinous rice cooked firm, as for steamed sticky rice, is about twice as dense: 188 kcal and 43.9 g carbohydrate per 100 g in the Japanese food composition table.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169711
+        }
+      },
+      "mirin": {
+        "notes": "Sweet rice wine for Japanese sauces. Values are for mirin as sold, alcohol included (about 9.5 g per 100 g in the Japanese food composition table); simmering drives off some of it, not reliably all."
+      }
+    }
+  },
+  "micronutrients": {
+    "whelk": {
+      "potassium": 347,
+      "magnesium": 86,
+      "fdc_id": 171983
+    },
+    "yellowtail-hamachi": {
+      "potassium": 420,
+      "magnesium": 30,
+      "fdc_id": 175163
+    },
+    "chicken-broth": {
+      "potassium": 18,
+      "magnesium": 1,
+      "fdc_id": 174536
+    },
+    "ham": {
+      "potassium": 297,
+      "magnesium": 18,
+      "fdc_id": 168295
+    },
+    "mole-paste": {
+      "potassium": 348,
+      "fdc_id": 2569501
+    },
+    "miso-broth": {
+      "potassium": 77,
+      "magnesium": 8,
+      "fdc_id": 2707455
+    },
+    "horchata-rice": {
+      "potassium": 34,
+      "magnesium": 3,
+      "fdc_id": 171941
+    },
+    "ginkgo-nut": {
+      "potassium": 510,
+      "magnesium": 27,
+      "fdc_id": 170584
+    },
+    "plantain": {
+      "potassium": 487,
+      "magnesium": 36,
+      "fdc_id": 169130
+    },
+    "dungeness-crab": {
+      "potassium": 408,
+      "magnesium": 58,
+      "fdc_id": 172007
+    },
+    "snow-crab": {
+      "potassium": 200,
+      "magnesium": 63,
+      "fdc_id": 172008
+    },
+    "cannellini-beans": {
+      "potassium": 561,
+      "magnesium": 63,
+      "fdc_id": 175203
+    },
+    "mint": {
+      "potassium": 458,
+      "magnesium": 63,
+      "fdc_id": 173475
+    },
+    "chorizo-mexican": {
+      "potassium": 435,
+      "magnesium": 30.1,
+      "fdc_id": 746781
+    },
+    "callaloo": {
+      "potassium": 460,
+      "magnesium": 20,
+      "fdc_id": 168488
+    },
+    "granola": {
+      "potassium": 539,
+      "magnesium": 168,
+      "fdc_id": 171646
+    },
+    "egusi-seeds": {
+      "potassium": 648,
+      "magnesium": 515,
+      "fdc_id": 169407
+    },
+    "spelt-flour": {
+      "potassium": 388,
+      "magnesium": 136,
+      "fdc_id": 169745
+    },
+    "sticky-rice": {
+      "potassium": 10,
+      "magnesium": 5,
+      "fdc_id": 169711
+    }
+  }
+}

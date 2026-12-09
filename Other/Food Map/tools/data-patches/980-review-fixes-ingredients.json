@@ -1,0 +1,1318 @@
+{
+  "id": "980-review-fixes-ingredients",
+  "description": "Ingredient rows after the review: restriction tags the usual product carries (wine in Dijon, whole-grain mustard and pickled herring; gelatin in fruit yogurt, candy corn and collagen; a pork casing on chicken sausage; peanut, sesame, gluten, fish, shellfish, dairy, egg, soy and honey on the carriers the reviewers named and their kin), with the same pork or alcohol tag on the hand-written meals that list them; gluten off the Impossible burger; leaveners, gums and noodle swaps out of Grains; per-100 g values for rows that held a serving's panel, and for agar, coconut aminos, shiitake, hijiki, ricotta salata, burrata, clams, bocconcini, sun-dried tomato, taco seasoning and somen; spoon-sized servings; duplicate rows brought into line; identity and occasion tags that came from a word in a note; aliases that took first place from another row; stored nutrient tags matched to the per-serving rule.",
+  "ingredients": {
+    "set": {
+      "pickled-herring": {
+        "notes": "Brine- or wine-cured. Many jars, above all herring in wine sauce, list wine, so the row carries the alcohol tag; a brine-only jar has none, so check the label."
+      },
+      "mustard-dijon": {
+        "notes": "Sharper French-style mustard. About half of US jars list white wine as an ingredient, so the row carries the alcohol tag; some Dijon is made with vinegar only, so check the label."
+      },
+      "mustard-whole-grain": {
+        "notes": "Coarse-ground mustard seeds in vinegar. About a third of jars also list wine, so the row carries the alcohol tag; check the label."
+      },
+      "yogurt-fruit": {
+        "notes": "Yoplait-style flavored cup yogurt. Most of these list gelatin (the leading brand calls it kosher gelatin and does not name the animal), so the row carries the gelatin tag; gelatin-free fruit yogurts exist."
+      },
+      "candy-corn": {
+        "notes": "Tri-colored Halloween candy: sugar, corn syrup and honey with a glaze. The leading brand also lists gelatin and sesame oil, so the row carries those tags."
+      },
+      "mole-paste": {
+        "notes": "Jarred mole paste, undiluted, as sold; it is thinned with broth to make the sauce. Brand-label values; other jars run from about 420 to 570 kcal, 13 to 43 g fat and 33 to 71 g carbohydrate per 100 g, so check yours. Chiles, seeds (sesame), nuts and peanuts, wheat crackers, chocolate, spices."
+      },
+      "hoisin": {
+        "notes": "Sweet-savory Chinese soybean sauce; most bottles also contain sesame."
+      },
+      "kimchi": {
+        "notes": "Fermented Korean napa cabbage with chili and seasoning. The usual seasoning has fish sauce and salted shrimp; vegan kimchi exists, so check the label."
+      },
+      "miso-broth": {
+        "notes": "Miso soup as served: miso dissolved in broth, with a little tofu and scallion (USDA survey figure). Restaurant and instant miso soup is made with dashi, a bonito (fish) stock, so the row carries the fish tag."
+      },
+      "green-curry-paste": {
+        "notes": "Green chilies, lemongrass, galangal, kaffir lime, garlic and, in most jars, shrimp paste."
+      },
+      "yellow-curry-paste": {
+        "notes": "Turmeric-yellow Thai curry paste. The traditional recipe has shrimp paste; some jars leave it out, so check the label."
+      },
+      "massaman-paste": {
+        "notes": "Persian-influenced Thai curry paste with cinnamon and cardamom. Most jars contain shrimp paste, and some contain peanuts."
+      },
+      "okonomiyaki-sauce": {
+        "notes": "Sweeter, thicker than tonkatsu sauce; the standard bottle contains oyster extract."
+      },
+      "nam-prik-pao": {
+        "notes": "Thai roasted chili jam with dried shrimp and shrimp paste, often with fish sauce."
+      },
+      "corn-flakes": {
+        "notes": "Toasted corn cereal flakes; most are flavored with barley malt."
+      },
+      "rice-cereal": {
+        "notes": "Rice Krispies-style cereal, flavored with barley malt."
+      },
+      "tomato-soup": {
+        "notes": "Canned, prepared with water. Condensed tomato soup is thickened with wheat flour; some brands add milk or cream, so the row carries both tags."
+      },
+      "chinese-black-vinegar": {
+        "notes": "Aged Chinkiang vinegar, brewed from rice with wheat bran; malty and smoky."
+      },
+      "asafoetida": {
+        "notes": "Sulfurous resin; cooked into the oil first. The powder is usually cut with wheat flour (rice-flour blends exist)."
+      },
+      "mustard-english": {
+        "notes": "Hot Colman's-style yellow mustard, made with wheat flour."
+      },
+      "shaoxing-wine": {
+        "notes": "Chinese rice wine brewed with wheat; salted versions exist for cooking."
+      },
+      "doubanjiang": {
+        "notes": "Sichuan fermented broad bean and chili paste, made with wheat flour."
+      },
+      "gulab-jamun": {
+        "notes": "Fried dough balls of milk solids and wheat flour, soaked in sugar syrup."
+      },
+      "licorice-black": {
+        "notes": "Anise-flavored chewy candy made with wheat flour. Note: real licorice root affects blood pressure."
+      },
+      "steak-sauce-heinz57": {
+        "notes": "Tomato-based sweet-tangy steak sauce, made with malt vinegar."
+      },
+      "beef-jerky": {
+        "notes": "Dried beef. Concentrated protein and sodium. Most is marinated in soy sauce, which usually contains wheat."
+      },
+      "rice-cracker": {
+        "notes": "Japanese senbei-style, usually glazed with soy sauce made with wheat."
+      },
+      "muhammara": {
+        "notes": "Levantine roasted-pepper, walnut and pomegranate dip, thickened with breadcrumbs."
+      },
+      "blood-sausage": {
+        "notes": "Cooked. Pig blood and fat with oats, barley or rice."
+      },
+      "ikura": {
+        "notes": "Salmon eggs cured in salt (some brands add soy sauce, which contains wheat), as sold. Values are the Japanese food composition table's salted salmon roe."
+      },
+      "doenjang": {
+        "notes": "Korean fermented soybean paste; most shop pastes also contain wheat flour."
+      },
+      "halva": {
+        "notes": "Tahini-based dense sweet (sesame). Semolina halwa is a different dish."
+      },
+      "margarine-stick": {
+        "notes": "Hydrogenated vegetable oil + water + emulsifiers. Plant-dominant per the single-group rule even when blended with milk solids. Most stick and tub margarines list milk (whey or nonfat milk) and soy (oil and lecithin), so the row carries both tags; dairy-free spreads exist (see Vegan butter)."
+      },
+      "margarine-tub": {
+        "notes": "Softer tub margarine, lower fat than stick. Most stick and tub margarines list milk (whey or nonfat milk) and soy (oil and lecithin), so the row carries both tags; dairy-free spreads exist (see Vegan butter)."
+      },
+      "margarine-light": {
+        "notes": "Reduced-fat spread; more water. Most stick and tub margarines list milk (whey or nonfat milk) and soy (oil and lecithin), so the row carries both tags; dairy-free spreads exist (see Vegan butter)."
+      },
+      "margarine-with-butter": {
+        "notes": "I-can't-believe-it's-not-butter-style blend of oils and buttermilk; soybean oil and soy lecithin as well."
+      },
+      "chocolate-chips-dark": {
+        "notes": "Semi-sweet baking chips; most list milkfat and soy lecithin."
+      },
+      "chocolate-chips-milk": {
+        "notes": "Milk chocolate chips; most list soy lecithin. Filed under plant per the single-group rule (dominant share)."
+      },
+      "chicken-noodle-soup": {
+        "notes": "Standard canned, prepared. The noodles are egg noodles, and the leading brand also declares soy."
+      },
+      "croissant": {
+        "notes": "Laminated butter pastry, usually brushed with egg before baking."
+      },
+      "bran-muffin": {
+        "notes": "Fiber-forward breakfast muffin; most are made with milk or buttermilk."
+      },
+      "potato-bread": {
+        "notes": "Soft sandwich loaf with potato in the dough; many list milk or butter."
+      },
+      "chili-crisp": {
+        "notes": "Crispy chili-oil condiment (Lao Gan Ma style): chili, fermented soybeans and soybean oil."
+      },
+      "peanut-sauce": {
+        "notes": "Peanut, coconut, chili, lime; thick dipping sauce. Bottled ones are made with soy sauce."
+      },
+      "chicken-sausage": {
+        "notes": "Fully cooked link, as sold. Brand-label values. Many brands use a pork casing, so the row carries the pork tag; the one these figures come from uses beef collagen, so check the label."
+      },
+      "collagen-peptides": {
+        "notes": "Unflavored dry powder, as sold; dissolves without gelling. Usually made from beef hide (fish and other sources exist, so check the label). Its animal is not stated, so the Halal filter treats it like gelatin of unstated origin. It has no tryptophan, so it is not a complete protein. Brand-label values."
+      },
+      "mincemeat": {
+        "notes": "Spiced dried-fruit filling for pies, with brandy and, in most jars, beef or beef suet."
+      },
+      "graham-cracker-crumb": {
+        "notes": "Crushed graham crackers for pie crusts; most are sweetened with honey."
+      },
+      "graham-cracker-crust": {
+        "notes": "Pre-baked graham crumb crust; most are sweetened with honey."
+      },
+      "char-siu-sauce": {
+        "notes": "Sweet-savory red Cantonese glaze; the leading brand contains honey."
+      },
+      "baking-powder": {
+        "food_group": "Herbs & spices"
+      },
+      "baking-soda": {
+        "food_group": "Herbs & spices"
+      },
+      "yeast-active-dry": {
+        "food_group": "Herbs & spices"
+      },
+      "yeast-instant": {
+        "food_group": "Herbs & spices"
+      },
+      "cream-of-tartar": {
+        "food_group": "Herbs & spices"
+      },
+      "xanthan-gum": {
+        "food_group": "Herbs & spices"
+      },
+      "glucomannan-powder": {
+        "food_group": "Herbs & spices"
+      },
+      "agar-agar": {
+        "food_group": "Herbs & spices",
+        "calories": 333,
+        "carbs": 66.7,
+        "protein": 0,
+        "fiber": 66.7,
+        "fat": 0,
+        "sodium": 333,
+        "sugar": 0,
+        "saturated_fat": 0,
+        "notes": "Seaweed-based vegetarian setting agent, dry powder. Nearly all of its carbohydrate is fiber, so it has no net carbs; 1.5 to 2 g sets a cup of liquid. Brand-label values, which round a 1.5 g serving to 5 kcal and 5 mg sodium; iron is USDA's figure for dried agar.",
+        "source": {
+          "db": "label",
+          "note": "NOW Foods Agar Powder (FDC branded record 1991839), 1/2 teaspoon (1.5 g): 5 kcal, 0 g fat, 1 g carbohydrate, 1 g fiber, 0 g protein, 5 mg sodium; agar powder only. USDA 170090 (agar, dried) gives iron 21.4 mg per 100 g"
+        },
+        "serving_grams": 2
+      },
+      "shirataki": {
+        "food_group": "Vegetables"
+      },
+      "konjac-rice": {
+        "food_group": "Vegetables"
+      },
+      "kelp-noodles": {
+        "food_group": "Vegetables"
+      },
+      "hearts-of-palm-pasta": {
+        "food_group": "Vegetables"
+      },
+      "tofu-shirataki": {
+        "food_group": "Vegetables"
+      },
+      "bone-broth-chicken": {
+        "calories": 18,
+        "carbs": 0.41,
+        "protein": 4.08,
+        "fiber": 0,
+        "fat": 0,
+        "sodium": 127,
+        "sugar": 0,
+        "saturated_fat": 0,
+        "iron": 0,
+        "notes": "Long-simmered chicken bone broth, ready to drink. Brand-label values; most cartons read 15 to 20 kcal and about 4 g protein per 100 g, with sodium anywhere from 40 to 230 mg.",
+        "source": {
+          "db": "label",
+          "note": "Kettle & Fire Classic Chicken Bone Broth (FDC branded record 2396544), 1 cup (245 g): 44 kcal, 0 g fat, 1 g carbohydrate, 0 g sugars, 10 g protein, 311 mg sodium, 255 mg potassium"
+        }
+      },
+      "hemp-milk": {
+        "calories": 25,
+        "carbs": 0.42,
+        "protein": 1.25,
+        "fiber": 0,
+        "fat": 2.08,
+        "sodium": 50,
+        "sugar": 0.42,
+        "saturated_fat": 0.21,
+        "iron": 0.58,
+        "notes": "Unsweetened, made from hulled hemp seeds; nutty taste. Brand-label values.",
+        "source": {
+          "db": "label",
+          "note": "Pacific Foods Unsweetened Hemp Milk (FDC branded record 2775993), 1 cup (240 ml): 60 kcal, 5 g fat, 0.5 g saturated fat, 1 g carbohydrate, 1 g sugars, 3 g protein, 120 mg sodium"
+        }
+      },
+      "cream-of-mushroom-soup": {
+        "calories": 79,
+        "carbs": 6.8,
+        "protein": 1.35,
+        "fiber": 0.7,
+        "fat": 5.3,
+        "sodium": 691,
+        "sugar": 0.4,
+        "saturated_fat": 0.964,
+        "iron": 0.18,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171155
+        }
+      },
+      "impossible-burger": {
+        "calories": 204,
+        "carbs": 7.96,
+        "protein": 16.8,
+        "fiber": 4.4,
+        "fat": 11.5,
+        "sodium": 327,
+        "sugar": 0.88,
+        "saturated_fat": 5.31,
+        "iron": 3.72,
+        "notes": "Soy and heme plant burger, uncooked. Brand-label values per 100 g; it has had no wheat since 2019.",
+        "source": {
+          "db": "label",
+          "note": "Impossible Burger patties (FDC branded record 2664239), per 100 g as the record gives them: 204 kcal, 11.5 g fat, 5.31 g saturated fat, 7.96 g carbohydrate, 4.4 g fiber, 16.8 g protein, 327 mg sodium; water, soy protein concentrate, sunflower and coconut oil, no wheat"
+        }
+      },
+      "beyond-meat-burger": {
+        "calories": 204,
+        "carbs": 6.19,
+        "protein": 17.7,
+        "fiber": 1.8,
+        "fat": 12.4,
+        "sodium": 345,
+        "sugar": 0,
+        "saturated_fat": 4.42,
+        "iron": 3.54,
+        "notes": "Pea-protein plant burger, uncooked. Brand-label values per 100 g.",
+        "source": {
+          "db": "label",
+          "note": "Beyond Burger plant-based patties (FDC branded record 2367272), per 100 g as the record gives them: 204 kcal, 12.4 g fat, 4.42 g saturated fat, 6.19 g carbohydrate, 1.8 g fiber, 17.7 g protein, 345 mg sodium; pea and rice protein, canola and coconut oil"
+        }
+      },
+      "coconut-aminos": {
+        "calories": 194,
+        "carbs": 44.4,
+        "protein": 0,
+        "fiber": 0,
+        "fat": 0,
+        "sodium": 2780,
+        "sugar": 33.3,
+        "saturated_fat": 0,
+        "iron": 0,
+        "notes": "Coconut sap-based soy-style sauce; sweeter and less salty. Brand-label values; labels run from about 4 to 9 g carbohydrate a tablespoon, so check yours.",
+        "source": {
+          "db": "label",
+          "note": "Good & Gather Coconut Aminos (FDC branded record 2606604), 1 tablespoon (18 g): 35 kcal, 0 g fat, 8 g carbohydrate, 6 g sugars, 0 g protein, 500 mg sodium; coconut blossom nectar, water, sea salt"
+        }
+      },
+      "labneh": {
+        "serving_grams": 30
+      },
+      "clabber-cream": {
+        "serving_grams": 30
+      },
+      "shallot": {
+        "serving_grams": 10
+      },
+      "mushroom-truffle": {
+        "serving_grams": 5
+      },
+      "nori": {
+        "serving_grams": 2.6
+      },
+      "gim": {
+        "serving_grams": 2.6
+      },
+      "kombu": {
+        "serving_grams": 10
+      },
+      "wakame": {
+        "serving_grams": 10
+      },
+      "hijiki": {
+        "serving_grams": 5,
+        "calories": 200,
+        "carbs": 60,
+        "protein": 20,
+        "fiber": 20,
+        "fat": 0,
+        "sodium": 2000,
+        "sugar": 0,
+        "saturated_fat": 0,
+        "iron": 68,
+        "notes": "Dried black seaweed strands, as sold; soaked, they swell several times. Brand-label values. Hijiki holds inorganic arsenic, and several food agencies advise against eating it.",
+        "form": "dried",
+        "source": {
+          "db": "label",
+          "note": "JFC Hijiki dried seaweed (FDC branded record 2436364), 2 tablespoons (5 g): 10 kcal, 0 g fat, 3 g carbohydrate, 1 g fiber, 1 g protein, 100 mg sodium, 3.4 mg iron"
+        }
+      },
+      "whipped-cream-aerosol": {
+        "serving_grams": 6,
+        "calories": 257,
+        "carbs": 12.5,
+        "protein": 3.2,
+        "fiber": 0,
+        "fat": 22.2,
+        "sodium": 8,
+        "sugar": 8,
+        "saturated_fat": 13.8,
+        "iron": 0.05,
+        "category": "Cream & butter",
+        "subcategory": "Cream",
+        "food_group": "Dairy",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170860
+        }
+      },
+      "kashk": {
+        "serving_grams": 15
+      },
+      "ricotta-salata": {
+        "calories": 250,
+        "carbs": 3.57,
+        "protein": 17.9,
+        "fiber": 0,
+        "fat": 21.4,
+        "sodium": 982,
+        "sugar": 3.57,
+        "saturated_fat": 14.3,
+        "iron": 0,
+        "notes": "Pressed, salted and aged ricotta; firm and crumbly. Brand-label values; two other labels give 1.6 and 1.7 g sodium per 100 g.",
+        "source": {
+          "db": "label",
+          "note": "BelGioioso Ricotta Salata (FDC branded record 371754), 1 oz (28 g): 70 kcal, 6 g fat, 4 g saturated fat, 1 g carbohydrate, 1 g sugars, 5 g protein, 275 mg sodium"
+        }
+      },
+      "burrata": {
+        "calories": 250,
+        "carbs": 3.57,
+        "protein": 10.7,
+        "fiber": 0,
+        "fat": 21.4,
+        "sodium": 214,
+        "sugar": 0,
+        "saturated_fat": 14.3,
+        "iron": 0,
+        "notes": "Fresh mozzarella shell filled with stracciatella and cream. Brand-label values; labels run from 200 to 320 kcal per 100 g.",
+        "source": {
+          "db": "label",
+          "note": "Wegmans Burrata (FDC branded record 2403117), 1 oz (28 g): 70 kcal, 6 g fat, 4 g saturated fat, 1 g carbohydrate, 0 g sugars, 3 g protein, 60 mg sodium"
+        }
+      },
+      "mushroom-shiitake": {
+        "calories": 34,
+        "carbs": 6.79,
+        "protein": 2.24,
+        "fiber": 2.5,
+        "fat": 0.49,
+        "sodium": 9,
+        "sugar": 2.38,
+        "iron": 0.41,
+        "notes": "Raw. Earthy and meaty. USDA's cooked (boiled) shiitake reads much higher, 56 kcal and 14.4 g carbohydrate per 100 g; pan-fried it stays close to raw.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169242
+        }
+      },
+      "clams": {
+        "calories": 148,
+        "carbs": 5.13,
+        "protein": 25.6,
+        "fiber": 0,
+        "fat": 1.95,
+        "sodium": 1200,
+        "saturated_fat": 0.188,
+        "iron": 2.81,
+        "notes": "Cooked (moist heat). Lean and briny; cooked clams are salty, about 1.2 g sodium per 100 g.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171975
+        }
+      },
+      "bocconcini": {
+        "calories": 299,
+        "carbs": 2.4,
+        "protein": 22.2,
+        "fiber": 0,
+        "fat": 22.1,
+        "sodium": 486,
+        "sugar": 0,
+        "saturated_fat": 13.9,
+        "iron": 0.44,
+        "notes": "Small fresh mozzarella balls in brine. Values are USDA's whole-milk mozzarella, as for Fresh mozzarella; packs in water often read lower in fat and sodium.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170845
+        }
+      },
+      "sun-dried-tomato": {
+        "calories": 258,
+        "carbs": 55.8,
+        "protein": 14.1,
+        "fiber": 12.3,
+        "fat": 2.97,
+        "sodium": 107,
+        "sugar": 37.6,
+        "saturated_fat": 0.426,
+        "iron": 9.09,
+        "notes": "Dehydrated tomatoes, unsalted (USDA); concentrated sweetness. Salted or oil-packed ones carry much more sodium, so check the label.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168567
+        }
+      },
+      "taco-seasoning": {
+        "calories": 322,
+        "carbs": 58.0,
+        "protein": 4.5,
+        "fiber": 13.3,
+        "fat": 0,
+        "sodium": 7200,
+        "sugar": 10.8,
+        "saturated_fat": 0,
+        "iron": 7.2,
+        "notes": "Dry packet mix (USDA): chili, onion, salt and spices with starch and sugar.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172243
+        }
+      },
+      "kefir": {
+        "calories": 62.5,
+        "carbs": 3.75,
+        "protein": 4.17,
+        "fiber": 0,
+        "fat": 3.33,
+        "sodium": 52.1,
+        "sugar": 3.75,
+        "saturated_fat": 2.08,
+        "name": "Kefir (whole milk, plain)",
+        "notes": "Plain whole-milk kefir, unsweetened. Slightly tangy and effervescent. Brand-label values; plain kefirs run from about 3.5 to 7 g carbohydrate per 100 g.",
+        "source": {
+          "db": "label",
+          "note": "Lifeway Organic Plain Unsweetened Kefir (FDC branded record 2756871), 1 cup (240 g): 150 kcal, 8 g fat, 5 g saturated fat, 9 g carbohydrate, 9 g sugars, 10 g protein, 125 mg sodium"
+        }
+      },
+      "kefir-plain": {
+        "calories": 43,
+        "carbs": 4.77,
+        "protein": 3.79,
+        "fiber": 0,
+        "fat": 1.02,
+        "sodium": 40,
+        "sugar": 4.61,
+        "saturated_fat": 0.658,
+        "iron": 0.04,
+        "name": "Kefir (low-fat, plain)",
+        "notes": "Plain low-fat kefir, unsweetened (USDA).",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170904
+        }
+      },
+      "requeson": {
+        "calories": 150,
+        "carbs": 7.27,
+        "protein": 7.54,
+        "fiber": 0,
+        "fat": 10.2,
+        "sodium": 110,
+        "sugar": 0.27,
+        "saturated_fat": 6.42,
+        "iron": 0.13,
+        "notes": "Mexican fresh whey cheese, made like ricotta; values are USDA's whole-milk ricotta, as for the Ricotta row.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170851
+        }
+      },
+      "dried-coconut": {
+        "calories": 660,
+        "carbs": 23.6,
+        "protein": 6.88,
+        "fiber": 16.3,
+        "fat": 64.5,
+        "sodium": 37,
+        "sugar": 7.35,
+        "saturated_fat": 57.2,
+        "iron": 3.32,
+        "category": "Nuts",
+        "subcategory": "Coconut",
+        "food_group": "Nuts & seeds",
+        "serving_grams": 28,
+        "notes": "Desiccated coconut flesh, unsweetened; the same food as Coconut (shredded, dried), in flakes.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170170
+        }
+      },
+      "gelatin-unflavored": {
+        "calories": 335,
+        "carbs": 0,
+        "protein": 85.6,
+        "fiber": 0,
+        "fat": 0.1,
+        "sodium": 196,
+        "sugar": 0,
+        "saturated_fat": 0.07,
+        "iron": 1.11,
+        "category": "Organ meats",
+        "subcategory": "Other animal products",
+        "food_group": "Protein (animal)",
+        "notes": "Knox-style unflavored gelatin powder, as sold; the same food as the Gelatin row.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169599
+        }
+      },
+      "gelatin": {
+        "protein": 85.6,
+        "saturated_fat": 0.07,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169599
+        }
+      },
+      "lentils-red": {
+        "calories": 116,
+        "carbs": 20.1,
+        "protein": 9.02,
+        "fiber": 7.9,
+        "fat": 0.38,
+        "sodium": 2,
+        "sugar": 1.8,
+        "saturated_fat": 0.053,
+        "iron": 3.33,
+        "notes": "Cooked. Break down into a purée. Values are USDA's boiled lentils, as for Masoor dal.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172421
+        }
+      },
+      "masoor-dal": {
+        "calories": 116,
+        "carbs": 20.1,
+        "protein": 9.02,
+        "fiber": 7.9,
+        "fat": 0.38,
+        "sodium": 2,
+        "sugar": 1.8,
+        "saturated_fat": 0.053,
+        "iron": 3.33,
+        "notes": "Cooked. Split red lentil (cooks fast and soft). Values are USDA's boiled lentils, as for Lentils (red).",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172421
+        }
+      },
+      "picanha": {
+        "name": "Picanha (sirloin cap)"
+      },
+      "salt-sea": {
+        "notes": "Evaporated seawater; trace minerals beyond NaCl. Sodium content essentially identical to table salt. Himalayan pink salt and other rock salts are counted with it, as their sodium per gram is the same (pink curing salt, which holds nitrite, is a different product)."
+      },
+      "matcha": {
+        "name": "Matcha (prepared drink)"
+      },
+      "somen": {
+        "calories": 131,
+        "carbs": 27.5,
+        "protein": 4.0,
+        "fat": 0.18,
+        "sodium": 161,
+        "saturated_fat": 0.025,
+        "iron": 0.52,
+        "notes": "Cooked: values and serving are for cooked noodles, not dry. Very thin Japanese wheat noodles. USDA's figure; that record gives no fiber or sugars, which are kept from the earlier row.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168909
+        }
+      }
+    },
+    "contains_add": {
+      "pickled-herring": [
+        "alcohol"
+      ],
+      "mustard-dijon": [
+        "alcohol"
+      ],
+      "mustard-whole-grain": [
+        "alcohol"
+      ],
+      "yogurt-fruit": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "candy-corn": [
+        "gelatin",
+        "animal_byproduct",
+        "honey",
+        "sesame"
+      ],
+      "mole-paste": [
+        "peanut",
+        "sesame",
+        "gluten"
+      ],
+      "hoisin": [
+        "sesame"
+      ],
+      "mortadella": [
+        "tree_nut"
+      ],
+      "kimchi": [
+        "fish",
+        "shellfish"
+      ],
+      "miso-broth": [
+        "fish"
+      ],
+      "green-curry-paste": [
+        "shellfish"
+      ],
+      "yellow-curry-paste": [
+        "shellfish"
+      ],
+      "massaman-paste": [
+        "shellfish"
+      ],
+      "okonomiyaki-sauce": [
+        "shellfish"
+      ],
+      "nam-prik-pao": [
+        "fish"
+      ],
+      "corn-flakes": [
+        "gluten"
+      ],
+      "rice-cereal": [
+        "gluten"
+      ],
+      "tomato-soup": [
+        "gluten"
+      ],
+      "chinese-black-vinegar": [
+        "gluten"
+      ],
+      "asafoetida": [
+        "gluten"
+      ],
+      "mustard-english": [
+        "gluten"
+      ],
+      "shaoxing-wine": [
+        "gluten"
+      ],
+      "doubanjiang": [
+        "gluten"
+      ],
+      "gulab-jamun": [
+        "gluten"
+      ],
+      "licorice-black": [
+        "gluten"
+      ],
+      "steak-sauce-heinz57": [
+        "gluten"
+      ],
+      "beef-jerky": [
+        "gluten",
+        "soy"
+      ],
+      "rice-cracker": [
+        "gluten"
+      ],
+      "muhammara": [
+        "gluten"
+      ],
+      "blood-sausage": [
+        "gluten"
+      ],
+      "ikura": [
+        "gluten"
+      ],
+      "doenjang": [
+        "gluten"
+      ],
+      "margarine-stick": [
+        "dairy",
+        "soy"
+      ],
+      "margarine-tub": [
+        "dairy",
+        "soy"
+      ],
+      "margarine-light": [
+        "dairy",
+        "soy"
+      ],
+      "margarine-with-butter": [
+        "soy"
+      ],
+      "chocolate-chips-dark": [
+        "dairy",
+        "soy"
+      ],
+      "chocolate-chips-milk": [
+        "soy"
+      ],
+      "chicken-noodle-soup": [
+        "eggs",
+        "soy"
+      ],
+      "croissant": [
+        "eggs"
+      ],
+      "bran-muffin": [
+        "dairy"
+      ],
+      "potato-bread": [
+        "dairy"
+      ],
+      "chili-crisp": [
+        "soy"
+      ],
+      "peanut-sauce": [
+        "soy"
+      ],
+      "chicken-sausage": [
+        "pork"
+      ],
+      "collagen-peptides": [
+        "gelatin"
+      ],
+      "mincemeat": [
+        "meat"
+      ],
+      "graham-crackers": [
+        "honey"
+      ],
+      "graham-cracker-crumb": [
+        "honey"
+      ],
+      "graham-cracker-crust": [
+        "honey"
+      ],
+      "char-siu-sauce": [
+        "honey"
+      ]
+    },
+    "contains_remove": {
+      "impossible-burger": [
+        "gluten"
+      ]
+    },
+    "tags_add": {
+      "beyond-meat-burger": [
+        "high-protein"
+      ],
+      "bocconcini": [
+        "high-protein"
+      ],
+      "cannellini-beans": [
+        "high-fiber",
+        "high-protein",
+        "iron-rich"
+      ],
+      "chickpeas-canned": [
+        "high-fiber"
+      ],
+      "clams": [
+        "high-sodium"
+      ],
+      "duck-breast": [
+        "iron-rich"
+      ],
+      "duck-leg-confit": [
+        "high-protein"
+      ],
+      "flounder": [
+        "low-cal"
+      ],
+      "impossible-burger": [
+        "high-protein"
+      ],
+      "masoor-dal": [
+        "high-protein",
+        "iron-rich"
+      ],
+      "snow-crab": [
+        "high-sodium"
+      ],
+      "sole": [
+        "low-cal"
+      ],
+      "whelk": [
+        "low-cal"
+      ]
+    },
+    "tags_remove": {
+      "haddock": [
+        "smoked",
+        "cured"
+      ],
+      "mackerel": [
+        "smoked",
+        "cured"
+      ],
+      "avocado-oil": [
+        "smoked"
+      ],
+      "safflower-oil": [
+        "smoked"
+      ],
+      "peanut-oil": [
+        "smoked"
+      ],
+      "beef-tallow": [
+        "smoked"
+      ],
+      "rice-bran-oil": [
+        "smoked"
+      ],
+      "bagel-plain": [
+        "smoked",
+        "cured"
+      ],
+      "arctic-char": [
+        "smoked",
+        "cured"
+      ],
+      "beef-brisket": [
+        "cured"
+      ],
+      "pork-ribs-spare": [
+        "cured"
+      ],
+      "rye-bread": [
+        "cured"
+      ],
+      "fig-fresh": [
+        "cured"
+      ],
+      "honeydew": [
+        "cured"
+      ],
+      "dill": [
+        "cured"
+      ],
+      "burrata": [
+        "cured"
+      ],
+      "clove": [
+        "cured"
+      ],
+      "paprika-smoked": [
+        "cured"
+      ],
+      "hp-sauce": [
+        "cured"
+      ],
+      "water-chestnut": [
+        "cured"
+      ],
+      "smoked-salt": [
+        "cured"
+      ],
+      "chipotle-powder": [
+        "cured"
+      ],
+      "smoked-tofu": [
+        "cured"
+      ],
+      "cabbage-green": [
+        "fermented"
+      ],
+      "soybeans": [
+        "fermented"
+      ],
+      "edamame": [
+        "fermented"
+      ],
+      "napa-cabbage": [
+        "fermented"
+      ],
+      "tofu-silken": [
+        "fermented"
+      ],
+      "sushi-rice": [
+        "fermented"
+      ],
+      "hemp-seed": [
+        "fermented"
+      ],
+      "agave-nectar": [
+        "fermented"
+      ],
+      "sheep-milk": [
+        "fermented"
+      ],
+      "caraway-seed": [
+        "fermented"
+      ],
+      "gochugaru": [
+        "fermented"
+      ],
+      "juniper-berries": [
+        "fermented"
+      ],
+      "wakame": [
+        "fermented",
+        "high-sodium"
+      ],
+      "horseradish-fresh": [
+        "fermented"
+      ],
+      "tvp": [
+        "fermented"
+      ],
+      "soya-chunks": [
+        "fermented"
+      ],
+      "yuba": [
+        "fermented"
+      ],
+      "chorizo-mexican": [
+        "fermented"
+      ],
+      "pheasant": [
+        "dessert"
+      ],
+      "squab": [
+        "dessert"
+      ],
+      "beef-kidney": [
+        "dessert"
+      ],
+      "blood-sausage": [
+        "dessert"
+      ],
+      "haggis": [
+        "dessert"
+      ],
+      "tempeh": [
+        "dessert"
+      ],
+      "lard": [
+        "dessert"
+      ],
+      "shortening": [
+        "dessert"
+      ],
+      "beef-suet": [
+        "dessert"
+      ],
+      "pumpkin": [
+        "dessert"
+      ],
+      "anise-seed": [
+        "dessert"
+      ],
+      "pandan-leaf": [
+        "dessert"
+      ],
+      "cornstarch": [
+        "dessert"
+      ],
+      "xanthan-gum": [
+        "dessert"
+      ],
+      "cake-flour": [
+        "dessert"
+      ],
+      "semolina": [
+        "dessert"
+      ],
+      "rice-flour": [
+        "dessert"
+      ],
+      "arborio-rice": [
+        "dessert"
+      ],
+      "saltine-crackers": [
+        "dessert"
+      ],
+      "soda-cracker": [
+        "dessert"
+      ],
+      "water-cracker": [
+        "dessert"
+      ],
+      "cheese-cracker": [
+        "dessert"
+      ],
+      "ritz-cracker": [
+        "dessert"
+      ],
+      "rice-cracker": [
+        "dessert"
+      ],
+      "melba-toast": [
+        "dessert"
+      ],
+      "pita-chip": [
+        "dessert"
+      ],
+      "tortilla-chip": [
+        "dessert"
+      ],
+      "doritos": [
+        "dessert"
+      ],
+      "breadstick": [
+        "dessert"
+      ],
+      "hard-pretzel": [
+        "dessert"
+      ],
+      "soft-pretzel": [
+        "dessert"
+      ],
+      "havarti": [
+        "dessert"
+      ],
+      "gouda": [
+        "dessert"
+      ],
+      "gouda-aged": [
+        "dessert"
+      ],
+      "gelatin-unflavored": [
+        "dessert",
+        "high-protein"
+      ],
+      "agar-agar": [
+        "breakfast",
+        "iron-rich"
+      ],
+      "alligator": [
+        "breakfast"
+      ],
+      "venison": [
+        "breakfast"
+      ],
+      "nutmeg": [
+        "breakfast"
+      ],
+      "stevia": [
+        "breakfast"
+      ],
+      "flounder": [
+        "snack"
+      ],
+      "malt-vinegar": [
+        "snack"
+      ],
+      "bone-broth-chicken": [
+        "high-protein"
+      ],
+      "coconut-aminos": [
+        "high-sodium",
+        "low-cal"
+      ],
+      "dried-coconut": [
+        "high-fiber"
+      ],
+      "duck-leg-confit": [
+        "high-sodium"
+      ],
+      "dungeness-crab": [
+        "low-cal"
+      ],
+      "gelatin": [
+        "high-protein"
+      ],
+      "gim": [
+        "high-protein"
+      ],
+      "granola": [
+        "high-fiber"
+      ],
+      "hijiki": [
+        "high-sodium",
+        "low-cal"
+      ],
+      "hummus": [
+        "high-fiber"
+      ],
+      "kashk": [
+        "high-protein",
+        "high-sodium"
+      ],
+      "nori": [
+        "high-protein"
+      ],
+      "pepperoni": [
+        "high-protein",
+        "high-sodium"
+      ],
+      "snow-crab": [
+        "low-cal"
+      ],
+      "sun-dried-tomato": [
+        "high-fiber",
+        "high-sodium",
+        "iron-rich"
+      ],
+      "taco-seasoning": [
+        "high-fiber",
+        "high-sodium"
+      ],
+      "taro-leaves": [
+        "high-protein"
+      ],
+      "whelk": [
+        "iron-rich"
+      ]
+    },
+    "aliases_add": {
+      "salt-sea": [
+        "himalayan salt",
+        "pink salt"
+      ]
+    },
+    "aliases_remove": {
+      "sea-bass-raw": [
+        "raw white fish"
+      ],
+      "hungarian-wax-pepper": [
+        "banana pepper"
+      ],
+      "yorkshire-pudding": [
+        "dutch baby"
+      ],
+      "sablefish": [
+        "butterfish"
+      ],
+      "pound-cake": [
+        "plain cake",
+        "loaf cake"
+      ],
+      "kielbasa": [
+        "smoked sausage"
+      ]
+    }
+  },
+  "meals": {
+    "contains_add": {
+      "smorgasbord-plate": [
+        "alcohol"
+      ],
+      "gravlax-plate": [
+        "alcohol"
+      ],
+      "pickled-herring-plate": [
+        "alcohol"
+      ],
+      "churrasco-plate": [
+        "pork"
+      ],
+      "charcuterie-board": [
+        "alcohol"
+      ],
+      "pretzels-mustard": [
+        "alcohol"
+      ],
+      "yassa-poulet": [
+        "alcohol"
+      ],
+      "beef-stroganoff-russian": [
+        "alcohol"
+      ],
+      "janssons-frestelse": [
+        "alcohol"
+      ],
+      "smorrebrod-open-sandwich": [
+        "alcohol"
+      ],
+      "gravadlax-platter": [
+        "alcohol"
+      ],
+      "sauerkraut-and-wurst": [
+        "alcohol"
+      ],
+      "beef-tongue-salad-russian": [
+        "alcohol"
+      ],
+      "rouladen-german": [
+        "alcohol"
+      ],
+      "wiener-frankfurter": [
+        "alcohol"
+      ],
+      "svickova-na-smetane": [
+        "alcohol"
+      ],
+      "tuna-lettuce-wraps": [
+        "alcohol"
+      ]
+    }
+  },
+  "micronutrients": {
+    "bone-broth-chicken": {
+      "potassium": 104,
+      "fdc_id": 2396544
+    },
+    "hemp-milk": {
+      "potassium": 38,
+      "magnesium": 21,
+      "fdc_id": 2775993
+    },
+    "cream-of-mushroom-soup": {
+      "potassium": 64,
+      "magnesium": 3,
+      "fdc_id": 171155
+    },
+    "impossible-burger": {
+      "potassium": 619,
+      "fdc_id": 2664239
+    },
+    "beyond-meat-burger": {
+      "potassium": 292,
+      "fdc_id": 2367272
+    },
+    "whipped-cream-aerosol": {
+      "potassium": 147,
+      "magnesium": 11,
+      "fdc_id": 170860
+    },
+    "mushroom-shiitake": {
+      "potassium": 304,
+      "magnesium": 20,
+      "fdc_id": 169242
+    },
+    "kefir-plain": {
+      "potassium": 164,
+      "magnesium": 12,
+      "fdc_id": 170904
+    },
+    "requeson": {
+      "potassium": 219,
+      "magnesium": 20,
+      "fdc_id": 170851
+    },
+    "dried-coconut": {
+      "potassium": 543,
+      "magnesium": 90,
+      "fdc_id": 170170
+    },
+    "gelatin-unflavored": {
+      "potassium": 16,
+      "magnesium": 22,
+      "fdc_id": 169599
+    },
+    "lentils-red": {
+      "potassium": 369,
+      "magnesium": 36,
+      "fdc_id": 172421
+    },
+    "masoor-dal": {
+      "potassium": 369,
+      "magnesium": 36,
+      "fdc_id": 172421
+    },
+    "somen": {
+      "potassium": 29,
+      "magnesium": 2,
+      "fdc_id": 168909
+    }
+  }
+}

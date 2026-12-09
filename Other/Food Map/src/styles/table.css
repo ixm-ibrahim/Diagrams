@@ -1,0 +1,141 @@
+/* Table view: header clearance, keyboard focus, meal-row markers,
+ * Score-weight hints.
+ * Loaded after components.css, so rules here may override it. */
+
+/* --- Keeping clear of the app header --- */
+
+/* The fixed header wraps onto a second row when its controls do not fit
+ * between the side panels; the one row's height the layout sets aside for it
+ * is then too little and the header covers the toolbar. table-view.js
+ * measures how far the header reaches down and sets the class and
+ * --table-header-clearance on the view. Under a one-row header both rules
+ * come to what layout.css and components.css already say (56px and 60px). */
+.table-view.clears-header {
+  padding-top: var(--table-header-clearance);
+}
+
+.table-view.clears-header .table-columns-menu {
+  top: calc(var(--table-header-clearance) + var(--space-1));
+}
+
+/* --- Without a 3D view --- */
+
+/* When the browser cannot draw the scene the table is the only view, and
+ * this line above its rows is the one visible place that says why. */
+.scene-unavailable-line {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: var(--space-2) var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* --- Keyboard focus on rows --- */
+
+/* The page-wide focus ring is drawn 2px outside its element. On a table row
+ * that puts it under the neighbouring rows and outside the scroll box, so
+ * here it is drawn inside the row. It uses the text colour, not the accent:
+ * the selected row already has an accent outline, and a keyboard user has to
+ * be able to tell "where I am" from "what is selected" when they differ. */
+.data-table tbody tr:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: -2px;
+}
+
+/* The search box takes all the room the toolbar has, which squeezed the row
+ * count to its narrowest and broke "1054 of 1371 shown" over two lines. On a
+ * phone the two-line count is kept: there the search box needs the width. */
+@media (min-width: 1151px) {
+  .table-rowcount {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+}
+
+/* --- Markers after a meal's name ("est.", "recipe") --- */
+
+/* Only rows that carry a marker get this wrapper. The cell stays a table
+ * cell (see the note on .cell-name in components.css); the flex box inside
+ * lets the name shrink with an ellipsis while the marker keeps its place. */
+.data-table tbody td.cell-name .cell-name-wrap {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.cell-name-wrap .ingredient-color-dot {
+  flex: 0 0 auto;
+}
+
+.cell-name-wrap .cell-name-text {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Sized to fit inside the existing line box, so a row with a marker is
+ * exactly as tall as one without (the rows' content-visibility placeholder
+ * height in components.css assumes one row height). */
+.row-flag {
+  flex: 0 0 auto;
+  margin-left: var(--space-2);
+  padding: 0 var(--space-1);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  font-size: var(--font-size-xs);
+  line-height: 1.4;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  cursor: inherit;
+}
+
+.row-flag-recipe {
+  color: var(--color-text);
+}
+
+/* --- Columns menu: direction of each Score weight --- */
+
+.table-columns-hint {
+  font-size: var(--font-size-xs);
+  line-height: var(--line-height-base);
+  margin-bottom: var(--space-1);
+}
+
+.table-weight-dir {
+  margin-left: var(--space-1);
+  color: var(--color-text-muted);
+  font-weight: var(--font-weight-regular);
+}
+
+/* --- The Name column stays put while the table scrolls sideways --- */
+
+/* On a narrow screen the number columns run far past the right edge, and
+ * swiping to them used to take the names away: a row of figures without the
+ * name of what they belong to. The Name column is pinned at the left edge, on
+ * an opaque background so the cells passing under it do not show through.
+ * A row's Score tint is repeated on its own cell (table-view.js puts it in
+ * --row-tint), laid over that background. */
+.data-table thead th.col-name {
+  left: 0;
+  z-index: 2;
+}
+
+.data-table tbody td.cell-name {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: linear-gradient(var(--row-tint, transparent), var(--row-tint, transparent)), var(--color-bg);
+  box-shadow: 1px 0 0 var(--color-border);
+}
+
+@media (hover: hover) {
+  .data-table tbody tr:hover td.cell-name {
+    background: var(--color-surface-2);
+  }
+}
+
+.data-table tbody tr.is-selected td.cell-name {
+  background: var(--color-surface-2);
+}

@@ -18,7 +18,7 @@
       "whole-milk",
       "olive-oil",
       "salt-table",
-      "golden-syrup"
+      "white-sugar"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -186,7 +186,7 @@
       "butter",
       "egg-whole",
       "almond-extract",
-      "almond-flour",
+      "all-purpose-flour",
       "almond",
       "salt-table",
       "white-sugar"
@@ -323,9 +323,9 @@
     "example_ingredients": [
       "salad-burnet",
       "black-pepper",
-      "walnut-oil",
+      "olive-oil",
       "celery",
-      "celery-salt",
+      "salt-table",
       "apple"
     ],
     "diet_compatibility": [
@@ -342,7 +342,10 @@
     ],
     "serving_grams": 220,
     "cuisine": "American",
-    "notes": "Apple, celery, and walnut salad tossed in a creamy dressing — the classic American Waldorf preparation."
+    "notes": "Apple, celery, and walnut salad tossed in a creamy dressing — the classic American Waldorf preparation.",
+    "contains": [
+      "tree_nut"
+    ]
   },
   {
     "id": "corpus-apple-walnut-butter-saut",
@@ -481,8 +484,7 @@
     "example_ingredients": [
       "onion-powder",
       "celery",
-      "celery-salt",
-      "onion-salt",
+      "salt-table",
       "green-hot-sauce"
     ],
     "diet_compatibility": [
@@ -635,8 +637,8 @@
     "example_ingredients": [
       "apple",
       "egg-whole",
-      "chocolate-milk",
-      "chocolate-syrup",
+      "whole-milk",
+      "white-sugar",
       "all-purpose-flour",
       "salt-table",
       "cinnamon-ground",
@@ -676,7 +678,7 @@
       "all-purpose-flour",
       "cinnamon-ground",
       "walnut",
-      "walnut-oil",
+      "olive-oil",
       "salt-table",
       "white-sugar",
       "apple"
@@ -759,7 +761,10 @@
     ],
     "serving_grams": 280,
     "cuisine": "French",
-    "notes": "A custard-like baked French dessert with whole fruit suspended in a thin pancake-style batter."
+    "notes": "A custard-like baked French dessert with whole fruit suspended in a thin pancake-style batter.",
+    "contains": [
+      "dairy"
+    ]
   },
   {
     "id": "corpus-mixed-nuts",
@@ -782,7 +787,10 @@
       "snack"
     ],
     "serving_grams": 40,
-    "notes": "A blend of roasted nuts eaten as a savory snack."
+    "notes": "A blend of roasted nuts eaten as a savory snack.",
+    "contains": [
+      "peanut"
+    ]
   },
   {
     "id": "corpus-berry-sangria",
@@ -863,7 +871,7 @@
     "diet_compatibility": [
       "mediterranean"
     ],
-    "frequency": 976,
+    "frequency": 1229,
     "source": "corpus",
     "tags": [
       "dessert"
@@ -888,7 +896,7 @@
       "onion-powder",
       "olive-oil",
       "lotus-root",
-      "onion-salt",
+      "salt-table",
       "sweet-potato"
     ],
     "diet_compatibility": [
@@ -947,7 +955,7 @@
       "potato-russet",
       "egg-whole",
       "salt-table",
-      "potato-starch",
+      "all-purpose-flour",
       "onion",
       "tomato"
     ],
@@ -965,36 +973,6 @@
     "serving_grams": 280,
     "cuisine": "Eastern European",
     "notes": "Grated potato bound with egg and flour, fried into crisp pancakes — latkes-style."
-  },
-  {
-    "id": "corpus-cheesecake",
-    "name": "Cheesecake",
-    "ingredient_categories": [
-      "Fresh cheese",
-      "Sugar & sweeteners",
-      "Extracts & essences",
-      "Eggs",
-      "Baked snacks & pastries",
-      "Cream & butter",
-      "Fermented dairy"
-    ],
-    "example_ingredients": [
-      "cream-cheese",
-      "white-sugar",
-      "egg-whole",
-      "graham-cracker-crumb",
-      "butter",
-      "buttermilk"
-    ],
-    "diet_compatibility": [],
-    "frequency": 914,
-    "source": "corpus",
-    "tags": [
-      "dessert"
-    ],
-    "serving_grams": 140,
-    "cuisine": "American",
-    "notes": "A baked custard of cream cheese, eggs, and sugar over a graham-cracker base — the New York-style dessert."
   },
   {
     "id": "corpus-cheese-charcuterie",
@@ -1020,7 +998,8 @@
     "serving_grams": 100,
     "notes": "A board of sliced cured meats and aged cheeses — the European appetizer staple.",
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ]
   },
   {
@@ -1046,7 +1025,7 @@
     "diet_compatibility": [
       "mediterranean"
     ],
-    "frequency": 900,
+    "frequency": 1612,
     "source": "corpus",
     "tags": [
       "breakfast"
@@ -1104,7 +1083,6 @@
       "olive-oil",
       "onion",
       "salt-table",
-      "soy-sauce",
       "potato-russet",
       "white-sugar"
     ],
@@ -1136,7 +1114,7 @@
     "example_ingredients": [
       "baking-powder",
       "egg-whole",
-      "potato-starch",
+      "all-purpose-flour",
       "paprika",
       "olive-oil",
       "salt-table",
@@ -1222,8 +1200,7 @@
     ],
     "example_ingredients": [
       "gouda-aged",
-      "onion",
-      "soy-sauce"
+      "onion"
     ],
     "diet_compatibility": [
       "keto",
@@ -1267,41 +1244,6 @@
     ],
     "serving_grams": 280,
     "notes": "Folded pastry parcel filled with spiced apple — a hand-held bakery pastry."
-  },
-  {
-    "id": "corpus-sour-cream-pound-cake",
-    "name": "Sour cream pound cake",
-    "ingredient_categories": [
-      "Baking ingredients",
-      "Cream & butter",
-      "Eggs",
-      "Extracts & essences",
-      "Fermented dairy",
-      "Flours",
-      "Salt & seasonings",
-      "Sugar & sweeteners"
-    ],
-    "example_ingredients": [
-      "baking-powder",
-      "sour-cream",
-      "egg-whole",
-      "vanilla-extract",
-      "buttermilk",
-      "cake-flour",
-      "salt-table",
-      "white-sugar"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 782,
-    "source": "corpus",
-    "tags": [
-      "dessert"
-    ],
-    "serving_grams": 140,
-    "cuisine": "American",
-    "notes": "Tender pound cake enriched with sour cream for extra moisture and a faint tang."
   },
   {
     "id": "corpus-peanut-milk-oats",
@@ -1375,7 +1317,6 @@
     "ingredient_categories": [
       "Cream & butter",
       "Eggs",
-      "Extracts & essences",
       "Nuts",
       "Salt & seasonings"
     ],
@@ -1397,38 +1338,6 @@
     ],
     "serving_grams": 280,
     "notes": "Scrambled eggs cooked in butter and finished with toasted nuts."
-  },
-  {
-    "id": "corpus-fruit-smoothie",
-    "name": "Fruit smoothie",
-    "ingredient_categories": [
-      "Tropical fruits",
-      "Berries",
-      "Milk",
-      "Citrus",
-      "Sugar & sweeteners",
-      "Yogurt",
-      "Temperate fruits"
-    ],
-    "example_ingredients": [
-      "dragon-fruit",
-      "strawberry",
-      "whole-milk",
-      "lemon",
-      "white-sugar",
-      "yogurt-whole",
-      "banana"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 748,
-    "source": "corpus",
-    "tags": [
-      "snack"
-    ],
-    "serving_grams": 320,
-    "notes": "Blended fruit, yogurt, and milk — a drinkable breakfast or snack."
   },
   {
     "id": "corpus-apple-milkshake",
@@ -1509,60 +1418,10 @@
     ],
     "serving_grams": 140,
     "cuisine": "British",
-    "notes": "Egg-and-milk batter baked in hot drippings until puffed — the traditional accompaniment to British roast beef."
-  },
-  {
-    "id": "corpus-egg-with-milk",
-    "name": "Baked custard",
-    "ingredient_categories": [
-      "Cream & butter",
-      "Eggs",
-      "Extracts & essences",
-      "Milk",
-      "Sugar & sweeteners"
-    ],
-    "example_ingredients": [
-      "butter",
-      "egg-whole",
-      "vanilla-extract",
-      "whole-milk",
-      "white-sugar"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 723,
-    "source": "corpus",
-    "tags": [
-      "dessert"
-    ],
-    "serving_grams": 280,
-    "notes": "Eggs, milk, sugar, and vanilla baked in a water bath into a set custard."
-  },
-  {
-    "id": "corpus-peanut-butter-oatmeal-2",
-    "name": "Peanut butter oatmeal",
-    "ingredient_categories": [
-      "Nut butters",
-      "Sugar & sweeteners",
-      "Whole grains"
-    ],
-    "example_ingredients": [
-      "peanut-butter",
-      "agave-nectar",
-      "oats-rolled",
-      "peanut"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 712,
-    "source": "corpus",
-    "tags": [
-      "breakfast"
-    ],
-    "serving_grams": 260,
-    "notes": "Plain hot oats stirred with peanut butter and a sweetener — a minimal pantry breakfast."
+    "notes": "Egg-and-milk batter baked in hot drippings until puffed — the traditional accompaniment to British roast beef.",
+    "contains": [
+      "animal_byproduct"
+    ]
   },
   {
     "id": "corpus-whole-wheat-cookies",
@@ -1584,7 +1443,6 @@
       "vanilla-extract",
       "whole-wheat-flour",
       "salt-table",
-      "honey",
       "wheat-germ"
     ],
     "diet_compatibility": [
@@ -1612,7 +1470,7 @@
       "onion-powder",
       "onion",
       "ground-beef-80-20",
-      "onion-salt",
+      "salt-table",
       "brown-rice"
     ],
     "diet_compatibility": [
@@ -1668,7 +1526,7 @@
       "lima-beans",
       "green-beans",
       "ground-beef-80-20",
-      "onion-salt"
+      "salt-table"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -1781,8 +1639,7 @@
     ],
     "example_ingredients": [
       "onion",
-      "bacon",
-      "soy-sauce"
+      "bacon"
     ],
     "diet_compatibility": [
       "keto",
@@ -1796,7 +1653,8 @@
     ],
     "serving_grams": 220,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "Southern American",
     "notes": "Collards or other tough greens simmered low and slow with bacon, broth, and vinegar."
@@ -1877,8 +1735,7 @@
       "vegetable-oil-blend",
       "celery",
       "chicken-whole-roasted",
-      "garlic-salt",
-      "celery-salt",
+      "salt-table",
       "apple"
     ],
     "diet_compatibility": [
@@ -1887,7 +1744,7 @@
       "whole30",
       "lowfodmap"
     ],
-    "frequency": 625,
+    "frequency": 787,
     "source": "corpus",
     "tags": [
       "dinner",
@@ -1922,35 +1779,6 @@
     ],
     "serving_grams": 80,
     "notes": "Slightly sweet nut-studded quick bread, sliced and buttered."
-  },
-  {
-    "id": "corpus-fruit-cobbler",
-    "name": "Fruit cobbler",
-    "ingredient_categories": [
-      "Sugar & sweeteners",
-      "Flours",
-      "Milk",
-      "Baking ingredients",
-      "Cream & butter",
-      "Margarine & shortening"
-    ],
-    "example_ingredients": [
-      "honey",
-      "all-purpose-flour",
-      "whole-milk",
-      "baking-powder",
-      "butter",
-      "margarine-stick"
-    ],
-    "diet_compatibility": [],
-    "frequency": 616,
-    "source": "corpus",
-    "tags": [
-      "dessert"
-    ],
-    "serving_grams": 140,
-    "cuisine": "American",
-    "notes": "Sweetened fruit baked under a biscuit or batter topping until golden and bubbling."
   },
   {
     "id": "corpus-buttered-rum",
@@ -1998,7 +1826,6 @@
       "onion",
       "beef-flank-steak",
       "salt-table",
-      "soy-sauce",
       "white-sugar"
     ],
     "diet_compatibility": [
@@ -2012,47 +1839,6 @@
     ],
     "serving_grams": 220,
     "notes": "Sliced steak over leafy greens with a savory-sweet dressing — a steakhouse-style salad."
-  },
-  {
-    "id": "corpus-carbonara",
-    "name": "Pasta carbonara",
-    "ingredient_categories": [
-      "Processed meat",
-      "Eggs",
-      "Aged cheese",
-      "Other vegetables",
-      "Refined grains",
-      "Peppers & nightshades",
-      "Cream & butter",
-      "Salt & seasonings",
-      "Oils"
-    ],
-    "example_ingredients": [
-      "guanciale",
-      "egg-whole",
-      "pecorino-romano",
-      "garlic",
-      "white-pasta",
-      "bell-pepper-green",
-      "butter",
-      "garlic-salt",
-      "olive-oil"
-    ],
-    "diet_compatibility": [
-      "lowfodmap"
-    ],
-    "frequency": 589,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 320,
-    "contains": [
-      "pork"
-    ],
-    "cuisine": "Italian",
-    "notes": "Spaghetti tossed with eggs, pecorino, black pepper, and crispy guanciale — the Roman classic."
   },
   {
     "id": "corpus-nutty-milk-bread",
@@ -2082,42 +1868,6 @@
     "notes": "Soft milk-bread loaf with chopped nuts folded into the dough."
   },
   {
-    "id": "corpus-cr-pes-2",
-    "name": "Crêpes",
-    "ingredient_categories": [
-      "Baking ingredients",
-      "Cream & butter",
-      "Eggs",
-      "Extracts & essences",
-      "Flours",
-      "Milk",
-      "Salt & seasonings",
-      "Sugar & sweeteners"
-    ],
-    "example_ingredients": [
-      "baking-powder",
-      "butter",
-      "egg-whole",
-      "vanilla-extract",
-      "all-purpose-flour",
-      "whole-milk",
-      "salt-table",
-      "white-sugar"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 577,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 280,
-    "cuisine": "French",
-    "notes": "Thin French pancakes cooked in butter, folded around sweet or savory fillings."
-  },
-  {
     "id": "corpus-cake",
     "name": "Tropical fruit cake",
     "ingredient_categories": [
@@ -2129,7 +1879,7 @@
     ],
     "example_ingredients": [
       "egg-whole",
-      "simple-syrup",
+      "white-sugar",
       "cake-flour",
       "baking-powder",
       "dragon-fruit"
@@ -2143,7 +1893,10 @@
       "dessert"
     ],
     "serving_grams": 140,
-    "notes": "A simple butter sponge cake with tropical fruit folded in or layered on top."
+    "notes": "A simple butter sponge cake with tropical fruit folded in or layered on top.",
+    "contains": [
+      "dairy"
+    ]
   },
   {
     "id": "corpus-vegetable-fritters",
@@ -2151,7 +1904,6 @@
     "ingredient_categories": [
       "Baking ingredients",
       "Eggs",
-      "Extracts & essences",
       "Flours",
       "Ground spices",
       "Oils",
@@ -2199,7 +1951,6 @@
       "salt-table",
       "all-purpose-flour",
       "cheddar",
-      "padron-pepper",
       "olive-oil"
     ],
     "diet_compatibility": [
@@ -2214,41 +1965,6 @@
     ],
     "serving_grams": 280,
     "notes": "Grated zucchini bound with egg, flour, and cheese, pan-fried into savory pancakes."
-  },
-  {
-    "id": "corpus-oat-cookies-2",
-    "name": "Oatmeal cookies",
-    "ingredient_categories": [
-      "Baking ingredients",
-      "Eggs",
-      "Extracts & essences",
-      "Flours",
-      "Oils",
-      "Salt & seasonings",
-      "Sugar & sweeteners",
-      "Whole grains"
-    ],
-    "example_ingredients": [
-      "baking-soda",
-      "egg-whole",
-      "vanilla-extract",
-      "all-purpose-flour",
-      "olive-oil",
-      "salt-table",
-      "brown-sugar",
-      "oats-rolled"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 572,
-    "source": "corpus",
-    "tags": [
-      "dessert"
-    ],
-    "serving_grams": 50,
-    "cuisine": "American",
-    "notes": "Drop cookies made with rolled oats, brown sugar, and warm spices."
   },
   {
     "id": "corpus-apple-milk-toast",
@@ -2302,38 +2018,6 @@
     "notes": "Toast smeared with fresh cheese and topped with berries — a quick breakfast or snack."
   },
   {
-    "id": "corpus-cr-pes-4",
-    "name": "Crêpes",
-    "ingredient_categories": [
-      "Baking ingredients",
-      "Eggs",
-      "Flours",
-      "Oils",
-      "Salt & seasonings",
-      "Sugar & sweeteners"
-    ],
-    "example_ingredients": [
-      "baking-powder",
-      "egg-whole",
-      "all-purpose-flour",
-      "olive-oil",
-      "salt-table",
-      "simple-syrup"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 535,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 280,
-    "cuisine": "French",
-    "notes": "Thin French pancakes made from a simple egg-and-flour batter, cooked lacy and folded."
-  },
-  {
     "id": "corpus-beef-with-ricotta",
     "name": "Beef with ricotta",
     "ingredient_categories": [
@@ -2345,8 +2029,7 @@
     "example_ingredients": [
       "ricotta",
       "onion",
-      "beef-shank",
-      "soy-sauce"
+      "beef-shank"
     ],
     "diet_compatibility": [
       "keto",
@@ -2440,8 +2123,8 @@
     "example_ingredients": [
       "egg-whole",
       "vanilla-extract",
-      "chocolate-milk",
-      "simple-syrup"
+      "whole-milk",
+      "white-sugar"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -2468,7 +2151,7 @@
       "cream-cheese",
       "margarine-stick",
       "pine-nut",
-      "simple-syrup"
+      "white-sugar"
     ],
     "diet_compatibility": [],
     "frequency": 529,
@@ -2477,7 +2160,11 @@
       "snack"
     ],
     "serving_grams": 100,
-    "notes": "Fresh cheese with mixed nuts and a drizzle of honey — a simple grazing plate."
+    "notes": "Fresh cheese with mixed nuts and a drizzle of honey — a simple grazing plate.",
+    "contains": [
+      "peanut",
+      "honey"
+    ]
   },
   {
     "id": "corpus-berry-fruit-veg-salad",
@@ -2512,7 +2199,6 @@
     "ingredient_categories": [
       "Bread & rolls",
       "Eggs",
-      "Extracts & essences",
       "Fresh cheese",
       "Sugar & sweeteners"
     ],
@@ -2570,7 +2256,7 @@
       "Whole grains"
     ],
     "example_ingredients": [
-      "beef-tallow",
+      "butter",
       "brown-rice"
     ],
     "diet_compatibility": [
@@ -2659,7 +2345,7 @@
     "example_ingredients": [
       "baking-soda",
       "egg-whole",
-      "potato-starch",
+      "all-purpose-flour",
       "paprika",
       "pine-nut",
       "olive-oil",
@@ -2704,7 +2390,9 @@
     ],
     "serving_grams": 220,
     "contains": [
-      "pork"
+      "pork",
+      "meat",
+      "gluten"
     ],
     "notes": "Crisp bacon piled with whipped ricotta on toast or alongside vegetables — a salty-creamy starter."
   },
@@ -2731,7 +2419,7 @@
       "mediterranean",
       "lowfodmap"
     ],
-    "frequency": 516,
+    "frequency": 848,
     "source": "corpus",
     "tags": [
       "dinner",
@@ -2786,8 +2474,7 @@
       "collard-greens",
       "onion",
       "bacon",
-      "beef-flank-steak",
-      "soy-sauce"
+      "beef-flank-steak"
     ],
     "diet_compatibility": [
       "keto",
@@ -2801,7 +2488,8 @@
     ],
     "serving_grams": 220,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "notes": "Steakhouse-style salad of greens with steak and crisp bacon, tossed in a tangy dressing."
   },
@@ -2821,7 +2509,6 @@
     "example_ingredients": [
       "baking-powder",
       "egg-whole",
-      "potato-starch",
       "whole-milk",
       "olive-oil",
       "salt-table",
@@ -2883,7 +2570,6 @@
       "onion",
       "bacon",
       "ground-beef-80-20",
-      "soy-sauce",
       "white-sugar"
     ],
     "diet_compatibility": [],
@@ -2894,7 +2580,11 @@
       "lunch"
     ],
     "serving_grams": 220,
-    "notes": "Lentils tossed with cured meat, leafy greens, and a tangy dressing — a Mediterranean-leaning bowl."
+    "notes": "Lentils tossed with cured meat, leafy greens, and a tangy dressing — a Mediterranean-leaning bowl.",
+    "contains": [
+      "pork",
+      "meat"
+    ]
   },
   {
     "id": "corpus-peanut-butter-milkshake",
@@ -2949,7 +2639,7 @@
     "diet_compatibility": [
       "mediterranean"
     ],
-    "frequency": 481,
+    "frequency": 763,
     "source": "corpus",
     "tags": [
       "breakfast"
@@ -2963,7 +2653,6 @@
     "ingredient_categories": [
       "Bread & rolls",
       "Eggs",
-      "Extracts & essences",
       "Fresh cheese",
       "Sugar & sweeteners",
       "Temperate fruits"
@@ -3012,7 +2701,10 @@
       "lunch"
     ],
     "serving_grams": 380,
-    "notes": "Whole-grain bowl topped with steamed broccoli, mixed vegetables, and a drizzle of butter."
+    "notes": "Whole-grain bowl topped with steamed broccoli, mixed vegetables, and a drizzle of butter.",
+    "contains": [
+      "dairy"
+    ]
   },
   {
     "id": "corpus-coffee-with-cream",
@@ -3049,7 +2741,7 @@
       "Red meat"
     ],
     "example_ingredients": [
-      "beef-tallow",
+      "butter",
       "onion",
       "chicken-breast",
       "beef-jerky",
@@ -3119,7 +2811,10 @@
     ],
     "serving_grams": 140,
     "cuisine": "American",
-    "notes": "Apples and berries baked beneath a buttery oat-and-nut streusel until bubbling and golden."
+    "notes": "Apples and berries baked beneath a buttery oat-and-nut streusel until bubbling and golden.",
+    "contains": [
+      "gluten"
+    ]
   },
   {
     "id": "corpus-peanut-sweet-potato",
@@ -3205,7 +2900,7 @@
       "vegetable-oil-blend",
       "garlic",
       "white-pasta",
-      "garlic-salt"
+      "salt-table"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -3418,9 +3113,9 @@
       "celery",
       "bell-pepper-green",
       "ranch-dressing",
-      "celery-salt",
+      "salt-table",
       "corn",
-      "corn-oil"
+      "olive-oil"
     ],
     "diet_compatibility": [
       "paleo",
@@ -3452,8 +3147,7 @@
       "garlic-powder",
       "collard-greens",
       "garlic",
-      "garlic-salt",
-      "soy-sauce"
+      "salt-table"
     ],
     "diet_compatibility": [
       "keto",
@@ -3597,7 +3291,6 @@
     "example_ingredients": [
       "cream-cheese",
       "garlic",
-      "soy-sauce",
       "shrimp",
       "feta"
     ],
@@ -3606,7 +3299,7 @@
       "mediterranean",
       "lowfodmap"
     ],
-    "frequency": 432,
+    "frequency": 738,
     "source": "corpus",
     "tags": [
       "dinner",
@@ -3743,7 +3436,7 @@
       "mediterranean",
       "lowfodmap"
     ],
-    "frequency": 413,
+    "frequency": 649,
     "source": "corpus",
     "tags": [
       "dessert"
@@ -3798,7 +3491,6 @@
     "example_ingredients": [
       "baking-powder",
       "egg-whole",
-      "oat-flour",
       "pine-nut",
       "olive-oil",
       "salt-table",
@@ -3814,7 +3506,10 @@
       "dessert"
     ],
     "serving_grams": 50,
-    "notes": "Drop cookies with rolled oats and chopped nuts — chewy and hearty."
+    "notes": "Drop cookies with rolled oats and chopped nuts — chewy and hearty.",
+    "contains": [
+      "gluten"
+    ]
   },
   {
     "id": "corpus-buttered-beans",
@@ -3822,7 +3517,6 @@
     "ingredient_categories": [
       "Baking ingredients",
       "Cream & butter",
-      "Extracts & essences",
       "Legumes",
       "Sugar & sweeteners"
     ],
@@ -4007,7 +3701,7 @@
       "whole30",
       "lowfodmap"
     ],
-    "frequency": 402,
+    "frequency": 553,
     "source": "corpus",
     "tags": [
       "dinner",
@@ -4030,8 +3724,7 @@
       "butter",
       "collard-greens",
       "green-beans",
-      "chicken-broth",
-      "soy-sauce"
+      "chicken-broth"
     ],
     "diet_compatibility": [
       "keto",
@@ -4052,7 +3745,6 @@
     "name": "Cheese omelet",
     "ingredient_categories": [
       "Eggs",
-      "Extracts & essences",
       "Fresh cheese"
     ],
     "example_ingredients": [
@@ -4091,7 +3783,7 @@
       "baking-powder",
       "raisin",
       "egg-whole",
-      "potato-starch",
+      "all-purpose-flour",
       "paprika",
       "olive-oil",
       "salt-table",
@@ -4192,7 +3884,7 @@
       "mediterranean",
       "lowfodmap"
     ],
-    "frequency": 382,
+    "frequency": 577,
     "source": "corpus",
     "tags": [
       "breakfast"
@@ -4221,7 +3913,6 @@
       "green-beans",
       "pickled-beet",
       "salt-table",
-      "soy-sauce",
       "potato-russet",
       "white-sugar"
     ],
@@ -4272,11 +3963,13 @@
     "name": "Cheesy veg melt",
     "ingredient_categories": [
       "Other vegetables",
-      "Processed cheese"
+      "Processed cheese",
+      "Bread & rolls"
     ],
     "example_ingredients": [
       "onion",
-      "american-cheese"
+      "american-cheese",
+      "white-bread"
     ],
     "diet_compatibility": [
       "keto",
@@ -4313,7 +4006,8 @@
     ],
     "serving_grams": 350,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "American",
     "notes": "Diced potatoes and bacon fried in a skillet until crisp and browned — a diner breakfast staple."
@@ -4362,7 +4056,7 @@
     "example_ingredients": [
       "potato-russet",
       "gouda-aged",
-      "onion-salt",
+      "salt-table",
       "buttermilk",
       "sour-cream",
       "onion",
@@ -4403,7 +4097,7 @@
       "cake-flour",
       "walnut",
       "salt-table",
-      "date-syrup"
+      "white-sugar"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -4463,7 +4157,7 @@
       "egg-whole",
       "all-purpose-flour",
       "cinnamon-ground",
-      "corn-oil",
+      "olive-oil",
       "salt-table",
       "corn-syrup",
       "apple"
@@ -4612,8 +4306,7 @@
     "example_ingredients": [
       "raisin",
       "onion",
-      "chicken-breast",
-      "soy-sauce"
+      "chicken-breast"
     ],
     "diet_compatibility": [
       "paleo",
@@ -4644,7 +4337,6 @@
       "paneer",
       "margarine-stick",
       "whole-milk",
-      "baking-mix",
       "white-sugar"
     ],
     "diet_compatibility": [],
@@ -4733,7 +4425,6 @@
       "cream-cheese",
       "beef-liver",
       "onion",
-      "soy-sauce",
       "shrimp"
     ],
     "diet_compatibility": [
@@ -4748,7 +4439,10 @@
       "lunch"
     ],
     "serving_grams": 350,
-    "notes": "A rich baked casserole layering shellfish, organ meats, and vegetables under a cheesy sauce."
+    "notes": "A rich baked casserole layering shellfish, organ meats, and vegetables under a cheesy sauce.",
+    "contains": [
+      "fish"
+    ]
   },
   {
     "id": "corpus-broccoli-whole-grain-bake",
@@ -4790,9 +4484,9 @@
       "Cream & butter"
     ],
     "example_ingredients": [
-      "chocolate-syrup",
+      "white-sugar",
       "peanut-butter",
-      "candy-corn",
+      "dark-chocolate",
       "margarine-stick",
       "butter",
       "peanut"
@@ -5078,7 +4772,6 @@
       "vegetable-oil-blend",
       "green-beans",
       "salt-table",
-      "soy-sauce",
       "pear"
     ],
     "diet_compatibility": [
@@ -5176,8 +4869,7 @@
       "broccoli",
       "raisin",
       "onion",
-      "bacon",
-      "soy-sauce"
+      "bacon"
     ],
     "diet_compatibility": [],
     "frequency": 331,
@@ -5188,7 +4880,8 @@
     ],
     "serving_grams": 220,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "American",
     "notes": "Raw broccoli florets tossed with raisins, crisp bacon, and a creamy-sweet dressing — a classic American salad."
@@ -5212,7 +4905,7 @@
     "example_ingredients": [
       "egg-whole",
       "white-sugar",
-      "potato-starch",
+      "all-purpose-flour",
       "paprika",
       "baking-powder",
       "sweet-potato",
@@ -5258,7 +4951,11 @@
     ],
     "serving_grams": 350,
     "cuisine": "Chinese-American",
-    "notes": "Wok-tossed beef and vegetables in a savory sauce served over steamed white rice."
+    "notes": "Wok-tossed beef and vegetables in a savory sauce served over steamed white rice.",
+    "contains": [
+      "soy",
+      "gluten"
+    ]
   },
   {
     "id": "corpus-beef-in-butter-sauce",
@@ -5269,7 +4966,7 @@
       "Red meat"
     ],
     "example_ingredients": [
-      "beef-tallow",
+      "butter",
       "onion",
       "beef-shank"
     ],
@@ -5299,7 +4996,7 @@
     ],
     "example_ingredients": [
       "onion",
-      "onion-salt",
+      "salt-table",
       "gravy-brown",
       "curry-powder",
       "white-sugar"
@@ -5408,7 +5105,6 @@
     "example_ingredients": [
       "cream-cheese",
       "onion",
-      "soy-sauce",
       "shrimp",
       "apple"
     ],
@@ -5435,7 +5131,7 @@
       "Whole grains"
     ],
     "example_ingredients": [
-      "beef-tallow",
+      "butter",
       "onion",
       "beef-shank",
       "brown-rice"
@@ -5541,7 +5237,6 @@
       "black-pepper",
       "whole-milk",
       "salt-table",
-      "soy-sauce",
       "potato-russet",
       "white-sugar"
     ],
@@ -5555,7 +5250,10 @@
     ],
     "serving_grams": 350,
     "cuisine": "American",
-    "notes": "A make-ahead breakfast bake layering potato, eggs, and milk-soaked bread before the oven."
+    "notes": "A make-ahead breakfast bake layering potato, eggs, and milk-soaked bread before the oven.",
+    "contains": [
+      "gluten"
+    ]
   },
   {
     "id": "corpus-apple-egg-pasta",
@@ -5622,8 +5320,7 @@
     ],
     "example_ingredients": [
       "white-bread",
-      "cream-cheese",
-      "soy-sauce"
+      "cream-cheese"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -5697,41 +5394,6 @@
     "notes": "A tender butter cake spiced with cinnamon and topped with crumb streusel — served alongside coffee."
   },
   {
-    "id": "corpus-beef-stew",
-    "name": "Beef stew",
-    "ingredient_categories": [
-      "Other vegetables",
-      "Red meat",
-      "Starchy vegetables",
-      "Peppers & nightshades",
-      "Salt & seasonings",
-      "Flours"
-    ],
-    "example_ingredients": [
-      "onion",
-      "beef-shank",
-      "potato-russet",
-      "tomato",
-      "onion-salt",
-      "all-purpose-flour"
-    ],
-    "diet_compatibility": [
-      "paleo",
-      "mediterranean",
-      "whole30",
-      "lowfodmap"
-    ],
-    "frequency": 308,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 320,
-    "cuisine": "American",
-    "notes": "Chunks of beef simmered low with potatoes, carrots, and aromatics until tender — a winter staple."
-  },
-  {
     "id": "corpus-pot-roast-with-potatoes",
     "name": "Pot roast with potatoes",
     "ingredient_categories": [
@@ -5761,36 +5423,6 @@
     "serving_grams": 280,
     "cuisine": "American",
     "notes": "A tough cut of beef braised in liquid for hours alongside potatoes and root vegetables until fork-tender."
-  },
-  {
-    "id": "corpus-shrimp-with-feta-2",
-    "name": "Shrimp with feta",
-    "ingredient_categories": [
-      "Fresh cheese",
-      "Sauces",
-      "Shellfish"
-    ],
-    "example_ingredients": [
-      "cream-cheese",
-      "soy-sauce",
-      "shrimp",
-      "feta"
-    ],
-    "diet_compatibility": [
-      "keto",
-      "mediterranean",
-      "lowfodmap",
-      "high_protein"
-    ],
-    "frequency": 306,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 220,
-    "cuisine": "Greek",
-    "notes": "Shrimp baked in a tomato sauce with crumbled feta and herbs — Greek-style."
   },
   {
     "id": "corpus-raisin-pound-cake",
@@ -5842,7 +5474,7 @@
     ],
     "example_ingredients": [
       "egg-whole",
-      "honey",
+      "white-sugar",
       "whole-milk",
       "raisin",
       "nutmeg",
@@ -5867,6 +5499,7 @@
     "id": "corpus-black-beans",
     "name": "Black beans",
     "ingredient_categories": [
+      "Legumes",
       "Other vegetables",
       "Salt & seasonings",
       "Peppers & nightshades",
@@ -5876,8 +5509,8 @@
       "Dried herbs"
     ],
     "example_ingredients": [
-      "green-beans",
-      "garlic-salt",
+      "black-beans",
+      "salt-table",
       "bell-pepper-green",
       "oregano-fresh",
       "black-pepper",
@@ -5913,8 +5546,7 @@
     "example_ingredients": [
       "spinach",
       "scallion",
-      "bacon",
-      "soy-sauce"
+      "bacon"
     ],
     "diet_compatibility": [
       "keto",
@@ -5928,7 +5560,9 @@
     ],
     "serving_grams": 220,
     "contains": [
-      "pork"
+      "pork",
+      "meat",
+      "eggs"
     ],
     "cuisine": "American",
     "notes": "Baby spinach tossed with crisp bacon, sliced egg, and a warm bacon-fat vinaigrette."
@@ -6011,7 +5645,7 @@
       "lowfodmap",
       "high_protein"
     ],
-    "frequency": 292,
+    "frequency": 414,
     "source": "corpus",
     "tags": [
       "dinner",
@@ -6019,7 +5653,8 @@
     ],
     "serving_grams": 220,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "notes": "Sliced cured ham and aged cheese between bread — the everyday deli sandwich."
   },
@@ -6108,7 +5743,8 @@
     ],
     "serving_grams": 230,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "notes": "Sliced cured ham between bread, often with mustard — the diner-deli classic."
   },
@@ -6142,40 +5778,6 @@
     ]
   },
   {
-    "id": "corpus-berry-pancakes-3",
-    "name": "Berry pancakes",
-    "ingredient_categories": [
-      "Baking ingredients",
-      "Berries",
-      "Eggs",
-      "Flours",
-      "Ground spices",
-      "Oils",
-      "Salt & seasonings",
-      "Sugar & sweeteners"
-    ],
-    "example_ingredients": [
-      "baking-powder",
-      "goji-berry",
-      "egg-whole",
-      "all-purpose-flour",
-      "black-pepper",
-      "vegetable-oil-blend",
-      "salt-table",
-      "white-sugar"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 282,
-    "source": "corpus",
-    "tags": [
-      "breakfast"
-    ],
-    "serving_grams": 280,
-    "notes": "Pancakes with fresh berries folded into or scattered onto the batter as it cooks."
-  },
-  {
     "id": "corpus-apple-grain-bowl",
     "name": "Apple grain bowl",
     "ingredient_categories": [
@@ -6192,7 +5794,7 @@
       "black-pepper",
       "olive-oil",
       "onion",
-      "seasoned-salt",
+      "salt-table",
       "apple",
       "brown-rice"
     ],
@@ -6237,38 +5839,6 @@
     "notes": "Crisp baked meringues topped with whipped cream and fresh berries — Eton-mess style."
   },
   {
-    "id": "corpus-dinner-rolls",
-    "name": "Dinner rolls",
-    "ingredient_categories": [
-      "Flours",
-      "Baking ingredients",
-      "Salt & seasonings",
-      "Eggs",
-      "Milk",
-      "Margarine & shortening",
-      "Cream & butter"
-    ],
-    "example_ingredients": [
-      "cake-flour",
-      "yeast-instant",
-      "salt-table",
-      "egg-whole",
-      "whole-milk",
-      "shortening",
-      "butter"
-    ],
-    "diet_compatibility": [],
-    "frequency": 276,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 280,
-    "cuisine": "American",
-    "notes": "Soft enriched yeast rolls served warm with butter alongside the main meal."
-  },
-  {
     "id": "corpus-apple-bread-roll",
     "name": "Apple bread roll",
     "ingredient_categories": [
@@ -6284,7 +5854,7 @@
       "butter",
       "all-purpose-flour",
       "cinnamon-ground",
-      "golden-syrup",
+      "white-sugar",
       "apple"
     ],
     "diet_compatibility": [
@@ -6479,7 +6049,7 @@
       "mediterranean",
       "lowfodmap"
     ],
-    "frequency": 271,
+    "frequency": 385,
     "source": "corpus",
     "tags": [
       "dinner",
@@ -6502,8 +6072,7 @@
       "cheddar",
       "broccoli",
       "onion",
-      "bacon",
-      "soy-sauce"
+      "bacon"
     ],
     "diet_compatibility": [
       "keto",
@@ -6517,7 +6086,8 @@
     ],
     "serving_grams": 280,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "notes": "Broccoli florets baked with crisp bacon and a cheese sauce until bubbling."
   },
@@ -6695,43 +6265,6 @@
     "notes": "A butter cake enriched with peanut butter and crowned with peanut-butter frosting."
   },
   {
-    "id": "corpus-roast-chicken",
-    "name": "Roast chicken",
-    "ingredient_categories": [
-      "Poultry",
-      "Salt & seasonings",
-      "Other vegetables",
-      "Fresh herbs",
-      "Peppers & nightshades",
-      "Oils",
-      "Cream & butter",
-      "Citrus"
-    ],
-    "example_ingredients": [
-      "chicken-whole-roasted",
-      "garlic-salt",
-      "turmeric-fresh",
-      "parsley",
-      "padron-pepper",
-      "olive-oil",
-      "butter",
-      "lemon"
-    ],
-    "diet_compatibility": [
-      "keto",
-      "mediterranean",
-      "lowfodmap"
-    ],
-    "frequency": 264,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 280,
-    "notes": "A whole chicken roasted with herbs, citrus, and aromatics — Sunday dinner standard."
-  },
-  {
     "id": "corpus-roast-turkey",
     "name": "Roast turkey",
     "ingredient_categories": [
@@ -6744,8 +6277,7 @@
     ],
     "example_ingredients": [
       "turkey-thigh",
-      "celery-salt",
-      "onion-salt",
+      "salt-table",
       "celery",
       "butter",
       "parsley",
@@ -6779,8 +6311,7 @@
       "garlic",
       "bacon",
       "ground-pork",
-      "ground-beef-80-20",
-      "soy-sauce"
+      "ground-beef-80-20"
     ],
     "diet_compatibility": [
       "keto",
@@ -6794,7 +6325,8 @@
     ],
     "serving_grams": 280,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "American",
     "notes": "Ground beef loaf wrapped in strips of bacon and baked with a glazed top."
@@ -6883,32 +6415,6 @@
     "notes": "Toast topped with scrambled egg and warm sautéed apple slices."
   },
   {
-    "id": "corpus-nut-shortbread-4",
-    "name": "Nut shortbread",
-    "ingredient_categories": [
-      "Flours",
-      "Margarine & shortening",
-      "Nuts"
-    ],
-    "example_ingredients": [
-      "all-purpose-flour",
-      "margarine-stick",
-      "pine-nut",
-      "shortbread"
-    ],
-    "diet_compatibility": [
-      "whole30",
-      "lowfodmap"
-    ],
-    "frequency": 253,
-    "source": "corpus",
-    "tags": [
-      "dessert"
-    ],
-    "serving_grams": 50,
-    "notes": "A crumbly nut shortbread made with margarine and chopped nuts."
-  },
-  {
     "id": "corpus-bean-vegetable-stew",
     "name": "Bean & vegetable stew",
     "ingredient_categories": [
@@ -6926,7 +6432,6 @@
       "vegetable-oil-blend",
       "bean-sprouts",
       "salt-table",
-      "soy-sauce",
       "white-sugar"
     ],
     "diet_compatibility": [
@@ -6957,7 +6462,7 @@
     ],
     "example_ingredients": [
       "onion",
-      "mustard-oil",
+      "olive-oil",
       "salad-burnet",
       "salt-table",
       "lentils-red",
@@ -7010,7 +6515,10 @@
     ],
     "serving_grams": 280,
     "cuisine": "Chinese-American",
-    "notes": "Day-old rice stir-fried with diced beef, scrambled egg, and vegetables in a savory sauce."
+    "notes": "Day-old rice stir-fried with diced beef, scrambled egg, and vegetables in a savory sauce.",
+    "contains": [
+      "soy"
+    ]
   },
   {
     "id": "corpus-cheese-pastry",
@@ -7061,10 +6569,10 @@
     "example_ingredients": [
       "baking-powder",
       "egg-whole",
-      "potato-starch",
+      "all-purpose-flour",
       "paprika",
       "walnut",
-      "walnut-oil",
+      "olive-oil",
       "salt-table",
       "sweet-potato",
       "white-sugar",
@@ -7102,13 +6610,13 @@
       "baking-powder",
       "date-medjool",
       "egg-whole",
-      "potato-starch",
+      "all-purpose-flour",
       "paprika",
       "pine-nut",
       "olive-oil",
       "salt-table",
       "sweet-potato",
-      "date-syrup"
+      "white-sugar"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -7365,7 +6873,8 @@
     ],
     "serving_grams": 230,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "notes": "Slices of cured ham rolled around processed cheese — a kid-friendly party snack."
   },
@@ -7375,12 +6884,14 @@
     "ingredient_categories": [
       "Other vegetables",
       "Processed cheese",
-      "Red meat"
+      "Red meat",
+      "Bread & rolls"
     ],
     "example_ingredients": [
       "onion",
       "american-cheese",
-      "beef-shank"
+      "beef-shank",
+      "white-bread"
     ],
     "diet_compatibility": [
       "keto",
@@ -7415,9 +6926,8 @@
       "vegetable-oil-blend",
       "white-rice",
       "egg-whole",
-      "padron-pepper",
       "potato-russet",
-      "celery-salt",
+      "salt-table",
       "chickpea"
     ],
     "diet_compatibility": [
@@ -7452,13 +6962,12 @@
     "example_ingredients": [
       "garlic",
       "white-pasta",
-      "padron-pepper",
       "parmesan",
       "parsley",
       "broccoli",
       "carrot",
       "olive-oil",
-      "garlic-salt",
+      "salt-table",
       "butter",
       "mushroom-white"
     ],
@@ -7475,35 +6984,6 @@
     "serving_grams": 320,
     "cuisine": "Italian-American",
     "notes": "Pasta tossed with a medley of spring vegetables in a light butter-and-cheese sauce."
-  },
-  {
-    "id": "corpus-potato-custard-3",
-    "name": "Potato custard",
-    "ingredient_categories": [
-      "Cream & butter",
-      "Eggs",
-      "Extracts & essences",
-      "Milk",
-      "Starchy vegetables",
-      "Sugar & sweeteners"
-    ],
-    "example_ingredients": [
-      "butter",
-      "egg-whole",
-      "whole-milk",
-      "sweet-potato",
-      "white-sugar"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 236,
-    "source": "corpus",
-    "tags": [
-      "dessert"
-    ],
-    "serving_grams": 140,
-    "notes": "A baked sweet custard of mashed potato, eggs, milk, and butter."
   },
   {
     "id": "corpus-latte",
@@ -7612,7 +7092,7 @@
       "lowfodmap",
       "high_protein"
     ],
-    "frequency": 234,
+    "frequency": 424,
     "source": "corpus",
     "tags": [
       "dinner",
@@ -7696,12 +7176,10 @@
     "example_ingredients": [
       "potato-russet",
       "butter",
-      "garlic-salt",
-      "onion-salt",
+      "salt-table",
       "garlic",
       "romano-cheese",
       "garlic-powder",
-      "padron-pepper",
       "parsley",
       "whole-milk"
     ],
@@ -7741,9 +7219,9 @@
       "cake-flour",
       "black-pepper",
       "walnut",
-      "walnut-oil",
+      "olive-oil",
       "salt-table",
-      "date-syrup",
+      "white-sugar",
       "apple"
     ],
     "diet_compatibility": [
@@ -7755,7 +7233,10 @@
       "dessert"
     ],
     "serving_grams": 140,
-    "notes": "A spiced butter cake folded with chopped dates, walnuts, and diced apple."
+    "notes": "A spiced butter cake folded with chopped dates, walnuts, and diced apple.",
+    "contains": [
+      "dairy"
+    ]
   },
   {
     "id": "corpus-nutty-french-toast-filling",
@@ -7765,13 +7246,17 @@
       "Extracts & essences",
       "Margarine & shortening",
       "Milk",
-      "Nuts"
+      "Nuts",
+      "Bread & rolls",
+      "Sugar & sweeteners"
     ],
     "example_ingredients": [
       "egg-whole",
       "margarine-stick",
       "whole-milk",
-      "pine-nut"
+      "pine-nut",
+      "white-bread",
+      "white-sugar"
     ],
     "diet_compatibility": [],
     "frequency": 228,
@@ -7835,7 +7320,8 @@
     ],
     "serving_grams": 350,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "notes": "Mixed vegetables baked with crisp bacon and a blanket of melted aged cheese."
   },
@@ -7899,7 +7385,7 @@
     "example_ingredients": [
       "onion",
       "chicken-breast",
-      "seasoned-salt",
+      "salt-table",
       "brown-rice"
     ],
     "diet_compatibility": [
@@ -7986,7 +7472,6 @@
       "raisin",
       "onion",
       "bacon",
-      "soy-sauce",
       "egusi-seeds",
       "white-sugar"
     ],
@@ -7999,7 +7484,11 @@
     ],
     "serving_grams": 220,
     "cuisine": "American",
-    "notes": "Raw broccoli florets with bacon, dried fruit, seeds, and a creamy-sweet dressing."
+    "notes": "Raw broccoli florets with bacon, dried fruit, seeds, and a creamy-sweet dressing.",
+    "contains": [
+      "pork",
+      "meat"
+    ]
   },
   {
     "id": "corpus-yogurt-apple-cake",
@@ -8022,7 +7511,6 @@
       "cake-flour",
       "olive-oil",
       "salt-table",
-      "honey",
       "apple"
     ],
     "diet_compatibility": [
@@ -8240,8 +7728,7 @@
       "gouda-aged",
       "white-bread",
       "onion",
-      "beef-shank",
-      "soy-sauce"
+      "beef-shank"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -8266,7 +7753,6 @@
     ],
     "example_ingredients": [
       "bacon",
-      "soy-sauce",
       "apple"
     ],
     "diet_compatibility": [
@@ -8279,7 +7765,8 @@
     ],
     "serving_grams": 220,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "notes": "Apple slices wrapped in bacon, baked until the bacon crisps and the apple softens."
   },
@@ -8307,7 +7794,7 @@
     "diet_compatibility": [
       "mediterranean"
     ],
-    "frequency": 216,
+    "frequency": 325,
     "source": "corpus",
     "tags": [
       "dinner",
@@ -8366,7 +7853,7 @@
       "black-pepper",
       "red-pepper-flakes",
       "margarine-stick",
-      "honey",
+      "white-sugar",
       "apple"
     ],
     "diet_compatibility": [],
@@ -8458,43 +7945,6 @@
     ],
     "serving_grams": 280,
     "notes": "Pancakes enriched with fresh cheese in the batter — like cottage-cheese pancakes."
-  },
-  {
-    "id": "corpus-eggnog",
-    "name": "Eggnog",
-    "ingredient_categories": [
-      "Eggs",
-      "Sugar & sweeteners",
-      "Milk",
-      "Ground spices",
-      "Extracts & essences",
-      "Cream & butter",
-      "Alcoholic beverages"
-    ],
-    "example_ingredients": [
-      "egg-whole",
-      "white-sugar",
-      "whole-milk",
-      "nutmeg",
-      "vanilla-extract",
-      "butter",
-      "brandy",
-      "eggnog"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 213,
-    "source": "corpus",
-    "tags": [
-      "snack"
-    ],
-    "serving_grams": 320,
-    "cuisine": "American",
-    "notes": "Cooked custard of egg yolks, sugar, milk, and cream spiked with brandy or rum — a holiday drink.",
-    "contains": [
-      "alcohol"
-    ]
   },
   {
     "id": "corpus-cheesy-pasta-bake",
@@ -8626,7 +8076,7 @@
     ],
     "example_ingredients": [
       "egg-whole",
-      "chocolate-syrup",
+      "white-sugar",
       "ricotta",
       "cake-mix-chocolate"
     ],
@@ -8664,10 +8114,10 @@
       "cake-flour",
       "paprika",
       "walnut",
-      "walnut-oil",
+      "olive-oil",
       "salt-table",
       "sweet-potato",
-      "date-syrup",
+      "white-sugar",
       "cherry",
       "apple"
     ],
@@ -8821,14 +8271,13 @@
       "provolone",
       "garlic",
       "ground-beef-80-20",
-      "white-pasta",
-      "soy-sauce"
+      "white-pasta"
     ],
     "diet_compatibility": [
       "mediterranean",
       "lowfodmap"
     ],
-    "frequency": 205,
+    "frequency": 333,
     "source": "corpus",
     "tags": [
       "dinner",
@@ -8857,7 +8306,7 @@
       "mediterranean",
       "lowfodmap"
     ],
-    "frequency": 205,
+    "frequency": 405,
     "source": "corpus",
     "tags": [
       "dinner",
@@ -8880,8 +8329,7 @@
       "cheddar",
       "white-bread",
       "butter",
-      "onion",
-      "soy-sauce"
+      "onion"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -9010,33 +8458,6 @@
     "notes": "Chicken with lettuce, tomato, and other vegetables in a buttered bun."
   },
   {
-    "id": "corpus-cheesy-potato-gratin-4",
-    "name": "Cheesy potato gratin",
-    "ingredient_categories": [
-      "Aged cheese",
-      "Other vegetables",
-      "Starchy vegetables"
-    ],
-    "example_ingredients": [
-      "swiss",
-      "onion",
-      "potato-russet"
-    ],
-    "diet_compatibility": [
-      "mediterranean",
-      "lowfodmap"
-    ],
-    "frequency": 202,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 350,
-    "cuisine": "French",
-    "notes": "Sliced potatoes layered with vegetables and aged cheese, baked until golden on top."
-  },
-  {
     "id": "corpus-chicken-sandwich-2",
     "name": "Chicken sandwich with vegetables",
     "ingredient_categories": [
@@ -9081,7 +8502,7 @@
       "baking-powder",
       "egg-whole",
       "vanilla-extract",
-      "potato-starch",
+      "all-purpose-flour",
       "paprika",
       "olive-oil",
       "salt-table",
@@ -9116,7 +8537,6 @@
     "example_ingredients": [
       "gouda-aged",
       "white-bread",
-      "almond-flour",
       "shortening",
       "white-sugar",
       "apple"
@@ -9196,33 +8616,6 @@
     "notes": "Steamed whole grains tossed with butter and mixed vegetables — a plain weeknight bowl."
   },
   {
-    "id": "corpus-chicken-cheese-sandwich-2",
-    "name": "Chicken-cheese sandwich",
-    "ingredient_categories": [
-      "Bread & rolls",
-      "Other vegetables",
-      "Poultry",
-      "Processed cheese"
-    ],
-    "example_ingredients": [
-      "white-bread",
-      "onion",
-      "chicken-breast",
-      "shredded-cheddar"
-    ],
-    "diet_compatibility": [
-      "lowfodmap"
-    ],
-    "frequency": 200,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 230,
-    "notes": "Chicken with sliced processed cheese and vegetables in a soft sandwich."
-  },
-  {
     "id": "corpus-rice-beans-2",
     "name": "Rice and beans",
     "ingredient_categories": [
@@ -9247,43 +8640,6 @@
     "serving_grams": 220,
     "cuisine": "Latin American",
     "notes": "Cooked beans served over rice (here, whole-grain) — a staple combination across Latin America and the Caribbean."
-  },
-  {
-    "id": "corpus-cheese-souffl",
-    "name": "Cheese soufflé",
-    "ingredient_categories": [
-      "Baking ingredients",
-      "Eggs",
-      "Extracts & essences",
-      "Flours",
-      "Fresh cheese",
-      "Oils",
-      "Salt & seasonings",
-      "Sauces",
-      "Sugar & sweeteners"
-    ],
-    "example_ingredients": [
-      "baking-powder",
-      "egg-whole",
-      "all-purpose-flour",
-      "cream-cheese",
-      "olive-oil",
-      "salt-table",
-      "soy-sauce",
-      "white-sugar"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 198,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 280,
-    "cuisine": "French",
-    "notes": "An egg-and-cheese batter baked at high heat until it rises tall above the rim of the ramekin."
   },
   {
     "id": "corpus-mixed-meat-potato-bake",
@@ -9329,8 +8685,7 @@
       "potato-russet",
       "sour-cream",
       "salt-table",
-      "whole-milk",
-      "padron-pepper"
+      "whole-milk"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -9409,32 +8764,6 @@
     "notes": "Cinnamon muffins with fresh berries and diced apple folded in."
   },
   {
-    "id": "corpus-apple-french-toast-2",
-    "name": "Apple French toast",
-    "ingredient_categories": [
-      "Bread & rolls",
-      "Eggs",
-      "Milk",
-      "Temperate fruits"
-    ],
-    "example_ingredients": [
-      "french-bread",
-      "egg-whole",
-      "whole-milk",
-      "apple"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 195,
-    "source": "corpus",
-    "tags": [
-      "breakfast"
-    ],
-    "serving_grams": 200,
-    "notes": "French toast topped with sautéed cinnamon apples."
-  },
-  {
     "id": "corpus-apple-dutch-baby",
     "name": "Apple Dutch baby",
     "ingredient_categories": [
@@ -9459,7 +8788,10 @@
     ],
     "serving_grams": 280,
     "cuisine": "American",
-    "notes": "A single oven-baked pancake with apple slices baked into the egg-rich batter."
+    "notes": "A single oven-baked pancake with apple slices baked into the egg-rich batter.",
+    "contains": [
+      "gluten"
+    ]
   },
   {
     "id": "corpus-veg-sandwich",
@@ -9599,8 +8931,7 @@
     "example_ingredients": [
       "celery",
       "beef-chuck-roast",
-      "seasoned-salt",
-      "padron-pepper"
+      "salt-table"
     ],
     "diet_compatibility": [
       "keto",
@@ -9631,10 +8962,8 @@
     ],
     "example_ingredients": [
       "garlic",
-      "padron-pepper",
-      "garlic-salt",
-      "ground-beef-80-20",
-      "soy-sauce"
+      "salt-table",
+      "ground-beef-80-20"
     ],
     "diet_compatibility": [
       "keto",
@@ -9735,7 +9064,6 @@
       "onion",
       "chicken-breast",
       "beef-shank",
-      "soy-sauce",
       "brown-rice"
     ],
     "diet_compatibility": [
@@ -9826,8 +9154,7 @@
     "example_ingredients": [
       "cream-cheese",
       "onion",
-      "white-pasta",
-      "soy-sauce"
+      "white-pasta"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -9841,31 +9168,6 @@
     ],
     "serving_grams": 320,
     "notes": "Pasta tossed with fresh cheese, vegetables, and a light tomato or cream sauce."
-  },
-  {
-    "id": "corpus-chicken-sandwich-3",
-    "name": "Chicken sandwich",
-    "ingredient_categories": [
-      "Bread & rolls",
-      "Poultry"
-    ],
-    "example_ingredients": [
-      "hoagie-roll",
-      "chicken-breast"
-    ],
-    "diet_compatibility": [
-      "mediterranean",
-      "lowfodmap",
-      "high_protein"
-    ],
-    "frequency": 190,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 230,
-    "notes": "Sliced or shredded chicken in a soft roll — the plain diner sandwich."
   },
   {
     "id": "corpus-berry-juice-spritzer",
@@ -9907,12 +9209,10 @@
       "Sugar & sweeteners"
     ],
     "example_ingredients": [
-      "potato-starch",
       "black-pepper",
       "onion",
       "ham",
       "salt-table",
-      "soy-sauce",
       "potato-russet",
       "white-sugar"
     ],
@@ -9925,7 +9225,9 @@
     ],
     "serving_grams": 280,
     "contains": [
-      "pork"
+      "pork",
+      "meat",
+      "gluten"
     ],
     "notes": "Mashed potato bound with chopped cured ham and flour, fried into spiced fritters."
   },
@@ -9992,43 +9294,6 @@
     "notes": "Spiced butter cake with diced apple and plump raisins folded into the batter."
   },
   {
-    "id": "corpus-beef-potato-pie",
-    "name": "Cottage pie",
-    "ingredient_categories": [
-      "Flours",
-      "Ground spices",
-      "Oils",
-      "Other vegetables",
-      "Red meat",
-      "Salt & seasonings",
-      "Starchy vegetables"
-    ],
-    "example_ingredients": [
-      "potato-starch",
-      "onion-powder",
-      "olive-oil",
-      "onion",
-      "ground-beef-80-20",
-      "seasoned-salt",
-      "potato-russet"
-    ],
-    "diet_compatibility": [
-      "paleo",
-      "mediterranean",
-      "whole30",
-      "lowfodmap"
-    ],
-    "frequency": 189,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 140,
-    "cuisine": "British",
-    "notes": "Seasoned ground beef under a mashed-potato lid, baked until the top browns — British cottage pie."
-  },
-  {
     "id": "corpus-broccoli-cheese-omelet",
     "name": "Broccoli cheese omelet",
     "ingredient_categories": [
@@ -10042,8 +9307,7 @@
       "gouda-aged",
       "broccoli",
       "egg-whole",
-      "onion",
-      "soy-sauce"
+      "onion"
     ],
     "diet_compatibility": [
       "keto",
@@ -10075,7 +9339,6 @@
       "sunflower-oil",
       "onion",
       "salt-table",
-      "soy-sauce",
       "sunflower-seed",
       "white-sugar"
     ],
@@ -10109,7 +9372,6 @@
       "collard-greens",
       "onion",
       "bacon",
-      "soy-sauce",
       "white-sugar"
     ],
     "diet_compatibility": [],
@@ -10121,7 +9383,11 @@
     ],
     "serving_grams": 220,
     "cuisine": "American",
-    "notes": "Raw broccoli with bacon, cheddar, and greens in a sweet creamy dressing."
+    "notes": "Raw broccoli with bacon, cheddar, and greens in a sweet creamy dressing.",
+    "contains": [
+      "pork",
+      "meat"
+    ]
   },
   {
     "id": "corpus-creamed-chicken-veg",
@@ -10168,7 +9434,7 @@
       "all-purpose-flour",
       "whole-milk",
       "walnut",
-      "walnut-oil",
+      "olive-oil",
       "salt-table",
       "white-sugar",
       "apple"
@@ -10228,7 +9494,6 @@
       "collard-greens",
       "onion",
       "salt-table",
-      "soy-sauce",
       "potato-russet"
     ],
     "diet_compatibility": [
@@ -10290,7 +9555,7 @@
     "example_ingredients": [
       "butter",
       "egg-whole",
-      "potato-starch",
+      "all-purpose-flour",
       "whole-milk",
       "almond",
       "potato-russet",
@@ -10332,7 +9597,8 @@
     ],
     "serving_grams": 320,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "Italian",
     "notes": "Pasta tossed with crisp bacon and a quick pan sauce of fat and vegetables."
@@ -10496,7 +9762,10 @@
     ],
     "serving_grams": 140,
     "cuisine": "American",
-    "notes": "A cream-cheese cheesecake topped with cinnamon-sautéed apples."
+    "notes": "A cream-cheese cheesecake topped with cinnamon-sautéed apples.",
+    "contains": [
+      "gluten"
+    ]
   },
   {
     "id": "corpus-carrot-walnut-raisin-cake",
@@ -10521,7 +9790,7 @@
       "cake-flour",
       "black-pepper",
       "walnut",
-      "walnut-oil",
+      "olive-oil",
       "onion",
       "salt-table",
       "white-sugar",
@@ -10585,8 +9854,7 @@
     "example_ingredients": [
       "cheddar",
       "beef-liver",
-      "onion",
-      "soy-sauce"
+      "onion"
     ],
     "diet_compatibility": [
       "keto",
@@ -10617,7 +9885,6 @@
       "egg-whole",
       "cake-flour",
       "chickpea",
-      "soy-sauce",
       "white-sugar",
       "apple"
     ],
@@ -10669,7 +9936,6 @@
     "name": "Creamy lentil dal",
     "ingredient_categories": [
       "Cream & butter",
-      "Extracts & essences",
       "Legumes",
       "Milk",
       "Sugar & sweeteners"
@@ -10708,8 +9974,7 @@
     "example_ingredients": [
       "potato-russet",
       "heavy-cream",
-      "garlic-salt",
-      "padron-pepper",
+      "salt-table",
       "whole-milk",
       "garlic",
       "cream-cheese"
@@ -10732,12 +9997,14 @@
     "ingredient_categories": [
       "Other vegetables",
       "Processed cheese",
-      "Processed meat"
+      "Processed meat",
+      "Bread & rolls"
     ],
     "example_ingredients": [
       "onion",
       "american-cheese",
-      "ham"
+      "ham",
+      "white-bread"
     ],
     "diet_compatibility": [
       "keto",
@@ -10750,7 +10017,8 @@
     ],
     "serving_grams": 230,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "notes": "Ham and processed cheese melted on bread with vegetables — a fast diner lunch."
   },
@@ -10766,7 +10034,6 @@
       "Whole grains"
     ],
     "example_ingredients": [
-      "oat-flour",
       "black-pepper",
       "margarine-stick",
       "white-sugar",
@@ -10781,7 +10048,10 @@
       "lunch"
     ],
     "serving_grams": 250,
-    "notes": "A whole-grain flatbread topped with sliced apple, spices, and a touch of sweetener."
+    "notes": "A whole-grain flatbread topped with sliced apple, spices, and a touch of sweetener.",
+    "contains": [
+      "gluten"
+    ]
   },
   {
     "id": "corpus-spinach-omelet",
@@ -10849,7 +10119,6 @@
     "ingredient_categories": [
       "Cream & butter",
       "Eggs",
-      "Extracts & essences",
       "Milk",
       "Refined grains",
       "Salt & seasonings",
@@ -10874,7 +10143,8 @@
     ],
     "serving_grams": 320,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "Italian-American",
     "notes": "The Americanized carbonara: pasta in a creamy sauce of butter, milk, eggs, and pancetta."
@@ -10935,7 +10205,10 @@
       "snack"
     ],
     "serving_grams": 300,
-    "notes": "A bowl of plain or sweetened yogurt — usually topped with fruit and granola at the table."
+    "notes": "A bowl of plain or sweetened yogurt — usually topped with fruit and granola at the table.",
+    "contains": [
+      "tree_nut"
+    ]
   },
   {
     "id": "corpus-chicken-broccoli-grain-bowl",
@@ -11043,7 +10316,6 @@
     "ingredient_categories": [
       "Bread & rolls",
       "Cream & butter",
-      "Extracts & essences",
       "Fresh cheese",
       "Sugar & sweeteners"
     ],
@@ -11081,8 +10353,7 @@
       "black-pepper",
       "collard-greens",
       "onion",
-      "salt-table",
-      "soy-sauce"
+      "salt-table"
     ],
     "diet_compatibility": [
       "keto",
@@ -11156,42 +10427,11 @@
     ],
     "serving_grams": 220,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "Italian",
     "notes": "Thinly sliced prosciutto draped over fresh mozzarella — an antipasto plate."
-  },
-  {
-    "id": "corpus-chicken-pot-pie",
-    "name": "Chicken pot pie",
-    "ingredient_categories": [
-      "Poultry",
-      "Milk",
-      "Other vegetables",
-      "Flours",
-      "Cream & butter",
-      "Salt & seasonings"
-    ],
-    "example_ingredients": [
-      "chicken-breast",
-      "whole-milk",
-      "onion",
-      "all-purpose-flour",
-      "butter",
-      "onion-salt"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 169,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 140,
-    "cuisine": "American",
-    "notes": "Chicken and vegetables in a creamy sauce baked under a flaky pastry lid."
   },
   {
     "id": "corpus-cacio-e-pepe",
@@ -11240,8 +10480,7 @@
       "onion",
       "ground-beef-80-20",
       "white-rice",
-      "salt-table",
-      "soy-sauce"
+      "salt-table"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -11253,7 +10492,10 @@
       "lunch"
     ],
     "serving_grams": 320,
-    "notes": "A non-traditional carbonara made with ground beef instead of guanciale."
+    "notes": "A non-traditional carbonara made with ground beef instead of guanciale.",
+    "contains": [
+      "gluten"
+    ]
   },
   {
     "id": "corpus-pasta-salad-with-greens",
@@ -11267,8 +10509,7 @@
     "example_ingredients": [
       "collard-greens",
       "onion",
-      "white-pasta",
-      "soy-sauce"
+      "white-pasta"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -11348,7 +10589,8 @@
     ],
     "serving_grams": 280,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "American",
     "notes": "Macaroni in a cheddar sauce with diced ham folded in and baked until bubbling."
@@ -11457,9 +10699,7 @@
       "olive-oil",
       "green-beans",
       "pickled-beet",
-      "celery-salt",
-      "onion-salt",
-      "soy-sauce",
+      "salt-table",
       "white-sugar"
     ],
     "diet_compatibility": [
@@ -11494,7 +10734,6 @@
       "pinto-bean",
       "bean-sprouts",
       "bacon",
-      "soy-sauce",
       "white-sugar"
     ],
     "diet_compatibility": [],
@@ -11505,7 +10744,11 @@
       "lunch"
     ],
     "serving_grams": 220,
-    "notes": "Mixed beans with greens, aged cheese, cured meat, and a tangy dressing — a hearty composed salad."
+    "notes": "Mixed beans with greens, aged cheese, cured meat, and a tangy dressing — a hearty composed salad.",
+    "contains": [
+      "pork",
+      "meat"
+    ]
   },
   {
     "id": "corpus-raisin-oat-cookies",
@@ -11526,9 +10769,8 @@
       "baking-powder",
       "raisin",
       "egg-white",
-      "oat-flour",
       "white-pepper",
-      "coconut-oil",
+      "olive-oil",
       "salt-table",
       "brown-sugar",
       "white-sugar",
@@ -11544,7 +10786,10 @@
     ],
     "serving_grams": 50,
     "cuisine": "American",
-    "notes": "Drop cookies with rolled oats, raisins, and warm spices."
+    "notes": "Drop cookies with rolled oats, raisins, and warm spices.",
+    "contains": [
+      "gluten"
+    ]
   },
   {
     "id": "corpus-beef-grain-bowl-with-greens",
@@ -11573,34 +10818,6 @@
     ],
     "serving_grams": 380,
     "notes": "A whole-grain bowl with seared beef and a tangle of wilted leafy greens."
-  },
-  {
-    "id": "corpus-chicken-with-apples-7",
-    "name": "Chicken with apples",
-    "ingredient_categories": [
-      "Poultry",
-      "Sauces",
-      "Temperate fruits"
-    ],
-    "example_ingredients": [
-      "chicken-breast",
-      "soy-sauce",
-      "apple"
-    ],
-    "diet_compatibility": [
-      "paleo",
-      "mediterranean",
-      "whole30",
-      "lowfodmap"
-    ],
-    "frequency": 162,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 220,
-    "notes": "Chicken simmered with apple in a pan sauce — a Normandy-leaning preparation."
   },
   {
     "id": "corpus-apple-custard",
@@ -11653,14 +10870,13 @@
       "garlic",
       "ground-beef-80-20",
       "lasagna-noodle",
-      "garlic-salt",
-      "onion-salt"
+      "salt-table"
     ],
     "diet_compatibility": [
       "mediterranean",
       "lowfodmap"
     ],
-    "frequency": 161,
+    "frequency": 307,
     "source": "corpus",
     "tags": [
       "dinner",
@@ -11688,7 +10904,6 @@
       "baking-powder",
       "butter",
       "egg-whole",
-      "oat-flour",
       "peanut-butter",
       "salt-table",
       "white-sugar",
@@ -11704,7 +10919,10 @@
       "dessert"
     ],
     "serving_grams": 50,
-    "notes": "Drop cookies with peanut butter, rolled oats, and butter for a chewy bite."
+    "notes": "Drop cookies with peanut butter, rolled oats, and butter for a chewy bite.",
+    "contains": [
+      "gluten"
+    ]
   },
   {
     "id": "corpus-saut-ed-greens-with-butter",
@@ -11722,8 +10940,7 @@
       "garlic-powder",
       "collard-greens",
       "garlic",
-      "garlic-salt",
-      "soy-sauce"
+      "salt-table"
     ],
     "diet_compatibility": [
       "keto",
@@ -11756,7 +10973,6 @@
       "paprika",
       "onion",
       "salt-table",
-      "soy-sauce",
       "white-sugar",
       "apple"
     ],
@@ -11782,7 +10998,7 @@
       "Starchy vegetables"
     ],
     "example_ingredients": [
-      "beef-tallow",
+      "butter",
       "onion",
       "beef-shank",
       "potato-russet"
@@ -11816,7 +11032,7 @@
       "green-beans",
       "bacon",
       "msg",
-      "onion-salt"
+      "salt-table"
     ],
     "diet_compatibility": [],
     "frequency": 158,
@@ -11827,7 +11043,8 @@
     ],
     "serving_grams": 280,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "American",
     "notes": "Baked beans simmered with bacon and vegetables — the Southern-style side."
@@ -11861,7 +11078,8 @@
     ],
     "serving_grams": 280,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "notes": "Bacon and eggs with toast and cheese — the classic American breakfast plate."
   },
@@ -11949,7 +11167,6 @@
       "butter",
       "egg-whole",
       "vanilla-extract",
-      "almond-flour",
       "almond"
     ],
     "diet_compatibility": [
@@ -12074,7 +11291,7 @@
     "diet_compatibility": [
       "lowfodmap"
     ],
-    "frequency": 153,
+    "frequency": 298,
     "source": "corpus",
     "tags": [
       "dinner",
@@ -12090,13 +11307,15 @@
       "Other vegetables",
       "Processed cheese",
       "Processed meat",
-      "Red meat"
+      "Red meat",
+      "Bread & rolls"
     ],
     "example_ingredients": [
       "onion",
       "american-cheese",
       "beef-jerky",
-      "beef-shank"
+      "beef-shank",
+      "white-bread"
     ],
     "diet_compatibility": [
       "keto",
@@ -12183,7 +11402,7 @@
       "all-purpose-flour",
       "black-pepper",
       "walnut",
-      "walnut-oil",
+      "olive-oil",
       "zucchini",
       "salt-table",
       "white-sugar",
@@ -12208,7 +11427,6 @@
       "Baking ingredients",
       "Bread & rolls",
       "Eggs",
-      "Extracts & essences",
       "Nuts"
     ],
     "example_ingredients": [
@@ -12257,34 +11475,6 @@
     "notes": "A creamy egg salad with chopped walnuts and diced apple folded in."
   },
   {
-    "id": "corpus-beef-with-apples-7",
-    "name": "Beef with apples",
-    "ingredient_categories": [
-      "Red meat",
-      "Sauces",
-      "Temperate fruits"
-    ],
-    "example_ingredients": [
-      "beef-shank",
-      "soy-sauce",
-      "apple"
-    ],
-    "diet_compatibility": [
-      "paleo",
-      "mediterranean",
-      "whole30",
-      "lowfodmap"
-    ],
-    "frequency": 151,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 220,
-    "notes": "Sliced beef pan-seared with apple wedges in a savory pan sauce."
-  },
-  {
     "id": "corpus-veg-potato-fritters",
     "name": "Veg & potato fritters",
     "ingredient_categories": [
@@ -12298,7 +11488,7 @@
     ],
     "example_ingredients": [
       "egg-whole",
-      "potato-starch",
+      "all-purpose-flour",
       "black-pepper",
       "olive-oil",
       "onion",
@@ -12461,7 +11651,7 @@
       "mediterranean",
       "lowfodmap"
     ],
-    "frequency": 149,
+    "frequency": 267,
     "source": "corpus",
     "tags": [
       "breakfast",
@@ -12484,8 +11674,7 @@
       "egg-white",
       "garlic-powder",
       "garlic",
-      "garlic-salt",
-      "soy-sauce"
+      "salt-table"
     ],
     "diet_compatibility": [
       "keto",
@@ -12530,7 +11719,8 @@
     ],
     "serving_grams": 280,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "American",
     "notes": "Macaroni in a cheddar bechamel with diced bacon stirred through and baked until bubbling."
@@ -12547,7 +11737,7 @@
     "example_ingredients": [
       "date-medjool",
       "pine-nut",
-      "date-syrup",
+      "white-sugar",
       "apple"
     ],
     "diet_compatibility": [
@@ -12583,7 +11773,6 @@
       "ground-beef-80-20",
       "white-pasta",
       "salt-table",
-      "soy-sauce",
       "white-sugar"
     ],
     "diet_compatibility": [
@@ -12611,7 +11800,6 @@
     "example_ingredients": [
       "vegetable-oil-blend",
       "green-beans",
-      "soy-sauce",
       "egusi-seeds",
       "white-sugar"
     ],
@@ -12709,7 +11897,7 @@
       "beef-shank",
       "curry-powder",
       "olive-oil",
-      "garlic-salt",
+      "salt-table",
       "garlic-powder"
     ],
     "diet_compatibility": [
@@ -12735,12 +11923,14 @@
     "ingredient_categories": [
       "Other vegetables",
       "Poultry",
-      "Processed cheese"
+      "Processed cheese",
+      "Bread & rolls"
     ],
     "example_ingredients": [
       "onion",
       "chicken-breast",
-      "american-cheese"
+      "american-cheese",
+      "white-bread"
     ],
     "diet_compatibility": [
       "keto",
@@ -12756,38 +11946,6 @@
     "notes": "Sliced chicken on bread topped with melted processed cheese and vegetables, broiled."
   },
   {
-    "id": "corpus-beef-lasagna-2",
-    "name": "Beef lasagna",
-    "ingredient_categories": [
-      "Aged cheese",
-      "Fresh cheese",
-      "Red meat",
-      "Refined grains",
-      "Sauces"
-    ],
-    "example_ingredients": [
-      "parmesan",
-      "cottage-cheese",
-      "ground-beef-80-20",
-      "lasagna-noodle",
-      "soy-sauce"
-    ],
-    "diet_compatibility": [
-      "mediterranean",
-      "lowfodmap",
-      "high_protein"
-    ],
-    "frequency": 146,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 320,
-    "cuisine": "Italian-American",
-    "notes": "Layered pasta with ricotta, mozzarella, and a long-simmered beef ragu."
-  },
-  {
     "id": "corpus-beef-lentil-green-salad",
     "name": "Beef-lentil green salad",
     "ingredient_categories": [
@@ -12801,8 +11959,7 @@
       "cabbage-green",
       "lentils-green",
       "green-beans",
-      "beef-shank",
-      "soy-sauce"
+      "beef-shank"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -12878,8 +12035,7 @@
       "Sugar & sweeteners"
     ],
     "example_ingredients": [
-      "raisin-golden",
-      "honey"
+      "raisin-golden"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -12891,33 +12047,6 @@
     ],
     "serving_grams": 40,
     "notes": "A bowl of mixed dried fruit — a sweet pantry snack."
-  },
-  {
-    "id": "corpus-american-cheese-with-broccoli-2",
-    "name": "American cheese broccoli melt",
-    "ingredient_categories": [
-      "Bread & rolls",
-      "Cruciferous vegetables",
-      "Margarine & shortening",
-      "Processed cheese"
-    ],
-    "example_ingredients": [
-      "white-bread",
-      "broccoli",
-      "margarine-stick",
-      "american-cheese"
-    ],
-    "diet_compatibility": [
-      "lowfodmap"
-    ],
-    "frequency": 145,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 280,
-    "notes": "Steamed broccoli over toast topped with melted American cheese."
   },
   {
     "id": "corpus-chicken-with-cheese-sauce",
@@ -13050,12 +12179,11 @@
     "example_ingredients": [
       "gouda-aged",
       "sour-cream",
-      "potato-starch",
       "onion-powder",
       "whole-milk",
       "onion",
       "ham",
-      "onion-salt",
+      "salt-table",
       "potato-russet"
     ],
     "diet_compatibility": [],
@@ -13067,7 +12195,8 @@
     ],
     "serving_grams": 350,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "American",
     "notes": "Sliced potatoes, diced ham, and aged cheese baked in a cream sauce until bubbling."
@@ -13088,7 +12217,6 @@
       "cottage-cheese",
       "margarine-stick",
       "whole-milk",
-      "honey",
       "apple"
     ],
     "diet_compatibility": [],
@@ -13116,9 +12244,9 @@
       "wine-white",
       "parsley",
       "white-pepper",
-      "chili-oil",
+      "olive-oil",
       "garlic",
-      "garlic-salt",
+      "salt-table",
       "clams"
     ],
     "diet_compatibility": [
@@ -13163,7 +12291,8 @@
     ],
     "serving_grams": 380,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "notes": "Whole-grain bowl topped with crisp bacon and seasoned vegetables."
   },
@@ -13193,7 +12322,8 @@
     ],
     "serving_grams": 320,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "notes": "Pasta baked with diced ham, vegetables, and a fresh-cheese sauce."
   },
@@ -13288,7 +12418,10 @@
       "dessert"
     ],
     "serving_grams": 50,
-    "notes": "Drop cookies bound with peanut butter and rolled oats — chewy and rich."
+    "notes": "Drop cookies bound with peanut butter and rolled oats — chewy and rich.",
+    "contains": [
+      "gluten"
+    ]
   },
   {
     "id": "corpus-apple-nut-bread",
@@ -13304,7 +12437,7 @@
       "white-bread",
       "margarine-stick",
       "pine-nut",
-      "simple-syrup",
+      "white-sugar",
       "apple"
     ],
     "diet_compatibility": [],
@@ -13326,7 +12459,8 @@
       "Leafy greens",
       "Other vegetables",
       "Red meat",
-      "Sauces"
+      "Sauces",
+      "Dressings & dips"
     ],
     "example_ingredients": [
       "cheddar",
@@ -13334,7 +12468,8 @@
       "butter-lettuce",
       "horseradish-fresh",
       "beef-chuck-roast",
-      "horseradish-prepared"
+      "horseradish-prepared",
+      "mayonnaise"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -13387,8 +12522,7 @@
       "Sauces"
     ],
     "example_ingredients": [
-      "collard-greens",
-      "soy-sauce"
+      "collard-greens"
     ],
     "diet_compatibility": [
       "keto",
@@ -13811,7 +12945,7 @@
       "onion",
       "ground-beef-80-20",
       "white-pasta",
-      "seasoned-salt"
+      "salt-table"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -13874,7 +13008,6 @@
       "margarine-stick",
       "onion",
       "bacon",
-      "soy-sauce",
       "sesame-seed"
     ],
     "diet_compatibility": [
@@ -13888,7 +13021,11 @@
     ],
     "serving_grams": 230,
     "cuisine": "American",
-    "notes": "A long sub roll loaded with cured meat, cheese, lettuce, and vegetables in a creamy sauce."
+    "notes": "A long sub roll loaded with cured meat, cheese, lettuce, and vegetables in a creamy sauce.",
+    "contains": [
+      "pork",
+      "meat"
+    ]
   },
   {
     "id": "corpus-veg-stuffed-bread",
@@ -13921,7 +13058,6 @@
     "name": "Cheesy scrambled eggs",
     "ingredient_categories": [
       "Eggs",
-      "Extracts & essences",
       "Fresh cheese",
       "Milk"
     ],
@@ -13985,7 +13121,7 @@
       "peanut-butter",
       "canola-oil",
       "green-beans",
-      "garlic-salt",
+      "salt-table",
       "cherry"
     ],
     "diet_compatibility": [
@@ -14104,8 +13240,7 @@
     ],
     "example_ingredients": [
       "gouda-aged",
-      "beef-liver",
-      "soy-sauce"
+      "beef-liver"
     ],
     "diet_compatibility": [
       "keto",
@@ -14132,8 +13267,7 @@
     ],
     "example_ingredients": [
       "gouda-aged",
-      "cream-cheese",
-      "soy-sauce"
+      "cream-cheese"
     ],
     "diet_compatibility": [
       "keto",
@@ -14163,7 +13297,7 @@
       "black-pepper",
       "olive-oil",
       "chicken-breast",
-      "seasoned-salt"
+      "salt-table"
     ],
     "diet_compatibility": [
       "paleo",
@@ -14249,7 +13383,6 @@
     "example_ingredients": [
       "onion",
       "salt-table",
-      "soy-sauce",
       "italian-seasoning",
       "white-sugar",
       "apple"
@@ -14325,7 +13458,8 @@
     ],
     "serving_grams": 280,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "notes": "Chicken pan-roasted with crisp bacon, vegetables, and grain on the side."
   },
@@ -14386,7 +13520,8 @@
     ],
     "serving_grams": 350,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "American",
     "notes": "Diced ham and vegetables baked under a blanket of fresh and aged cheese."
@@ -14435,7 +13570,6 @@
       "paprika",
       "onion",
       "pickle-dill",
-      "soy-sauce",
       "white-sugar"
     ],
     "diet_compatibility": [
@@ -14477,7 +13611,8 @@
     "cuisine": "American",
     "notes": "A baked egg-yolk custard with sautéed apple and a slug of bourbon stirred in.",
     "contains": [
-      "alcohol"
+      "alcohol",
+      "dairy"
     ]
   },
   {
@@ -14567,7 +13702,7 @@
       "olive-oil",
       "bean-sprouts",
       "salt-table",
-      "soy-sauce",
+      "marinara-sauce",
       "potato-russet",
       "white-sugar"
     ],
@@ -14595,8 +13730,9 @@
     "example_ingredients": [
       "rum-dark",
       "butter",
-      "chocolate-milk",
-      "chocolate-syrup"
+      "whole-milk",
+      "white-sugar",
+      "cocoa-powder"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -14618,12 +13754,16 @@
     "ingredient_categories": [
       "Coffee & tea",
       "Cream & butter",
-      "Eggs"
+      "Eggs",
+      "Sugar & sweeteners",
+      "Milk"
     ],
     "example_ingredients": [
       "coffee-brewed",
       "butter",
-      "egg-whole"
+      "egg-whole",
+      "white-sugar",
+      "whole-milk"
     ],
     "diet_compatibility": [
       "keto",
@@ -14640,43 +13780,6 @@
     "notes": "A baked custard infused with strong coffee — like a coffee panna cotta."
   },
   {
-    "id": "corpus-cheesy-potato-gratin-8",
-    "name": "Cheesy potato gratin",
-    "ingredient_categories": [
-      "Aged cheese",
-      "Cream & butter",
-      "Flours",
-      "Ground spices",
-      "Milk",
-      "Other vegetables",
-      "Salt & seasonings",
-      "Starchy vegetables"
-    ],
-    "example_ingredients": [
-      "swiss",
-      "butter",
-      "potato-starch",
-      "all-purpose-flour",
-      "black-pepper",
-      "whole-milk",
-      "onion",
-      "salt-table",
-      "potato-russet"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 130,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 350,
-    "cuisine": "French",
-    "notes": "Sliced potatoes baked in a flour-thickened milk bechamel with grated aged cheese."
-  },
-  {
     "id": "corpus-date-nut-snack",
     "name": "Date & nut snack",
     "ingredient_categories": [
@@ -14687,7 +13790,7 @@
     "example_ingredients": [
       "date-medjool",
       "pine-nut",
-      "date-syrup"
+      "white-sugar"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -14713,7 +13816,7 @@
       "Red meat"
     ],
     "example_ingredients": [
-      "beef-tallow",
+      "butter",
       "cream-cheese",
       "black-pepper",
       "whole-milk",
@@ -14810,8 +13913,7 @@
     ],
     "example_ingredients": [
       "fresh-mozzarella",
-      "white-pasta",
-      "soy-sauce"
+      "white-pasta"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -14862,36 +13964,6 @@
     "notes": "Sliced beef and apple over leafy greens with a tangy mustard vinaigrette."
   },
   {
-    "id": "corpus-beef-cheese-pasta-4",
-    "name": "Beef and cheese pasta",
-    "ingredient_categories": [
-      "Fresh cheese",
-      "Red meat",
-      "Refined grains",
-      "Sauces"
-    ],
-    "example_ingredients": [
-      "fresh-mozzarella",
-      "ground-beef-80-20",
-      "white-pasta",
-      "soy-sauce"
-    ],
-    "diet_compatibility": [
-      "mediterranean",
-      "lowfodmap",
-      "high_protein"
-    ],
-    "frequency": 128,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 320,
-    "cuisine": "Italian-American",
-    "notes": "Pasta tossed with ground beef and a tomato sauce, finished with fresh cheese."
-  },
-  {
     "id": "corpus-beef-cheese-roll",
     "name": "Beef cheese roll",
     "ingredient_categories": [
@@ -14902,7 +13974,7 @@
       "Red meat"
     ],
     "example_ingredients": [
-      "beef-tallow",
+      "butter",
       "cream-cheese",
       "black-pepper",
       "green-beans",
@@ -15017,9 +14089,8 @@
     "example_ingredients": [
       "onion",
       "beef-shank",
-      "padron-pepper",
       "potato-russet",
-      "seasoned-salt",
+      "salt-table",
       "chicken-broth"
     ],
     "diet_compatibility": [
@@ -15056,7 +14127,6 @@
       "spinach",
       "onion",
       "salt-table",
-      "soy-sauce",
       "white-sugar",
       "apple"
     ],
@@ -15166,7 +14236,10 @@
     ],
     "serving_grams": 140,
     "cuisine": "American",
-    "notes": "Cream-cheese cheesecake topped with fresh berries on a buttery crushed-nut crust."
+    "notes": "Cream-cheese cheesecake topped with fresh berries on a buttery crushed-nut crust.",
+    "contains": [
+      "gluten"
+    ]
   },
   {
     "id": "corpus-ricotta-with-american-cheese",
@@ -15207,7 +14280,7 @@
     "example_ingredients": [
       "egg-whole",
       "onion",
-      "onion-salt",
+      "salt-table",
       "chicken-liver",
       "olive-oil",
       "chicken-breast"
@@ -15453,36 +14526,6 @@
     "notes": "Day-old rice stir-fried with diced chicken, scrambled egg, and vegetables in a soy-based sauce."
   },
   {
-    "id": "corpus-ham-cheese-sandwich",
-    "name": "Ham & cheese sandwich",
-    "ingredient_categories": [
-      "Bread & rolls",
-      "Fresh cheese",
-      "Processed meat",
-      "Sauces"
-    ],
-    "example_ingredients": [
-      "white-bread",
-      "cream-cheese",
-      "ham",
-      "honey-mustard"
-    ],
-    "diet_compatibility": [
-      "lowfodmap"
-    ],
-    "frequency": 122,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 230,
-    "contains": [
-      "pork"
-    ],
-    "notes": "Sliced cured ham and fresh cheese between bread with a smear of mustard or mayo."
-  },
-  {
     "id": "corpus-coffee-cake-with-cream",
     "name": "Coffee cake with cream",
     "ingredient_categories": [
@@ -15549,7 +14592,8 @@
     ],
     "serving_grams": 350,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "French",
     "notes": "Chicken breasts pounded thin, stuffed with ham and aged cheese, breaded and pan-fried."
@@ -15589,7 +14633,8 @@
     ],
     "serving_grams": 350,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "French",
     "notes": "A buttery pastry shell filled with an egg-and-cream custard, bacon, and aged cheese — quiche lorraine."
@@ -15679,7 +14724,6 @@
     ],
     "example_ingredients": [
       "wheat-beer",
-      "potato-starch",
       "parsley",
       "black-pepper",
       "olive-oil",
@@ -15808,10 +14852,8 @@
       "egg-white",
       "whole-wheat-flour",
       "sesame-oil",
-      "wheat-germ-oil",
       "salt-table",
-      "sesame-seed",
-      "honey"
+      "sesame-seed"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -15888,8 +14930,7 @@
       "gouda-aged",
       "white-bread",
       "collard-greens",
-      "onion",
-      "soy-sauce"
+      "onion"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -15961,7 +15002,8 @@
     ],
     "serving_grams": 320,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "American",
     "notes": "A long-simmered stew of beans, potatoes, and bacon in a savory broth."
@@ -15975,7 +15017,7 @@
       "Processed meat"
     ],
     "example_ingredients": [
-      "duck-fat",
+      "butter",
       "onion",
       "bacon"
     ],
@@ -15991,7 +15033,8 @@
     ],
     "serving_grams": 220,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "notes": "Mixed vegetables sautéed in butter and bacon fat with crisp bacon scattered on top."
   },
@@ -16017,7 +15060,8 @@
     ],
     "serving_grams": 220,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "American",
     "notes": "Diced potatoes fried crisp with strips of bacon — a hearty side or breakfast."
@@ -16044,7 +15088,8 @@
     ],
     "serving_grams": 320,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "Italian",
     "notes": "Pasta tossed with crisp bacon and a touch of its rendered fat — a minimal Italian pantry dish."
@@ -16098,7 +15143,7 @@
       "ricotta",
       "onion",
       "chicken-breast",
-      "soy-sauce"
+      "marinara-sauce"
     ],
     "diet_compatibility": [
       "keto",
@@ -16126,7 +15171,7 @@
     "example_ingredients": [
       "pinto-bean",
       "potato-russet",
-      "simple-syrup"
+      "white-sugar"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -16139,35 +15184,6 @@
     ],
     "serving_grams": 320,
     "notes": "Beans and potatoes simmered together with a touch of sweetener — a simple vegetarian stew."
-  },
-  {
-    "id": "corpus-berry-apple-cheese-toast-2",
-    "name": "Berry-apple cheese toast",
-    "ingredient_categories": [
-      "Berries",
-      "Bread & rolls",
-      "Fresh cheese",
-      "Margarine & shortening",
-      "Temperate fruits"
-    ],
-    "example_ingredients": [
-      "goji-berry",
-      "white-bread",
-      "cream-cheese",
-      "margarine-stick",
-      "apple"
-    ],
-    "diet_compatibility": [
-      "lowfodmap"
-    ],
-    "frequency": 118,
-    "source": "corpus",
-    "tags": [
-      "breakfast",
-      "snack"
-    ],
-    "serving_grams": 200,
-    "notes": "Toast spread with fresh cheese and topped with berries and diced apple."
   },
   {
     "id": "corpus-liver-with-berry-fruit-sauce",
@@ -16203,7 +15219,6 @@
       "Baking ingredients",
       "Cream & butter",
       "Eggs",
-      "Extracts & essences",
       "Flours",
       "Legumes",
       "Nut butters",
@@ -16266,7 +15281,6 @@
     "name": "Apple cheese omelet",
     "ingredient_categories": [
       "Eggs",
-      "Extracts & essences",
       "Fresh cheese",
       "Temperate fruits"
     ],
@@ -16331,7 +15345,6 @@
       "onion",
       "chicken-breast",
       "salt-table",
-      "soy-sauce",
       "apple"
     ],
     "diet_compatibility": [
@@ -16387,8 +15400,7 @@
     "example_ingredients": [
       "gouda-aged",
       "chicken-breast",
-      "white-pasta",
-      "soy-sauce"
+      "white-pasta"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -16445,35 +15457,6 @@
     ]
   },
   {
-    "id": "corpus-steak-eggs",
-    "name": "Steak & eggs",
-    "ingredient_categories": [
-      "Eggs",
-      "Other vegetables",
-      "Red meat"
-    ],
-    "example_ingredients": [
-      "egg-whole",
-      "onion-red",
-      "beef-flank-steak"
-    ],
-    "diet_compatibility": [
-      "keto",
-      "paleo",
-      "mediterranean",
-      "whole30",
-      "lowfodmap"
-    ],
-    "frequency": 116,
-    "source": "corpus",
-    "tags": [
-      "breakfast"
-    ],
-    "serving_grams": 220,
-    "cuisine": "American",
-    "notes": "Seared steak served alongside fried or scrambled eggs — the diner power breakfast."
-  },
-  {
     "id": "corpus-bacon-with-ricotta-3",
     "name": "Bacon and ricotta pasta",
     "ingredient_categories": [
@@ -16497,7 +15480,8 @@
     ],
     "serving_grams": 320,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "Italian",
     "notes": "Pasta tossed with crisp bacon and a spoonful of whipped ricotta."
@@ -16549,7 +15533,7 @@
       "ranch-dressing",
       "ground-beef-80-20",
       "canola-oil",
-      "onion-salt",
+      "salt-table",
       "cheddar"
     ],
     "diet_compatibility": [
@@ -16599,32 +15583,6 @@
     "notes": "Sweet noodle pudding with diced apple, eggs, butter, and sugar — kugel-style."
   },
   {
-    "id": "corpus-cheese-veg-sandwich-3",
-    "name": "Cheese-veg sandwich",
-    "ingredient_categories": [
-      "Bread & rolls",
-      "Fresh cheese",
-      "Other vegetables"
-    ],
-    "example_ingredients": [
-      "white-bread",
-      "cream-cheese",
-      "onion"
-    ],
-    "diet_compatibility": [
-      "mediterranean",
-      "lowfodmap"
-    ],
-    "frequency": 114,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 230,
-    "notes": "Fresh cheese and sliced vegetables in bread — a plain vegetarian sandwich."
-  },
-  {
     "id": "corpus-bacon-broccoli",
     "name": "Bacon broccoli",
     "ingredient_categories": [
@@ -16636,8 +15594,7 @@
     "example_ingredients": [
       "broccoli",
       "onion",
-      "bacon",
-      "soy-sauce"
+      "bacon"
     ],
     "diet_compatibility": [
       "keto",
@@ -16651,7 +15608,8 @@
     ],
     "serving_grams": 280,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "notes": "Broccoli florets sautéed with crisp bacon in a pan sauce."
   },
@@ -16699,7 +15657,7 @@
     ],
     "example_ingredients": [
       "salt-table",
-      "potato-starch",
+      "all-purpose-flour",
       "yeast-instant",
       "potato-russet",
       "white-sugar",
@@ -16725,7 +15683,6 @@
       "Baking ingredients",
       "Cream & butter",
       "Eggs",
-      "Extracts & essences",
       "Flours",
       "Fresh cheese",
       "Ground spices",
@@ -16738,13 +15695,12 @@
       "baking-powder",
       "butter",
       "egg-whole",
-      "potato-starch",
       "cream-cheese",
       "black-pepper",
       "olive-oil",
       "salt-table",
       "potato-russet",
-      "golden-syrup"
+      "white-sugar"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -16758,39 +15714,6 @@
     "serving_grams": 350,
     "cuisine": "French",
     "notes": "Sliced potatoes baked under a fresh-cheese custard until golden on top."
-  },
-  {
-    "id": "corpus-cheesy-bacon-potato-bake",
-    "name": "Cheesy bacon potato bake (buttery)",
-    "ingredient_categories": [
-      "Aged cheese",
-      "Cream & butter",
-      "Other vegetables",
-      "Processed meat",
-      "Starchy vegetables"
-    ],
-    "example_ingredients": [
-      "gouda-aged",
-      "butter",
-      "onion",
-      "bacon",
-      "potato-russet"
-    ],
-    "diet_compatibility": [
-      "lowfodmap"
-    ],
-    "frequency": 112,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 350,
-    "contains": [
-      "pork"
-    ],
-    "cuisine": "American",
-    "notes": "Sliced potatoes baked with crisp bacon and a blanket of melted aged cheese."
   },
   {
     "id": "corpus-loaded-carbonara",
@@ -16824,7 +15747,9 @@
     ],
     "serving_grams": 320,
     "contains": [
-      "pork"
+      "pork",
+      "meat",
+      "gluten"
     ],
     "cuisine": "Italian-American",
     "notes": "A heavy carbonara loaded with extra bacon, cheese, milk, and leafy greens."
@@ -16848,7 +15773,6 @@
       "black-pepper",
       "whole-milk",
       "salt-table",
-      "soy-sauce",
       "potato-russet",
       "white-sugar"
     ],
@@ -16883,7 +15807,7 @@
       "whole-milk",
       "garlic",
       "chicken-breast",
-      "garlic-salt",
+      "salt-table",
       "potato-russet"
     ],
     "diet_compatibility": [
@@ -16946,8 +15870,7 @@
       "black-pepper",
       "cucumber",
       "beef-shank",
-      "salt-table",
-      "soy-sauce"
+      "salt-table"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -16982,9 +15905,9 @@
       "egg-whole",
       "cake-flour",
       "walnut",
-      "walnut-oil",
+      "olive-oil",
       "salt-table",
-      "date-syrup"
+      "white-sugar"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -17012,7 +15935,7 @@
       "garlic",
       "ground-beef-80-20",
       "white-pasta",
-      "soy-sauce"
+      "marinara-sauce"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -17131,7 +16054,7 @@
       "parsley",
       "butter",
       "lemon",
-      "garlic-salt",
+      "salt-table",
       "olive-oil",
       "tomato",
       "wine-white"
@@ -17206,7 +16129,6 @@
     "example_ingredients": [
       "cream-cheese",
       "chicken-breast",
-      "soy-sauce",
       "feta"
     ],
     "diet_compatibility": [
@@ -17252,37 +16174,11 @@
     "notes": "Yogurt seasoned with warm spices and a drizzle of melted butter or ghee."
   },
   {
-    "id": "corpus-bean-apple-salad-3",
-    "name": "Bean and apple salad",
-    "ingredient_categories": [
-      "Legumes",
-      "Sugar & sweeteners",
-      "Temperate fruits"
-    ],
-    "example_ingredients": [
-      "pinto-bean",
-      "white-sugar",
-      "apple"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 109,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 220,
-    "notes": "Cooked beans tossed with diced apple and a sweet vinaigrette."
-  },
-  {
     "id": "corpus-apple-creamy-pasta-bake",
     "name": "Apple creamy pasta bake",
     "ingredient_categories": [
       "Cream & butter",
       "Eggs",
-      "Extracts & essences",
       "Ground spices",
       "Milk",
       "Refined grains",
@@ -17323,8 +16219,7 @@
     "example_ingredients": [
       "gouda-aged",
       "cabbage-green",
-      "green-beans",
-      "soy-sauce"
+      "green-beans"
     ],
     "diet_compatibility": [
       "keto",
@@ -17425,7 +16320,10 @@
       "lunch"
     ],
     "serving_grams": 280,
-    "notes": "Day-old rice stir-fried with diced apple and scrambled egg — an unusual sweet-savory bowl."
+    "notes": "Day-old rice stir-fried with diced apple and scrambled egg — an unusual sweet-savory bowl.",
+    "contains": [
+      "soy"
+    ]
   },
   {
     "id": "corpus-beef-cheese-bake",
@@ -17441,8 +16339,7 @@
       "cheddar",
       "cream-cheese",
       "onion",
-      "ground-beef-80-20",
-      "soy-sauce"
+      "ground-beef-80-20"
     ],
     "diet_compatibility": [
       "keto",
@@ -17476,7 +16373,7 @@
     "diet_compatibility": [
       "lowfodmap"
     ],
-    "frequency": 108,
+    "frequency": 220,
     "source": "corpus",
     "tags": [
       "dinner",
@@ -17484,9 +16381,11 @@
     ],
     "serving_grams": 350,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
-    "notes": "Potato slices baked with bacon and aged cheese until the top bronzes."
+    "notes": "Potato slices baked with bacon and aged cheese until the top bronzes.",
+    "cuisine": "American"
   },
   {
     "id": "corpus-date-nut-granola",
@@ -17506,7 +16405,7 @@
       "vanilla-extract",
       "margarine-stick",
       "pine-nut",
-      "date-syrup",
+      "white-sugar",
       "granola",
       "oats-rolled"
     ],
@@ -17517,7 +16416,10 @@
       "breakfast"
     ],
     "serving_grams": 60,
-    "notes": "Oats baked with chopped dates, nuts, and a touch of butter and sweetener."
+    "notes": "Oats baked with chopped dates, nuts, and a touch of butter and sweetener.",
+    "contains": [
+      "dairy"
+    ]
   },
   {
     "id": "corpus-beer-battered-chicken",
@@ -17557,7 +16459,8 @@
     "cuisine": "British",
     "notes": "Chicken pieces dipped in a yeasty beer-based batter and fried crisp.",
     "contains": [
-      "alcohol"
+      "alcohol",
+      "eggs"
     ]
   },
   {
@@ -17662,7 +16565,7 @@
     "example_ingredients": [
       "baking-powder",
       "butter",
-      "oat-flour",
+      "all-purpose-flour",
       "whole-milk",
       "salt-table",
       "oats-rolled"
@@ -17719,8 +16622,7 @@
       "romano-cheese",
       "pecorino-romano",
       "ricotta",
-      "white-pasta",
-      "soy-sauce"
+      "white-pasta"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -17756,7 +16658,7 @@
       "egg-whole",
       "all-purpose-flour",
       "walnut",
-      "walnut-oil",
+      "olive-oil",
       "salt-table",
       "white-sugar",
       "apple"
@@ -17862,38 +16764,6 @@
     "notes": "Cold milk blended or stirred with crushed strawberries and a touch of sugar."
   },
   {
-    "id": "corpus-mac-cheese",
-    "name": "Mac and cheese",
-    "ingredient_categories": [
-      "Refined grains",
-      "Aged cheese",
-      "Milk",
-      "Cream & butter",
-      "Salt & seasonings",
-      "Peppers & nightshades"
-    ],
-    "example_ingredients": [
-      "macaroni",
-      "cheddar",
-      "whole-milk",
-      "butter",
-      "salt-table",
-      "tomato"
-    ],
-    "diet_compatibility": [
-      "mediterranean"
-    ],
-    "frequency": 105,
-    "source": "corpus",
-    "tags": [
-      "dinner",
-      "lunch"
-    ],
-    "serving_grams": 280,
-    "cuisine": "American",
-    "notes": "Elbow macaroni in a cheddar-bechamel sauce — the diner-comfort classic."
-  },
-  {
     "id": "corpus-loaded-green-sandwich",
     "name": "Loaded green sandwich",
     "ingredient_categories": [
@@ -17913,7 +16783,6 @@
       "cabbage-green",
       "green-beans",
       "bacon",
-      "soy-sauce",
       "sesame-seed"
     ],
     "diet_compatibility": [
@@ -17926,7 +16795,11 @@
       "lunch"
     ],
     "serving_grams": 230,
-    "notes": "A sub-style sandwich layered with cured meat, aged cheese, greens, and a creamy sauce."
+    "notes": "A sub-style sandwich layered with cured meat, aged cheese, greens, and a creamy sauce.",
+    "contains": [
+      "pork",
+      "meat"
+    ]
   },
   {
     "id": "corpus-beef-cheese-sandwich-2",
@@ -17942,10 +16815,9 @@
     "example_ingredients": [
       "gouda-aged",
       "white-bread",
-      "beef-tallow",
+      "butter",
       "onion",
-      "beef-shank",
-      "soy-sauce"
+      "beef-shank"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -18029,8 +16901,7 @@
     "example_ingredients": [
       "cheddar",
       "white-bread",
-      "cream-cheese",
-      "soy-sauce"
+      "cream-cheese"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -18135,8 +17006,7 @@
     ],
     "example_ingredients": [
       "cream-cheese",
-      "beef-shank",
-      "soy-sauce"
+      "beef-shank"
     ],
     "diet_compatibility": [
       "keto",
@@ -18198,8 +17068,7 @@
       "cheddar",
       "cream-cheese",
       "pine-nut",
-      "onion",
-      "soy-sauce"
+      "onion"
     ],
     "diet_compatibility": [
       "keto",
@@ -18261,8 +17130,7 @@
       "white-bread",
       "broccoli",
       "egg-whole",
-      "onion",
-      "soy-sauce"
+      "onion"
     ],
     "diet_compatibility": [
       "mediterranean",
@@ -18329,7 +17197,7 @@
       "cake-flour",
       "pine-nut",
       "salt-table",
-      "date-syrup",
+      "white-sugar",
       "wheat-germ"
     ],
     "diet_compatibility": [
@@ -18348,14 +17216,13 @@
     "name": "Potato pastry",
     "ingredient_categories": [
       "Cream & butter",
-      "Extracts & essences",
       "Flours",
       "Starchy vegetables",
       "Sugar & sweeteners"
     ],
     "example_ingredients": [
-      "duck-fat",
-      "potato-starch",
+      "butter",
+      "all-purpose-flour",
       "potato-russet",
       "white-sugar"
     ],
@@ -18428,7 +17295,6 @@
       "salmon",
       "onion",
       "salt-table",
-      "soy-sauce",
       "apple"
     ],
     "diet_compatibility": [
@@ -18489,7 +17355,7 @@
       "date-medjool",
       "egg-whole",
       "pine-nut",
-      "date-syrup",
+      "white-sugar",
       "granola"
     ],
     "diet_compatibility": [
@@ -18625,7 +17491,8 @@
     ],
     "serving_grams": 230,
     "contains": [
-      "pork"
+      "pork",
+      "meat"
     ],
     "cuisine": "Italian-American",
     "notes": "Cured ham and aged cheese on a long sub roll with lettuce and onion."
@@ -18715,7 +17582,7 @@
       "beef-jerky",
       "ground-beef-80-20",
       "lasagna-noodle",
-      "soy-sauce"
+      "marinara-sauce"
     ],
     "diet_compatibility": [
       "lowfodmap"
@@ -18838,7 +17705,6 @@
       "cream-cheese",
       "margarine-stick",
       "almond",
-      "baking-mix",
       "white-sugar"
     ],
     "diet_compatibility": [],
@@ -18904,7 +17770,6 @@
       "baking-powder",
       "raisin",
       "egg-whole",
-      "oat-flour",
       "black-pepper",
       "whole-milk",
       "olive-oil",
@@ -18922,7 +17787,10 @@
       "lunch"
     ],
     "serving_grams": 80,
-    "notes": "A whole-grain loaf with rolled oats and raisins in the dough."
+    "notes": "A whole-grain loaf with rolled oats and raisins in the dough.",
+    "contains": [
+      "gluten"
+    ]
   },
   {
     "id": "corpus-berry-dried-fruit-mix",
@@ -19009,7 +17877,7 @@
       "whole-milk",
       "pecan",
       "salt-table",
-      "date-syrup"
+      "white-sugar"
     ],
     "diet_compatibility": [
       "mediterranean"
@@ -19038,7 +17906,7 @@
       "all-purpose-flour",
       "gouda-aged",
       "butter",
-      "onion-salt",
+      "salt-table",
       "margarine-stick",
       "onion-powder"
     ],
@@ -19109,7 +17977,10 @@
     ],
     "serving_grams": 70,
     "cuisine": "Italian",
-    "notes": "Toasted bread rounds topped with chopped nuts and a drizzle of butter or oil."
+    "notes": "Toasted bread rounds topped with chopped nuts and a drizzle of butter or oil.",
+    "contains": [
+      "dairy"
+    ]
   },
   {
     "id": "corpus-sweet-potato-cake",
@@ -19129,13 +18000,13 @@
     "example_ingredients": [
       "egg-whole",
       "sweet-potato",
-      "coconut-sugar",
+      "white-sugar",
       "cake-flour",
       "paprika",
       "vanilla-extract",
       "baking-powder",
       "salt-table",
-      "coconut-oil",
+      "olive-oil",
       "coconut-cream"
     ],
     "diet_compatibility": [
@@ -19147,7 +18018,10 @@
       "dessert"
     ],
     "serving_grams": 140,
-    "notes": "A spiced butter cake made with mashed sweet potato — similar to a carrot cake variant."
+    "notes": "A spiced butter cake made with mashed sweet potato — similar to a carrot cake variant.",
+    "contains": [
+      "dairy"
+    ]
   },
   {
     "id": "corpus-grilled-cheese",

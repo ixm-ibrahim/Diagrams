@@ -28,12 +28,131 @@
  *   - Clicking a parent: if checked → uncheck all descendants;
  *                        if unchecked or indeterminate → check all descendants.
  *     (Matches native HTML checkbox behavior on click.)
+ *
+ * What unchecking means depends on the level, and the help line at the top
+ * of the section says so:
+ *   - Ingredients: the unchecked food is hidden.
+ *   - Categories:  a group is hidden once all its foods are unchecked. With
+ *                  most foods unchecked the two switches
+ *                  (state.ingredientFilterMatch / ...Scope) add conditions
+ *                  on the categories a group holds; with a few unchecked
+ *                  they do not act, since nearly every category still has
+ *                  a checked food and AND would hide every group.
+ *   - Meals:       every meal that lists an unchecked food is hidden. With
+ *                  most foods unchecked the list is read the other way
+ *                  round ("what can I make with these"): a meal is shown
+ *                  when it uses the foods still checked, refined by the two
+ *                  switches.
+ * Which of the two Meals readings applies is decided by
+ * ingredientFilterIntent in core/filters.js. A "Right now: …" line under
+ * the switches spells out what is in force, because nothing else on screen
+ * shows that the same tree has flipped its meaning, or that a switch set in
+ * one view is still acting in another.
  */
 
-import { excludeIds, includeIds } from '../core/filters.js';
+/* The rules are read through the module namespace so that this panel still
+ * loads if one of them is ever absent: the "Right now" line is then left
+ * out and the tree works as it always did. A named import would stop the
+ * whole app from starting over one status line. */
+import * as filterRules from '../core/filters.js';
 import { createRailSection } from './left-rail.js';
 import { FOOD_GROUPS } from '../data/schema.js';
+import { matchesQuery, searchItems } from '../core/text-match.js';
 import { escapeHtml, escapeAttr, cssEscape } from '../util/dom.js';
+
+const { excludeIds, includeIds } = filterRules;
+
+/* Levels at which the filter pipeline reads the two switches. The row is
+ * shown at exactly these: a switch that does nothing has no place on
+ * screen, and one that still acts must not be out of sight, or a choice
+ * made in Meals view would go on shaping the Categories view unseen. */
+const SWITCH_LEVELS = ['category', 'meal'];
+
+/* The switches test different things at the two levels, so their hover
+ * text and spoken names differ too. */
+const SWITCH_TEXT = {
+  meal: {
+    scopeName: 'Meals that use other foods as well',
+    scopeTitle: 'Used when most foods are unchecked. Allowed: a meal may also use foods that are '
+      + 'not checked. Not allowed: a meal may use only checked foods.',
+    matchName: 'How checked foods combine',
+    matchTitle: 'Used when most foods are unchecked. OR: a meal needs at least one checked food. '
+      + 'AND: it needs every checked food.',
+  },
+  category: {
+    scopeName: 'Dots that hold a category with no checked food',
+    scopeTitle: 'Used when most foods are unchecked. Allowed: a dot stays while any food in it '
+      + 'is checked. Not allowed: a dot is hidden as soon as one of its categories has no checked '
+      + 'food. This only matters for a dot that holds several categories, such as a food group.',
+    matchName: 'How the categories of the checked foods combine',
+    matchTitle: 'Used when most foods are unchecked. OR: no extra condition. AND: a dot must hold '
+      + 'every category that still has a checked food. A dot that is one category cannot hold '
+      + 'two, so AND only suits dots that hold several categories, such as food groups.',
+  },
+};
+
+/* What happens to meals once nothing at all is checked depends on how the
+ * rule treats an empty selection, so the rule is asked instead of restated:
+ * true when a meal that lists a food still passes. */
+function emptySelectionShowsMeals(match, scope) {
+  const passes = filterRules.mealPassesIngredientFilter;
+  if (typeof passes !== 'function') return false;
+  const probe = 'any-food';
+  return passes([probe], {
+    intent: 'have', checked: new Set(), unchecked: new Set([probe]), match, scope,
+  }) === true;
+}
+
+/* The sentence for the reading in force at Meals level.
+ *   intent — 'avoid' (few foods unchecked) or 'have' (most unchecked)
+ *   match / scope — the two switches; they only act on 'have'. */
+function mealReadingText(intent, { checked, unchecked, match, scope }) {
+  const foods = (n) => `${n} ${n === 1 ? 'food' : 'foods'}`;
+  if (intent === 'avoid') {
+    return unchecked === 1
+      ? 'Right now: meals that list the unchecked food are hidden.'
+      : `Right now: meals that list any of the ${foods(unchecked)} you unchecked are hidden.`;
+  }
+  if (checked === 0) {
+    return emptySelectionShowsMeals(match, scope)
+      ? 'Right now: no food is checked, so there is nothing to require and every meal is shown.'
+      : 'Right now: no food is checked, so no meal can match.';
+  }
+  const noOthers = scope === 'all';
+  if (match === 'all') {
+    return `Right now: a meal is shown when it uses ${checked === 1 ? 'the checked food' : `all ${checked} checked foods`}`
+      + (noOthers ? ' and nothing else.' : '.');
+  }
+  return noOthers
+    ? `Right now: a meal is shown when it uses nothing but checked foods (${checked} checked).`
+    : `Right now: a meal is shown when it uses ${checked === 1 ? 'the checked food' : `at least one of the ${checked} checked foods`}.`;
+}
+
+/* The sentence for the switches in force at Categories level, or '' when
+ * neither adds anything. `withChecked` is the number of categories that
+ * still have a checked food. With only a few foods unchecked (the 'avoid'
+ * reading) the switches do not act at this level, as the pipeline in
+ * main.js decides. */
+function groupReadingText({ intent, withChecked, match, scope }) {
+  if (withChecked === 0) return 'Right now: no food is checked, so every dot is hidden.';
+  if (intent === 'avoid') {
+    return match === 'all' || scope === 'all'
+      ? 'Right now: a dot is hidden once every food in it is unchecked. The switches act only '
+        + 'once most foods are unchecked.'
+      : '';
+  }
+  const parts = [];
+  if (match === 'all') {
+    parts.push(withChecked === 1
+      ? 'AND keeps only a dot that holds the one category with a checked food'
+      : `AND keeps only a dot that holds all ${withChecked} categories with a checked food `
+        + '(a single category cannot; a food group might)');
+  }
+  if (scope === 'all') {
+    parts.push('a dot is hidden when one of its categories has no checked food');
+  }
+  return parts.length > 0 ? `Right now: ${parts.join(', and ')}.` : '';
+}
 
 function buildTree(ingredients) {
   const byGroup = new Map(FOOD_GROUPS.map(name => [name, new Map()]));
@@ -43,10 +162,9 @@ function buildTree(ingredients) {
     if (!group.has(ing.category)) group.set(ing.category, []);
     group.get(ing.category).push(ing);
   }
-  // Phase 13.5: alphabetical at every level (top food_groups, mid
-  // categories, leaf ingredients) so users can scan by name. FOOD_GROUPS'
-  // declaration order isn't alphabetical because the constant is also
-  // used elsewhere where semantic grouping matters; we sort at render.
+  // Alphabetical at every level (food groups, categories, ingredients) so
+  // the tree can be scanned by name. FOOD_GROUPS itself is declared in a
+  // semantic order that other code relies on, so the sort happens here.
   return [...FOOD_GROUPS]
     .sort((a, b) => a.localeCompare(b))
     .map(name => ({
@@ -70,13 +188,14 @@ export function mountIngredientFilter(host, { state, ingredients }) {
   const { root: section, body } = createRailSection({
     title: 'Filter by ingredient',
     id: 'section-ingredient',
-    tooltip: 'A 3-level tree (food group → category → ingredient). Uncheck individual items to remove them from the map and the table.',
+    tooltip: 'Uncheck a food to hide it. In Meals view every meal that lists it is hidden too. If you uncheck most foods the list works the other way round: meals are shown when they use the foods still checked.',
   });
   host.appendChild(section);
 
   const root = body;
   root.classList.add('ingredient-filter');
   root.innerHTML = `
+    <p class="filter-help ingredient-filter-help muted"></p>
     <div class="ingredient-filter-controls">
       <input type="search" class="input ingredient-filter-search"
              placeholder="Search ingredients…"
@@ -88,33 +207,32 @@ export function mountIngredientFilter(host, { state, ingredients }) {
     </div>
     <div class="filter-modes-row">
       <div class="filter-mode-pair">
-        <span class="filter-mode-label muted">Allow extras:</span>
-        <div class="filter-scope-toggle seg-group" role="group"
-             aria-label="ANY (extras allowed) vs ALL (only the selected ingredients)"
-             title="ANY — meals can contain other ingredients too. ALL — meals must contain ONLY the selected ingredients (no extras).">
-          <button type="button" class="seg-btn seg-btn-sm" data-scope="any">ANY</button>
-          <button type="button" class="seg-btn seg-btn-sm" data-scope="all">ALL</button>
+        <span class="filter-mode-label muted">Other foods:</span>
+        <div class="filter-scope-toggle seg-group" role="group">
+          <button type="button" class="seg-btn seg-btn-sm" data-scope="any">allowed</button>
+          <button type="button" class="seg-btn seg-btn-sm" data-scope="all">not allowed</button>
         </div>
       </div>
       <div class="filter-mode-pair">
         <span class="filter-mode-label muted">Combine:</span>
-        <div class="filter-match-toggle seg-group" role="group"
-             aria-label="OR (at least one) vs AND (every one)"
-             title="OR — at least one checked ingredient must be present. AND — every checked ingredient must be present.">
+        <div class="filter-match-toggle seg-group" role="group">
           <button type="button" class="seg-btn seg-btn-sm" data-match="any">OR</button>
           <button type="button" class="seg-btn seg-btn-sm" data-match="all">AND</button>
         </div>
       </div>
     </div>
+    <p class="filter-help ingredient-filter-reading" aria-live="polite" hidden></p>
     <div class="ingredient-filter-collapse-all" hidden>
       <button class="btn-link ingredient-collapse-all-btn" type="button"
               title="Collapse every expanded food group and category">
         <span aria-hidden="true">⌃</span> Collapse all
       </button>
     </div>
-    <div class="ingredient-filter-tree" role="tree"></div>
+    <div class="ingredient-filter-tree" role="group" aria-label="Ingredients by food group and category"></div>
   `;
 
+  const helpEl      = root.querySelector('.ingredient-filter-help');
+  const readingEl   = root.querySelector('.ingredient-filter-reading');
   const searchInput = root.querySelector('.ingredient-filter-search');
   const countEl     = root.querySelector('.ingredient-filter-count');
   const bulkBtn     = root.querySelector('.ingredient-filter-bulk');
@@ -125,30 +243,41 @@ export function mountIngredientFilter(host, { state, ingredients }) {
   const collapseAllBar = root.querySelector('.ingredient-filter-collapse-all');
   const collapseAllBtn = root.querySelector('.ingredient-collapse-all-btn');
 
-  /* Batch 4 (item 9): at Ingredients view each item IS itself, so AND
-   * and ANY/ALL collapse — hide the toggle row to avoid offering a
-   * choice that doesn't actually change anything. Toggles stay visible
-   * at Categories + Meals view where multiple ingredients can compose
-   * an aggregate. */
-  function applyViewLevelVisibility() {
-    const level = state.get('viewLevel') || 'individual';
-    if (modesRow) modesRow.hidden = level === 'individual';
-  }
-  state.subscribe(s => s.viewLevel, applyViewLevelVisibility);
-  applyViewLevelVisibility();
+  const HELP_BY_LEVEL = {
+    individual: 'Uncheck a food to hide it.',
+    category: 'At this level a dot is a group of foods (a category or a food group). '
+      + 'It is hidden once every food in it is unchecked. If you uncheck most foods, the two '
+      + 'switches below can also ask which categories a dot holds.',
+    meal: 'Uncheck a food to hide it and every meal that lists it. If you uncheck most foods, '
+      + 'the list works the other way round: a meal is shown when it uses the foods still '
+      + 'checked, and the two switches below say how strictly.',
+  };
 
-  /* Phase 40 round 9: TWO independent toggles per section.
-   *   match (AND/OR): how multiple selections combine — within-section logic
-   *   scope (ANY/ALL): whether items can carry extras beyond the selection
-   * State stays per-filter so each section is independently configurable. */
+  function applyViewLevel() {
+    const level = state.get('viewLevel') || 'individual';
+    modesRow.hidden = !SWITCH_LEVELS.includes(level);
+    helpEl.textContent = HELP_BY_LEVEL[level] || HELP_BY_LEVEL.individual;
+    const text = SWITCH_TEXT[level] || SWITCH_TEXT.meal;
+    scopeGroup.setAttribute('aria-label', text.scopeName);
+    scopeGroup.title = text.scopeTitle;
+    matchGroup.setAttribute('aria-label', text.matchName);
+    matchGroup.title = text.matchTitle;
+  }
+  state.subscribe(s => s.viewLevel, applyViewLevel);
+  applyViewLevel();
+
   function refreshToggles() {
     const matchCur = state.get('ingredientFilterMatch') || 'any';
     matchGroup.querySelectorAll('[data-match]').forEach(btn => {
-      btn.classList.toggle('is-active', btn.dataset.match === matchCur);
+      const on = btn.dataset.match === matchCur;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', String(on));
     });
     const scopeCur = state.get('ingredientFilterScope') || 'any';
     scopeGroup.querySelectorAll('[data-scope]').forEach(btn => {
-      btn.classList.toggle('is-active', btn.dataset.scope === scopeCur);
+      const on = btn.dataset.scope === scopeCur;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', String(on));
     });
   }
   matchGroup.addEventListener('click', (ev) => {
@@ -165,9 +294,58 @@ export function mountIngredientFilter(host, { state, ingredients }) {
   state.subscribe(s => s.ingredientFilterScope, refreshToggles);
   refreshToggles();
 
-  /* Phase 40 round 3: smart Check-all / Uncheck-all toggle. Label flips
-   * with majority state: shows "Uncheck all" when ≥half are checked,
-   * "Check all" otherwise. */
+  const knownIds = new Set(ingredients.map(f => f.id));
+
+  /* Say what the tree and the switches amount to right now, and mark the
+   * switches idle while they have nothing to act on. The counts follow the
+   * pipeline: at both levels an unchecked id that is no longer in the data
+   * is ignored. */
+  function refreshReading() {
+    const level = state.get('viewLevel') || 'individual';
+    const excludedIds = (state.get('ingredientFilter') || {}).excludedIds;
+    const listed = Array.isArray(excludedIds) ? excludedIds : [];
+    const match = state.get('ingredientFilterMatch') || 'any';
+    const scope = state.get('ingredientFilterScope') || 'any';
+    let text = '';
+    let idle = false;
+
+    if (level === 'meal') {
+      const intentOf = filterRules.ingredientFilterIntent;
+      const unchecked = listed.filter(id => knownIds.has(id)).length;
+      const intent = typeof intentOf === 'function' ? intentOf(unchecked, totalLeaves) : null;
+      idle = intent === 'avoid';
+      if (intent !== null && unchecked > 0) {
+        text = mealReadingText(intent, {
+          checked: Math.max(0, totalLeaves - unchecked), unchecked, match, scope,
+        });
+      }
+    } else if (level === 'category') {
+      const excluded = new Set(listed.filter(id => knownIds.has(id)));
+      const withChecked = new Set();
+      for (const f of ingredients) {
+        if (!excluded.has(f.id) && f.category) withChecked.add(f.category);
+      }
+      const intentOf = filterRules.ingredientFilterIntent;
+      const intent = typeof intentOf === 'function' ? intentOf(excluded.size, totalLeaves) : 'have';
+      idle = excluded.size === 0 || withChecked.size === 0 || intent === 'avoid';
+      if (excluded.size > 0) text = groupReadingText({ intent, withChecked: withChecked.size, match, scope });
+    }
+
+    modesRow.classList.toggle('is-idle', idle);
+    // The line is a live region; rewriting the same sentence would have it
+    // read out again on every unrelated change.
+    if (readingEl.textContent !== text) readingEl.textContent = text;
+    readingEl.hidden = text === '';
+  }
+  state.subscribe(s => s.ingredientFilter, refreshReading);
+  state.subscribe(s => s.viewLevel, refreshReading);
+  state.subscribe(s => s.ingredientFilterMatch, refreshReading);
+  state.subscribe(s => s.ingredientFilterScope, refreshReading);
+  refreshReading();
+
+  /* One bulk button whose label follows the majority: "Uncheck all" while
+   * at least half the foods are checked, "Check all" otherwise. Unchecking
+   * everything is the first step of "what can I make with these". */
   function refreshBulkLabel() {
     const filter = state.get('ingredientFilter') || { excludedIds: [] };
     const excluded = (filter.excludedIds || []).length;
@@ -196,7 +374,8 @@ export function mountIngredientFilter(host, { state, ingredients }) {
     return `
       <div class="filter-group" data-group="${escapeAttr(group.name)}">
         <div class="filter-row filter-row-group">
-          <button class="filter-disclose" type="button" aria-expanded="true">
+          <button class="filter-disclose" type="button" aria-expanded="true"
+                  aria-label="${escapeAttr(group.name)}: categories">
             <span aria-hidden="true">▾</span>
           </button>
           <label class="filter-check">
@@ -209,7 +388,8 @@ export function mountIngredientFilter(host, { state, ingredients }) {
           ${group.categories.map((cat, ci) => `
             <div class="filter-category" data-category="${escapeAttr(cat.name)}">
               <div class="filter-row filter-row-category">
-                <button class="filter-disclose" type="button" aria-expanded="false">
+                <button class="filter-disclose" type="button" aria-expanded="false"
+                        aria-label="${escapeAttr(cat.name)}: ingredients">
                   <span aria-hidden="true">▸</span>
                 </button>
                 <label class="filter-check">
@@ -359,7 +539,6 @@ export function mountIngredientFilter(host, { state, ingredients }) {
   function refreshCheckboxes() {
     const filter = state.get('ingredientFilter');
     const excluded = new Set(filter?.excludedIds || []);
-    let visible = 0;
     let active = 0;
 
     for (const groupNode of nodes) {
@@ -404,35 +583,47 @@ export function mountIngredientFilter(host, { state, ingredients }) {
       }
     }
 
-    // Search-visibility count is recomputed in applySearch.
-    visible = totalLeaves;
     countEl.dataset.activeCount = String(active);
     countEl.dataset.totalCount = String(totalLeaves);
     updateCountText();
   }
 
+  /* The count answers "how much of the list is still checked", which is
+   * what decides the filter. While a search is typed it reports how many
+   * rows the search found instead, since that is what the box is doing. */
   function updateCountText() {
-    const v = Number(countEl.dataset.visibleCount ?? totalLeaves);
-    countEl.textContent = `${v} of ${totalLeaves} visible`;
+    const checked = Number(countEl.dataset.activeCount ?? totalLeaves);
+    const found = Number(countEl.dataset.visibleCount ?? totalLeaves);
+    countEl.textContent = searchInput.value.trim()
+      ? `${found} found`
+      : `${checked} of ${totalLeaves} checked`;
   }
 
   // --- Search ---
 
+  /* Foods are found with the app's own matcher, the one the header search
+   * and the meal pickers use, so the other names a food carries in the data
+   * ("minced turkey", "coriander" for cilantro) find it here too. A query
+   * word may also sit inside a longer word ("berry" finds Strawberry), by
+   * that matcher's rule. */
   function applySearch(q) {
-    const query = q.trim().toLowerCase();
+    const query = q.trim();
+    const found = query
+      ? new Set(searchItems(ingredients, query, { limit: 0 }).map(hit => hit.item.id))
+      : null;
+    const nameMatches = (name) => matchesQuery(name, query, { insideWords: true });
     let visibleLeaves = 0;
 
     for (const groupNode of nodes) {
       let groupAnyVisible = false;
+      const groupMatchesSelf = !!query && nameMatches(groupNode.group.name);
 
       for (const catNode of groupNode.categories) {
         let catAnyVisible = false;
-        const catMatchesSelf = !query || catNode.category.name.toLowerCase().includes(query);
+        const catMatchesSelf = !query || groupMatchesSelf || nameMatches(catNode.category.name);
 
         for (const leafNode of catNode.leaves) {
-          const matchesSelf = !query || leafNode.ingredient.name.toLowerCase().includes(query);
-          const visible = !query || matchesSelf || catMatchesSelf
-                                  || groupNode.group.name.toLowerCase().includes(query);
+          const visible = !query || catMatchesSelf || found.has(leafNode.ingredient.id);
           leafNode.el.hidden = !visible;
           if (visible) { catAnyVisible = true; visibleLeaves++; }
         }

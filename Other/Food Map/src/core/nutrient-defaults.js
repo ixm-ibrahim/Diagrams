@@ -1,38 +1,40 @@
 /* Default axis-constraint windows per nutrient and per unit.
  *
- * Phase 13.5 round 5 set the per-100g envelopes so quartile tick labels
- * read as round numbers and the dataset max stays inside the cube.
- * Phase 40 round 13 added the per-serving envelopes: multi-category
- * meals scale by ~3.5× from 100g→serving, so the per-100g envelopes
- * would push them off the cube; the serving values are picked to
- * comfortably hold typical meals without crowding ingredients.
+ * The per-100g envelopes are round numbers, so quartile tick labels read
+ * as round numbers. The per-serving envelopes are separate because a meal
+ * serving is several times 100 g, so the per-100g envelopes would push
+ * meals off the cube; the serving values hold typical meals without
+ * crowding ingredients.
  *
  * `defaultConstraintFor(nutrient, ranges)` returns the per-100g window
  * widened by the dataset's own min/max where the preset is narrower.
- * `defaultConstraintForServing(nutrient, ranges)` does NOT widen by
- * dataset min/max — the per-100g envelope is unit-incompatible with
- * per-serving values (a tester reported this bug). The fallback only
- * fires when a nutrient has no preset configured.
+ * `defaultConstraintForServing(nutrient, ranges)` does NOT widen:
+ * `ranges` holds per-100g values, which mean nothing against a
+ * per-serving window. The dataset range is used only for a nutrient
+ * that has no preset.
  */
 
 export const AXIS_CONSTRAINT_DEFAULTS = {
   calories:      { min: 0, max: 1000  }, // dataset max 902
   carbs:         { min: 0, max: 100   }, // dataset max 100
+  net_carbs:     { min: 0, max: 100   }, // derived: carbs − fiber − non-impact carbs
   protein:       { min: 0, max: 110   }, // ingredients max 86; meals can reach ~107 (cheeseburger soup)
   fiber:         { min: 0, max: 100   }, // dataset max 78
   fat:           { min: 0, max: 100   }, // dataset max 100
   sodium:        { min: 0, max: 40000 }, // dataset max 38758 (salt-table after Phase 15)
   sugar:         { min: 0, max: 100   }, // dataset max 100
   saturated_fat: { min: 0, max: 100   }, // dataset max 82.5
-  // Batch 5: iron range covers ordinary foods (0–10 mg) plus high
-  // outliers — dried herbs/spices reach 50-90 mg/100g and cocoa solids
-  // ~12 mg. 100 keeps the cube readable while still containing those.
+  // Ordinary foods hold 0–10 mg; dried herbs and spices reach 40–124 mg
+  // (dried thyme is the maximum). 100 keeps the cube readable, and
+  // defaultConstraintFor widens it to the dataset maximum, so the herbs
+  // stay inside.
   iron:          { min: 0, max: 100   },
 };
 
 export const AXIS_CONSTRAINT_DEFAULTS_SERVING = {
   calories:      { min: 0, max: 2000  },
   carbs:         { min: 0, max: 200   },
+  net_carbs:     { min: 0, max: 200   },
   protein:       { min: 0, max: 110   }, // ingredients max 86; meals can reach ~107 (cheeseburger soup)
   fiber:         { min: 0, max: 50    },
   fat:           { min: 0, max: 100   },

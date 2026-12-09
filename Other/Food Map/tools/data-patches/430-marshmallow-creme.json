@@ -1,0 +1,57 @@
+{
+  "id": "430-marshmallow-creme",
+  "description": "Adds marshmallow creme (USDA SR Legacy 169664, Toppings, marshmallow cream), which is made with egg white and no gelatin, so the five corpus meals made with creme or fluff can list it in place of marshmallow (patch 640) and stop being hidden under Halal and Vegetarian for gelatin they do not contain.",
+  "ingredients": {
+    "add": [
+      {
+        "id": "marshmallow-creme",
+        "name": "Marshmallow creme",
+        "category": "Candy & desserts",
+        "subcategory": "Confectionery",
+        "food_group": "Sweets",
+        "contains": [
+          "eggs"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "fudge",
+          "fruit dip",
+          "whoopie pie filling"
+        ],
+        "calories": 322,
+        "carbs": 79,
+        "protein": 0.8,
+        "fiber": 0.1,
+        "fat": 0.3,
+        "sodium": 80,
+        "sugar": 46.8,
+        "saturated_fat": 0.056,
+        "notes": "As sold (jarred spread). Corn syrup and sugar whipped with egg white; it holds no gelatin, unlike a marshmallow (Marshmallow Fluff label: corn syrup, sugar, egg white, artificial flavor).",
+        "tags": [
+          "dessert"
+        ],
+        "serving_grams": 40,
+        "iron": 0.22,
+        "aliases": [
+          "marshmallow fluff",
+          "marshmallow cream"
+        ],
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169664
+        }
+      }
+    ]
+  },
+  "micronutrients": {
+    "marshmallow-creme": {
+      "potassium": 5,
+      "magnesium": 2,
+      "fdc_id": 169664
+    }
+  }
+}

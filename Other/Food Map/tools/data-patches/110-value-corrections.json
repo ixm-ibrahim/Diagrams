@@ -1,0 +1,613 @@
+{
+  "id": "110-value-corrections",
+  "description": "Ingredient rows that held values for the wrong state, species or source record now carry one record's values with its id; four rows with impossible macros are fixed from stated labels; rows found outside tolerance in a wider check against USDA are corrected.",
+  "ingredients": {
+    "set": {
+      "tuna": {
+        "calories": 130,
+        "carbs": 0,
+        "protein": 29.2,
+        "fiber": 0,
+        "fat": 0.59,
+        "sodium": 54,
+        "sugar": 0,
+        "saturated_fat": 0.205,
+        "notes": "Cooked (dry heat). Yellowfin is very lean; bluefin has about ten times the fat.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172006
+        }
+      },
+      "coconut-milk-canned": {
+        "calories": 197,
+        "carbs": 2.81,
+        "protein": 2.02,
+        "fiber": 0,
+        "fat": 21.3,
+        "sodium": 13,
+        "sugar": 2.81,
+        "saturated_fat": 18.9,
+        "notes": "Canned, full-fat, as sold. USDA lists no fiber or sugars for it, so fiber is shown as 0 and all the carbohydrate as sugars (brand labels show about 1.3 g). Much richer than carton coconut milk.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170173
+        }
+      },
+      "turmeric-fresh": {
+        "notes": "Values are for ground dried turmeric: USDA has no record for the fresh root, which is mostly water (fresh ginger, a close relative, is 80 kcal and 18 g carbohydrate per 100 g). Brighter than dried.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172231
+        }
+      },
+      "sage": {
+        "notes": "Values are for dried ground sage: USDA has no record for the fresh leaf, which is mostly water. Fresh leaves are bigger and softer.",
+        "form": "dried",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170935
+        }
+      },
+      "tarragon": {
+        "notes": "Values are for dried tarragon: USDA has no record for the fresh herb, which is mostly water. Fresh has a delicate anise note.",
+        "form": "dried",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170937
+        }
+      },
+      "summer-savory": {
+        "notes": "Values are for dried ground savory: USDA has no record for the fresh herb. Pepper-thyme cousin; bean dishes.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170936
+        }
+      },
+      "nori": {
+        "calories": 35,
+        "carbs": 5.11,
+        "protein": 5.81,
+        "fiber": 0.3,
+        "fat": 0.28,
+        "sodium": 48,
+        "sugar": 0.49,
+        "saturated_fat": 0.061,
+        "notes": "Values are for fresh (raw, wet) laver, the only form USDA lists. Dried sheets are several times as concentrated: labels give about 10 kcal, 1 g protein and 1 g carbohydrate, nearly all fiber, per 2.5 g sheet.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168458
+        }
+      },
+      "gim": {
+        "calories": 35,
+        "carbs": 5.11,
+        "protein": 5.81,
+        "fiber": 0.3,
+        "fat": 0.28,
+        "sodium": 48,
+        "sugar": 0.49,
+        "saturated_fat": 0.061,
+        "notes": "Korean roasted seaweed sheets. Values are for fresh (raw, wet) laver, the only form USDA lists; dried sheets are several times as concentrated (labels: about 10 kcal and 1 g protein per 2.5 g sheet).",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168458
+        }
+      },
+      "kombu": {
+        "calories": 43,
+        "carbs": 9.57,
+        "protein": 1.68,
+        "fiber": 1.3,
+        "fat": 0.56,
+        "sodium": 233,
+        "sugar": 0.6,
+        "saturated_fat": 0.247,
+        "notes": "Values are for fresh (raw, wet) kelp, the only form USDA lists; dried kombu is several times as concentrated. Base of Japanese stocks.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168457
+        }
+      },
+      "baking-chocolate-unsweetened": {
+        "calories": 642,
+        "carbs": 28.4,
+        "protein": 14.3,
+        "fiber": 16.6,
+        "fat": 52.3,
+        "sodium": 24,
+        "sugar": 0.91,
+        "saturated_fat": 32.3,
+        "notes": "100% cacao for baking, as sold.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 167568
+        }
+      },
+      "oysters": {
+        "calories": 163,
+        "carbs": 9.9,
+        "protein": 18.9,
+        "fiber": 0,
+        "fat": 4.6,
+        "sodium": 212,
+        "sugar": 0,
+        "saturated_fat": 1.02,
+        "notes": "Cooked (moist heat), Pacific oyster. Eastern oysters are leaner: about 100 kcal and 5.5 g carbohydrate per 100 g cooked. Mineral-rich.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174250
+        }
+      },
+      "tempeh": {
+        "calories": 192,
+        "carbs": 7.64,
+        "protein": 20.3,
+        "fiber": 0,
+        "fat": 10.8,
+        "sodium": 9,
+        "saturated_fat": 2.54,
+        "notes": "Fermented soybean cake, as sold. USDA lists no fiber for tempeh, so net carbs here equal total carbs; brand labels show more carbohydrate and fiber (about 12 to 14 g and 4 to 7 g per 100 g) with a similar net figure.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174272
+        }
+      },
+      "kale": {
+        "calories": 35,
+        "carbs": 4.42,
+        "protein": 2.92,
+        "fiber": 4.1,
+        "fat": 1.49,
+        "sodium": 53,
+        "sugar": 0.99,
+        "saturated_fat": 0.178,
+        "notes": "Raw. Dense, hardy leafy green.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168421
+        }
+      },
+      "swiss": {
+        "calories": 393,
+        "carbs": 1.44,
+        "protein": 27,
+        "fiber": 0,
+        "fat": 31,
+        "sodium": 187,
+        "sugar": 0,
+        "saturated_fat": 18.2,
+        "notes": "Mild, nutty aged cheese, as sold.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171251
+        }
+      },
+      "pork-belly": {
+        "calories": 404,
+        "carbs": 0,
+        "protein": 26.6,
+        "fiber": 0,
+        "fat": 32.2,
+        "sodium": 448,
+        "sugar": 0,
+        "saturated_fat": 11.7,
+        "notes": "Cooked and salted, as eaten (USDA survey figure, built from roasted rib meat and fat). Raw belly runs 385 to 518 kcal and 36 to 53 g fat per 100 g. The cut bacon is cured from.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 2705901
+        }
+      },
+      "frog-legs": {
+        "calories": 73,
+        "carbs": 0,
+        "protein": 16.4,
+        "fiber": 0,
+        "fat": 0.3,
+        "sodium": 58,
+        "sugar": 0,
+        "saturated_fat": 0.076,
+        "notes": "Raw. USDA has no plain cooked record (its only cooked entry is breaded and fried). Texture and flavor close to chicken.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168148
+        }
+      },
+      "beef-tongue": {
+        "calories": 284,
+        "carbs": 0,
+        "protein": 19.3,
+        "fiber": 0,
+        "fat": 22.3,
+        "sodium": 65,
+        "sugar": 0,
+        "saturated_fat": 8.12,
+        "notes": "Cooked (simmered), then peeled. Tender and fatty.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170598
+        }
+      },
+      "ricotta": {
+        "calories": 150,
+        "carbs": 7.27,
+        "protein": 7.54,
+        "fiber": 0,
+        "fat": 10.2,
+        "sodium": 110,
+        "sugar": 0.27,
+        "saturated_fat": 6.42,
+        "notes": "Whole-milk ricotta, as sold. Carbohydrate varies by brand (USDA's figure is by difference; its measured sugars are only 0.3 g), so check the label.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170851
+        }
+      },
+      "chicken-thigh-skinless": {
+        "calories": 179,
+        "carbs": 0,
+        "protein": 24.8,
+        "fiber": 0,
+        "fat": 8.15,
+        "sodium": 106,
+        "sugar": 0,
+        "saturated_fat": 2.31,
+        "notes": "Cooked (roasted), meat only. Richer flavor than breast; more fat. Hard to overcook.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172388
+        }
+      },
+      "cheddar": {
+        "calories": 403,
+        "carbs": 3.37,
+        "protein": 22.9,
+        "fiber": 0,
+        "fat": 33.3,
+        "sodium": 653,
+        "sugar": 0.48,
+        "saturated_fat": 18.9,
+        "notes": "Aged hard cheese, as sold. Carbohydrate is USDA's by-difference figure (its newer analysis gives 2.4 g); labels list 0 or 1 g per 28 g.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173414
+        }
+      },
+      "shredded-cheddar": {
+        "calories": 403,
+        "carbs": 3.37,
+        "protein": 22.9,
+        "fiber": 0,
+        "fat": 33.3,
+        "sodium": 653,
+        "sugar": 0.48,
+        "saturated_fat": 18.9,
+        "notes": "Pre-grated cheddar, as sold. Values are USDA's cheddar record (it has none for shredded); bags list 1 or 2 g carbohydrate per 28 g, a little more than block cheddar, from the anti-caking powder.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173414
+        }
+      },
+      "cheese-curds": {
+        "calories": 403,
+        "carbs": 3.37,
+        "protein": 22.9,
+        "fiber": 0,
+        "fat": 33.3,
+        "sodium": 653,
+        "sugar": 0.48,
+        "saturated_fat": 18.9,
+        "notes": "Squeaky fresh cheddar curds, as sold; poutine staple. Values are USDA's cheddar record (it has none for curds).",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173414
+        }
+      },
+      "canned-tuna-water": {
+        "calories": 86,
+        "carbs": 0,
+        "protein": 19.4,
+        "fiber": 0,
+        "fat": 0.96,
+        "sodium": 247,
+        "sugar": 0,
+        "saturated_fat": 0.211,
+        "notes": "Light tuna canned in water, drained. The lean default.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173709
+        }
+      },
+      "chestnut": {
+        "calories": 245,
+        "carbs": 53,
+        "protein": 3.17,
+        "fiber": 5.1,
+        "fat": 2.2,
+        "sodium": 2,
+        "sugar": 10.6,
+        "saturated_fat": 0.414,
+        "notes": "Roasted (European chestnut). Starchy nut, more like a tuber than other nuts.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170190
+        }
+      },
+      "salmon": {
+        "calories": 206,
+        "carbs": 0,
+        "protein": 22.1,
+        "fiber": 0,
+        "fat": 12.4,
+        "sodium": 61,
+        "sugar": 0,
+        "saturated_fat": 2.4,
+        "notes": "Cooked (dry heat), farmed Atlantic. Fatty fish, omega-3 rich.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 175168
+        }
+      },
+      "parmesan": {
+        "calories": 392,
+        "carbs": 3.22,
+        "protein": 35.8,
+        "fiber": 0,
+        "fat": 25,
+        "sodium": 1180,
+        "sugar": 0.11,
+        "saturated_fat": 14.8,
+        "notes": "Hard aged cheese (block), as sold. High protein, very salty. Pre-grated shaker parmesan is a different product with far more carbohydrate (about 12 to 14 g per 100 g).",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170848
+        }
+      },
+      "almond-flour": {
+        "notes": "Blanched ground almond, as sold. Values are typical brand-label figures; USDA's analysis is lower in carbohydrate: 16.2 g carbs, 9.3 g fiber, 26.2 g protein and 50.2 g fat per 100 g (FDC 2261420).",
+        "source": {
+          "db": "label",
+          "note": "typical US label, e.g. Bob's Red Mill Super-Fine Almond Flour (FDC branded record 2671897), 28 g serving: 160 kcal, 14 g fat, 6 g carbohydrate, 3 g fiber, 6 g protein"
+        }
+      },
+      "coconut-flour": {
+        "notes": "Dried defatted coconut meat ground fine, as sold. Values are typical brand-label figures; USDA's analysis: 58.9 g carbs, 34.2 g fiber, 16.1 g protein and 15.3 g fat per 100 g (FDC 2515382).",
+        "source": {
+          "db": "label",
+          "note": "typical of US brand labels; carbohydrate and fiber match a 14 g serving of 9 g carbohydrate and 5 g fiber (e.g. Bob's Red Mill Organic Coconut Flour, FDC branded record 2671888); the other figures are not traced to one product"
+        }
+      },
+      "cacao-nibs": {
+        "calories": 643,
+        "carbs": 28.6,
+        "protein": 14.3,
+        "fiber": 21.4,
+        "fat": 50,
+        "sodium": 0,
+        "sugar": 0,
+        "saturated_fat": 32.1,
+        "notes": "Crushed roasted cacao bean, as sold. Bitter, no added sugar. Brand-label values; labels vary (about 27 to 37 g carbohydrate and 18 to 30 g fiber per 100 g).",
+        "source": {
+          "db": "label",
+          "note": "Wildly Organic Fermented Cacao Nibs (FDC branded record 2629364), 28 g serving: 180 kcal, 14 g fat, 9 g saturated fat, 8 g carbohydrate, 6 g fiber, 0 g sugars, 4 g protein, 0 mg sodium"
+        }
+      },
+      "nduja": {
+        "calories": 531,
+        "carbs": 7.3,
+        "protein": 9.2,
+        "fiber": 0,
+        "fat": 51.7,
+        "sodium": 1192,
+        "sugar": 0.7,
+        "saturated_fat": 22.4,
+        "notes": "Spreadable spicy Calabrian pork salume, as sold. Brand-label values; labels range from about 1 to 10 g carbohydrate per 100 g, so check yours.",
+        "source": {
+          "db": "label",
+          "note": "Tesco Finest 'Nduja 70 g (barcode 5059512725166), label per 100 g: 531 kcal, 51.7 g fat, 22.4 g saturates, 7.3 g carbohydrate, 0.7 g sugars, 0 g fiber, 9.2 g protein, 2.98 g salt (1192 mg sodium); as transcribed on Open Food Facts"
+        }
+      },
+      "olive-castelvetrano": {
+        "calories": 136,
+        "carbs": 1.2,
+        "protein": 1,
+        "fiber": 1.2,
+        "fat": 14,
+        "sodium": 900,
+        "sugar": 0,
+        "saturated_fat": 1,
+        "notes": "Mild buttery green Sicilian olive in brine, pitted. Brand-label values; other brands list 13 to 23 g fat per 100 g.",
+        "source": {
+          "db": "label",
+          "note": "Partanna Pitted Castelvetrano Green Olives (FDC branded record 2665641), label per 100 g: 136 kcal, 14 g fat, 1 g saturated fat, 1.2 g carbohydrate, 1.2 g fiber, 0 g sugars, 1 g protein, 900 mg sodium"
+        }
+      },
+      "sacha-inchi-seeds": {
+        "calories": 700,
+        "carbs": 10,
+        "protein": 30,
+        "fiber": 10,
+        "fat": 50,
+        "sodium": 0,
+        "sugar": 0,
+        "saturated_fat": 4,
+        "notes": "Peruvian Amazonian seed, as sold; high omega-3. Brand-label values from a 10 g serving, so each figure is rounded; other labels show 570 to 680 kcal and 11 to 18 g carbohydrate, all of it fiber.",
+        "source": {
+          "db": "label",
+          "note": "Organic Traditions Sacha Inchi Seeds (FDC branded record 1902566), 10 g serving: 70 kcal, 5 g fat, 0.4 g saturated fat, 1 g carbohydrate, 1 g fiber, 0 g sugars, 3 g protein, 0 mg sodium"
+        }
+      },
+      "chevre": {
+        "calories": 264,
+        "carbs": 0,
+        "protein": 18.5,
+        "fiber": 0,
+        "fat": 21.1,
+        "sodium": 459,
+        "sugar": 0,
+        "saturated_fat": 14.6,
+        "notes": "Soft fresh goat cheese log, as sold.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173435
+        }
+      },
+      "shredded-mozzarella": {
+        "calories": 304,
+        "carbs": 8.06,
+        "protein": 23.6,
+        "fiber": 0,
+        "fat": 19.7,
+        "sodium": 682,
+        "sugar": 2.24,
+        "saturated_fat": 11.5,
+        "notes": "Pre-grated low-moisture part-skim mozzarella, as sold. The carbohydrate figure includes the anti-caking powder in the bag (block mozzarella is 2.5 to 5.6 g); labels list 1 or 2 g per 28 g, so check yours.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170900
+        }
+      },
+      "italian-sausage": {
+        "calories": 324,
+        "carbs": 1.86,
+        "protein": 18.4,
+        "fiber": 0,
+        "fat": 26.4,
+        "sodium": 801,
+        "sugar": 1.42,
+        "saturated_fat": 9.03,
+        "notes": "Cooked (pan-fried), mild. Sweet or hot pork sausage with fennel.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174586
+        }
+      },
+      "breakfast-sausage": {
+        "calories": 325,
+        "carbs": 1.42,
+        "protein": 18.5,
+        "fiber": 0,
+        "fat": 27.2,
+        "sodium": 814,
+        "sugar": 1.09,
+        "saturated_fat": 8.83,
+        "notes": "Cooked (pan-fried). Pork sausage seasoned with sage and pepper.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174578
+        }
+      },
+      "deli-turkey": {
+        "calories": 106,
+        "carbs": 2.2,
+        "protein": 14.8,
+        "fiber": 0,
+        "fat": 3.77,
+        "sodium": 898,
+        "sugar": 0.91,
+        "saturated_fat": 0.906,
+        "notes": "Sliced prepackaged turkey breast, as sold. Lean processed turkey; watch sodium.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172941
+        }
+      },
+      "caesar-dressing": {
+        "calories": 542,
+        "carbs": 3.3,
+        "protein": 2.17,
+        "fiber": 0.5,
+        "fat": 57.8,
+        "sodium": 1210,
+        "sugar": 2.81,
+        "saturated_fat": 8.79,
+        "notes": "Regular bottled Caesar, as sold. Garlic, anchovy, Parmesan, lemon, oil.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169055
+        }
+      },
+      "artichoke": {
+        "calories": 53,
+        "carbs": 12,
+        "protein": 2.89,
+        "fiber": 5.7,
+        "fat": 0.34,
+        "sodium": 60,
+        "sugar": 0.99,
+        "saturated_fat": 0.079,
+        "notes": "Cooked (boiled, drained, no salt). Edible flower bud.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168386
+        }
+      },
+      "gruyere": {
+        "calories": 413,
+        "carbs": 0.36,
+        "protein": 29.8,
+        "fiber": 0,
+        "fat": 32.3,
+        "sodium": 714,
+        "sugar": 0.36,
+        "saturated_fat": 18.9,
+        "notes": "Swiss alpine cheese, as sold; nutty and excellent melter.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 171242
+        }
+      },
+      "hot-sauce-tabasco": {
+        "calories": 12,
+        "carbs": 0.8,
+        "protein": 1.29,
+        "fiber": 0.6,
+        "fat": 0.76,
+        "sodium": 633,
+        "sugar": 0.13,
+        "saturated_fat": 0.106,
+        "notes": "Vinegar-tabasco pepper hot sauce, as sold. Far less salty than Louisiana-style sauces.",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174528
+        }
+      },
+      "hot-sauce-louisiana": {
+        "calories": 11,
+        "carbs": 1.75,
+        "protein": 0.51,
+        "fiber": 0.3,
+        "fat": 0.37,
+        "sodium": 2640,
+        "sugar": 1.26,
+        "saturated_fat": 0.052,
+        "notes": "Cayenne-vinegar Louisiana style, as sold. Salty: about 130 mg sodium per teaspoon (5 g).",
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174527
+        }
+      }
+    },
+    "tags_add": {
+      "oysters": [
+        "high-protein"
+      ],
+      "pork-belly": [
+        "high-protein"
+      ],
+      "canned-tuna-water": [
+        "low-cal"
+      ],
+      "gruyere": [
+        "high-sodium"
+      ]
+    },
+    "tags_remove": {
+      "tempeh": [
+        "high-fiber"
+      ],
+      "beef-tongue": [
+        "high-protein"
+      ]
+    }
+  }
+}

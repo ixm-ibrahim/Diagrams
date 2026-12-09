@@ -1,5 +1,8 @@
 /* Layout — minimal reset, app shell grid, responsive rail behavior.
- * Single breakpoint at 768px (mobile <= 768 < desktop), matching the plan.
+ * Single breakpoint at 1150px (phone layout <= 1150 < desktop). Narrower than
+ * that, two docked 320 px side panels leave the map a strip and the header
+ * wraps to four rows or more, so tablets, half-screen windows and phones on
+ * their side get the phone layout.
  * Mobile: rails are full-bleed overlays / bottom sheets (off-screen by default).
  * Desktop: rails are fixed-width side panels flanking the canvas.
  */
@@ -98,7 +101,7 @@ input, select, textarea {
  * The header is normally pointer-events:none (so canvas gestures pass
  * through the transparent gaps); on mobile we make it auto so a horizontal
  * swipe anywhere on the bar scrolls it instead of leaking to the canvas. */
-@media (max-width: 768px) {
+@media (max-width: 1150px) {
   .app-title {
     font-size: var(--font-size-lg);
     flex: 0 0 auto;
@@ -201,6 +204,23 @@ input, select, textarea {
 
 .canvas-container[hidden] { display: none; }
 
+.scene-unavailable {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  color: var(--color-text);
+  text-align: center;
+}
+.scene-unavailable p {
+  margin: 0;
+  max-width: 40em;
+}
+
 .table-container {
   grid-area: canvas;
   position: relative;
@@ -271,7 +291,7 @@ input, select, textarea {
 .rail-scrim[hidden] {
   display: none;
 }
-@media (min-width: 769px) {
+@media (min-width: 1151px) {
   /* Docked rails on desktop never use the scrim. */
   .rail-scrim { display: none !important; }
 }
@@ -293,6 +313,42 @@ input, select, textarea {
 
 .rail-right.is-open {
   transform: translateY(0);
+}
+
+/* --- Corner panels: never taller than the room under the header --- */
+/* The Color guide and the Axes panel hang from the bottom of the window. In a
+ * short window (a phone on its side, a small or zoomed laptop window) their
+ * top row, which holds the only close control, would sit above the screen
+ * or under the header. --app-header-h is the header's live height, published
+ * by legend.js; the panels scroll inside instead, and the title row stays. */
+.legend:not(.legend-collapsed),
+.axis-controls:not(.is-collapsed) {
+  max-height: calc(100vh - var(--app-header-h, var(--header-height)) - 2 * var(--space-3));
+  max-height: calc(100dvh - var(--app-header-h, var(--header-height)) - 2 * var(--space-3)
+                   - env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.legend:not(.legend-collapsed) .legend-header,
+.axis-controls:not(.is-collapsed) .axis-controls-header {
+  position: sticky;
+  top: calc(-1 * var(--space-3));
+  z-index: 1;
+  margin-top: calc(-1 * var(--space-3));
+  padding-top: var(--space-3);
+  background: var(--color-surface);
+}
+/* On a phone the close control is the Hide bar at the foot of the panel; it
+ * stays in view while the rest scrolls. */
+.legend:not(.legend-collapsed) .legend-collapse-foot,
+.axis-controls:not(.is-collapsed) .axis-controls-collapse-foot {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+}
+/* Its rows keep their height and the panel scrolls, rather than squash. */
+.axis-controls:not(.is-collapsed) > * {
+  flex-shrink: 0;
 }
 
 /* --- Legend (corner overlay) --- */
@@ -357,7 +413,7 @@ input, select, textarea {
   /* Collapsed pill: just the "Axes" button, no width constraint. */
   width: auto;
 }
-@media (min-width: 769px) {
+@media (min-width: 1151px) {
   /* When the right rail is open, sit beside it like the legend does
    * — but still to the left of the legend. */
   .axis-controls {
@@ -397,7 +453,7 @@ input, select, textarea {
   max-width: none;
 }
 
-@media (min-width: 769px) {
+@media (min-width: 1151px) {
   /* Dock to the right of the left rail (mirroring how the legend docks
    * to the left of the right rail). */
   .active-filters {
@@ -419,6 +475,12 @@ input, select, textarea {
 .active-filters {
   transition: opacity 0.12s ease-out;
 }
+@media (prefers-reduced-motion: reduce) {
+  .legend,
+  .active-filters {
+    transition: none;
+  }
+}
 body:has(.table-view tbody tr:hover) .legend,
 body:has(.table-view tbody tr:hover) .active-filters {
   opacity: 0.15;
@@ -433,7 +495,7 @@ body:has(.table-view tbody tr:hover) .active-filters {
  * width, which on a ~360px screen pushes its left edge off-screen. Pin
  * all three corner overlays to the viewport edge and cap their widths so
  * nothing overflows horizontally on a phone. */
-@media (max-width: 768px) {
+@media (max-width: 1150px) {
   .legend {
     width: min(220px, calc(100vw - 2 * var(--space-3)));
   }
@@ -499,7 +561,7 @@ body:has(.table-view tbody tr:hover) .active-filters {
 
 /* --- Desktop overrides --- */
 
-@media (min-width: 769px) {
+@media (min-width: 1151px) {
   .app-main {
     grid-template-columns: var(--left-rail-w) 1fr var(--right-rail-w);
     grid-template-areas: "left canvas right";
@@ -621,7 +683,7 @@ body:has(.table-view tbody tr:hover) .active-filters {
  * docked grid columns (position: relative) and these fixed-position
  * overrides never apply.
  */
-@media (max-width: 768px) {
+@media (max-width: 1150px) {
   /* The header grew by env(safe-area-inset-top) (see the .app-header rule
    * above), so the drawer and table must start below the taller header. */
   .rail-left {
@@ -674,7 +736,7 @@ body:has(.table-view tbody tr:hover) .active-filters {
 .header-scroll-cue {
   display: none;
 }
-@media (max-width: 768px) {
+@media (max-width: 1150px) {
   .header-scroll-cue:not([hidden]) {
     display: flex;
     position: fixed;

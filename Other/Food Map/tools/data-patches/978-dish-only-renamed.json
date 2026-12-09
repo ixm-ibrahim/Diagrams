@@ -1,0 +1,302 @@
+{
+  "id": "978-dish-only-renamed",
+  "description": "Owner's third ruling: eight entries that were named with their side (Injera with doro wat, Fufu and palm-nut stew, Ugali with sukuma wiki, Bangers and mash, Meatloaf with mashed potato) are named for the dish and lose the side; each meal's notes say so.",
+  "meals": {
+    "set": {
+      "injera-doro-wat": {
+        "name": "Doro wat",
+        "notes": "Chicken and hard-boiled egg in a deep berbere stew, eaten with torn pieces of tangy, spongy injera. Numbers are for the dish alone, without the injera."
+      },
+      "injera-misir-wat": {
+        "name": "Misir wat",
+        "notes": "Red split lentils simmered with berbere into a glossy stew, scooped with torn rounds of sour injera. Numbers are for the dish alone, without the injera."
+      },
+      "injera-alicha": {
+        "name": "Alicha",
+        "notes": "A mild yellow Ethiopian stew of vegetables or chicken seasoned with turmeric and ginger, eaten with injera. Numbers are for the dish alone, without the injera."
+      },
+      "injera-tibs": {
+        "name": "Beef tibs",
+        "notes": "Sautéed cubes of beef seasoned in berbere spice, served on spongy teff flatbread. Numbers are for the dish alone, without the injera."
+      },
+      "fufu-and-stew": {
+        "name": "Palm-nut stew",
+        "notes": "A rich palm-nut or groundnut stew with goat or fish, eaten with a smooth, stretchy ball of fufu torn by hand. Numbers are for the dish alone, without the fufu."
+      },
+      "ugali-sukuma-wiki": {
+        "name": "Sukuma wiki",
+        "notes": "Sautéed greens with onion and tomato, eaten with pinches of ugali, a firm cornmeal porridge. Numbers are for the dish alone, without the ugali."
+      },
+      "bangers-and-mash": {
+        "name": "Bangers with onion gravy",
+        "notes": "Plump pork sausages smothered with rich onion gravy, served over creamy mashed potatoes — pub comfort. Numbers are for the dish alone, without the mashed potatoes."
+      },
+      "meatloaf-mashed-potato": {
+        "name": "Meatloaf with gravy",
+        "notes": "A thick slab of glazed meatloaf with gravy, served beside a soft mound of mashed potatoes — diner comfort. Numbers are for the dish alone, without the mashed potatoes."
+      }
+    },
+    "recipes": {
+      "injera-doro-wat": {
+        "ingredients": [
+          {
+            "ingredientId": "chicken-thigh-skinless",
+            "grams": 110
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 90
+          },
+          {
+            "ingredientId": "egg-whole",
+            "grams": 50
+          },
+          {
+            "ingredientId": "water",
+            "grams": 40
+          },
+          {
+            "ingredientId": "niter-kibbeh",
+            "grams": 15
+          },
+          {
+            "ingredientId": "berbere",
+            "grams": 8
+          },
+          {
+            "ingredientId": "tomato-paste",
+            "grams": 5
+          },
+          {
+            "ingredientId": "garlic",
+            "grams": 4
+          },
+          {
+            "ingredientId": "ginger-fresh",
+            "grams": 4
+          }
+        ],
+        "servings": 1
+      },
+      "injera-misir-wat": {
+        "ingredients": [
+          {
+            "ingredientId": "lentils-red",
+            "grams": 200
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 60
+          },
+          {
+            "ingredientId": "water",
+            "grams": 30
+          },
+          {
+            "ingredientId": "olive-oil",
+            "grams": 12
+          },
+          {
+            "ingredientId": "berbere",
+            "grams": 8
+          },
+          {
+            "ingredientId": "tomato-paste",
+            "grams": 8
+          },
+          {
+            "ingredientId": "garlic",
+            "grams": 4
+          },
+          {
+            "ingredientId": "ginger-fresh",
+            "grams": 3
+          }
+        ],
+        "servings": 1
+      },
+      "injera-alicha": {
+        "ingredients": [
+          {
+            "ingredientId": "cabbage-green",
+            "grams": 100
+          },
+          {
+            "ingredientId": "potato-yukon",
+            "grams": 80
+          },
+          {
+            "ingredientId": "carrot",
+            "grams": 40
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 40
+          },
+          {
+            "ingredientId": "niter-kibbeh",
+            "grams": 12
+          },
+          {
+            "ingredientId": "ginger-fresh",
+            "grams": 4
+          },
+          {
+            "ingredientId": "garlic",
+            "grams": 3
+          },
+          {
+            "ingredientId": "turmeric-ground",
+            "grams": 1.5
+          }
+        ],
+        "servings": 1
+      },
+      "injera-tibs": {
+        "ingredients": [
+          {
+            "ingredientId": "beef-sirloin",
+            "grams": 130
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 50
+          },
+          {
+            "ingredientId": "tomato",
+            "grams": 30
+          },
+          {
+            "ingredientId": "jalapeno",
+            "grams": 10
+          },
+          {
+            "ingredientId": "garlic",
+            "grams": 4
+          },
+          {
+            "ingredientId": "niter-kibbeh",
+            "grams": 12
+          },
+          {
+            "ingredientId": "berbere",
+            "grams": 4
+          },
+          {
+            "ingredientId": "rosemary",
+            "grams": 1
+          }
+        ],
+        "servings": 1
+      },
+      "fufu-and-stew": {
+        "ingredients": [
+          {
+            "ingredientId": "goat",
+            "grams": 100
+          },
+          {
+            "ingredientId": "palm-oil",
+            "grams": 18
+          },
+          {
+            "ingredientId": "tomato",
+            "grams": 60
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 30
+          },
+          {
+            "ingredientId": "tomato-paste",
+            "grams": 8
+          },
+          {
+            "ingredientId": "scotch-bonnet",
+            "grams": 3
+          }
+        ],
+        "servings": 1
+      },
+      "ugali-sukuma-wiki": {
+        "ingredients": [
+          {
+            "ingredientId": "collard-greens",
+            "grams": 120
+          },
+          {
+            "ingredientId": "tomato",
+            "grams": 50
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 30
+          },
+          {
+            "ingredientId": "sunflower-oil",
+            "grams": 10
+          },
+          {
+            "ingredientId": "garlic",
+            "grams": 2
+          }
+        ],
+        "servings": 1
+      },
+      "bangers-and-mash": {
+        "ingredients": [
+          {
+            "ingredientId": "sausage",
+            "grams": 130
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 50
+          },
+          {
+            "ingredientId": "gravy-brown",
+            "grams": 80
+          },
+          {
+            "ingredientId": "butter",
+            "grams": 4
+          }
+        ],
+        "servings": 1
+      },
+      "meatloaf-mashed-potato": {
+        "ingredients": [
+          {
+            "ingredientId": "ground-beef-80-20",
+            "grams": 110
+          },
+          {
+            "ingredientId": "bread-crumbs",
+            "grams": 14
+          },
+          {
+            "ingredientId": "egg-whole",
+            "grams": 12
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 18
+          },
+          {
+            "ingredientId": "whole-milk",
+            "grams": 15
+          },
+          {
+            "ingredientId": "ketchup",
+            "grams": 20
+          },
+          {
+            "ingredientId": "gravy-brown",
+            "grams": 50
+          }
+        ],
+        "servings": 1
+      }
+    }
+  }
+}

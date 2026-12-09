@@ -1,0 +1,886 @@
+{
+  "id": "976-dish-only-other-sides",
+  "description": "The same rule for the other starch sides: potatoes, fries, mash, noodles, spaghetti, polenta and dumplings served next to the dish are taken out of 22 recipes, and each meal's notes say so.",
+  "meals": {
+    "set": {
+      "schnitzel": {
+        "notes": "A pounded-thin veal cutlet breaded and pan-fried to a crackling golden coat, served with lemon wedges and a side of potato salad. Numbers are for the dish alone, without the potato salad."
+      },
+      "currywurst": {
+        "notes": "Sliced grilled bratwurst doused in a tangy curry-spiced tomato sauce, dusted with curry powder, served with fries or a roll. Numbers are for the dish alone, without the fries or roll."
+      },
+      "goulash": {
+        "notes": "A paprika-stained Hungarian stew of beef and onions simmered slowly until the meat surrenders, served with bread or buttered noodles. Numbers are for the dish alone, without the buttered noodles or bread."
+      },
+      "swedish-meatballs": {
+        "notes": "Small tender pork-and-beef meatballs blanketed in a silky cream gravy, served with lingonberry jam and mashed potatoes. Numbers are for the dish alone, without the mashed potatoes (the lingonberry jam is counted)."
+      },
+      "aji-de-gallina": {
+        "notes": "Shredded chicken in a creamy aji-amarillo-and-walnut sauce, served over potato slices with olives and a hard-boiled egg. Numbers are for the dish alone, without the potato slices it is served over."
+      },
+      "anticuchos": {
+        "notes": "Skewers of marinated grilled beef heart, charred over coals and served with potato and a green aji sauce. Numbers are for the dish alone, without the potato."
+      },
+      "kotlet-schabowy": {
+        "notes": "Breaded fried pork cutlet, served with mashed potatoes and cucumber-dill salad. Numbers are for the dish alone, without the mashed potatoes."
+      },
+      "chicken-paprikash": {
+        "notes": "Chicken simmered in a sweet-paprika and sour-cream sauce, served over egg noodles. Numbers are for the dish alone, without the egg noodles."
+      },
+      "beef-stroganoff-russian": {
+        "notes": "Tender beef and mushrooms in a sour-cream sauce, served over egg noodles or rice. Numbers are for the dish alone, without the egg noodles or rice."
+      },
+      "kottbullar-with-lingonberry": {
+        "notes": "Swedish meatballs in a cream gravy with mashed potato and lingonberry jam. Numbers are for the dish alone, without the mashed potato (the lingonberry jam is counted)."
+      },
+      "sauerkraut-and-wurst": {
+        "notes": "Slow-braised sauerkraut with bratwurst and seared potatoes. Numbers are for the dish alone, without the seared potatoes."
+      },
+      "pulpo-a-la-gallega": {
+        "notes": "Boiled octopus over sliced potatoes, dusted with smoked paprika and sea salt. Numbers are for the dish alone, without the sliced potatoes it is served over."
+      },
+      "schweinshaxe": {
+        "notes": "Bavarian roasted pork knuckle with crackling crust, served with sauerkraut and a dumpling. Numbers are for the dish alone, without the potato dumpling."
+      },
+      "smazeny-syr": {
+        "notes": "Czech fried cheese — slab of Edam-style cheese breaded and pan-fried, served with fries and tartar sauce. Numbers are for the dish alone, without the fries."
+      },
+      "sarmale-romanian": {
+        "notes": "Romanian sauerkraut-leaf rolls with pork and rice, simmered for hours and served with mămăligă and sour cream. Numbers are for the dish alone, without the mămăligă."
+      },
+      "aji-amarillo-chicken": {
+        "notes": "Peruvian rotisserie chicken marinated in aji amarillo, soy, and cumin — served with ají verde and fries. Numbers are for the dish alone, without the fries."
+      },
+      "confit-de-canard": {
+        "notes": "Gascon duck legs cured in salt then slow-cooked in their own fat, served with pommes sarladaises. Numbers are for the dish alone, without the pommes sarladaises."
+      },
+      "chicken-parm-2": {
+        "notes": "Breaded chicken cutlet smothered in red sauce and mozzarella, baked and served over spaghetti. Numbers are for the dish alone, without the spaghetti."
+      },
+      "frikadeller-danish": {
+        "notes": "Danish pan-fried pork-and-veal meatballs with red cabbage and boiled potatoes. Numbers are for the dish alone, without the boiled potatoes (the sweet red cabbage is counted)."
+      },
+      "svickova-na-smetane": {
+        "notes": "Czech beef sirloin in a velvety root-vegetable cream sauce, served with bread dumplings and cranberry. Numbers are for the dish alone, without the bread dumplings."
+      },
+      "ceviche-peruvian": {
+        "notes": "Diced raw fish cured briefly in lime juice with chile and red onion, served with sweet potato and toasted corn. Numbers are for the dish alone, without the sweet potato and corn."
+      },
+      "ceviche-mixto": {
+        "notes": "Peruvian seafood ceviche with fish, octopus, and shrimp 'cooked' in lime juice, served with sweet potato and choclo. Numbers are for the dish alone, without the sweet potato and corn."
+      }
+    },
+    "recipes": {
+      "schnitzel": {
+        "ingredients": [
+          {
+            "ingredientId": "veal-cutlet",
+            "grams": 130
+          },
+          {
+            "ingredientId": "all-purpose-flour",
+            "grams": 8
+          },
+          {
+            "ingredientId": "egg-whole",
+            "grams": 12
+          },
+          {
+            "ingredientId": "bread-crumbs",
+            "grams": 22
+          },
+          {
+            "ingredientId": "butter",
+            "grams": 8
+          },
+          {
+            "ingredientId": "canola-oil",
+            "grams": 6
+          },
+          {
+            "ingredientId": "lemon-juice",
+            "grams": 5
+          }
+        ],
+        "servings": 1
+      },
+      "currywurst": {
+        "ingredients": [
+          {
+            "ingredientId": "bratwurst",
+            "grams": 130
+          },
+          {
+            "ingredientId": "ketchup",
+            "grams": 50
+          },
+          {
+            "ingredientId": "curry-powder",
+            "grams": 3
+          },
+          {
+            "ingredientId": "canola-oil",
+            "grams": 3
+          }
+        ],
+        "servings": 1
+      },
+      "goulash": {
+        "ingredients": [
+          {
+            "ingredientId": "beef-chuck-roast",
+            "grams": 130
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 60
+          },
+          {
+            "ingredientId": "paprika",
+            "grams": 4
+          },
+          {
+            "ingredientId": "bell-pepper-green",
+            "grams": 25
+          },
+          {
+            "ingredientId": "tomato",
+            "grams": 25
+          },
+          {
+            "ingredientId": "garlic",
+            "grams": 3
+          },
+          {
+            "ingredientId": "caraway-seed",
+            "grams": 0.5
+          },
+          {
+            "ingredientId": "sunflower-oil",
+            "grams": 8
+          },
+          {
+            "ingredientId": "beef-broth",
+            "grams": 80
+          },
+          {
+            "ingredientId": "salt-table",
+            "grams": 1.5
+          }
+        ],
+        "servings": 1
+      },
+      "swedish-meatballs": {
+        "ingredients": [
+          {
+            "ingredientId": "ground-pork",
+            "grams": 55
+          },
+          {
+            "ingredientId": "ground-beef-80-20",
+            "grams": 55
+          },
+          {
+            "ingredientId": "bread-crumbs",
+            "grams": 10
+          },
+          {
+            "ingredientId": "whole-milk",
+            "grams": 15
+          },
+          {
+            "ingredientId": "egg-whole",
+            "grams": 8
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 15
+          },
+          {
+            "ingredientId": "butter",
+            "grams": 11
+          },
+          {
+            "ingredientId": "heavy-cream",
+            "grams": 30
+          },
+          {
+            "ingredientId": "beef-broth",
+            "grams": 60
+          },
+          {
+            "ingredientId": "all-purpose-flour",
+            "grams": 5
+          },
+          {
+            "ingredientId": "lingonberry-jam",
+            "grams": 20
+          }
+        ],
+        "servings": 1
+      },
+      "aji-de-gallina": {
+        "ingredients": [
+          {
+            "ingredientId": "chicken-breast",
+            "grams": 110
+          },
+          {
+            "ingredientId": "evaporated-milk",
+            "grams": 60
+          },
+          {
+            "ingredientId": "chicken-broth",
+            "grams": 50
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 30
+          },
+          {
+            "ingredientId": "white-bread",
+            "grams": 25
+          },
+          {
+            "ingredientId": "egg-whole",
+            "grams": 25
+          },
+          {
+            "ingredientId": "aji-amarillo-paste",
+            "grams": 20
+          },
+          {
+            "ingredientId": "walnut",
+            "grams": 10
+          },
+          {
+            "ingredientId": "kalamata-olive",
+            "grams": 10
+          },
+          {
+            "ingredientId": "parmesan",
+            "grams": 8
+          },
+          {
+            "ingredientId": "canola-oil",
+            "grams": 8
+          },
+          {
+            "ingredientId": "garlic",
+            "grams": 3
+          }
+        ],
+        "servings": 1
+      },
+      "anticuchos": {
+        "ingredients": [
+          {
+            "ingredientId": "beef-heart",
+            "grams": 130
+          },
+          {
+            "ingredientId": "green-hot-sauce",
+            "grams": 15
+          },
+          {
+            "ingredientId": "aji-panca-paste",
+            "grams": 12
+          },
+          {
+            "ingredientId": "canola-oil",
+            "grams": 8
+          },
+          {
+            "ingredientId": "red-wine-vinegar",
+            "grams": 6
+          },
+          {
+            "ingredientId": "garlic",
+            "grams": 3
+          },
+          {
+            "ingredientId": "cumin",
+            "grams": 1
+          }
+        ],
+        "servings": 1
+      },
+      "kotlet-schabowy": {
+        "ingredients": [
+          {
+            "ingredientId": "pork-loin",
+            "grams": 130
+          },
+          {
+            "ingredientId": "all-purpose-flour",
+            "grams": 8
+          },
+          {
+            "ingredientId": "egg-whole",
+            "grams": 12
+          },
+          {
+            "ingredientId": "bread-crumbs",
+            "grams": 20
+          },
+          {
+            "ingredientId": "canola-oil",
+            "grams": 14
+          },
+          {
+            "ingredientId": "cucumber",
+            "grams": 70
+          },
+          {
+            "ingredientId": "sour-cream",
+            "grams": 20
+          },
+          {
+            "ingredientId": "dill",
+            "grams": 2
+          },
+          {
+            "ingredientId": "lemon-juice",
+            "grams": 2
+          }
+        ],
+        "servings": 1
+      },
+      "chicken-paprikash": {
+        "ingredients": [
+          {
+            "ingredientId": "chicken-thigh-skinless",
+            "grams": 140
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 50
+          },
+          {
+            "ingredientId": "paprika",
+            "grams": 5
+          },
+          {
+            "ingredientId": "sour-cream",
+            "grams": 45
+          },
+          {
+            "ingredientId": "all-purpose-flour",
+            "grams": 4
+          },
+          {
+            "ingredientId": "canola-oil",
+            "grams": 8
+          },
+          {
+            "ingredientId": "tomato",
+            "grams": 30
+          },
+          {
+            "ingredientId": "bell-pepper-green",
+            "grams": 25
+          },
+          {
+            "ingredientId": "chicken-broth",
+            "grams": 50
+          }
+        ],
+        "servings": 1
+      },
+      "beef-stroganoff-russian": {
+        "ingredients": [
+          {
+            "ingredientId": "beef-sirloin",
+            "grams": 120
+          },
+          {
+            "ingredientId": "mushroom-white",
+            "grams": 70
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 40
+          },
+          {
+            "ingredientId": "sour-cream",
+            "grams": 50
+          },
+          {
+            "ingredientId": "butter",
+            "grams": 10
+          },
+          {
+            "ingredientId": "all-purpose-flour",
+            "grams": 4
+          },
+          {
+            "ingredientId": "beef-broth",
+            "grams": 40
+          },
+          {
+            "ingredientId": "mustard-dijon",
+            "grams": 3
+          },
+          {
+            "ingredientId": "parsley",
+            "grams": 2
+          }
+        ],
+        "servings": 1
+      },
+      "kottbullar-with-lingonberry": {
+        "ingredients": [
+          {
+            "ingredientId": "ground-beef-80-20",
+            "grams": 90
+          },
+          {
+            "ingredientId": "bread-crumbs",
+            "grams": 8
+          },
+          {
+            "ingredientId": "whole-milk",
+            "grams": 12
+          },
+          {
+            "ingredientId": "egg-whole",
+            "grams": 8
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 12
+          },
+          {
+            "ingredientId": "butter",
+            "grams": 6
+          },
+          {
+            "ingredientId": "allspice",
+            "grams": 0.2
+          },
+          {
+            "ingredientId": "heavy-cream",
+            "grams": 30
+          },
+          {
+            "ingredientId": "beef-broth",
+            "grams": 70
+          },
+          {
+            "ingredientId": "all-purpose-flour",
+            "grams": 4
+          },
+          {
+            "ingredientId": "lingonberry-jam",
+            "grams": 25
+          }
+        ],
+        "servings": 1
+      },
+      "sauerkraut-and-wurst": {
+        "ingredients": [
+          {
+            "ingredientId": "bratwurst",
+            "grams": 125
+          },
+          {
+            "ingredientId": "sauerkraut",
+            "grams": 150
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 30
+          },
+          {
+            "ingredientId": "canola-oil",
+            "grams": 5
+          },
+          {
+            "ingredientId": "mustard-whole-grain",
+            "grams": 10
+          },
+          {
+            "ingredientId": "caraway-seed",
+            "grams": 1
+          }
+        ],
+        "servings": 1
+      },
+      "pulpo-a-la-gallega": {
+        "ingredients": [
+          {
+            "ingredientId": "octopus",
+            "grams": 150
+          },
+          {
+            "ingredientId": "olive-oil",
+            "grams": 15
+          },
+          {
+            "ingredientId": "paprika-smoked",
+            "grams": 2
+          },
+          {
+            "ingredientId": "salt-sea",
+            "grams": 1.5
+          }
+        ],
+        "servings": 1
+      },
+      "schweinshaxe": {
+        "ingredients": [
+          {
+            "ingredientId": "pork-shoulder",
+            "grams": 180
+          },
+          {
+            "ingredientId": "sauerkraut",
+            "grams": 120
+          },
+          {
+            "ingredientId": "gravy-brown",
+            "grams": 50
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 20
+          },
+          {
+            "ingredientId": "caraway-seed",
+            "grams": 0.5
+          }
+        ],
+        "servings": 1
+      },
+      "smazeny-syr": {
+        "ingredients": [
+          {
+            "ingredientId": "edam",
+            "grams": 100
+          },
+          {
+            "ingredientId": "all-purpose-flour",
+            "grams": 8
+          },
+          {
+            "ingredientId": "egg-whole",
+            "grams": 15
+          },
+          {
+            "ingredientId": "bread-crumbs",
+            "grams": 20
+          },
+          {
+            "ingredientId": "canola-oil",
+            "grams": 12
+          },
+          {
+            "ingredientId": "tartar-sauce",
+            "grams": 35
+          }
+        ],
+        "servings": 1
+      },
+      "sarmale-romanian": {
+        "ingredients": [
+          {
+            "ingredientId": "ground-pork",
+            "grams": 80
+          },
+          {
+            "ingredientId": "white-rice",
+            "grams": 35
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 15
+          },
+          {
+            "ingredientId": "tomato-paste",
+            "grams": 4
+          },
+          {
+            "ingredientId": "sunflower-oil",
+            "grams": 3
+          },
+          {
+            "ingredientId": "sauerkraut",
+            "grams": 60
+          },
+          {
+            "ingredientId": "bacon",
+            "grams": 10
+          },
+          {
+            "ingredientId": "tomato-sauce-canned",
+            "grams": 30
+          },
+          {
+            "ingredientId": "sour-cream",
+            "grams": 25
+          },
+          {
+            "ingredientId": "dill",
+            "grams": 1
+          }
+        ],
+        "servings": 1
+      },
+      "aji-amarillo-chicken": {
+        "ingredients": [
+          {
+            "ingredientId": "chicken-whole-roasted",
+            "grams": 160
+          },
+          {
+            "ingredientId": "soy-sauce",
+            "grams": 6
+          },
+          {
+            "ingredientId": "aji-amarillo-paste",
+            "grams": 9
+          },
+          {
+            "ingredientId": "garlic",
+            "grams": 3
+          },
+          {
+            "ingredientId": "cumin",
+            "grams": 0.7
+          },
+          {
+            "ingredientId": "black-pepper",
+            "grams": 0.3
+          },
+          {
+            "ingredientId": "mayonnaise",
+            "grams": 10
+          },
+          {
+            "ingredientId": "cilantro",
+            "grams": 5
+          },
+          {
+            "ingredientId": "jalapeno",
+            "grams": 4
+          },
+          {
+            "ingredientId": "lime-juice",
+            "grams": 4
+          }
+        ],
+        "servings": 1
+      },
+      "confit-de-canard": {
+        "ingredients": [
+          {
+            "ingredientId": "duck-leg-confit",
+            "grams": 160
+          }
+        ],
+        "servings": 1
+      },
+      "chicken-parm-2": {
+        "ingredients": [
+          {
+            "ingredientId": "chicken-breast",
+            "grams": 120
+          },
+          {
+            "ingredientId": "marinara-sauce",
+            "grams": 130
+          },
+          {
+            "ingredientId": "mozzarella-low-moisture",
+            "grams": 40
+          },
+          {
+            "ingredientId": "bread-crumbs",
+            "grams": 20
+          },
+          {
+            "ingredientId": "egg-whole",
+            "grams": 10
+          },
+          {
+            "ingredientId": "all-purpose-flour",
+            "grams": 5
+          },
+          {
+            "ingredientId": "parmesan",
+            "grams": 6
+          },
+          {
+            "ingredientId": "olive-oil",
+            "grams": 10
+          },
+          {
+            "ingredientId": "basil",
+            "grams": 2
+          }
+        ],
+        "servings": 1
+      },
+      "frikadeller-danish": {
+        "ingredients": [
+          {
+            "ingredientId": "ground-pork",
+            "grams": 70
+          },
+          {
+            "ingredientId": "ground-veal",
+            "grams": 30
+          },
+          {
+            "ingredientId": "all-purpose-flour",
+            "grams": 6
+          },
+          {
+            "ingredientId": "egg-whole",
+            "grams": 10
+          },
+          {
+            "ingredientId": "whole-milk",
+            "grams": 15
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 15
+          },
+          {
+            "ingredientId": "butter",
+            "grams": 10
+          },
+          {
+            "ingredientId": "cabbage-red",
+            "grams": 90
+          },
+          {
+            "ingredientId": "white-sugar",
+            "grams": 5
+          },
+          {
+            "ingredientId": "apple-cider-vinegar",
+            "grams": 5
+          }
+        ],
+        "servings": 1
+      },
+      "svickova-na-smetane": {
+        "ingredients": [
+          {
+            "ingredientId": "beef-sirloin",
+            "grams": 110
+          },
+          {
+            "ingredientId": "carrot",
+            "grams": 30
+          },
+          {
+            "ingredientId": "celeriac",
+            "grams": 20
+          },
+          {
+            "ingredientId": "parsnip",
+            "grams": 15
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 20
+          },
+          {
+            "ingredientId": "heavy-cream",
+            "grams": 35
+          },
+          {
+            "ingredientId": "all-purpose-flour",
+            "grams": 5
+          },
+          {
+            "ingredientId": "butter",
+            "grams": 7
+          },
+          {
+            "ingredientId": "beef-broth",
+            "grams": 50
+          },
+          {
+            "ingredientId": "white-sugar",
+            "grams": 3
+          },
+          {
+            "ingredientId": "lemon-juice",
+            "grams": 3
+          },
+          {
+            "ingredientId": "mustard-dijon",
+            "grams": 2
+          },
+          {
+            "ingredientId": "cranberry-sauce-canned",
+            "grams": 15
+          }
+        ],
+        "servings": 1
+      },
+      "ceviche-peruvian": {
+        "ingredients": [
+          {
+            "ingredientId": "sea-bass-raw",
+            "grams": 125
+          },
+          {
+            "ingredientId": "lime-juice",
+            "grams": 30
+          },
+          {
+            "ingredientId": "onion-red",
+            "grams": 30
+          },
+          {
+            "ingredientId": "cilantro",
+            "grams": 5
+          },
+          {
+            "ingredientId": "habanero",
+            "grams": 2
+          }
+        ],
+        "servings": 1
+      },
+      "ceviche-mixto": {
+        "ingredients": [
+          {
+            "ingredientId": "sea-bass-raw",
+            "grams": 80
+          },
+          {
+            "ingredientId": "octopus",
+            "grams": 30
+          },
+          {
+            "ingredientId": "shrimp",
+            "grams": 30
+          },
+          {
+            "ingredientId": "lime-juice",
+            "grams": 40
+          },
+          {
+            "ingredientId": "onion-red",
+            "grams": 30
+          },
+          {
+            "ingredientId": "cilantro",
+            "grams": 3
+          },
+          {
+            "ingredientId": "habanero",
+            "grams": 2
+          }
+        ],
+        "servings": 1
+      }
+    }
+  }
+}

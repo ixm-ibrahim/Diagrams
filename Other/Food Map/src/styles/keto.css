@@ -1,0 +1,250 @@
+/* Keto view button and Keto settings popover (src/ui/keto-view.js), the
+ * preset menu's rule entries (src/ui/nutrient-thresholds.js) and the unit
+ * labels in the Axes panel (src/ui/axis-controls.js).
+ *
+ * Loaded after components.css, so rules here may override it. Colours come
+ * from tokens.css, which carries both themes. */
+
+/* --- Header: Keto view button + settings caret --- */
+
+.keto-view {
+  display: inline-flex;
+  flex: 0 0 auto;
+}
+
+.keto-view-group {
+  white-space: nowrap;
+}
+
+.keto-view-caret {
+  min-width: 28px;
+  padding-left: var(--space-2);
+  padding-right: var(--space-2);
+  font-size: 10px;
+}
+
+.keto-view-caret[aria-expanded="true"] {
+  background: var(--color-surface-2);
+  color: var(--color-text);
+}
+
+/* --- Header: room for the Keto view control ---
+ *
+ * With this control in it the centre cluster no longer fits between two open
+ * side panels on a laptop (a 1280 px window leaves 608 px and the cluster
+ * needs 774), and whatever did not fit slid over the right panel. So on a
+ * desktop the cluster dissolves into the header's own wrapping row: its
+ * controls and the actions cluster wrap as one flow, which lets the search
+ * box drop onto the row the camera controls already occupy instead of opening
+ * a third one. The search box gives way first: it shrinks to 110 px before
+ * anything wraps, and takes up to its old 200 px where there is room.
+ *
+ * The buttons lose two pixels of padding a side so that the four switches
+ * share the first row at 1280 px with room to spare; fitted to the pixel,
+ * a font a little wider than the one measured would tip one of them onto a
+ * row of its own, and the header would change height from machine to machine.
+ *
+ * The phone header is a single strip that scrolls sideways and keeps its
+ * clusters as they are. */
+@media (min-width: 1151px) {
+  .app-header-center {
+    display: contents;
+  }
+
+  #search-slot {
+    flex: 1 1 110px;
+    min-width: 110px;
+    max-width: 200px;
+  }
+
+  #search-slot .search-box {
+    display: flex;
+    width: 100%;
+  }
+
+  #search-slot .search-input.input {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .app-header .seg-btn {
+    padding-left: calc(var(--space-3) - 2px);
+    padding-right: calc(var(--space-3) - 2px);
+  }
+
+  .app-header .unit-toggle-group .seg-btn {
+    padding-left: var(--space-2);
+    padding-right: var(--space-2);
+  }
+}
+
+/* --- Keto settings popover (on <body>, coordinates set by keto-view.js) --- */
+
+.keto-settings {
+  position: fixed;
+  z-index: var(--z-overlay);
+  box-sizing: border-box;
+  width: 320px;
+  max-width: calc(100vw - 2 * var(--space-2));
+  /* vh first for browsers without dvh; dvh keeps the panel inside the part
+   * of the screen the on-screen keyboard leaves visible. */
+  max-height: calc(100vh - 2 * var(--space-2));
+  max-height: calc(100dvh - 2 * var(--space-2));
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-2);
+}
+
+.keto-settings[hidden] {
+  display: none;
+}
+
+/* The panel takes focus when it opens so the keyboard starts inside it; it
+ * is not a control, so it gets no ring of its own. */
+.keto-settings:focus {
+  outline: none;
+}
+
+.keto-settings-title {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-muted);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.keto-settings-fields {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.keto-settings-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  cursor: default;
+}
+
+.keto-settings-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.keto-settings-label {
+  font-weight: var(--font-weight-medium);
+}
+
+.keto-settings-help {
+  font-size: var(--font-size-xs);
+  line-height: 1.35;
+}
+
+.keto-settings-value {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  flex: 0 0 auto;
+}
+
+.keto-settings-input.input {
+  width: 76px;
+  min-height: 32px;
+  padding: var(--space-1) var(--space-2);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.keto-settings-reset {
+  align-self: flex-start;
+}
+
+.keto-settings-reset:disabled {
+  color: var(--color-text-muted);
+  text-decoration: none;
+  cursor: default;
+}
+
+.keto-settings-note {
+  margin: 0;
+  padding-top: var(--space-2);
+  font-size: var(--font-size-xs);
+  line-height: 1.45;
+  border-top: 1px solid var(--color-border);
+}
+
+/* --- Preset menu: rule entries and the two captions --- */
+
+.profile-dropdown-caption {
+  font-size: var(--font-size-xs);
+}
+
+.profile-rule-list {
+  margin: var(--space-1) 0 var(--space-3);
+}
+
+.profile-range-list {
+  margin-top: var(--space-1);
+}
+
+.profile-apply-check {
+  display: inline-block;
+  width: 1.2em;
+  color: var(--color-accent);
+  font-weight: var(--font-weight-bold);
+}
+
+.profile-apply-btn[aria-pressed="true"] {
+  border-color: var(--color-accent);
+  background: color-mix(in srgb, var(--color-accent) 14%, var(--color-surface));
+  font-weight: var(--font-weight-medium);
+}
+
+.profile-apply-btn[aria-pressed="true"]:hover {
+  background: color-mix(in srgb, var(--color-accent) 22%, var(--color-surface));
+  color: var(--color-text);
+}
+
+/* --- Axes panel: which unit the windows are in --- */
+
+.axis-controls-unit {
+  margin-left: 4px;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-regular);
+}
+
+/* --- Phones: 44 px touch targets; the header is a scrolling strip --- */
+
+@media (max-width: 1150px) {
+  .keto-view-group .seg-btn {
+    min-height: 44px;
+  }
+
+  .keto-view-caret {
+    min-width: 44px;
+    font-size: var(--font-size-xs);
+  }
+
+  .keto-settings-input.input {
+    min-height: 44px;
+  }
+
+  .keto-settings-reset {
+    min-height: 44px;
+    font-size: var(--font-size-sm);
+  }
+
+  .profile-apply-btn {
+    min-height: 44px;
+  }
+}

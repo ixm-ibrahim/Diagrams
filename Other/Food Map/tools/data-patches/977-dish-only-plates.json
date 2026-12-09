@@ -1,0 +1,750 @@
+{
+  "id": "977-dish-only-plates",
+  "description": "Owner's second ruling: meat, fish and cheese plates lose their starch as well. The bread, rice, potatoes or crackers are taken out of 22 plates, and each meal's notes say so. Breakfasts, the thali, and plates built on the bread or rice itself (hummus, mezze, falafel, casado) stay whole.",
+  "meals": {
+    "set": {
+      "steak-dinner": {
+        "notes": "A rested ribeye sliced against the grain, plated with buttery mashed potatoes and a stem of charred green vegetable — the steakhouse blueprint. Numbers are for the plate without the mashed potatoes."
+      },
+      "salmon-plate": {
+        "notes": "A blushing fillet of salmon, skin crackling-crisp, plated beside roasted potatoes and a tangle of bright greens — restaurant comfort, weeknight-easy. Numbers are for the plate without the roasted potatoes."
+      },
+      "souvlaki-plate": {
+        "notes": "Charred lemon-oregano pork skewers with warm pita, a scoop of tzatziki, and a tumble of Greek salad. Numbers are for the plate without the pita."
+      },
+      "gyros-plate": {
+        "notes": "Vertical-roasted pork or lamb shaved off the spit, served with pita, tzatziki, tomato, and red onion. Numbers are for the plate without the pita."
+      },
+      "bistro-plate": {
+        "notes": "A simple French bistro plate: roast chicken, salad with vinaigrette, crusty bread, and a glass of red. Numbers are for the plate without the bread."
+      },
+      "bulgogi-plate": {
+        "notes": "Marinated thin slices of beef grilled fast and hot, served with rice, lettuce wraps, and an array of small banchan dishes. Numbers are for the plate without the rice."
+      },
+      "korean-bbq": {
+        "notes": "Marinated short ribs, pork belly, and chicken grilled at the table, wrapped in lettuce leaves with rice, ssamjang, and pickles. Numbers are for the plate without the rice."
+      },
+      "satay-plate": {
+        "notes": "Skewers of grilled marinated chicken or beef glistening with peanut sauce, served with cucumber, rice cake, and a lime wedge. Numbers are for the plate without the rice cake."
+      },
+      "tonkatsu-plate": {
+        "notes": "A panko-crusted pork cutlet fried to a crackling gold, sliced and served with shredded cabbage, rice, and a tangy brown sauce. Numbers are for the plate without the rice."
+      },
+      "churrasco-plate": {
+        "notes": "An assortment of fire-roasted meats sliced tableside — picanha, sausage, chicken hearts — served with rice, beans, and farofa. Numbers are for the plate without the rice and farofa (the beans are counted)."
+      },
+      "biltong-plate": {
+        "notes": "Strips of dried, spiced South African beef sliced thin and served with cubes of cheese and crisp crackers. Numbers are for the plate without the crackers."
+      },
+      "antipasto-platter": {
+        "notes": "An Italian spread of cured meats, marinated vegetables, olives, cheeses, and bread — served before a meal or as one. Numbers are for the plate without the bread."
+      },
+      "charcuterie-board": {
+        "notes": "A board of cured meats, hard and soft cheeses, mustards, pickles, dried fruit, nuts, and crackers — built for grazing. Numbers are for the plate without the crackers."
+      },
+      "gravlax-plate": {
+        "notes": "Translucent slices of dill-and-sugar-cured salmon over rye crisps with a mustard-dill sauce and shaved red onion. Numbers are for the plate without the rye crisps."
+      },
+      "smorgasbord-plate": {
+        "notes": "A composed plate of pickled herring, cured salmon, hard cheese, rye crackers, boiled eggs, and dill new potatoes. Numbers are for the plate without the rye crackers and new potatoes."
+      },
+      "pickled-herring-plate": {
+        "notes": "Cool, bright pickled herring with red onion and dill, fanned beside boiled potatoes and a slice of dark rye. Numbers are for the plate without the boiled potatoes and rye bread."
+      },
+      "raclette-platter": {
+        "notes": "Half-wheel cheese melted by the fire, scraped onto small potatoes, cornichons, and slices of cured ham. Numbers are for the plate without the potatoes."
+      },
+      "cheese-plate": {
+        "notes": "An assortment of sliced and cubed cheeses on a wooden board with dried fruit, honey, and a fan of crackers. Numbers are for the plate without the crackers."
+      },
+      "bbq-plate": {
+        "notes": "Smoky pulled pork or sliced brisket lacquered with sauce, served with creamy coleslaw, cornbread, and a soft bun. Numbers are for the plate without the cornbread and bun."
+      },
+      "sunday-roast": {
+        "notes": "Sliced roast beef with crisp Yorkshire pudding, roast potatoes, root vegetables, and a glossy ladle of gravy. Numbers are for the plate without the roast potatoes and Yorkshire pudding."
+      },
+      "thanksgiving-plate": {
+        "notes": "A slice of roast turkey blanketed in gravy, beside mashed potatoes, sage stuffing, candied yams, green beans, and a spoon of cranberry sauce. Numbers are for the plate without the mashed potatoes, stuffing and candied yams."
+      },
+      "ploughmans-lunch": {
+        "notes": "A casual lunch board of cheese, cold ham, pickles, crusty bread, butter, and a tart apple. Numbers are for the plate without the bread and butter."
+      }
+    },
+    "recipes": {
+      "steak-dinner": {
+        "ingredients": [
+          {
+            "ingredientId": "beef-ribeye",
+            "grams": 170
+          },
+          {
+            "ingredientId": "asparagus",
+            "grams": 90
+          },
+          {
+            "ingredientId": "butter",
+            "grams": 5
+          },
+          {
+            "ingredientId": "olive-oil",
+            "grams": 4
+          }
+        ],
+        "servings": 1
+      },
+      "salmon-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "salmon",
+            "grams": 140
+          },
+          {
+            "ingredientId": "spinach",
+            "grams": 70
+          },
+          {
+            "ingredientId": "olive-oil",
+            "grams": 10
+          },
+          {
+            "ingredientId": "lemon-juice",
+            "grams": 5
+          }
+        ],
+        "servings": 1
+      },
+      "souvlaki-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "pork-loin",
+            "grams": 140
+          },
+          {
+            "ingredientId": "olive-oil",
+            "grams": 11
+          },
+          {
+            "ingredientId": "lemon-juice",
+            "grams": 8
+          },
+          {
+            "ingredientId": "dried-oregano",
+            "grams": 0.5
+          },
+          {
+            "ingredientId": "tzatziki",
+            "grams": 60
+          },
+          {
+            "ingredientId": "tomato",
+            "grams": 60
+          },
+          {
+            "ingredientId": "cucumber",
+            "grams": 40
+          },
+          {
+            "ingredientId": "onion-red",
+            "grams": 15
+          },
+          {
+            "ingredientId": "feta",
+            "grams": 20
+          },
+          {
+            "ingredientId": "kalamata-olive",
+            "grams": 12
+          }
+        ],
+        "servings": 1
+      },
+      "gyros-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "lamb-shoulder",
+            "grams": 120
+          },
+          {
+            "ingredientId": "tzatziki",
+            "grams": 60
+          },
+          {
+            "ingredientId": "tomato",
+            "grams": 60
+          },
+          {
+            "ingredientId": "onion-red",
+            "grams": 25
+          },
+          {
+            "ingredientId": "olive-oil",
+            "grams": 5
+          },
+          {
+            "ingredientId": "dried-oregano",
+            "grams": 0.5
+          },
+          {
+            "ingredientId": "lemon-juice",
+            "grams": 5
+          }
+        ],
+        "servings": 1
+      },
+      "bistro-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "chicken-whole-roasted",
+            "grams": 150
+          },
+          {
+            "ingredientId": "butter-lettuce",
+            "grams": 50
+          },
+          {
+            "ingredientId": "olive-oil",
+            "grams": 9
+          },
+          {
+            "ingredientId": "red-wine-vinegar",
+            "grams": 3
+          },
+          {
+            "ingredientId": "mustard-dijon",
+            "grams": 1.5
+          },
+          {
+            "ingredientId": "wine-red",
+            "grams": 150
+          }
+        ],
+        "servings": 1
+      },
+      "bulgogi-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "beef-sirloin",
+            "grams": 130
+          },
+          {
+            "ingredientId": "soy-sauce",
+            "grams": 15
+          },
+          {
+            "ingredientId": "white-sugar",
+            "grams": 8
+          },
+          {
+            "ingredientId": "sesame-oil",
+            "grams": 5
+          },
+          {
+            "ingredientId": "garlic",
+            "grams": 4
+          },
+          {
+            "ingredientId": "pear-asian",
+            "grams": 15
+          },
+          {
+            "ingredientId": "onion",
+            "grams": 25
+          },
+          {
+            "ingredientId": "scallion",
+            "grams": 8
+          },
+          {
+            "ingredientId": "sesame-seed",
+            "grams": 2
+          },
+          {
+            "ingredientId": "canola-oil",
+            "grams": 4
+          },
+          {
+            "ingredientId": "butter-lettuce",
+            "grams": 40
+          },
+          {
+            "ingredientId": "ssamjang",
+            "grams": 10
+          },
+          {
+            "ingredientId": "kimchi",
+            "grams": 40
+          },
+          {
+            "ingredientId": "bean-sprouts",
+            "grams": 30
+          }
+        ],
+        "servings": 1
+      },
+      "korean-bbq": {
+        "ingredients": [
+          {
+            "ingredientId": "beef-short-ribs",
+            "grams": 70
+          },
+          {
+            "ingredientId": "pork-belly",
+            "grams": 50
+          },
+          {
+            "ingredientId": "chicken-thigh-skinless",
+            "grams": 50
+          },
+          {
+            "ingredientId": "soy-sauce",
+            "grams": 12
+          },
+          {
+            "ingredientId": "white-sugar",
+            "grams": 6
+          },
+          {
+            "ingredientId": "sesame-oil",
+            "grams": 4
+          },
+          {
+            "ingredientId": "garlic",
+            "grams": 4
+          },
+          {
+            "ingredientId": "pear-asian",
+            "grams": 10
+          },
+          {
+            "ingredientId": "butter-lettuce",
+            "grams": 50
+          },
+          {
+            "ingredientId": "ssamjang",
+            "grams": 15
+          },
+          {
+            "ingredientId": "kimchi",
+            "grams": 40
+          },
+          {
+            "ingredientId": "scallion",
+            "grams": 10
+          }
+        ],
+        "servings": 1
+      },
+      "satay-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "chicken-thigh-skinless",
+            "grams": 130
+          },
+          {
+            "ingredientId": "peanut-sauce",
+            "grams": 60
+          },
+          {
+            "ingredientId": "cucumber",
+            "grams": 60
+          },
+          {
+            "ingredientId": "shallot",
+            "grams": 15
+          },
+          {
+            "ingredientId": "kecap-manis",
+            "grams": 8
+          },
+          {
+            "ingredientId": "peanut-oil",
+            "grams": 4
+          },
+          {
+            "ingredientId": "lime-juice",
+            "grams": 5
+          },
+          {
+            "ingredientId": "coriander-seed",
+            "grams": 1
+          },
+          {
+            "ingredientId": "turmeric-ground",
+            "grams": 0.5
+          }
+        ],
+        "servings": 1
+      },
+      "tonkatsu-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "pork-loin",
+            "grams": 130
+          },
+          {
+            "ingredientId": "all-purpose-flour",
+            "grams": 8
+          },
+          {
+            "ingredientId": "egg-whole",
+            "grams": 10
+          },
+          {
+            "ingredientId": "panko",
+            "grams": 22
+          },
+          {
+            "ingredientId": "canola-oil",
+            "grams": 16
+          },
+          {
+            "ingredientId": "cabbage-green",
+            "grams": 80
+          },
+          {
+            "ingredientId": "tonkatsu-sauce",
+            "grams": 25
+          }
+        ],
+        "servings": 1
+      },
+      "churrasco-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "picanha",
+            "grams": 100
+          },
+          {
+            "ingredientId": "black-beans",
+            "grams": 80
+          },
+          {
+            "ingredientId": "chicken-sausage",
+            "grams": 40
+          },
+          {
+            "ingredientId": "chicken-heart",
+            "grams": 30
+          },
+          {
+            "ingredientId": "olive-oil",
+            "grams": 3
+          }
+        ],
+        "servings": 1
+      },
+      "biltong-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "biltong",
+            "grams": 50
+          },
+          {
+            "ingredientId": "cheddar",
+            "grams": 30
+          }
+        ],
+        "servings": 1
+      },
+      "antipasto-platter": {
+        "ingredients": [
+          {
+            "ingredientId": "artichoke",
+            "grams": 35
+          },
+          {
+            "ingredientId": "fresh-mozzarella",
+            "grams": 30
+          },
+          {
+            "ingredientId": "pimento",
+            "grams": 30
+          },
+          {
+            "ingredientId": "tomato-cherry",
+            "grams": 30
+          },
+          {
+            "ingredientId": "salami",
+            "grams": 25
+          },
+          {
+            "ingredientId": "provolone",
+            "grams": 25
+          },
+          {
+            "ingredientId": "prosciutto",
+            "grams": 20
+          },
+          {
+            "ingredientId": "olive-castelvetrano",
+            "grams": 20
+          },
+          {
+            "ingredientId": "pepperoncini",
+            "grams": 10
+          },
+          {
+            "ingredientId": "olive-oil",
+            "grams": 8
+          }
+        ],
+        "servings": 1
+      },
+      "charcuterie-board": {
+        "ingredients": [
+          {
+            "ingredientId": "prosciutto",
+            "grams": 30
+          },
+          {
+            "ingredientId": "salami",
+            "grams": 30
+          },
+          {
+            "ingredientId": "cheddar",
+            "grams": 30
+          },
+          {
+            "ingredientId": "brie",
+            "grams": 30
+          },
+          {
+            "ingredientId": "cornichon",
+            "grams": 20
+          },
+          {
+            "ingredientId": "dried-apricot",
+            "grams": 15
+          },
+          {
+            "ingredientId": "almond",
+            "grams": 15
+          },
+          {
+            "ingredientId": "mustard-whole-grain",
+            "grams": 8
+          }
+        ],
+        "servings": 1
+      },
+      "gravlax-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "gravlax",
+            "grams": 100
+          },
+          {
+            "ingredientId": "mustard-dijon",
+            "grams": 8
+          },
+          {
+            "ingredientId": "white-sugar",
+            "grams": 5
+          },
+          {
+            "ingredientId": "canola-oil",
+            "grams": 12
+          },
+          {
+            "ingredientId": "vinegar-distilled-white",
+            "grams": 3
+          },
+          {
+            "ingredientId": "dill",
+            "grams": 3
+          },
+          {
+            "ingredientId": "onion-red",
+            "grams": 15
+          }
+        ],
+        "servings": 1
+      },
+      "smorgasbord-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "pickled-herring",
+            "grams": 50
+          },
+          {
+            "ingredientId": "gravlax",
+            "grams": 40
+          },
+          {
+            "ingredientId": "jarlsberg",
+            "grams": 30
+          },
+          {
+            "ingredientId": "egg-whole",
+            "grams": 50
+          },
+          {
+            "ingredientId": "dill",
+            "grams": 2
+          },
+          {
+            "ingredientId": "pickle-dill",
+            "grams": 20
+          }
+        ],
+        "servings": 1
+      },
+      "pickled-herring-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "pickled-herring",
+            "grams": 100
+          },
+          {
+            "ingredientId": "onion-red",
+            "grams": 20
+          },
+          {
+            "ingredientId": "dill",
+            "grams": 2
+          }
+        ],
+        "servings": 1
+      },
+      "raclette-platter": {
+        "ingredients": [
+          {
+            "ingredientId": "raclette",
+            "grams": 130
+          },
+          {
+            "ingredientId": "ham",
+            "grams": 40
+          },
+          {
+            "ingredientId": "cornichon",
+            "grams": 30
+          }
+        ],
+        "servings": 1
+      },
+      "cheese-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "cheddar",
+            "grams": 30
+          },
+          {
+            "ingredientId": "brie",
+            "grams": 30
+          },
+          {
+            "ingredientId": "gouda",
+            "grams": 25
+          },
+          {
+            "ingredientId": "dried-apricot",
+            "grams": 20
+          },
+          {
+            "ingredientId": "honey",
+            "grams": 10
+          }
+        ],
+        "servings": 1
+      },
+      "bbq-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "beef-brisket",
+            "grams": 120
+          },
+          {
+            "ingredientId": "bbq-sauce",
+            "grams": 30
+          },
+          {
+            "ingredientId": "cabbage-green",
+            "grams": 70
+          },
+          {
+            "ingredientId": "carrot",
+            "grams": 10
+          },
+          {
+            "ingredientId": "mayonnaise",
+            "grams": 15
+          },
+          {
+            "ingredientId": "white-sugar",
+            "grams": 3
+          },
+          {
+            "ingredientId": "apple-cider-vinegar",
+            "grams": 4
+          }
+        ],
+        "servings": 1
+      },
+      "sunday-roast": {
+        "ingredients": [
+          {
+            "ingredientId": "beef-sirloin",
+            "grams": 110
+          },
+          {
+            "ingredientId": "carrot",
+            "grams": 60
+          },
+          {
+            "ingredientId": "parsnip",
+            "grams": 60
+          },
+          {
+            "ingredientId": "gravy-brown",
+            "grams": 80
+          }
+        ],
+        "servings": 1
+      },
+      "thanksgiving-plate": {
+        "ingredients": [
+          {
+            "ingredientId": "turkey-breast",
+            "grams": 100
+          },
+          {
+            "ingredientId": "gravy-brown",
+            "grams": 45
+          },
+          {
+            "ingredientId": "green-beans",
+            "grams": 60
+          },
+          {
+            "ingredientId": "cranberry-sauce-canned",
+            "grams": 30
+          }
+        ],
+        "servings": 1
+      },
+      "ploughmans-lunch": {
+        "ingredients": [
+          {
+            "ingredientId": "cheddar",
+            "grams": 60
+          },
+          {
+            "ingredientId": "ham",
+            "grams": 50
+          },
+          {
+            "ingredientId": "relish-sweet",
+            "grams": 25
+          },
+          {
+            "ingredientId": "apple",
+            "grams": 100
+          }
+        ],
+        "servings": 1
+      }
+    }
+  }
+}

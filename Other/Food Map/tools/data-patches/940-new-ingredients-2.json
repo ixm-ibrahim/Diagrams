@@ -1,0 +1,1791 @@
+{
+  "id": "940-new-ingredients-2",
+  "description": "Adds 37 foods: those the recipe writers had no row for and wrote through a stand-in (smoked pork sausage, injera, fresh coconut, gravlax, rye crispbread, fried plantain, dosa and others), four prepared foods they wrote from parts (coleslaw, white sauce, bread stuffing, Yorkshire pudding), and self-rising flour and rhubarb, which no row answered to. Every row carries the USDA record or product label its values were read from; potassium and magnesium are added where the record gives them.",
+  "ingredients": {
+    "add": [
+      {
+        "id": "kielbasa",
+        "name": "Kielbasa (smoked pork sausage)",
+        "category": "Processed meat",
+        "subcategory": "Smoked sausage",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "meat",
+          "pork"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "bigos",
+          "sausage and sauerkraut",
+          "feijoada"
+        ],
+        "aliases": [
+          "polish sausage",
+          "polska kielbasa",
+          "smoked sausage",
+          "linguica",
+          "calabresa",
+          "kolbasz"
+        ],
+        "calories": 325,
+        "carbs": 3.72,
+        "protein": 10.8,
+        "fiber": 0,
+        "fat": 29.6,
+        "sodium": 928,
+        "sugar": 2.05,
+        "saturated_fat": 9.68,
+        "notes": "Fully cooked smoked sausage, as sold (not reheated); 3 oz is 85 g. USDA's record does not name the meats: kielbasa is a pork sausage, and some US brands add beef or turkey. Used here for other smoked pork sausages as well (linguiça, calabresa, kolbász), which differ a little from maker to maker.",
+        "tags": [
+          "cured",
+          "high-sodium",
+          "smoked"
+        ],
+        "serving_grams": 85,
+        "iron": 0.75,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173879
+        }
+      },
+      {
+        "id": "frankfurter-pork-beef",
+        "name": "Frankfurter (pork and beef)",
+        "category": "Processed meat",
+        "subcategory": "Sausage",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "meat",
+          "pork"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "Wiener Würstel with mustard",
+          "hot dog",
+          "franks and beans"
+        ],
+        "aliases": [
+          "wiener wurstel",
+          "wiener wuerstel",
+          "pork and beef hot dog",
+          "meat frankfurter"
+        ],
+        "calories": 278,
+        "carbs": 4.9,
+        "protein": 9.77,
+        "fiber": 0,
+        "fat": 24.3,
+        "sodium": 1010,
+        "sugar": 4.9,
+        "saturated_fat": 7.22,
+        "notes": "Heated, as eaten; one frank is 52 g. USDA's \"meat\" frankfurter: the regular kind that is neither all-beef nor made with poultry, in practice pork with beef (the record does not list the meats). USDA gives no sugars figure for it: the 4.9 g shown is the most it can be (all of its carbohydrate).",
+        "tags": [
+          "cured",
+          "high-sodium",
+          "smoked"
+        ],
+        "serving_grams": 52,
+        "iron": 1.22,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174615
+        }
+      },
+      {
+        "id": "lap-cheong",
+        "name": "Lap cheong (Chinese pork sausage)",
+        "category": "Processed meat",
+        "subcategory": "Cured sausage",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "meat",
+          "pork",
+          "soy",
+          "gluten",
+          "alcohol"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "clay pot rice",
+          "fried rice",
+          "sticky rice"
+        ],
+        "aliases": [
+          "chinese sausage",
+          "lap chong",
+          "lop cheung",
+          "lap xuong",
+          "chinese style sausage"
+        ],
+        "calories": 524,
+        "carbs": 9.52,
+        "protein": 21.4,
+        "fiber": 0,
+        "fat": 45.2,
+        "sodium": 1450,
+        "sugar": 9.52,
+        "saturated_fat": 16.7,
+        "notes": "Dried, sweet-cured pork sausage, as sold; one link is about 42 g. It is steamed or fried before it is eaten. Brand-label values. The cure holds soy sauce (wheat) and grain alcohol or rice wine, on each of the four labels read.",
+        "tags": [
+          "cured",
+          "high-protein",
+          "high-sodium"
+        ],
+        "serving_grams": 42,
+        "iron": 0.86,
+        "source": {
+          "db": "label",
+          "note": "Golden Mountain Chinese Style Sausage (FDC branded record 1863087), 42 g link: 220 kcal, 19 g fat, 7 g saturated fat, 4 g carbohydrate, 4 g sugars, 9 g protein, 609 mg sodium; pork, pork back fat, sugar, soy sauce (water, soybean, salt, wheat flour), water, salt, cooking wine, monosodium glutamate, grain alcohol, spices, sodium nitrite. Three other brands' labels (FDC 2288184, 2066352, 2618479) also list grain alcohol"
+        }
+      },
+      {
+        "id": "biltong",
+        "name": "Biltong",
+        "category": "Processed meat",
+        "subcategory": "Dried",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "meat"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "snack plate",
+          "biltong and cheese",
+          "hiking snack"
+        ],
+        "aliases": [
+          "beef biltong",
+          "air-dried beef"
+        ],
+        "calories": 316,
+        "carbs": 1.75,
+        "protein": 54.4,
+        "fiber": 0,
+        "fat": 8.77,
+        "sodium": 1390,
+        "sugar": 0,
+        "saturated_fat": 3.51,
+        "notes": "Air-dried beef cured with vinegar, salt and coriander, as sold; not sweetened, unlike most jerky. Brand-label values; a package is 57 g, a snack portion about 28 g.",
+        "tags": [
+          "cured",
+          "high-protein",
+          "high-sodium",
+          "iron-rich",
+          "snack"
+        ],
+        "serving_grams": 28,
+        "iron": 5.26,
+        "source": {
+          "db": "label",
+          "note": "Ayoba Traditional Biltong (FDC branded record 2663838), 57 g package: 180 kcal, 5 g fat, 2 g saturated fat, 1 g carbohydrate, 0 g sugars, 31 g protein, 792 mg sodium, 3 mg iron, 450 mg potassium; grass-fed beef, vinegar, sea salt, coriander, Worcestershire powder, pepper, rosemary. Stryve Original Beef Biltong (FDC 2670208) reads 321 kcal, 57 g protein, 7 g fat and 0 g carbohydrate per 100 g"
+        }
+      },
+      {
+        "id": "picanha",
+        "name": "Picanha (top sirloin cap)",
+        "category": "Red meat",
+        "subcategory": "Beef",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "meat"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "churrasco",
+          "grilled picanha",
+          "steak with chimichurri"
+        ],
+        "aliases": [
+          "top sirloin cap",
+          "sirloin cap",
+          "coulotte",
+          "rump cap"
+        ],
+        "calories": 242,
+        "carbs": 0.8,
+        "protein": 26,
+        "fiber": 0,
+        "fat": 15,
+        "sodium": 89,
+        "sugar": 0,
+        "saturated_fat": 5.35,
+        "notes": "Cooked (grilled): lean and fat, the fat cap trimmed to an eighth of an inch, all grades. Fattier than the Beef sirloin row because part of the cap is eaten.",
+        "tags": [
+          "high-protein"
+        ],
+        "serving_grams": 85,
+        "iron": 3.16,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173061
+        }
+      },
+      {
+        "id": "veal-shank",
+        "name": "Veal shank",
+        "category": "Red meat",
+        "subcategory": "Veal",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "meat"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "osso buco",
+          "braised veal",
+          "veal stew"
+        ],
+        "aliases": [
+          "veal shin"
+        ],
+        "calories": 191,
+        "carbs": 0,
+        "protein": 31.5,
+        "fiber": 0,
+        "fat": 6.2,
+        "sodium": 93,
+        "sugar": 0,
+        "saturated_fat": 2.08,
+        "notes": "Cooked: braised, lean and fat, weighed off the bone. Close to the Veal cutlet row in energy and protein.",
+        "tags": [
+          "high-protein"
+        ],
+        "serving_grams": 85,
+        "iron": 1.25,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172569
+        }
+      },
+      {
+        "id": "ground-veal",
+        "name": "Ground veal",
+        "category": "Red meat",
+        "subcategory": "Veal",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "meat"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "meatballs",
+          "frikadeller",
+          "meatloaf"
+        ],
+        "aliases": [
+          "minced veal",
+          "veal mince"
+        ],
+        "calories": 172,
+        "carbs": 0,
+        "protein": 24.4,
+        "fiber": 0,
+        "fat": 7.56,
+        "sodium": 83,
+        "sugar": 0,
+        "saturated_fat": 3.04,
+        "notes": "Cooked (broiled). Leaner and milder than ground beef. Pan-fried it reads higher: 215 kcal and 11.8 g fat per 100 g (FDC 174879).",
+        "tags": [
+          "high-protein"
+        ],
+        "serving_grams": 85,
+        "iron": 0.99,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 175291
+        }
+      },
+      {
+        "id": "sablefish",
+        "name": "Sablefish (black cod)",
+        "category": "Oily fish",
+        "subcategory": "Oily fish",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "fish"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "miso black cod",
+          "lau lau",
+          "smoked sablefish"
+        ],
+        "aliases": [
+          "black cod",
+          "butterfish",
+          "gindara"
+        ],
+        "calories": 250,
+        "carbs": 0,
+        "protein": 17.2,
+        "fiber": 0,
+        "fat": 19.6,
+        "sodium": 72,
+        "sugar": 0,
+        "saturated_fat": 4.1,
+        "notes": "Cooked (dry heat). Very rich for a white-fleshed fish: about 20 g fat per 100 g. Sold as butterfish in Hawaii.",
+        "tags": [
+          "omega3-rich"
+        ],
+        "serving_grams": 85,
+        "iron": 1.64,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174240
+        }
+      },
+      {
+        "id": "sea-bass-raw",
+        "name": "Sea bass (raw)",
+        "category": "White fish",
+        "subcategory": "Saltwater white fish",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "fish"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "ceviche",
+          "crudo",
+          "tiradito"
+        ],
+        "aliases": [
+          "raw sea bass",
+          "raw white fish"
+        ],
+        "calories": 97,
+        "carbs": 0,
+        "protein": 18.4,
+        "fiber": 0,
+        "fat": 2,
+        "sodium": 68,
+        "sugar": 0,
+        "saturated_fat": 0.511,
+        "notes": "Raw fillet, as used for ceviche, crudo and sashimi. About a fifth lower in energy and protein than the cooked Sea bass row, which has lost water. Also the nearest row for other lean white fish eaten raw (corvina, sole, flounder).",
+        "form": "fresh",
+        "tags": [
+          "high-protein",
+          "low-cal"
+        ],
+        "serving_grams": 85,
+        "iron": 0.29,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 175142
+        }
+      },
+      {
+        "id": "gravlax",
+        "name": "Gravlax (cured salmon)",
+        "category": "Canned & cured fish",
+        "subcategory": "Cured fish",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "fish"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "gravlax with mustard-dill sauce",
+          "smorgasbord",
+          "open sandwich"
+        ],
+        "aliases": [
+          "gravadlax",
+          "gravad lax",
+          "cured salmon",
+          "dill-cured salmon"
+        ],
+        "calories": 228,
+        "carbs": 0,
+        "protein": 22.8,
+        "fiber": 0,
+        "fat": 14,
+        "sodium": 1160,
+        "sugar": 0,
+        "saturated_fat": 2.63,
+        "notes": "Raw salmon cured in salt, sugar and dill, not smoked; sliced, as sold. Brand-label values for farmed Atlantic salmon, about three times as fatty as the lean Smoked salmon (lox) row. This label rounds carbohydrate to 0 although the cure has sugar; another brand's label shows about 2 g per 100 g.",
+        "tags": [
+          "cured",
+          "high-protein",
+          "high-sodium",
+          "omega3-rich"
+        ],
+        "serving_grams": 57,
+        "iron": 0,
+        "source": {
+          "db": "label",
+          "note": "Native Cure Gravlax Cured Salmon (FDC branded record 2510293), 57 g (2 oz): 130 kcal, 8 g fat, 1.5 g saturated fat, 0 g carbohydrate, 13 g protein, 661 mg sodium, 230 mg potassium; Atlantic salmon, salt, sugar, fresh dill, cracked pepper. The 2 g of carbohydrate per 100 g is from Waterfront Bistro gravlax-style salmon (FDC 2473803)"
+        }
+      },
+      {
+        "id": "fish-cake",
+        "name": "Fish cake (Asian, surimi)",
+        "category": "Canned & cured fish",
+        "subcategory": "Fish cakes & surimi",
+        "food_group": "Protein (animal)",
+        "contains": [
+          "fish",
+          "eggs",
+          "soy",
+          "gluten"
+        ],
+        "group_weights": [
+          1,
+          0,
+          0
+        ],
+        "examples": [
+          "tteokbokki",
+          "oden",
+          "hot pot"
+        ],
+        "aliases": [
+          "eomuk",
+          "odeng",
+          "kamaboko",
+          "satsuma-age",
+          "fish balls",
+          "surimi fish cake"
+        ],
+        "calories": 125,
+        "carbs": 16.2,
+        "protein": 10,
+        "fiber": 0,
+        "fat": 1.88,
+        "sodium": 688,
+        "sugar": 3.75,
+        "saturated_fat": 0,
+        "notes": "Ready-to-eat cake of minced white fish, starch, sugar and salt (Japanese kamaboko and satsuma-age, Korean eomuk, fish balls), as sold. Brand-label values for a Japanese-style cake made with egg white and soy protein; Korean fish cake is usually bound with wheat flour, so the row carries that tag as well. About 16 g carbohydrate per 100 g, where plain fish has none.",
+        "tags": [
+          "high-sodium"
+        ],
+        "serving_grams": 80,
+        "iron": 0.45,
+        "source": {
+          "db": "label",
+          "note": "JFC Baked Fish Cakes (FDC branded record 2085717), 80 g (2.5 pieces): 100 kcal, 1.5 g fat, 0 g saturated fat, 13 g carbohydrate, 3 g sugars, 8 g protein, 550 mg sodium; threadfin bream, water, modified tapioca starch, salt, sugar, shortening (palm oil), isolated soy protein, glucose, flavouring, monosodium glutamate, egg white, fish sauce (anchovy). JFC Fried Fish Cake (FDC 2285950) reads 122 kcal and 16.7 g carbohydrate per 100 g"
+        }
+      },
+      {
+        "id": "injera",
+        "name": "Injera",
+        "category": "Whole grains",
+        "subcategory": "Flatbread",
+        "food_group": "Grains",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "doro wat",
+          "misir wat",
+          "tibs"
+        ],
+        "aliases": [
+          "injera bread",
+          "ethiopian flatbread",
+          "enjera",
+          "teff flatbread"
+        ],
+        "calories": 93,
+        "carbs": 19.39,
+        "protein": 2.55,
+        "fiber": 2.8,
+        "fat": 0.68,
+        "sodium": 226,
+        "sugar": 1.03,
+        "saturated_fat": 0.177,
+        "notes": "As eaten: a spongy fermented flatbread, about three quarters water, so much lighter than other breads; one 12-inch round is 127 g. USDA's survey figure (its recipe uses buckwheat flour in place of teff); a US teff-and-water injera label reads 74 kcal per 100 g (FDC 2286458). Made of teff alone it has no gluten, but restaurants often blend in wheat or barley flour.",
+        "tags": [
+          "fermented",
+          "low-cal"
+        ],
+        "serving_grams": 127,
+        "iron": 0.98,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 2707796
+        }
+      },
+      {
+        "id": "dosa",
+        "name": "Dosa (plain)",
+        "category": "Refined grains",
+        "subcategory": "Flatbread",
+        "food_group": "Grains",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "masala dosa",
+          "dosa with sambar",
+          "South Indian breakfast"
+        ],
+        "aliases": [
+          "dosai",
+          "plain dosa",
+          "sada dosa",
+          "thosai"
+        ],
+        "calories": 210,
+        "carbs": 37.04,
+        "protein": 5.7,
+        "fiber": 1.8,
+        "fat": 4.05,
+        "sodium": 309,
+        "sugar": 0.3,
+        "saturated_fat": 0.576,
+        "notes": "Griddled, as eaten: a thin crisp crepe of fermented rice-and-lentil batter, with the oil it is fried in; a medium one is 80 g. USDA's survey figure; it includes salt. The potato filling of a masala dosa is not part of it.",
+        "tags": [
+          "breakfast",
+          "fermented"
+        ],
+        "serving_grams": 80,
+        "iron": 2.19,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 2708347
+        }
+      },
+      {
+        "id": "korean-rice-cake",
+        "name": "Rice cake (Korean, tteok)",
+        "category": "Refined grains",
+        "subcategory": "Rice",
+        "food_group": "Grains",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "tteokbokki",
+          "tteokguk",
+          "rabokki"
+        ],
+        "aliases": [
+          "tteok",
+          "garae-tteok",
+          "dduk",
+          "korean rice cake",
+          "tteokbokki rice cakes"
+        ],
+        "calories": 237,
+        "carbs": 52,
+        "protein": 5,
+        "fiber": 1,
+        "fat": 1,
+        "sodium": 20,
+        "sugar": 0,
+        "saturated_fat": 0,
+        "notes": "Cylinders or slices of steamed, pounded rice, as sold fresh or vacuum-packed; they soften further in soup or sauce. Brand-label values (rice, water, salt). Dense: about half its weight is starch.",
+        "tags": [],
+        "serving_grams": 100,
+        "iron": 1.98,
+        "source": {
+          "db": "label",
+          "note": "Hanasia Korean Rice Cake (FDC branded record 2167323), 100 g: 237 kcal, 1 g fat, 0 g saturated fat, 52 g carbohydrate, 1 g fiber, 0 g sugars, 5 g protein, 20 mg sodium, 2 mg iron; rice, water, salt"
+        }
+      },
+      {
+        "id": "pearl-couscous-dry",
+        "name": "Pearl couscous (dry)",
+        "category": "Refined grains",
+        "subcategory": "Pasta",
+        "food_group": "Grains",
+        "contains": [
+          "gluten"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "Israeli couscous salad",
+          "side dish",
+          "grain bowl"
+        ],
+        "aliases": [
+          "israeli couscous",
+          "ptitim",
+          "giant couscous",
+          "pearled couscous"
+        ],
+        "calories": 368,
+        "carbs": 79,
+        "protein": 10.5,
+        "fiber": 3.5,
+        "fat": 1.75,
+        "sodium": 9,
+        "sugar": 1.75,
+        "saturated_fat": 0,
+        "notes": "Dry, as sold: small toasted balls of wheat pasta, boiled before they are eaten. Brand-label values; a third of a cup is 57 g. A ready-to-eat boiled product reads 114 kcal per 100 g (FDC 2407211), so boiling about triples the weight.",
+        "form": "dried",
+        "tags": [],
+        "serving_grams": 57,
+        "iron": 1.26,
+        "source": {
+          "db": "label",
+          "note": "Bob's Red Mill Traditional Pearl Couscous (FDC branded record 2671777), 57 g (1/3 cup): 210 kcal, 1 g fat, 0 g saturated fat, 45 g carbohydrate, 2 g fiber, 1 g sugars, 6 g protein, 5 mg sodium, 0.7 mg iron; wheat flour"
+        }
+      },
+      {
+        "id": "bulgur-dry",
+        "name": "Bulgur (dry)",
+        "category": "Whole grains",
+        "subcategory": "Wheat",
+        "food_group": "Grains",
+        "contains": [
+          "gluten"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "cig kofte",
+          "kisir",
+          "tabbouleh"
+        ],
+        "aliases": [
+          "dry bulgur",
+          "uncooked bulgur",
+          "fine bulgur"
+        ],
+        "calories": 342,
+        "carbs": 75.9,
+        "protein": 12.3,
+        "fiber": 12.5,
+        "fat": 1.33,
+        "sodium": 17,
+        "sugar": 0.41,
+        "saturated_fat": 0.232,
+        "notes": "Dry, as sold: parboiled cracked wheat before it is soaked or boiled. Boiled, it takes up about three times its weight in water (that is the Bulgur row); soaked for salads or cig kofte, rather less. A quarter cup is 35 g.",
+        "form": "dried",
+        "tags": [
+          "high-fiber"
+        ],
+        "serving_grams": 35,
+        "iron": 2.46,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170688
+        }
+      },
+      {
+        "id": "self-rising-flour",
+        "name": "Self-rising flour",
+        "category": "Flours",
+        "subcategory": "Wheat flours",
+        "food_group": "Grains",
+        "contains": [
+          "gluten"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "biscuits",
+          "scones",
+          "quick breads"
+        ],
+        "aliases": [
+          "self-raising flour"
+        ],
+        "calories": 354,
+        "carbs": 74.2,
+        "protein": 9.89,
+        "fiber": 2.7,
+        "fat": 0.97,
+        "sodium": 1190,
+        "sugar": 0.22,
+        "saturated_fat": 0.154,
+        "notes": "All-purpose wheat flour with baking powder and salt already mixed in (enriched), dry, as sold. About 1,190 mg sodium per 100 g, where plain flour has almost none.",
+        "tags": [
+          "high-sodium",
+          "iron-rich"
+        ],
+        "serving_grams": 30,
+        "iron": 4.67,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168895
+        }
+      },
+      {
+        "id": "rye-crispbread",
+        "name": "Rye crispbread",
+        "category": "Baked snacks & pastries",
+        "subcategory": "Crackers",
+        "food_group": "Grains",
+        "contains": [
+          "gluten"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "open sandwich",
+          "gravlax plate",
+          "cheese and crackers"
+        ],
+        "aliases": [
+          "crispbread",
+          "knackebrod",
+          "rye crisp",
+          "rye crackers"
+        ],
+        "calories": 366,
+        "carbs": 82.2,
+        "protein": 7.9,
+        "fiber": 16.5,
+        "fat": 1.3,
+        "sodium": 410,
+        "sugar": 1.07,
+        "saturated_fat": 0.145,
+        "notes": "Dry, baked wholegrain rye cracker, as sold; one crispbread is 10 g. Almost no water, so gram for gram it carries about two thirds more carbohydrate than rye bread and nearly three times the fibre.",
+        "tags": [
+          "high-fiber",
+          "snack"
+        ],
+        "serving_grams": 20,
+        "iron": 2.43,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172739
+        }
+      },
+      {
+        "id": "ladyfingers",
+        "name": "Ladyfingers (savoiardi)",
+        "category": "Baked snacks & pastries",
+        "subcategory": "Cookies",
+        "food_group": "Grains",
+        "contains": [
+          "gluten",
+          "eggs"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "tiramisu",
+          "charlotte",
+          "trifle"
+        ],
+        "aliases": [
+          "savoiardi",
+          "sponge fingers",
+          "boudoir biscuits"
+        ],
+        "calories": 365,
+        "carbs": 59.7,
+        "protein": 10.6,
+        "fiber": 1,
+        "fat": 9.1,
+        "sodium": 147,
+        "sugar": 25.4,
+        "saturated_fat": 3.07,
+        "notes": "Sponge-finger biscuits of egg, sugar and flour, as sold; USDA's record is the soft kind (one is 11 g). The dry, crisp Italian savoiardi hold less water and so more carbohydrate per 100 g.",
+        "tags": [
+          "dessert",
+          "iron-rich"
+        ],
+        "serving_grams": 33,
+        "iron": 3.58,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174959
+        }
+      },
+      {
+        "id": "pound-cake",
+        "name": "Pound cake",
+        "category": "Baked snacks & pastries",
+        "subcategory": "Pastries",
+        "food_group": "Grains",
+        "contains": [
+          "gluten",
+          "eggs",
+          "dairy"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "cake for fondue",
+          "afternoon tea",
+          "strawberries and cake"
+        ],
+        "aliases": [
+          "butter pound cake",
+          "plain cake",
+          "loaf cake"
+        ],
+        "calories": 353,
+        "carbs": 53.6,
+        "protein": 5,
+        "fiber": 0.6,
+        "fat": 14,
+        "sodium": 377,
+        "sugar": 33.4,
+        "saturated_fat": 4.81,
+        "notes": "Commercially baked butter pound cake, as sold: a plain, dense cake of flour, butter, sugar and egg. An individually wrapped piece is 49 g, a sixth of a loaf 61 g.",
+        "tags": [
+          "dessert"
+        ],
+        "serving_grams": 49,
+        "iron": 1.48,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 172704
+        }
+      },
+      {
+        "id": "samosa",
+        "name": "Samosa (potato and pea)",
+        "category": "Baked snacks & pastries",
+        "subcategory": "Pastries",
+        "food_group": "Grains",
+        "contains": [
+          "gluten",
+          "dairy"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "samosa chaat",
+          "chai and samosa",
+          "appetizer platter"
+        ],
+        "aliases": [
+          "vegetable samosa",
+          "aloo samosa",
+          "punjabi samosa"
+        ],
+        "calories": 310,
+        "carbs": 33.16,
+        "protein": 5.14,
+        "fiber": 1.8,
+        "fat": 17.47,
+        "sodium": 388,
+        "sugar": 1.28,
+        "saturated_fat": 4.406,
+        "notes": "Deep-fried, as eaten: wheat pastry around spiced potato and peas; the frying oil is already counted. USDA's survey recipe makes the dough with butter and yogurt. A large one is about 100 g, a cocktail one 25 g. Meat samosas are not this row.",
+        "tags": [
+          "snack"
+        ],
+        "serving_grams": 100,
+        "iron": 2.16,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 2708730
+        }
+      },
+      {
+        "id": "yorkshire-pudding",
+        "name": "Yorkshire pudding",
+        "category": "Bread & rolls",
+        "subcategory": "Pancakes & waffles",
+        "food_group": "Grains",
+        "contains": [
+          "gluten",
+          "dairy",
+          "eggs"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "Sunday roast",
+          "toad in the hole",
+          "popovers with jam"
+        ],
+        "aliases": [
+          "popover",
+          "yorkshire pud",
+          "dutch baby"
+        ],
+        "calories": 268,
+        "carbs": 35.28,
+        "protein": 11.05,
+        "fiber": 1.1,
+        "fat": 9.2,
+        "sodium": 284,
+        "sugar": 4.04,
+        "saturated_fat": 4.136,
+        "notes": "Baked, as eaten: an egg, milk and flour batter puffed in a hot tin; one is about 31 g. USDA lists it as popover, baked with a little butter. A Yorkshire pudding baked in beef dripping holds more fat than this and is then not vegetarian.",
+        "tags": [],
+        "serving_grams": 31,
+        "iron": 2.81,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 2707846
+        }
+      },
+      {
+        "id": "bread-stuffing",
+        "name": "Bread stuffing (prepared)",
+        "category": "Prepared mixes",
+        "subcategory": "Stuffing mixes",
+        "food_group": "Grains",
+        "contains": [
+          "gluten",
+          "dairy"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "Thanksgiving dinner",
+          "roast turkey",
+          "roast chicken"
+        ],
+        "aliases": [
+          "stuffing",
+          "prepared stuffing",
+          "sage stuffing",
+          "bread dressing"
+        ],
+        "calories": 177,
+        "carbs": 21.71,
+        "protein": 3.14,
+        "fiber": 0.9,
+        "fat": 8.51,
+        "sodium": 471,
+        "sugar": 2.35,
+        "saturated_fat": 1.66,
+        "notes": "Prepared, as served: seasoned dry bread cubes moistened with water and fat (USDA's survey recipe: dry mix, water, margarine). At home it is usually made with butter, which the dairy tag assumes, and often with chicken or turkey broth. The dry mix is a separate row. Half a cup is about 100 g.",
+        "form": "cooked",
+        "tags": [],
+        "serving_grams": 100,
+        "iron": 1.09,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 2707687
+        }
+      },
+      {
+        "id": "coconut-fresh",
+        "name": "Coconut (fresh, grated)",
+        "category": "Nuts",
+        "subcategory": "Coconut",
+        "food_group": "Nuts & seeds",
+        "contains": [
+          "tree_nut"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "coconut chutney",
+          "pol sambol",
+          "avial"
+        ],
+        "aliases": [
+          "fresh coconut",
+          "grated coconut",
+          "coconut meat",
+          "mature coconut",
+          "raw coconut"
+        ],
+        "calories": 354,
+        "carbs": 15.2,
+        "protein": 3.33,
+        "fiber": 9,
+        "fat": 33.5,
+        "sodium": 20,
+        "sugar": 6.23,
+        "saturated_fat": 29.7,
+        "notes": "Raw meat of the mature brown coconut, about half water. Dried (desiccated) coconut is a separate row and nearly twice as concentrated; the soft flesh of young green coconut is another. A piece 2 by 2 by half an inch is 45 g, a cup shredded 80 g.",
+        "form": "fresh",
+        "tags": [
+          "high-fiber"
+        ],
+        "serving_grams": 45,
+        "iron": 2.43,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 170169
+        }
+      },
+      {
+        "id": "plantain-fried-green",
+        "name": "Plantain (green, fried)",
+        "category": "Starchy vegetables",
+        "subcategory": "Tropical starches",
+        "food_group": "Vegetables",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "tostones",
+          "mofongo",
+          "patacones"
+        ],
+        "aliases": [
+          "tostones",
+          "patacones",
+          "fried green plantain"
+        ],
+        "calories": 309,
+        "carbs": 49.2,
+        "protein": 1.5,
+        "fiber": 3.5,
+        "fat": 11.8,
+        "sodium": 2,
+        "sugar": 3.63,
+        "saturated_fat": 3.69,
+        "notes": "Fried in oil, as eaten: slices of unripe plantain; the frying oil is already counted (about 12 g fat per 100 g). Nearly half its weight is carbohydrate, mostly starch. Ten quarter-inch slices are 53 g, a cup 118 g.",
+        "tags": [],
+        "serving_grams": 118,
+        "iron": 0.67,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168199
+        }
+      },
+      {
+        "id": "plantain-fried-ripe",
+        "name": "Plantain (ripe, fried)",
+        "category": "Starchy vegetables",
+        "subcategory": "Tropical starches",
+        "food_group": "Vegetables",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "maduros",
+          "kelewele",
+          "rice and beans with plantain"
+        ],
+        "aliases": [
+          "maduros",
+          "platanos maduros",
+          "fried ripe plantain",
+          "fried sweet plantain"
+        ],
+        "calories": 236,
+        "carbs": 40.8,
+        "protein": 1.42,
+        "fiber": 3.2,
+        "fat": 7.51,
+        "sodium": 6,
+        "sugar": 21.8,
+        "saturated_fat": 1.82,
+        "notes": "Fried in oil, as eaten: slices of ripe (yellow) plantain as served in Latin American restaurants; the frying oil is already counted (about 7.5 g fat per 100 g). Half of its carbohydrate is sugar. A cup is 169 g.",
+        "tags": [],
+        "serving_grams": 169,
+        "iron": 0.62,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168200
+        }
+      },
+      {
+        "id": "pumpkin-canned",
+        "name": "Pumpkin puree (canned)",
+        "category": "Other vegetables",
+        "subcategory": "Winter squash",
+        "food_group": "Vegetables",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "pumpkin pie",
+          "pumpkin soup",
+          "pumpkin bread"
+        ],
+        "aliases": [
+          "canned pumpkin",
+          "pumpkin puree",
+          "tinned pumpkin",
+          "solid-pack pumpkin"
+        ],
+        "calories": 34,
+        "carbs": 8.09,
+        "protein": 1.1,
+        "fiber": 2.9,
+        "fat": 0.28,
+        "sodium": 5,
+        "sugar": 3.3,
+        "saturated_fat": 0.146,
+        "notes": "Canned, without salt: cooked pumpkin flesh, strained, nothing added. Denser than boiled fresh pumpkin (the Pumpkin row). Not pumpkin-pie mix, which is sweetened and spiced. Half a cup is about 122 g.",
+        "form": "canned",
+        "tags": [
+          "low-cal"
+        ],
+        "serving_grams": 122,
+        "iron": 1.39,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168450
+        }
+      },
+      {
+        "id": "hungarian-wax-pepper",
+        "name": "Hungarian wax pepper",
+        "category": "Peppers & nightshades",
+        "subcategory": "Chili peppers",
+        "food_group": "Vegetables",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "lecso",
+          "halaszle",
+          "stuffed peppers"
+        ],
+        "aliases": [
+          "hungarian pepper",
+          "wax pepper",
+          "yellow wax pepper",
+          "banana pepper"
+        ],
+        "calories": 29,
+        "carbs": 6.7,
+        "protein": 0.8,
+        "fiber": 1,
+        "fat": 0.41,
+        "sodium": 1,
+        "sugar": 3.53,
+        "saturated_fat": 0.046,
+        "notes": "Raw. A pale yellow, mild to medium-hot pepper; one is about 27 g.",
+        "tags": [
+          "low-cal"
+        ],
+        "serving_grams": 27,
+        "iron": 0.46,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 168578
+        }
+      },
+      {
+        "id": "coleslaw",
+        "name": "Coleslaw",
+        "category": "Leafy greens",
+        "subcategory": "Cabbage",
+        "food_group": "Vegetables",
+        "contains": [
+          "eggs"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "barbecue plate",
+          "pulled-meat sandwich",
+          "fish and chips"
+        ],
+        "aliases": [
+          "cole slaw",
+          "slaw",
+          "creamy coleslaw"
+        ],
+        "calories": 117,
+        "carbs": 10.45,
+        "protein": 0.94,
+        "fiber": 1.9,
+        "fat": 7.98,
+        "sodium": 280,
+        "sugar": 7.44,
+        "saturated_fat": 1.233,
+        "notes": "Prepared: shredded cabbage with carrot and onion in a sweetened mayonnaise-type dressing (USDA's survey recipe, about one part dressing to three and a half of vegetables). Vinegar slaws without mayonnaise are much leaner. Half a cup is about 110 g.",
+        "tags": [],
+        "serving_grams": 110,
+        "iron": 0.14,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 2709815
+        }
+      },
+      {
+        "id": "rhubarb",
+        "name": "Rhubarb",
+        "category": "Temperate fruits",
+        "subcategory": "Other fruits",
+        "food_group": "Fruits",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "rhubarb crumble",
+          "strawberry-rhubarb pie",
+          "compote"
+        ],
+        "aliases": [
+          "rhubarb stalks",
+          "pie plant"
+        ],
+        "calories": 21,
+        "carbs": 4.54,
+        "protein": 0.9,
+        "fiber": 1.8,
+        "fat": 0.2,
+        "sodium": 4,
+        "sugar": 1.1,
+        "saturated_fat": 0.053,
+        "notes": "Raw stalks, trimmed (the leaves are not eaten); a cup diced is 122 g. Very sour, so it is nearly always cooked with sugar, which is not counted here.",
+        "tags": [
+          "dessert",
+          "low-cal"
+        ],
+        "serving_grams": 122,
+        "iron": 0.22,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 167758
+        }
+      },
+      {
+        "id": "pickled-radish",
+        "name": "Pickled radish (takuan, danmuji)",
+        "category": "Pickled vegetables",
+        "subcategory": "Other pickled",
+        "food_group": "Condiments & sauces",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "kimbap",
+          "Japanese breakfast",
+          "bento"
+        ],
+        "aliases": [
+          "takuan",
+          "danmuji",
+          "pickled daikon",
+          "yellow pickled radish"
+        ],
+        "calories": 34,
+        "carbs": 7.68,
+        "protein": 0.56,
+        "fiber": 1.3,
+        "fat": 0.1,
+        "sodium": 977,
+        "sugar": 6.41,
+        "saturated_fat": 0.027,
+        "notes": "Radish pickled in a sweetened, salted vinegar brine, as eaten (USDA's survey recipe). The yellow Japanese and Korean pickles are made from daikon in the same way. About 6 g sugar and nearly 1,000 mg sodium per 100 g.",
+        "form": "pickled",
+        "tags": [
+          "condiment",
+          "high-sodium",
+          "low-cal"
+        ],
+        "serving_grams": 30,
+        "iron": 0.29,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 2710099
+        }
+      },
+      {
+        "id": "pickled-mustard-greens",
+        "name": "Mustard greens (pickled)",
+        "category": "Pickled vegetables",
+        "subcategory": "Other pickled",
+        "food_group": "Condiments & sauces",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "dan dan noodles",
+          "khao soi",
+          "gua bao"
+        ],
+        "aliases": [
+          "pickled mustard greens",
+          "suan cai",
+          "salted mustard cabbage",
+          "preserved mustard greens",
+          "pak kad dong",
+          "dua cai chua"
+        ],
+        "calories": 28,
+        "carbs": 5.63,
+        "protein": 1.1,
+        "fiber": 3.1,
+        "fat": 0.1,
+        "sodium": 717,
+        "sugar": 1.4,
+        "saturated_fat": 0.013,
+        "notes": "Salted and soured mustard cabbage, as eaten (USDA: mustard cabbage, salted). Energy much as the fresh leaf, with about 700 mg sodium per 100 g.",
+        "form": "pickled",
+        "tags": [
+          "condiment",
+          "fermented",
+          "high-sodium",
+          "low-cal"
+        ],
+        "serving_grams": 30,
+        "iron": 0.7,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 169891
+        }
+      },
+      {
+        "id": "curd-cheese-full-fat",
+        "name": "Curd cheese (full-fat, tvorog)",
+        "category": "Fresh cheese",
+        "subcategory": "Fresh cheese",
+        "food_group": "Dairy",
+        "contains": [
+          "dairy"
+        ],
+        "group_weights": [
+          0,
+          0,
+          1
+        ],
+        "examples": [
+          "syrniki",
+          "sernik",
+          "blintz filling"
+        ],
+        "aliases": [
+          "tvorog",
+          "twarog",
+          "full-fat farmer's cheese",
+          "pressed curd cheese"
+        ],
+        "calories": 148,
+        "carbs": 4.33,
+        "protein": 10.96,
+        "fiber": 0,
+        "fat": 9.73,
+        "sodium": 330,
+        "sugar": 2.52,
+        "saturated_fat": 6.029,
+        "notes": "Fresh pressed curd cheese with its fat, about 10 percent (USDA's survey record for farmer's cheese: creamed cottage cheese enriched with milk fat). A firmer US farmer cheese of the same fat reads 14 g protein per 100 g on its label (FDC 2651917). The Farmer's cheese row is the lean kind, about 1 percent fat. Half a cup is about 105 g.",
+        "tags": [],
+        "serving_grams": 105,
+        "iron": 0,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 2705749
+        }
+      },
+      {
+        "id": "white-sauce",
+        "name": "White sauce (béchamel)",
+        "category": "Sauces",
+        "subcategory": "Cooking sauces",
+        "food_group": "Condiments & sauces",
+        "contains": [
+          "dairy",
+          "gluten"
+        ],
+        "group_weights": [
+          0,
+          0,
+          1
+        ],
+        "examples": [
+          "lasagna",
+          "croque-monsieur",
+          "moussaka"
+        ],
+        "aliases": [
+          "bechamel",
+          "bechamel sauce",
+          "besciamella"
+        ],
+        "calories": 147,
+        "carbs": 9.17,
+        "protein": 3.84,
+        "fiber": 0.2,
+        "fat": 10.6,
+        "sodium": 354,
+        "sugar": 4.38,
+        "saturated_fat": 2.85,
+        "notes": "Prepared, medium thickness: milk thickened with a roux of fat and wheat flour (about 2 tablespoons of each per cup of milk), salted. USDA's home recipe uses margarine; made with butter it has more saturated fat. A quarter cup is about 62 g.",
+        "tags": [],
+        "serving_grams": 62,
+        "iron": 0.33,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 174525
+        }
+      },
+      {
+        "id": "dulce-de-leche",
+        "name": "Dulce de leche",
+        "category": "Jams & preserves",
+        "subcategory": "Sweet spreads",
+        "food_group": "Sweets",
+        "contains": [
+          "dairy"
+        ],
+        "group_weights": [
+          0,
+          0,
+          1
+        ],
+        "examples": [
+          "alfajores",
+          "banoffee pie",
+          "spread on toast"
+        ],
+        "aliases": [
+          "doce de leite",
+          "arequipe",
+          "milk caramel",
+          "caramelized condensed milk"
+        ],
+        "calories": 315,
+        "carbs": 55.4,
+        "protein": 6.84,
+        "fiber": 0,
+        "fat": 7.35,
+        "sodium": 129,
+        "sugar": 49.7,
+        "saturated_fat": 4.53,
+        "notes": "Milk and sugar cooked down to a thick caramel spread, as sold; a tablespoon is 19 g. Half its weight is sugar. Close to sweetened condensed milk, which it can be made from.",
+        "tags": [
+          "dessert"
+        ],
+        "serving_grams": 19,
+        "iron": 0.17,
+        "source": {
+          "db": "USDA FDC",
+          "fdc_id": 173461
+        }
+      },
+      {
+        "id": "lingonberry-jam",
+        "name": "Lingonberry jam",
+        "category": "Jams & preserves",
+        "subcategory": "Fruit preserves",
+        "food_group": "Sweets",
+        "contains": [],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "Swedish meatballs",
+          "pancakes",
+          "potato pancakes"
+        ],
+        "aliases": [
+          "lingonberry preserves",
+          "lingonberry sauce",
+          "lingonsylt"
+        ],
+        "calories": 175,
+        "carbs": 45,
+        "protein": 0,
+        "fiber": 2.5,
+        "fat": 0,
+        "sodium": 0,
+        "sugar": 45,
+        "saturated_fat": 0,
+        "notes": "Lingonberries stirred or cooked with sugar, as sold in jars; a tablespoon is 20 g. Brand-label values (48 percent berries). A little sweeter than canned cranberry sauce.",
+        "tags": [
+          "condiment"
+        ],
+        "serving_grams": 20,
+        "iron": 0,
+        "source": {
+          "db": "label",
+          "note": "Felix Lingonberries (FDC branded record 2025975), 20 g (1 tbsp): 35 kcal, 0 g fat, 9 g carbohydrate, 0.5 g fiber, 9 g sugars, 0 g protein, 0 mg sodium; lingonberries (48%), sugar, water, fruit pectin. Iron is not on the label and is entered as 0"
+        }
+      },
+      {
+        "id": "chocolate-sprinkles",
+        "name": "Chocolate sprinkles",
+        "category": "Candy & desserts",
+        "subcategory": "Confectionery",
+        "food_group": "Sweets",
+        "contains": [
+          "caffeine"
+        ],
+        "group_weights": [
+          0,
+          1,
+          0
+        ],
+        "examples": [
+          "brigadeiros",
+          "ice cream topping",
+          "cupcakes"
+        ],
+        "aliases": [
+          "chocolate jimmies",
+          "chocolate vermicelli",
+          "granulado",
+          "hagelslag",
+          "chocolate strands"
+        ],
+        "calories": 490,
+        "carbs": 72.4,
+        "protein": 3.45,
+        "fiber": 3.4,
+        "fat": 20.7,
+        "sodium": 3,
+        "sugar": 48.3,
+        "saturated_fat": 20.7,
+        "notes": "Sugar, starch, palm fat and a little cocoa, as sold; mostly sugar, with less fat than chocolate itself. Brand-label values; a teaspoon is about 4 g. Usually glazed with shellac.",
+        "tags": [
+          "dessert"
+        ],
+        "serving_grams": 4,
+        "iron": 3.45,
+        "source": {
+          "db": "label",
+          "note": "McKinnon's Chocolate Sprinkles (FDC branded record 2476561), 29 g (2 tbsp): 142 kcal, 6 g fat, 6 g saturated fat, 21 g carbohydrate, 1 g fiber, 14 g sugars, 1 g protein, 1 mg sodium, 1 mg iron, 123 mg potassium; sugar, corn starch, palm oil, palm kernel oil, cocoa, sunflower lecithin, dextrin, confectioner's glaze, flavor, carnauba wax. The 4 g teaspoon is the serving on other brands' labels (FDC 1863608, 2524509)"
+        }
+      }
+    ]
+  },
+  "micronutrients": {
+    "kielbasa": {
+      "potassium": 217,
+      "magnesium": 14,
+      "fdc_id": 173879
+    },
+    "frankfurter-pork-beef": {
+      "potassium": 141,
+      "magnesium": 15,
+      "fdc_id": 174615
+    },
+    "biltong": {
+      "potassium": 789,
+      "fdc_id": 2663838
+    },
+    "picanha": {
+      "potassium": 361,
+      "magnesium": 26,
+      "fdc_id": 173061
+    },
+    "veal-shank": {
+      "potassium": 305,
+      "magnesium": 25,
+      "fdc_id": 172569
+    },
+    "ground-veal": {
+      "potassium": 337,
+      "magnesium": 24,
+      "fdc_id": 175291
+    },
+    "sablefish": {
+      "potassium": 459,
+      "magnesium": 71,
+      "fdc_id": 174240
+    },
+    "sea-bass-raw": {
+      "potassium": 256,
+      "magnesium": 41,
+      "fdc_id": 175142
+    },
+    "gravlax": {
+      "potassium": 404,
+      "fdc_id": 2510293
+    },
+    "injera": {
+      "potassium": 102,
+      "magnesium": 43,
+      "fdc_id": 2707796
+    },
+    "dosa": {
+      "potassium": 104,
+      "magnesium": 14,
+      "fdc_id": 2708347
+    },
+    "bulgur-dry": {
+      "potassium": 410,
+      "magnesium": 164,
+      "fdc_id": 170688
+    },
+    "self-rising-flour": {
+      "potassium": 124,
+      "magnesium": 19,
+      "fdc_id": 168895
+    },
+    "rye-crispbread": {
+      "potassium": 319,
+      "magnesium": 78,
+      "fdc_id": 172739
+    },
+    "ladyfingers": {
+      "potassium": 113,
+      "magnesium": 12,
+      "fdc_id": 174959
+    },
+    "pound-cake": {
+      "potassium": 149,
+      "magnesium": 8,
+      "fdc_id": 172704
+    },
+    "samosa": {
+      "potassium": 166,
+      "magnesium": 16,
+      "fdc_id": 2708730
+    },
+    "yorkshire-pudding": {
+      "potassium": 221,
+      "magnesium": 24,
+      "fdc_id": 2707846
+    },
+    "bread-stuffing": {
+      "potassium": 72,
+      "magnesium": 12,
+      "fdc_id": 2707687
+    },
+    "coconut-fresh": {
+      "potassium": 356,
+      "magnesium": 32,
+      "fdc_id": 170169
+    },
+    "plantain-fried-green": {
+      "potassium": 482,
+      "magnesium": 58,
+      "fdc_id": 168199
+    },
+    "plantain-fried-ripe": {
+      "potassium": 507,
+      "magnesium": 45,
+      "fdc_id": 168200
+    },
+    "pumpkin-canned": {
+      "potassium": 206,
+      "magnesium": 23,
+      "fdc_id": 168450
+    },
+    "hungarian-wax-pepper": {
+      "potassium": 202,
+      "magnesium": 16,
+      "fdc_id": 168578
+    },
+    "coleslaw": {
+      "potassium": 172,
+      "magnesium": 11,
+      "fdc_id": 2709815
+    },
+    "rhubarb": {
+      "potassium": 288,
+      "magnesium": 12,
+      "fdc_id": 167758
+    },
+    "pickled-radish": {
+      "potassium": 194,
+      "magnesium": 8,
+      "fdc_id": 2710099
+    },
+    "pickled-mustard-greens": {
+      "potassium": 246,
+      "magnesium": 15,
+      "fdc_id": 169891
+    },
+    "curd-cheese-full-fat": {
+      "potassium": 117,
+      "magnesium": 8,
+      "fdc_id": 2705749
+    },
+    "white-sauce": {
+      "potassium": 156,
+      "magnesium": 14,
+      "fdc_id": 174525
+    },
+    "dulce-de-leche": {
+      "potassium": 350,
+      "magnesium": 22,
+      "fdc_id": 173461
+    },
+    "chocolate-sprinkles": {
+      "potassium": 424,
+      "fdc_id": 2476561
+    }
+  }
+}

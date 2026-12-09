@@ -1,0 +1,315 @@
+{
+  "id": "970-tag-fixes",
+  "description": "Tag corrections found by the reviews. Homemade salami is ground beef by its own notes: pork is removed (meat stays) and the salami example becomes sucuk, the dry-cured beef sausage of the same category. Twelve corpus-titled meals listed a pork or gelatin example (eleven pork, one gelatin) while their notes make it one choice among others or name none; none is such a dish by nature, so no tag is added and the example becomes the pork-free row of the same category (turkey bacon, turkey sausage, deli turkey, ground beef, shortening), or is dropped where the dish holds no other candy (dirt pudding). Four desserts take dessert and two drinks take snack in place of dinner and lunch, as the other desserts and drinks do; so do a cream tea, a punch, a pan of cookie bars and a dessert salad found the same way. omega3-rich is removed from seven rows whose serving gives less than a day's adequate intake (0.25 g of EPA, DPA and DHA, or 1.1 g of ALA): dried fig 0 g (USDA 174665), fish sauce under 0.001 g (174531), Worcestershire 0 g (171610), blue cheese 0.07 g ALA (172175), shelf-stable pesto 0.53 g ALA (171580), a melon holding 0.14 g of fat in all (cantaloupe 169092, casaba 169093), and muhammara, at most 0.75 g ALA if all its fat were walnut fat (170187; USDA has no record of the dip). Caesar dressing keeps the tag: its record gives 1.16 g ALA a serving, from the oil and not the anchovy (169055). Eight corpus records get back the cuisine American that the duplicate removed in 620 had carried.",
+  "ingredients": {
+    "tags_remove": {
+      "dried-fig": [
+        "omega3-rich"
+      ],
+      "crenshaw-melon": [
+        "omega3-rich"
+      ],
+      "worcestershire": [
+        "omega3-rich"
+      ],
+      "gorgonzola": [
+        "omega3-rich"
+      ],
+      "fish-sauce": [
+        "omega3-rich"
+      ],
+      "pesto-basil": [
+        "omega3-rich"
+      ],
+      "muhammara": [
+        "omega3-rich"
+      ]
+    }
+  },
+  "meals": {
+    "set": {
+      "corpus-titled-salami": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "tomato",
+          "salt-table",
+          "garlic-powder",
+          "liquid-smoke",
+          "garlic",
+          "sucuk"
+        ]
+      },
+      "corpus-titled-stuffed-mushrooms": {
+        "example_ingredients": [
+          "mushroom-white",
+          "onion",
+          "white-bread",
+          "parmesan",
+          "butter",
+          "salt-table",
+          "turkey-sausage",
+          "parsley",
+          "tomato"
+        ]
+      },
+      "corpus-titled-fried-rice": {
+        "example_ingredients": [
+          "snow-peas",
+          "white-rice",
+          "soy-sauce",
+          "egg-whole",
+          "olive-oil",
+          "bell-pepper-green",
+          "turkey-bacon",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-lentil-soup": {
+        "example_ingredients": [
+          "celery",
+          "lentils-brown",
+          "lentils-green",
+          "potato-russet",
+          "tomato-sauce-canned",
+          "bell-pepper-green",
+          "salt-table",
+          "pandan-leaf",
+          "olive-oil",
+          "bay-leaf-dried",
+          "turkey-bacon",
+          "lentil-soup"
+        ]
+      },
+      "corpus-titled-black-bean-soup": {
+        "example_ingredients": [
+          "black-beans",
+          "onion-red",
+          "bell-pepper-green",
+          "bell-pepper-red",
+          "black-pepper",
+          "cayenne",
+          "kaffir-lime-leaf",
+          "salt-table",
+          "olive-oil",
+          "chicken-breast",
+          "potato-red",
+          "turkey-sausage",
+          "chicken-broth"
+        ]
+      },
+      "corpus-titled-flour-tortillas": {
+        "example_ingredients": [
+          "all-purpose-flour",
+          "salt-table",
+          "baking-powder",
+          "shortening",
+          "olive-oil"
+        ]
+      },
+      "corpus-titled-dirt-pudding": {
+        "example_ingredients": [
+          "cream-cheese",
+          "whole-milk",
+          "powdered-sugar",
+          "butter",
+          "margarine-stick",
+          "oreo"
+        ]
+      },
+      "corpus-titled-pasta-e-fagioli": {
+        "example_ingredients": [
+          "celery",
+          "bell-pepper-red",
+          "white-pasta",
+          "parsley",
+          "olive-oil",
+          "salt-table",
+          "great-northern-beans",
+          "cannellini-beans",
+          "sweet-potato",
+          "parmesan",
+          "chicken-breast",
+          "turkey-sausage"
+        ]
+      },
+      "corpus-titled-italian-wedding-soup": {
+        "example_ingredients": [
+          "celery",
+          "escarole",
+          "egg-whole",
+          "parmesan",
+          "parsley",
+          "ground-beef-80-20",
+          "salt-table",
+          "white-bread",
+          "white-pasta",
+          "potato-russet",
+          "turkey-sausage",
+          "chicken-broth"
+        ]
+      },
+      "corpus-titled-wild-rice-soup": {
+        "example_ingredients": [
+          "celery",
+          "white-rice",
+          "chicken-breast",
+          "butter",
+          "carrot",
+          "turkey-bacon",
+          "salt-table",
+          "whole-milk",
+          "bell-pepper-green",
+          "mushroom-white",
+          "chicken-broth"
+        ]
+      },
+      "corpus-titled-turkey-stuffing": {
+        "example_ingredients": [
+          "celery",
+          "croutons",
+          "salt-table",
+          "sage",
+          "turkey-thigh",
+          "butter",
+          "egg-whole",
+          "tomato",
+          "deli-turkey",
+          "turkey-sausage"
+        ]
+      },
+      "corpus-titled-spring-rolls": {
+        "example_ingredients": [
+          "bean-sprouts",
+          "fish-sauce",
+          "soy-sauce",
+          "vegetable-oil-blend",
+          "rice-noodles",
+          "potato-russet",
+          "bell-pepper-green",
+          "cabbage-green",
+          "ground-beef-80-20",
+          "egg-yolk",
+          "spring-roll-wrapper",
+          "salt-table",
+          "mushroom-white",
+          "parsley"
+        ]
+      },
+      "corpus-titled-stuffed-chicken-breast": {
+        "example_ingredients": [
+          "chicken-breast",
+          "garlic",
+          "white-bread",
+          "salt-table",
+          "bell-pepper-green",
+          "feta",
+          "deli-turkey",
+          "parsley"
+        ]
+      },
+      "corpus-titled-cheese-cake": {
+        "cuisine": "American"
+      },
+      "corpus-titled-oatmeal-cookies": {
+        "cuisine": "American"
+      },
+      "corpus-titled-stew": {
+        "cuisine": "American"
+      },
+      "corpus-titled-rolls": {
+        "cuisine": "American"
+      },
+      "corpus-cheesy-bacon-potato-bake-2": {
+        "cuisine": "American"
+      },
+      "corpus-titled-punch": {
+        "cuisine": "American"
+      },
+      "corpus-titled-vegetable-salad": {
+        "cuisine": "American"
+      },
+      "corpus-titled-hot-cocoa-mix": {
+        "cuisine": "American"
+      }
+    },
+    "contains_remove": {
+      "corpus-titled-salami": [
+        "pork"
+      ]
+    },
+    "tags_add": {
+      "kunefe": [
+        "dessert"
+      ],
+      "halwa-semolina": [
+        "dessert"
+      ],
+      "crepe-suzette": [
+        "dessert"
+      ],
+      "chocolate-fondue": [
+        "dessert"
+      ],
+      "agua-fresca-watermelon": [
+        "snack"
+      ],
+      "turkish-coffee": [
+        "snack"
+      ],
+      "scones-cream-jam": [
+        "snack"
+      ],
+      "corpus-titled-champagne-punch": [
+        "snack"
+      ],
+      "corpus-titled-chocolate-chip-bars": [
+        "dessert"
+      ],
+      "corpus-titled-glazed-fruit-salad": [
+        "dessert"
+      ]
+    },
+    "tags_remove": {
+      "kunefe": [
+        "dinner",
+        "lunch"
+      ],
+      "halwa-semolina": [
+        "dinner",
+        "lunch"
+      ],
+      "crepe-suzette": [
+        "dinner",
+        "lunch"
+      ],
+      "chocolate-fondue": [
+        "dinner",
+        "lunch"
+      ],
+      "agua-fresca-watermelon": [
+        "dinner",
+        "lunch"
+      ],
+      "turkish-coffee": [
+        "dinner",
+        "lunch"
+      ],
+      "scones-cream-jam": [
+        "dinner",
+        "lunch"
+      ],
+      "corpus-titled-champagne-punch": [
+        "dinner",
+        "lunch"
+      ],
+      "corpus-titled-chocolate-chip-bars": [
+        "dinner",
+        "lunch"
+      ],
+      "corpus-titled-glazed-fruit-salad": [
+        "dinner",
+        "lunch"
+      ]
+    }
+  }
+}

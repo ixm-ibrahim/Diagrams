@@ -64,6 +64,12 @@ const PULSE_BASE      = 1.4;
 const PULSE_AMPLITUDE = 0.22;
 const PULSE_FREQ_HZ   = 1.6;
 
+// The largest factor a dot is ever drawn at: the peak of a selection pulse
+// on a dot the Size axis has already grown to its maximum. The cloud's
+// bounds are padded by this much so they hold whatever a dot is doing.
+const MAX_INSTANCE_SCALE =
+  Math.max(HOVER_SCALE, PULSE_BASE + PULSE_AMPLITUDE) * SIZE_AXIS_MAX_MUL;
+
 // Batch 11: when a selected dot is hidden by the current filters,
 // render it at FULL pulse scale (same as a normal selection) and force
 // pure red so the "this is filtered out" signal is unmistakable. The
@@ -83,8 +89,29 @@ function easeOutCubic(t) {
   return 1 - Math.pow(1 - t, 3);
 }
 
+/* People who ask their system for less motion get a selection that stands
+ * still (a larger dot with a steady halo) and a cloud that appears at once
+ * instead of growing in. The preference is followed live, because it can be
+ * switched while the app is open. */
+const REDUCED_MOTION_QUERY = '(prefers-reduced-motion: reduce)';
+
 export function buildPoints(scene, ingredients, axes, ranges, { animate = true } = {}) {
   const n = ingredients.length;
+
+  const motionQuery = typeof window !== 'undefined' && typeof window.matchMedia === 'function'
+    ? window.matchMedia(REDUCED_MOTION_QUERY)
+    : null;
+  let reducedMotion = !!(motionQuery && motionQuery.matches);
+  function onMotionPreference(ev) { reducedMotion = !!ev.matches; }
+  if (motionQuery && motionQuery.addEventListener) {
+    motionQuery.addEventListener('change', onMotionPreference);
+  }
+  // -1..1 phase of the selection pulse; held at its midpoint under reduced motion.
+  function pulseWave(now) {
+    if (reducedMotion) return 0;
+    const tSec = (now || performance.now()) / 1000;
+    return Math.sin(tSec * 2 * Math.PI * PULSE_FREQ_HZ);
+  }
 
   const geometry = new THREE.SphereGeometry(SPHERE_RADIUS, SPHERE_SEGMENTS[0], SPHERE_SEGMENTS[1]);
   const material = new THREE.MeshLambertMaterial({ color: 0xffffff });
@@ -280,7 +307,9 @@ export function buildPoints(scene, ingredients, axes, ranges, { animate = true }
       // user can still read what food group it belongs to.
       mesh.setColorAt(i, tmpColor);
     }
-    mesh.instanceColor.needsUpdate = true;
+    // three creates the colour buffer on the first setColorAt, so a mesh
+    // with no instances never gets one.
+    if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
   }
   writeColors();
 
@@ -292,7 +321,44 @@ export function buildPoints(scene, ingredients, axes, ranges, { animate = true }
   let currentAxes = axes;
   let nutrientUnit = '100g'; // 'serving' to enable scaling
   let getScale = makeScaleGetter(nutrientUnit);
-  let positions = normalizeDataset(ingredients, currentAxes, getScale).positions;
+  // Nothing to plot is a legitimate state (a level whose every item has
+  // been switched off at the source), and the normaliser rejects an empty
+  // list outright.
+  function projectDataset() {
+    return n > 0 ? normalizeDataset(ingredients, currentAxes, getScale).positions : [];
+  }
+  let positions = projectDataset();
+
+  /* three computes an InstancedMesh's bounding sphere once, the first time
+   * it is needed, and from then on both its raycast and the renderer's
+   * frustum test trust the cached value. The dots move whenever the axes or
+   * the unit change, so a sphere left over from the first layout makes
+   * every dot outside it impossible to hover or click (the ray is rejected
+   * before any instance is tested) and can cull the whole cloud when the
+   * camera is close. The sphere is therefore owned here and rebuilt
+   * wherever `positions` is. It is taken from the dot centres and padded
+   * for the largest scale a dot can reach, so the fade-in, hover, the
+   * selection pulse, the Size axis and hidden (zero-scale) dots never
+   * invalidate it. */
+  const boundsBox = new THREE.Box3();
+  const boundsPoint = new THREE.Vector3();
+  mesh.boundingSphere = new THREE.Sphere();
+  function refreshBounds() {
+    boundsBox.makeEmpty();
+    for (let i = 0; i < n; i++) {
+      const p = positions[i];
+      // A missing nutrient value projects to NaN, and one NaN would poison
+      // the whole box, leaving nothing pickable.
+      if (Number.isFinite(p.x) && Number.isFinite(p.y) && Number.isFinite(p.z)) {
+        boundsBox.expandByPoint(boundsPoint.set(p.x, p.y, p.z));
+      }
+    }
+    boundsBox.getBoundingSphere(mesh.boundingSphere);
+    if (!mesh.boundingSphere.isEmpty()) {
+      mesh.boundingSphere.radius += SPHERE_RADIUS * MAX_INSTANCE_SCALE;
+    }
+  }
+  refreshBounds();
 
   const currentScale = new Float32Array(n);
 
@@ -308,12 +374,13 @@ export function buildPoints(scene, ingredients, axes, ranges, { animate = true }
     mesh.instanceMatrix.needsUpdate = true;
   }
 
-  currentScale.fill(animate ? 0 : 1);
+  const fadeIn = animate && !reducedMotion;
+  currentScale.fill(fadeIn ? 0 : 1);
   writeMatrices();
   scene.add(mesh);
 
   let startTime = performance.now();
-  let fadeDone = !animate;
+  let fadeDone = !fadeIn;
   // Per-instance stagger: spread the dataset's reveal across
   // FADE_TOTAL_STAGGER_MS so larger datasets still finish promptly.
   const perPointDelayMs = n > 1 ? FADE_TOTAL_STAGGER_MS / n : 0;
@@ -347,15 +414,13 @@ export function buildPoints(scene, ingredients, axes, ranges, { animate = true }
     const isHidden = hiddenSet && hiddenSet.has(id);
     if (isHidden) {
       if (i !== selectedIndex && i !== previewIndex) return 0;
-      const tSec = (now || performance.now()) / 1000;
-      const base = PULSE_BASE + PULSE_AMPLITUDE * Math.sin(tSec * 2 * Math.PI * PULSE_FREQ_HZ);
+      const base = PULSE_BASE + PULSE_AMPLITUDE * pulseWave(now);
       return base * sizeAxisMultiplier(i);
     }
 
     let base;
     if (i === selectedIndex || i === previewIndex) {
-      const tSec = (now || performance.now()) / 1000;
-      base = PULSE_BASE + PULSE_AMPLITUDE * Math.sin(tSec * 2 * Math.PI * PULSE_FREQ_HZ);
+      base = PULSE_BASE + PULSE_AMPLITUDE * pulseWave(now);
     } else if (i === hoveredIndex) {
       base = HOVER_SCALE;
     } else {
@@ -376,6 +441,13 @@ export function buildPoints(scene, ingredients, axes, ranges, { animate = true }
     return !!(id && hiddenSet.has(id));
   }
 
+  /* Advance the dots by one frame. Returns whether anything is still in
+   * motion (the load fade-in, a hover or size tween, a selection or preview
+   * pulse), so a frame loop that draws only when needed can tell an
+   * animating cloud from one at rest. Changes made through the setters
+   * (colours, filters, axes) are not reported here; the caller made them.
+   * Under reduced motion a selection does not pulse, so a cloud with a
+   * selected dot comes to rest like any other. */
   function update(now) {
     let needsWrite = false;
 
@@ -401,11 +473,16 @@ export function buildPoints(scene, ingredients, axes, ranges, { animate = true }
       needsWrite = true;
     } else {
       for (let i = 0; i < n; i++) {
-        const target = targetScale(i, now);
+        // Rounded as the scale array stores it: a target such as the hover
+        // size 1.4 has no exact 32-bit form, and compared unrounded it would
+        // never be reached, leaving the cloud "moving" for good.
+        const target = Math.fround(targetScale(i, now));
         // The selected and preview instances are constantly oscillating,
         // so always ease toward target — TWEEN_EPSILON gate would freeze
-        // the pulse halfway. Same for size axis if it's animating.
-        if (i === selectedIndex || i === previewIndex) {
+        // the pulse halfway. Same for size axis if it's animating. A steady
+        // selection (reduced motion) eases like any other dot, so it comes
+        // to rest and stops asking for frames.
+        if ((i === selectedIndex || i === previewIndex) && !reducedMotion) {
           currentScale[i] = target;
           needsWrite = true;
           continue;
@@ -464,10 +541,9 @@ export function buildPoints(scene, ingredients, axes, ranges, { animate = true }
   const tmpGlowColor = new THREE.Color();
 
   function updateOverlays(now) {
-    const tSec = (now || performance.now()) / 1000;
     // 0..1 oscillation in phase with the scale pulse. At pulseT=0 the
     // dot is at its native color; at pulseT=1 it's at peak white.
-    const pulseT = 0.5 + 0.5 * Math.sin(tSec * 2 * Math.PI * PULSE_FREQ_HZ);
+    const pulseT = 0.5 + 0.5 * pulseWave(now);
     const tintNow =
       TINT_PULSE_MIN + (TINT_PULSE_MAX - TINT_PULSE_MIN) * pulseT;
     syncOverlay(selectionOverlay, selectedIndex, tintNow);
@@ -530,7 +606,8 @@ export function buildPoints(scene, ingredients, axes, ranges, { animate = true }
 
   function setAxes(newAxes) {
     currentAxes = newAxes;
-    positions = normalizeDataset(ingredients, currentAxes, getScale).positions;
+    positions = projectDataset();
+    refreshBounds();
     if (fadeDone) writeMatrices();
   }
 
@@ -543,7 +620,8 @@ export function buildPoints(scene, ingredients, axes, ranges, { animate = true }
     if (nutrientUnit === next) return;
     nutrientUnit = next;
     getScale = makeScaleGetter(nutrientUnit);
-    positions = normalizeDataset(ingredients, currentAxes, getScale).positions;
+    positions = projectDataset();
+    refreshBounds();
     if (fadeDone) writeMatrices();
   }
 
@@ -575,7 +653,7 @@ export function buildPoints(scene, ingredients, axes, ranges, { animate = true }
     const now = performance.now();
     let dirty = false;
     for (let i = 0; i < n; i++) {
-      const target = targetScale(i, now);
+      const target = Math.fround(targetScale(i, now));
       if (currentScale[i] !== target) {
         currentScale[i] = target;
         dirty = true;
@@ -640,10 +718,18 @@ export function buildPoints(scene, ingredients, axes, ranges, { animate = true }
     // no explicit redraw needed here.
   }
 
-  function getInstancePosition(index) {
+  // `target` lets a caller that walks every dot reuse one vector.
+  function getInstancePosition(index, target = new THREE.Vector3()) {
     if (typeof index !== 'number' || index < 0 || index >= n) return null;
     const p = positions[index];
-    return new THREE.Vector3(p.x, p.y, p.z);
+    return target.set(p.x, p.y, p.z);
+  }
+
+  /* Whether the dot is drawn right now. Filtered-out dots and dots that
+   * have not faded in yet sit at scale zero; a filtered-out dot that is
+   * selected is still drawn (as the red ghost), so it counts. */
+  function isInstanceVisible(index) {
+    return index >= 0 && index < n && currentScale[index] > 0;
   }
 
   function getIndexById(id) {
@@ -656,6 +742,9 @@ export function buildPoints(scene, ingredients, axes, ranges, { animate = true }
     geometry.dispose();
     material.dispose();
     scene.remove(mesh);
+    // The per-instance matrix and colour buffers belong to the mesh, not to
+    // its geometry; three frees them only on the mesh's own dispose event.
+    mesh.dispose();
     if (selectionOverlay) {
       scene.remove(selectionOverlay);
       selectionOverlay.material.dispose();
@@ -673,12 +762,16 @@ export function buildPoints(scene, ingredients, axes, ranges, { animate = true }
       previewGlow.material.dispose();
     }
     glowTexture.dispose();
+    if (motionQuery && motionQuery.removeEventListener) {
+      motionQuery.removeEventListener('change', onMotionPreference);
+    }
   }
 
   // Phase 13.5 round 3: re-run the load reveal. Used when the 3D view
   // returns to visibility (e.g., user switches back from the table view)
   // so the dataset "pops in" again rather than appearing instantly.
   function replayFadeIn() {
+    if (reducedMotion) return;
     currentScale.fill(0);
     startTime = performance.now();
     fadeDone = false;
@@ -696,6 +789,6 @@ export function buildPoints(scene, ingredients, axes, ranges, { animate = true }
     setHiddenSet, setSelectedId, setPreviewId, setSizeAxis,
     setNutrientUnit,
     refreshTheme,
-    getInstancePosition, getIndexById, replayFadeIn, dispose,
+    getInstancePosition, isInstanceVisible, getIndexById, replayFadeIn, dispose,
   };
 }

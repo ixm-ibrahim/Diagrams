@@ -1,7 +1,7 @@
-/* Phase 13.75 refinement: manual axis controls panel.
+/* Manual axis controls panel.
  *
  * Sits next to the legend in the bottom-right corner. For each of the
- * 3 active axes (and Phase 40.6's optional Size axis), renders:
+ * 3 active axes (and the optional Size axis), renders:
  *   - The axis name as a button — click to open the axis-picker popover
  *     (same as clicking the floating axis-name sprite in the 3D scene).
  *   - Current min – max display.
@@ -12,16 +12,15 @@
  *     its midpoint. On release the new min/max snap to the step size
  *     implied by the post-zoom range, so values land on familiar
  *     round numbers (10s of kcal, 0.1g, etc.).
- *   - A ↻ reset button — restores the dataset envelope, matching the
- *     behavior of the axis-picker popover's "Reset to full range".
+ *   - A ↻ reset button — restores the active unit's default window,
+ *     matching the axis-picker popover's "Reset to full range".
  *
- * A footer button applies the current axis windows as nutrient
- * thresholds (Phase 40.11: relabeled "Filter food by axis ranges" so
- * the affordance reads clearly).
+ * A footer button ("Filter by axis ranges") copies the current axis
+ * windows into the nutrient thresholds of the unit in use.
  *
- * Phase 40.6: a fourth, collapsible "Size" row maps a nutrient to dot
- * radius. Off by default; when on, the row inherits the same controls
- * as X/Y/Z. Dots clamp to MIN/MAX radius outside the constraint window.
+ * A fourth, collapsible "Size" row maps a nutrient to dot radius. Off by
+ * default; when on, the row has the same controls as X/Y/Z. Dots clamp to
+ * MIN/MAX radius outside the constraint window.
  *
  * The panel itself is collapsible — same pattern as the legend, with a
  * close button in the header that shrinks it to a "Axes" pill which
@@ -29,8 +28,20 @@
  */
 
 import { NUTRIENT_META, NUTRIENT_FIELDS } from '../data/schema.js';
+import { normalizeUnit } from '../core/unit.js';
 import { panStep } from '../scene/axis-drag.js';
 import { escapeHtml, escapeAttr } from '../util/dom.js';
+
+/* The X/Y/Z windows are in whichever unit the header toggle selects. The
+ * Size axis is not: the scene sizes dots from the stored per-100g values
+ * whatever the toggle says, so its range is per 100g in both modes and the
+ * row has to say so, or "0g – 100g" reads as per serving beside per-serving
+ * axes. */
+const SIZE_AXIS_UNIT_TEXT = 'per 100g';
+
+function sizeRangeText(meta, constraint) {
+  return `${meta.format(constraint.min)} – ${meta.format(constraint.max)} ${SIZE_AXIS_UNIT_TEXT}`;
+}
 
 // How aggressively pan/zoom drag respond to mouse delta. Tuned so a
 // natural hand movement (~150 px) traverses a useful amount of range.
@@ -103,9 +114,11 @@ export function mountAxisControls(root, { state, openAxisPicker, getAxisDefault,
       `;
     }).join('');
 
+    const unitText = normalizeUnit(state.get('nutrientUnit')) === 'serving' ? 'per serving' : 'per 100g';
+
     root.innerHTML = `
       <div class="axis-controls-header">
-        <strong class="axis-controls-title">Axes</strong>
+        <strong class="axis-controls-title">Axes <span class="axis-controls-unit muted">${unitText}</span></strong>
         <div class="axis-controls-header-actions">
           <button type="button" class="axis-controls-reset-all" data-action="reset-all"
                   title="Reset every axis's min/max — X, Y, Z, and Size — to defaults">
@@ -143,7 +156,7 @@ export function mountAxisControls(root, { state, openAxisPicker, getAxisDefault,
     });
   }
 
-  /* Phase 40.6: Size axis row. Collapsed = header + enable toggle. Expanded
+  /* Size axis row. Collapsed = header + enable toggle. Expanded
    * = nutrient picker, range display, pan/zoom/reset matching X/Y/Z.
    * A short blurb sits above the row in both states so the user
    * understands what "Size" actually does before they enable it. */
@@ -152,7 +165,7 @@ export function mountAxisControls(root, { state, openAxisPicker, getAxisDefault,
     const enabled = !!sz.enabled;
     const blurb = `
       <p class="axis-row-size-blurb muted">
-        4th axis — nutrient → dot size (clamped to range).
+        4th axis — nutrient → dot size (clamped to range). Size always reads ${SIZE_AXIS_UNIT_TEXT} values.
       </p>
     `;
     if (!enabled) {
@@ -171,10 +184,10 @@ export function mountAxisControls(root, { state, openAxisPicker, getAxisDefault,
     const nutrient = sz.nutrient || 'fat';
     const constraint = sz.constraint || { min: 0, max: 100 };
     const meta = NUTRIENT_META[nutrient] || { label: nutrient, format: v => `${v}` };
-    // Tester feedback: the Size axis should disable nutrients already
-    // assigned to X/Y/Z, matching the behavior of the X/Y/Z picker
-    // (which excludes from each other). The Size axis's CURRENT nutrient
-    // is exempt — staying on the same value is fine.
+    // A nutrient already on X/Y/Z is disabled here, as the X/Y/Z picker
+    // disables the nutrients of the other axes: plotting one nutrient as
+    // both a position and a size says nothing new. The Size axis's
+    // CURRENT nutrient is exempt — staying on the same value is fine.
     const xyzAxes = state.get('axes') || [];
     const usedByXYZ = new Set(xyzAxes.map(a => a && a.nutrient).filter(Boolean));
     const nutrientOptions = NUTRIENT_FIELDS.map(n => {
@@ -200,7 +213,7 @@ export function mountAxisControls(root, { state, openAxisPicker, getAxisDefault,
         </div>
         <div class="axis-row-bottom">
           <span class="axis-row-range muted">
-            ${escapeHtml(meta.format(constraint.min))} – ${escapeHtml(meta.format(constraint.max))}
+            ${escapeHtml(sizeRangeText(meta, constraint))}
           </span>
           <button type="button" class="btn btn-ghost axis-row-reset" data-action="size-reset"
                   title="Reset to default range">
@@ -246,11 +259,10 @@ export function mountAxisControls(root, { state, openAxisPicker, getAxisDefault,
     const capture = root.querySelector('[data-action="capture-thresholds"]');
     if (capture) {
       capture.addEventListener('click', () => {
-        // Phase 40 round 11: write to whichever threshold slot is active
-        // (per-100g vs per-serving) so the captured ranges show up in the
-        // sliders the user is currently looking at.
+        // The axis windows are in the unit in use, so they go to that
+        // unit's threshold set: the sliders the user is looking at.
         const axes = state.get('axes') || [];
-        const slotKey = (state.get('nutrientUnit') || '100g') === 'serving'
+        const slotKey = normalizeUnit(state.get('nutrientUnit')) === 'serving'
           ? 'thresholdsServing' : 'thresholds';
         const cur  = state.get(slotKey) || {};
         const next = { ...cur };
@@ -262,11 +274,10 @@ export function mountAxisControls(root, { state, openAxisPicker, getAxisDefault,
       });
     }
 
-    /* Tester feedback: after applying filters that cluster every dot
-     * into one corner of the cube, the user wants a one-click way to
-     * zoom the axes so that cluster fills the whole cube. main.js
-     * supplies onFitToVisible because it already has the dataset + the
-     * hidden set + the unit-aware scale getter. */
+    /* After filters have gathered every dot into one corner of the cube,
+     * one click zooms the axes so that cluster fills it. main.js supplies
+     * onFitToVisible because it already has the dataset, the hidden set
+     * and the unit-aware scale getter. */
     const fitBtn = root.querySelector('[data-action="fit-visible"]');
     if (fitBtn) {
       fitBtn.addEventListener('click', () => {
@@ -366,11 +377,11 @@ export function mountAxisControls(root, { state, openAxisPicker, getAxisDefault,
   }
 
   function resetAxis(axisIdx) {
-    // Phase 13.75 round 6: reset to the canonical per-nutrient default
-    // (calories 0–1000, protein 0–100, etc.) — same target as the
-    // axis-picker popover's reset, and matches the first-load axis
-    // cube. Falls back to the dataset envelope only if no default is
-    // wired in (defensive — the live app always passes one).
+    // Reset to the unit's default window (calories 0–1000 per 100g,
+    // 0–2000 per serving) — same target as the axis-picker popover's
+    // reset, and matches the first-load axis cube. Falls back to the
+    // dataset envelope only if no default is wired in (defensive — the
+    // live app always passes one).
     const axes = state.get('axes') || [];
     const axis = axes[axisIdx];
     if (!axis) return;
@@ -747,7 +758,7 @@ export function mountAxisControls(root, { state, openAxisPicker, getAxisDefault,
     if (ev.key === 'Escape') endDrag();
   }
 
-  // Phase 13.75 round 4: while a pan/zoom drag is active, skip the
+  // While a pan/zoom drag is active, skip the
   // full re-render — each `state.set({ axes })` from applyDrag would
   // otherwise tear down the very button whose pointer events drive
   // the drag, and the listener would die mid-gesture. Instead, just
@@ -772,13 +783,13 @@ export function mountAxisControls(root, { state, openAxisPicker, getAxisDefault,
     const row = root.querySelector('.axis-row[data-axis="size"]');
     if (!row) return;
     const rangeEl = row.querySelector('.axis-row-range');
-    if (rangeEl) rangeEl.textContent = `${meta.format(sz.constraint.min)} – ${meta.format(sz.constraint.max)}`;
+    if (rangeEl) rangeEl.textContent = sizeRangeText(meta, sz.constraint);
   }
 
-  /* Tester feedback: when an axis fades out (orthographic snap), its
-   * row in this panel greys out so the user knows it's currently
-   * unselectable. main.js publishes state.hiddenAxisIndex; we just
-   * toggle a class on the matching row. */
+  /* When an axis fades out (orthographic snap), its row in this panel
+   * greys out so the user knows it's currently unselectable. main.js
+   * publishes state.hiddenAxisIndex; we just toggle a class on the
+   * matching row. */
   function applyHiddenAxisClass() {
     const hidden = state.get('hiddenAxisIndex');
     for (const rowEl of root.querySelectorAll('.axis-row')) {
@@ -810,5 +821,13 @@ export function mountAxisControls(root, { state, openAxisPicker, getAxisDefault,
   });
   state.subscribe(s => s.axisControlsOpen, renderAndDecorate);
   state.subscribe(s => s.hiddenAxisIndex, applyHiddenAxisClass);
+  /* The header names the unit the X/Y/Z windows are in. A unit switch usually
+   * also replaces state.axes (and so re-renders), but not when both units
+   * hold the same axes object, so the header follows the toggle directly. A
+   * re-render would destroy the button a pan or zoom drag is captured on, so
+   * it waits for the drag to end (endDrag renders). */
+  state.subscribe(s => s.nutrientUnit, () => {
+    if (!activeDrag) renderAndDecorate();
+  });
 }
 

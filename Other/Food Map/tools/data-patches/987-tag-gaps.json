@@ -1,0 +1,129 @@
+{
+  "id": "987-tag-gaps",
+  "description": "Restriction tags an independent check found missing. Rows: gluten on peanut sauce, miso broth and injera, dairy on English muffin, and land snails hidden under Halal with frog and alligator. Corpus patterns whose own description names the food: eggs on baked cakes, brownies, cookie crusts and battered dishes, gluten on barbecue beef on buns, dairy on a cream-soup casserole, peanut and sesame on chicken mole. Five notes that claimed more than the labels show are corrected; their tags stay.",
+  "ingredients": {
+    "set": {
+      "peanut-sauce": {
+        "notes": "Peanut, coconut, chili, lime; thick dipping sauce. Bottled ones are made with soy sauce, which is usually brewed with wheat, so the row carries the gluten tag; check the label."
+      },
+      "miso-broth": {
+        "notes": "Miso soup as served: miso dissolved in broth, with a little tofu and scallion (USDA survey figure). Restaurant and instant miso soup is made with dashi, a bonito (fish) stock, so the row carries the fish tag. About a third of packaged ones also list wheat or barley, so it carries the gluten tag as a precaution."
+      },
+      "injera": {
+        "notes": "As eaten: a spongy fermented flatbread, about three quarters water, so much lighter than other breads; one 12-inch round is 127 g. USDA's survey figure (its recipe uses buckwheat flour in place of teff); a US teff-and-water injera label reads 74 kcal per 100 g (FDC 2286458). Made of teff alone it has no gluten, but restaurants often blend in wheat or barley flour, so the row carries the gluten tag as a precaution."
+      },
+      "english-muffin": {
+        "notes": "Yeasted griddle bread with nooks. About a quarter of packaged ones list milk or whey, so the row carries the dairy tag as a precaution; check the label."
+      },
+      "snails-escargot": {
+        "notes": "Plain values; classic preparation adds garlic butter. A land snail: the schools of Islamic law differ on it, so Halal hides it."
+      },
+      "mustard-whole-grain": {
+        "notes": "Coarse-ground mustard seeds in vinegar. About a fifth of jars also list wine, so the row carries the alcohol tag as a precaution; check the label."
+      },
+      "green-curry-paste": {
+        "notes": "Green chilies, lemongrass, galangal, kaffir lime and garlic. The traditional recipe has shrimp paste, so the row carries the shellfish tag; many jars leave it out, so check the label."
+      },
+      "yellow-curry-paste": {
+        "notes": "Turmeric-yellow Thai curry paste. The traditional recipe has shrimp paste, so the row carries the shellfish tag; most jars leave it out, so check the label."
+      },
+      "massaman-paste": {
+        "notes": "Persian-influenced Thai curry paste with cinnamon and cardamom. The traditional recipe has shrimp paste and some jars list it; some contain peanuts. Check the label."
+      },
+      "okonomiyaki-sauce": {
+        "notes": "Sweeter, thicker than tonkatsu sauce. Some bottles list oyster extract, so the row carries the shellfish tag as a precaution; check the label."
+      }
+    },
+    "contains_add": {
+      "peanut-sauce": [
+        "gluten"
+      ],
+      "miso-broth": [
+        "gluten"
+      ],
+      "injera": [
+        "gluten"
+      ],
+      "english-muffin": [
+        "dairy"
+      ],
+      "snails-escargot": [
+        "halal_disputed_animal"
+      ]
+    }
+  },
+  "meals": {
+    "contains_add": {
+      "corpus-titled-turtle-cake": [
+        "eggs"
+      ],
+      "corpus-titled-earthquake-cake": [
+        "eggs"
+      ],
+      "corpus-titled-caramel-brownies": [
+        "eggs"
+      ],
+      "corpus-titled-turtle-brownies": [
+        "eggs"
+      ],
+      "corpus-titled-almond-joy-cake": [
+        "eggs"
+      ],
+      "corpus-titled-mounds-cake": [
+        "eggs"
+      ],
+      "corpus-titled-better-than-sex-cake": [
+        "eggs"
+      ],
+      "corpus-titled-oreo-cake": [
+        "eggs"
+      ],
+      "corpus-titled-sour-cream-coconut-cake": [
+        "eggs"
+      ],
+      "corpus-titled-pudding-cake": [
+        "eggs"
+      ],
+      "corpus-titled-snowball-cake": [
+        "eggs"
+      ],
+      "corpus-titled-chocolate-trifle": [
+        "eggs"
+      ],
+      "corpus-titled-death-by-chocolate": [
+        "eggs"
+      ],
+      "corpus-titled-punch-bowl-cake": [
+        "eggs"
+      ],
+      "corpus-titled-fruit-pizza": [
+        "eggs"
+      ],
+      "corpus-titled-strawberry-pizza": [
+        "eggs"
+      ],
+      "corpus-titled-dessert-pizza": [
+        "eggs"
+      ],
+      "corpus-titled-orange-chicken": [
+        "eggs"
+      ],
+      "corpus-beer-battered-chicken": [
+        "eggs"
+      ],
+      "corpus-titled-fish-tacos": [
+        "eggs"
+      ],
+      "corpus-titled-barbecue-beef": [
+        "gluten"
+      ],
+      "corpus-titled-chicken-casserole": [
+        "dairy"
+      ],
+      "corpus-titled-chicken-mole": [
+        "peanut",
+        "sesame"
+      ]
+    }
+  }
+}

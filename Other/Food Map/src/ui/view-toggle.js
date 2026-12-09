@@ -1,36 +1,45 @@
-/* Phase 8: 3D ↔ table view toggle.
+/* 3D ↔ table view switch.
  *
- * Mounts a small segmented control in the page header next to the
- * Phase 4.5 view-controls. Drives state.view; the rest of the app
- * (canvas vs table visibility, view-control visibility) reacts via
- * state subscriptions.
+ * A small segmented control in the page header. It only writes state.view;
+ * showing the canvas or the table, and the controls that belong to each,
+ * is done by whoever subscribes to that key.
+ *
+ * `unavailable` maps a view to the reason it cannot be shown (the 3D view
+ * without WebGL); its button is disabled and says why.
  */
+
+import { escapeAttr } from '../util/dom.js';
 
 const OPTIONS = [
   { value: '3d',    label: '3D'    },
   { value: 'table', label: 'Table' },
 ];
 
-export function mountViewToggle(root, { state }) {
+export function mountViewToggle(root, { state, unavailable = null }) {
   if (!root) return;
 
+  const reasonFor = (value) => (unavailable && typeof unavailable[value] === 'string' ? unavailable[value] : '');
   root.innerHTML = `
     <div class="seg-group" role="group" aria-label="View">
-      ${OPTIONS.map(o =>
-        `<button type="button" class="seg-btn" data-value="${o.value}">${o.label}</button>`).join('')}
+      ${OPTIONS.map(o => (reasonFor(o.value)
+        ? `<button type="button" class="seg-btn" data-value="${o.value}" disabled
+                   title="${escapeAttr(reasonFor(o.value))}">${o.label}</button>`
+        : `<button type="button" class="seg-btn" data-value="${o.value}">${o.label}</button>`)).join('')}
     </div>
   `;
 
   function sync() {
     const view = state.get('view');
     root.querySelectorAll('.seg-btn').forEach(btn => {
-      btn.classList.toggle('is-active', btn.dataset.value === view);
+      const on = btn.dataset.value === view;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', String(on));
     });
   }
 
   root.addEventListener('click', (ev) => {
     const btn = ev.target.closest('.seg-btn');
-    if (!btn) return;
+    if (!btn || btn.disabled) return;
     const value = btn.dataset.value;
     if (value && state.get('view') !== value) state.set({ view: value });
   });

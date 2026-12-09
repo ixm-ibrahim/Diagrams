@@ -1,0 +1,5115 @@
+{
+  "id": "630-meal-categories",
+  "description": "Category lists of 343 corpus meals that contradicted the dish's own name or description, each record read first (none in meals.json; 124 example lists are set here, and for 151 more meals the example list that goes with the new categories is in 640-example-salts, so apply the two together). Dressings & dips for dishes that say mayonnaise (the corpus mapping had filed it under Extracts & essences); Poultry dropped where the only chicken is broth; Legumes for bean dishes; the category that carries the avocado, coconut (Nuts, not Tropical fruits), pumpkin, banana, condensed or evaporated milk (not a cup of milk) and mustard (not Leafy greens); egg noodles as noodles, not eggs; the crust, mix, flour or Oreos a description names when no grain or pastry category was listed; White fish on fish cakes; Red meat off the wild rice casserole.",
+  "meals": {
+    "set": {
+      "corpus-black-beans": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Fresh herbs",
+          "Ground spices",
+          "Oils",
+          "Dried herbs"
+        ]
+      },
+      "corpus-roast-beef-sub": {
+        "ingredient_categories": [
+          "Aged cheese",
+          "Bread & rolls",
+          "Leafy greens",
+          "Other vegetables",
+          "Red meat",
+          "Sauces",
+          "Dressings & dips"
+        ],
+        "example_ingredients": [
+          "cheddar",
+          "hoagie-roll",
+          "butter-lettuce",
+          "horseradish-fresh",
+          "beef-chuck-roast",
+          "horseradish-prepared",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-banana-bread": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Flours",
+          "Baking ingredients",
+          "Salt & seasonings",
+          "Margarine & shortening",
+          "Extracts & essences",
+          "Cream & butter"
+        ],
+        "example_ingredients": [
+          "white-sugar",
+          "egg-whole",
+          "all-purpose-flour",
+          "cream-of-tartar",
+          "salt-table",
+          "margarine-stick",
+          "butter",
+          "banana"
+        ]
+      },
+      "corpus-titled-baked-beans": {
+        "ingredient_categories": [
+          "Legumes",
+          "Sugar & sweeteners",
+          "Other vegetables",
+          "Sauces",
+          "Red meat",
+          "Processed meat",
+          "Peppers & nightshades"
+        ],
+        "example_ingredients": [
+          "white-bean",
+          "brown-sugar",
+          "gravy-brown",
+          "ground-beef-80-20",
+          "bacon",
+          "mustard-yellow",
+          "tomato-sauce-canned",
+          "bell-pepper-red"
+        ]
+      },
+      "corpus-titled-pumpkin-bread": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Other vegetables",
+          "Flours",
+          "Eggs",
+          "Baking ingredients",
+          "Ground spices",
+          "Salt & seasonings",
+          "Oils",
+          "Whole spices"
+        ]
+      },
+      "corpus-titled-banana-nut-bread": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Flours",
+          "Baking ingredients",
+          "Salt & seasonings",
+          "Margarine & shortening",
+          "Nuts",
+          "Milk",
+          "Extracts & essences"
+        ],
+        "example_ingredients": [
+          "egg-whole",
+          "white-sugar",
+          "all-purpose-flour",
+          "baking-soda",
+          "salt-table",
+          "margarine-stick",
+          "pine-nut",
+          "whole-milk",
+          "vanilla-extract",
+          "banana"
+        ]
+      },
+      "corpus-titled-spinach-dip": {
+        "ingredient_categories": [
+          "Leafy greens",
+          "Fermented dairy",
+          "Fresh cheese",
+          "Prepared soups & broths",
+          "Other vegetables",
+          "Dressings & dips"
+        ],
+        "example_ingredients": [
+          "spinach",
+          "buttermilk",
+          "cream-cheese",
+          "chicken-broth",
+          "green-beans",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-banana-pudding": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Milk",
+          "Baked snacks & pastries",
+          "Candy & desserts",
+          "Extracts & essences",
+          "Sugar & sweeteners",
+          "Eggs"
+        ],
+        "example_ingredients": [
+          "whole-milk",
+          "vanilla-wafer",
+          "meringue-cookie",
+          "vanilla-extract",
+          "white-sugar",
+          "egg-whole",
+          "banana"
+        ]
+      },
+      "corpus-titled-chicken-salad": {
+        "ingredient_categories": [
+          "Poultry",
+          "Other vegetables",
+          "Dressings & dips",
+          "Salt & seasonings",
+          "Nuts",
+          "Temperate fruits",
+          "Peppers & nightshades",
+          "Citrus"
+        ]
+      },
+      "corpus-titled-sweet-potato-pie": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Concentrated & flavoured milks",
+          "Ground spices",
+          "Extracts & essences",
+          "Cream & butter",
+          "Salt & seasonings",
+          "Baked snacks & pastries"
+        ],
+        "example_ingredients": [
+          "sweet-potato",
+          "egg-whole",
+          "white-sugar",
+          "evaporated-milk",
+          "paprika",
+          "butter",
+          "salt-table",
+          "pie-crust"
+        ]
+      },
+      "corpus-titled-hot-chicken-salad": {
+        "ingredient_categories": [
+          "Poultry",
+          "Other vegetables",
+          "Dressings & dips",
+          "Citrus",
+          "Nuts",
+          "Salt & seasonings",
+          "Starchy vegetables",
+          "Aged cheese",
+          "Peppers & nightshades",
+          "Eggs"
+        ]
+      },
+      "corpus-titled-coconut-pie": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Eggs",
+          "Nuts",
+          "Milk",
+          "Extracts & essences",
+          "Flours",
+          "Cream & butter",
+          "Margarine & shortening"
+        ]
+      },
+      "corpus-titled-mexican-casserole": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Red meat",
+          "Peppers & nightshades",
+          "Aged cheese",
+          "Mushrooms",
+          "Poultry",
+          "Sauces",
+          "Baked snacks & pastries",
+          "Bread & rolls",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-vegetable-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Dressings & dips",
+          "Fermented dairy",
+          "Fresh herbs",
+          "Salt & seasonings",
+          "Sauces"
+        ]
+      },
+      "corpus-titled-dirt-cake": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Fresh cheese",
+          "Milk",
+          "Sugar & sweeteners",
+          "Cream & butter",
+          "Margarine & shortening",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-coconut-cake": {
+        "ingredient_categories": [
+          "Nuts",
+          "Sugar & sweeteners",
+          "Milk",
+          "Prepared mixes",
+          "Eggs"
+        ]
+      },
+      "corpus-titled-guacamole": {
+        "ingredient_categories": [
+          "Fatty fruits",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Citrus",
+          "Salt & seasonings",
+          "Fresh herbs"
+        ]
+      },
+      "corpus-titled-artichoke-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Fresh cheese",
+          "Aged cheese",
+          "Fermented dairy",
+          "Dressings & dips"
+        ],
+        "example_ingredients": [
+          "artichoke",
+          "cream-cheese",
+          "parmesan",
+          "buttermilk",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-crab-dip": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Fresh cheese",
+          "Other vegetables",
+          "Sauces",
+          "Dressings & dips",
+          "Citrus"
+        ],
+        "example_ingredients": [
+          "crab",
+          "cream-cheese",
+          "onion",
+          "soy-sauce",
+          "mayonnaise",
+          "lemon"
+        ]
+      },
+      "corpus-titled-deviled-eggs": {
+        "ingredient_categories": [
+          "Eggs",
+          "Sauces",
+          "Extracts & essences",
+          "Salt & seasonings",
+          "Ground spices",
+          "Peppers & nightshades",
+          "Dressings & dips",
+          "Pickled vegetables"
+        ],
+        "example_ingredients": [
+          "egg-yolk",
+          "mustard-yellow",
+          "salt-table",
+          "paprika-hot",
+          "tomato",
+          "mayonnaise",
+          "olives-green"
+        ]
+      },
+      "corpus-titled-taco-casserole": {
+        "ingredient_categories": [
+          "Red meat",
+          "Peppers & nightshades",
+          "Aged cheese",
+          "Other vegetables",
+          "Baked snacks & pastries",
+          "Sauces",
+          "Bread & rolls",
+          "Spice blends",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-mexican-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Aged cheese",
+          "Sauces",
+          "Fermented dairy",
+          "Pickled vegetables",
+          "Fresh cheese",
+          "Legumes"
+        ],
+        "example_ingredients": [
+          "tomato",
+          "cheddar",
+          "salsa-verde-mexican",
+          "buttermilk",
+          "olives-green",
+          "olives-black",
+          "cream-cheese",
+          "refried-beans"
+        ]
+      },
+      "corpus-titled-earthquake-cake": {
+        "ingredient_categories": [
+          "Fresh cheese",
+          "Sugar & sweeteners",
+          "Candy & desserts",
+          "Nuts",
+          "Margarine & shortening",
+          "Cream & butter"
+        ],
+        "example_ingredients": [
+          "cream-cheese",
+          "powdered-sugar",
+          "baking-chocolate-unsweetened",
+          "coconut-shredded",
+          "pecan",
+          "margarine-stick",
+          "butter"
+        ]
+      },
+      "corpus-titled-banana-cake": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Baking ingredients",
+          "Flours",
+          "Milk",
+          "Extracts & essences",
+          "Salt & seasonings",
+          "Margarine & shortening",
+          "Cream & butter"
+        ],
+        "example_ingredients": [
+          "egg-whole",
+          "white-sugar",
+          "baking-powder",
+          "baking-soda",
+          "cake-flour",
+          "whole-milk",
+          "salt-table",
+          "shortening",
+          "sour-cream",
+          "banana"
+        ]
+      },
+      "corpus-titled-pumpkin-cake": {
+        "ingredient_categories": [
+          "Eggs",
+          "Other vegetables",
+          "Sugar & sweeteners",
+          "Ground spices",
+          "Flours",
+          "Baking ingredients",
+          "Salt & seasonings",
+          "Oils"
+        ]
+      },
+      "corpus-titled-chocolate-fudge": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Concentrated & flavoured milks",
+          "Sugar & sweeteners",
+          "Extracts & essences",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-dill-dip": {
+        "ingredient_categories": [
+          "Fresh herbs",
+          "Fermented dairy",
+          "Other vegetables",
+          "Dressings & dips",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-seven-layer-salad": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Legumes",
+          "Processed meat",
+          "Leafy greens",
+          "Aged cheese",
+          "Dressings & dips",
+          "Peppers & nightshades",
+          "Sugar & sweeteners"
+        ],
+        "example_ingredients": [
+          "celery",
+          "split-peas",
+          "head-cheese",
+          "butter-lettuce",
+          "cheddar",
+          "mayonnaise",
+          "bell-pepper-green",
+          "white-sugar"
+        ]
+      },
+      "corpus-titled-cream-of-broccoli-soup": {
+        "ingredient_categories": [
+          "Cruciferous vegetables",
+          "Other vegetables",
+          "Milk",
+          "Cream & butter",
+          "Flours",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Prepared soups & broths"
+        ],
+        "example_ingredients": [
+          "broccoli",
+          "onion",
+          "whole-milk",
+          "butter",
+          "all-purpose-flour",
+          "salt-table",
+          "tomato",
+          "chicken-broth"
+        ]
+      },
+      "corpus-titled-layered-salad": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Legumes",
+          "Processed meat",
+          "Leafy greens",
+          "Aged cheese",
+          "Dressings & dips",
+          "Peppers & nightshades",
+          "Sugar & sweeteners",
+          "Eggs"
+        ],
+        "example_ingredients": [
+          "onion-red",
+          "split-peas",
+          "head-cheese",
+          "butter-lettuce",
+          "parmesan",
+          "mayonnaise",
+          "tomato",
+          "white-sugar",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-coconut-cream-pie": {
+        "ingredient_categories": [
+          "Nuts",
+          "Milk",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Extracts & essences",
+          "Cream & butter",
+          "Salt & seasonings",
+          "Flours",
+          "Refined grains",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-crab-cakes": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Eggs",
+          "Bread & rolls",
+          "Dressings & dips",
+          "Leafy greens",
+          "Sauces",
+          "Salt & seasonings",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Fresh herbs",
+          "Cream & butter",
+          "Citrus"
+        ],
+        "example_ingredients": [
+          "crab",
+          "egg-whole",
+          "white-bread",
+          "mayonnaise",
+          "mustard-greens",
+          "worcestershire",
+          "salt-table",
+          "onion",
+          "tomato",
+          "parsley",
+          "butter",
+          "lemon"
+        ]
+      },
+      "corpus-titled-brunswick-stew": {
+        "ingredient_categories": [
+          "Peppers & nightshades",
+          "Starchy vegetables",
+          "Other vegetables",
+          "Poultry",
+          "Red meat",
+          "Sauces",
+          "Salt & seasonings",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-chicken-noodle-soup": {
+        "ingredient_categories": [
+          "Poultry",
+          "Other vegetables",
+          "Starchy vegetables",
+          "Salt & seasonings",
+          "Refined grains",
+          "Fresh herbs",
+          "Peppers & nightshades",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-italian-cream-cake": {
+        "ingredient_categories": [
+          "Eggs",
+          "Sugar & sweeteners",
+          "Milk",
+          "Flours",
+          "Baking ingredients",
+          "Extracts & essences",
+          "Margarine & shortening",
+          "Nuts",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-pea-salad": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Dressings & dips",
+          "Peppers & nightshades",
+          "Eggs",
+          "Aged cheese",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-pumpkin-cookies": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Other vegetables",
+          "Flours",
+          "Baking ingredients",
+          "Ground spices",
+          "Salt & seasonings",
+          "Eggs",
+          "Extracts & essences",
+          "Margarine & shortening",
+          "Dried fruits"
+        ]
+      },
+      "corpus-titled-veg-all-casserole": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Aged cheese",
+          "Baked snacks & pastries",
+          "Dressings & dips",
+          "Margarine & shortening"
+        ],
+        "example_ingredients": [
+          "celery",
+          "cheddar",
+          "graham-crackers",
+          "mayonnaise",
+          "margarine-stick"
+        ]
+      },
+      "corpus-titled-cherry-salad": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Tropical fruits",
+          "Concentrated & flavoured milks",
+          "Nuts"
+        ],
+        "example_ingredients": [
+          "cherry-sour",
+          "pineapple",
+          "condensed-milk-sweetened",
+          "pecan"
+        ]
+      },
+      "corpus-titled-million-dollar-pie": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Concentrated & flavoured milks",
+          "Citrus",
+          "Nuts",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-impossible-pie": {
+        "ingredient_categories": [
+          "Eggs",
+          "Milk",
+          "Sugar & sweeteners",
+          "Nuts",
+          "Extracts & essences",
+          "Prepared mixes",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-hot-crab-dip": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Fresh cheese",
+          "Other vegetables",
+          "Sauces",
+          "Dressings & dips",
+          "Citrus",
+          "Salt & seasonings",
+          "Aged cheese"
+        ]
+      },
+      "corpus-titled-waldorf-salad": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Other vegetables",
+          "Nuts",
+          "Dressings & dips",
+          "Citrus",
+          "Sugar & sweeteners",
+          "Dried fruits"
+        ],
+        "example_ingredients": [
+          "apple",
+          "celery",
+          "almond",
+          "mayonnaise",
+          "lemon",
+          "white-sugar",
+          "raisin"
+        ]
+      },
+      "corpus-titled-pumpkin-roll": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Eggs",
+          "Other vegetables",
+          "Flours",
+          "Baking ingredients",
+          "Ground spices",
+          "Salt & seasonings",
+          "Citrus",
+          "Pickled vegetables",
+          "Extracts & essences",
+          "Fresh cheese"
+        ]
+      },
+      "corpus-titled-tuna-noodle-casserole": {
+        "ingredient_categories": [
+          "Oily fish",
+          "Milk",
+          "Other vegetables",
+          "Mushrooms",
+          "Aged cheese",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Refined grains",
+          "Legumes"
+        ],
+        "example_ingredients": [
+          "tuna-bluefin",
+          "whole-milk",
+          "snow-peas",
+          "mushroom-white",
+          "cheddar",
+          "tomato",
+          "salt-table",
+          "egg-noodle-cooked",
+          "split-peas"
+        ]
+      },
+      "corpus-titled-cornbread-salad": {
+        "ingredient_categories": [
+          "Peppers & nightshades",
+          "Other vegetables",
+          "Extracts & essences",
+          "Processed meat",
+          "Bread & rolls",
+          "Legumes"
+        ],
+        "example_ingredients": [
+          "bell-pepper-green",
+          "bacon",
+          "cornbread"
+        ]
+      },
+      "corpus-titled-mexican-lasagna": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Red meat",
+          "Aged cheese",
+          "Peppers & nightshades",
+          "Bread & rolls",
+          "Sauces",
+          "Ground spices",
+          "Fresh cheese",
+          "Fermented dairy",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-tortilla-soup": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Ground spices",
+          "Oils",
+          "Fresh herbs",
+          "Bread & rolls",
+          "Salt & seasonings",
+          "Aged cheese",
+          "Starchy vegetables",
+          "Baked snacks & pastries",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-chicken-broccoli-casserole": {
+        "ingredient_categories": [
+          "Poultry",
+          "Cruciferous vegetables",
+          "Aged cheese",
+          "Dressings & dips",
+          "Bread & rolls",
+          "Citrus",
+          "Mushrooms"
+        ],
+        "example_ingredients": [
+          "chicken-breast",
+          "broccoli",
+          "cheddar",
+          "mayonnaise",
+          "white-bread",
+          "lemon",
+          "mushroom-white"
+        ]
+      },
+      "corpus-titled-ham-loaf": {
+        "ingredient_categories": [
+          "Processed meat",
+          "Eggs",
+          "Milk",
+          "Red meat",
+          "Peppers & nightshades",
+          "Sugar & sweeteners",
+          "Bread & rolls",
+          "Sauces",
+          "Baked snacks & pastries",
+          "Dressings & dips"
+        ]
+      },
+      "corpus-titled-black-bean-soup": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Ground spices",
+          "Fresh herbs",
+          "Salt & seasonings",
+          "Oils",
+          "Poultry",
+          "Starchy vegetables",
+          "Processed meat",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-japanese-fruit-pie": {
+        "ingredient_categories": [
+          "Eggs",
+          "Sugar & sweeteners",
+          "Dried fruits",
+          "Dressings & dips",
+          "Nuts",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Extracts & essences",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-coconut-pound-cake": {
+        "ingredient_categories": [
+          "Eggs",
+          "Sugar & sweeteners",
+          "Flours",
+          "Nuts",
+          "Milk",
+          "Margarine & shortening",
+          "Baking ingredients",
+          "Salt & seasonings",
+          "Extracts & essences",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-chicken-tortilla-soup": {
+        "ingredient_categories": [
+          "Poultry",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Ground spices",
+          "Fresh herbs",
+          "Starchy vegetables",
+          "Oils",
+          "Salt & seasonings",
+          "Bread & rolls",
+          "Sauces",
+          "Aged cheese",
+          "Baked snacks & pastries",
+          "Prepared soups & broths",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-shrimp-salad": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Other vegetables",
+          "Dressings & dips",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Citrus",
+          "Eggs",
+          "Refined grains"
+        ]
+      },
+      "corpus-titled-pumpkin-bars": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Ground spices",
+          "Flours",
+          "Baking ingredients",
+          "Oils",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-lemonade-pie": {
+        "ingredient_categories": [
+          "Concentrated & flavoured milks",
+          "Juices",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-chocolate-chess-pie": {
+        "ingredient_categories": [
+          "Eggs",
+          "Sugar & sweeteners",
+          "Candy & desserts",
+          "Extracts & essences",
+          "Milk",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-chicken-and-broccoli-casserole": {
+        "ingredient_categories": [
+          "Poultry",
+          "Cruciferous vegetables",
+          "Aged cheese",
+          "Dressings & dips",
+          "Citrus",
+          "Bread & rolls"
+        ],
+        "example_ingredients": [
+          "chicken-breast",
+          "broccoli",
+          "cheddar",
+          "mayonnaise",
+          "lemon",
+          "bread-crumbs"
+        ]
+      },
+      "corpus-titled-bean-dip": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Aged cheese",
+          "Peppers & nightshades",
+          "Sauces",
+          "Fermented dairy"
+        ],
+        "example_ingredients": [
+          "refried-beans",
+          "cheddar",
+          "tomato-sauce-canned",
+          "salsa-roja",
+          "buttermilk"
+        ]
+      },
+      "corpus-titled-custard-pie": {
+        "ingredient_categories": [
+          "Milk",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Extracts & essences",
+          "Salt & seasonings",
+          "Ground spices",
+          "Baked snacks & pastries"
+        ],
+        "example_ingredients": [
+          "whole-milk",
+          "egg-whole",
+          "white-sugar",
+          "vanilla-extract",
+          "salt-table",
+          "nutmeg",
+          "pie-crust"
+        ]
+      },
+      "corpus-titled-banana-muffins": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Flours",
+          "Baking ingredients",
+          "Salt & seasonings",
+          "Milk",
+          "Extracts & essences",
+          "Oils"
+        ],
+        "example_ingredients": [
+          "white-sugar",
+          "egg-whole",
+          "all-purpose-flour",
+          "baking-soda",
+          "salt-table",
+          "whole-milk",
+          "olive-oil",
+          "banana"
+        ]
+      },
+      "corpus-titled-ambrosia": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Nuts",
+          "Citrus",
+          "Candy & desserts",
+          "Temperate fruits",
+          "Fermented dairy",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-titled-vanilla-wafer-cake": {
+        "ingredient_categories": [
+          "Eggs",
+          "Baked snacks & pastries",
+          "Sugar & sweeteners",
+          "Milk",
+          "Nuts",
+          "Cream & butter",
+          "Margarine & shortening"
+        ]
+      },
+      "corpus-titled-pumpkin-muffins": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Eggs",
+          "Flours",
+          "Baking ingredients",
+          "Sugar & sweeteners",
+          "Ground spices",
+          "Salt & seasonings",
+          "Oils",
+          "Dried fruits",
+          "Milk"
+        ]
+      },
+      "corpus-titled-hot-artichoke-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Fresh cheese",
+          "Aged cheese",
+          "Fermented dairy",
+          "Dressings & dips",
+          "Peppers & nightshades"
+        ],
+        "example_ingredients": [
+          "artichoke",
+          "cream-cheese",
+          "parmesan",
+          "buttermilk",
+          "mayonnaise",
+          "tomato"
+        ]
+      },
+      "corpus-titled-magic-cookie-bars": {
+        "ingredient_categories": [
+          "Concentrated & flavoured milks",
+          "Candy & desserts",
+          "Baked snacks & pastries",
+          "Cream & butter",
+          "Margarine & shortening",
+          "Nuts"
+        ],
+        "example_ingredients": [
+          "condensed-milk-sweetened",
+          "chocolate-chips-dark",
+          "graham-cracker-crumb",
+          "chocolate-chip-cookie",
+          "butter",
+          "margarine-stick",
+          "coconut-shredded",
+          "pecan"
+        ]
+      },
+      "corpus-titled-mixed-vegetable-casserole": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Aged cheese",
+          "Dressings & dips",
+          "Baked snacks & pastries",
+          "Margarine & shortening"
+        ],
+        "example_ingredients": [
+          "onion",
+          "cheddar",
+          "mayonnaise",
+          "soda-cracker",
+          "margarine-stick"
+        ]
+      },
+      "corpus-titled-banana-cream-pie": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Milk",
+          "Extracts & essences",
+          "Cream & butter",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Salt & seasonings",
+          "Baked snacks & pastries",
+          "Refined grains",
+          "Flours"
+        ],
+        "example_ingredients": [
+          "whole-milk",
+          "vanilla-extract",
+          "heavy-cream",
+          "egg-whole",
+          "white-sugar",
+          "salt-table",
+          "pie-crust",
+          "egg-noodle",
+          "all-purpose-flour",
+          "banana"
+        ]
+      },
+      "corpus-titled-orange-slice-cake": {
+        "ingredient_categories": [
+          "Eggs",
+          "Citrus",
+          "Sugar & sweeteners",
+          "Flours",
+          "Dried fruits",
+          "Milk",
+          "Baking ingredients",
+          "Cream & butter",
+          "Nuts",
+          "Margarine & shortening"
+        ]
+      },
+      "corpus-titled-french-coconut-pie": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Eggs",
+          "Nuts",
+          "Extracts & essences",
+          "Cream & butter",
+          "Margarine & shortening",
+          "Milk",
+          "Dressings & dips",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-coconut-macaroons": {
+        "ingredient_categories": [
+          "Nuts",
+          "Extracts & essences",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Salt & seasonings",
+          "Flours",
+          "Concentrated & flavoured milks"
+        ]
+      },
+      "corpus-titled-german-chocolate-upside-down-cake": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Fresh cheese",
+          "Candy & desserts",
+          "Nuts",
+          "Margarine & shortening",
+          "Cream & butter"
+        ],
+        "example_ingredients": [
+          "powdered-sugar",
+          "cream-cheese",
+          "dark-chocolate",
+          "pecan",
+          "coconut-shredded",
+          "margarine-stick",
+          "butter"
+        ]
+      },
+      "corpus-titled-mayonnaise-cake": {
+        "ingredient_categories": [
+          "Flours",
+          "Sugar & sweeteners",
+          "Extracts & essences",
+          "Candy & desserts",
+          "Baking ingredients",
+          "Salt & seasonings",
+          "Dressings & dips"
+        ]
+      },
+      "corpus-titled-banana-nut-cake": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Eggs",
+          "Baking ingredients",
+          "Flours",
+          "Sugar & sweeteners",
+          "Milk",
+          "Salt & seasonings",
+          "Margarine & shortening",
+          "Extracts & essences",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-better-than-sex-cake": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Prepared mixes",
+          "Tropical fruits",
+          "Sugar & sweeteners",
+          "Concentrated & flavoured milks",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-pina-colada-cake": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Nuts",
+          "Prepared mixes",
+          "Concentrated & flavoured milks",
+          "Eggs"
+        ],
+        "example_ingredients": [
+          "pineapple",
+          "coconut-cream",
+          "whipped-topping-frozen",
+          "cake-mix-yellow",
+          "condensed-milk-sweetened",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-nachos": {
+        "ingredient_categories": [
+          "Aged cheese",
+          "Other vegetables",
+          "Baked snacks & pastries",
+          "Peppers & nightshades",
+          "Sauces",
+          "Red meat",
+          "Fermented dairy",
+          "Legumes"
+        ],
+        "example_ingredients": [
+          "cheddar",
+          "tortilla-chip",
+          "tomato",
+          "salsa-roja",
+          "ground-beef-80-20",
+          "buttermilk"
+        ]
+      },
+      "corpus-titled-millionaire-pie": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Concentrated & flavoured milks",
+          "Citrus",
+          "Nuts",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-pumpkin-pie-cake": {
+        "ingredient_categories": [
+          "Eggs",
+          "Other vegetables",
+          "Sugar & sweeteners",
+          "Prepared mixes",
+          "Milk",
+          "Ground spices",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Salt & seasonings",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-five-cup-salad": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Nuts",
+          "Candy & desserts",
+          "Citrus",
+          "Fermented dairy"
+        ],
+        "example_ingredients": [
+          "pineapple",
+          "coconut-shredded",
+          "dark-chocolate",
+          "mandarin",
+          "buttermilk"
+        ]
+      },
+      "corpus-titled-icebox-fruit-cake": {
+        "ingredient_categories": [
+          "Baked snacks & pastries",
+          "Dried fruits",
+          "Concentrated & flavoured milks",
+          "Temperate fruits",
+          "Nuts",
+          "Candy & desserts",
+          "Tropical fruits"
+        ]
+      },
+      "corpus-titled-lemon-icebox-pie": {
+        "ingredient_categories": [
+          "Concentrated & flavoured milks",
+          "Baked snacks & pastries",
+          "Citrus",
+          "Eggs"
+        ]
+      },
+      "corpus-titled-orange-balls": {
+        "ingredient_categories": [
+          "Citrus",
+          "Sugar & sweeteners",
+          "Baked snacks & pastries",
+          "Margarine & shortening",
+          "Nuts",
+          "Cream & butter"
+        ],
+        "example_ingredients": [
+          "orange",
+          "powdered-sugar",
+          "vanilla-wafer",
+          "margarine-stick",
+          "coconut-shredded",
+          "butter"
+        ]
+      },
+      "corpus-titled-german-chocolate-pie": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Concentrated & flavoured milks",
+          "Extracts & essences",
+          "Nuts",
+          "Salt & seasonings",
+          "Cream & butter",
+          "Margarine & shortening",
+          "Refined grains",
+          "Flours"
+        ]
+      },
+      "corpus-titled-banana-punch": {
+        "ingredient_categories": [
+          "Juices",
+          "Tropical fruits",
+          "Temperate fruits",
+          "Citrus",
+          "Sugar & sweeteners",
+          "Soft drinks"
+        ]
+      },
+      "corpus-titled-guacamole-dip": {
+        "ingredient_categories": [
+          "Fatty fruits",
+          "Other vegetables",
+          "Citrus",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Sauces"
+        ]
+      },
+      "corpus-titled-shrimp-mold": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Other vegetables",
+          "Fresh cheese",
+          "Dressings & dips",
+          "Peppers & nightshades"
+        ],
+        "example_ingredients": [
+          "shrimp",
+          "celery",
+          "cream-cheese",
+          "mayonnaise",
+          "tomato"
+        ]
+      },
+      "corpus-titled-date-balls": {
+        "ingredient_categories": [
+          "Dried fruits",
+          "Sugar & sweeteners",
+          "Refined grains",
+          "Eggs",
+          "Extracts & essences",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Nuts"
+        ],
+        "example_ingredients": [
+          "date-medjool",
+          "powdered-sugar",
+          "egg-noodle",
+          "egg-whole",
+          "margarine-stick",
+          "butter",
+          "coconut-shredded",
+          "pecan"
+        ]
+      },
+      "corpus-titled-fantasy-fudge": {
+        "ingredient_categories": [
+          "Extracts & essences",
+          "Sugar & sweeteners",
+          "Candy & desserts",
+          "Concentrated & flavoured milks",
+          "Margarine & shortening",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-24-hour-salad": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Other vegetables",
+          "Aged cheese",
+          "Eggs",
+          "Processed meat",
+          "Dressings & dips",
+          "Leafy greens",
+          "Tropical fruits",
+          "Candy & desserts",
+          "Legumes",
+          "Citrus",
+          "Cream & butter"
+        ],
+        "example_ingredients": [
+          "white-sugar",
+          "celery",
+          "swiss",
+          "egg-whole",
+          "head-cheese",
+          "mayonnaise",
+          "swiss-chard",
+          "mango",
+          "dark-chocolate",
+          "split-peas",
+          "lemon",
+          "butter"
+        ]
+      },
+      "corpus-titled-wild-rice-casserole": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Mushrooms",
+          "Refined grains",
+          "Poultry",
+          "Salt & seasonings",
+          "Cream & butter",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-crab-salad": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Other vegetables",
+          "Dressings & dips",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Citrus"
+        ]
+      },
+      "corpus-titled-seafood-salad": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Shellfish",
+          "Dressings & dips",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Citrus"
+        ]
+      },
+      "corpus-titled-ranger-cookies": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Baking ingredients",
+          "Flours",
+          "Eggs",
+          "Whole grains",
+          "Extracts & essences",
+          "Nuts",
+          "Salt & seasonings",
+          "Margarine & shortening",
+          "Refined grains"
+        ]
+      },
+      "corpus-titled-pumpkin-soup": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Cream & butter",
+          "Salt & seasonings",
+          "Ground spices",
+          "Peppers & nightshades",
+          "Fresh herbs",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-coconut-custard-pie": {
+        "ingredient_categories": [
+          "Eggs",
+          "Nuts",
+          "Milk",
+          "Sugar & sweeteners",
+          "Extracts & essences",
+          "Cream & butter",
+          "Salt & seasonings",
+          "Flours"
+        ]
+      },
+      "corpus-titled-zucchini-soup": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Salt & seasonings",
+          "Fresh herbs",
+          "Peppers & nightshades",
+          "Cream & butter",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-pumpkin-cheesecake": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Fresh cheese",
+          "Other vegetables",
+          "Eggs",
+          "Ground spices",
+          "Cream & butter",
+          "Extracts & essences",
+          "Baked snacks & pastries",
+          "Whole spices",
+          "Salt & seasonings",
+          "Nuts",
+          "Flours"
+        ]
+      },
+      "corpus-titled-caramel-brownies": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Concentrated & flavoured milks",
+          "Cream & butter",
+          "Margarine & shortening",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-chicken-noodle-casserole": {
+        "ingredient_categories": [
+          "Poultry",
+          "Other vegetables",
+          "Mushrooms",
+          "Refined grains",
+          "Salt & seasonings",
+          "Aged cheese",
+          "Peppers & nightshades",
+          "Milk"
+        ],
+        "example_ingredients": [
+          "chicken-breast",
+          "snow-peas",
+          "mushroom-white",
+          "egg-noodle-cooked",
+          "salt-table",
+          "parmesan",
+          "tomato",
+          "whole-milk"
+        ]
+      },
+      "corpus-titled-tomato-pie": {
+        "ingredient_categories": [
+          "Peppers & nightshades",
+          "Aged cheese",
+          "Dressings & dips",
+          "Other vegetables",
+          "Fresh herbs",
+          "Salt & seasonings",
+          "Baked snacks & pastries"
+        ],
+        "example_ingredients": [
+          "tomato",
+          "cheddar",
+          "mayonnaise",
+          "onion",
+          "chives",
+          "salt-table",
+          "pie-crust"
+        ]
+      },
+      "corpus-titled-hello-dollies": {
+        "ingredient_categories": [
+          "Baked snacks & pastries",
+          "Candy & desserts",
+          "Concentrated & flavoured milks",
+          "Cream & butter",
+          "Nuts",
+          "Margarine & shortening"
+        ],
+        "example_ingredients": [
+          "graham-cracker-crust",
+          "pie-crust",
+          "chocolate-chips-dark",
+          "condensed-milk-sweetened",
+          "butter",
+          "coconut-shredded",
+          "pecan",
+          "margarine-stick"
+        ]
+      },
+      "corpus-titled-chicken-and-noodles": {
+        "ingredient_categories": [
+          "Poultry",
+          "Refined grains",
+          "Salt & seasonings",
+          "Other vegetables",
+          "Peppers & nightshades"
+        ],
+        "example_ingredients": [
+          "chicken-breast",
+          "egg-noodle-cooked",
+          "salt-table",
+          "onion",
+          "tomato"
+        ]
+      },
+      "corpus-titled-crab-casserole": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Bread & rolls",
+          "Eggs",
+          "Milk",
+          "Dressings & dips",
+          "Cream & butter",
+          "Aged cheese",
+          "Sauces"
+        ],
+        "example_ingredients": [
+          "crab",
+          "onion",
+          "salt-table",
+          "tomato",
+          "bread-crumbs",
+          "egg-whole",
+          "whole-milk",
+          "mayonnaise",
+          "butter",
+          "cheddar",
+          "soy-sauce"
+        ]
+      },
+      "corpus-titled-curry-dip": {
+        "ingredient_categories": [
+          "Dressings & dips",
+          "Spice blends",
+          "Other vegetables",
+          "Sauces",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-grasshopper-pie": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Cream & butter",
+          "Milk",
+          "Alcoholic beverages",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-seven-layer-cookies": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Baked snacks & pastries",
+          "Concentrated & flavoured milks",
+          "Cream & butter",
+          "Nuts",
+          "Margarine & shortening"
+        ],
+        "example_ingredients": [
+          "chocolate-chips-dark",
+          "graham-cracker-crust",
+          "graham-cracker-crumb",
+          "condensed-milk-sweetened",
+          "butter",
+          "coconut-shredded",
+          "pecan",
+          "margarine-stick"
+        ]
+      },
+      "corpus-titled-dirt-pudding": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Fresh cheese",
+          "Milk",
+          "Sugar & sweeteners",
+          "Cream & butter",
+          "Margarine & shortening",
+          "Baked snacks & pastries"
+        ],
+        "example_ingredients": [
+          "gummy-bear",
+          "cream-cheese",
+          "whole-milk",
+          "powdered-sugar",
+          "butter",
+          "margarine-stick",
+          "oreo"
+        ]
+      },
+      "corpus-titled-pimento-cheese": {
+        "ingredient_categories": [
+          "Peppers & nightshades",
+          "Dressings & dips",
+          "Aged cheese",
+          "Sugar & sweeteners",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-chocolate-mayonnaise-cake": {
+        "ingredient_categories": [
+          "Extracts & essences",
+          "Candy & desserts",
+          "Sugar & sweeteners",
+          "Baking ingredients",
+          "Flours",
+          "Salt & seasonings",
+          "Dressings & dips"
+        ]
+      },
+      "corpus-titled-boston-baked-beans": {
+        "ingredient_categories": [
+          "Legumes",
+          "Sugar & sweeteners",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Red meat",
+          "Processed meat",
+          "Sauces"
+        ]
+      },
+      "corpus-titled-pumpkin-chiffon-pie": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Sugar & sweeteners",
+          "Milk",
+          "Eggs",
+          "Ground spices",
+          "Salt & seasonings",
+          "Pickled vegetables",
+          "Baked snacks & pastries",
+          "Cream & butter",
+          "Whole spices"
+        ]
+      },
+      "corpus-titled-snowball-cake": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Nuts",
+          "Prepared mixes",
+          "Sugar & sweeteners",
+          "Citrus",
+          "Cream & butter",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-egg-salad": {
+        "ingredient_categories": [
+          "Eggs",
+          "Dressings & dips",
+          "Salt & seasonings",
+          "Other vegetables",
+          "Leafy greens",
+          "Peppers & nightshades",
+          "Pickled vegetables"
+        ]
+      },
+      "corpus-titled-ham-balls": {
+        "ingredient_categories": [
+          "Processed meat",
+          "Milk",
+          "Eggs",
+          "Sauces",
+          "Red meat",
+          "Sugar & sweeteners",
+          "Dressings & dips",
+          "Baked snacks & pastries",
+          "Peppers & nightshades"
+        ],
+        "example_ingredients": [
+          "ham",
+          "whole-milk",
+          "egg-whole",
+          "mustard-yellow",
+          "ground-pork",
+          "brown-sugar",
+          "mayonnaise",
+          "graham-crackers",
+          "tomato"
+        ]
+      },
+      "corpus-titled-tex-mex-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Fermented dairy",
+          "Aged cheese",
+          "Pickled vegetables",
+          "Extracts & essences",
+          "Citrus",
+          "Spice blends",
+          "Salt & seasonings",
+          "Baked snacks & pastries",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-sweet-potato-balls": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Candy & desserts",
+          "Sugar & sweeteners",
+          "Cream & butter",
+          "Salt & seasonings",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-dirt": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Fresh cheese",
+          "Milk",
+          "Sugar & sweeteners",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Baked snacks & pastries"
+        ],
+        "example_ingredients": [
+          "oreo",
+          "cream-cheese",
+          "whole-milk",
+          "white-sugar",
+          "margarine-stick",
+          "butter"
+        ]
+      },
+      "corpus-titled-avocado-dip": {
+        "ingredient_categories": [
+          "Fatty fruits",
+          "Other vegetables",
+          "Citrus",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Sauces",
+          "Fermented dairy"
+        ]
+      },
+      "corpus-titled-spinach-artichoke-dip": {
+        "ingredient_categories": [
+          "Leafy greens",
+          "Other vegetables",
+          "Fresh cheese",
+          "Aged cheese",
+          "Fermented dairy",
+          "Dressings & dips",
+          "Peppers & nightshades",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-dishpan-cookies": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Flours",
+          "Eggs",
+          "Baking ingredients",
+          "Whole grains",
+          "Salt & seasonings",
+          "Oils",
+          "Extracts & essences",
+          "Starchy vegetables",
+          "Nuts",
+          "Refined grains"
+        ]
+      },
+      "corpus-titled-creamy-banana-pudding": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Milk",
+          "Concentrated & flavoured milks",
+          "Baked snacks & pastries",
+          "Candy & desserts",
+          "Cream & butter"
+        ],
+        "example_ingredients": [
+          "condensed-milk-sweetened",
+          "vanilla-wafer",
+          "dark-chocolate",
+          "whipping-cream",
+          "banana"
+        ]
+      },
+      "corpus-titled-impossible-pumpkin-pie": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Milk",
+          "Extracts & essences",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Prepared mixes"
+        ],
+        "example_ingredients": [
+          "pumpkin",
+          "egg-whole",
+          "white-sugar",
+          "whole-milk",
+          "vanilla-extract",
+          "margarine-stick",
+          "butter",
+          "baking-mix"
+        ]
+      },
+      "corpus-titled-italian-wedding-soup": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Leafy greens",
+          "Eggs",
+          "Aged cheese",
+          "Fresh herbs",
+          "Red meat",
+          "Salt & seasonings",
+          "Bread & rolls",
+          "Refined grains",
+          "Peppers & nightshades",
+          "Starchy vegetables",
+          "Processed meat",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-mushroom-soup": {
+        "ingredient_categories": [
+          "Mushrooms",
+          "Other vegetables",
+          "Cream & butter",
+          "Salt & seasonings",
+          "Flours",
+          "Peppers & nightshades",
+          "Fresh herbs",
+          "Milk",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-impossible-coconut-pie": {
+        "ingredient_categories": [
+          "Eggs",
+          "Milk",
+          "Sugar & sweeteners",
+          "Nuts",
+          "Extracts & essences",
+          "Prepared mixes",
+          "Margarine & shortening",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-ambrosia-salad": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Nuts",
+          "Citrus",
+          "Candy & desserts",
+          "Fermented dairy",
+          "Temperate fruits"
+        ],
+        "example_ingredients": [
+          "pineapple",
+          "coconut-shredded",
+          "mandarin",
+          "dark-chocolate",
+          "buttermilk",
+          "cherry-sour"
+        ]
+      },
+      "corpus-titled-chicken-and-broccoli": {
+        "ingredient_categories": [
+          "Poultry",
+          "Cruciferous vegetables",
+          "Aged cheese",
+          "Dressings & dips",
+          "Citrus",
+          "Cream & butter",
+          "Bread & rolls",
+          "Mushrooms",
+          "Other vegetables"
+        ],
+        "example_ingredients": [
+          "chicken-breast",
+          "broccoli",
+          "parmesan",
+          "mayonnaise",
+          "lemon",
+          "butter",
+          "white-bread",
+          "mushroom-white",
+          "onion"
+        ]
+      },
+      "corpus-titled-skillet-cookies": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Dried fruits",
+          "Eggs",
+          "Refined grains",
+          "Extracts & essences",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-pinto-bean-pie": {
+        "ingredient_categories": [
+          "Eggs",
+          "Sugar & sweeteners",
+          "Legumes",
+          "Extracts & essences",
+          "Tropical fruits",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Nuts",
+          "Baked snacks & pastries"
+        ],
+        "example_ingredients": [
+          "egg-whole",
+          "white-sugar",
+          "pinto-bean",
+          "vanilla-extract",
+          "mango",
+          "margarine-stick",
+          "butter",
+          "pecan",
+          "pie-crust"
+        ]
+      },
+      "corpus-titled-pumpkin-squares": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Ground spices",
+          "Salt & seasonings",
+          "Flours",
+          "Milk",
+          "Baking ingredients",
+          "Cream & butter",
+          "Margarine & shortening",
+          "Prepared mixes",
+          "Oils"
+        ]
+      },
+      "corpus-titled-oreo-cookie-dessert": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Cream & butter",
+          "Fresh cheese",
+          "Sugar & sweeteners",
+          "Milk",
+          "Margarine & shortening",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-taco-bake": {
+        "ingredient_categories": [
+          "Red meat",
+          "Aged cheese",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Bread & rolls",
+          "Spice blends",
+          "Sauces",
+          "Legumes"
+        ],
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "cheddar",
+          "tomato-sauce-canned",
+          "taco-shell",
+          "taco-seasoning",
+          "salsa-roja"
+        ]
+      },
+      "corpus-titled-heath-bar-cake": {
+        "ingredient_categories": [
+          "Concentrated & flavoured milks",
+          "Candy & desserts",
+          "Cream & butter",
+          "Sugar & sweeteners",
+          "Eggs"
+        ]
+      },
+      "corpus-titled-hawaiian-cake": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Nuts",
+          "Prepared mixes",
+          "Milk",
+          "Eggs",
+          "Candy & desserts",
+          "Fresh cheese",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-titled-green-pea-salad": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Dressings & dips",
+          "Aged cheese",
+          "Eggs",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Processed meat"
+        ]
+      },
+      "corpus-titled-million-dollar-fudge": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Candy & desserts",
+          "Concentrated & flavoured milks",
+          "Cream & butter",
+          "Extracts & essences",
+          "Salt & seasonings",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-pumpkin-dessert": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Sugar & sweeteners",
+          "Milk",
+          "Eggs",
+          "Ground spices",
+          "Prepared mixes",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-dirt-dessert": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Milk",
+          "Fresh cheese",
+          "Sugar & sweeteners",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-baked-rice": {
+        "ingredient_categories": [
+          "Refined grains",
+          "Other vegetables",
+          "Cream & butter",
+          "Mushrooms",
+          "Salt & seasonings",
+          "Margarine & shortening",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-martha-washington-candy": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Concentrated & flavoured milks",
+          "Candy & desserts",
+          "Nuts",
+          "Margarine & shortening",
+          "Extracts & essences",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-sausage-and-rice-casserole": {
+        "ingredient_categories": [
+          "Refined grains",
+          "Other vegetables",
+          "Processed meat",
+          "Peppers & nightshades",
+          "Prepared soups & broths",
+          "Mushrooms"
+        ],
+        "example_ingredients": [
+          "white-rice",
+          "celery",
+          "blood-sausage",
+          "bell-pepper-red",
+          "chicken-broth",
+          "mushroom-white"
+        ]
+      },
+      "corpus-titled-baked-potato-salad": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Other vegetables",
+          "Processed meat",
+          "Dressings & dips",
+          "Salt & seasonings",
+          "Processed cheese",
+          "Peppers & nightshades",
+          "Pickled vegetables"
+        ]
+      },
+      "corpus-titled-hawaiian-wedding-cake": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Nuts",
+          "Fresh cheese",
+          "Candy & desserts",
+          "Prepared mixes",
+          "Milk",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Baking ingredients",
+          "Flours"
+        ]
+      },
+      "corpus-titled-crab-imperial": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Sauces",
+          "Peppers & nightshades",
+          "Dressings & dips",
+          "Salt & seasonings",
+          "Cream & butter",
+          "Bread & rolls",
+          "Flours",
+          "Other vegetables",
+          "Milk",
+          "Citrus",
+          "Eggs"
+        ],
+        "example_ingredients": [
+          "crab",
+          "worcestershire",
+          "tomato",
+          "mayonnaise",
+          "salt-table",
+          "butter",
+          "bread-crumbs",
+          "all-purpose-flour",
+          "mustard-yellow",
+          "onion",
+          "whole-milk",
+          "lemon",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-baked-chicken-salad": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Poultry",
+          "Dressings & dips",
+          "Citrus",
+          "Salt & seasonings",
+          "Nuts",
+          "Peppers & nightshades",
+          "Starchy vegetables",
+          "Aged cheese",
+          "Eggs"
+        ]
+      },
+      "corpus-titled-triple-chocolate-cake": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Eggs",
+          "Oils",
+          "Milk",
+          "Prepared mixes"
+        ]
+      },
+      "corpus-titled-chicken-spectacular": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Poultry",
+          "Dressings & dips",
+          "Shellfish",
+          "Peppers & nightshades",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-mexican-pizza": {
+        "ingredient_categories": [
+          "Peppers & nightshades",
+          "Aged cheese",
+          "Other vegetables",
+          "Sauces",
+          "Bread & rolls",
+          "Red meat",
+          "Pickled vegetables",
+          "Legumes"
+        ],
+        "example_ingredients": [
+          "bell-pepper-green",
+          "cheddar",
+          "salsa-verde-mexican",
+          "pizza-dough",
+          "beef-shank",
+          "olives-green",
+          "olives-black",
+          "refried-beans"
+        ]
+      },
+      "corpus-titled-bananas-foster": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Cream & butter",
+          "Sugar & sweeteners",
+          "Alcoholic beverages",
+          "Ground spices"
+        ],
+        "example_ingredients": [
+          "banana",
+          "butter",
+          "brown-sugar",
+          "rum-dark",
+          "cinnamon-ground"
+        ]
+      },
+      "corpus-titled-curried-chicken-salad": {
+        "ingredient_categories": [
+          "Poultry",
+          "Dressings & dips",
+          "Other vegetables",
+          "Spice blends",
+          "Salt & seasonings",
+          "Temperate fruits",
+          "Nuts",
+          "Citrus",
+          "Peppers & nightshades",
+          "Dried fruits"
+        ]
+      },
+      "corpus-titled-burritos": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Bread & rolls",
+          "Red meat",
+          "Peppers & nightshades",
+          "Aged cheese",
+          "Sauces",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-double-layer-pumpkin-pie": {
+        "ingredient_categories": [
+          "Fresh cheese",
+          "Other vegetables",
+          "Ground spices",
+          "Sugar & sweeteners",
+          "Milk",
+          "Whole spices",
+          "Baked snacks & pastries",
+          "Candy & desserts",
+          "Pickled vegetables"
+        ]
+      },
+      "corpus-titled-overnight-salad": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Sugar & sweeteners",
+          "Leafy greens",
+          "Processed meat",
+          "Aged cheese",
+          "Dressings & dips",
+          "Legumes",
+          "Cruciferous vegetables",
+          "Peppers & nightshades"
+        ],
+        "example_ingredients": [
+          "onion-red",
+          "green-beans",
+          "corn-syrup",
+          "butter-lettuce",
+          "bacon",
+          "cheddar",
+          "mayonnaise",
+          "split-peas",
+          "broccoli",
+          "bell-pepper-green",
+          "bell-pepper-red"
+        ]
+      },
+      "corpus-titled-honey-mustard-chicken": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Poultry",
+          "Sauces",
+          "Salt & seasonings"
+        ],
+        "example_ingredients": [
+          "honey",
+          "chicken-breast",
+          "mustard-dijon",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-cauliflower-soup": {
+        "ingredient_categories": [
+          "Cruciferous vegetables",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Milk",
+          "Cream & butter",
+          "Starchy vegetables",
+          "Peppers & nightshades",
+          "Flours",
+          "Fresh herbs",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-fresh-coconut-cake": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Nuts",
+          "Eggs",
+          "Extracts & essences",
+          "Milk",
+          "Flours",
+          "Baking ingredients",
+          "Salt & seasonings",
+          "Cream & butter",
+          "Margarine & shortening"
+        ]
+      },
+      "corpus-titled-pear-salad": {
+        "ingredient_categories": [
+          "Fresh cheese",
+          "Temperate fruits",
+          "Citrus",
+          "Cream & butter",
+          "Dressings & dips"
+        ],
+        "example_ingredients": [
+          "cream-cheese",
+          "pear",
+          "lemon",
+          "butter",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-black-bean-dip": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Ground spices",
+          "Salt & seasonings",
+          "Fresh herbs",
+          "Sauces",
+          "Citrus"
+        ]
+      },
+      "corpus-titled-pudding-cake": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Sugar & sweeteners",
+          "Milk",
+          "Concentrated & flavoured milks",
+          "Flours",
+          "Prepared mixes",
+          "Fresh cheese"
+        ]
+      },
+      "corpus-titled-cheesy-potato-soup": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Other vegetables",
+          "Milk",
+          "Salt & seasonings",
+          "Processed cheese",
+          "Peppers & nightshades",
+          "Cream & butter",
+          "Flours",
+          "Aged cheese",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-mexican-bean-dip": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Aged cheese",
+          "Fermented dairy",
+          "Peppers & nightshades",
+          "Sauces",
+          "Spice blends"
+        ],
+        "example_ingredients": [
+          "refried-beans",
+          "cheddar",
+          "buttermilk",
+          "tomato",
+          "salsa-verde-mexican",
+          "taco-seasoning"
+        ]
+      },
+      "corpus-titled-upside-down-german-chocolate-cake": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Fresh cheese",
+          "Candy & desserts",
+          "Nuts",
+          "Margarine & shortening",
+          "Cream & butter"
+        ],
+        "example_ingredients": [
+          "powdered-sugar",
+          "cream-cheese",
+          "dark-chocolate",
+          "coconut-shredded",
+          "pecan",
+          "margarine-stick",
+          "butter"
+        ]
+      },
+      "corpus-titled-black-bean-salsa": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Fresh herbs",
+          "Citrus",
+          "Starchy vegetables",
+          "Salt & seasonings",
+          "Ground spices",
+          "Oils",
+          "Dressings & dips"
+        ]
+      },
+      "corpus-titled-baked-ham": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Processed meat",
+          "Tropical fruits",
+          "Whole spices",
+          "Sauces"
+        ],
+        "example_ingredients": [
+          "brown-sugar",
+          "ham",
+          "pineapple",
+          "clove",
+          "mustard-yellow"
+        ]
+      },
+      "corpus-titled-hawaiian-pie": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Baked snacks & pastries",
+          "Sugar & sweeteners",
+          "Nuts",
+          "Citrus",
+          "Flours",
+          "Concentrated & flavoured milks",
+          "Temperate fruits"
+        ]
+      },
+      "corpus-titled-no-bake-cheesecake": {
+        "ingredient_categories": [
+          "Fresh cheese",
+          "Baked snacks & pastries",
+          "Sugar & sweeteners",
+          "Extracts & essences",
+          "Citrus",
+          "Concentrated & flavoured milks"
+        ]
+      },
+      "corpus-titled-butterfinger-cake": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Prepared mixes",
+          "Cream & butter",
+          "Concentrated & flavoured milks",
+          "Sugar & sweeteners",
+          "Eggs"
+        ]
+      },
+      "corpus-titled-layered-lettuce-salad": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Leafy greens",
+          "Aged cheese",
+          "Legumes",
+          "Processed meat",
+          "Dressings & dips",
+          "Sugar & sweeteners",
+          "Peppers & nightshades",
+          "Eggs"
+        ],
+        "example_ingredients": [
+          "celery",
+          "butter-lettuce",
+          "cheddar",
+          "split-peas",
+          "head-cheese",
+          "mayonnaise",
+          "white-sugar",
+          "bell-pepper-green",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-date-nut-balls": {
+        "ingredient_categories": [
+          "Dried fruits",
+          "Sugar & sweeteners",
+          "Refined grains",
+          "Margarine & shortening",
+          "Extracts & essences",
+          "Nuts",
+          "Cream & butter",
+          "Eggs"
+        ],
+        "example_ingredients": [
+          "date-medjool",
+          "powdered-sugar",
+          "egg-noodle",
+          "margarine-stick",
+          "vanilla-extract",
+          "pecan",
+          "butter",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-black-bean-salad": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Fresh herbs",
+          "Starchy vegetables",
+          "Oils",
+          "Salt & seasonings",
+          "Citrus",
+          "Dressings & dips",
+          "Ground spices"
+        ]
+      },
+      "corpus-titled-pumpkin-nut-bread": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Baking ingredients",
+          "Ground spices",
+          "Flours",
+          "Salt & seasonings",
+          "Nuts",
+          "Oils",
+          "Milk",
+          "Whole spices"
+        ]
+      },
+      "corpus-titled-coconut-cookies": {
+        "ingredient_categories": [
+          "Nuts",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Flours",
+          "Extracts & essences",
+          "Baking ingredients",
+          "Salt & seasonings",
+          "Margarine & shortening",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-irish-cream": {
+        "ingredient_categories": [
+          "Concentrated & flavoured milks",
+          "Alcoholic beverages",
+          "Eggs",
+          "Candy & desserts",
+          "Extracts & essences",
+          "Cream & butter",
+          "Coffee & tea",
+          "Tropical fruits"
+        ]
+      },
+      "corpus-titled-banana-nut-muffins": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Sugar & sweeteners",
+          "Baking ingredients",
+          "Eggs",
+          "Flours",
+          "Salt & seasonings",
+          "Nuts",
+          "Milk",
+          "Oils",
+          "Extracts & essences",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-never-fail-fudge": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Candy & desserts",
+          "Concentrated & flavoured milks",
+          "Extracts & essences",
+          "Cream & butter",
+          "Margarine & shortening",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-banana-oatmeal-cookies": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Whole grains",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Baking ingredients",
+          "Flours",
+          "Ground spices",
+          "Salt & seasonings",
+          "Margarine & shortening"
+        ],
+        "example_ingredients": [
+          "oats-rolled",
+          "brown-sugar",
+          "egg-whole",
+          "baking-soda",
+          "all-purpose-flour",
+          "nutmeg",
+          "salt-table",
+          "margarine-stick",
+          "banana"
+        ]
+      },
+      "corpus-titled-chicken-dijon": {
+        "ingredient_categories": [
+          "Sauces",
+          "Poultry",
+          "Cream & butter",
+          "Fresh herbs",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Flours"
+        ],
+        "example_ingredients": [
+          "mustard-dijon",
+          "chicken-breast",
+          "butter",
+          "parsley",
+          "onion",
+          "tomato",
+          "salt-table",
+          "all-purpose-flour"
+        ]
+      },
+      "corpus-titled-pumpkin-pancakes": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Eggs",
+          "Milk",
+          "Sugar & sweeteners",
+          "Baking ingredients",
+          "Ground spices",
+          "Flours",
+          "Salt & seasonings",
+          "Oils",
+          "Extracts & essences"
+        ]
+      },
+      "corpus-titled-black-beans-and-rice": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Refined grains",
+          "Peppers & nightshades",
+          "Oils",
+          "Fresh herbs",
+          "Ground spices",
+          "Salt & seasonings",
+          "Dressings & dips"
+        ]
+      },
+      "corpus-titled-sour-cream-coconut-cake": {
+        "ingredient_categories": [
+          "Fermented dairy",
+          "Sugar & sweeteners",
+          "Nuts",
+          "Prepared mixes",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-english-pea-salad": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Dressings & dips",
+          "Eggs",
+          "Salt & seasonings",
+          "Pickled vegetables",
+          "Aged cheese"
+        ]
+      },
+      "corpus-titled-pumpkin-cake-roll": {
+        "ingredient_categories": [
+          "Flours",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Other vegetables",
+          "Ground spices",
+          "Baking ingredients",
+          "Salt & seasonings",
+          "Citrus",
+          "Pickled vegetables",
+          "Fresh cheese",
+          "Extracts & essences"
+        ]
+      },
+      "corpus-titled-sad-cake": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Eggs",
+          "Extracts & essences",
+          "Nuts",
+          "Oils"
+        ]
+      },
+      "corpus-titled-pumpkin-chocolate-chip-cookies": {
+        "ingredient_categories": [
+          "Baking ingredients",
+          "Candy & desserts",
+          "Flours",
+          "Sugar & sweeteners",
+          "Other vegetables",
+          "Ground spices",
+          "Eggs",
+          "Extracts & essences",
+          "Salt & seasonings",
+          "Cream & butter",
+          "Oils"
+        ]
+      },
+      "corpus-titled-oreo-cookie-cake": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Fresh cheese",
+          "Sugar & sweeteners",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Milk",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-veggie-dip": {
+        "ingredient_categories": [
+          "Dressings & dips",
+          "Other vegetables",
+          "Fermented dairy",
+          "Fresh herbs"
+        ],
+        "example_ingredients": [
+          "mayonnaise",
+          "onion",
+          "buttermilk",
+          "parsley"
+        ]
+      },
+      "corpus-titled-coconut-balls": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Concentrated & flavoured milks",
+          "Candy & desserts",
+          "Nuts",
+          "Cream & butter",
+          "Extracts & essences"
+        ],
+        "example_ingredients": [
+          "powdered-sugar",
+          "condensed-milk-sweetened",
+          "chocolate-chips-dark",
+          "coconut-shredded",
+          "pecan",
+          "butter",
+          "vanilla-extract"
+        ]
+      },
+      "corpus-titled-ham-salad": {
+        "ingredient_categories": [
+          "Processed meat",
+          "Pickled vegetables",
+          "Dressings & dips",
+          "Other vegetables",
+          "Eggs",
+          "Sauces",
+          "Peppers & nightshades"
+        ],
+        "example_ingredients": [
+          "ham",
+          "pickle-dill",
+          "mayonnaise",
+          "onion",
+          "egg-whole",
+          "mustard-yellow",
+          "tomato"
+        ]
+      },
+      "corpus-titled-mud-pie": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Cream & butter",
+          "Sugar & sweeteners",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-cherry-chocolate-cake": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Eggs",
+          "Candy & desserts",
+          "Sugar & sweeteners",
+          "Prepared mixes"
+        ]
+      },
+      "corpus-titled-coconut-cream-cake": {
+        "ingredient_categories": [
+          "Nuts",
+          "Prepared mixes",
+          "Milk",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Cream & butter",
+          "Extracts & essences",
+          "Flours"
+        ]
+      },
+      "corpus-titled-orange-slice-cookies": {
+        "ingredient_categories": [
+          "Citrus",
+          "Eggs",
+          "Flours",
+          "Sugar & sweeteners",
+          "Baking ingredients",
+          "Margarine & shortening",
+          "Salt & seasonings",
+          "Extracts & essences",
+          "Whole grains",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-buttermilk-coconut-pie": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Milk",
+          "Eggs",
+          "Nuts",
+          "Extracts & essences",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Flours"
+        ]
+      },
+      "corpus-titled-oreo-dessert": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Cream & butter",
+          "Milk",
+          "Fresh cheese",
+          "Sugar & sweeteners",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-navy-bean-soup": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Processed meat",
+          "Salt & seasonings",
+          "Starchy vegetables",
+          "Peppers & nightshades",
+          "Dried herbs",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-no-bake-fruit-cake": {
+        "ingredient_categories": [
+          "Baked snacks & pastries",
+          "Dried fruits",
+          "Nuts",
+          "Temperate fruits",
+          "Concentrated & flavoured milks",
+          "Candy & desserts",
+          "Tropical fruits"
+        ]
+      },
+      "corpus-titled-lemon-fluff": {
+        "ingredient_categories": [
+          "Citrus",
+          "Sugar & sweeteners",
+          "Milk",
+          "Concentrated & flavoured milks",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-cornflake-cookies": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Refined grains",
+          "Extracts & essences",
+          "Eggs",
+          "Baking ingredients",
+          "Flours",
+          "Nut butters",
+          "Salt & seasonings",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-crabbies": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Dressings & dips",
+          "Baked snacks & pastries",
+          "Other vegetables",
+          "Cream & butter",
+          "Salt & seasonings",
+          "Aged cheese",
+          "Margarine & shortening"
+        ],
+        "example_ingredients": [
+          "crab",
+          "mayonnaise",
+          "bran-muffin",
+          "onion",
+          "butter",
+          "salt-table",
+          "cheddar",
+          "margarine-stick"
+        ]
+      },
+      "corpus-titled-cowboy-stew": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Starchy vegetables",
+          "Red meat",
+          "Salt & seasonings",
+          "Ground spices",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-pink-stuff": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Temperate fruits",
+          "Concentrated & flavoured milks",
+          "Candy & desserts",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-hot-chicken-salad-casserole": {
+        "ingredient_categories": [
+          "Poultry",
+          "Other vegetables",
+          "Dressings & dips",
+          "Nuts",
+          "Citrus",
+          "Salt & seasonings",
+          "Aged cheese",
+          "Starchy vegetables",
+          "Eggs",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-chocolate-chip-banana-bread": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Baking ingredients",
+          "Candy & desserts",
+          "Flours",
+          "Salt & seasonings",
+          "Cream & butter",
+          "Extracts & essences"
+        ]
+      },
+      "corpus-titled-banana-salad": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Nuts",
+          "Dressings & dips",
+          "Cream & butter",
+          "Flours",
+          "Milk"
+        ],
+        "example_ingredients": [
+          "white-sugar",
+          "egg-whole",
+          "almond",
+          "ranch-dressing",
+          "butter",
+          "all-purpose-flour",
+          "whole-milk",
+          "banana"
+        ]
+      },
+      "corpus-titled-creamy-potato-salad": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Other vegetables",
+          "Eggs",
+          "Extracts & essences",
+          "Salt & seasonings",
+          "Sauces",
+          "Dressings & dips",
+          "Peppers & nightshades",
+          "Sugar & sweeteners",
+          "Pickled vegetables"
+        ]
+      },
+      "corpus-titled-maryland-crab-cakes": {
+        "ingredient_categories": [
+          "Eggs",
+          "Shellfish",
+          "Dressings & dips",
+          "Bread & rolls",
+          "Leafy greens",
+          "Salt & seasonings",
+          "Sauces",
+          "Fresh herbs",
+          "Peppers & nightshades",
+          "Spice blends",
+          "Oils"
+        ]
+      },
+      "corpus-titled-noodle-casserole": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Red meat",
+          "Salt & seasonings",
+          "Mushrooms",
+          "Aged cheese",
+          "Refined grains"
+        ],
+        "example_ingredients": [
+          "onion",
+          "tomato-paste",
+          "ground-beef-80-20",
+          "salt-table",
+          "mushroom-white",
+          "parmesan",
+          "egg-noodle-cooked"
+        ]
+      },
+      "corpus-titled-steak-diane": {
+        "ingredient_categories": [
+          "Sauces",
+          "Cream & butter",
+          "Other vegetables",
+          "Red meat",
+          "Fresh herbs",
+          "Salt & seasonings",
+          "Citrus",
+          "Alcoholic beverages",
+          "Peppers & nightshades",
+          "Mushrooms",
+          "Oils"
+        ]
+      },
+      "corpus-titled-welsh-rarebit": {
+        "ingredient_categories": [
+          "Aged cheese",
+          "Cream & butter",
+          "Sauces",
+          "Salt & seasonings",
+          "Ground spices",
+          "Milk",
+          "Bread & rolls",
+          "Flours",
+          "Peppers & nightshades",
+          "Alcoholic beverages",
+          "Eggs"
+        ]
+      },
+      "corpus-titled-pineapple-coconut-pie": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Nuts",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Cream & butter",
+          "Flours",
+          "Margarine & shortening",
+          "Extracts & essences"
+        ]
+      },
+      "corpus-titled-shrimp-mousse": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Fresh cheese",
+          "Other vegetables",
+          "Dressings & dips",
+          "Peppers & nightshades"
+        ],
+        "example_ingredients": [
+          "shrimp",
+          "cream-cheese",
+          "celery",
+          "mayonnaise",
+          "tomato"
+        ]
+      },
+      "corpus-titled-banana-pancakes": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Eggs",
+          "Flours",
+          "Milk",
+          "Baking ingredients",
+          "Sugar & sweeteners",
+          "Salt & seasonings",
+          "Oils",
+          "Extracts & essences"
+        ],
+        "example_ingredients": [
+          "egg-whole",
+          "all-purpose-flour",
+          "whole-milk",
+          "baking-soda",
+          "maple-syrup",
+          "salt-table",
+          "olive-oil",
+          "banana"
+        ]
+      },
+      "corpus-titled-pumpkin-pudding": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Concentrated & flavoured milks",
+          "Sugar & sweeteners",
+          "Ground spices",
+          "Eggs",
+          "Candy & desserts",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-crabmeat-casserole": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Other vegetables",
+          "Eggs",
+          "Cream & butter",
+          "Milk",
+          "Bread & rolls",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Dressings & dips",
+          "Aged cheese"
+        ]
+      },
+      "corpus-titled-pumpkin-pie-squares": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Eggs",
+          "Other vegetables",
+          "Flours",
+          "Milk",
+          "Cream & butter",
+          "Whole grains",
+          "Ground spices",
+          "Salt & seasonings",
+          "Whole spices",
+          "Nuts",
+          "Margarine & shortening",
+          "Pickled vegetables"
+        ]
+      },
+      "corpus-titled-banana-ice-cream": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Sugar & sweeteners",
+          "Milk",
+          "Extracts & essences",
+          "Eggs",
+          "Cream & butter"
+        ],
+        "example_ingredients": [
+          "white-sugar",
+          "whole-milk",
+          "vanilla-extract",
+          "egg-whole",
+          "heavy-cream",
+          "banana"
+        ]
+      },
+      "corpus-titled-s-potato-salad": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Other vegetables",
+          "Eggs",
+          "Salt & seasonings",
+          "Extracts & essences",
+          "Sauces",
+          "Dressings & dips",
+          "Pickled vegetables",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-corn-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Dressings & dips",
+          "Fermented dairy",
+          "Peppers & nightshades",
+          "Aged cheese",
+          "Starchy vegetables"
+        ],
+        "example_ingredients": [
+          "onion",
+          "mayonnaise",
+          "buttermilk",
+          "tomato",
+          "cheddar",
+          "corn"
+        ]
+      },
+      "corpus-titled-broccoli-and-chicken-casserole": {
+        "ingredient_categories": [
+          "Cruciferous vegetables",
+          "Poultry",
+          "Aged cheese",
+          "Dressings & dips",
+          "Mushrooms",
+          "Bread & rolls",
+          "Other vegetables",
+          "Citrus"
+        ],
+        "example_ingredients": [
+          "broccoli",
+          "chicken-thigh-skinless",
+          "swiss",
+          "mayonnaise",
+          "mushroom-white",
+          "potato-bread",
+          "green-beans",
+          "lemon"
+        ]
+      },
+      "corpus-titled-avocado-salad": {
+        "ingredient_categories": [
+          "Fatty fruits",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Citrus",
+          "Peppers & nightshades",
+          "Oils"
+        ]
+      },
+      "corpus-titled-chip-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Fresh cheese",
+          "Sauces",
+          "Dressings & dips"
+        ],
+        "example_ingredients": [
+          "onion",
+          "cream-cheese",
+          "soy-sauce",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-kidney-bean-salad": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Legumes",
+          "Pickled vegetables",
+          "Eggs",
+          "Dressings & dips",
+          "Salt & seasonings",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-mexican-dish": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Red meat",
+          "Peppers & nightshades",
+          "Aged cheese",
+          "Sauces",
+          "Baked snacks & pastries",
+          "Mushrooms",
+          "Legumes"
+        ],
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "tomato",
+          "cheddar",
+          "salsa-verde-mexican",
+          "tortilla-chip",
+          "mushroom-white"
+        ]
+      },
+      "corpus-titled-tuna-macaroni-salad": {
+        "ingredient_categories": [
+          "Refined grains",
+          "Oily fish",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Dressings & dips"
+        ]
+      },
+      "corpus-titled-turkey-salad": {
+        "ingredient_categories": [
+          "Poultry",
+          "Other vegetables",
+          "Dressings & dips",
+          "Peppers & nightshades",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-bonbons": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Concentrated & flavoured milks",
+          "Candy & desserts",
+          "Extracts & essences",
+          "Nuts",
+          "Margarine & shortening",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-dream-bars": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Flours",
+          "Cream & butter",
+          "Eggs",
+          "Salt & seasonings",
+          "Extracts & essences",
+          "Baking ingredients",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-chocolate-balls": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Sugar & sweeteners",
+          "Nuts",
+          "Margarine & shortening",
+          "Baked snacks & pastries",
+          "Nut butters",
+          "Extracts & essences"
+        ]
+      },
+      "corpus-titled-broccoli-puff": {
+        "ingredient_categories": [
+          "Eggs",
+          "Cruciferous vegetables",
+          "Milk",
+          "Aged cheese",
+          "Dressings & dips",
+          "Mushrooms",
+          "Bread & rolls",
+          "Cream & butter",
+          "Salt & seasonings"
+        ],
+        "example_ingredients": [
+          "egg-whole",
+          "broccoli",
+          "whole-milk",
+          "cheddar",
+          "mayonnaise",
+          "mushroom-white",
+          "bread-crumbs",
+          "butter",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-cheese-ring": {
+        "ingredient_categories": [
+          "Aged cheese",
+          "Dressings & dips",
+          "Other vegetables",
+          "Nuts",
+          "Berries",
+          "Peppers & nightshades",
+          "Sauces"
+        ],
+        "example_ingredients": [
+          "cheddar",
+          "mayonnaise",
+          "garlic",
+          "almond",
+          "strawberry",
+          "tomato",
+          "cocktail-sauce"
+        ]
+      },
+      "corpus-titled-honey-chicken": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Poultry",
+          "Salt & seasonings",
+          "Sauces",
+          "Cream & butter",
+          "Peppers & nightshades"
+        ],
+        "example_ingredients": [
+          "honey",
+          "chicken-breast",
+          "salt-table",
+          "mustard-yellow",
+          "butter",
+          "tomato"
+        ]
+      },
+      "corpus-titled-cream-of-asparagus-soup": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Cream & butter",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Milk",
+          "Flours",
+          "Fresh herbs",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-creamy-broccoli-soup": {
+        "ingredient_categories": [
+          "Cruciferous vegetables",
+          "Other vegetables",
+          "Milk",
+          "Salt & seasonings",
+          "Cream & butter",
+          "Peppers & nightshades",
+          "Flours",
+          "Ground spices",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-dirt-cups": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Milk",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-beer-cheese-soup": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Flours",
+          "Alcoholic beverages",
+          "Aged cheese",
+          "Cream & butter",
+          "Sauces",
+          "Starchy vegetables",
+          "Salt & seasonings",
+          "Milk",
+          "Peppers & nightshades",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-seafood-dip": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Sauces",
+          "Fresh cheese",
+          "Other vegetables",
+          "Dressings & dips",
+          "Fermented dairy"
+        ],
+        "example_ingredients": [
+          "shrimp",
+          "worcestershire",
+          "cream-cheese",
+          "horseradish-fresh",
+          "mayonnaise",
+          "buttermilk"
+        ]
+      },
+      "corpus-titled-almond-joy-cake": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Sugar & sweeteners",
+          "Milk",
+          "Nuts",
+          "Margarine & shortening",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-blt-dip": {
+        "ingredient_categories": [
+          "Peppers & nightshades",
+          "Processed meat",
+          "Fermented dairy",
+          "Dressings & dips",
+          "Other vegetables"
+        ],
+        "example_ingredients": [
+          "tomato",
+          "bacon",
+          "buttermilk",
+          "mayonnaise",
+          "onion"
+        ]
+      },
+      "corpus-titled-salmon-chowder": {
+        "ingredient_categories": [
+          "Oily fish",
+          "Other vegetables",
+          "Starchy vegetables",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Cream & butter",
+          "Milk",
+          "Fresh herbs",
+          "Flours",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-oreo-delight": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Cream & butter",
+          "Fresh cheese",
+          "Milk",
+          "Sugar & sweeteners",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-nanaimo-bars": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Cream & butter",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Nuts",
+          "Baked snacks & pastries",
+          "Extracts & essences",
+          "Milk"
+        ]
+      },
+      "corpus-titled-pumpkin-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Sugar & sweeteners",
+          "Fresh cheese",
+          "Ground spices",
+          "Pickled vegetables"
+        ]
+      },
+      "corpus-titled-cabbage-and-noodles": {
+        "ingredient_categories": [
+          "Leafy greens",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Cream & butter",
+          "Refined grains"
+        ]
+      },
+      "corpus-titled-banana-chocolate-chip-muffins": {
+        "ingredient_categories": [
+          "Baking ingredients",
+          "Flours",
+          "Candy & desserts",
+          "Sugar & sweeteners",
+          "Temperate fruits",
+          "Eggs",
+          "Salt & seasonings",
+          "Extracts & essences",
+          "Cream & butter",
+          "Ground spices"
+        ],
+        "example_ingredients": [
+          "baking-powder",
+          "all-purpose-flour",
+          "chocolate-chips-dark",
+          "baking-chocolate-unsweetened",
+          "brown-sugar",
+          "egg-whole",
+          "salt-table",
+          "vanilla-extract",
+          "butter",
+          "cinnamon-ground",
+          "banana"
+        ]
+      },
+      "corpus-titled-s-banana-bread": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Sugar & sweeteners",
+          "Flours",
+          "Eggs",
+          "Baking ingredients",
+          "Salt & seasonings",
+          "Margarine & shortening",
+          "Extracts & essences",
+          "Cream & butter",
+          "Nuts",
+          "Milk"
+        ],
+        "example_ingredients": [
+          "white-sugar",
+          "all-purpose-flour",
+          "egg-whole",
+          "baking-soda",
+          "salt-table",
+          "margarine-stick",
+          "vanilla-extract",
+          "sour-cream",
+          "almond",
+          "whole-milk",
+          "banana"
+        ]
+      },
+      "corpus-titled-no-crust-coconut-pie": {
+        "ingredient_categories": [
+          "Eggs",
+          "Flours",
+          "Sugar & sweeteners",
+          "Nuts",
+          "Milk",
+          "Extracts & essences",
+          "Margarine & shortening",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-layered-bean-dip": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Aged cheese",
+          "Fermented dairy",
+          "Peppers & nightshades",
+          "Sauces",
+          "Pickled vegetables",
+          "Bread & rolls",
+          "Citrus",
+          "Leafy greens"
+        ],
+        "example_ingredients": [
+          "refried-beans",
+          "cheddar",
+          "buttermilk",
+          "jalapeno",
+          "salsa-roja",
+          "olives-green",
+          "white-bread",
+          "lemon",
+          "butter-lettuce"
+        ]
+      },
+      "corpus-titled-tuna-dip": {
+        "ingredient_categories": [
+          "Oily fish",
+          "Other vegetables",
+          "Fresh cheese",
+          "Dressings & dips",
+          "Sauces"
+        ],
+        "example_ingredients": [
+          "tuna-bluefin",
+          "garlic",
+          "cream-cheese",
+          "mayonnaise",
+          "soy-sauce"
+        ]
+      },
+      "corpus-titled-salmon-salad": {
+        "ingredient_categories": [
+          "Oily fish",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Dressings & dips",
+          "Pickled vegetables",
+          "Salt & seasonings",
+          "Eggs",
+          "Citrus",
+          "Fresh herbs"
+        ]
+      },
+      "corpus-titled-beef-and-noodles": {
+        "ingredient_categories": [
+          "Red meat",
+          "Other vegetables",
+          "Refined grains",
+          "Mushrooms",
+          "Salt & seasonings",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-spinach-and-artichoke-dip": {
+        "ingredient_categories": [
+          "Leafy greens",
+          "Other vegetables",
+          "Fresh cheese",
+          "Aged cheese",
+          "Fermented dairy",
+          "Dressings & dips",
+          "Peppers & nightshades",
+          "Cream & butter"
+        ],
+        "example_ingredients": [
+          "spinach",
+          "artichoke",
+          "cream-cheese",
+          "swiss",
+          "buttermilk",
+          "mayonnaise",
+          "bell-pepper-green",
+          "sour-cream"
+        ]
+      },
+      "corpus-titled-beef-noodle-casserole": {
+        "ingredient_categories": [
+          "Red meat",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Aged cheese",
+          "Refined grains",
+          "Fermented dairy",
+          "Mushrooms",
+          "Fresh cheese"
+        ]
+      },
+      "corpus-titled-frozen-cherry-salad": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Tropical fruits",
+          "Concentrated & flavoured milks",
+          "Citrus"
+        ]
+      },
+      "corpus-titled-mayonnaise-biscuits": {
+        "ingredient_categories": [
+          "Dressings & dips",
+          "Flours",
+          "Milk"
+        ]
+      },
+      "corpus-titled-coconut-rice": {
+        "ingredient_categories": [
+          "Refined grains",
+          "Salt & seasonings",
+          "Plant milks",
+          "Other vegetables"
+        ]
+      },
+      "corpus-titled-deviled-crab": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Sauces",
+          "Cream & butter",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Eggs",
+          "Peppers & nightshades",
+          "Bread & rolls",
+          "Fresh herbs",
+          "Citrus",
+          "Milk",
+          "Dressings & dips"
+        ],
+        "example_ingredients": [
+          "crab",
+          "worcestershire",
+          "butter",
+          "onion",
+          "salt-table",
+          "egg-whole",
+          "tomato",
+          "mustard-yellow",
+          "white-bread",
+          "lemon-balm",
+          "lemon",
+          "whole-milk",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-banana-fritters": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Flours",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Oils",
+          "Milk",
+          "Baking ingredients",
+          "Salt & seasonings",
+          "Ground spices"
+        ],
+        "example_ingredients": [
+          "all-purpose-flour",
+          "egg-whole",
+          "powdered-sugar",
+          "olive-oil",
+          "whole-milk",
+          "baking-powder",
+          "salt-table",
+          "paprika-hot",
+          "banana"
+        ]
+      },
+      "corpus-titled-oreo-cake": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Cream & butter",
+          "Sugar & sweeteners",
+          "Fresh cheese",
+          "Milk",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-banana-bars": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Flours",
+          "Sugar & sweeteners",
+          "Baking ingredients",
+          "Eggs",
+          "Extracts & essences",
+          "Salt & seasonings",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Milk"
+        ],
+        "example_ingredients": [
+          "cake-flour",
+          "white-sugar",
+          "baking-soda",
+          "egg-whole",
+          "vanilla-extract",
+          "salt-table",
+          "margarine-stick",
+          "sour-cream",
+          "whole-milk",
+          "banana"
+        ]
+      },
+      "corpus-titled-hello-dolly-cookies": {
+        "ingredient_categories": [
+          "Baked snacks & pastries",
+          "Candy & desserts",
+          "Concentrated & flavoured milks",
+          "Nuts",
+          "Margarine & shortening",
+          "Cream & butter"
+        ],
+        "example_ingredients": [
+          "graham-cracker-crumb",
+          "graham-cracker-crust",
+          "chocolate-chips-dark",
+          "condensed-milk-sweetened",
+          "coconut-shredded",
+          "pecan",
+          "margarine-stick",
+          "butter"
+        ]
+      },
+      "corpus-titled-broccoli-and-cheese-soup": {
+        "ingredient_categories": [
+          "Cruciferous vegetables",
+          "Other vegetables",
+          "Milk",
+          "Processed cheese",
+          "Cream & butter",
+          "Salt & seasonings",
+          "Flours",
+          "Peppers & nightshades",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-honey-baked-chicken": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Poultry",
+          "Salt & seasonings",
+          "Sauces",
+          "Spice blends",
+          "Cream & butter",
+          "Margarine & shortening"
+        ],
+        "example_ingredients": [
+          "honey",
+          "chicken-breast",
+          "salt-table",
+          "mustard-yellow",
+          "curry-powder",
+          "butter",
+          "margarine-stick"
+        ]
+      },
+      "corpus-titled-frozen-dessert": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Concentrated & flavoured milks",
+          "Sugar & sweeteners",
+          "Berries",
+          "Temperate fruits"
+        ]
+      },
+      "corpus-titled-blue-cheese-dip": {
+        "ingredient_categories": [
+          "Aged cheese",
+          "Other vegetables",
+          "Fermented dairy",
+          "Dressings & dips",
+          "Fresh cheese",
+          "Peppers & nightshades"
+        ],
+        "example_ingredients": [
+          "blue-cheese",
+          "onion-red",
+          "buttermilk",
+          "mayonnaise",
+          "cream-cheese",
+          "tomato"
+        ]
+      },
+      "corpus-titled-banana-smoothie": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Milk",
+          "Sugar & sweeteners",
+          "Extracts & essences",
+          "Yogurt"
+        ],
+        "example_ingredients": [
+          "whole-milk",
+          "honey",
+          "vanilla-extract",
+          "yogurt-whole",
+          "banana"
+        ]
+      },
+      "corpus-titled-creamy-lemon-pie": {
+        "ingredient_categories": [
+          "Concentrated & flavoured milks",
+          "Baked snacks & pastries",
+          "Citrus",
+          "Eggs",
+          "Cream & butter",
+          "Baking ingredients"
+        ]
+      },
+      "corpus-titled-pink-lemonade-pie": {
+        "ingredient_categories": [
+          "Concentrated & flavoured milks",
+          "Baked snacks & pastries",
+          "Juices"
+        ]
+      },
+      "corpus-titled-raw-vegetable-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Fermented dairy",
+          "Dressings & dips",
+          "Fresh herbs",
+          "Salt & seasonings",
+          "Sauces"
+        ]
+      },
+      "corpus-titled-mulligatawny-soup": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Poultry",
+          "Starchy vegetables",
+          "Spice blends",
+          "Salt & seasonings",
+          "Temperate fruits",
+          "Peppers & nightshades",
+          "Cream & butter",
+          "Fresh herbs",
+          "Ground spices",
+          "Refined grains",
+          "Flours",
+          "Citrus",
+          "Oils",
+          "Prepared soups & broths",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-s-pumpkin-pie": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Concentrated & flavoured milks",
+          "Ground spices",
+          "Salt & seasonings",
+          "Pickled vegetables",
+          "Whole spices",
+          "Baked snacks & pastries"
+        ],
+        "example_ingredients": [
+          "pumpkin",
+          "brown-sugar",
+          "egg-whole",
+          "evaporated-milk",
+          "black-pepper",
+          "salt-table",
+          "cumin",
+          "pie-crust"
+        ]
+      },
+      "corpus-titled-dill-weed-dip": {
+        "ingredient_categories": [
+          "Fresh herbs",
+          "Fermented dairy",
+          "Dressings & dips",
+          "Other vegetables",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-cream-of-cauliflower-soup": {
+        "ingredient_categories": [
+          "Cruciferous vegetables",
+          "Other vegetables",
+          "Cream & butter",
+          "Salt & seasonings",
+          "Flours",
+          "Fresh herbs",
+          "Milk",
+          "Peppers & nightshades",
+          "Ground spices",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-crab-meat-dip": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Fresh cheese",
+          "Sauces",
+          "Dressings & dips",
+          "Other vegetables",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-hawaiian-salad": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Nuts",
+          "Citrus",
+          "Candy & desserts",
+          "Temperate fruits",
+          "Fermented dairy"
+        ],
+        "example_ingredients": [
+          "pineapple",
+          "coconut-shredded",
+          "mandarin",
+          "dark-chocolate",
+          "cherry-sour",
+          "buttermilk"
+        ]
+      },
+      "corpus-titled-baked-lima-beans": {
+        "ingredient_categories": [
+          "Legumes",
+          "Sugar & sweeteners",
+          "Other vegetables",
+          "Processed meat",
+          "Salt & seasonings",
+          "Sauces",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-sausage-biscuits": {
+        "ingredient_categories": [
+          "Processed meat",
+          "Aged cheese",
+          "Milk",
+          "Prepared mixes"
+        ],
+        "example_ingredients": [
+          "breakfast-sausage",
+          "cheddar",
+          "whole-milk",
+          "baking-mix"
+        ]
+      },
+      "corpus-titled-mayonnaise-rolls": {
+        "ingredient_categories": [
+          "Milk",
+          "Flours",
+          "Dressings & dips",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-titled-five-flavor-pound-cake": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Eggs",
+          "Flours",
+          "Milk",
+          "Margarine & shortening",
+          "Baking ingredients",
+          "Extracts & essences",
+          "Cream & butter",
+          "Citrus",
+          "Alcoholic beverages",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-pumpkin-cheesecake-bars": {
+        "ingredient_categories": [
+          "Eggs",
+          "Fresh cheese",
+          "Other vegetables",
+          "Cream & butter",
+          "Sugar & sweeteners",
+          "Extracts & essences",
+          "Flours",
+          "Salt & seasonings",
+          "Ground spices",
+          "Milk",
+          "Nuts",
+          "Prepared mixes",
+          "Whole spices",
+          "Margarine & shortening"
+        ]
+      },
+      "corpus-titled-hot-crabmeat-dip": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Fresh cheese",
+          "Other vegetables",
+          "Sauces",
+          "Dressings & dips",
+          "Salt & seasonings",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-whole-wheat-banana-bread": {
+        "ingredient_categories": [
+          "Flours",
+          "Temperate fruits",
+          "Baking ingredients",
+          "Eggs",
+          "Salt & seasonings",
+          "Sugar & sweeteners",
+          "Extracts & essences",
+          "Oils"
+        ],
+        "example_ingredients": [
+          "whole-wheat-flour",
+          "baking-soda",
+          "egg-whole",
+          "salt-table",
+          "brown-sugar",
+          "olive-oil",
+          "banana"
+        ]
+      },
+      "corpus-titled-lemonade-cake": {
+        "ingredient_categories": [
+          "Eggs",
+          "Citrus",
+          "Oils",
+          "Sugar & sweeteners",
+          "Juices",
+          "Prepared mixes",
+          "Concentrated & flavoured milks"
+        ],
+        "example_ingredients": [
+          "egg-whole",
+          "lemon",
+          "olive-oil",
+          "white-sugar",
+          "lemonade",
+          "whipped-topping-frozen",
+          "cake-mix-yellow",
+          "condensed-milk-sweetened"
+        ]
+      },
+      "corpus-titled-rouladen": {
+        "ingredient_categories": [
+          "Processed meat",
+          "Other vegetables",
+          "Sauces",
+          "Salt & seasonings",
+          "Red meat",
+          "Pickled vegetables",
+          "Flours",
+          "Peppers & nightshades",
+          "Oils"
+        ]
+      },
+      "corpus-titled-seven-layer-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Fermented dairy",
+          "Pickled vegetables",
+          "Peppers & nightshades",
+          "Aged cheese",
+          "Spice blends",
+          "Sauces",
+          "Legumes"
+        ],
+        "example_ingredients": [
+          "garlic",
+          "buttermilk",
+          "olives-green",
+          "tomato",
+          "cheddar",
+          "italian-seasoning",
+          "salsa-roja",
+          "refried-beans"
+        ]
+      },
+      "corpus-titled-banana-bran-muffins": {
+        "ingredient_categories": [
+          "Baking ingredients",
+          "Temperate fruits",
+          "Flours",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Salt & seasonings",
+          "Whole grains",
+          "Milk",
+          "Oils",
+          "Ground spices",
+          "Refined grains"
+        ],
+        "example_ingredients": [
+          "baking-powder",
+          "whole-wheat-flour",
+          "egg-whole",
+          "brown-sugar",
+          "salt-table",
+          "brown-rice",
+          "whole-milk",
+          "vegetable-oil-blend",
+          "black-pepper",
+          "egg-noodle",
+          "banana"
+        ]
+      },
+      "corpus-titled-s-best-cookies": {
+        "ingredient_categories": [
+          "Extracts & essences",
+          "Flours",
+          "Sugar & sweeteners",
+          "Baking ingredients",
+          "Eggs",
+          "Salt & seasonings",
+          "Whole grains",
+          "Oils",
+          "Cream & butter",
+          "Nuts",
+          "Starchy vegetables",
+          "Refined grains",
+          "Margarine & shortening"
+        ]
+      },
+      "corpus-titled-black-bean-chili": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Ground spices",
+          "Fresh herbs",
+          "Oils",
+          "Salt & seasonings",
+          "Red meat"
+        ],
+        "example_ingredients": [
+          "black-beans",
+          "bell-pepper-red",
+          "chili-powder",
+          "black-pepper",
+          "lemon-balm",
+          "vegetable-oil-blend",
+          "salt-table",
+          "ground-beef-80-20",
+          "beef-chuck-roast"
+        ]
+      },
+      "corpus-titled-lemon-supreme-cake": {
+        "ingredient_categories": [
+          "Eggs",
+          "Citrus",
+          "Sugar & sweeteners",
+          "Oils",
+          "Dried fruits",
+          "Prepared mixes"
+        ],
+        "example_ingredients": [
+          "egg-whole",
+          "lemon",
+          "agave-nectar",
+          "olive-oil",
+          "dried-apricot",
+          "cake-mix-yellow"
+        ]
+      },
+      "corpus-titled-salmon-mousse": {
+        "ingredient_categories": [
+          "Oily fish",
+          "Other vegetables",
+          "Citrus",
+          "Dressings & dips",
+          "Fresh herbs",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Cream & butter",
+          "Sauces",
+          "Ground spices"
+        ]
+      },
+      "corpus-titled-beer-biscuits": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Alcoholic beverages",
+          "Flours"
+        ],
+        "example_ingredients": [
+          "white-sugar",
+          "wheat-beer",
+          "all-purpose-flour"
+        ]
+      },
+      "corpus-titled-crab-mold": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Shellfish",
+          "Dressings & dips",
+          "Fresh cheese",
+          "Mushrooms",
+          "Peppers & nightshades"
+        ],
+        "example_ingredients": [
+          "celery",
+          "crab",
+          "mayonnaise",
+          "cream-cheese",
+          "mushroom-white",
+          "tomato"
+        ]
+      },
+      "corpus-titled-italian-sausage-soup": {
+        "ingredient_categories": [
+          "Processed meat",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Fresh herbs",
+          "Red meat",
+          "Refined grains",
+          "Poultry",
+          "Salt & seasonings",
+          "Aged cheese",
+          "Alcoholic beverages",
+          "Prepared soups & broths",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-lemon-bisque": {
+        "ingredient_categories": [
+          "Citrus",
+          "Sugar & sweeteners",
+          "Concentrated & flavoured milks",
+          "Baked snacks & pastries",
+          "Salt & seasonings",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-chimichangas": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Bread & rolls",
+          "Peppers & nightshades",
+          "Red meat",
+          "Ground spices",
+          "Oils",
+          "Salt & seasonings",
+          "Sauces",
+          "Aged cheese",
+          "Fresh herbs",
+          "Fermented dairy",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-cream-of-carrot-soup": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Cream & butter",
+          "Fresh herbs",
+          "Milk",
+          "Peppers & nightshades",
+          "Flours",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-chocolate-candy": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Sugar & sweeteners",
+          "Concentrated & flavoured milks",
+          "Extracts & essences",
+          "Nuts",
+          "Margarine & shortening"
+        ]
+      },
+      "corpus-titled-avocado-salsa": {
+        "ingredient_categories": [
+          "Fatty fruits",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Fresh herbs",
+          "Citrus",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-coconut-pies": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Eggs",
+          "Milk",
+          "Nuts",
+          "Extracts & essences",
+          "Cream & butter",
+          "Prepared mixes",
+          "Margarine & shortening"
+        ]
+      },
+      "corpus-titled-fruited-chicken-salad": {
+        "ingredient_categories": [
+          "Poultry",
+          "Other vegetables",
+          "Citrus",
+          "Tropical fruits",
+          "Dressings & dips",
+          "Nuts",
+          "Temperate fruits",
+          "Salt & seasonings",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-unbaked-fruit-cake": {
+        "ingredient_categories": [
+          "Baked snacks & pastries",
+          "Dried fruits",
+          "Nuts",
+          "Temperate fruits",
+          "Candy & desserts",
+          "Concentrated & flavoured milks",
+          "Tropical fruits"
+        ]
+      },
+      "corpus-titled-chicken-burritos": {
+        "ingredient_categories": [
+          "Poultry",
+          "Bread & rolls",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Aged cheese",
+          "Sauces",
+          "Fermented dairy",
+          "Oils",
+          "Salt & seasonings",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-peppermint-patties": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Candy & desserts",
+          "Fresh herbs",
+          "Margarine & shortening",
+          "Concentrated & flavoured milks",
+          "Cream & butter",
+          "Extracts & essences"
+        ]
+      },
+      "corpus-titled-pumpkin-pecan-pie": {
+        "ingredient_categories": [
+          "Eggs",
+          "Sugar & sweeteners",
+          "Other vegetables",
+          "Nuts",
+          "Salt & seasonings",
+          "Ground spices",
+          "Extracts & essences",
+          "Baked snacks & pastries",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-fish-cakes": {
+        "ingredient_categories": [
+          "White fish",
+          "Eggs",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Starchy vegetables",
+          "Oils",
+          "Citrus",
+          "Fresh herbs",
+          "Peppers & nightshades",
+          "Bread & rolls",
+          "Flours"
+        ]
+      },
+      "corpus-titled-oreo-pie": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Cream & butter",
+          "Milk",
+          "Sugar & sweeteners",
+          "Fresh cheese",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-ugly-duckling-cake": {
+        "ingredient_categories": [
+          "Eggs",
+          "Tropical fruits",
+          "Nuts",
+          "Prepared mixes",
+          "Sugar & sweeteners",
+          "Candy & desserts",
+          "Milk",
+          "Cream & butter",
+          "Oils"
+        ]
+      },
+      "corpus-titled-hot-bean-dip": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Aged cheese",
+          "Sauces",
+          "Fresh cheese",
+          "Fermented dairy",
+          "Peppers & nightshades",
+          "Spice blends"
+        ],
+        "example_ingredients": [
+          "refried-beans",
+          "cheddar",
+          "salsa-roja",
+          "cream-cheese",
+          "buttermilk",
+          "tomato",
+          "italian-seasoning"
+        ]
+      },
+      "corpus-titled-banana-pudding-cake": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Eggs",
+          "Oils",
+          "Prepared mixes",
+          "Cream & butter"
+        ],
+        "example_ingredients": [
+          "egg-whole",
+          "olive-oil",
+          "cake-mix-yellow",
+          "pudding-mix-vanilla",
+          "butter",
+          "banana"
+        ]
+      },
+      "corpus-titled-white-chocolate-cake": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Baking ingredients",
+          "Extracts & essences",
+          "Flours",
+          "Milk",
+          "Cream & butter",
+          "Nuts",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-lazy-daisy-cake": {
+        "ingredient_categories": [
+          "Eggs",
+          "Baking ingredients",
+          "Flours",
+          "Sugar & sweeteners",
+          "Milk",
+          "Extracts & essences",
+          "Salt & seasonings",
+          "Cream & butter",
+          "Nuts"
+        ],
+        "example_ingredients": [
+          "egg-whole",
+          "baking-powder",
+          "cake-flour",
+          "brown-sugar",
+          "whole-milk",
+          "vanilla-extract",
+          "salt-table",
+          "butter",
+          "coconut-shredded",
+          "pecan"
+        ]
+      },
+      "corpus-titled-buffalo-chip-cookies": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Sugar & sweeteners",
+          "Eggs",
+          "Flours",
+          "Extracts & essences",
+          "Baking ingredients",
+          "Whole grains",
+          "Nuts",
+          "Margarine & shortening",
+          "Starchy vegetables",
+          "Cream & butter",
+          "Refined grains"
+        ]
+      },
+      "corpus-titled-pina-colada": {
+        "ingredient_categories": [
+          "Tropical fruits",
+          "Nuts",
+          "Alcoholic beverages"
+        ],
+        "example_ingredients": [
+          "pineapple",
+          "coconut-cream",
+          "rum-light"
+        ]
+      },
+      "corpus-titled-strawberry-banana-smoothie": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Berries",
+          "Sugar & sweeteners",
+          "Milk"
+        ]
+      },
+      "corpus-titled-barbecue-baked-beans": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Sauces",
+          "Sugar & sweeteners",
+          "Red meat",
+          "Processed meat",
+          "Leafy greens",
+          "Peppers & nightshades"
+        ],
+        "example_ingredients": [
+          "baked-beans",
+          "gravy-brown",
+          "brown-sugar",
+          "ground-beef-80-20",
+          "bacon",
+          "spinach",
+          "tomato"
+        ]
+      },
+      "corpus-titled-cracker-salad": {
+        "ingredient_categories": [
+          "Peppers & nightshades",
+          "Other vegetables",
+          "Baked snacks & pastries",
+          "Dressings & dips",
+          "Eggs",
+          "Pickled vegetables"
+        ],
+        "example_ingredients": [
+          "bell-pepper-red",
+          "onion",
+          "soda-cracker",
+          "mayonnaise",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-layered-nacho-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Fermented dairy",
+          "Pickled vegetables",
+          "Aged cheese",
+          "Spice blends",
+          "Legumes"
+        ],
+        "example_ingredients": [
+          "onion",
+          "tomato",
+          "buttermilk",
+          "olives-green",
+          "cheddar",
+          "taco-seasoning",
+          "refried-beans"
+        ]
+      },
+      "corpus-titled-pumpkin-spice-cake": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Eggs",
+          "Baking ingredients",
+          "Ground spices",
+          "Sugar & sweeteners",
+          "Prepared mixes",
+          "Flours",
+          "Oils",
+          "Salt & seasonings",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-pimiento-cheese": {
+        "ingredient_categories": [
+          "Peppers & nightshades",
+          "Dressings & dips",
+          "Aged cheese",
+          "Other vegetables",
+          "Sauces",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-party-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Fresh cheese",
+          "Fermented dairy",
+          "Sauces",
+          "Peppers & nightshades",
+          "Dressings & dips"
+        ],
+        "example_ingredients": [
+          "onion",
+          "cream-cheese",
+          "buttermilk",
+          "worcestershire",
+          "tomato",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-banana-cookies": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Eggs",
+          "Flours",
+          "Sugar & sweeteners",
+          "Baking ingredients",
+          "Extracts & essences",
+          "Salt & seasonings",
+          "Margarine & shortening",
+          "Ground spices",
+          "Whole grains"
+        ],
+        "example_ingredients": [
+          "egg-whole",
+          "all-purpose-flour",
+          "caramel-sauce",
+          "baking-soda",
+          "salt-table",
+          "margarine-stick",
+          "nutmeg",
+          "oats-rolled",
+          "banana"
+        ]
+      },
+      "corpus-titled-chicken-broccoli": {
+        "ingredient_categories": [
+          "Poultry",
+          "Cruciferous vegetables",
+          "Aged cheese",
+          "Dressings & dips",
+          "Citrus",
+          "Spice blends",
+          "Other vegetables"
+        ],
+        "example_ingredients": [
+          "chicken-breast",
+          "broccoli",
+          "cheddar",
+          "mayonnaise",
+          "lemon",
+          "curry-powder",
+          "onion"
+        ]
+      },
+      "corpus-titled-veggie-casserole": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Aged cheese",
+          "Cream & butter",
+          "Baked snacks & pastries",
+          "Mushrooms",
+          "Dressings & dips"
+        ],
+        "example_ingredients": [
+          "onion",
+          "cheddar",
+          "butter",
+          "ritz-cracker",
+          "mushroom-white",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-canadian-cheese-soup": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Other vegetables",
+          "Milk",
+          "Flours",
+          "Cream & butter",
+          "Aged cheese",
+          "Salt & seasonings",
+          "Processed cheese",
+          "Fresh herbs",
+          "Refined grains",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-mexican-pie": {
+        "ingredient_categories": [
+          "Peppers & nightshades",
+          "Other vegetables",
+          "Red meat",
+          "Aged cheese",
+          "Ground spices",
+          "Starchy vegetables",
+          "Salt & seasonings",
+          "Fermented dairy",
+          "Baked snacks & pastries",
+          "Eggs",
+          "Legumes"
+        ],
+        "example_ingredients": [
+          "tomato",
+          "ground-beef-80-20",
+          "cheddar",
+          "long-pepper",
+          "potato-russet",
+          "salt-table",
+          "buttermilk",
+          "pie-crust",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-chunky-guacamole": {
+        "ingredient_categories": [
+          "Fatty fruits",
+          "Peppers & nightshades",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Citrus",
+          "Fresh herbs"
+        ]
+      },
+      "corpus-titled-sweet-potato-soup": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Ground spices",
+          "Fresh herbs",
+          "Milk",
+          "Peppers & nightshades",
+          "Cream & butter",
+          "Oils",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-cherry-fluff": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Concentrated & flavoured milks",
+          "Tropical fruits",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-hearty-potato-soup": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Milk",
+          "Flours",
+          "Peppers & nightshades",
+          "Cream & butter",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-mounds-cake": {
+        "ingredient_categories": [
+          "Candy & desserts",
+          "Milk",
+          "Nuts",
+          "Sugar & sweeteners",
+          "Cream & butter",
+          "Prepared mixes"
+        ]
+      },
+      "corpus-titled-pumpkin-torte": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Eggs",
+          "Other vegetables",
+          "Milk",
+          "Ground spices",
+          "Baked snacks & pastries",
+          "Fresh cheese",
+          "Cream & butter",
+          "Salt & seasonings",
+          "Margarine & shortening"
+        ]
+      },
+      "corpus-titled-tuna-spread": {
+        "ingredient_categories": [
+          "Oily fish",
+          "Fresh cheese",
+          "Other vegetables",
+          "Sauces",
+          "Dressings & dips"
+        ],
+        "example_ingredients": [
+          "tuna-bluefin",
+          "cream-cheese",
+          "onion",
+          "soy-sauce",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-ham-and-bean-soup": {
+        "ingredient_categories": [
+          "Legumes",
+          "Other vegetables",
+          "Processed meat",
+          "Starchy vegetables",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Dried herbs",
+          "Fresh herbs",
+          "Poultry",
+          "Prepared soups & broths"
+        ]
+      },
+      "corpus-titled-banana-loaf": {
+        "ingredient_categories": [
+          "Temperate fruits",
+          "Flours",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Baking ingredients",
+          "Salt & seasonings",
+          "Margarine & shortening",
+          "Milk",
+          "Cream & butter",
+          "Extracts & essences"
+        ],
+        "example_ingredients": [
+          "all-purpose-flour",
+          "egg-whole",
+          "white-sugar",
+          "baking-powder",
+          "salt-table",
+          "margarine-stick",
+          "whole-milk",
+          "butter",
+          "banana"
+        ]
+      },
+      "corpus-titled-chicken-broccoli-bake": {
+        "ingredient_categories": [
+          "Poultry",
+          "Cruciferous vegetables",
+          "Aged cheese",
+          "Milk",
+          "Bread & rolls",
+          "Other vegetables",
+          "Cream & butter",
+          "Dressings & dips"
+        ],
+        "example_ingredients": [
+          "chicken-breast",
+          "broccoli",
+          "cheddar",
+          "whole-milk",
+          "bread-crumbs",
+          "onion",
+          "butter",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-tang-pie": {
+        "ingredient_categories": [
+          "Concentrated & flavoured milks",
+          "Fermented dairy",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-beef-nacho-casserole": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Red meat",
+          "Ground spices",
+          "Sauces",
+          "Baked snacks & pastries",
+          "Aged cheese",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-coconut-shrimp": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Nuts",
+          "Eggs",
+          "Salt & seasonings",
+          "Oils",
+          "Flours",
+          "Peppers & nightshades",
+          "Citrus"
+        ]
+      }
+    }
+  }
+}

@@ -33,7 +33,7 @@ export function attachRailResize() {
   document.addEventListener('pointerdown', (ev) => {
     const handle = ev.target.closest('.rail-resize');
     if (!handle) return;
-    if (!matchMedia('(min-width: 769px)').matches) return;
+    if (!matchMedia('(min-width: 1151px)').matches) return;
 
     const rail = handle.dataset.rail; // 'left' | 'right'
     if (rail !== 'left' && rail !== 'right') return;

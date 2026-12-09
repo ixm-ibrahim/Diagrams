@@ -7,10 +7,13 @@
   <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0e1014" media="(prefers-color-scheme: dark)" />
   <title>Food Map</title>
-  <!-- Phase 13.5 round 6: resolve the user's theme synchronously BEFORE
-       any CSS is processed, so the loading overlay and first paint use
-       the correct light/dark tokens. Without this the page briefly
-       renders in OS-default then snaps to the persisted theme. -->
+  <!-- Inline icon: without one, every load asks the server for a
+       /favicon.ico that does not exist. -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='%23171a21'/%3E%3Ccircle%20cx='10'%20cy='21'%20r='5.5'%20fill='%23e85d4a'/%3E%3Ccircle%20cx='22'%20cy='21.5'%20r='4.5'%20fill='%234ec07a'/%3E%3Ccircle%20cx='17'%20cy='10'%20r='5.5'%20fill='%235aa7e8'/%3E%3C/svg%3E" />
+  <!-- The user's theme is resolved synchronously, before any CSS is
+       processed, so the loading overlay and first paint use the correct
+       light/dark tokens. Without this the page briefly renders in the OS
+       default and then snaps to the saved theme. -->
   <script>
     (function () {
       try {
@@ -22,9 +25,145 @@
       } catch (e) { /* private mode or other — leave data-theme="auto" */ }
     })();
   </script>
+  <!-- Load watchdog. All of the app's error reporting lives in its module
+       graph, so when that graph never runs (a file that does not download,
+       a script that fails to parse or link, a browser without import maps,
+       a request that never answers) no app code exists to say so and the
+       page would sit on its spinner for good. This classic script depends
+       on nothing else and turns each of those cases into a plain message
+       with a Reload button. Opening the page straight from disk is the one
+       case a reload cannot fix, so it gets instructions instead.
+       It sits above the style sheets because a load failure is only
+       reported to listeners that already exist. -->
+  <script>
+    (function () {
+      // Time allowed for data and first render once the page's scripts have run.
+      var STALL_AFTER_READY_MS = 25000;
+      // DOMContentLoaded itself waits for the module graph, so a request
+      // that never answers would never start the timer above.
+      var BACKSTOP_MS = 90000;
+      var FROM_DISK = location.protocol === 'file:';
+      var shown = false;
+      var pending = null;
+
+      function booted() { return window.__foodMapBooted === true; }
+
+      function showLoadFailure(detail) {
+        if (FROM_DISK || booted()) return;
+        var overlay = document.getElementById('boot-overlay');
+        var message = document.getElementById('boot-message');
+        if (!overlay || !message) {
+          // The markup below has not been parsed yet; onParsed() comes back.
+          if (!pending || detail) pending = { detail: detail };
+          return;
+        }
+        // The app's own error screen says more than this can.
+        if (overlay.classList.contains('has-error')) return;
+        if (!shown) {
+          shown = true;
+          overlay.classList.add('is-stalled');
+          message.textContent = 'Food Map could not load. Check your connection and reload.';
+          // Inline style: the style sheet may be the file that failed.
+          var spinner = overlay.querySelector('.boot-spinner');
+          if (spinner) spinner.style.display = 'none';
+          var actions = document.getElementById('boot-actions');
+          var reload = document.getElementById('boot-reload');
+          if (actions && reload) {
+            reload.onclick = function () { location.reload(); };
+            actions.hidden = false;
+          }
+        }
+        // A failed download comes without an explanation and an error in
+        // the code comes with one; whichever arrives first, the
+        // explanation is shown once there is one.
+        var note = document.getElementById('boot-note');
+        if (note && detail && note.hidden) {
+          note.textContent = detail;
+          note.hidden = false;
+        }
+      }
+
+      function showFromDiskHelp() {
+        var message = document.getElementById('boot-message');
+        if (message) {
+          message.innerHTML =
+            'This page must be served over <strong>http(s)</strong>, not opened ' +
+            'directly from disk.<br><br>' +
+            'Run a local server from this folder:<br>' +
+            '<code class="boot-code">python dev_server.py</code><br>' +
+            'It opens the app in your browser (<code>http://localhost:8000</code>). ' +
+            'Or visit the hosted GitHub&nbsp;Pages URL.';
+        }
+        var spinner = document.querySelector('.boot-spinner');
+        if (spinner) spinner.style.display = 'none';
+      }
+
+      // Files injected by a browser extension are not this app's concern.
+      function isOwnFile(url) {
+        try {
+          return new URL(url, document.baseURI).origin === new URL(document.baseURI).origin;
+        } catch (e) {
+          return true;
+        }
+      }
+
+      // Capture phase: load failures on <script> and <link> do not bubble.
+      window.addEventListener('error', function (ev) {
+        if (FROM_DISK || booted()) return;
+        var el = ev.target;
+        if (el && el !== window && el.tagName) {
+          if ((el.tagName === 'SCRIPT' || el.tagName === 'LINK') && isOwnFile(el.src || el.href || '')) {
+            // Left for src/boot-error.js: an app that comes up although a
+            // file was missing (a style sheet) looks wrong, and the message
+            // below is gone by then.
+            document.documentElement.setAttribute('data-load-failed', el.tagName === 'LINK' ? 'style' : 'script');
+            showLoadFailure('');
+          }
+          return;
+        }
+        // An uncaught error before boot. Once main.js has started it has its
+        // own handlers and publishes __foodMapState; before that, nobody
+        // else is going to report this.
+        var text = ev.message || (ev.error && ev.error.message) || '';
+        if (/ResizeObserver loop/i.test(text)) return;
+        setTimeout(function () {
+          if (!window.__foodMapState) showLoadFailure(text);
+        }, 0);
+      }, true);
+
+      document.addEventListener('DOMContentLoaded', function () {
+        setTimeout(function () { showLoadFailure(''); }, STALL_AFTER_READY_MS);
+      });
+      setTimeout(function () { showLoadFailure(''); }, BACKSTOP_MS);
+
+      function onParsed() {
+        if (FROM_DISK) showFromDiskHelp();
+        else if (pending) showLoadFailure(pending.detail);
+      }
+      if (document.readyState === 'loading') {
+        // "interactive" arrives when parsing ends, before the module graph
+        // has to be ready, which DOMContentLoaded would wait for.
+        document.addEventListener('readystatechange', function onChange() {
+          if (document.readyState === 'loading') return;
+          document.removeEventListener('readystatechange', onChange);
+          onParsed();
+        });
+      } else {
+        onParsed();
+      }
+    })();
+  </script>
+  <noscript><style>.boot-spinner, #boot-message { display: none; }</style></noscript>
   <link rel="stylesheet" href="src/styles/tokens.css" />
   <link rel="stylesheet" href="src/styles/layout.css" />
   <link rel="stylesheet" href="src/styles/components.css" />
+  <link rel="stylesheet" href="src/styles/boot.css" />
+  <link rel="stylesheet" href="src/styles/table.css" />
+  <link rel="stylesheet" href="src/styles/meals.css" />
+  <link rel="stylesheet" href="src/styles/detail.css" />
+  <link rel="stylesheet" href="src/styles/keto.css" />
+  <link rel="stylesheet" href="src/styles/filters.css" />
+  <link rel="stylesheet" href="src/styles/tour.css" />
 </head>
 <body>
   <header class="app-header" role="banner">
@@ -39,6 +178,7 @@
       <div id="view-toggle" aria-label="3D or table view"></div>
       <div id="view-level" class="view-controls" aria-label="Display level"></div>
       <div id="unit-toggle-slot" aria-label="Nutrient unit"></div>
+      <div id="keto-view-slot"></div>
       <div id="search-slot" aria-label="Search"></div>
     </div>
     <div class="app-header-actions">
@@ -50,39 +190,39 @@
 
   <main class="app-main">
     <aside class="rail rail-left" id="rail-left" aria-label="Filters">
-      <!-- Phase 6: ingredient filter; Phase 7: nutrient thresholds; Phase 9: meal builder -->
+      <!-- The filter, threshold and meal panels mount here -->
     </aside>
 
     <section class="canvas-container" id="canvas-container" aria-label="3D ingredient map">
-      <!-- Phase 3: Three.js renderer canvas mounts here -->
+      <!-- The Three.js renderer's canvas mounts here -->
     </section>
 
     <section class="table-container" id="table-container" aria-label="Food data table" hidden>
-      <!-- Phase 8: sortable table view of the same dataset -->
+      <!-- Sortable table view of the same dataset -->
     </section>
 
     <aside class="rail rail-right" id="rail-right" aria-label="Selected ingredient">
-      <!-- Phase 5: detail panel for the selected ingredient -->
+      <!-- Detail panel for the selected item -->
     </aside>
   </main>
 
   <div class="legend" id="legend" hidden>
-    <!-- Phase 4: ingredient-group legend -->
+    <!-- Colour legend -->
   </div>
 
-  <!-- Phase 13.75 refinement: per-axis manual controls (pan / zoom /
-       capture as threshold). Sits stacked above the legend. -->
+  <!-- Per-axis manual controls (pan / zoom / capture as threshold). Sits
+       stacked above the legend. -->
   <div class="axis-controls" id="axis-controls" hidden></div>
 
-  <!-- Phase 38: active-filters chip rail. Sits at the bottom-left,
-       opposite the legend / axes cluster. Auto-hides when no filters
-       are active. -->
+  <!-- Active-filters chip rail. Sits at the bottom-left, opposite the
+       legend / axes cluster. Auto-hides when no filters are active. -->
   <div class="active-filters" id="active-filters" hidden></div>
 
 
-  <div class="empty-filter" id="empty-filter" role="alertdialog" aria-live="polite" hidden>
+  <div class="empty-filter" id="empty-filter" role="alertdialog"
+       aria-labelledby="empty-filter-message" hidden>
     <div class="empty-filter-card">
-      <p class="empty-filter-message">No items match the active filters.</p>
+      <p class="empty-filter-message" id="empty-filter-message">No items match the active filters.</p>
       <button class="btn empty-filter-ok" type="button">OK</button>
     </div>
   </div>
@@ -100,50 +240,40 @@
     </div>
   </div>
 
-  <div class="boot-overlay" id="boot-overlay" role="status" aria-live="polite">
+  <!-- Boot overlay. Covers the page until the app is up. Two things write
+       to it: the load watchdog in the head (the page never got going) and
+       src/boot-error.js (boot failed with an error, or finished and the
+       overlay goes away). The page ships with the Reload button only;
+       boot-error.js adds the two actions that need its code.
+       Only the message is a live region: with the whole overlay as one, a
+       screen reader would read out the error's stack trace as well. -->
+  <div class="boot-overlay" id="boot-overlay">
     <div class="boot-card">
       <div class="boot-spinner" aria-hidden="true"></div>
-      <p class="boot-message" id="boot-message">Loading food data…</p>
+      <p class="boot-message" id="boot-message" role="status">Loading food data…</p>
+      <noscript>
+        <p class="boot-message">Food Map needs JavaScript. Turn it on in your browser settings, then reload this page.</p>
+      </noscript>
+      <div class="boot-actions" id="boot-actions" hidden>
+        <button class="btn btn-primary" id="boot-reload" type="button" aria-describedby="boot-note">Reload</button>
+      </div>
+      <p class="boot-note" id="boot-note" hidden></p>
       <details class="boot-error" id="boot-error" hidden>
         <summary class="boot-error-summary">Show error</summary>
         <pre class="boot-error-stack" id="boot-error-stack"></pre>
-        <button class="btn boot-error-reset" id="boot-error-reset" type="button">
-          Clear saved settings and reload
-        </button>
       </details>
     </div>
   </div>
 
-  <!-- file:// guard. Browsers refuse to load ES modules and fetch() JSON
-       from the file:// protocol (cross-origin security), so opening this
-       page by double-clicking it would silently hang on "Loading food
-       data…" forever — the module entry point never even executes. This
-       classic (non-module) script runs during parsing and replaces the
-       overlay text with an actionable message. Served over http(s) — a
-       local server or GitHub Pages — this branch is skipped entirely. -->
-  <script>
-    if (location.protocol === 'file:') {
-      var msg = document.getElementById('boot-message');
-      if (msg) {
-        msg.innerHTML =
-          'This page must be served over <strong>http(s)</strong>, not opened ' +
-          'directly from disk.<br><br>' +
-          'Run a local server from this folder:<br>' +
-          '<code style="display:inline-block;margin:.4em 0;padding:.2em .5em;' +
-          'border-radius:4px;background:rgba(127,127,127,.18)">python dev_server.py</code>' +
-          '<br>then open <code>http://localhost:8000</code> — or just visit the ' +
-          'hosted GitHub&nbsp;Pages URL.';
-      }
-      var sp = document.querySelector('.boot-spinner');
-      if (sp) sp.style.display = 'none';
-    }
-  </script>
-
+  <!-- Three.js is served from src/vendor (version 0.170.0, licence in
+       src/vendor/LICENSE-three.txt) rather than a CDN, so the app makes no
+       request to another host and still loads when that host is slow,
+       blocked or gone. -->
   <script type="importmap">
   {
     "imports": {
-      "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
-      "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/"
+      "three": "./src/vendor/three.module.js",
+      "three/addons/": "./src/vendor/addons/"
     }
   }
   </script>

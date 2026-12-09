@@ -1,30 +1,54 @@
-/* Phase 40 round 4 / Batch 4 rework: global Food groups filter section.
+/* Food-group filter section of the left rail.
  *
- * Tri-state per food group (include +, exclude −, off), mirroring the
- * categories filter. Plus AND/OR (match) and ANY/ALL (scope) toggles
- * that compose the same way as the other section-level filters:
+ * Each food group has two buttons: "+" keeps only what belongs to the picked
+ * groups, "−" hides the group. The filter applies at every level:
  *
- *   match=any (OR)  — aggregate references at least one included group
- *   match=all (AND) — aggregate references EVERY included group
- *   scope=any       — aggregate may also reference groups not in the
- *                     selection (extras allowed)
- *   scope=all       — aggregate's food_groups must be a SUBSET of the
- *                     selection (no extras)
- *
- * At Ingredients and Categories view the toggles collapse (each item
- * has exactly one food_group, so AND vs OR and ANY vs ALL produce the
- * same answer) — the toggle row hides for those views. The filter
- * itself still applies via included / excluded.
+ *   Ingredients — by the ingredient's own food group.
+ *   Categories  — by the food groups of the foods a dot holds (nearly
+ *                 always one).
+ *   Meals       — by the food groups of the categories a meal lists. "−"
+ *                 hides every meal that lists the group; "+" keeps the meals
+ *                 that list a picked group (OR) or all of them (AND), and
+ *                 "Other food groups: not allowed" drops meals that list
+ *                 anything else as well.
  *
  * State:
- *   state.foodGroupFilter      = { included: string[], excluded: string[] }
- *   state.foodGroupFilterMatch = 'any' | 'all'
- *   state.foodGroupFilterScope = 'any' | 'all'
+ *   state.foodGroupFilter       { included: string[], excluded: string[] }
+ *   state.foodGroupFilterMatch  'any' (default, OR) | 'all' (AND)
+ *   state.foodGroupFilterScope  'any' (default) | 'all' (no other groups)
  */
 
 import { createRailSection } from './left-rail.js';
 import { FOOD_GROUPS } from '../data/schema.js';
 import { escapeHtml, escapeAttr } from '../util/dom.js';
+
+/* Levels at which the filter pipeline reads the two switches. Nothing reads
+ * them for a single ingredient, so the row is hidden there. They are read
+ * at Categories level, where nearly every dot sits in one food group and
+ * AND with two groups marked + therefore hides nearly every dot; the row
+ * shows there so that a switch set in Meals view is not left acting out of
+ * sight. */
+const SWITCH_LEVELS = ['category', 'meal'];
+
+const SWITCH_TEXT = {
+  meal: {
+    scopeName: 'Meals that list other food groups as well',
+    scopeTitle: 'Allowed: a meal may also list food groups you did not mark +. '
+      + 'Not allowed: a meal is hidden when it lists a food group you did not mark +.',
+    matchName: 'How food groups marked + combine',
+    matchTitle: 'OR: a meal needs at least one food group marked +. AND: it needs every food group marked +.',
+  },
+  category: {
+    scopeName: 'Dots that hold foods from other food groups as well',
+    scopeTitle: 'Allowed: a dot may also hold foods from food groups you did not mark +. '
+      + 'Not allowed: a dot that does is hidden. Nearly every dot sits in one food group, '
+      + 'so this seldom changes anything.',
+    matchName: 'How food groups marked + combine',
+    matchTitle: 'OR: a dot needs foods from at least one food group marked +. AND: it needs foods '
+      + 'from every one of them. Nearly every dot sits in one food group, so with two marked + '
+      + 'almost nothing is shown.',
+  },
+};
 
 export function mountFoodGroupFilter(host, { state }) {
   if (!host) return;
@@ -32,7 +56,7 @@ export function mountFoodGroupFilter(host, { state }) {
   const { root: section, body } = createRailSection({
     title: 'Filter by food group',
     initiallyCollapsed: true,
-    tooltip: 'Include or exclude food groups (e.g. Vegetables, Dairy). Affects every view; at Meals view, the AND/OR and ANY/ALL toggles let you compose how a meal\'s constituent groups satisfy your selection.',
+    tooltip: 'Use + to keep only chosen food groups (e.g. Vegetables) and − to hide one. Hiding a group hides its ingredients, its categories, and every meal that lists it.',
   });
   host.appendChild(section);
 
@@ -41,8 +65,9 @@ export function mountFoodGroupFilter(host, { state }) {
   body.classList.add('food-group-filter');
   body.innerHTML = `
     <p class="food-group-filter-help muted">
-      Click <strong>+</strong> to require a group, <strong>−</strong> to hide it.
-      At Meals view, use AND/OR + ANY/ALL to compose what counts as a match.
+      <strong>+</strong> keeps only what belongs to the groups you pick.
+      <strong>−</strong> hides a group: its ingredients, its categories,
+      and every meal that lists it.
     </p>
     <div class="food-group-filter-bulk-row">
       <button class="btn-link food-group-filter-bulk" type="button"></button>
@@ -50,19 +75,15 @@ export function mountFoodGroupFilter(host, { state }) {
     </div>
     <div class="filter-modes-row">
       <div class="filter-mode-pair">
-        <span class="filter-mode-label muted">Allow extras:</span>
-        <div class="filter-scope-toggle seg-group" role="group"
-             aria-label="ANY (extras allowed) vs ALL (only the included groups)"
-             title="ANY — meals can include other food groups too. ALL — meal must contain ONLY the selected groups.">
-          <button type="button" class="seg-btn seg-btn-sm" data-scope="any">ANY</button>
-          <button type="button" class="seg-btn seg-btn-sm" data-scope="all">ALL</button>
+        <span class="filter-mode-label muted">Other food groups:</span>
+        <div class="filter-scope-toggle seg-group" role="group">
+          <button type="button" class="seg-btn seg-btn-sm" data-scope="any">allowed</button>
+          <button type="button" class="seg-btn seg-btn-sm" data-scope="all">not allowed</button>
         </div>
       </div>
       <div class="filter-mode-pair">
         <span class="filter-mode-label muted">Combine:</span>
-        <div class="filter-match-toggle seg-group" role="group"
-             aria-label="OR (at least one) vs AND (every one)"
-             title="OR — meal contains at least one included group. AND — meal contains every included group.">
+        <div class="filter-match-toggle seg-group" role="group">
           <button type="button" class="seg-btn seg-btn-sm" data-match="any">OR</button>
           <button type="button" class="seg-btn seg-btn-sm" data-match="all">AND</button>
         </div>
@@ -95,20 +116,28 @@ export function mountFoodGroupFilter(host, { state }) {
   function rowHtml(group, included, excluded) {
     const s = included.has(group) ? 'include'
             : excluded.has(group) ? 'exclude' : 'off';
+    const name = escapeAttr(group);
     return `
       <div class="meal-filter-option meal-filter-option-tri"
-           data-value="${escapeAttr(group)}" data-state="${s}" role="listitem">
+           data-value="${name}" data-state="${s}" role="listitem">
         <span class="meal-filter-option-label">${escapeHtml(group)}</span>
-        <span class="tri-state-controls" role="group"
-              aria-label="${escapeAttr(group)} include or exclude">
+        <span class="tri-state-controls" role="group" aria-label="${name}">
           <button class="tri-state-btn" type="button" data-action="include"
-                  aria-pressed="${s === 'include'}"
-                  title="Require — items must reference this food group">+</button>
+                  aria-pressed="${s === 'include'}" aria-label="Keep only ${name}"
+                  title="Keep only items in this food group (or in another group marked +)">+</button>
           <button class="tri-state-btn" type="button" data-action="exclude"
-                  aria-pressed="${s === 'exclude'}"
-                  title="Disallow — hide items in this food group">−</button>
+                  aria-pressed="${s === 'exclude'}" aria-label="Hide ${name}"
+                  title="Hide this food group, its ingredients, its categories and every meal that lists it">−</button>
         </span>
       </div>`;
+  }
+
+  function summaryText(incN, excN) {
+    const groups = (n) => `${n} ${n === 1 ? 'group' : 'groups'}`;
+    if (incN && excN) return `Only ${groups(incN)} kept; ${groups(excN)} hidden.`;
+    if (incN) return `Only ${groups(incN)} kept.`;
+    if (excN) return `${groups(excN)} hidden.`;
+    return 'No food-group filter active.';
   }
 
   function paint() {
@@ -116,26 +145,26 @@ export function mountFoodGroupFilter(host, { state }) {
     listEl.innerHTML = allGroups.map(g => rowHtml(g, included, excluded)).join('');
     const incN = included.size;
     const excN = excluded.size;
-    summary.textContent = (incN || excN)
-      ? `${incN ? `${incN}+` : ''}${incN && excN ? ' / ' : ''}${excN ? `${excN}−` : ''}`
-      : 'No food-group filter active.';
-    /* Smart bulk-toggle. Mirrors the categories filter: majority included
-     * → "Clear all"; otherwise → "Include all". Excludes don't enter the
-     * majority calculation — the bulk button only operates on includes. */
+    summary.textContent = summaryText(incN, excN);
+    // The bulk button only works on "+": most marked + reads "Clear all",
+    // otherwise "Include all". Groups marked − do not count towards it.
     const majorityIncluded = incN * 2 >= allGroups.length;
     bulkBtn.textContent = majorityIncluded ? 'Clear all' : 'Include all';
     bulkBtn.dataset.action = majorityIncluded ? 'clear' : 'include-all';
   }
 
-  /* match / scope toggle wiring. Both default to 'any'. */
   function refreshToggles() {
     const matchCur = state.get('foodGroupFilterMatch') || 'any';
     matchGroup.querySelectorAll('[data-match]').forEach(btn => {
-      btn.classList.toggle('is-active', btn.dataset.match === matchCur);
+      const on = btn.dataset.match === matchCur;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', String(on));
     });
     const scopeCur = state.get('foodGroupFilterScope') || 'any';
     scopeGroup.querySelectorAll('[data-scope]').forEach(btn => {
-      btn.classList.toggle('is-active', btn.dataset.scope === scopeCur);
+      const on = btn.dataset.scope === scopeCur;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', String(on));
     });
   }
   matchGroup.addEventListener('click', (ev) => {
@@ -151,21 +180,18 @@ export function mountFoodGroupFilter(host, { state }) {
   state.subscribe(s => s.foodGroupFilterMatch, refreshToggles);
   state.subscribe(s => s.foodGroupFilterScope, refreshToggles);
 
-  /* View-level toggle visibility. AND/OR + ANY/ALL only have meaning when
-   * an aggregate can carry MULTIPLE food groups — at Ingredients view
-   * each ingredient has exactly one food_group, and at Categories view
-   * each aggregate is a single category (typically one food_group). Only
-   * the Meals view-level genuinely composes multiple groups per item, so
-   * the toggle row hides everywhere else.
-   *
-   * The filter itself (include/exclude) still applies at every view —
-   * only the combine semantic collapses. */
-  function applyViewLevelVisibility() {
+  // The + / − buttons themselves work at every level; only the row of
+  // switches comes and goes.
+  function applyViewLevel() {
     const level = state.get('viewLevel') || 'individual';
-    const hideToggles = level !== 'meal';
-    modesRow.hidden = hideToggles;
+    modesRow.hidden = !SWITCH_LEVELS.includes(level);
+    const text = SWITCH_TEXT[level] || SWITCH_TEXT.meal;
+    scopeGroup.setAttribute('aria-label', text.scopeName);
+    scopeGroup.title = text.scopeTitle;
+    matchGroup.setAttribute('aria-label', text.matchName);
+    matchGroup.title = text.matchTitle;
   }
-  state.subscribe(s => s.viewLevel, applyViewLevelVisibility);
+  state.subscribe(s => s.viewLevel, applyViewLevel);
 
   listEl.addEventListener('click', (ev) => {
     const btn = ev.target.closest('.tri-state-btn');
@@ -183,6 +209,13 @@ export function mountFoodGroupFilter(host, { state }) {
     if (nextState === 'include') included.add(value);
     if (nextState === 'exclude') excluded.add(value);
     write(included, excluded);
+
+    // Writing the filter repaints the list and destroys the pressed button;
+    // give keyboard focus back to its replacement.
+    const again = [...listEl.querySelectorAll('.meal-filter-option-tri')]
+      .find(r => r.dataset.value === value);
+    const againBtn = again && again.querySelector(`.tri-state-btn[data-action="${action}"]`);
+    if (againBtn) againBtn.focus({ preventScroll: true });
   });
 
   bulkBtn.addEventListener('click', () => {
@@ -195,6 +228,6 @@ export function mountFoodGroupFilter(host, { state }) {
 
   paint();
   refreshToggles();
-  applyViewLevelVisibility();
+  applyViewLevel();
   state.subscribe(s => s.foodGroupFilter, paint);
 }

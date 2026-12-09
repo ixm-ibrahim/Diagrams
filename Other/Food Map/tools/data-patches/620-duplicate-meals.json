@@ -1,0 +1,624 @@
+{
+  "id": "620-duplicate-meals",
+  "description": "Collapses the corpus meals that repeat a dish under the same name: one record stays per name (the hand-written meal if there is one, else the recipe-title record, else the category-pattern record; within a file the plain name before a '(variant)' or other bracketed one, then the most frequent), 185 records go (147 from corpus-titled-meals.json, 38 from compositional-meals.json, none from meals.json), and a kept corpus record takes the summed frequency of its group. All 72 '(variant)' rows go, 18 of them into a sibling whose name is spelled differently (Hoppin' John / Hopping John). Two same-name pairs stay apart because the bracket states a different dish: Chicken Caesar salad (no croutons) and Beef & broccoli (no rice).",
+  "meals": {
+    "remove": [
+      "corpus-cheesecake",
+      "corpus-sour-cream-pound-cake",
+      "corpus-fruit-smoothie",
+      "corpus-egg-with-milk",
+      "corpus-peanut-butter-oatmeal-2",
+      "corpus-fruit-cobbler",
+      "corpus-carbonara",
+      "corpus-cr-pes-2",
+      "corpus-oat-cookies-2",
+      "corpus-cr-pes-4",
+      "corpus-beef-stew",
+      "corpus-shrimp-with-feta-2",
+      "corpus-berry-pancakes-3",
+      "corpus-dinner-rolls",
+      "corpus-roast-chicken",
+      "corpus-nut-shortbread-4",
+      "corpus-potato-custard-3",
+      "corpus-eggnog",
+      "corpus-cheesy-potato-gratin-4",
+      "corpus-chicken-cheese-sandwich-2",
+      "corpus-cheese-souffl",
+      "corpus-apple-french-toast-2",
+      "corpus-chicken-sandwich-3",
+      "corpus-beef-potato-pie",
+      "corpus-chicken-pot-pie",
+      "corpus-chicken-with-apples-7",
+      "corpus-beef-with-apples-7",
+      "corpus-beef-lasagna-2",
+      "corpus-american-cheese-with-broccoli-2",
+      "corpus-cheesy-potato-gratin-8",
+      "corpus-beef-cheese-pasta-4",
+      "corpus-ham-cheese-sandwich",
+      "corpus-berry-apple-cheese-toast-2",
+      "corpus-steak-eggs",
+      "corpus-cheese-veg-sandwich-3",
+      "corpus-cheesy-bacon-potato-bake",
+      "corpus-bean-apple-salad-3",
+      "corpus-mac-cheese",
+      "corpus-titled-beef-stroganoff",
+      "corpus-titled-lasagne",
+      "corpus-titled-mexican-corn-bread",
+      "corpus-titled-cornbread",
+      "corpus-titled-party-punch",
+      "corpus-titled-jambalaya",
+      "corpus-titled-buttermilk-biscuits",
+      "corpus-titled-broccoli-rice-casserole",
+      "corpus-titled-strawberry-pretzel-salad",
+      "corpus-titled-coleslaw",
+      "corpus-titled-fried-chicken",
+      "corpus-titled-meat-balls",
+      "corpus-titled-three-bean-salad",
+      "corpus-titled-7-layer-salad",
+      "corpus-titled-stuffed-bell-peppers",
+      "corpus-titled-cheese-potatoes",
+      "corpus-titled-new-england-clam-chowder",
+      "corpus-titled-baked-ziti",
+      "corpus-titled-kraut-salad",
+      "corpus-titled-broccoli-corn-bread",
+      "corpus-titled-chicken-piccata",
+      "corpus-titled-marinated-vegetable-salad",
+      "corpus-titled-white-chicken-chili",
+      "corpus-titled-swedish-meat-balls",
+      "corpus-titled-corn-bread-salad",
+      "corpus-titled-5-cup-salad",
+      "corpus-titled-egg-drop-soup",
+      "corpus-titled-frozen-salad",
+      "corpus-titled-caramel-apple-dip",
+      "corpus-titled-chicken-parmigiana",
+      "corpus-titled-southern-fried-chicken",
+      "corpus-titled-gumbo",
+      "corpus-titled-roast",
+      "corpus-titled-funnel-cake",
+      "corpus-titled-chicken-paprikash",
+      "corpus-titled-creme-brulee",
+      "corpus-titled-jalapeno-corn-bread",
+      "corpus-titled-3-bean-salad",
+      "corpus-titled-oven-beef-stew",
+      "corpus-titled-cherry-cheese-cake",
+      "corpus-titled-eggplant-parmigiana",
+      "corpus-titled-noodle-pudding",
+      "corpus-titled-peanut-butter-blossoms",
+      "corpus-titled-chicken-dressing",
+      "corpus-titled-corn-bread-dressing",
+      "corpus-titled-macaroons",
+      "corpus-titled-shepherds-pie",
+      "corpus-titled-barbecued-meatballs",
+      "corpus-titled-veggie-bars",
+      "corpus-titled-cream-cheese-mints",
+      "corpus-titled-hot-and-sour-soup",
+      "corpus-titled-irish-bread",
+      "corpus-titled-macaroni-cheese",
+      "corpus-titled-blackberry-jam-cake",
+      "corpus-titled-fruitcake-cookies",
+      "corpus-titled-porcupine-balls",
+      "corpus-titled-seven-up-cake",
+      "corpus-titled-porcupines",
+      "corpus-titled-pretzels",
+      "corpus-titled-fruitcake",
+      "corpus-titled-cocoa-mix",
+      "corpus-titled-stuffed-baked-potatoes",
+      "corpus-titled-blondies",
+      "corpus-titled-mexican-wedding-cakes",
+      "corpus-titled-porcupine-meat-balls",
+      "corpus-titled-chicken-dressing-casserole",
+      "corpus-titled-snowball-cookies",
+      "corpus-titled-layer-salad",
+      "corpus-titled-indian-fry-bread",
+      "corpus-titled-chicken-divine",
+      "corpus-titled-chex-party-mix",
+      "corpus-titled-tortilla-pinwheels",
+      "corpus-titled-noodle-kugel",
+      "corpus-titled-pea-soup",
+      "corpus-titled-coke-salad",
+      "corpus-titled-corn-flake-cookies",
+      "corpus-titled-turkey-meat-loaf",
+      "corpus-titled-caramel-dip",
+      "corpus-titled-pasta-fagioli",
+      "corpus-titled-sour-cream-corn-bread",
+      "corpus-titled-scotch-shortbread",
+      "corpus-titled-seven-layer-bars",
+      "corpus-titled-challah",
+      "corpus-titled-tortillas",
+      "corpus-titled-lemon-cheese-cake",
+      "corpus-titled-texas-cake",
+      "corpus-titled-donuts",
+      "corpus-titled-rocky-road",
+      "corpus-titled-pastitsio",
+      "corpus-titled-marinated-salad",
+      "corpus-titled-meatloaf-recipe",
+      "corpus-titled-linguini-salad",
+      "corpus-titled-chicken-ala-king",
+      "corpus-titled-broccoli-chicken-casserole",
+      "corpus-titled-chicken-dumplings",
+      "corpus-titled-fettucine-alfredo",
+      "corpus-titled-coconut-bonbons",
+      "corpus-titled-7-layer-cookies",
+      "corpus-titled-s-pecan-pie",
+      "corpus-titled-pierogi",
+      "corpus-titled-no-bake-cheese-cake",
+      "corpus-titled-shrimp-and-grits",
+      "corpus-titled-barbecued-beans",
+      "corpus-titled-mexican-lasagne",
+      "corpus-titled-antipasto",
+      "corpus-titled-fettucini-alfredo",
+      "corpus-titled-egg-pie",
+      "corpus-titled-cheese-squares",
+      "corpus-titled-sandies",
+      "corpus-titled-carrot-raisin-salad",
+      "corpus-titled-mongolian-beef",
+      "corpus-titled-hello-dolly-bars",
+      "corpus-titled-ribs",
+      "corpus-titled-italian-meatloaf",
+      "corpus-titled-mexican-layered-dip",
+      "corpus-titled-chinese-salad",
+      "corpus-titled-lime-pie",
+      "corpus-titled-breakfast-bake",
+      "corpus-titled-mashed-sweet-potatoes",
+      "corpus-titled-hopping-john",
+      "corpus-titled-mexican-layer-dip",
+      "corpus-titled-spaghetti-with-meat-sauce",
+      "corpus-titled-7-layer-dip",
+      "corpus-titled-carrots",
+      "corpus-titled-calzones",
+      "corpus-titled-popcorn",
+      "corpus-titled-hot-beef-dip",
+      "corpus-titled-hot-fudge-pudding",
+      "corpus-titled-chiles-rellenos",
+      "corpus-titled-s-chocolate-cake",
+      "corpus-titled-green-pea-casserole",
+      "corpus-titled-flank-steak",
+      "corpus-titled-chile-verde",
+      "corpus-titled-trash",
+      "corpus-titled-s-cookies",
+      "corpus-titled-people-puppy-chow",
+      "corpus-titled-mini-cheese-cakes",
+      "corpus-titled-macaroni",
+      "corpus-titled-coke-cake",
+      "corpus-titled-pickled-mushrooms",
+      "corpus-titled-old-fashion-tea-cakes",
+      "corpus-titled-truffles",
+      "corpus-titled-seven-up-salad",
+      "corpus-titled-peanut-blossom-cookies",
+      "corpus-titled-chocolate-eclairs",
+      "corpus-titled-tortilla-rolls",
+      "corpus-titled-braised-red-cabbage"
+    ],
+    "set": {
+      "corpus-nut-shortbread": {
+        "frequency": 1229
+      },
+      "corpus-peanut-butter-oatmeal": {
+        "frequency": 1612
+      },
+      "corpus-chicken-with-apples": {
+        "frequency": 787
+      },
+      "corpus-cheesy-potato-gratin": {
+        "frequency": 848
+      },
+      "corpus-berry-pancakes": {
+        "frequency": 763
+      },
+      "corpus-shrimp-with-feta": {
+        "frequency": 738
+      },
+      "corpus-potato-custard": {
+        "frequency": 649
+      },
+      "corpus-beef-with-apples": {
+        "frequency": 553
+      },
+      "corpus-apple-french-toast": {
+        "frequency": 577
+      },
+      "corpus-ham-cheese-on-bread": {
+        "frequency": 414
+      },
+      "corpus-cheese-veg-sandwich": {
+        "frequency": 385
+      },
+      "corpus-chicken-sandwich": {
+        "frequency": 424
+      },
+      "corpus-bean-apple-salad": {
+        "frequency": 325
+      },
+      "corpus-beef-cheese-pasta": {
+        "frequency": 333
+      },
+      "corpus-chicken-cheese-sandwich": {
+        "frequency": 405
+      },
+      "corpus-beef-lasagna": {
+        "frequency": 307
+      },
+      "corpus-american-cheese-with-broccoli": {
+        "frequency": 298
+      },
+      "corpus-berry-apple-cheese-toast": {
+        "frequency": 267
+      },
+      "corpus-cheesy-bacon-potato-bake-2": {
+        "frequency": 220
+      },
+      "corpus-titled-meat-loaf": {
+        "frequency": 2332
+      },
+      "corpus-titled-oatmeal-cookies": {
+        "frequency": 1829
+      },
+      "corpus-titled-macaroni-and-cheese": {
+        "frequency": 1388
+      },
+      "corpus-titled-punch": {
+        "frequency": 1660
+      },
+      "corpus-titled-mexican-cornbread": {
+        "frequency": 1584
+      },
+      "corpus-titled-cheese-cake": {
+        "frequency": 1816
+      },
+      "corpus-titled-chicken-divan": {
+        "frequency": 980
+      },
+      "corpus-titled-chicken-pie": {
+        "frequency": 957
+      },
+      "corpus-titled-chicken-and-dumplings": {
+        "frequency": 840
+      },
+      "corpus-titled-corn-bread": {
+        "frequency": 1295
+      },
+      "corpus-titled-pretzel-salad": {
+        "frequency": 988
+      },
+      "corpus-titled-rolls": {
+        "frequency": 932
+      },
+      "corpus-titled-broccoli-cornbread": {
+        "frequency": 862
+      },
+      "corpus-titled-stuffed-peppers": {
+        "frequency": 864
+      },
+      "corpus-titled-meatballs": {
+        "frequency": 866
+      },
+      "corpus-titled-mexican-dip": {
+        "frequency": 691
+      },
+      "corpus-titled-biscuits": {
+        "frequency": 937
+      },
+      "corpus-titled-sauerkraut-salad": {
+        "frequency": 803
+      },
+      "corpus-titled-frozen-fruit-salad": {
+        "frequency": 681
+      },
+      "corpus-titled-cole-slaw": {
+        "frequency": 817
+      },
+      "corpus-titled-chicken": {
+        "frequency": 777
+      },
+      "corpus-titled-seven-layer-salad": {
+        "frequency": 753
+      },
+      "corpus-titled-pot-roast": {
+        "frequency": 618
+      },
+      "corpus-titled-layered-salad": {
+        "frequency": 567
+      },
+      "corpus-titled-puppy-chow": {
+        "frequency": 536
+      },
+      "corpus-titled-fruit-cake": {
+        "frequency": 563
+      },
+      "corpus-titled-irish-soda-bread": {
+        "frequency": 571
+      },
+      "corpus-titled-clam-chowder": {
+        "frequency": 716
+      },
+      "corpus-titled-broccoli-and-rice-casserole": {
+        "frequency": 795
+      },
+      "corpus-titled-vegetable-salad": {
+        "frequency": 690
+      },
+      "corpus-titled-bean-salad": {
+        "frequency": 788
+      },
+      "corpus-titled-cheesy-potatoes": {
+        "frequency": 614
+      },
+      "corpus-titled-cornbread-salad": {
+        "frequency": 529
+      },
+      "corpus-titled-mexican-lasagna": {
+        "frequency": 418
+      },
+      "corpus-titled-carrot-salad": {
+        "frequency": 414
+      },
+      "corpus-titled-cobbler": {
+        "frequency": 958
+      },
+      "corpus-titled-texas-sheet-cake": {
+        "frequency": 408
+      },
+      "corpus-titled-cornbread-dressing": {
+        "frequency": 414
+      },
+      "corpus-titled-glazed-carrots": {
+        "frequency": 359
+      },
+      "corpus-titled-split-pea-soup": {
+        "frequency": 377
+      },
+      "corpus-titled-7-up-cake": {
+        "frequency": 384
+      },
+      "corpus-titled-party-mix": {
+        "frequency": 364
+      },
+      "corpus-titled-eggplant-parmesan": {
+        "frequency": 389
+      },
+      "corpus-titled-blonde-brownies": {
+        "frequency": 356
+      },
+      "corpus-titled-white-chili": {
+        "frequency": 458
+      },
+      "corpus-titled-spaghetti": {
+        "frequency": 323
+      },
+      "corpus-titled-southern-pecan-pie": {
+        "frequency": 329
+      },
+      "corpus-titled-marinated-mushrooms": {
+        "frequency": 307
+      },
+      "corpus-titled-egg-custard-pie": {
+        "frequency": 313
+      },
+      "corpus-titled-coconut-macaroons": {
+        "frequency": 345
+      },
+      "corpus-titled-porcupine-meatballs": {
+        "frequency": 502
+      },
+      "corpus-titled-funnel-cakes": {
+        "frequency": 353
+      },
+      "corpus-titled-apple-dip": {
+        "frequency": 437
+      },
+      "corpus-titled-doughnuts": {
+        "frequency": 289
+      },
+      "corpus-titled-chicken-and-dressing-casserole": {
+        "frequency": 303
+      },
+      "corpus-titled-peanut-blossoms": {
+        "frequency": 369
+      },
+      "corpus-titled-five-cup-salad": {
+        "frequency": 377
+      },
+      "corpus-titled-fruit-cake-cookies": {
+        "frequency": 301
+      },
+      "corpus-titled-fettuccine-alfredo": {
+        "frequency": 334
+      },
+      "corpus-titled-hot-cocoa-mix": {
+        "frequency": 292
+      },
+      "corpus-titled-stew": {
+        "frequency": 511
+      },
+      "corpus-titled-chicken-and-dressing": {
+        "frequency": 306
+      },
+      "corpus-titled-coca-cola-cake": {
+        "frequency": 249
+      },
+      "corpus-titled-chicken-a-la-king": {
+        "frequency": 261
+      },
+      "corpus-titled-crepes": {
+        "frequency": 1302
+      },
+      "corpus-titled-chinese-chicken-salad": {
+        "frequency": 245
+      },
+      "corpus-titled-snowballs": {
+        "frequency": 265
+      },
+      "corpus-titled-soft-pretzels": {
+        "frequency": 271
+      },
+      "corpus-titled-7-up-salad": {
+        "frequency": 232
+      },
+      "corpus-titled-sweet-potatoes": {
+        "frequency": 236
+      },
+      "corpus-titled-jalapeno-cornbread": {
+        "frequency": 298
+      },
+      "corpus-titled-sour-cream-cookies": {
+        "frequency": 227
+      },
+      "corpus-titled-egg-nog": {
+        "frequency": 386
+      },
+      "corpus-titled-chocolate-truffles": {
+        "frequency": 220
+      },
+      "corpus-titled-oven-stew": {
+        "frequency": 283
+      },
+      "corpus-titled-seven-layer-cookies": {
+        "frequency": 285
+      },
+      "corpus-titled-flour-tortillas": {
+        "frequency": 215
+      },
+      "corpus-titled-barbecue-beans": {
+        "frequency": 206
+      },
+      "corpus-titled-chocolate-eclair": {
+        "frequency": 191
+      },
+      "corpus-titled-italian-meat-loaf": {
+        "frequency": 187
+      },
+      "corpus-titled-pasta-e-fagioli": {
+        "frequency": 204
+      },
+      "corpus-titled-cherry-cheesecake": {
+        "frequency": 241
+      },
+      "corpus-titled-cheese-souffle": {
+        "frequency": 324
+      },
+      "corpus-titled-mexican-wedding-cookies": {
+        "frequency": 213
+      },
+      "corpus-titled-baked-custard": {
+        "frequency": 847
+      },
+      "corpus-titled-hot-fudge-pudding-cake": {
+        "frequency": 178
+      },
+      "corpus-titled-barbecue-meatballs": {
+        "frequency": 221
+      },
+      "corpus-titled-sour-cream-cornbread": {
+        "frequency": 192
+      },
+      "corpus-titled-mini-cheesecakes": {
+        "frequency": 166
+      },
+      "corpus-titled-blackberry-cake": {
+        "frequency": 209
+      },
+      "corpus-titled-marinated-flank-steak": {
+        "frequency": 168
+      },
+      "corpus-titled-rocky-road-candy": {
+        "frequency": 183
+      },
+      "corpus-titled-coca-cola-salad": {
+        "frequency": 189
+      },
+      "corpus-titled-pecan-sandies": {
+        "frequency": 170
+      },
+      "corpus-titled-english-pea-casserole": {
+        "frequency": 161
+      },
+      "corpus-titled-old-fashioned-tea-cakes": {
+        "frequency": 158
+      },
+      "corpus-titled-mints": {
+        "frequency": 207
+      },
+      "corpus-titled-hoppin-john": {
+        "frequency": 163
+      },
+      "corpus-titled-turkey-meatloaf": {
+        "frequency": 181
+      },
+      "corpus-titled-red-cabbage": {
+        "frequency": 153
+      },
+      "corpus-titled-barbecue-ribs": {
+        "frequency": 162
+      },
+      "corpus-titled-no-bake-cheesecake": {
+        "frequency": 168
+      },
+      "corpus-titled-vegetable-bars": {
+        "frequency": 203
+      },
+      "corpus-titled-lemon-cheesecake": {
+        "frequency": 169
+      },
+      "corpus-titled-chili-rellenos": {
+        "frequency": 147
+      },
+      "corpus-titled-stuffed-potatoes": {
+        "frequency": 180
+      },
+      "corpus-titled-scottish-shortbread": {
+        "frequency": 166
+      },
+      "corpus-titled-pinwheels": {
+        "frequency": 219
+      },
+      "corpus-titled-s-pound-cake": {
+        "frequency": 869
+      },
+      "corpus-titled-cornflake-cookies": {
+        "frequency": 161
+      },
+      "corpus-titled-linguine-salad": {
+        "frequency": 146
+      },
+      "corpus-titled-broccoli-and-chicken-casserole": {
+        "frequency": 146
+      },
+      "corpus-titled-bonbons": {
+        "frequency": 143
+      },
+      "corpus-titled-cottage-pie": {
+        "frequency": 265
+      },
+      "corpus-titled-cream-cheese-squares": {
+        "frequency": 133
+      },
+      "corpus-titled-breakfast": {
+        "frequency": 127
+      },
+      "corpus-titled-hot-dip": {
+        "frequency": 124
+      },
+      "corpus-titled-hello-dolly-cookies": {
+        "frequency": 126
+      },
+      "corpus-titled-sour-cream-chocolate-cake": {
+        "frequency": 121
+      },
+      "corpus-titled-white-trash": {
+        "frequency": 119
+      },
+      "corpus-titled-chili-verde": {
+        "frequency": 119
+      },
+      "corpus-titled-seven-layer-dip": {
+        "frequency": 119
+      },
+      "corpus-titled-calzone": {
+        "frequency": 115
+      },
+      "corpus-titled-smoothie": {
+        "frequency": 803
+      }
+    }
+  }
+}

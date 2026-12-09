@@ -5,6 +5,13 @@
  * the only camera affordances are rotate around the unit cube and dolly in
  * and out. Keeping the choices small means the user can't get lost in the
  * scene; Phase 11 adds keyboard-driven preset angles for fast resets.
+ *
+ * The OrbitControls object is handed back as it is. Its update() return
+ * value is not a reliable "the camera moved": three.js reports a move only
+ * when it is larger than its own small threshold, and it remembers the
+ * position only when it reports one, so the last steps of damping, which
+ * still move the camera, come back as false. A frame loop that draws only on
+ * change therefore compares the camera's pose itself (main.js does).
  */
 
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';

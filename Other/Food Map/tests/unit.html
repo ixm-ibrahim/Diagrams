@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Food Map — unit tests</title>
+  <style>
+    body { font: 13px/1.5 ui-monospace, Consolas, monospace; margin: 16px; }
+    pre { white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <!-- Pure-logic tests: src/core, src/data and the JSON files. They import
+       modules directly and never start the 3D scene.
+       Run with:  python -X utf8 tools/run_tests.py unit
+       (or serve the project and open this page; results print below). -->
+  <h1>Food Map — unit tests</h1>
+  <pre id="log"></pre>
+  <script type="module">
+    import { runSuite } from './lib/harness.js';
+    runSuite('unit', { defaultTimeout: 30000 });
+  </script>
+</body>
+</html>

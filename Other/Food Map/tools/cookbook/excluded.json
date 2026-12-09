@@ -1,0 +1,345 @@
+{
+  "about": "Cards of the cookbook that tools/build_cookbook_pack.py leaves out of src/data/cookbook-meals.json, with the per-serving numbers printed on the card ('stated'), the numbers the Food Map's ingredient table gives for the same quantities ('computed'), and why. 'left_out' lists what on the card was not counted; the 'mostly_from' entries name the ingredients behind the figure that missed, per serving. Written by the tool; do not edit.",
+  "book": "The Keto Bread & Pasta Book.html",
+  "tolerance": {
+    "kcal_percent": 15,
+    "kcal": 15.0,
+    "net_carbs_g": 1.0
+  },
+  "cards": 104,
+  "included": 92,
+  "excluded": [
+    {
+      "id": "kb-fathead-calzones",
+      "card": "fathead-calzones",
+      "name": "Calzones & hot pockets",
+      "reason": "energy 360 kcal against 435 printed (-17%); net carbs 6.6 g against 4.6 g printed",
+      "stated": {
+        "kcal": 435,
+        "net": 4.6,
+        "protein": 31.8,
+        "fat": 31,
+        "fiber": 2
+      },
+      "computed": {
+        "kcal": 359.7,
+        "net": 6.6,
+        "protein": 22.9,
+        "fat": 27.0,
+        "fiber": 2.1
+      },
+      "kcal_mostly_from": {
+        "mozzarella-low-moisture-part-skim": 209.4,
+        "almond-flour": 107.1,
+        "cream-cheese": 23.9
+      },
+      "net_carbs_mostly_from": {
+        "mozzarella-low-moisture-part-skim": 4.0,
+        "almond-flour": 1.9,
+        "cream-cheese": 0.4
+      },
+      "left_out": [
+        "no quantity: ricotta",
+        "no quantity: spinach squeezed dry",
+        "Egg wash (no quantity)"
+      ]
+    },
+    {
+      "id": "kb-fathead-quiche",
+      "card": "fathead-quiche",
+      "name": "Fathead pie crust: quiche, empanadas & cheese danish",
+      "reason": "net carbs 4.1 g against 3 g printed",
+      "stated": {
+        "kcal": 335,
+        "net": 3,
+        "protein": 18.1,
+        "fat": 27.5,
+        "fiber": 1
+      },
+      "computed": {
+        "kcal": 335.4,
+        "net": 4.1,
+        "protein": 17.7,
+        "fat": 27.7,
+        "fiber": 1.0
+      },
+      "net_carbs_mostly_from": {
+        "mozzarella-low-moisture-part-skim": 1.4,
+        "almond-flour": 0.9,
+        "heavy-cream": 0.6
+      },
+      "left_out": [
+        "free add-ins left out; the printed numbers name none",
+        "no quantity: pepper",
+        "no quantity: nutmeg"
+      ]
+    },
+    {
+      "id": "kb-cream-cheese-pancakes",
+      "card": "cream-cheese-pancakes",
+      "name": "Cream cheese pancakes",
+      "reason": "net carbs 4.3 g against 3.2 g printed",
+      "stated": {
+        "kcal": 390,
+        "net": 3.2,
+        "protein": 16,
+        "fat": 34,
+        "fiber": 0
+      },
+      "computed": {
+        "kcal": 337.4,
+        "net": 4.3,
+        "protein": 16.4,
+        "fat": 28.5,
+        "fiber": 0.4
+      },
+      "net_carbs_mostly_from": {
+        "cream-cheese": 3.1,
+        "egg-whole": 0.7,
+        "vanilla-flavoring-alcohol-free": 0.3
+      },
+      "left_out": [
+        "Butter for the pan (no quantity)"
+      ]
+    },
+    {
+      "id": "kb-spinach-wraps",
+      "card": "spinach-wraps",
+      "name": "Spinach wraps",
+      "reason": "energy 87 kcal against 105 printed (-17%)",
+      "stated": {
+        "kcal": 105,
+        "net": 1.1,
+        "protein": 5.7,
+        "fat": 8.5,
+        "fiber": 0.5
+      },
+      "computed": {
+        "kcal": 87.1,
+        "net": 1.3,
+        "protein": 5.8,
+        "fat": 6.5,
+        "fiber": 0.7
+      },
+      "kcal_mostly_from": {
+        "egg-whole": 47.7,
+        "cream-cheese": 31.9,
+        "spinach": 6.9
+      },
+      "left_out": [
+        "Butter for the pan (no quantity)"
+      ]
+    },
+    {
+      "id": "kb-cheese-souffle",
+      "card": "cheese-souffle",
+      "name": "Cheese soufflé",
+      "reason": "net carbs 3.1 g against 2 g printed",
+      "stated": {
+        "kcal": 310,
+        "net": 2,
+        "protein": 15,
+        "fat": 26.4,
+        "fiber": 0
+      },
+      "computed": {
+        "kcal": 320.8,
+        "net": 3.1,
+        "protein": 15.9,
+        "fat": 27.4,
+        "fiber": 0.1
+      },
+      "net_carbs_mostly_from": {
+        "cream-cheese": 1.6,
+        "cheddar": 0.9,
+        "egg-whole": 0.3
+      }
+    },
+    {
+      "id": "kb-pavlova",
+      "card": "pavlova",
+      "name": "Pavlova & meringue nests",
+      "reason": "energy 17 kcal against 125 printed (-86%); net carbs 0.4 g against 2.6 g printed",
+      "stated": {
+        "kcal": 125,
+        "net": 2.6,
+        "protein": 3,
+        "fat": 11,
+        "fiber": 1.9
+      },
+      "computed": {
+        "kcal": 17.5,
+        "net": 0.4,
+        "protein": 1.8,
+        "fat": 0.0,
+        "fiber": 0.0
+      },
+      "kcal_mostly_from": {
+        "egg-white": 8.6,
+        "allulose": 7.5,
+        "cream-of-tartar": 1.0
+      },
+      "net_carbs_mostly_from": {
+        "cream-of-tartar": 0.2,
+        "egg-white": 0.1,
+        "vanilla-flavoring-alcohol-free": 0.1
+      },
+      "left_out": [
+        "To serve: 1 cup heavy cream whipped with 1 tbsp sweetener; 2 cups raspberries or strawberries (to serve)"
+      ]
+    },
+    {
+      "id": "kb-protein-fluff",
+      "card": "protein-fluff",
+      "name": "Frozen protein fluff",
+      "reason": "energy 70 kcal against 50 printed (+40%)",
+      "stated": {
+        "kcal": 50,
+        "net": 0.7,
+        "protein": 10.9,
+        "fat": 0.2,
+        "fiber": 0
+      },
+      "computed": {
+        "kcal": 70.2,
+        "net": 1.5,
+        "protein": 10.9,
+        "fat": 0.2,
+        "fiber": 0.0
+      },
+      "kcal_mostly_from": {
+        "egg-white": 52.0,
+        "allulose": 15.0,
+        "cream-of-tartar": 2.1
+      },
+      "left_out": [
+        "Optional: 1 scoop unflavoured or vanilla whey isolate or egg white protein, and 1 tbsp cocoa (optional)"
+      ]
+    },
+    {
+      "id": "kb-roti-paratha",
+      "card": "roti-paratha",
+      "name": "Roti, paratha & lavash",
+      "reason": "energy 157 kcal against 230 printed (-32%)",
+      "stated": {
+        "kcal": 230,
+        "net": 3.2,
+        "protein": 6.4,
+        "fat": 21,
+        "fiber": 6
+      },
+      "computed": {
+        "kcal": 156.8,
+        "net": 2.5,
+        "protein": 5.5,
+        "fat": 13.3,
+        "fiber": 5.1
+      },
+      "kcal_mostly_from": {
+        "almond-flour": 122.4,
+        "olive-oil": 17.0,
+        "egg-whole": 10.2
+      },
+      "left_out": [
+        "Egg-free version: leave out the egg and use ¾ cup boiling water instead of ½ cup warm; stir hard and rest 10 minutes (a variant (\"Egg-free version\") the printed numbers do not name)",
+        "Ghee (homemade), for paratha (no quantity)",
+        "Sesame seeds and flaky salt, for crisp lavash (no quantity)"
+      ]
+    },
+    {
+      "id": "kb-ravioli",
+      "card": "ravioli",
+      "name": "Ravioli",
+      "reason": "net carbs 11.5 g against 8.9 g printed",
+      "stated": {
+        "kcal": 465,
+        "net": 8.9,
+        "protein": 42,
+        "fat": 29,
+        "fiber": 3
+      },
+      "computed": {
+        "kcal": 452.4,
+        "net": 11.5,
+        "protein": 40.3,
+        "fat": 27.2,
+        "fiber": 2.7
+      },
+      "net_carbs_mostly_from": {
+        "ricotta": 4.5,
+        "vital-wheat-gluten": 4.0,
+        "almond-flour": 1.9
+      },
+      "left_out": [
+        "To serve: 4 tbsp butter browned with 8 sage leaves, or marinara (to serve)"
+      ]
+    },
+    {
+      "id": "kb-ricotta-gnocchi",
+      "card": "ricotta-gnocchi",
+      "name": "Ricotta gnocchi",
+      "reason": "net carbs 6.3 g against 3.7 g printed",
+      "stated": {
+        "kcal": 250,
+        "net": 3.7,
+        "protein": 15.8,
+        "fat": 19,
+        "fiber": 1.5
+      },
+      "computed": {
+        "kcal": 232.1,
+        "net": 6.3,
+        "protein": 13.4,
+        "fat": 16.9,
+        "fiber": 1.4
+      },
+      "net_carbs_mostly_from": {
+        "ricotta": 4.5,
+        "almond-flour": 1.2,
+        "parmesan": 0.4
+      },
+      "left_out": [
+        "2 tbsp vital wheat gluten (optional; helps them hold) (optional)",
+        "Brown butter with sage, or marinara (no quantity)"
+      ]
+    },
+    {
+      "id": "kb-cheese-noodles",
+      "card": "cheese-noodles",
+      "name": "Two-ingredient cheese noodles",
+      "reason": "net carbs 3.4 g against 2 g printed",
+      "stated": {
+        "kcal": 190,
+        "net": 2,
+        "protein": 15.4,
+        "fat": 13,
+        "fiber": 0
+      },
+      "computed": {
+        "kcal": 192.6,
+        "net": 3.4,
+        "protein": 14.7,
+        "fat": 13.4,
+        "fiber": 0.0
+      },
+      "net_carbs_mostly_from": {
+        "mozzarella-low-moisture-part-skim": 3.1,
+        "egg-yolk": 0.3
+      }
+    },
+    {
+      "id": "kb-glucomannan",
+      "card": "glucomannan",
+      "name": "Glucomannan powder as an ingredient",
+      "reason": "not a recipe: the card has no ingredient list with quantities (its lists: Uses)",
+      "stated": {
+        "kcal": 0,
+        "net": 0,
+        "protein": 0,
+        "fat": 0,
+        "fiber": 2.5
+      },
+      "computed": null
+    }
+  ]
+}

@@ -1,33 +1,47 @@
-/* Phase 35: composition overlay — "Modify meals" filter body.
+/* "Modify all meals": the left-rail section that adds categories to, or
+ * removes them from, the category list of every corpus pattern at once.
+ * Each row has a tri-state +/− control:
+ *   + → category added to every pattern     (state.mealComposition.added)
+ *   − → category taken out of every pattern (state.mealComposition.removed)
+ * Empty arrays mean no overlay.
  *
- * Adds or removes categories from every curated meal's effective
- * ingredient_categories. Each row gets a tri-state +/− control (matches
- * Phase 33's pattern from meal-builder.js):
- *   + → category injected into every meal       (state.mealComposition.added)
- *   − → category stripped from every meal       (state.mealComposition.removed)
- *
- * Aggregations re-run on state.mealComposition change, so meal dots in
- * the Meals view-level reposition immediately. Empty arrays = no overlay.
- *
- * Phase 40 round 4: re-promoted to a standalone left-rail section
- * (mountComposeMealsSection wraps the existing body renderer in a
- * createRailSection). The bare-body mountComposeMeals export is also
- * preserved for any future host that wants the body alone.
+ * Only an estimate's numbers come from its category list. A gram recipe is
+ * worked out from its weights and the user's own meals are edited where they
+ * were built, so the overlay leaves both alone (see aggregateMeals). The
+ * shipped estimates are the corpus patterns, so the section is shown only at
+ * the Meals level while that source is switched on: anywhere else it would
+ * offer a control that changes nothing.
  */
 
 import { createRailSection } from './left-rail.js';
 import { escapeHtml, escapeAttr } from '../util/dom.js';
+import { resolveMealSources } from './meal-sources.js';
+
+/** Whether the overlay has anything to act on: a view with corpus patterns in it. */
+export function compositionCanAct(state) {
+  return state.get('viewLevel') === 'meal' && resolveMealSources(state.get('mealSources')).corpus === true;
+}
 
 export function mountComposeMealsSection(host, { state, ingredients }) {
   if (!host) return () => {};
   const { root: section, body } = createRailSection({
     title: 'Modify all meals',
     initiallyCollapsed: true,
-    id: 'section-modify-meals', // tutorial slide 12 targets this
-    tooltip: 'Inject or strip a category across every meal at once. + adds it to every meal; − removes it. Affects both the 3D view and the table.',
+    id: 'section-modify-meals',
+    tooltip: 'Add or remove a category in every corpus pattern at once: + adds it, − takes it out. '
+      + 'Patterns are estimates from their categories; recipes with gram amounts and your own meals are not changed.',
   });
   host.appendChild(section);
-  return mountComposeMeals(body, { state, ingredients });
+  const showWhenUseful = () => { section.hidden = !compositionCanAct(state); };
+  showWhenUseful();
+  const offLevel = state.subscribe(s => s.viewLevel, showWhenUseful);
+  const offSources = state.subscribe(s => s.mealSources, showWhenUseful);
+  const offBody = mountComposeMeals(body, { state, ingredients });
+  return () => {
+    offLevel();
+    offSources();
+    offBody();
+  };
 }
 
 export function mountComposeMeals(host, { state, ingredients }) {
@@ -36,7 +50,8 @@ export function mountComposeMeals(host, { state, ingredients }) {
   host.classList.add('compose-meals');
   host.innerHTML = `
     <p class="compose-meals-blurb muted">
-      Add or remove a category across every meal. Dots reposition live.
+      Add or remove a category in every corpus pattern (estimate). Recipes with
+      gram amounts and your own meals are not changed. Dots reposition live.
     </p>
     <div class="compose-meals-head">
       <input class="compose-meals-search input" type="search"
@@ -78,9 +93,9 @@ export function mountComposeMeals(host, { state, ingredients }) {
         <span class="meal-filter-option-label">${escapeHtml(category)}</span>
         <span class="tri-state-controls" role="group" aria-label="${escapeAttr(category)} include or exclude">
           <button class="tri-state-btn" type="button" data-action="include"
-                  aria-pressed="${s === 'include'}" title="Inject this category into every meal">+</button>
+                  aria-pressed="${s === 'include'}" title="Add this category to every corpus pattern">+</button>
           <button class="tri-state-btn" type="button" data-action="exclude"
-                  aria-pressed="${s === 'exclude'}" title="Strip this category from every meal">−</button>
+                  aria-pressed="${s === 'exclude'}" title="Take this category out of every corpus pattern">−</button>
         </span>
       </div>`;
   }
@@ -90,12 +105,11 @@ export function mountComposeMeals(host, { state, ingredients }) {
     const q = (searchEl.value || '').trim().toLowerCase();
     const shown = q ? allCategories.filter(c => c.toLowerCase().includes(q)) : allCategories;
 
-    // Phase 40 round 2: COPY (not move) every currently-selected category
-    // to a pinned section at the top, so the user always sees their
-    // active overlay without scrolling. Pinned ignores the search filter
-    // on purpose — hiding selections behind a search would defeat the
-    // "always visible" goal. The same category appears in both groups;
-    // the click handler operates by value so toggling either copy works.
+    // Every category in the overlay is COPIED (not moved) to a pinned group
+    // at the top, so the overlay in force is seen without scrolling. The
+    // pinned group ignores the search on purpose: a search must not hide a
+    // choice that is in force. The click handler works by value, so either
+    // copy of a category toggles it.
     const pinned = allCategories.filter(c => added.has(c) || removed.has(c));
     const pinnedHtml = pinned.length
       ? `<div class="compose-meals-pinned" role="group" aria-label="Active overlay">

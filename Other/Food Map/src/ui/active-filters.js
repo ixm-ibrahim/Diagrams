@@ -1,80 +1,145 @@
-/* Phase 38: active filters chip rail.
+/* Active filters chip rail.
  *
- * Corner-anchored panel that summarizes every filter currently shaping
- * the view. Each active filter renders as a removable chip with an
- * inline × that clears it. "Clear all" wipes everything at once.
+ * Corner-anchored panel that summarizes everything currently shaping the
+ * view. Each entry renders as a removable chip with an inline × that
+ * clears it. "Clear all" removes every chip at once, so anything that gets
+ * a chip here must also go away there, with one exception: the dietary
+ * restrictions (Halal, Kosher, the allergies, a diet chosen under
+ * Restrictions) are safety settings, not view filters. Their chips show
+ * that they are on and can be removed one at a time, but "Clear all"
+ * leaves them, and its hover text says so: a button pressed to drop a tag
+ * must not quietly put pork or peanuts back on the map.
  *
- * Sources of filter state covered:
+ * The Keto view and its keto rule are one thing to the user. Removing that
+ * rule, by its chip or by "Clear all", leaves the view as well, and the way
+ * back from the view does not bring back a rule "Clear all" removed.
+ *
+ * On a phone the box covers part of the map, so with nothing in it the box
+ * starts collapsed to its pill.
+ *
+ * State covered:
+ *   - state.thresholdMode === 'score'       → "Mode: Score"
+ *   - state.ruleFilters[]                   → "Keto", "Low-carb"
+ *   - state.ketoSettings.perMealNetCarbs    → "Keto meal ≤ 15 g net carbs" (not the default, and a keto filter is on)
  *   - state.restrictions[]                  → "Vegan", "Caffeine-free", …
- *   - state.thresholds (when != defaults)   → "Cal ≤ 500 kcal", "Protein ≥ 20g"
- *   - state.mealComposition.added/removed   → "+ Olive oil", "− Whole grains"
  *   - state.tagFilter[]                     → "high-protein", "fermented"
+ *   - state.thresholds / thresholdsServing  → "Calories ≤ 500 kcal", "Protein ≥ 20g /serv" (a handle inside its default)
+ *   - state.mealComposition.added/removed   → "+ Olive oil", "− Whole grains"
+ *   - state.categoryFilter / foodGroupFilter→ "category in (2)", "food group not (1)"
+ *   - state.dietFilter / cuisineFilter      → "diet: Keto", "cuisine: 3 selected"
+ *   - state.mealSources (when != defaults)  → "source on: Corpus patterns (estimates)"
+ *   - state.legendHidden                    → "color guide hidden (1)"
  *   - state.ingredientFilter.excludedIds    → "ingredients: 132/1362"
  *   - state.mealDraft                       → "draft: <meal name>"
  *
- * Phase 40.9: the panel is ALWAYS mounted (no auto-hide when chips
- * are empty). The × button on the header toggles between "expanded
- * panel" and a "Filters" pill in the same corner. When expanded with
- * zero chips, the body shows a "No active filters right now" message
- * so the user can always see where the panel lives. Clicking "Clear
- * all" stays expanded.
+ * The panel is always mounted: with no chips it says so rather than
+ * disappearing, so the user can see where filters will show up. The header
+ * button collapses it to a "Filters (n)" pill in the same corner.
  *
- * Phase 40.11: per-nutrient threshold chips now diff against the
- * user-default map (boot-initial defaultConstraint values) rather than
- * the dataset envelope. An untouched config has no threshold chips —
- * 1000 kcal isn't shown as "≤ 1000 kcal" just because the dataset
- * max is 902.
+ * Threshold chips compare against the slider defaults, not the dataset
+ * envelope: an untouched 0–1000 kcal slider must not read as "≤ 1000 kcal"
+ * merely because the largest value in the data is 902. Only a handle pulled
+ * inside its default counts. A window wider than the default is what an
+ * untouched slider looks like once a large meal of the user's own has
+ * stretched its track, so it gets no chip either.
  */
 
-import { NUTRIENT_FIELDS, NUTRIENT_META } from '../data/schema.js';
+import { NUTRIENT_FIELDS, NUTRIENT_META, DIETS } from '../data/schema.js';
 import { DIETARY_RESTRICTIONS } from '../core/restrictions.js';
-import { isNutrientThresholdAtDefault } from '../core/scoring.js';
+import { scoredNutrients } from '../core/scoring.js';
+import { KETO_DEFAULTS, RULE_FILTERS, resolveKetoSettings } from '../core/keto.js';
+import { MEAL_SOURCE_DEFAULTS, MEAL_SOURCE_OPTIONS, resolveMealSources } from './meal-sources.js';
+import { setKetoView, KETO_RULE_KEY } from './keto-view.js';
+import { compositionCanAct } from './compose-meals.js';
 import { escapeHtml, escapeAttr } from '../util/dom.js';
 
 const RESTRICTION_BY_KEY = new Map(DIETARY_RESTRICTIONS.map(r => [r.key, r]));
+
+// The app's one layout breakpoint (src/styles/layout.css).
+const NARROW_SCREEN = '(max-width: 1150px)';
+
+const CLEAR_ALL_TITLE = 'Clears every filter listed here except the dietary restrictions '
+  + '(Halal, Kosher, allergies, a diet chosen under Restrictions). Those are safety settings: '
+  + 'remove one with its own ×, or untick it under Dietary restrictions.';
+const CLEAR_ALL_NOTE = 'Clear all keeps your dietary restrictions; remove one with its own ×.';
+const CLEAR_ALL_IDLE_TITLE ='Only dietary restrictions are on. "Clear all" leaves those: '
+  + 'remove one with its own ×, or untick it under Dietary restrictions.';
+
+/* Chip text for a multi-select: the names while they fit a chip, a count
+ * once they would be cut off. */
+function namedSelection(prefix, names) {
+  const joined = `${prefix}: ${names.join(', ')}`;
+  return joined.length <= 30 ? joined : `${prefix}: ${names.length} selected`;
+}
+
+const listOfRules = (value) => (Array.isArray(value) ? value.filter(k => typeof k === 'string') : []);
+
+function formatGramsShort(value) {
+  return `${Math.round(value * 10) / 10} g`;
+}
+
+/* Saved keto overrides minus the per-meal limit. Only that key is dropped
+ * so the other keto settings the user changed stay; with nothing left the
+ * slot goes back to null, which reads as "all defaults". */
+function withoutPerMealLimit(saved) {
+  const rest = { ...(saved && typeof saved === 'object' ? saved : {}) };
+  delete rest.perMealNetCarbs;
+  return Object.keys(rest).length > 0 ? rest : null;
+}
+
+/* The window a cleared threshold goes back to: its default, except that a
+ * side already wider than the default stays where it is. Wider means the
+ * slider track was stretched to hold a large user meal and the handle is
+ * resting at its end; pulling it back to the default would move a slider
+ * nobody touched and leave it looking like a limit. */
+function clearedWindow(current, byDefault) {
+  if (!current || !Number.isFinite(current.min) || !Number.isFinite(current.max)) {
+    return { min: byDefault.min, max: byDefault.max };
+  }
+  return { min: Math.min(current.min, byDefault.min), max: Math.max(current.max, byDefault.max) };
+}
 
 export function mountActiveFilters(root, {
   state,
   ingredients,
   ranges,
   getRawMeal = () => null,
-  // Phase 40.11: map of { nutrient: { min, max } } representing the
-  // BOOT-INITIAL defaults (defaultConstraintFor across all nutrients).
-  // Chips diff against this map so "untouched" thresholds don't show.
-  // Falls back to ranges when not provided (preserves old behavior).
+  // { nutrient: { min, max } } as the sliders start out per 100 g. Chips
+  // compare against this map so an untouched threshold shows no chip.
+  // Falls back to `ranges` (the dataset envelope) when not provided.
   defaultThresholdsMap = null,
-  // Per-serving counterpart: used when nutrientUnit === 'serving' so
-  // per-serving threshold chips diff against per-serving defaults
-  // (which can differ from per-100g — e.g., calories max 2000 vs 1000).
-  // Without this, an untouched per-serving slot generated phantom chips
-  // because the per-serving defaults didn't match the per-100g defaults
-  // used here.
+  // The same for per-serving mode, whose defaults differ (calories top out
+  // at 2000 instead of 1000). Comparing a per-serving slot against the
+  // per-100 g defaults would show chips for sliders nobody moved.
   defaultThresholdsMapServing = null,
 }) {
   if (!root) return;
 
-  // Always make the panel visible — no more auto-hide.
+  // The markup ships with `hidden` so nothing flashes before mount.
   root.removeAttribute('hidden');
 
-  function activeDefaultsMap() {
-    const unit = state.get('nutrientUnit') || '100g';
-    return unit === 'serving'
-      ? (defaultThresholdsMapServing || defaultThresholdsMap)
-      : defaultThresholdsMap;
-  }
-  function effectiveDefault(nutrient) {
-    const map = activeDefaultsMap();
-    if (map && map[nutrient]) return map[nutrient];
-    return ranges && ranges[nutrient];
+  const knownIngredientIds = new Set(Array.isArray(ingredients) ? ingredients.map(f => f.id) : []);
+
+  /* Where every slider rests before anyone moves it, for one unit:
+   * { nutrient: { min, max } }. A nutrient the per-serving map does not hold
+   * falls back to the per-100 g one, and with no map at all to the dataset
+   * envelope. */
+  function defaultsFor(unit) {
+    const out = {};
+    for (const n of NUTRIENT_FIELDS) {
+      const d = (unit === 'serving' && defaultThresholdsMapServing && defaultThresholdsMapServing[n])
+        || (defaultThresholdsMap && defaultThresholdsMap[n])
+        || (ranges && ranges[n]);
+      if (d) out[n] = d;
+    }
+    return out;
   }
 
   function buildChips() {
     const chips = [];
 
-    /* Tester feedback: Score mode is a top-of-mind setting that's
-     * easy to forget once switched on. Show it as a chip whose × flips
-     * the mode back to 'filter'. Sits at the top so it's the first
-     * thing the user sees in this rail. */
+    /* Score mode recolours every dot and is easy to forget once it is on,
+     * so it gets the first chip; its × switches back to Filter mode. */
     const mode = state.get('thresholdMode') || 'filter';
     if (mode === 'score') {
       chips.push({
@@ -85,7 +150,53 @@ export function mountActiveFilters(root, {
       });
     }
 
-    // Restrictions
+    // Rule filters (Keto, Low-carb). The hover text spells the rule out
+    // with the numbers in force, since the name alone hides them.
+    const ketoSettings = resolveKetoSettings(state.get('ketoSettings'));
+    const ruleFilters = state.get('ruleFilters');
+    let ketoRuleActive = false;
+    for (const key of Array.isArray(ruleFilters) ? ruleFilters : []) {
+      const rule = RULE_FILTERS[key];
+      if (!rule) continue;
+      ketoRuleActive = true;
+      chips.push({
+        kind: 'rule',
+        value: key,
+        label: rule.label,
+        title: typeof rule.describe === 'function' ? rule.describe(ketoSettings) : rule.label,
+        clear: () => {
+          const current = state.get('ruleFilters');
+          state.set({ ruleFilters: (Array.isArray(current) ? current : []).filter(k => k !== key) });
+          // The Keto view without its keto rule would be a lit button over every item.
+          if (key === KETO_RULE_KEY && state.get('ketoView') === true) {
+            leaveKetoView(listOfRules(state.get('ruleFilters')));
+          }
+        },
+      });
+    }
+
+    /* A keto meal limit moved off its default changes what the keto filters
+     * let through, so it gets a chip while one of them is on (a rule filter,
+     * or Keto in the Diet filter). On its own the limit is a setting, not a
+     * filter: with nothing keto-based active it shapes nothing in view, and
+     * a chip would claim otherwise. "Clear all" therefore leaves the number
+     * alone; only this chip's × puts it back to the default. */
+    const dietIncluded = (state.get('dietFilter') || {}).included;
+    const ketoDietActive = Array.isArray(dietIncluded) && dietIncluded.includes('keto');
+    if ((ketoRuleActive || ketoDietActive)
+        && Math.abs(ketoSettings.perMealNetCarbs - KETO_DEFAULTS.perMealNetCarbs) > 1e-9) {
+      chips.push({
+        kind: 'keto-limit',
+        value: 'perMealNetCarbs',
+        label: `Keto meal ≤ ${formatGramsShort(ketoSettings.perMealNetCarbs)} net carbs`,
+        title: `A meal counts as keto at or under ${formatGramsShort(ketoSettings.perMealNetCarbs)} net carbs per serving. `
+          + `Removing this chip restores the default of ${formatGramsShort(KETO_DEFAULTS.perMealNetCarbs)}.`,
+        clear: () => state.set({ ketoSettings: withoutPerMealLimit(state.get('ketoSettings')) }),
+      });
+    }
+
+    // Restrictions. The hover text is the restriction's own note, so what
+    // it does and does not check is one hover away wherever it is active.
     const restrictions = state.get('restrictions') || [];
     for (const key of restrictions) {
       const def = RESTRICTION_BY_KEY.get(key);
@@ -93,13 +204,14 @@ export function mountActiveFilters(root, {
         kind: 'restriction',
         value: key,
         label: def ? def.label : key,
+        title: def && typeof def.note === 'string' && def.note.trim() ? def.note.trim() : undefined,
         clear: () => state.set({
           restrictions: (state.get('restrictions') || []).filter(r => r !== key),
         }),
       });
     }
 
-    // Tag filter (Phase 26)
+    // Tag filter
     const tagFilter = state.get('tagFilter') || [];
     for (const tag of tagFilter) {
       chips.push({
@@ -112,48 +224,46 @@ export function mountActiveFilters(root, {
       });
     }
 
-    // Thresholds: any nutrient whose window differs from the user-default.
-    // Phase 40 round 11: reads the ACTIVE threshold set (per-100g or
-    // per-serving based on nutrientUnit). The clear() handler writes
-    // back to the same slot so toggling the unit doesn't accidentally
-    // reset the wrong set.
+    // Thresholds: one chip per nutrient with a handle pulled inside its
+    // default. Which handles count is asked of scoredNutrients, the reading
+    // Score mode ranks by, so a slider with no chip takes no part in the
+    // score either; the chip names the moved handle only. Each unit has
+    // its own threshold set; the chips read the set in force and clear()
+    // writes back to that same set, so removing a chip never resets the
+    // other unit's sliders.
     const unit       = state.get('nutrientUnit') || '100g';
     const slotKey    = unit === 'serving' ? 'thresholdsServing' : 'thresholds';
     const unitSuffix = unit === 'serving' ? ' /serv' : '';
-    const thresholds = state.get(slotKey);
-    if (thresholds) {
-      for (const n of NUTRIENT_FIELDS) {
-        const t = thresholds[n];
-        if (!t) continue;
-        const d = effectiveDefault(n);
-        if (!d) continue;
-        if (isNutrientThresholdAtDefault(t, d)) continue;
-        const minMoved = Math.abs(t.min - d.min) > 1e-6;
-        const maxMoved = Math.abs(t.max - d.max) > 1e-6;
-        const meta = NUTRIENT_META[n];
-        let label;
-        if (minMoved && maxMoved) {
-          label = `${meta.label}: ${meta.format(t.min)}–${meta.format(t.max)}${unitSuffix}`;
-        } else if (maxMoved) {
-          label = `${meta.label} ≤ ${meta.format(t.max)}${unitSuffix}`;
-        } else {
-          label = `${meta.label} ≥ ${meta.format(t.min)}${unitSuffix}`;
-        }
-        chips.push({
-          kind: 'threshold',
-          value: n,
-          label,
-          clear: () => {
-            const next = { ...(state.get(slotKey) || {}) };
-            next[n] = { min: d.min, max: d.max };
-            state.set({ [slotKey]: next });
-          },
-        });
+    const defaults   = defaultsFor(unit);
+    for (const moved of scoredNutrients(state.get(slotKey), defaults)) {
+      const n = moved.nutrient;
+      const meta = NUTRIENT_META[n];
+      let label;
+      if (moved.mode === 'target') {
+        label = `${meta.label}: ${meta.format(moved.min)}–${meta.format(moved.max)}${unitSuffix}`;
+      } else if (moved.mode === 'lower') {
+        label = `${meta.label} ≤ ${meta.format(moved.max)}${unitSuffix}`;
+      } else {
+        label = `${meta.label} ≥ ${meta.format(moved.min)}${unitSuffix}`;
       }
+      chips.push({
+        kind: 'threshold',
+        value: n,
+        label,
+        clear: () => {
+          const next = { ...(state.get(slotKey) || {}) };
+          next[n] = clearedWindow(next[n], defaults[n]);
+          state.set({ [slotKey]: next });
+        },
+      });
     }
 
-    // Composition overlay (Phase 35): one chip per added or removed category.
-    const composition = state.get('mealComposition') || { added: [], removed: [] };
+    /* "Modify all meals" overlay: one chip per added or removed category,
+     * only while it acts (corpus patterns at Meals level). Elsewhere a chip
+     * would claim a change that nothing on screen shows. */
+    const composition = compositionCanAct(state)
+      ? state.get('mealComposition') || { added: [], removed: [] }
+      : { added: [], removed: [] };
     const added   = Array.isArray(composition.added)   ? composition.added   : [];
     const removed = Array.isArray(composition.removed) ? composition.removed : [];
     for (const cat of added) {
@@ -189,9 +299,8 @@ export function mountActiveFilters(root, {
       });
     }
 
-    // Meal filter slots (Phase 33). Each non-empty slot turns into a
-    // chip with its slot's count; clicking the × wipes that slot entirely.
-    /* Phase 40 round 4: global Categories filter chips (was meal-only). */
+    // Category filter: one chip for the "+" side and one for the "−" side,
+    // each with its count; the × empties that side.
     const cf = state.get('categoryFilter') || {};
     const cfIncluded = Array.isArray(cf.included) ? cf.included : [];
     const cfExcluded = Array.isArray(cf.excluded) ? cf.excluded : [];
@@ -218,8 +327,7 @@ export function mountActiveFilters(root, {
       });
     }
 
-    /* Phase 40 round 4 / Batch 4: tri-state food-group filter chips
-     * (included + excluded), mirroring the category-filter pattern. */
+    // Food-group filter: same two chips as the category filter.
     const gf = state.get('foodGroupFilter') || {};
     const gfIncluded = Array.isArray(gf.included) ? gf.included : [];
     const gfExcluded = Array.isArray(gf.excluded) ? gf.excluded : [];
@@ -246,14 +354,17 @@ export function mountActiveFilters(root, {
       });
     }
 
-    /* Phase 40 round 7: Diet + Cuisine chips (meal-only). */
+    // Diet and cuisine (Meals view). Named, so the chip says which diet is
+    // on without opening the section.
     const df = state.get('dietFilter') || {};
     const dfInc = Array.isArray(df.included) ? df.included : [];
     if (dfInc.length > 0) {
+      const names = dfInc.map(k => (DIETS[k] && DIETS[k].label) || k);
       chips.push({
         kind: 'diet-included',
         value: 'diet',
-        label: `diet: ${dfInc.length}`,
+        label: namedSelection('diet', names),
+        title: `Diet: ${names.join(', ')} (Meals view)`,
         clear: () => state.set({ dietFilter: { included: [] } }),
       });
     }
@@ -263,12 +374,32 @@ export function mountActiveFilters(root, {
       chips.push({
         kind: 'cuisine-included',
         value: 'cuisine',
-        label: `cuisine: ${cufInc.length}`,
+        label: namedSelection('cuisine', cufInc),
+        title: `Cuisine: ${cufInc.join(', ')} (Meals view)`,
         clear: () => state.set({ cuisineFilter: { included: [] } }),
       });
     }
 
-    /* Phase 40 round 4: legend (color guide) unchecks. */
+    // Meal sources: one chip per source that is not at its default.
+    const sources = resolveMealSources(state.get('mealSources'));
+    for (const option of MEAL_SOURCE_OPTIONS) {
+      if (sources[option.key] === MEAL_SOURCE_DEFAULTS[option.key]) continue;
+      chips.push({
+        kind: 'meal-source',
+        value: option.key,
+        label: `${sources[option.key] ? 'source on' : 'source off'}: ${option.label}`,
+        title: `Meals view ${sources[option.key] ? 'also shows' : 'leaves out'} "${option.label}". `
+          + 'Removing this chip puts the source back to its default.',
+        clear: () => state.set({
+          mealSources: {
+            ...resolveMealSources(state.get('mealSources')),
+            [option.key]: MEAL_SOURCE_DEFAULTS[option.key],
+          },
+        }),
+      });
+    }
+
+    // Colour-guide rows unchecked for the colour scheme in use.
     const lh = state.get('legendHidden') || {};
     const scheme = state.get('colorScheme') || 'rgb';
     const lhArr = Array.isArray(lh[scheme]) ? lh[scheme] : [];
@@ -285,13 +416,15 @@ export function mountActiveFilters(root, {
       });
     }
 
-    // Ingredient tree (Phase 6): chip surfaces "ingredients: X / Y"
-    // when anything is excluded.
+    // Ingredient tree: "ingredients: X/Y" once anything is unchecked. A saved
+    // id of a food that has since left the data unchecks nothing, so it
+    // does not count towards X; the chip still shows, so it can be cleared.
     const filter = state.get('ingredientFilter') || { excludedIds: [] };
     const excludedIds = Array.isArray(filter.excludedIds) ? filter.excludedIds : [];
     if (excludedIds.length > 0 && Array.isArray(ingredients)) {
       const total = ingredients.length;
-      const visible = Math.max(0, total - excludedIds.length);
+      const unchecked = excludedIds.filter(id => knownIngredientIds.has(id)).length;
+      const visible = Math.max(0, total - unchecked);
       chips.push({
         kind: 'ingredient-filter',
         value: 'tree',
@@ -300,7 +433,7 @@ export function mountActiveFilters(root, {
       });
     }
 
-    // Active meal draft (Phase 37). Label uses the source meal name.
+    // A Remix draft in progress, named after the meal being remixed.
     const draft = state.get('mealDraft');
     if (draft && draft.mealId) {
       const raw = getRawMeal && getRawMeal(draft.mealId);
@@ -316,81 +449,111 @@ export function mountActiveFilters(root, {
     return chips;
   }
 
-  function clearAll() {
-    // Build a single state.set patch so listeners only fire once.
-    // Phase 40.11: reset thresholds to USER defaults (defaultThresholdsMap)
-    // when available, not the dataset envelope.
-    const resetThresholds = {};
-    const resetThresholdsServing = {};
-    for (const n of NUTRIENT_FIELDS) {
-      const d100   = (defaultThresholdsMap && defaultThresholdsMap[n])
-        || (ranges && ranges[n]);
-      const dServ  = (defaultThresholdsMapServing && defaultThresholdsMapServing[n])
-        || d100;
-      if (d100)  resetThresholds[n]        = { min: d100.min,  max: d100.max  };
-      if (dServ) resetThresholdsServing[n] = { min: dServ.min, max: dServ.max };
+  /* Switch the Keto view off. On the way out the view puts back the rule
+   * filters that were on when it was entered; of those, only the ones in
+   * `keptRules` come back, so a rule just removed (the keto rule itself, or
+   * every rule under "Clear all") stays removed. */
+  function leaveKetoView(keptRules) {
+    const snapshot = state.get('ketoViewSnapshot');
+    if (snapshot && typeof snapshot === 'object') {
+      state.set({
+        ketoViewSnapshot: {
+          ...snapshot,
+          ruleFilters: listOfRules(snapshot.ruleFilters).filter(k => keptRules.includes(k)),
+        },
+      });
     }
+    setKetoView(state, false, { ranges });
+  }
+
+  function clearAll() {
+    /* Leaving the Keto view comes first: it puts back the unit, the axes and
+     * the weights the user had, which the patch below does not touch. */
+    if (state.get('ketoView') === true) leaveKetoView([]);
+    // One state.set for everything, so each listener runs once. Thresholds
+    // go back to the slider defaults (when known), not the dataset
+    // envelope, or the reset itself would read as a set of filters. Both
+    // units are reset, each against its own defaults.
+    const resetWindows = (slotKey, unit) => {
+      const current = state.get(slotKey) || {};
+      const defaults = defaultsFor(unit);
+      const out = {};
+      for (const n of Object.keys(defaults)) out[n] = clearedWindow(current[n], defaults[n]);
+      return out;
+    };
+    const resetThresholds = resetWindows('thresholds', '100g');
+    const resetThresholdsServing = resetWindows('thresholdsServing', 'serving');
+    // state.restrictions is left as it is (see the comment at the top).
     const patch = {
       thresholdMode: 'filter',
-      restrictions: [],
       tagFilter: [],
       ingredientFilter: { excludedIds: [] },
+      // The Combine and "other …" switches of every section go back to
+      // their defaults too: left behind, they would change what the next
+      // selection in that section means.
       ingredientFilterMatch: 'any',
-      categoryFilterMatch: 'any',  // Phase 40 round 6
-      tagFilterMatch: 'any',       // Phase 40 round 6
-      dietCuisineFilterMatch: 'all', // Phase 40 round 8 (default = both must match)
-      // Phase 40 round 9: reset scope toggles too.
+      categoryFilterMatch: 'any',
+      tagFilterMatch: 'any',
+      dietCuisineFilterMatch: 'all',   // this section's default is AND
+      foodGroupFilterMatch: 'any',
       ingredientFilterScope: 'any',
       categoryFilterScope:   'any',
       tagFilterScope:        'any',
       dietCuisineFilterScope:'any',
+      foodGroupFilterScope:  'any',
       mealComposition: { added: [], removed: [] },
       mealDraft: null,
       thresholds: resetThresholds,
-      thresholdsServing: resetThresholdsServing, // each slot at its own unit defaults
-      // Phase 40 round 4: clear the new global filters too.
+      thresholdsServing: resetThresholdsServing,
       categoryFilter: { included: [], excluded: [] },
       foodGroupFilter: { included: [], excluded: [] },
-      // Batch 4: reset the new food-group toggle slots too.
-      foodGroupFilterMatch: 'any',
-      foodGroupFilterScope: 'any',
-      // Phase 40 round 7
       dietFilter: { included: [] },
       cuisineFilter: { included: [] },
-      // Reset the legacy slot so any stale data is dropped.
+      // No control writes this slot any more, but a saved value from an
+      // older version can still be in it; emptying it drops that too.
       mealFilters: {
         ingredientIds: [], ingredientIdsExcluded: [],
         categories: [],    categoriesExcluded: [],
         nutrients: {},
         foodGroupsExcluded: [],
       },
-      // Also reset color-guide unchecks so the user starts fresh.
       legendHidden: { rgb: [], food_group: [] },
     };
+    /* The newer slots are written only when they differ from their
+     * defaults: writing a fresh but equal object would still notify their
+     * subscribers, and the one behind mealSources reloads the meal list.
+     * state.ketoSettings is not touched: it holds the user's own numbers,
+     * and its chip goes away with the keto filters cleared here. */
+    const ruleFilters = state.get('ruleFilters');
+    if (Array.isArray(ruleFilters) && ruleFilters.length > 0) patch.ruleFilters = [];
+    const sources = resolveMealSources(state.get('mealSources'));
+    if (Object.keys(MEAL_SOURCE_DEFAULTS).some(k => sources[k] !== MEAL_SOURCE_DEFAULTS[k])) {
+      patch.mealSources = { ...MEAL_SOURCE_DEFAULTS };
+    }
     state.set(patch);
   }
 
-  /* The chip list is rebuilt cheaply, but the resulting innerHTML +
-   * listener wiring is expensive. The 17 SLICES below subscribe broadly
-   * (e.g. nutrientUnit, colorScheme) — many mutations don't change the
-   * chip set at all. Fingerprint the inputs that affect rendering and
-   * skip the DOM rebuild when nothing changed. */
+  /* Building the chip list is cheap; replacing the markup and rewiring the
+   * listeners is not. The slices subscribed below are broad (nutrientUnit,
+   * colorScheme, …) and most of their changes leave the chips as they
+   * were, so the inputs that affect the markup are fingerprinted and an
+   * unchanged fingerprint skips the rebuild. */
   let _lastRenderFingerprint = null;
   function render() {
     const chips = buildChips();
-    /* Phase 40 round 5: persistent "filters hide everything" warning
-     * — both collapsed pill and expanded body get a red treatment so
-     * the user always sees that filters are eating the dataset.
-     *
-     * Phase 40 round 6: when filtersHideAll is on, the section is
-     * force-expanded; the × collapse button is disabled. Users can't
-     * stash the warning into the corner pill while the dataset is
-     * empty. */
+    /* When the filters hide every item, the panel is forced open with a
+     * warning (and the pill, if it shows, turns red): an empty view with
+     * the explanation tucked away in a corner pill reads as a broken app. */
     const hideAll = state.get('filtersHideAll') === true;
     const open = hideAll ? true : (state.get('activeFiltersOpen') !== false);
+    // Restriction chips are not cleared by "Clear all", so they do not enable it.
+    const clearable = chips.filter(c => c.kind !== 'restriction').length;
+    // A touch screen shows no hover text, so the exception is also written
+    // out beside the button whenever a restriction chip is there to keep.
+    const keepsRestrictions = clearable < chips.length;
 
-    const fingerprint = `${open ? 1 : 0}|${hideAll ? 1 : 0}|` +
-      chips.map(c => `${c.kind}:${c.value}:${c.label}`).join('\x1f');
+    const fingerprint = `${open ? 1 : 0}|${hideAll ? 1 : 0}|${clearable}|` +
+      chips.map(c => `${c.kind}:${c.value}:${c.label}:${c.title || ''}`).join('\x1f');
     if (fingerprint === _lastRenderFingerprint) return;
     _lastRenderFingerprint = fingerprint;
 
@@ -400,7 +563,7 @@ export function mountActiveFilters(root, {
       const label = `Filters${chips.length > 0 ? ` (${chips.length})` : ''}`;
       root.innerHTML = `
         <button class="active-filters-expand" type="button"
-                title="Show active filters">
+                aria-expanded="false" title="Show active filters">
           <span aria-hidden="true">▴</span>
           <span>${label}</span>
         </button>
@@ -426,16 +589,16 @@ export function mountActiveFilters(root, {
             <li class="active-filter-chip"
                 data-kind="${escapeAttr(c.kind)}"
                 data-value="${escapeAttr(c.value)}">
-              <span class="active-filter-chip-label">${escapeHtml(c.label)}</span>
+              <span class="active-filter-chip-label"
+                    title="${escapeAttr(c.title || c.label)}">${escapeHtml(c.label)}</span>
               <button class="active-filter-chip-x" type="button"
                       aria-label="Clear ${escapeAttr(c.label)}">×</button>
             </li>
           `).join('')
         }</ul>`;
 
-    /* Phase 40 round 6: while filtersHideAll is true, the × is
-     * disabled — the panel must stay visible so the user remembers
-     * filters are responsible for the empty view. */
+    // For the same reason the collapse button is disabled while the
+    // filters hide everything.
     const collapseDisabled = hideAll ? 'disabled' : '';
     const collapseTitle    = hideAll
       ? 'Cannot collapse while filters hide every item — clear or relax a filter first'
@@ -449,14 +612,21 @@ export function mountActiveFilters(root, {
             : ''}
         </strong>
         <button class="active-filters-collapse" type="button"
+                aria-expanded="true"
                 aria-label="${collapseTitle}" title="${collapseTitle}"
                 ${collapseDisabled}>▾</button>
       </header>
       ${warningHtml}
       ${bodyHtml}
       <button class="active-filters-clear btn-link" type="button"
-              ${chips.length === 0 ? 'disabled' : ''}>Clear all</button>
+              title="${escapeAttr(clearable === 0 && chips.length > 0 ? CLEAR_ALL_IDLE_TITLE : CLEAR_ALL_TITLE)}"
+              ${keepsRestrictions ? 'aria-describedby="active-filters-clear-note"' : ''}
+              ${clearable === 0 ? 'disabled' : ''}>Clear all</button>
+      ${keepsRestrictions
+        ? `<p class="active-filters-clear-note muted" id="active-filters-clear-note">${escapeHtml(CLEAR_ALL_NOTE)}</p>`
+        : ''}
       ${hideAll ? '' : `<button class="active-filters-collapse-foot" type="button"
+              aria-expanded="true"
               aria-label="Collapse active filters">▾ Hide</button>`}
     `;
 
@@ -489,32 +659,41 @@ export function mountActiveFilters(root, {
     }
   }
 
+  /* A phone starts with the empty box collapsed: open, it covers part of the
+   * map to say that nothing is filtered. The pill still shows, and opens it. */
+  const narrowScreen = typeof window !== 'undefined' && typeof window.matchMedia === 'function'
+    && window.matchMedia(NARROW_SCREEN).matches;
+  if (narrowScreen && state.get('activeFiltersOpen') !== false
+      && state.get('filtersHideAll') !== true && buildChips().length === 0) {
+    state.set({ activeFiltersOpen: false });
+  }
+
   render();
-  // Subscribe to every state slice the chips read so the rail stays
-  // in sync. Restrictions / tags / thresholds / composition / etc. all
-  // trigger a re-render. The render itself is cheap (O(chips)).
+  // Every state slice the chips read. A slice missing here is a chip that
+  // goes stale, so a new chip kind adds its slice in the same change.
   const SLICES = [
-    s => s.thresholdMode,     // Score-mode chip shows / hides on this
+    s => s.thresholdMode,
     s => s.restrictions,
     s => s.tagFilter,
     s => s.thresholds,
-    s => s.thresholdsServing, // Phase 40 round 11
-    s => s.nutrientUnit,      // Phase 40 round 11 — flips which set drives chips
+    s => s.thresholdsServing,
+    s => s.nutrientUnit,      // decides which threshold set the chips read
     s => s.mealComposition,
     s => s.mealFilters,
     s => s.ingredientFilter,
     s => s.mealDraft,
     s => s.activeFiltersOpen,
-    // Phase 40 round 4: new global filter slots.
     s => s.categoryFilter,
     s => s.foodGroupFilter,
     s => s.legendHidden,
-    s => s.colorScheme,
-    // Phase 40 round 5: persistent "filters hide everything" warning.
+    s => s.colorScheme,       // decides which colour-guide list counts
     s => s.filtersHideAll,
-    // Phase 40 round 7: diet + cuisine.
     s => s.dietFilter,
     s => s.cuisineFilter,
+    s => s.ruleFilters,
+    s => s.ketoSettings,      // keto-limit chip, and the numbers in the rule chips' hover text
+    s => s.mealSources,
+    s => s.viewLevel,         // the composition chips show at Meals level only
   ];
   for (const sel of SLICES) state.subscribe(sel, render);
 }

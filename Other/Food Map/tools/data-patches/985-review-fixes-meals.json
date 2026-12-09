@@ -1,0 +1,6167 @@
+{
+  "id": "985-review-fixes-meals",
+  "description": "Corrections reported by the review of the meals. Corpus patterns: the restriction tags their own name or notes call for and no listed example carried (allergens, pork, alcohol, gelatin, honey, caffeine, meat), read one by one from a word sweep with the negated, compared and served-with uses left out; stand-in examples the text does not support (soy sauce for any sauce, dark chocolate for any sweet, honey for sugar, almonds for named peanuts, a corn muffin for tortillas and others) replaced by the food the text names or dropped; categories corrected (the carb food a melt, quiche or zucchini square is made with, salami's processed meat, the Oreo desserts' doubled sweets, the orphan extract slot of savoury dishes that stood for mayonnaise, Pavlova's noodle and dressing slots). Hand-written meals: a sentence on what each recipe leaves out or replaces where the dish usually has pork, wine or mirin; snack tags for the two nut snacks; lap cheong in char kway teow and xoi with the alcohol it carries; bunny chow's notes say a quarter loaf as its recipe does. Patch 970 kept nine patterns visible under Halal whose text names pork or gummy worms as a common variant; under the rule that a pattern carries what its text names, they are tagged here.",
+  "meals": {
+    "set": {
+      "corpus-apple-cheese-omelet": {
+        "ingredient_categories": [
+          "Eggs",
+          "Fresh cheese",
+          "Temperate fruits"
+        ]
+      },
+      "corpus-apple-cheese-pancakes": {
+        "example_ingredients": [
+          "all-purpose-flour",
+          "cottage-cheese",
+          "margarine-stick",
+          "whole-milk",
+          "apple"
+        ]
+      },
+      "corpus-apple-creamy-pasta-bake": {
+        "ingredient_categories": [
+          "Cream & butter",
+          "Eggs",
+          "Ground spices",
+          "Milk",
+          "Refined grains",
+          "Sugar & sweeteners",
+          "Temperate fruits"
+        ]
+      },
+      "corpus-apple-flatbread": {
+        "example_ingredients": [
+          "all-purpose-flour",
+          "black-pepper",
+          "red-pepper-flakes",
+          "margarine-stick",
+          "white-sugar",
+          "apple"
+        ]
+      },
+      "corpus-apple-raisin-veg-salad": {
+        "example_ingredients": [
+          "raisin",
+          "paprika",
+          "onion",
+          "salt-table",
+          "white-sugar",
+          "apple"
+        ]
+      },
+      "corpus-apple-spinach-butter-saut": {
+        "example_ingredients": [
+          "butter",
+          "black-pepper",
+          "spinach",
+          "onion",
+          "salt-table",
+          "white-sugar",
+          "apple"
+        ]
+      },
+      "corpus-bacon-beef-salad": {
+        "example_ingredients": [
+          "collard-greens",
+          "onion",
+          "bacon",
+          "beef-flank-steak"
+        ]
+      },
+      "corpus-bacon-broccoli": {
+        "example_ingredients": [
+          "broccoli",
+          "onion",
+          "bacon"
+        ]
+      },
+      "corpus-bacon-cheese-broccoli": {
+        "example_ingredients": [
+          "cheddar",
+          "broccoli",
+          "onion",
+          "bacon"
+        ]
+      },
+      "corpus-bacon-raisin-broccoli-salad": {
+        "example_ingredients": [
+          "broccoli",
+          "raisin",
+          "onion",
+          "bacon"
+        ]
+      },
+      "corpus-bacon-spinach-salad": {
+        "example_ingredients": [
+          "spinach",
+          "scallion",
+          "bacon"
+        ]
+      },
+      "corpus-bacon-stewed-greens": {
+        "example_ingredients": [
+          "onion",
+          "bacon"
+        ]
+      },
+      "corpus-bacon-wrapped-apple": {
+        "example_ingredients": [
+          "bacon",
+          "apple"
+        ]
+      },
+      "corpus-bacon-wrapped-meatloaf": {
+        "example_ingredients": [
+          "garlic",
+          "bacon",
+          "ground-pork",
+          "ground-beef-80-20"
+        ]
+      },
+      "corpus-bean-potato-stew": {
+        "example_ingredients": [
+          "black-pepper",
+          "pinto-bean",
+          "olive-oil",
+          "bean-sprouts",
+          "salt-table",
+          "marinara-sauce",
+          "potato-russet",
+          "white-sugar"
+        ]
+      },
+      "corpus-bean-vegetable-stew": {
+        "example_ingredients": [
+          "long-pepper",
+          "pinto-bean",
+          "vegetable-oil-blend",
+          "bean-sprouts",
+          "salt-table",
+          "white-sugar"
+        ]
+      },
+      "corpus-beef-carbonara": {
+        "example_ingredients": [
+          "egg-whole",
+          "black-pepper",
+          "whole-milk",
+          "onion",
+          "ground-beef-80-20",
+          "white-rice",
+          "salt-table"
+        ]
+      },
+      "corpus-beef-cheese-bake": {
+        "example_ingredients": [
+          "cheddar",
+          "cream-cheese",
+          "onion",
+          "ground-beef-80-20"
+        ]
+      },
+      "corpus-beef-cheese-melt": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Processed cheese",
+          "Red meat",
+          "Bread & rolls"
+        ],
+        "example_ingredients": [
+          "onion",
+          "american-cheese",
+          "beef-shank",
+          "white-bread"
+        ]
+      },
+      "corpus-beef-cheese-pasta": {
+        "example_ingredients": [
+          "provolone",
+          "garlic",
+          "ground-beef-80-20",
+          "white-pasta"
+        ]
+      },
+      "corpus-beef-cheese-sandwich": {
+        "example_ingredients": [
+          "gouda-aged",
+          "white-bread",
+          "onion",
+          "beef-shank"
+        ]
+      },
+      "corpus-beef-cheese-sandwich-2": {
+        "example_ingredients": [
+          "gouda-aged",
+          "white-bread",
+          "butter",
+          "onion",
+          "beef-shank"
+        ]
+      },
+      "corpus-beef-greens-salad": {
+        "example_ingredients": [
+          "paprika",
+          "collard-greens",
+          "onion",
+          "beef-flank-steak",
+          "salt-table",
+          "white-sugar"
+        ]
+      },
+      "corpus-beef-lentil-green-salad": {
+        "example_ingredients": [
+          "cabbage-green",
+          "lentils-green",
+          "green-beans",
+          "beef-shank"
+        ]
+      },
+      "corpus-beef-pasta-bake-3": {
+        "example_ingredients": [
+          "cream-cheese",
+          "garlic",
+          "ground-beef-80-20",
+          "white-pasta",
+          "marinara-sauce"
+        ]
+      },
+      "corpus-beef-pasta-with-greens-eggs": {
+        "example_ingredients": [
+          "egg-whole",
+          "black-pepper",
+          "collard-greens",
+          "onion",
+          "ground-beef-80-20",
+          "white-pasta",
+          "salt-table",
+          "white-sugar"
+        ]
+      },
+      "corpus-beef-sandwich": {
+        "example_ingredients": [
+          "white-bread",
+          "black-pepper",
+          "cucumber",
+          "beef-shank",
+          "salt-table"
+        ]
+      },
+      "corpus-beef-with-ricotta": {
+        "example_ingredients": [
+          "ricotta",
+          "onion",
+          "beef-shank"
+        ]
+      },
+      "corpus-bread-potato-strata": {
+        "example_ingredients": [
+          "potato-bread",
+          "egg-whole",
+          "black-pepper",
+          "whole-milk",
+          "salt-table",
+          "potato-russet",
+          "white-sugar"
+        ]
+      },
+      "corpus-broccoli-cheese-omelet": {
+        "example_ingredients": [
+          "gouda-aged",
+          "broccoli",
+          "egg-whole",
+          "onion"
+        ]
+      },
+      "corpus-buttered-beans": {
+        "ingredient_categories": [
+          "Baking ingredients",
+          "Cream & butter",
+          "Legumes",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-cheese-green-salad": {
+        "example_ingredients": [
+          "gouda-aged",
+          "cabbage-green",
+          "green-beans"
+        ]
+      },
+      "corpus-cheese-greens-sandwich": {
+        "example_ingredients": [
+          "gouda-aged",
+          "white-bread",
+          "collard-greens",
+          "onion"
+        ]
+      },
+      "corpus-cheese-ham-melt": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Processed cheese",
+          "Processed meat",
+          "Bread & rolls"
+        ],
+        "example_ingredients": [
+          "onion",
+          "american-cheese",
+          "ham",
+          "white-bread"
+        ]
+      },
+      "corpus-cheese-nut-veg-plate": {
+        "example_ingredients": [
+          "cheddar",
+          "cream-cheese",
+          "pine-nut",
+          "onion"
+        ]
+      },
+      "corpus-cheese-omelet": {
+        "ingredient_categories": [
+          "Eggs",
+          "Fresh cheese"
+        ]
+      },
+      "corpus-cheese-pasta": {
+        "example_ingredients": [
+          "fresh-mozzarella",
+          "white-pasta"
+        ]
+      },
+      "corpus-cheese-sandwich": {
+        "example_ingredients": [
+          "white-bread",
+          "cream-cheese"
+        ]
+      },
+      "corpus-cheese-stuffed-beef": {
+        "example_ingredients": [
+          "cream-cheese",
+          "beef-shank"
+        ]
+      },
+      "corpus-cheese-stuffed-bread": {
+        "ingredient_categories": [
+          "Bread & rolls",
+          "Cream & butter",
+          "Fresh cheese",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-cheesy-roasted-veg": {
+        "example_ingredients": [
+          "gouda-aged",
+          "onion"
+        ]
+      },
+      "corpus-cheesy-scrambled-eggs": {
+        "ingredient_categories": [
+          "Eggs",
+          "Fresh cheese",
+          "Milk"
+        ]
+      },
+      "corpus-cheesy-veg-melt": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Processed cheese",
+          "Bread & rolls"
+        ],
+        "example_ingredients": [
+          "onion",
+          "american-cheese",
+          "white-bread"
+        ]
+      },
+      "corpus-chicken-apple-nut-salad": {
+        "example_ingredients": [
+          "pine-nut",
+          "onion",
+          "chicken-breast",
+          "salt-table",
+          "apple"
+        ]
+      },
+      "corpus-chicken-cheese-melt": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Poultry",
+          "Processed cheese",
+          "Bread & rolls"
+        ],
+        "example_ingredients": [
+          "onion",
+          "chicken-breast",
+          "american-cheese",
+          "white-bread"
+        ]
+      },
+      "corpus-chicken-cheese-pasta-2": {
+        "example_ingredients": [
+          "gouda-aged",
+          "chicken-breast",
+          "white-pasta"
+        ]
+      },
+      "corpus-chicken-with-feta": {
+        "example_ingredients": [
+          "cream-cheese",
+          "chicken-breast",
+          "feta"
+        ]
+      },
+      "corpus-chicken-with-raisin-veg": {
+        "example_ingredients": [
+          "raisin",
+          "onion",
+          "chicken-breast"
+        ]
+      },
+      "corpus-chicken-with-ricotta": {
+        "example_ingredients": [
+          "ricotta",
+          "onion",
+          "chicken-breast",
+          "marinara-sauce"
+        ]
+      },
+      "corpus-coffee-custard": {
+        "ingredient_categories": [
+          "Coffee & tea",
+          "Cream & butter",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Milk"
+        ],
+        "example_ingredients": [
+          "coffee-brewed",
+          "butter",
+          "egg-whole",
+          "white-sugar",
+          "whole-milk"
+        ]
+      },
+      "corpus-creamy-greens-soup": {
+        "example_ingredients": [
+          "butter",
+          "collard-greens",
+          "green-beans",
+          "chicken-broth"
+        ]
+      },
+      "corpus-creamy-lentil-dal": {
+        "ingredient_categories": [
+          "Cream & butter",
+          "Legumes",
+          "Milk",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-creamy-pasta-carbonara": {
+        "ingredient_categories": [
+          "Cream & butter",
+          "Eggs",
+          "Milk",
+          "Refined grains",
+          "Salt & seasonings",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-dried-fruit-mix": {
+        "example_ingredients": [
+          "raisin-golden"
+        ]
+      },
+      "corpus-egg-cheese-apple-sandwich": {
+        "ingredient_categories": [
+          "Bread & rolls",
+          "Eggs",
+          "Fresh cheese",
+          "Sugar & sweeteners",
+          "Temperate fruits"
+        ]
+      },
+      "corpus-egg-cheese-sandwich": {
+        "ingredient_categories": [
+          "Bread & rolls",
+          "Eggs",
+          "Fresh cheese",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-egg-greens-potato-hash": {
+        "example_ingredients": [
+          "egg-whole",
+          "black-pepper",
+          "collard-greens",
+          "onion",
+          "salt-table",
+          "potato-russet"
+        ]
+      },
+      "corpus-fruity-green-salad": {
+        "example_ingredients": [
+          "paprika",
+          "cabbage-green",
+          "vegetable-oil-blend",
+          "green-beans",
+          "salt-table",
+          "pear"
+        ]
+      },
+      "corpus-greens-potato-salad": {
+        "example_ingredients": [
+          "black-pepper",
+          "collard-greens",
+          "olive-oil",
+          "onion",
+          "salt-table",
+          "potato-russet",
+          "white-sugar"
+        ]
+      },
+      "corpus-grilled-cheese-with-veg": {
+        "example_ingredients": [
+          "cheddar",
+          "white-bread",
+          "butter",
+          "onion"
+        ]
+      },
+      "corpus-grilled-steak": {
+        "example_ingredients": [
+          "garlic",
+          "salt-table",
+          "ground-beef-80-20"
+        ]
+      },
+      "corpus-ham-potato-fritters": {
+        "example_ingredients": [
+          "black-pepper",
+          "onion",
+          "ham",
+          "salt-table",
+          "potato-russet",
+          "white-sugar"
+        ]
+      },
+      "corpus-lentil-apple-cake": {
+        "example_ingredients": [
+          "egg-whole",
+          "cake-flour",
+          "chickpea",
+          "white-sugar",
+          "apple"
+        ]
+      },
+      "corpus-lentil-meat-salad-with-greens": {
+        "example_ingredients": [
+          "collard-greens",
+          "lentils-red",
+          "onion",
+          "bacon",
+          "ground-beef-80-20",
+          "white-sugar"
+        ]
+      },
+      "corpus-liver-casserole-with-cheese": {
+        "example_ingredients": [
+          "cheddar",
+          "beef-liver",
+          "onion"
+        ]
+      },
+      "corpus-liver-p-t-with-cheese": {
+        "example_ingredients": [
+          "gouda-aged",
+          "beef-liver"
+        ]
+      },
+      "corpus-loaded-bean-cheese-salad": {
+        "example_ingredients": [
+          "gouda-aged",
+          "black-pepper",
+          "collard-greens",
+          "pinto-bean",
+          "bean-sprouts",
+          "bacon",
+          "white-sugar"
+        ]
+      },
+      "corpus-loaded-broccoli-salad": {
+        "example_ingredients": [
+          "broccoli",
+          "raisin",
+          "onion",
+          "bacon",
+          "egusi-seeds",
+          "white-sugar"
+        ]
+      },
+      "corpus-loaded-broccoli-salad-2": {
+        "example_ingredients": [
+          "cheddar",
+          "broccoli",
+          "collard-greens",
+          "onion",
+          "bacon",
+          "white-sugar"
+        ]
+      },
+      "corpus-loaded-green-sandwich": {
+        "example_ingredients": [
+          "gouda-aged",
+          "white-bread",
+          "butter",
+          "cabbage-green",
+          "green-beans",
+          "bacon",
+          "sesame-seed"
+        ]
+      },
+      "corpus-loaded-meat-cheese-melt": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Processed cheese",
+          "Processed meat",
+          "Red meat",
+          "Bread & rolls"
+        ],
+        "example_ingredients": [
+          "onion",
+          "american-cheese",
+          "beef-jerky",
+          "beef-shank",
+          "white-bread"
+        ]
+      },
+      "corpus-loaded-sub-sandwich": {
+        "example_ingredients": [
+          "cheddar",
+          "hoagie-roll",
+          "butter-lettuce",
+          "margarine-stick",
+          "onion",
+          "bacon",
+          "sesame-seed"
+        ]
+      },
+      "corpus-meat-lasagna": {
+        "example_ingredients": [
+          "ricotta",
+          "onion",
+          "beef-jerky",
+          "ground-beef-80-20",
+          "lasagna-noodle",
+          "marinara-sauce"
+        ]
+      },
+      "corpus-mixed-meat-grain-bowl": {
+        "example_ingredients": [
+          "onion",
+          "chicken-breast",
+          "beef-shank",
+          "brown-rice"
+        ]
+      },
+      "corpus-nutty-buttered-eggs": {
+        "ingredient_categories": [
+          "Cream & butter",
+          "Eggs",
+          "Nuts",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-nutty-cheese-eggs": {
+        "example_ingredients": [
+          "egg-whole",
+          "cream-cheese",
+          "margarine-stick",
+          "almond",
+          "white-sugar"
+        ]
+      },
+      "corpus-nutty-egg-toast": {
+        "ingredient_categories": [
+          "Baking ingredients",
+          "Bread & rolls",
+          "Eggs",
+          "Nuts"
+        ]
+      },
+      "corpus-nutty-french-toast-filling": {
+        "ingredient_categories": [
+          "Eggs",
+          "Extracts & essences",
+          "Margarine & shortening",
+          "Milk",
+          "Nuts",
+          "Bread & rolls",
+          "Sugar & sweeteners"
+        ],
+        "example_ingredients": [
+          "egg-whole",
+          "margarine-stick",
+          "whole-milk",
+          "pine-nut",
+          "white-bread",
+          "white-sugar"
+        ]
+      },
+      "corpus-paneer-in-milk": {
+        "example_ingredients": [
+          "paneer",
+          "margarine-stick",
+          "whole-milk",
+          "white-sugar"
+        ]
+      },
+      "corpus-pasta-salad-with-greens": {
+        "example_ingredients": [
+          "collard-greens",
+          "onion",
+          "white-pasta"
+        ]
+      },
+      "corpus-pasta-with-cheese-veg": {
+        "example_ingredients": [
+          "cream-cheese",
+          "onion",
+          "white-pasta"
+        ]
+      },
+      "corpus-peanut-lentil-bake": {
+        "ingredient_categories": [
+          "Baking ingredients",
+          "Cream & butter",
+          "Eggs",
+          "Flours",
+          "Legumes",
+          "Nut butters",
+          "Salt & seasonings",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-pickle-salad": {
+        "example_ingredients": [
+          "paprika",
+          "onion",
+          "pickle-dill",
+          "white-sugar"
+        ]
+      },
+      "corpus-pickled-bean-potato-salad": {
+        "example_ingredients": [
+          "black-pepper",
+          "pinto-bean",
+          "olive-oil",
+          "green-beans",
+          "pickled-beet",
+          "salt-table",
+          "potato-russet",
+          "white-sugar"
+        ]
+      },
+      "corpus-pickled-bean-salad": {
+        "example_ingredients": [
+          "onion-powder",
+          "kidney-bean",
+          "olive-oil",
+          "green-beans",
+          "pickled-beet",
+          "salt-table",
+          "white-sugar"
+        ]
+      },
+      "corpus-potato-cheese-gratin": {
+        "ingredient_categories": [
+          "Baking ingredients",
+          "Cream & butter",
+          "Eggs",
+          "Flours",
+          "Fresh cheese",
+          "Ground spices",
+          "Oils",
+          "Salt & seasonings",
+          "Starchy vegetables",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-potato-pastry": {
+        "ingredient_categories": [
+          "Cream & butter",
+          "Flours",
+          "Starchy vegetables",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-potato-strata": {
+        "example_ingredients": [
+          "egg-whole",
+          "black-pepper",
+          "whole-milk",
+          "salt-table",
+          "potato-russet",
+          "white-sugar"
+        ]
+      },
+      "corpus-raisin-bread-pudding": {
+        "example_ingredients": [
+          "egg-whole",
+          "white-sugar",
+          "whole-milk",
+          "raisin",
+          "nutmeg",
+          "vanilla-extract",
+          "butter",
+          "salt-table",
+          "white-bread"
+        ]
+      },
+      "corpus-salmon-fruit-cheese-salad": {
+        "example_ingredients": [
+          "cream-cheese",
+          "salad-burnet",
+          "almond",
+          "salmon",
+          "onion",
+          "salt-table",
+          "apple"
+        ]
+      },
+      "corpus-saut-ed-greens": {
+        "example_ingredients": [
+          "collard-greens"
+        ]
+      },
+      "corpus-saut-ed-greens-with-butter": {
+        "example_ingredients": [
+          "butter",
+          "garlic-powder",
+          "collard-greens",
+          "garlic",
+          "salt-table"
+        ]
+      },
+      "corpus-saut-ed-greens-with-veg": {
+        "example_ingredients": [
+          "garlic-powder",
+          "collard-greens",
+          "garlic",
+          "salt-table"
+        ]
+      },
+      "corpus-seafood-liver-casserole": {
+        "example_ingredients": [
+          "cream-cheese",
+          "beef-liver",
+          "onion",
+          "shrimp"
+        ]
+      },
+      "corpus-seeded-vegetable-salad": {
+        "example_ingredients": [
+          "vegetable-oil-blend",
+          "green-beans",
+          "egusi-seeds",
+          "white-sugar"
+        ]
+      },
+      "corpus-sesame-crackers": {
+        "example_ingredients": [
+          "yeast-instant",
+          "egg-white",
+          "whole-wheat-flour",
+          "sesame-oil",
+          "salt-table",
+          "sesame-seed"
+        ]
+      },
+      "corpus-shrimp-apple-cheese-salad": {
+        "example_ingredients": [
+          "cream-cheese",
+          "onion",
+          "shrimp",
+          "apple"
+        ]
+      },
+      "corpus-shrimp-with-feta": {
+        "example_ingredients": [
+          "cream-cheese",
+          "garlic",
+          "shrimp",
+          "feta"
+        ]
+      },
+      "corpus-spiced-apple-veg": {
+        "example_ingredients": [
+          "onion",
+          "salt-table",
+          "italian-seasoning",
+          "white-sugar",
+          "apple"
+        ]
+      },
+      "corpus-sunflower-seed-salad": {
+        "example_ingredients": [
+          "collard-greens",
+          "sunflower-oil",
+          "onion",
+          "salt-table",
+          "sunflower-seed",
+          "white-sugar"
+        ]
+      },
+      "corpus-three-cheese-pasta": {
+        "example_ingredients": [
+          "romano-cheese",
+          "pecorino-romano",
+          "ricotta",
+          "white-pasta"
+        ]
+      },
+      "corpus-three-cheese-toast": {
+        "example_ingredients": [
+          "cheddar",
+          "white-bread",
+          "cream-cheese"
+        ]
+      },
+      "corpus-titled-24-hour-salad": {
+        "example_ingredients": [
+          "white-sugar",
+          "celery",
+          "swiss",
+          "egg-whole",
+          "head-cheese",
+          "mayonnaise",
+          "swiss-chard",
+          "mango",
+          "split-peas",
+          "lemon",
+          "butter"
+        ]
+      },
+      "corpus-titled-7-up-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "mandarin",
+          "cream-cheese",
+          "white-sugar",
+          "lemon-lime-soda"
+        ]
+      },
+      "corpus-titled-ambrosia": {
+        "example_ingredients": [
+          "pineapple",
+          "coconut-shredded",
+          "mandarin",
+          "marshmallow",
+          "cherry-sour",
+          "buttermilk",
+          "white-sugar"
+        ]
+      },
+      "corpus-titled-ambrosia-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "coconut-shredded",
+          "mandarin",
+          "marshmallow",
+          "buttermilk",
+          "cherry-sour"
+        ]
+      },
+      "corpus-titled-apricot-jello-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "dried-apricot",
+          "cream-cheese",
+          "white-sugar",
+          "marshmallow",
+          "whole-milk",
+          "butter"
+        ]
+      },
+      "corpus-titled-armadillo-eggs": {
+        "example_ingredients": [
+          "tomato",
+          "sausage",
+          "cheddar",
+          "egg-whole",
+          "ground-beef-80-20"
+        ]
+      },
+      "corpus-titled-asparagus-salad": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Citrus",
+          "Dressings & dips",
+          "Salt & seasonings",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-baked-alaska": {
+        "example_ingredients": [
+          "white-sugar",
+          "egg-white",
+          "butter",
+          "baking-powder",
+          "cake-mix-chocolate",
+          "cake-mix-white",
+          "salt-table",
+          "white-chocolate"
+        ]
+      },
+      "corpus-titled-baked-eggs": {
+        "example_ingredients": [
+          "egg-whole",
+          "salt-table",
+          "cheddar",
+          "whole-milk",
+          "ham",
+          "tomato",
+          "butter"
+        ]
+      },
+      "corpus-titled-baked-lasagna": {
+        "example_ingredients": [
+          "ricotta",
+          "lasagna-noodle",
+          "ground-beef-80-20",
+          "parmesan",
+          "tomato",
+          "salt-table",
+          "parsley",
+          "garlic",
+          "egg-whole",
+          "marinara-sauce"
+        ]
+      },
+      "corpus-titled-baked-potato-casserole": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Processed meat",
+          "Fermented dairy",
+          "Aged cheese",
+          "Dressings & dips",
+          "Peppers & nightshades",
+          "Processed cheese",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-baked-spaghetti": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "onion",
+          "parmesan",
+          "bell-pepper-green",
+          "spaghetti",
+          "marinara-sauce",
+          "fresh-mozzarella",
+          "salt-table",
+          "mushroom-white"
+        ]
+      },
+      "corpus-titled-banana-salad": {
+        "example_ingredients": [
+          "white-sugar",
+          "egg-whole",
+          "peanut",
+          "ranch-dressing",
+          "butter",
+          "all-purpose-flour",
+          "whole-milk",
+          "banana"
+        ]
+      },
+      "corpus-titled-banana-split": {
+        "example_ingredients": [
+          "pineapple",
+          "hot-fudge-sauce",
+          "butter",
+          "egg-whole",
+          "banana",
+          "margarine-stick",
+          "vanilla-extract"
+        ]
+      },
+      "corpus-titled-banana-split-dessert": {
+        "example_ingredients": [
+          "pineapple",
+          "graham-crackers",
+          "graham-cracker-crust",
+          "powdered-sugar",
+          "butter",
+          "egg-whole",
+          "banana",
+          "margarine-stick",
+          "vanilla-extract"
+        ]
+      },
+      "corpus-titled-barbecue-beef": {
+        "example_ingredients": [
+          "bbq-sauce",
+          "beef-brisket",
+          "beef-chuck-roast",
+          "garlic",
+          "white-sugar",
+          "tomato",
+          "rice-vinegar",
+          "salt-table",
+          "spinach",
+          "garlic-powder"
+        ]
+      },
+      "corpus-titled-barbecue-chicken": {
+        "example_ingredients": [
+          "bbq-sauce",
+          "chicken-breast",
+          "salt-table",
+          "white-sugar",
+          "tomato",
+          "onion",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-barbecue-meatballs": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "green-beans",
+          "salt-table",
+          "bell-pepper-green",
+          "whole-milk",
+          "bbq-sauce",
+          "egg-whole",
+          "bread-crumbs",
+          "white-sugar",
+          "brown-rice"
+        ]
+      },
+      "corpus-titled-barbecue-pork-chops": {
+        "example_ingredients": [
+          "bbq-sauce",
+          "pork-loin",
+          "celery",
+          "salt-table",
+          "white-sugar",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-barbecue-spareribs": {
+        "example_ingredients": [
+          "bbq-sauce",
+          "pork-ribs-spare",
+          "onion",
+          "white-sugar",
+          "salt-table",
+          "mayonnaise",
+          "tomato-paste",
+          "paprika",
+          "spinach"
+        ]
+      },
+      "corpus-titled-barbecued-beef": {
+        "example_ingredients": [
+          "bbq-sauce",
+          "beef-brisket",
+          "beef-chuck-roast",
+          "onion",
+          "white-sugar",
+          "salt-table",
+          "tomato",
+          "mayonnaise",
+          "spinach",
+          "paprika"
+        ]
+      },
+      "corpus-titled-barbecued-chicken": {
+        "example_ingredients": [
+          "bbq-sauce",
+          "chicken-breast",
+          "onion",
+          "mayonnaise",
+          "salt-table",
+          "white-sugar",
+          "spinach",
+          "lemon"
+        ]
+      },
+      "corpus-titled-barbecued-spareribs": {
+        "example_ingredients": [
+          "bbq-sauce",
+          "garlic",
+          "pork-loin",
+          "white-sugar",
+          "salt-table",
+          "preserved-lemon",
+          "tomato",
+          "spinach",
+          "garlic-powder",
+          "lemon"
+        ]
+      },
+      "corpus-titled-beef-enchiladas": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "white-bread",
+          "onion-red",
+          "cheddar",
+          "enchilada-sauce",
+          "hatch-chile",
+          "salt-table",
+          "onion-powder"
+        ]
+      },
+      "corpus-titled-beet-salad": {
+        "example_ingredients": [
+          "beet",
+          "vinaigrette-house",
+          "salt-table",
+          "onion",
+          "white-sugar",
+          "orange"
+        ]
+      },
+      "corpus-titled-blt-salad": {
+        "ingredient_categories": [
+          "Peppers & nightshades",
+          "Processed meat",
+          "Leafy greens",
+          "Bread & rolls",
+          "Salt & seasonings",
+          "Dressings & dips",
+          "Other vegetables"
+        ]
+      },
+      "corpus-titled-breakfast": {
+        "ingredient_categories": [
+          "Eggs",
+          "Milk",
+          "Processed meat",
+          "Salt & seasonings",
+          "Aged cheese",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Bread & rolls"
+        ],
+        "example_ingredients": [
+          "egg-whole",
+          "whole-milk",
+          "breakfast-sausage",
+          "salt-table",
+          "cheddar",
+          "onion",
+          "tomato",
+          "white-bread"
+        ]
+      },
+      "corpus-titled-brisket": {
+        "example_ingredients": [
+          "beef-brisket",
+          "onion",
+          "salt-table",
+          "tomato"
+        ]
+      },
+      "corpus-titled-broccoli-and-cauliflower-salad": {
+        "ingredient_categories": [
+          "Cruciferous vegetables",
+          "Other vegetables",
+          "Dressings & dips",
+          "Sugar & sweeteners",
+          "Processed meat"
+        ]
+      },
+      "corpus-titled-broccoli-casserole": {
+        "ingredient_categories": [
+          "Cruciferous vegetables",
+          "Other vegetables",
+          "Mushrooms",
+          "Aged cheese",
+          "Eggs",
+          "Refined grains",
+          "Dressings & dips",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-broccoli-cauliflower-salad": {
+        "ingredient_categories": [
+          "Cruciferous vegetables",
+          "Other vegetables",
+          "Sugar & sweeteners",
+          "Dressings & dips",
+          "Processed meat",
+          "Aged cheese"
+        ]
+      },
+      "corpus-titled-broccoli-salad": {
+        "ingredient_categories": [
+          "Cruciferous vegetables",
+          "Other vegetables",
+          "Processed meat",
+          "Dressings & dips",
+          "Sugar & sweeteners",
+          "Dried fruits"
+        ]
+      },
+      "corpus-titled-broccoli-souffle": {
+        "ingredient_categories": [
+          "Eggs",
+          "Cruciferous vegetables",
+          "Aged cheese",
+          "Other vegetables",
+          "Dressings & dips",
+          "Salt & seasonings",
+          "Flours",
+          "Mushrooms",
+          "Cream & butter"
+        ]
+      },
+      "corpus-titled-brunswick-stew": {
+        "example_ingredients": [
+          "tomato",
+          "corn",
+          "onion",
+          "chicken-breast",
+          "pulled-pork",
+          "bbq-sauce",
+          "salt-table",
+          "lima-beans"
+        ]
+      },
+      "corpus-titled-bubble-bread": {
+        "example_ingredients": [
+          "brown-sugar",
+          "cinnamon-ground",
+          "pizza-dough",
+          "butter",
+          "margarine-stick"
+        ]
+      },
+      "corpus-titled-buffalo-chicken-dip": {
+        "example_ingredients": [
+          "chicken-wing",
+          "cream-cheese",
+          "blue-cheese",
+          "blue-cheese-dressing",
+          "ranch-dressing",
+          "hot-sauce-louisiana"
+        ]
+      },
+      "corpus-titled-burgers": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "garlic",
+          "tomato",
+          "salt-table",
+          "bread-crumbs",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-butterscotch-cake": {
+        "example_ingredients": [
+          "caramel-soft",
+          "egg-whole",
+          "pudding-mix-butterscotch",
+          "cake-mix-yellow",
+          "olive-oil",
+          "white-sugar",
+          "almond"
+        ]
+      },
+      "corpus-titled-cabbage-rolls": {
+        "example_ingredients": [
+          "onion",
+          "ground-beef-80-20",
+          "cabbage-red",
+          "tomato-sauce-canned",
+          "white-rice",
+          "salt-table",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-calzone": {
+        "example_ingredients": [
+          "ricotta",
+          "sausage",
+          "onion",
+          "bell-pepper-green",
+          "ricotta-salata",
+          "parsley",
+          "pizza-dough",
+          "all-purpose-flour",
+          "salt-table",
+          "olive-oil",
+          "baking-powder",
+          "egg-whole",
+          "green-hot-sauce"
+        ]
+      },
+      "corpus-titled-caramel-apple-salad": {
+        "example_ingredients": [
+          "apple",
+          "peanut",
+          "rose-apple",
+          "caramel-soft",
+          "caramel-sauce",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-cauliflower-and-broccoli-salad": {
+        "ingredient_categories": [
+          "Cruciferous vegetables",
+          "Other vegetables",
+          "Sugar & sweeteners",
+          "Dressings & dips",
+          "Salt & seasonings",
+          "Fermented dairy"
+        ]
+      },
+      "corpus-titled-cauliflower-au-gratin": {
+        "example_ingredients": [
+          "cauliflower",
+          "cheddar",
+          "butter",
+          "salt-table",
+          "onion",
+          "whole-milk",
+          "all-purpose-flour"
+        ]
+      },
+      "corpus-titled-cauliflower-salad": {
+        "ingredient_categories": [
+          "Cruciferous vegetables",
+          "Other vegetables",
+          "Processed meat",
+          "Aged cheese",
+          "Sugar & sweeteners",
+          "Leafy greens",
+          "Dressings & dips"
+        ]
+      },
+      "corpus-titled-cavatini": {
+        "example_ingredients": [
+          "fresh-mozzarella",
+          "italian-sausage",
+          "onion",
+          "marinara-sauce",
+          "tomato",
+          "ground-beef-80-20",
+          "rotini",
+          "mushroom-white"
+        ]
+      },
+      "corpus-titled-champagne-punch": {
+        "ingredient_categories": [
+          "Alcoholic beverages",
+          "Citrus",
+          "Tropical fruits",
+          "Berries",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-titled-cheddar-cheese-soup": {
+        "example_ingredients": [
+          "onion",
+          "cheddar",
+          "all-purpose-flour",
+          "whole-milk",
+          "chicken-breast",
+          "potato-russet",
+          "tomato",
+          "salt-table",
+          "butter",
+          "spinach",
+          "chicken-broth",
+          "bouillon-cube-chicken"
+        ]
+      },
+      "corpus-titled-cheese-dip": {
+        "example_ingredients": [
+          "velveeta",
+          "tomato",
+          "garlic"
+        ]
+      },
+      "corpus-titled-cheese-enchiladas": {
+        "example_ingredients": [
+          "corn-muffin",
+          "cheddar",
+          "onion-red",
+          "tomato-sauce-canned",
+          "enchilada-sauce",
+          "chili-powder",
+          "red-pepper-flakes",
+          "olive-oil",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-cheese-ring": {
+        "ingredient_categories": [
+          "Aged cheese",
+          "Dressings & dips",
+          "Other vegetables",
+          "Nuts",
+          "Jams & preserves",
+          "Peppers & nightshades",
+          "Sauces"
+        ],
+        "example_ingredients": [
+          "cheddar",
+          "mayonnaise",
+          "garlic",
+          "almond",
+          "jam-strawberry",
+          "tomato",
+          "cocktail-sauce"
+        ]
+      },
+      "corpus-titled-cheese-rolls": {
+        "ingredient_categories": [
+          "Aged cheese",
+          "Other vegetables",
+          "Fresh cheese",
+          "Peppers & nightshades",
+          "Processed cheese",
+          "Refined grains"
+        ],
+        "example_ingredients": [
+          "cheddar",
+          "onion",
+          "cream-cheese",
+          "tomato",
+          "shredded-cheddar",
+          "white-tortilla"
+        ]
+      },
+      "corpus-titled-cheesy-chicken-enchiladas": {
+        "example_ingredients": [
+          "chicken-breast",
+          "enchilada-sauce",
+          "cheddar",
+          "garlic",
+          "tomato"
+        ]
+      },
+      "corpus-titled-chicken-and-sausage-gumbo": {
+        "example_ingredients": [
+          "celery",
+          "bell-pepper-green",
+          "andouille",
+          "chicken-breast",
+          "all-purpose-flour",
+          "vegetable-oil-blend",
+          "salt-table",
+          "thyme",
+          "creole-seasoning",
+          "white-rice",
+          "dried-thyme",
+          "garlic-powder"
+        ]
+      },
+      "corpus-titled-chicken-caesar-salad": {
+        "example_ingredients": [
+          "chicken-whole-roasted",
+          "parmesan",
+          "romaine-lettuce",
+          "croutons",
+          "garlic",
+          "olive-oil",
+          "caesar-dressing",
+          "tomato",
+          "lemon",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-chicken-divan": {
+        "ingredient_categories": [
+          "Poultry",
+          "Cruciferous vegetables",
+          "Aged cheese",
+          "Dressings & dips",
+          "Citrus",
+          "Bread & rolls",
+          "Cream & butter",
+          "Spice blends"
+        ]
+      },
+      "corpus-titled-chicken-enchilada-casserole": {
+        "example_ingredients": [
+          "chicken-breast",
+          "tomato",
+          "onion",
+          "cheddar",
+          "mushroom-white"
+        ]
+      },
+      "corpus-titled-chicken-enchilada-soup": {
+        "example_ingredients": [
+          "chicken-breast",
+          "tomato",
+          "green-beans",
+          "enchilada-sauce",
+          "chili-powder",
+          "corn",
+          "olive-oil",
+          "salt-table",
+          "chicken-broth"
+        ]
+      },
+      "corpus-titled-chicken-enchiladas": {
+        "example_ingredients": [
+          "chicken-breast",
+          "white-bread",
+          "hatch-chile",
+          "green-beans",
+          "cheddar",
+          "buttermilk",
+          "enchilada-sauce"
+        ]
+      },
+      "corpus-titled-chicken-fajitas": {
+        "example_ingredients": [
+          "garlic",
+          "chicken-breast",
+          "tomato",
+          "white-bread",
+          "vegetable-oil-blend",
+          "lemon",
+          "garlic-powder",
+          "salt-table",
+          "lemon-balm"
+        ]
+      },
+      "corpus-titled-chicken-pasta-salad": {
+        "ingredient_categories": [
+          "Poultry",
+          "Other vegetables",
+          "Refined grains",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Dressings & dips",
+          "Aged cheese"
+        ]
+      },
+      "corpus-titled-chicken-spectacular": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Poultry",
+          "Dressings & dips",
+          "Shellfish",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Refined grains",
+          "Whole grains"
+        ],
+        "example_ingredients": [
+          "green-beans",
+          "chicken-breast",
+          "mayonnaise",
+          "shrimp",
+          "tomato",
+          "salt-table",
+          "white-rice",
+          "wild-rice"
+        ]
+      },
+      "corpus-titled-chicken-tortilla-soup": {
+        "example_ingredients": [
+          "chicken-breast",
+          "garlic",
+          "tomato",
+          "garlic-powder",
+          "parsley",
+          "corn",
+          "vegetable-oil-blend",
+          "salt-table",
+          "corn-muffin",
+          "cheddar",
+          "tortilla-chip",
+          "chicken-broth"
+        ]
+      },
+      "corpus-titled-chicken-wings": {
+        "example_ingredients": [
+          "chicken-breast",
+          "bbq-sauce",
+          "honey",
+          "garlic",
+          "garlic-powder"
+        ]
+      },
+      "corpus-titled-chili-verde": {
+        "example_ingredients": [
+          "garlic",
+          "hatch-chile",
+          "bell-pepper-green",
+          "pork-shoulder",
+          "beef-chuck-roast",
+          "salt-table",
+          "parsley",
+          "black-pepper",
+          "chicken-breast"
+        ]
+      },
+      "corpus-titled-chimichangas": {
+        "example_ingredients": [
+          "white-bread",
+          "tomato",
+          "ground-beef-80-20",
+          "garlic-powder",
+          "vegetable-oil-blend",
+          "salt-table",
+          "cheddar",
+          "parsley",
+          "buttermilk"
+        ]
+      },
+      "corpus-titled-chinese-chicken-wings": {
+        "example_ingredients": [
+          "soy-sauce",
+          "chicken-breast",
+          "white-sugar",
+          "garlic",
+          "garlic-powder",
+          "vegetable-oil-blend"
+        ]
+      },
+      "corpus-titled-chip-dip": {
+        "example_ingredients": [
+          "onion",
+          "cream-cheese",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-chocolate-peanut-butter-balls": {
+        "example_ingredients": [
+          "powdered-sugar",
+          "dark-chocolate",
+          "peanut-butter",
+          "butter",
+          "margarine-stick",
+          "graham-crackers",
+          "peanut"
+        ]
+      },
+      "corpus-titled-chocolate-peanut-butter-cookies": {
+        "example_ingredients": [
+          "white-chocolate-chips",
+          "baking-chocolate-unsweetened",
+          "white-sugar",
+          "peanut-butter",
+          "egg-whole",
+          "vanilla-extract",
+          "all-purpose-flour",
+          "butter",
+          "baking-soda",
+          "salt-table",
+          "peanut"
+        ]
+      },
+      "corpus-titled-christmas-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "cherry-sour",
+          "lemon",
+          "red-currant",
+          "almond",
+          "cream-cheese"
+        ]
+      },
+      "corpus-titled-cobbler": {
+        "example_ingredients": [
+          "white-sugar",
+          "all-purpose-flour",
+          "whole-milk",
+          "butter",
+          "baking-powder",
+          "margarine-stick"
+        ]
+      },
+      "corpus-titled-cole-slaw": {
+        "ingredient_categories": [
+          "Leafy greens",
+          "Sugar & sweeteners",
+          "Dressings & dips",
+          "Salt & seasonings",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Starchy vegetables"
+        ]
+      },
+      "corpus-titled-company-casserole": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Red meat",
+          "Fermented dairy",
+          "Fresh cheese",
+          "Salt & seasonings",
+          "Cream & butter",
+          "Aged cheese",
+          "Refined grains"
+        ],
+        "example_ingredients": [
+          "onion",
+          "tomato-sauce-canned",
+          "ground-beef-80-20",
+          "buttermilk",
+          "cream-cheese",
+          "salt-table",
+          "sour-cream",
+          "cheddar",
+          "egg-noodle"
+        ]
+      },
+      "corpus-titled-congealed-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "cream-cheese",
+          "lime",
+          "almond",
+          "whole-milk"
+        ]
+      },
+      "corpus-titled-corn-salad": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Starchy vegetables",
+          "Dressings & dips",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-cornbread-salad": {
+        "ingredient_categories": [
+          "Peppers & nightshades",
+          "Other vegetables",
+          "Dressings & dips",
+          "Processed meat",
+          "Bread & rolls",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-corned-beef-salad": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Processed meat",
+          "Citrus",
+          "Eggs",
+          "Dressings & dips",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-crab-casserole": {
+        "example_ingredients": [
+          "crab",
+          "onion",
+          "salt-table",
+          "tomato",
+          "bread-crumbs",
+          "egg-whole",
+          "whole-milk",
+          "mayonnaise",
+          "butter",
+          "cheddar"
+        ]
+      },
+      "corpus-titled-crab-dip": {
+        "example_ingredients": [
+          "crab",
+          "cream-cheese",
+          "onion",
+          "mayonnaise",
+          "lemon"
+        ]
+      },
+      "corpus-titled-crab-puffs": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Dressings & dips",
+          "Aged cheese",
+          "Cream & butter",
+          "Eggs",
+          "Bread & rolls"
+        ]
+      },
+      "corpus-titled-crab-quiche": {
+        "ingredient_categories": [
+          "Eggs",
+          "Shellfish",
+          "Aged cheese",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Milk",
+          "Flours",
+          "Baked snacks & pastries",
+          "Dressings & dips",
+          "Cream & butter",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-crab-spread": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Fresh cheese",
+          "Other vegetables",
+          "Sauces",
+          "Dressings & dips",
+          "Citrus"
+        ]
+      },
+      "corpus-titled-crab-stuffed-mushrooms": {
+        "ingredient_categories": [
+          "Mushrooms",
+          "Shellfish",
+          "Other vegetables",
+          "Bread & rolls",
+          "Aged cheese",
+          "Cream & butter",
+          "Dressings & dips",
+          "Fresh herbs",
+          "Citrus",
+          "Eggs",
+          "Salt & seasonings",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-crabmeat-dip": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Fresh cheese",
+          "Other vegetables",
+          "Sauces",
+          "Dressings & dips",
+          "Citrus"
+        ]
+      },
+      "corpus-titled-cracker-jacks": {
+        "example_ingredients": [
+          "brown-sugar",
+          "baking-powder",
+          "butter",
+          "salt-table",
+          "margarine-stick",
+          "corn",
+          "popcorn",
+          "caramel-soft",
+          "peanut"
+        ]
+      },
+      "corpus-titled-creamy-banana-pudding": {
+        "example_ingredients": [
+          "condensed-milk-sweetened",
+          "vanilla-wafer",
+          "whipping-cream",
+          "banana"
+        ]
+      },
+      "corpus-titled-creamy-chicken-enchiladas": {
+        "example_ingredients": [
+          "chicken-breast",
+          "white-bread",
+          "hatch-chile",
+          "cream-cheese",
+          "cheddar",
+          "green-beans",
+          "enchilada-sauce",
+          "buttermilk",
+          "sour-cream",
+          "black-pepper",
+          "whole-milk",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-creamy-coleslaw": {
+        "ingredient_categories": [
+          "Leafy greens",
+          "Sugar & sweeteners",
+          "Salt & seasonings",
+          "Dressings & dips",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Starchy vegetables",
+          "Fermented dairy",
+          "Citrus"
+        ]
+      },
+      "corpus-titled-creamy-potato-salad": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Other vegetables",
+          "Eggs",
+          "Salt & seasonings",
+          "Sauces",
+          "Dressings & dips",
+          "Peppers & nightshades",
+          "Sugar & sweeteners",
+          "Pickled vegetables"
+        ]
+      },
+      "corpus-titled-crispy-baked-chicken": {
+        "ingredient_categories": [
+          "Poultry",
+          "Peppers & nightshades",
+          "Milk",
+          "Salt & seasonings",
+          "Fresh herbs",
+          "Ground spices",
+          "Flours"
+        ],
+        "example_ingredients": [
+          "chicken-breast",
+          "tomato",
+          "whole-milk",
+          "salt-table",
+          "parsley",
+          "garlic-powder",
+          "chili-powder",
+          "all-purpose-flour"
+        ]
+      },
+      "corpus-titled-crunchy-pea-salad": {
+        "example_ingredients": [
+          "celery",
+          "split-peas",
+          "peanut",
+          "lassi-sweet",
+          "cauliflower",
+          "ranch-dressing",
+          "bacon"
+        ]
+      },
+      "corpus-titled-cucumber-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Fresh cheese",
+          "Salt & seasonings",
+          "Dressings & dips",
+          "Fermented dairy"
+        ]
+      },
+      "corpus-titled-cucumber-sandwiches": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Fresh cheese",
+          "Bread & rolls",
+          "Dressings & dips",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-deer-jerky": {
+        "ingredient_categories": [
+          "Sauces",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Ground spices",
+          "Red meat",
+          "Other vegetables",
+          "Sugar & sweeteners"
+        ],
+        "example_ingredients": [
+          "liquid-smoke",
+          "worcestershire",
+          "salt-table",
+          "garlic-powder",
+          "onion-powder",
+          "venison",
+          "garlic",
+          "brown-sugar"
+        ]
+      },
+      "corpus-titled-dessert-pizza": {
+        "example_ingredients": [
+          "white-sugar",
+          "cream-cheese",
+          "strawberry",
+          "pizza-dough"
+        ]
+      },
+      "corpus-titled-deviled-eggs": {
+        "ingredient_categories": [
+          "Eggs",
+          "Sauces",
+          "Salt & seasonings",
+          "Ground spices",
+          "Peppers & nightshades",
+          "Dressings & dips",
+          "Pickled vegetables"
+        ]
+      },
+      "corpus-titled-dirt": {
+        "ingredient_categories": [
+          "Fresh cheese",
+          "Milk",
+          "Sugar & sweeteners",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-dirt-cake": {
+        "ingredient_categories": [
+          "Fresh cheese",
+          "Milk",
+          "Sugar & sweeteners",
+          "Cream & butter",
+          "Margarine & shortening",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-dirt-dessert": {
+        "ingredient_categories": [
+          "Milk",
+          "Fresh cheese",
+          "Sugar & sweeteners",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-dirt-pudding": {
+        "example_ingredients": [
+          "cream-cheese",
+          "whole-milk",
+          "powdered-sugar",
+          "butter",
+          "margarine-stick",
+          "oreo",
+          "gummy-bear"
+        ]
+      },
+      "corpus-titled-double-layer-pumpkin-pie": {
+        "example_ingredients": [
+          "cream-cheese",
+          "pumpkin",
+          "cinnamon-ground",
+          "white-sugar",
+          "whole-milk",
+          "cinnamon-stick",
+          "pie-crust",
+          "graham-cracker-crust"
+        ]
+      },
+      "corpus-titled-dump-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "cherry-sour",
+          "whole-milk",
+          "mandarin",
+          "cream-cheese"
+        ]
+      },
+      "corpus-titled-enchilada-casserole": {
+        "example_ingredients": [
+          "onion",
+          "ground-beef-80-20",
+          "cheddar",
+          "white-bread",
+          "enchilada-sauce",
+          "tomato",
+          "chicken-breast",
+          "mushroom-white"
+        ]
+      },
+      "corpus-titled-enchilada-pie": {
+        "example_ingredients": [
+          "onion",
+          "ground-beef-80-20",
+          "cheddar",
+          "tomato",
+          "enchilada-sauce",
+          "onion-powder",
+          "salt-table",
+          "chicken-breast",
+          "olives-green"
+        ]
+      },
+      "corpus-titled-enchiladas": {
+        "example_ingredients": [
+          "garlic",
+          "corn-muffin",
+          "cheddar",
+          "tomato-paste",
+          "ground-beef-80-20",
+          "enchilada-sauce",
+          "chili-powder"
+        ]
+      },
+      "corpus-titled-english-trifle": {
+        "example_ingredients": [
+          "strawberry",
+          "whipped-topping-frozen",
+          "cake-mix-yellow",
+          "butter",
+          "sherry-dry",
+          "almond"
+        ]
+      },
+      "corpus-titled-fajitas": {
+        "example_ingredients": [
+          "onion",
+          "bell-pepper-green",
+          "white-bread",
+          "beef-flank-steak",
+          "beef-skirt-steak",
+          "olive-oil",
+          "onion-powder",
+          "lemon",
+          "salt-table",
+          "parsley",
+          "chicken-breast",
+          "buttermilk"
+        ]
+      },
+      "corpus-titled-finger-jello": {
+        "example_ingredients": [
+          "white-sugar"
+        ]
+      },
+      "corpus-titled-fish-tacos": {
+        "ingredient_categories": [
+          "Bread & rolls",
+          "Other vegetables",
+          "Oils",
+          "Leafy greens",
+          "Citrus",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Fresh herbs",
+          "White fish",
+          "Sauces",
+          "Ground spices",
+          "Dressings & dips",
+          "Fermented dairy"
+        ]
+      },
+      "corpus-titled-five-cup-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "coconut-shredded",
+          "marshmallow",
+          "mandarin",
+          "buttermilk"
+        ]
+      },
+      "corpus-titled-french-dip-sandwiches": {
+        "example_ingredients": [
+          "beef-chuck-roast",
+          "onion",
+          "french-bread",
+          "parsley",
+          "tomato",
+          "dried-oregano"
+        ]
+      },
+      "corpus-titled-fresh-broccoli-salad": {
+        "ingredient_categories": [
+          "Cruciferous vegetables",
+          "Other vegetables",
+          "Processed meat",
+          "Dressings & dips",
+          "Sugar & sweeteners",
+          "Dried fruits"
+        ]
+      },
+      "corpus-titled-friendship-cake": {
+        "example_ingredients": [
+          "egg-whole",
+          "white-sugar",
+          "olive-oil",
+          "dragon-fruit",
+          "apple",
+          "cake-mix-white",
+          "pudding-mix-vanilla",
+          "almond"
+        ]
+      },
+      "corpus-titled-frog-eye-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "mandarin",
+          "white-sugar",
+          "marshmallow",
+          "egg-whole",
+          "salt-table",
+          "white-pasta",
+          "olive-oil"
+        ]
+      },
+      "corpus-titled-frogmore-stew": {
+        "example_ingredients": [
+          "corn",
+          "shrimp",
+          "sausage",
+          "old-bay",
+          "onion-red",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-frozen-fruit-salad": {
+        "example_ingredients": [
+          "dragon-fruit",
+          "apple",
+          "white-sugar",
+          "lemon",
+          "cream-cheese",
+          "almond",
+          "butter"
+        ]
+      },
+      "corpus-titled-frozen-peanut-butter-pie": {
+        "example_ingredients": [
+          "cream-cheese",
+          "white-sugar",
+          "peanut-butter",
+          "whole-milk",
+          "pie-crust",
+          "oreo",
+          "peanut"
+        ]
+      },
+      "corpus-titled-fruit-cocktail-cake": {
+        "example_ingredients": [
+          "brown-sugar",
+          "egg-whole",
+          "cake-flour",
+          "baking-soda",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-fruit-dessert": {
+        "example_ingredients": [
+          "dragon-fruit",
+          "apple",
+          "lemon",
+          "white-sugar"
+        ]
+      },
+      "corpus-titled-fruit-salad": {
+        "example_ingredients": [
+          "dragon-fruit",
+          "apple",
+          "mandarin",
+          "marshmallow"
+        ]
+      },
+      "corpus-titled-glazed-fruit-salad": {
+        "example_ingredients": [
+          "dragon-fruit",
+          "mandarin",
+          "peach"
+        ]
+      },
+      "corpus-titled-granola-bars": {
+        "example_ingredients": [
+          "granola",
+          "brown-sugar",
+          "raisin",
+          "coconut-cream",
+          "salt-table",
+          "butter",
+          "egusi-seeds",
+          "cinnamon-ground",
+          "dragon-fruit",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-green-bean-bake": {
+        "example_ingredients": [
+          "green-beans",
+          "whole-milk",
+          "mushroom-white",
+          "tomato"
+        ]
+      },
+      "corpus-titled-grilled-chicken": {
+        "example_ingredients": [
+          "chicken-breast",
+          "salt-table",
+          "preserved-lemon",
+          "garlic",
+          "lemon"
+        ]
+      },
+      "corpus-titled-grilled-salmon": {
+        "example_ingredients": [
+          "salmon",
+          "orange",
+          "olive-oil",
+          "garlic",
+          "salt-table",
+          "tomato",
+          "lemon-balm"
+        ]
+      },
+      "corpus-titled-grilled-shrimp": {
+        "example_ingredients": [
+          "shrimp",
+          "garlic",
+          "lemon",
+          "olive-oil",
+          "salt-table",
+          "tomato",
+          "butter",
+          "lemon-balm"
+        ]
+      },
+      "corpus-titled-ham-ball": {
+        "ingredient_categories": [
+          "Fresh cheese",
+          "Processed meat",
+          "Other vegetables",
+          "Sauces",
+          "Dressings & dips",
+          "Fresh herbs",
+          "Leafy greens",
+          "Nuts"
+        ]
+      },
+      "corpus-titled-hamburger-dip": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "tomato",
+          "velveeta",
+          "onion"
+        ]
+      },
+      "corpus-titled-hamburger-quiche": {
+        "ingredient_categories": [
+          "Red meat",
+          "Eggs",
+          "Aged cheese",
+          "Other vegetables",
+          "Milk",
+          "Dressings & dips",
+          "Refined grains",
+          "Peppers & nightshades",
+          "Baked snacks & pastries",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-hamburgers": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "onion",
+          "salt-table",
+          "tomato",
+          "burger-bun",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-harvey-wallbanger-cake": {
+        "example_ingredients": [
+          "vodka",
+          "orange",
+          "egg-whole",
+          "olive-oil",
+          "cake-mix-yellow",
+          "pudding-mix-vanilla"
+        ]
+      },
+      "corpus-titled-hawaiian-cake": {
+        "example_ingredients": [
+          "pineapple",
+          "coconut-shredded",
+          "cake-mix-yellow",
+          "whipped-topping-frozen",
+          "whole-milk",
+          "egg-whole",
+          "cream-cheese",
+          "white-sugar"
+        ]
+      },
+      "corpus-titled-hawaiian-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "coconut-shredded",
+          "mandarin",
+          "marshmallow",
+          "cherry-sour",
+          "buttermilk"
+        ]
+      },
+      "corpus-titled-hawaiian-wedding-cake": {
+        "example_ingredients": [
+          "pineapple",
+          "coconut-shredded",
+          "cream-cheese",
+          "cake-mix-angel-food",
+          "cake-mix-yellow",
+          "whole-milk",
+          "white-sugar",
+          "egg-whole",
+          "baking-powder",
+          "cake-flour"
+        ]
+      },
+      "corpus-titled-heavenly-hash": {
+        "example_ingredients": [
+          "marshmallow",
+          "pineapple",
+          "apple",
+          "almond",
+          "whipping-cream"
+        ]
+      },
+      "corpus-titled-heavenly-salad": {
+        "example_ingredients": [
+          "dragon-fruit",
+          "mandarin",
+          "cream-cheese",
+          "butter",
+          "cherry"
+        ]
+      },
+      "corpus-titled-holiday-salad": {
+        "example_ingredients": [
+          "dragon-fruit",
+          "mandarin",
+          "cherry-sour",
+          "almond",
+          "strawberry"
+        ]
+      },
+      "corpus-titled-hot-cheese-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Processed cheese",
+          "Aged cheese",
+          "Dressings & dips"
+        ]
+      },
+      "corpus-titled-hot-potato-salad": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Other vegetables",
+          "Processed meat",
+          "Salt & seasonings",
+          "Dressings & dips",
+          "Peppers & nightshades",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-titled-hot-wings": {
+        "example_ingredients": [
+          "chicken-breast",
+          "hot-sauce-louisiana",
+          "butter",
+          "tomato",
+          "celery"
+        ]
+      },
+      "corpus-titled-ice-cream-cake": {
+        "example_ingredients": [
+          "butter"
+        ]
+      },
+      "corpus-titled-icebox-fruit-cake": {
+        "example_ingredients": [
+          "graham-crackers",
+          "raisin",
+          "condensed-milk-sweetened",
+          "apple",
+          "coconut-cream",
+          "dragon-fruit"
+        ]
+      },
+      "corpus-titled-impossible-quiche": {
+        "ingredient_categories": [
+          "Eggs",
+          "Milk",
+          "Aged cheese",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Processed meat",
+          "Other vegetables",
+          "Prepared mixes"
+        ],
+        "example_ingredients": [
+          "egg-whole",
+          "whole-milk",
+          "swiss",
+          "salt-table",
+          "ham",
+          "onion",
+          "baking-mix"
+        ]
+      },
+      "corpus-titled-italian-beef": {
+        "ingredient_categories": [
+          "Red meat",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Fresh herbs",
+          "Salt & seasonings",
+          "Bread & rolls"
+        ],
+        "example_ingredients": [
+          "beef-chuck-roast",
+          "onion",
+          "tomato",
+          "oregano-fresh",
+          "salt-table",
+          "hoagie-roll"
+        ]
+      },
+      "corpus-titled-italian-casserole": {
+        "example_ingredients": [
+          "garlic",
+          "tomato-sauce-canned",
+          "bell-pepper-green",
+          "ground-beef-80-20",
+          "ricotta",
+          "ricotta-salata",
+          "salt-table",
+          "oregano-fresh",
+          "marinara-sauce",
+          "lasagna-noodle"
+        ]
+      },
+      "corpus-titled-italian-spaghetti": {
+        "example_ingredients": [
+          "tomato-paste",
+          "bell-pepper-red",
+          "garlic",
+          "ground-beef-80-20",
+          "salt-table",
+          "oregano-fresh",
+          "white-sugar",
+          "marinara-sauce",
+          "parmesan",
+          "spaghetti"
+        ]
+      },
+      "corpus-titled-jello-dessert": {
+        "example_ingredients": [
+          "dragon-fruit",
+          "cream-cheese",
+          "strawberry"
+        ]
+      },
+      "corpus-titled-jello-pie": {
+        "example_ingredients": [
+          "white-sugar",
+          "pie-crust",
+          "graham-cracker-crust",
+          "whole-milk",
+          "pineapple"
+        ]
+      },
+      "corpus-titled-jello-punch": {
+        "example_ingredients": [
+          "pineapple-juice",
+          "pineapple",
+          "lemon",
+          "white-sugar",
+          "ginger-ale"
+        ]
+      },
+      "corpus-titled-jello-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "cottage-cheese",
+          "orange",
+          "marshmallow"
+        ]
+      },
+      "corpus-titled-lasagna-casserole": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "garlic",
+          "cottage-cheese",
+          "tomato",
+          "parmesan",
+          "lasagna-noodle",
+          "salt-table",
+          "parsley",
+          "marinara-sauce",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-lasagna-roll-ups": {
+        "example_ingredients": [
+          "ricotta",
+          "lasagna-noodle",
+          "parmesan",
+          "egg-whole",
+          "marinara-sauce",
+          "salt-table",
+          "green-beans",
+          "salad-burnet",
+          "tomato"
+        ]
+      },
+      "corpus-titled-layered-bean-dip": {
+        "example_ingredients": [
+          "refried-beans",
+          "cheddar",
+          "buttermilk",
+          "jalapeno",
+          "salsa-roja",
+          "olives-green",
+          "lemon",
+          "butter-lettuce"
+        ]
+      },
+      "corpus-titled-lazy-lasagna": {
+        "example_ingredients": [
+          "ricotta",
+          "ground-beef-80-20",
+          "parmesan",
+          "marinara-sauce",
+          "lasagna-noodle",
+          "egg-whole",
+          "tomato-sauce-canned"
+        ]
+      },
+      "corpus-titled-lemon-jello-salad": {
+        "example_ingredients": [
+          "lemon",
+          "pineapple",
+          "white-sugar",
+          "cottage-cheese",
+          "butter"
+        ]
+      },
+      "corpus-titled-lime-congealed-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "lime",
+          "cottage-cheese",
+          "almond"
+        ]
+      },
+      "corpus-titled-lime-jello-salad": {
+        "example_ingredients": [
+          "lime",
+          "pineapple",
+          "cottage-cheese",
+          "almond",
+          "butter"
+        ]
+      },
+      "corpus-titled-lime-salad": {
+        "example_ingredients": [
+          "lime",
+          "pineapple",
+          "cottage-cheese",
+          "almond",
+          "butter"
+        ]
+      },
+      "corpus-titled-macaroni-and-cheese-casserole": {
+        "ingredient_categories": [
+          "Refined grains",
+          "Aged cheese",
+          "Peppers & nightshades",
+          "Other vegetables",
+          "Milk",
+          "Mushrooms",
+          "Salt & seasonings",
+          "Cream & butter",
+          "Dressings & dips"
+        ]
+      },
+      "corpus-titled-macaroni-casserole": {
+        "ingredient_categories": [
+          "Refined grains",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Aged cheese",
+          "Mushrooms",
+          "Dressings & dips",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-macaroni-salad": {
+        "ingredient_categories": [
+          "Refined grains",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Dressings & dips",
+          "Eggs",
+          "Sugar & sweeteners",
+          "Pickled vegetables"
+        ]
+      },
+      "corpus-titled-manicotti": {
+        "example_ingredients": [
+          "ricotta",
+          "parmesan",
+          "parsley",
+          "egg-whole",
+          "salt-table",
+          "tomato-sauce-canned",
+          "ground-beef-80-20",
+          "marinara-sauce",
+          "garlic",
+          "white-pasta"
+        ]
+      },
+      "corpus-titled-marinated-carrots": {
+        "example_ingredients": [
+          "tomato",
+          "carrot",
+          "onion",
+          "mayonnaise",
+          "white-sugar",
+          "olive-oil",
+          "spinach",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-marzetti": {
+        "ingredient_categories": [
+          "Peppers & nightshades",
+          "Other vegetables",
+          "Red meat",
+          "Aged cheese",
+          "Mushrooms",
+          "Salt & seasonings",
+          "Sauces",
+          "Eggs",
+          "Refined grains"
+        ],
+        "example_ingredients": [
+          "tomato-sauce-canned",
+          "celery",
+          "ground-beef-80-20",
+          "cheddar",
+          "mushroom-white",
+          "salt-table",
+          "marinara-sauce",
+          "egg-whole",
+          "white-pasta"
+        ]
+      },
+      "corpus-titled-mexican-cheese-dip": {
+        "example_ingredients": [
+          "tomato",
+          "velveeta",
+          "onion"
+        ]
+      },
+      "corpus-titled-mexican-chicken-casserole": {
+        "example_ingredients": [
+          "chicken-breast",
+          "tomato",
+          "cheddar",
+          "onion",
+          "mushroom-white",
+          "tortilla-chip"
+        ]
+      },
+      "corpus-titled-mexican-meat-loaf": {
+        "example_ingredients": [
+          "bell-pepper-green",
+          "tomato-sauce-canned",
+          "ground-beef-80-20",
+          "garlic",
+          "worcestershire",
+          "salsa-verde-mexican",
+          "cheddar",
+          "egg-whole",
+          "chicken-breast",
+          "tortilla-chip",
+          "mushroom-white",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-mostaccioli": {
+        "example_ingredients": [
+          "penne",
+          "ground-beef-80-20",
+          "tomato-sauce-canned",
+          "garlic",
+          "romano-cheese",
+          "salt-table",
+          "ricotta",
+          "marinara-sauce",
+          "parsley"
+        ]
+      },
+      "corpus-titled-nacho-dip": {
+        "example_ingredients": [
+          "green-beans",
+          "tomato",
+          "cheddar",
+          "ground-beef-80-20",
+          "queso-fresco",
+          "shredded-cheddar",
+          "buttermilk"
+        ]
+      },
+      "corpus-titled-no-bake-fruit-cake": {
+        "example_ingredients": [
+          "graham-crackers",
+          "raisin",
+          "almond",
+          "apple",
+          "condensed-milk-sweetened",
+          "dragon-fruit"
+        ]
+      },
+      "corpus-titled-no-bake-peanut-butter-cookies": {
+        "example_ingredients": [
+          "white-sugar",
+          "peanut-butter",
+          "whole-milk",
+          "oats-rolled",
+          "peanut"
+        ]
+      },
+      "corpus-titled-o-henry-bars": {
+        "example_ingredients": [
+          "brown-sugar",
+          "peanut-butter-cup",
+          "chocolate-bar-milk",
+          "brown-rice",
+          "peanut-butter",
+          "margarine-stick",
+          "peanut",
+          "butter"
+        ]
+      },
+      "corpus-titled-orange-julius": {
+        "example_ingredients": [
+          "orange",
+          "orange-juice",
+          "whole-milk",
+          "white-sugar",
+          "vanilla-extract"
+        ]
+      },
+      "corpus-titled-oreo-cake": {
+        "ingredient_categories": [
+          "Cream & butter",
+          "Sugar & sweeteners",
+          "Fresh cheese",
+          "Milk",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-oreo-cookie-cake": {
+        "ingredient_categories": [
+          "Fresh cheese",
+          "Sugar & sweeteners",
+          "Margarine & shortening",
+          "Cream & butter",
+          "Milk",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-oreo-cookie-dessert": {
+        "ingredient_categories": [
+          "Cream & butter",
+          "Fresh cheese",
+          "Sugar & sweeteners",
+          "Milk",
+          "Margarine & shortening",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-oreo-delight": {
+        "ingredient_categories": [
+          "Cream & butter",
+          "Fresh cheese",
+          "Milk",
+          "Sugar & sweeteners",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-oreo-pie": {
+        "ingredient_categories": [
+          "Cream & butter",
+          "Milk",
+          "Sugar & sweeteners",
+          "Fresh cheese",
+          "Baked snacks & pastries"
+        ]
+      },
+      "corpus-titled-oriental-chicken-salad": {
+        "example_ingredients": [
+          "chicken-breast",
+          "onion",
+          "almond",
+          "sesame-oil",
+          "white-sugar",
+          "cabbage-red",
+          "ranch-dressing",
+          "udon-noodles",
+          "soy-sauce",
+          "sesame-seed",
+          "tomato",
+          "shrimp",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-oysters-rockefeller": {
+        "example_ingredients": [
+          "oysters",
+          "garlic",
+          "half-and-half",
+          "parsley",
+          "spinach",
+          "salt-table",
+          "white-bread",
+          "gruyere",
+          "absinthe",
+          "lemon",
+          "tomato"
+        ]
+      },
+      "corpus-titled-party-salad": {
+        "example_ingredients": [
+          "dragon-fruit",
+          "marshmallow",
+          "almond",
+          "apple",
+          "cream-cheese",
+          "mandarin",
+          "whole-milk",
+          "heavy-cream"
+        ]
+      },
+      "corpus-titled-pavlova": {
+        "ingredient_categories": [
+          "Sugar & sweeteners",
+          "Eggs",
+          "Extracts & essences",
+          "Cream & butter",
+          "Berries",
+          "Salt & seasonings"
+        ],
+        "example_ingredients": [
+          "white-sugar",
+          "egg-whole",
+          "whipping-cream",
+          "strawberry",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-peaches-and-cream": {
+        "example_ingredients": [
+          "cherry-sour",
+          "powdered-sugar",
+          "cream-cheese",
+          "egg-whole",
+          "cake-flour",
+          "whole-milk",
+          "whipping-cream",
+          "sour-cream",
+          "cornstarch",
+          "paprika"
+        ]
+      },
+      "corpus-titled-peaches-and-cream-pie": {
+        "example_ingredients": [
+          "apple",
+          "white-sugar",
+          "cake-flour",
+          "butter",
+          "whole-milk",
+          "salt-table",
+          "egg-whole",
+          "cream-cheese",
+          "cinnamon-ground",
+          "baking-powder"
+        ]
+      },
+      "corpus-titled-peanut-butter-chocolate-chip-cookies": {
+        "example_ingredients": [
+          "egg-whole",
+          "chocolate-chips-dark",
+          "baking-chocolate-unsweetened",
+          "brown-sugar",
+          "baking-soda",
+          "all-purpose-flour",
+          "peanut-butter",
+          "vanilla-extract",
+          "salt-table",
+          "butter",
+          "margarine-stick",
+          "peanut"
+        ]
+      },
+      "corpus-titled-peanut-butter-cream-pie": {
+        "example_ingredients": [
+          "powdered-sugar",
+          "whole-milk",
+          "peanut-butter",
+          "cream-cheese",
+          "pie-crust",
+          "butter",
+          "vanilla-extract",
+          "egg-whole",
+          "peanut"
+        ]
+      },
+      "corpus-titled-peanut-butter-kisses": {
+        "example_ingredients": [
+          "white-sugar",
+          "peanut-butter",
+          "egg-whole",
+          "milk-chocolate",
+          "skim-milk",
+          "baking-powder",
+          "all-purpose-flour",
+          "salt-table",
+          "peanut"
+        ]
+      },
+      "corpus-titled-peanut-clusters": {
+        "example_ingredients": [
+          "chocolate-chips-dark",
+          "peanut"
+        ]
+      },
+      "corpus-titled-peanut-patties": {
+        "example_ingredients": [
+          "corn-syrup",
+          "baking-powder",
+          "whipping-cream",
+          "whole-milk",
+          "salt-table",
+          "margarine-stick",
+          "peanut"
+        ]
+      },
+      "corpus-titled-pepperoni-pizza-dip": {
+        "example_ingredients": [
+          "cream-cheese",
+          "pepperoni",
+          "bell-pepper-green",
+          "bell-pepper-red",
+          "buttermilk",
+          "marinara-sauce",
+          "oregano-fresh",
+          "garlic",
+          "garlic-powder",
+          "red-pepper-flakes",
+          "pizza-dough"
+        ]
+      },
+      "corpus-titled-pimiento-cheese": {
+        "example_ingredients": [
+          "bell-pepper-red",
+          "mayonnaise",
+          "cheddar",
+          "onion",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-pineapple-cream-pie": {
+        "example_ingredients": [
+          "pineapple",
+          "whole-milk",
+          "white-sugar",
+          "pie-crust",
+          "graham-cracker-crust",
+          "egg-whole",
+          "buttermilk",
+          "butter",
+          "lemon"
+        ]
+      },
+      "corpus-titled-pineapple-dessert": {
+        "example_ingredients": [
+          "pineapple",
+          "white-sugar",
+          "butter",
+          "graham-cracker-crust",
+          "graham-cracker-crumb",
+          "whole-milk"
+        ]
+      },
+      "corpus-titled-pineapple-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "white-sugar",
+          "marshmallow",
+          "lemon",
+          "butter",
+          "cream-cheese"
+        ]
+      },
+      "corpus-titled-pink-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "apple",
+          "whole-milk",
+          "cottage-cheese",
+          "almond",
+          "strawberry"
+        ]
+      },
+      "corpus-titled-pink-stuff": {
+        "example_ingredients": [
+          "pineapple",
+          "cherry-sour",
+          "condensed-milk-sweetened",
+          "marshmallow",
+          "almond"
+        ]
+      },
+      "corpus-titled-pistachio-pudding": {
+        "example_ingredients": [
+          "pistachio",
+          "pineapple",
+          "marshmallow"
+        ]
+      },
+      "corpus-titled-pistachio-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "pistachio",
+          "marshmallow"
+        ]
+      },
+      "corpus-titled-pizza": {
+        "example_ingredients": [
+          "fresh-mozzarella",
+          "tomato-sauce-canned",
+          "bell-pepper-green",
+          "pepperoni",
+          "onion",
+          "marinara-sauce",
+          "salt-table",
+          "all-purpose-flour",
+          "olive-oil",
+          "baking-powder",
+          "ground-beef-80-20",
+          "cheddar",
+          "pizza-dough"
+        ]
+      },
+      "corpus-titled-pizza-casserole": {
+        "example_ingredients": [
+          "fresh-mozzarella",
+          "ground-beef-80-20",
+          "marinara-sauce",
+          "onion",
+          "pepperoni",
+          "tomato",
+          "white-pasta",
+          "mushroom-white",
+          "cheddar",
+          "parsley"
+        ]
+      },
+      "corpus-titled-pizza-dip": {
+        "example_ingredients": [
+          "cream-cheese",
+          "marinara-sauce",
+          "tomato-sauce-canned",
+          "pepperoni",
+          "garlic",
+          "buttermilk",
+          "oregano-fresh",
+          "parmesan",
+          "pizza-dough"
+        ]
+      },
+      "corpus-titled-pizza-hot-dish": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "onion",
+          "tomato-sauce-canned",
+          "cheddar",
+          "fresh-mozzarella",
+          "parsley",
+          "marinara-sauce",
+          "mushroom-white",
+          "salt-table",
+          "egg-whole",
+          "hot-dog",
+          "pizza-dough"
+        ]
+      },
+      "corpus-titled-popcorn-cake": {
+        "example_ingredients": [
+          "marshmallow",
+          "peanut",
+          "olive-oil",
+          "margarine-stick",
+          "butter",
+          "popcorn",
+          "corn"
+        ]
+      },
+      "corpus-titled-popsicles": {
+        "example_ingredients": [
+          "white-sugar"
+        ]
+      },
+      "corpus-titled-porcupine-meatballs": {
+        "example_ingredients": [
+          "tomato-sauce-canned",
+          "ground-beef-80-20",
+          "onion",
+          "salt-table",
+          "egg-whole",
+          "marinara-sauce"
+        ]
+      },
+      "corpus-titled-pork-tenderloin": {
+        "example_ingredients": [
+          "pork-tenderloin",
+          "garlic",
+          "salt-table",
+          "olive-oil",
+          "lemon-balm"
+        ]
+      },
+      "corpus-titled-potato-salad": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Other vegetables",
+          "Eggs",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Leafy greens",
+          "Dressings & dips",
+          "Pickled vegetables"
+        ],
+        "example_ingredients": [
+          "potato-red",
+          "onion-red",
+          "egg-whole",
+          "salt-table",
+          "bell-pepper-green",
+          "bell-pepper-red",
+          "cabbage-green",
+          "olives-green"
+        ]
+      },
+      "corpus-titled-pulled-pork": {
+        "example_ingredients": [
+          "pulled-pork",
+          "pork-shoulder",
+          "onion",
+          "bbq-sauce",
+          "salt-table",
+          "white-sugar",
+          "white-pepper",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-pumpkin-pudding": {
+        "example_ingredients": [
+          "pumpkin",
+          "evaporated-milk",
+          "brown-sugar",
+          "cinnamon-ground",
+          "egg-whole",
+          "butter"
+        ]
+      },
+      "corpus-titled-punch-bowl-cake": {
+        "example_ingredients": [
+          "cherry-pie-filling",
+          "whipped-topping-frozen",
+          "pineapple",
+          "watermelon-yellow",
+          "strawberry"
+        ]
+      },
+      "corpus-titled-quesadillas": {
+        "example_ingredients": [
+          "cheddar",
+          "tomato",
+          "onion",
+          "salsa-roja"
+        ]
+      },
+      "corpus-titled-red-cabbage": {
+        "example_ingredients": [
+          "cabbage-red",
+          "red-wine-vinegar",
+          "white-sugar",
+          "apple",
+          "salt-table",
+          "onion-red",
+          "cumin",
+          "butter"
+        ]
+      },
+      "corpus-titled-reuben-dip": {
+        "ingredient_categories": [
+          "Aged cheese",
+          "Pickled vegetables",
+          "Red meat",
+          "Dressings & dips",
+          "Fresh cheese",
+          "Processed meat",
+          "Fermented dairy"
+        ]
+      },
+      "corpus-titled-rhubarb-upside-down-cake": {
+        "example_ingredients": [
+          "brown-sugar",
+          "yellow-squash",
+          "baking-powder",
+          "cake-flour",
+          "egg-whole",
+          "butter",
+          "salt-table",
+          "cake-mix-yellow",
+          "whole-milk",
+          "strawberry"
+        ]
+      },
+      "corpus-titled-ribbon-salad": {
+        "example_ingredients": [
+          "lemon",
+          "mango",
+          "cream-cheese",
+          "sour-cream",
+          "cherry-sour"
+        ]
+      },
+      "corpus-titled-rice-salad": {
+        "ingredient_categories": [
+          "Refined grains",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Pickled vegetables",
+          "Dressings & dips"
+        ]
+      },
+      "corpus-titled-rotel-dip": {
+        "example_ingredients": [
+          "velveeta",
+          "tomato",
+          "ground-beef-80-20",
+          "sausage"
+        ]
+      },
+      "corpus-titled-rum-cake": {
+        "example_ingredients": [
+          "egg-whole",
+          "rum-dark",
+          "olive-oil",
+          "cake-mix-yellow",
+          "almond",
+          "butter",
+          "white-sugar"
+        ]
+      },
+      "corpus-titled-russian-salad": {
+        "example_ingredients": [
+          "lemon",
+          "pineapple",
+          "cream-cheese",
+          "whole-milk",
+          "potato-russet",
+          "almond"
+        ]
+      },
+      "corpus-titled-s-potato-salad": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Other vegetables",
+          "Eggs",
+          "Salt & seasonings",
+          "Sauces",
+          "Dressings & dips",
+          "Pickled vegetables",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-salami": {
+        "ingredient_categories": [
+          "Red meat",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Ground spices",
+          "Sauces",
+          "Other vegetables",
+          "Processed meat"
+        ]
+      },
+      "corpus-titled-salmon-burgers": {
+        "example_ingredients": [
+          "salmon",
+          "celery",
+          "egg-whole",
+          "bread-crumbs",
+          "lemon",
+          "salad-burnet",
+          "olive-oil",
+          "tomato",
+          "salt-table",
+          "cabbage-green"
+        ]
+      },
+      "corpus-titled-salmon-cakes": {
+        "ingredient_categories": [
+          "Oily fish",
+          "Eggs",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Bread & rolls",
+          "Salt & seasonings",
+          "Oils",
+          "Citrus",
+          "Fresh herbs",
+          "Dressings & dips"
+        ]
+      },
+      "corpus-titled-salmon-dip": {
+        "example_ingredients": [
+          "salmon",
+          "onion",
+          "cream-cheese",
+          "lemon",
+          "dill"
+        ]
+      },
+      "corpus-titled-sandwich-spread": {
+        "ingredient_categories": [
+          "Peppers & nightshades",
+          "Other vegetables",
+          "Dressings & dips",
+          "Sugar & sweeteners",
+          "Salt & seasonings",
+          "Leafy greens",
+          "Flours"
+        ]
+      },
+      "corpus-titled-saucy-pork-chops": {
+        "ingredient_categories": [
+          "Red meat",
+          "Other vegetables",
+          "Sauces",
+          "Salt & seasonings",
+          "Poultry",
+          "Sugar & sweeteners"
+        ],
+        "example_ingredients": [
+          "pork-loin",
+          "onion",
+          "worcestershire",
+          "salt-table",
+          "chicken-breast",
+          "brown-sugar"
+        ]
+      },
+      "corpus-titled-sausage-and-rice-casserole": {
+        "example_ingredients": [
+          "white-rice",
+          "celery",
+          "sausage",
+          "bell-pepper-red",
+          "chicken-broth",
+          "mushroom-white"
+        ]
+      },
+      "corpus-titled-sausage-roll": {
+        "example_ingredients": [
+          "sausage",
+          "cheddar",
+          "egg-whole",
+          "hoagie-roll",
+          "puff-pastry",
+          "biscuit-mix",
+          "onion",
+          "cream-cheese"
+        ]
+      },
+      "corpus-titled-sausage-rolls": {
+        "example_ingredients": [
+          "sausage",
+          "puff-pastry",
+          "biscuit-mix",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-sawdust-salad": {
+        "example_ingredients": [
+          "pineapple",
+          "orange",
+          "cream-cheese",
+          "white-sugar",
+          "egg-whole",
+          "all-purpose-flour",
+          "butter"
+        ]
+      },
+      "corpus-titled-scotch-eggs": {
+        "example_ingredients": [
+          "egg-whole",
+          "bread-crumbs",
+          "sausage",
+          "all-purpose-flour",
+          "olive-oil",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-seafood-casserole": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Mushrooms",
+          "Salt & seasonings",
+          "Dressings & dips",
+          "Refined grains",
+          "Cream & butter",
+          "Bread & rolls",
+          "Sauces",
+          "Milk"
+        ],
+        "example_ingredients": [
+          "scallops",
+          "onion",
+          "tomato",
+          "mushroom-white",
+          "salt-table",
+          "white-rice",
+          "light-cream",
+          "bread-crumbs",
+          "whole-milk"
+        ]
+      },
+      "corpus-titled-seafood-pasta-salad": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Shellfish",
+          "Peppers & nightshades",
+          "Dressings & dips",
+          "Refined grains",
+          "Cruciferous vegetables",
+          "Aged cheese"
+        ]
+      },
+      "corpus-titled-shrimp-butter": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Fresh cheese",
+          "Other vegetables",
+          "Cream & butter",
+          "Citrus",
+          "Dressings & dips"
+        ]
+      },
+      "corpus-titled-shrimp-dip": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Fresh cheese",
+          "Other vegetables",
+          "Sauces",
+          "Dressings & dips",
+          "Citrus"
+        ],
+        "example_ingredients": [
+          "shrimp",
+          "cream-cheese",
+          "celery",
+          "lemon"
+        ]
+      },
+      "corpus-titled-shrimp-etouffee": {
+        "example_ingredients": [
+          "celery",
+          "shrimp",
+          "bell-pepper-red",
+          "salt-table",
+          "parsley",
+          "butter",
+          "white-rice",
+          "margarine-stick"
+        ]
+      },
+      "corpus-titled-shrimp-spread": {
+        "ingredient_categories": [
+          "Shellfish",
+          "Other vegetables",
+          "Fresh cheese",
+          "Sauces",
+          "Dressings & dips",
+          "Citrus",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-skillet-lasagna": {
+        "example_ingredients": [
+          "ricotta",
+          "tomato",
+          "parsley",
+          "ground-beef-80-20",
+          "salt-table",
+          "onion",
+          "lasagna-noodle",
+          "ricotta-salata",
+          "marinara-sauce"
+        ]
+      },
+      "corpus-titled-sour-cream-potato-salad": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Fermented dairy",
+          "Other vegetables",
+          "Eggs",
+          "Salt & seasonings",
+          "Dressings & dips",
+          "Leafy greens",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-spaghetti": {
+        "example_ingredients": [
+          "tomato-paste",
+          "onion-red",
+          "ground-beef-80-20",
+          "salt-table",
+          "pandan-leaf",
+          "marinara-sauce",
+          "spaghetti"
+        ]
+      },
+      "corpus-titled-spaghetti-bake": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "provolone",
+          "onion",
+          "tomato-sauce-canned",
+          "mushroom-white",
+          "fresh-mozzarella",
+          "salt-table",
+          "parsley",
+          "spaghetti",
+          "marinara-sauce"
+        ]
+      },
+      "corpus-titled-spaghetti-casserole": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "onion",
+          "tomato-sauce-canned",
+          "bell-pepper-green",
+          "cheddar",
+          "spaghetti",
+          "mushroom-white",
+          "marinara-sauce",
+          "cream-cheese",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-spaghetti-pie": {
+        "example_ingredients": [
+          "mozzarella-low-moisture",
+          "cottage-cheese",
+          "egg-whole",
+          "ground-beef-80-20",
+          "onion",
+          "bell-pepper-green",
+          "spaghetti",
+          "butter",
+          "parsley",
+          "marinara-sauce",
+          "white-sugar"
+        ]
+      },
+      "corpus-titled-spaghetti-pizza": {
+        "example_ingredients": [
+          "fresh-mozzarella",
+          "egg-whole",
+          "pepperoni",
+          "whole-milk",
+          "marinara-sauce",
+          "onion",
+          "ground-beef-80-20",
+          "parmesan",
+          "spaghetti",
+          "mushroom-white",
+          "tomato",
+          "pizza-dough"
+        ]
+      },
+      "corpus-titled-spinach-lasagna": {
+        "example_ingredients": [
+          "ricotta",
+          "lasagna-noodle",
+          "egg-whole",
+          "spinach",
+          "parmesan",
+          "tomato",
+          "parsley",
+          "salt-table",
+          "marinara-sauce",
+          "onion"
+        ]
+      },
+      "corpus-titled-spring-salad": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Citrus",
+          "Peppers & nightshades",
+          "Dressings & dips",
+          "Salt & seasonings",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-titled-steak": {
+        "example_ingredients": [
+          "garlic",
+          "salt-table",
+          "tomato",
+          "beef-flank-steak",
+          "beef-sirloin",
+          "mushroom-white",
+          "olive-oil"
+        ]
+      },
+      "corpus-titled-sticky-buns": {
+        "example_ingredients": [
+          "brown-sugar",
+          "cinnamon-ground",
+          "butter",
+          "dinner-roll",
+          "almond",
+          "margarine-light",
+          "whole-milk"
+        ]
+      },
+      "corpus-titled-strawberry-pudding": {
+        "example_ingredients": [
+          "strawberry",
+          "whole-milk",
+          "vanilla-wafer",
+          "strawberry-topping",
+          "buttermilk"
+        ]
+      },
+      "corpus-titled-strawberry-spinach-salad": {
+        "example_ingredients": [
+          "strawberry",
+          "spinach",
+          "white-sugar",
+          "safflower-oil",
+          "balsamic-vinaigrette",
+          "poppy-seed-dressing",
+          "onion-red",
+          "poppy-seed",
+          "sesame-seed",
+          "almond",
+          "red-pepper-flakes"
+        ]
+      },
+      "corpus-titled-strawberry-trifle": {
+        "example_ingredients": [
+          "strawberry",
+          "whipped-topping-frozen",
+          "cake-mix-angel-food",
+          "whole-milk",
+          "butter",
+          "strawberry-topping"
+        ]
+      },
+      "corpus-titled-stuffed-cabbage": {
+        "example_ingredients": [
+          "cabbage-red",
+          "tomato-sauce-canned",
+          "sauerkraut",
+          "white-rice",
+          "ground-beef-80-20",
+          "salt-table",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-stuffed-celery": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Fresh cheese",
+          "Dressings & dips",
+          "Peppers & nightshades"
+        ]
+      },
+      "corpus-titled-stuffed-green-peppers": {
+        "example_ingredients": [
+          "tomato-sauce-canned",
+          "bell-pepper-green",
+          "green-beans",
+          "ground-beef-80-20",
+          "salt-table",
+          "white-rice",
+          "marinara-sauce"
+        ]
+      },
+      "corpus-titled-stuffed-manicotti": {
+        "example_ingredients": [
+          "ricotta",
+          "parmesan",
+          "egg-whole",
+          "parsley",
+          "ground-beef-80-20",
+          "marinara-sauce",
+          "garlic",
+          "tomato",
+          "salt-table",
+          "white-pasta"
+        ]
+      },
+      "corpus-titled-stuffed-shells": {
+        "example_ingredients": [
+          "ricotta",
+          "white-pasta",
+          "parmesan",
+          "egg-whole",
+          "marinara-sauce",
+          "parsley",
+          "onion",
+          "salt-table",
+          "tomato",
+          "ground-beef-80-20"
+        ]
+      },
+      "corpus-titled-stuffed-zucchini": {
+        "example_ingredients": [
+          "zucchini",
+          "tomato",
+          "cheddar",
+          "salt-table",
+          "oregano-fresh",
+          "ground-beef-80-20",
+          "egg-whole"
+        ]
+      },
+      "corpus-titled-sweet-and-sour-carrots": {
+        "example_ingredients": [
+          "sweet-potato",
+          "white-sugar",
+          "mayonnaise",
+          "tomato",
+          "onion",
+          "salt-table",
+          "olive-oil",
+          "spinach"
+        ]
+      },
+      "corpus-titled-sweet-and-sour-chicken": {
+        "example_ingredients": [
+          "chicken-breast",
+          "onion",
+          "pineapple",
+          "ketchup",
+          "white-sugar",
+          "white-rice",
+          "tomato",
+          "olive-oil",
+          "dried-apricot"
+        ]
+      },
+      "corpus-titled-sweet-and-sour-meatballs": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "cranberry-sauce-canned",
+          "garlic",
+          "egg-whole",
+          "salt-table",
+          "bread-crumbs",
+          "tomato",
+          "brown-sugar",
+          "preserved-lemon"
+        ]
+      },
+      "corpus-titled-sweet-potato-balls": {
+        "example_ingredients": [
+          "sweet-potato",
+          "marshmallow",
+          "white-sugar",
+          "butter",
+          "salt-table",
+          "coconut-shredded"
+        ]
+      },
+      "corpus-titled-sweet-potato-salad": {
+        "ingredient_categories": [
+          "Starchy vegetables",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Dressings & dips",
+          "Oils",
+          "Citrus",
+          "Fresh herbs"
+        ]
+      },
+      "corpus-titled-taco-casserole": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "tomato-sauce-canned",
+          "cheddar",
+          "garlic",
+          "tortilla-chip",
+          "salsa-roja",
+          "taco-seasoning"
+        ]
+      },
+      "corpus-titled-taco-pie": {
+        "example_ingredients": [
+          "ground-beef-80-20",
+          "cheddar",
+          "onion",
+          "tomato-sauce-canned",
+          "pie-crust",
+          "taco-seasoning",
+          "buttermilk",
+          "hoagie-roll"
+        ]
+      },
+      "corpus-titled-taco-salad": {
+        "example_ingredients": [
+          "bell-pepper-green",
+          "green-beans",
+          "cheddar",
+          "ground-beef-80-20",
+          "butter-lettuce",
+          "tortilla-chip",
+          "ranch-dressing",
+          "lima-beans"
+        ]
+      },
+      "corpus-titled-taco-soup": {
+        "example_ingredients": [
+          "tomato-sauce-canned",
+          "onion",
+          "ground-beef-80-20",
+          "kidney-bean",
+          "corn",
+          "taco-seasoning",
+          "tajin",
+          "chicken-broth"
+        ]
+      },
+      "corpus-titled-taffy-apple-dip": {
+        "example_ingredients": [
+          "brown-sugar",
+          "cream-cheese",
+          "vanilla-extract",
+          "peanut",
+          "apple"
+        ]
+      },
+      "corpus-titled-taffy-apple-salad": {
+        "example_ingredients": [
+          "rose-apple",
+          "apple",
+          "peanut",
+          "caramel-sauce",
+          "egg-white",
+          "all-purpose-flour",
+          "ranch-dressing",
+          "caramel-soft"
+        ]
+      },
+      "corpus-titled-tex-mex-dip": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Fermented dairy",
+          "Aged cheese",
+          "Pickled vegetables",
+          "Dressings & dips",
+          "Citrus",
+          "Spice blends",
+          "Salt & seasonings",
+          "Baked snacks & pastries",
+          "Legumes"
+        ]
+      },
+      "corpus-titled-tiger-butter": {
+        "example_ingredients": [
+          "dark-chocolate",
+          "white-chocolate",
+          "peanut",
+          "peanut-butter"
+        ]
+      },
+      "corpus-titled-tortilla-casserole": {
+        "example_ingredients": [
+          "tomato-sauce-canned",
+          "green-beans",
+          "ground-beef-80-20",
+          "cheddar",
+          "enchilada-sauce",
+          "chicken-breast"
+        ]
+      },
+      "corpus-titled-trifle": {
+        "example_ingredients": [
+          "cherry-pie-filling",
+          "whipped-cream-aerosol",
+          "strawberry",
+          "butter"
+        ]
+      },
+      "corpus-titled-tuna-burgers": {
+        "ingredient_categories": [
+          "Oily fish",
+          "Other vegetables",
+          "Bread & rolls",
+          "Dressings & dips",
+          "Eggs",
+          "Peppers & nightshades",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-tuna-cakes": {
+        "ingredient_categories": [
+          "Oily fish",
+          "Eggs",
+          "Other vegetables",
+          "Bread & rolls",
+          "Peppers & nightshades",
+          "Dressings & dips",
+          "Salt & seasonings",
+          "Oils"
+        ]
+      },
+      "corpus-titled-tuna-dip": {
+        "example_ingredients": [
+          "tuna-bluefin",
+          "garlic",
+          "cream-cheese",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-tuna-melt": {
+        "ingredient_categories": [
+          "Dressings & dips",
+          "Other vegetables",
+          "Bread & rolls",
+          "Oily fish",
+          "Aged cheese",
+          "Peppers & nightshades",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-tuna-pasta-salad": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Refined grains",
+          "Peppers & nightshades",
+          "Oily fish",
+          "Salt & seasonings",
+          "Fresh herbs",
+          "Dressings & dips",
+          "Citrus"
+        ]
+      },
+      "corpus-titled-tuna-spread": {
+        "example_ingredients": [
+          "tuna-bluefin",
+          "cream-cheese",
+          "onion",
+          "mayonnaise"
+        ]
+      },
+      "corpus-titled-twinkie-cake": {
+        "example_ingredients": [
+          "pineapple",
+          "whole-milk",
+          "whipped-topping-frozen",
+          "apple-pie-filling"
+        ]
+      },
+      "corpus-titled-unbaked-fruit-cake": {
+        "example_ingredients": [
+          "graham-crackers",
+          "raisin",
+          "coconut-cream",
+          "apple",
+          "condensed-milk-sweetened",
+          "dragon-fruit"
+        ]
+      },
+      "corpus-titled-upside-down-pizza": {
+        "example_ingredients": [
+          "fresh-mozzarella",
+          "ground-beef-80-20",
+          "onion",
+          "marinara-sauce",
+          "cheddar",
+          "bell-pepper-green",
+          "egg-whole",
+          "pie-crust",
+          "whole-milk",
+          "salt-table",
+          "all-purpose-flour",
+          "olive-oil",
+          "pizza-dough"
+        ]
+      },
+      "corpus-titled-vegetable-bars": {
+        "ingredient_categories": [
+          "Fresh cheese",
+          "Baked snacks & pastries",
+          "Aged cheese",
+          "Cruciferous vegetables",
+          "Peppers & nightshades",
+          "Dressings & dips",
+          "Starchy vegetables",
+          "Other vegetables"
+        ]
+      },
+      "corpus-titled-vegetable-casserole": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Aged cheese",
+          "Starchy vegetables",
+          "Dressings & dips",
+          "Baked snacks & pastries",
+          "Margarine & shortening"
+        ]
+      },
+      "corpus-titled-vegetable-dip": {
+        "example_ingredients": [
+          "garlic",
+          "mayonnaise",
+          "buttermilk",
+          "parsley",
+          "salt-table"
+        ]
+      },
+      "corpus-titled-vegetable-pie": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Aged cheese",
+          "Eggs",
+          "Milk",
+          "Cruciferous vegetables",
+          "Mushrooms",
+          "Fresh cheese",
+          "Cream & butter",
+          "Baked snacks & pastries"
+        ],
+        "example_ingredients": [
+          "garlic",
+          "bell-pepper-red",
+          "salt-table",
+          "cheddar",
+          "egg-whole",
+          "whole-milk",
+          "broccoli",
+          "mushroom-white",
+          "fresh-mozzarella",
+          "butter",
+          "pie-crust"
+        ]
+      },
+      "corpus-titled-vegetable-pizza": {
+        "ingredient_categories": [
+          "Fresh cheese",
+          "Baked snacks & pastries",
+          "Dressings & dips",
+          "Aged cheese",
+          "Cruciferous vegetables",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Bread & rolls"
+        ]
+      },
+      "corpus-titled-vegetable-quiche": {
+        "ingredient_categories": [
+          "Eggs",
+          "Peppers & nightshades",
+          "Other vegetables",
+          "Milk",
+          "Aged cheese",
+          "Salt & seasonings",
+          "Cruciferous vegetables",
+          "Mushrooms",
+          "Cream & butter",
+          "Fresh cheese",
+          "Baked snacks & pastries"
+        ],
+        "example_ingredients": [
+          "egg-whole",
+          "tomato",
+          "zucchini",
+          "whole-milk",
+          "parmesan",
+          "salt-table",
+          "broccoli",
+          "mushroom-white",
+          "butter",
+          "cottage-cheese",
+          "pie-crust"
+        ]
+      },
+      "corpus-titled-veggie-pizza": {
+        "ingredient_categories": [
+          "Fresh cheese",
+          "Baked snacks & pastries",
+          "Dressings & dips",
+          "Other vegetables",
+          "Cruciferous vegetables",
+          "Aged cheese",
+          "Peppers & nightshades",
+          "Bread & rolls"
+        ]
+      },
+      "corpus-titled-venison-jerky": {
+        "ingredient_categories": [
+          "Sauces",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Red meat",
+          "Ground spices",
+          "Other vegetables",
+          "Sugar & sweeteners"
+        ],
+        "example_ingredients": [
+          "liquid-smoke",
+          "worcestershire",
+          "salt-table",
+          "venison",
+          "garlic-powder",
+          "garlic",
+          "brown-sugar"
+        ]
+      },
+      "corpus-titled-venison-roast": {
+        "example_ingredients": [
+          "garlic",
+          "venison",
+          "salt-table",
+          "tomato",
+          "potato-russet",
+          "bacon"
+        ]
+      },
+      "corpus-titled-vermicelli-salad": {
+        "ingredient_categories": [
+          "Refined grains",
+          "Other vegetables",
+          "Peppers & nightshades",
+          "Pickled vegetables",
+          "Citrus",
+          "Dressings & dips",
+          "Oils",
+          "Salt & seasonings"
+        ]
+      },
+      "corpus-titled-wassail": {
+        "example_ingredients": [
+          "orange-juice",
+          "orange",
+          "allspice",
+          "cinnamon-ground",
+          "white-sugar"
+        ]
+      },
+      "corpus-titled-wine-cake": {
+        "example_ingredients": [
+          "egg-whole",
+          "olive-oil",
+          "cake-mix-yellow",
+          "pudding-mix-vanilla",
+          "nutmeg",
+          "wine-red"
+        ]
+      },
+      "corpus-titled-yum-yum-cake": {
+        "example_ingredients": [
+          "pineapple",
+          "white-sugar",
+          "cake-flour",
+          "whole-milk",
+          "cake-mix-yellow",
+          "whipped-topping-frozen",
+          "baking-powder",
+          "egg-whole",
+          "cream-cheese"
+        ]
+      },
+      "corpus-titled-zucchini-appetizer": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Eggs",
+          "Aged cheese",
+          "Oils",
+          "Fresh herbs",
+          "Salt & seasonings",
+          "Peppers & nightshades",
+          "Flours"
+        ],
+        "example_ingredients": [
+          "zucchini",
+          "egg-whole",
+          "parmesan",
+          "olive-oil",
+          "parsley",
+          "salt-table",
+          "all-purpose-flour"
+        ]
+      },
+      "corpus-titled-zucchini-appetizers": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Eggs",
+          "Aged cheese",
+          "Fresh herbs",
+          "Salt & seasonings",
+          "Oils",
+          "Peppers & nightshades",
+          "Flours"
+        ],
+        "example_ingredients": [
+          "zucchini",
+          "egg-whole",
+          "parmesan",
+          "parsley",
+          "salt-table",
+          "vegetable-oil-blend",
+          "all-purpose-flour"
+        ]
+      },
+      "corpus-titled-zucchini-parmesan": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Aged cheese",
+          "Peppers & nightshades",
+          "Salt & seasonings",
+          "Oils",
+          "Fresh herbs",
+          "Fresh cheese",
+          "Bread & rolls"
+        ],
+        "example_ingredients": [
+          "zucchini",
+          "parmesan",
+          "eggplant",
+          "salt-table",
+          "olive-oil",
+          "oregano-fresh",
+          "fresh-mozzarella",
+          "bread-crumbs"
+        ]
+      },
+      "corpus-titled-zucchini-squares": {
+        "ingredient_categories": [
+          "Other vegetables",
+          "Eggs",
+          "Oils",
+          "Salt & seasonings",
+          "Fresh herbs",
+          "Aged cheese",
+          "Peppers & nightshades",
+          "Flours"
+        ],
+        "example_ingredients": [
+          "zucchini",
+          "egg-whole",
+          "olive-oil",
+          "salt-table",
+          "parsley",
+          "parmesan",
+          "tomato",
+          "all-purpose-flour"
+        ]
+      },
+      "corpus-two-cheese-plate": {
+        "example_ingredients": [
+          "gouda-aged",
+          "cream-cheese"
+        ]
+      },
+      "corpus-veg-green-omelet": {
+        "example_ingredients": [
+          "egg-whole",
+          "black-pepper",
+          "collard-greens",
+          "onion",
+          "salt-table"
+        ]
+      },
+      "corpus-vegetable-fritters": {
+        "ingredient_categories": [
+          "Baking ingredients",
+          "Eggs",
+          "Flours",
+          "Ground spices",
+          "Oils",
+          "Other vegetables",
+          "Salt & seasonings",
+          "Sugar & sweeteners"
+        ]
+      },
+      "corpus-veggie-cheese-strata": {
+        "example_ingredients": [
+          "gouda-aged",
+          "white-bread",
+          "broccoli",
+          "egg-whole",
+          "onion"
+        ]
+      },
+      "corpus-veggie-omelet": {
+        "example_ingredients": [
+          "egg-white",
+          "garlic-powder",
+          "garlic",
+          "salt-table"
+        ]
+      },
+      "corpus-whole-wheat-cookies": {
+        "example_ingredients": [
+          "baking-soda",
+          "butter",
+          "egg-whole",
+          "vanilla-extract",
+          "whole-wheat-flour",
+          "salt-table",
+          "wheat-germ"
+        ]
+      },
+      "corpus-yogurt-apple-cake": {
+        "example_ingredients": [
+          "baking-powder",
+          "egg-whole",
+          "buttermilk",
+          "cake-flour",
+          "olive-oil",
+          "salt-table",
+          "apple"
+        ]
+      },
+      "baked-ziti": {
+        "notes": "American-Italian baked pasta with ricotta layers and a sausage-tomato sauce. Written with turkey sausage in place of pork sausage."
+      },
+      "bbq-plate": {
+        "notes": "Smoky pulled pork or sliced brisket lacquered with sauce, served with creamy coleslaw, cornbread, and a soft bun. Numbers are for the plate without the cornbread and bun. Written with the brisket and no pork."
+      },
+      "bunny-chow": {
+        "notes": "A hollowed quarter-loaf of bread filled with a fragrant Durban-style curry — eat from the inside out with your hands."
+      },
+      "churrasco-plate": {
+        "notes": "An assortment of fire-roasted meats sliced tableside — picanha, sausage, chicken hearts — served with rice, beans, and farofa. Numbers are for the plate without the rice and farofa (the beans are counted). Written with chicken sausage and no pork sausage, which a churrascaria usually serves. Many chicken sausages come in a pork casing, so the plate carries the pork tag; check the label."
+      },
+      "donburi-katsudon": {
+        "notes": "A breaded pork cutlet, fried crisp then simmered with onion and egg in a sweet-savory broth, served over rice. Written with no mirin; sugar takes its place."
+      },
+      "donburi-oyakodon": {
+        "notes": "Chicken and softly set egg simmered together in a sweet dashi-soy broth, blanketed over steamed rice — \"parent-and-child\" bowl. Written with no mirin; sugar takes its place."
+      },
+      "gyros-plate": {
+        "notes": "Vertical-roasted pork or lamb shaved off the spit, served with pita, tzatziki, tomato, and red onion. Numbers are for the plate without the pita. Written with lamb and no pork."
+      },
+      "hot-chocolate": {
+        "notes": "Steamed milk whisked with dark chocolate, topped with whipped cream or marshmallows — winter in a mug. Written with whipped cream and no marshmallows."
+      },
+      "kung-pao-chicken": {
+        "notes": "Diced chicken wok-fried with peanuts, dried red chiles, and Sichuan peppercorns in a glossy sweet-tart sauce. Written with no Shaoxing; chicken broth takes its place in the sauce."
+      },
+      "larb": {
+        "notes": "Minced chicken or pork tossed warm with toasted rice powder, mint, lime, fish sauce, and red chili — eaten in lettuce cups. Written with chicken and no pork."
+      },
+      "mititei": {
+        "notes": "Romanian skinless garlic-and-allspice grilled sausages — the king of the Bucharest beer garden. Numbers are for the dish alone, without the bread they are usually served with. Written with beef and lamb and no pork, which is often mixed in."
+      },
+      "osso-buco": {
+        "notes": "Cross-cut veal shanks braised until the meat falls off the bone, the marrow scooped onto crusty bread and finished with gremolata. Numbers are for the dish alone, without the bread. Written with no wine, which the braise usually has."
+      },
+      "pasta-bolognese": {
+        "notes": "Tagliatelle coiled in a long-simmered meat ragù — rich, savory, finished with parmesan and a drag of butter. Written with no pancetta and no wine, which the ragù usually has."
+      },
+      "pupusas": {
+        "notes": "Thick handmade cornmeal cakes stuffed with cheese, beans, or pork, griddled and served with curtido and salsa roja. Written with the bean-and-cheese filling and no pork."
+      },
+      "risotto-milanese": {
+        "notes": "Saffron-stained risotto, golden and glossy, finished with butter, parmesan, and a hint of beef marrow. Written with no wine, which the risotto usually has."
+      },
+      "saganaki": {
+        "notes": "Pan-fried slab of kefalotyri or graviera cheese, finished with a squeeze of lemon and sometimes flamed in ouzo. Written with no ouzo."
+      },
+      "shan-noodles": {
+        "notes": "Burmese Shan-style chicken or pork noodle salad with pickled mustard greens and ground-peanut sauce. Written with chicken and no pork."
+      },
+      "soba-noodles": {
+        "notes": "Cool buckwheat noodles served on a bamboo mat with a chilled dipping sauce, scallions, and a touch of wasabi. Written with no mirin; sugar takes its place in the dipping sauce."
+      },
+      "tacos-fish": {
+        "notes": "Beer-battered or grilled white fish in a soft corn tortilla with shredded cabbage, lime crema, and a hit of hot sauce. Written with a plain flour batter and no beer."
+      },
+      "tamales": {
+        "notes": "Steamed corn-husk packets of soft masa hiding a savory pork, chicken, or rajas filling — unwrap and eat warm. Written with the chicken filling and no pork."
+      },
+      "tempura-platter": {
+        "notes": "Shrimp and seasonal vegetables in a lacy, ice-cold batter, flash-fried until weightlessly crisp, served with a tentsuyu dipping sauce. Written with no mirin; sugar takes its place in the dipping sauce."
+      },
+      "udon-noodles": {
+        "notes": "Thick chewy noodles in a clear dashi broth, topped with tempura, scallion, and a swirl of soy. Written with no mirin; sugar takes its place."
+      },
+      "yakitori-platter": {
+        "notes": "Skewered grilled chicken cuts brushed with tare or sprinkled with salt — thigh, breast, scallion, liver, gizzard. Written with no mirin; sugar takes its place in the tare."
+      }
+    },
+    "contains_add": {
+      "corpus-apple-bourbon-custard": [
+        "dairy"
+      ],
+      "corpus-apple-cheesecake": [
+        "gluten"
+      ],
+      "corpus-apple-dutch-baby": [
+        "gluten"
+      ],
+      "corpus-apple-egg-fried-rice": [
+        "soy"
+      ],
+      "corpus-apple-oat-flatbread": [
+        "gluten"
+      ],
+      "corpus-bacon-spinach-salad": [
+        "eggs"
+      ],
+      "corpus-bacon-with-ricotta": [
+        "gluten"
+      ],
+      "corpus-beef-carbonara": [
+        "gluten"
+      ],
+      "corpus-beef-egg-fried-rice": [
+        "soy"
+      ],
+      "corpus-beef-stir-fry-with-rice": [
+        "soy",
+        "gluten"
+      ],
+      "corpus-berry-cheesecake-with-nuts": [
+        "gluten"
+      ],
+      "corpus-berry-nut-apple-crisp": [
+        "gluten"
+      ],
+      "corpus-broccoli-grain-bowl": [
+        "dairy"
+      ],
+      "corpus-cake": [
+        "dairy"
+      ],
+      "corpus-cheese-nut-plate": [
+        "peanut",
+        "honey"
+      ],
+      "corpus-date-nut-granola": [
+        "dairy"
+      ],
+      "corpus-date-walnut-apple-cake": [
+        "dairy"
+      ],
+      "corpus-fruit-clafoutis": [
+        "dairy"
+      ],
+      "corpus-ham-potato-fritters": [
+        "gluten"
+      ],
+      "corpus-loaded-carbonara": [
+        "gluten"
+      ],
+      "corpus-mixed-nuts": [
+        "peanut"
+      ],
+      "corpus-oat-nut-cookies": [
+        "gluten"
+      ],
+      "corpus-peanut-butter-oat-cookies": [
+        "gluten"
+      ],
+      "corpus-peanut-oat-butter-cookies": [
+        "gluten"
+      ],
+      "corpus-potato-strata": [
+        "gluten"
+      ],
+      "corpus-raisin-oat-bread": [
+        "gluten"
+      ],
+      "corpus-raisin-oat-cookies": [
+        "gluten"
+      ],
+      "corpus-seafood-liver-casserole": [
+        "fish"
+      ],
+      "corpus-sweet-potato-cake": [
+        "dairy"
+      ],
+      "corpus-titled-almond-joy-cake": [
+        "gluten"
+      ],
+      "corpus-titled-apple-bars": [
+        "dairy"
+      ],
+      "corpus-titled-apple-brownies": [
+        "dairy"
+      ],
+      "corpus-titled-apple-crisp": [
+        "gluten"
+      ],
+      "corpus-titled-apple-dapple-cake": [
+        "dairy"
+      ],
+      "corpus-titled-apple-pound-cake": [
+        "dairy"
+      ],
+      "corpus-titled-apple-spice-cake": [
+        "dairy"
+      ],
+      "corpus-titled-apple-squares": [
+        "dairy"
+      ],
+      "corpus-titled-applesauce-cookies": [
+        "tree_nut"
+      ],
+      "corpus-titled-applesauce-muffins": [
+        "tree_nut"
+      ],
+      "corpus-titled-apricot-bars": [
+        "gluten"
+      ],
+      "corpus-titled-armadillo-eggs": [
+        "gluten"
+      ],
+      "corpus-titled-asparagus-salad": [
+        "dairy"
+      ],
+      "corpus-titled-bacon-wrapped-water-chestnuts": [
+        "soy"
+      ],
+      "corpus-titled-baked-chicken-and-rice": [
+        "gluten",
+        "dairy"
+      ],
+      "corpus-titled-baked-chicken-breasts": [
+        "gluten"
+      ],
+      "corpus-titled-baked-chicken-reuben": [
+        "eggs"
+      ],
+      "corpus-titled-baked-chicken-salad": [
+        "gluten"
+      ],
+      "corpus-titled-baked-corn-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-baked-pork-chops": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-banana-cookies": [
+        "caffeine"
+      ],
+      "corpus-titled-banana-oatmeal-cookies": [
+        "dairy"
+      ],
+      "corpus-titled-banana-smoothie": [
+        "peanut",
+        "caffeine"
+      ],
+      "corpus-titled-banana-split": [
+        "tree_nut"
+      ],
+      "corpus-titled-banana-split-dessert": [
+        "tree_nut"
+      ],
+      "corpus-titled-banana-split-salad": [
+        "dairy"
+      ],
+      "corpus-titled-barbecued-beef": [
+        "gluten"
+      ],
+      "corpus-titled-beef-barbecue": [
+        "gluten"
+      ],
+      "corpus-titled-beef-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-beef-jerky": [
+        "fish"
+      ],
+      "corpus-titled-beef-tips": [
+        "gluten"
+      ],
+      "corpus-titled-beer-bread": [
+        "dairy"
+      ],
+      "corpus-titled-beet-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-bible-cake": [
+        "tree_nut"
+      ],
+      "corpus-titled-black-bean-soup": [
+        "dairy",
+        "pork"
+      ],
+      "corpus-titled-blueberry-dessert": [
+        "tree_nut"
+      ],
+      "corpus-titled-breakfast-cookies": [
+        "tree_nut",
+        "gluten"
+      ],
+      "corpus-titled-broccoli": [
+        "gluten"
+      ],
+      "corpus-titled-broccoli-and-cheese-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-broccoli-and-rice": [
+        "gluten"
+      ],
+      "corpus-titled-broccoli-and-rice-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-broccoli-bake": [
+        "gluten"
+      ],
+      "corpus-titled-broccoli-bread": [
+        "gluten"
+      ],
+      "corpus-titled-broccoli-cheese-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-broccoli-dip": [
+        "gluten"
+      ],
+      "corpus-titled-broccoli-salad": [
+        "dairy"
+      ],
+      "corpus-titled-broccoli-slaw": [
+        "gluten",
+        "soy"
+      ],
+      "corpus-titled-brown-rice-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-buffalo-chip-cookies": [
+        "gluten"
+      ],
+      "corpus-titled-busy-day-casserole": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-butterfinger-cake": [
+        "peanut"
+      ],
+      "corpus-titled-butterfinger-ice-cream": [
+        "peanut"
+      ],
+      "corpus-titled-buttermilk-brownies": [
+        "tree_nut"
+      ],
+      "corpus-titled-buttermilk-fudge": [
+        "tree_nut"
+      ],
+      "corpus-titled-cabbage-salad": [
+        "tree_nut",
+        "gluten",
+        "soy"
+      ],
+      "corpus-titled-candied-yams": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-candy-bar-pie": [
+        "peanut",
+        "eggs"
+      ],
+      "corpus-titled-caramel-apple-salad": [
+        "gluten"
+      ],
+      "corpus-titled-caramel-apples": [
+        "tree_nut"
+      ],
+      "corpus-titled-caramel-bars": [
+        "gluten"
+      ],
+      "corpus-titled-caramel-brownies": [
+        "gluten"
+      ],
+      "corpus-titled-carrot-bars": [
+        "dairy"
+      ],
+      "corpus-titled-carrot-bread": [
+        "tree_nut"
+      ],
+      "corpus-titled-carrot-cake": [
+        "dairy"
+      ],
+      "corpus-titled-carrot-cookies": [
+        "dairy"
+      ],
+      "corpus-titled-cheese-potato-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-cheesy-chicken-enchiladas": [
+        "gluten"
+      ],
+      "corpus-titled-cheesy-hash-browns": [
+        "gluten"
+      ],
+      "corpus-titled-cheesy-potato-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-cheesy-potatoes": [
+        "gluten"
+      ],
+      "corpus-titled-cherries-in-the-snow": [
+        "eggs",
+        "gluten"
+      ],
+      "corpus-titled-cherry-chocolate-cake": [
+        "dairy"
+      ],
+      "corpus-titled-cherry-crisp": [
+        "gluten"
+      ],
+      "corpus-titled-cherry-dessert": [
+        "gluten"
+      ],
+      "corpus-titled-cherry-jello-salad": [
+        "tree_nut"
+      ],
+      "corpus-titled-chess-pie": [
+        "gluten"
+      ],
+      "corpus-titled-chicken-and-rice": [
+        "dairy"
+      ],
+      "corpus-titled-chicken-and-rice-bake": [
+        "gluten",
+        "dairy"
+      ],
+      "corpus-titled-chicken-and-rice-casserole": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-chicken-and-wild-rice": [
+        "gluten"
+      ],
+      "corpus-titled-chicken-and-wild-rice-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-chicken-bake": [
+        "dairy"
+      ],
+      "corpus-titled-chicken-broccoli": [
+        "gluten"
+      ],
+      "corpus-titled-chicken-continental": [
+        "gluten"
+      ],
+      "corpus-titled-chicken-corn-soup": [
+        "gluten"
+      ],
+      "corpus-titled-chicken-croquettes": [
+        "alcohol"
+      ],
+      "corpus-titled-chicken-delight": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-chicken-enchilada-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-chicken-rice-casserole": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-chicken-supreme": [
+        "gluten"
+      ],
+      "corpus-titled-chicken-vegetable-soup": [
+        "gluten"
+      ],
+      "corpus-titled-chicken-with-rice": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-chili-pie": [
+        "gluten"
+      ],
+      "corpus-titled-chinese-cabbage-salad": [
+        "soy"
+      ],
+      "corpus-titled-chinese-casserole": [
+        "dairy"
+      ],
+      "corpus-titled-chinese-fried-rice": [
+        "shellfish"
+      ],
+      "corpus-titled-chocolate-caramel-bars": [
+        "gluten"
+      ],
+      "corpus-titled-chocolate-cheesecake": [
+        "gluten"
+      ],
+      "corpus-titled-chocolate-cherry-cake": [
+        "dairy"
+      ],
+      "corpus-titled-chocolate-mousse-cake": [
+        "gluten"
+      ],
+      "corpus-titled-chocolate-sheath-cake": [
+        "tree_nut"
+      ],
+      "corpus-titled-chocolate-sheet-cake": [
+        "tree_nut"
+      ],
+      "corpus-titled-chocolate-truffles": [
+        "tree_nut"
+      ],
+      "corpus-titled-chow-mein": [
+        "pork"
+      ],
+      "corpus-titled-churros": [
+        "caffeine"
+      ],
+      "corpus-titled-coca-cola-cake": [
+        "tree_nut"
+      ],
+      "corpus-titled-coconut-cookies": [
+        "caffeine"
+      ],
+      "corpus-titled-coconut-pie": [
+        "gluten"
+      ],
+      "corpus-titled-coconut-pound-cake": [
+        "alcohol"
+      ],
+      "corpus-titled-company-chicken": [
+        "gluten"
+      ],
+      "corpus-titled-company-potatoes": [
+        "gluten"
+      ],
+      "corpus-titled-congo-squares": [
+        "tree_nut",
+        "dairy"
+      ],
+      "corpus-titled-corn-bake": [
+        "gluten"
+      ],
+      "corpus-titled-corn-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-corn-dogs": [
+        "gluten"
+      ],
+      "corpus-titled-corn-flake-candy": [
+        "gluten",
+        "caffeine"
+      ],
+      "corpus-titled-corn-muffins": [
+        "honey"
+      ],
+      "corpus-titled-corned-beef-casserole": [
+        "eggs"
+      ],
+      "corpus-titled-cornflake-cookies": [
+        "gluten"
+      ],
+      "corpus-titled-couscous-salad": [
+        "dairy"
+      ],
+      "corpus-titled-cowboy-cookies": [
+        "tree_nut",
+        "dairy"
+      ],
+      "corpus-titled-crab-bisque": [
+        "fish"
+      ],
+      "corpus-titled-crab-rangoon": [
+        "fish"
+      ],
+      "corpus-titled-crab-salad": [
+        "fish"
+      ],
+      "corpus-titled-cream-cheese-ball": [
+        "pork"
+      ],
+      "corpus-titled-cream-of-potato-soup": [
+        "gluten"
+      ],
+      "corpus-titled-cream-pie": [
+        "tree_nut",
+        "caffeine"
+      ],
+      "corpus-titled-creamy-chicken-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-creamy-coleslaw": [
+        "eggs"
+      ],
+      "corpus-titled-curry-dip": [
+        "dairy"
+      ],
+      "corpus-titled-date-bars": [
+        "gluten"
+      ],
+      "corpus-titled-diabetic-cookies": [
+        "gluten"
+      ],
+      "corpus-titled-dishpan-cookies": [
+        "gluten",
+        "caffeine"
+      ],
+      "corpus-titled-divinity": [
+        "tree_nut"
+      ],
+      "corpus-titled-dream-cake": [
+        "tree_nut"
+      ],
+      "corpus-titled-dumplings": [
+        "meat"
+      ],
+      "corpus-titled-earthquake-cake": [
+        "gluten"
+      ],
+      "corpus-titled-enchilada-pie": [
+        "gluten"
+      ],
+      "corpus-titled-energy-bars": [
+        "honey"
+      ],
+      "corpus-titled-english-trifle": [
+        "eggs"
+      ],
+      "corpus-titled-fantasy-fudge": [
+        "tree_nut"
+      ],
+      "corpus-titled-field-s-cookies": [
+        "tree_nut"
+      ],
+      "corpus-titled-five-flavor-pound-cake": [
+        "tree_nut"
+      ],
+      "corpus-titled-flour-tortillas": [
+        "pork",
+        "animal_byproduct"
+      ],
+      "corpus-titled-four-layer-delight": [
+        "caffeine"
+      ],
+      "corpus-titled-four-layer-dessert": [
+        "caffeine"
+      ],
+      "corpus-titled-french-dip-sandwiches": [
+        "dairy"
+      ],
+      "corpus-titled-fresh-broccoli-salad": [
+        "dairy"
+      ],
+      "corpus-titled-fresh-strawberry-pie": [
+        "dairy"
+      ],
+      "corpus-titled-fried-catfish": [
+        "gluten"
+      ],
+      "corpus-titled-fried-green-tomatoes": [
+        "gluten"
+      ],
+      "corpus-titled-fried-ice-cream": [
+        "gluten"
+      ],
+      "corpus-titled-fried-okra": [
+        "gluten"
+      ],
+      "corpus-titled-frog-eye-salad": [
+        "dairy"
+      ],
+      "corpus-titled-fruit-bars": [
+        "tree_nut"
+      ],
+      "corpus-titled-fruit-cake": [
+        "alcohol"
+      ],
+      "corpus-titled-fruit-cake-cookies": [
+        "alcohol"
+      ],
+      "corpus-titled-fruit-cocktail-cake": [
+        "tree_nut"
+      ],
+      "corpus-titled-fruit-delight": [
+        "tree_nut",
+        "dairy"
+      ],
+      "corpus-titled-fruit-dessert": [
+        "dairy",
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-fruit-salad": [
+        "dairy"
+      ],
+      "corpus-titled-fudge-brownie-pie": [
+        "tree_nut"
+      ],
+      "corpus-titled-fudge-brownies": [
+        "caffeine"
+      ],
+      "corpus-titled-garlic-cheese-grits": [
+        "meat"
+      ],
+      "corpus-titled-german-chocolate-upside-down-cake": [
+        "eggs",
+        "gluten"
+      ],
+      "corpus-titled-german-sweet-chocolate-cake": [
+        "tree_nut"
+      ],
+      "corpus-titled-ginger-cookies": [
+        "dairy"
+      ],
+      "corpus-titled-gingersnap-cookies": [
+        "dairy"
+      ],
+      "corpus-titled-gingersnaps": [
+        "dairy"
+      ],
+      "corpus-titled-glazed-carrots": [
+        "meat"
+      ],
+      "corpus-titled-gnocchi": [
+        "tree_nut"
+      ],
+      "corpus-titled-gourmet-potatoes": [
+        "gluten",
+        "meat"
+      ],
+      "corpus-titled-granola-bars": [
+        "honey"
+      ],
+      "corpus-titled-green-bean-bake": [
+        "gluten"
+      ],
+      "corpus-titled-green-bean-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-green-rice": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-green-rice-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-grits-casserole": [
+        "pork",
+        "meat"
+      ],
+      "corpus-titled-ground-beef-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-gumdrop-cake": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-gumdrop-cookies": [
+        "dairy",
+        "gluten",
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-ham-and-potato-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-hamburger-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-hamburger-hot-dish": [
+        "dairy"
+      ],
+      "corpus-titled-hash-brown-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-hash-brown-potato-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-hash-brown-potatoes": [
+        "gluten"
+      ],
+      "corpus-titled-hash-browns-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-haystacks": [
+        "dairy",
+        "gluten",
+        "caffeine"
+      ],
+      "corpus-titled-heath-bar-cake": [
+        "tree_nut",
+        "gluten"
+      ],
+      "corpus-titled-heath-bars": [
+        "tree_nut",
+        "soy",
+        "caffeine"
+      ],
+      "corpus-titled-hermits": [
+        "tree_nut"
+      ],
+      "corpus-titled-hershey-bar-cake": [
+        "tree_nut"
+      ],
+      "corpus-titled-hershey-bar-pie": [
+        "soy"
+      ],
+      "corpus-titled-holiday-salad": [
+        "dairy"
+      ],
+      "corpus-titled-honey-mustard-chicken": [
+        "dairy"
+      ],
+      "corpus-titled-hot-broccoli-dip": [
+        "gluten"
+      ],
+      "corpus-titled-hot-chicken-salad-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-hot-clam-dip": [
+        "soy",
+        "fish"
+      ],
+      "corpus-titled-hot-dish": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-hot-mulled-cider": [
+        "alcohol"
+      ],
+      "corpus-titled-hot-tamale-pie": [
+        "gluten"
+      ],
+      "corpus-titled-hummingbird-cake": [
+        "dairy"
+      ],
+      "corpus-titled-hush-puppies": [
+        "gluten"
+      ],
+      "corpus-titled-ice-cream-cake": [
+        "gluten"
+      ],
+      "corpus-titled-ice-cream-dessert": [
+        "caffeine"
+      ],
+      "corpus-titled-ice-cream-pie": [
+        "caffeine"
+      ],
+      "corpus-titled-ice-cream-sandwiches": [
+        "gluten",
+        "caffeine"
+      ],
+      "corpus-titled-icebox-cake": [
+        "caffeine"
+      ],
+      "corpus-titled-italian-spaghetti-sauce": [
+        "pork"
+      ],
+      "corpus-titled-jumbo-raisin-cookies": [
+        "dairy"
+      ],
+      "corpus-titled-lemon-cake": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-lemon-cookies": [
+        "dairy"
+      ],
+      "corpus-titled-lemon-poppy-seed-bread": [
+        "gluten"
+      ],
+      "corpus-titled-lentil-soup": [
+        "pork"
+      ],
+      "corpus-titled-lima-bean-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-lobster-bisque": [
+        "fish"
+      ],
+      "corpus-titled-m-m-cookies": [
+        "dairy",
+        "soy",
+        "caffeine"
+      ],
+      "corpus-titled-macaroni-casserole": [
+        "meat"
+      ],
+      "corpus-titled-marshmallow-treats": [
+        "gluten"
+      ],
+      "corpus-titled-meatball-soup": [
+        "dairy"
+      ],
+      "corpus-titled-melting-moments": [
+        "gluten"
+      ],
+      "corpus-titled-mexican-chicken-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-mexican-fruit-cake": [
+        "dairy"
+      ],
+      "corpus-titled-mexican-wedding-cake": [
+        "dairy"
+      ],
+      "corpus-titled-milky-way-cake": [
+        "soy",
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-mincemeat": [
+        "animal_byproduct"
+      ],
+      "corpus-titled-mincemeat-cookies": [
+        "dairy",
+        "animal_byproduct"
+      ],
+      "corpus-titled-mississippi-mud-cake": [
+        "caffeine"
+      ],
+      "corpus-titled-mock-apple-pie": [
+        "soy"
+      ],
+      "corpus-titled-mock-pecan-pie": [
+        "gluten"
+      ],
+      "corpus-titled-molasses-cookies": [
+        "dairy"
+      ],
+      "corpus-titled-molasses-crinkles": [
+        "dairy"
+      ],
+      "corpus-titled-molasses-sugar-cookies": [
+        "dairy"
+      ],
+      "corpus-titled-monster-cookies": [
+        "gluten"
+      ],
+      "corpus-titled-mushroom-chicken": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-no-peek-chicken": [
+        "gluten",
+        "dairy"
+      ],
+      "corpus-titled-noodles": [
+        "meat"
+      ],
+      "corpus-titled-nuts-and-bolts": [
+        "peanut"
+      ],
+      "corpus-titled-oat-bran-muffins": [
+        "gluten"
+      ],
+      "corpus-titled-oatmeal-cake": [
+        "tree_nut"
+      ],
+      "corpus-titled-oatmeal-cookies": [
+        "dairy",
+        "caffeine"
+      ],
+      "corpus-titled-oatmeal-crispies": [
+        "dairy"
+      ],
+      "corpus-titled-oatmeal-drop-cookies": [
+        "tree_nut"
+      ],
+      "corpus-titled-oatmeal-muffins": [
+        "tree_nut"
+      ],
+      "corpus-titled-oatmeal-pie": [
+        "gluten"
+      ],
+      "corpus-titled-old-fashioned-bread-pudding": [
+        "alcohol"
+      ],
+      "corpus-titled-one-dish-meal": [
+        "gluten"
+      ],
+      "corpus-titled-orange-bread": [
+        "tree_nut"
+      ],
+      "corpus-titled-orange-sherbet": [
+        "eggs"
+      ],
+      "corpus-titled-orange-slice-cookies": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-oriental-salad": [
+        "soy"
+      ],
+      "corpus-titled-oyster-crackers": [
+        "dairy"
+      ],
+      "corpus-titled-party-chicken": [
+        "gluten"
+      ],
+      "corpus-titled-party-mix": [
+        "peanut"
+      ],
+      "corpus-titled-pasta-salad": [
+        "eggs"
+      ],
+      "corpus-titled-pea-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-peach-crisp": [
+        "gluten"
+      ],
+      "corpus-titled-peach-delight": [
+        "tree_nut"
+      ],
+      "corpus-titled-peanut-blossoms": [
+        "soy"
+      ],
+      "corpus-titled-peanut-butter-bonbons": [
+        "gluten"
+      ],
+      "corpus-titled-peanut-butter-chews": [
+        "gluten"
+      ],
+      "corpus-titled-peanut-butter-cup-cookies": [
+        "soy",
+        "caffeine"
+      ],
+      "corpus-titled-peanut-butter-fingers": [
+        "gluten"
+      ],
+      "corpus-titled-peanut-butter-kisses": [
+        "soy"
+      ],
+      "corpus-titled-peanut-butter-pie": [
+        "caffeine"
+      ],
+      "corpus-titled-peanut-butter-temptations": [
+        "soy",
+        "caffeine"
+      ],
+      "corpus-titled-peppermint-bark": [
+        "dairy"
+      ],
+      "corpus-titled-peppermint-patties": [
+        "caffeine"
+      ],
+      "corpus-titled-pineapple-cake": [
+        "dairy"
+      ],
+      "corpus-titled-pineapple-cookies": [
+        "dairy"
+      ],
+      "corpus-titled-pineapple-drop-cookies": [
+        "dairy"
+      ],
+      "corpus-titled-pineapple-salad": [
+        "tree_nut"
+      ],
+      "corpus-titled-pineapple-sheet-cake": [
+        "dairy"
+      ],
+      "corpus-titled-pistachio-pudding": [
+        "dairy"
+      ],
+      "corpus-titled-pistachio-salad": [
+        "dairy"
+      ],
+      "corpus-titled-pizzelles": [
+        "dairy"
+      ],
+      "corpus-titled-polenta": [
+        "meat"
+      ],
+      "corpus-titled-popcorn-balls": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-popsicles": [
+        "dairy"
+      ],
+      "corpus-titled-pork-chop-bake": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-pork-chop-casserole": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-pork-chops-and-rice": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-potato-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-potato-cheese-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-potato-gnocchi": [
+        "tree_nut",
+        "dairy"
+      ],
+      "corpus-titled-potluck-potatoes": [
+        "gluten"
+      ],
+      "corpus-titled-prime-rib": [
+        "dairy"
+      ],
+      "corpus-titled-pumpkin-bars": [
+        "dairy"
+      ],
+      "corpus-titled-pumpkin-cake": [
+        "dairy"
+      ],
+      "corpus-titled-pumpkin-cookies": [
+        "dairy"
+      ],
+      "corpus-titled-pumpkin-dessert": [
+        "tree_nut"
+      ],
+      "corpus-titled-pumpkin-muffins": [
+        "tree_nut"
+      ],
+      "corpus-titled-pumpkin-spice-cake": [
+        "dairy"
+      ],
+      "corpus-titled-pumpkin-squares": [
+        "tree_nut"
+      ],
+      "corpus-titled-punch-bowl-cake": [
+        "gluten"
+      ],
+      "corpus-titled-puppy-chow": [
+        "gluten"
+      ],
+      "corpus-titled-quesadillas": [
+        "gluten",
+        "meat"
+      ],
+      "corpus-titled-raisin-cake": [
+        "tree_nut"
+      ],
+      "corpus-titled-raisin-cookies": [
+        "dairy"
+      ],
+      "corpus-titled-ranger-cookies": [
+        "gluten",
+        "caffeine"
+      ],
+      "corpus-titled-raspberry-salad": [
+        "dairy"
+      ],
+      "corpus-titled-reese-s-cups": [
+        "soy"
+      ],
+      "corpus-titled-refried-beans": [
+        "pork",
+        "animal_byproduct"
+      ],
+      "corpus-titled-reuben-casserole": [
+        "eggs"
+      ],
+      "corpus-titled-rhubarb-crisp": [
+        "gluten"
+      ],
+      "corpus-titled-rhubarb-crunch": [
+        "gluten"
+      ],
+      "corpus-titled-rice": [
+        "meat"
+      ],
+      "corpus-titled-rice-and-broccoli-casserole": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-rice-krispies-treats": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-rice-pilaf": [
+        "gluten"
+      ],
+      "corpus-titled-roasted-asparagus": [
+        "dairy"
+      ],
+      "corpus-titled-roasted-cauliflower": [
+        "dairy"
+      ],
+      "corpus-titled-rocky-road-candy": [
+        "peanut"
+      ],
+      "corpus-titled-rocky-road-fudge": [
+        "peanut"
+      ],
+      "corpus-titled-rotel-chicken": [
+        "gluten"
+      ],
+      "corpus-titled-s-best-cookies": [
+        "gluten",
+        "caffeine"
+      ],
+      "corpus-titled-sad-cake": [
+        "gluten"
+      ],
+      "corpus-titled-scotcheroos": [
+        "dairy",
+        "gluten"
+      ],
+      "corpus-titled-seafood-casserole": [
+        "fish"
+      ],
+      "corpus-titled-seafood-gumbo": [
+        "fish"
+      ],
+      "corpus-titled-seafood-lasagna": [
+        "fish"
+      ],
+      "corpus-titled-seafood-pasta": [
+        "fish"
+      ],
+      "corpus-titled-seafood-pasta-salad": [
+        "fish"
+      ],
+      "corpus-titled-seafood-salad": [
+        "fish"
+      ],
+      "corpus-titled-self-filled-cupcakes": [
+        "gluten"
+      ],
+      "corpus-titled-shrimp-ball": [
+        "tree_nut"
+      ],
+      "corpus-titled-shrimp-bisque": [
+        "fish"
+      ],
+      "corpus-titled-shrimp-curry": [
+        "tree_nut"
+      ],
+      "corpus-titled-shrimp-etouffee": [
+        "gluten"
+      ],
+      "corpus-titled-skillet-cornbread": [
+        "pork",
+        "animal_byproduct"
+      ],
+      "corpus-titled-skillet-dinner": [
+        "gluten"
+      ],
+      "corpus-titled-slaw": [
+        "eggs"
+      ],
+      "corpus-titled-snack-crackers": [
+        "dairy"
+      ],
+      "corpus-titled-snack-mix": [
+        "peanut",
+        "soy",
+        "fish"
+      ],
+      "corpus-titled-soft-sugar-cookies": [
+        "tree_nut"
+      ],
+      "corpus-titled-sour-cream-apple-pie": [
+        "tree_nut"
+      ],
+      "corpus-titled-sour-cream-cake": [
+        "tree_nut"
+      ],
+      "corpus-titled-sour-cream-chicken": [
+        "gluten"
+      ],
+      "corpus-titled-sour-cream-potatoes": [
+        "gluten"
+      ],
+      "corpus-titled-spaghetti-salad": [
+        "dairy"
+      ],
+      "corpus-titled-special-k-bars": [
+        "gluten"
+      ],
+      "corpus-titled-spiced-nuts": [
+        "peanut"
+      ],
+      "corpus-titled-spring-rolls": [
+        "shellfish",
+        "pork"
+      ],
+      "corpus-titled-steak": [
+        "dairy"
+      ],
+      "corpus-titled-stir-fry": [
+        "shellfish"
+      ],
+      "corpus-titled-stir-fry-chicken": [
+        "soy",
+        "gluten"
+      ],
+      "corpus-titled-strawberry-delight": [
+        "gluten"
+      ],
+      "corpus-titled-strawberry-pie": [
+        "dairy"
+      ],
+      "corpus-titled-strawberry-salad": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-stuffed-acorn-squash": [
+        "pork",
+        "meat"
+      ],
+      "corpus-titled-stuffed-celery": [
+        "peanut"
+      ],
+      "corpus-titled-stuffed-chicken-breast": [
+        "pork"
+      ],
+      "corpus-titled-stuffed-chicken-breasts": [
+        "pork"
+      ],
+      "corpus-titled-stuffed-eggplant": [
+        "meat"
+      ],
+      "corpus-titled-stuffed-jalapenos": [
+        "gluten"
+      ],
+      "corpus-titled-stuffed-mushrooms": [
+        "pork"
+      ],
+      "corpus-titled-stuffed-squash": [
+        "pork",
+        "meat"
+      ],
+      "corpus-titled-stuffed-tomatoes": [
+        "fish"
+      ],
+      "corpus-titled-stuffed-zucchini": [
+        "gluten",
+        "pork"
+      ],
+      "corpus-titled-sugar-cream-pie": [
+        "eggs"
+      ],
+      "corpus-titled-sugar-free-apple-pie": [
+        "gluten"
+      ],
+      "corpus-titled-sugarless-cookies": [
+        "gluten"
+      ],
+      "corpus-titled-sunday-chicken": [
+        "gluten"
+      ],
+      "corpus-titled-swedish-nut-cake": [
+        "dairy"
+      ],
+      "corpus-titled-sweet-and-sour-carrots": [
+        "soy"
+      ],
+      "corpus-titled-sweet-and-sour-chicken": [
+        "gluten",
+        "soy",
+        "eggs"
+      ],
+      "corpus-titled-sweet-and-sour-meatballs": [
+        "soy"
+      ],
+      "corpus-titled-sweet-potato-bake": [
+        "gluten"
+      ],
+      "corpus-titled-sweet-potato-balls": [
+        "gluten"
+      ],
+      "corpus-titled-sweet-potato-casserole": [
+        "gluten",
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-sweet-potato-salad": [
+        "honey"
+      ],
+      "corpus-titled-sweet-potato-souffle": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-sweet-potatoes": [
+        "gluten",
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "corpus-titled-swiss-vegetable-medley": [
+        "gluten"
+      ],
+      "corpus-titled-taco-bake": [
+        "gluten"
+      ],
+      "corpus-titled-tater-tot-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-tater-tot-hot-dish": [
+        "gluten"
+      ],
+      "corpus-titled-texas-hash": [
+        "dairy"
+      ],
+      "corpus-titled-texas-potatoes": [
+        "gluten"
+      ],
+      "corpus-titled-texas-sheet-cake": [
+        "tree_nut"
+      ],
+      "corpus-titled-texas-trash": [
+        "peanut"
+      ],
+      "corpus-titled-thumbprint-cookies": [
+        "caffeine"
+      ],
+      "corpus-titled-toffee-squares": [
+        "tree_nut",
+        "caffeine"
+      ],
+      "corpus-titled-tomato-soup-cake": [
+        "tree_nut"
+      ],
+      "corpus-titled-tortellini-soup": [
+        "gluten",
+        "pork"
+      ],
+      "corpus-titled-tortilla-casserole": [
+        "gluten"
+      ],
+      "corpus-titled-trifle": [
+        "eggs",
+        "gluten"
+      ],
+      "corpus-titled-tuna-ball": [
+        "tree_nut"
+      ],
+      "corpus-titled-tuna-casserole": [
+        "eggs"
+      ],
+      "corpus-titled-tuna-pasta-salad": [
+        "eggs"
+      ],
+      "corpus-titled-tunnel-of-fudge-cake": [
+        "caffeine"
+      ],
+      "corpus-titled-turkey-salad": [
+        "tree_nut"
+      ],
+      "corpus-titled-turkey-stuffing": [
+        "pork"
+      ],
+      "corpus-titled-turtle-brownies": [
+        "gluten"
+      ],
+      "corpus-titled-turtle-cake": [
+        "gluten"
+      ],
+      "corpus-titled-twinkie-cake": [
+        "eggs",
+        "gluten",
+        "soy"
+      ],
+      "corpus-titled-upside-down-german-chocolate-cake": [
+        "eggs",
+        "gluten"
+      ],
+      "corpus-titled-velveeta-fudge": [
+        "caffeine"
+      ],
+      "corpus-titled-vermicelli-salad": [
+        "gluten"
+      ],
+      "corpus-titled-wassail": [
+        "alcohol"
+      ],
+      "corpus-titled-white-chili": [
+        "dairy"
+      ],
+      "corpus-titled-white-trash": [
+        "peanut",
+        "soy",
+        "caffeine"
+      ],
+      "corpus-titled-whole-wheat-banana-bread": [
+        "honey"
+      ],
+      "corpus-titled-wild-rice-casserole": [
+        "pork"
+      ],
+      "corpus-titled-wild-rice-soup": [
+        "pork"
+      ],
+      "corpus-titled-zucchini-bars": [
+        "tree_nut",
+        "dairy"
+      ],
+      "corpus-titled-zucchini-bread": [
+        "tree_nut"
+      ],
+      "corpus-titled-zucchini-brownies": [
+        "tree_nut"
+      ],
+      "corpus-titled-zucchini-cake": [
+        "dairy"
+      ],
+      "corpus-titled-zucchini-cookies": [
+        "dairy"
+      ],
+      "corpus-titled-zucchini-quiche": [
+        "gluten"
+      ],
+      "corpus-toasted-nut-crostini": [
+        "dairy"
+      ],
+      "corpus-waldorf-style-salad": [
+        "tree_nut"
+      ],
+      "corpus-yogurt-bowl": [
+        "tree_nut"
+      ],
+      "corpus-yorkshire-pudding": [
+        "animal_byproduct"
+      ],
+      "char-kway-teow": [
+        "alcohol"
+      ],
+      "xoi-vietnamese": [
+        "alcohol"
+      ]
+    },
+    "tags_add": {
+      "fruit-and-nuts": [
+        "snack"
+      ],
+      "nut-mix-roasted": [
+        "snack"
+      ]
+    },
+    "tags_remove": {
+      "fruit-and-nuts": [
+        "dinner",
+        "lunch"
+      ],
+      "nut-mix-roasted": [
+        "dinner",
+        "lunch"
+      ]
+    },
+    "recipes": {
+      "char-kway-teow": {
+        "ingredients": [
+          {
+            "ingredientId": "rice-noodles",
+            "grams": 220
+          },
+          {
+            "ingredientId": "shrimp",
+            "grams": 45
+          },
+          {
+            "ingredientId": "lap-cheong",
+            "grams": 20
+          },
+          {
+            "ingredientId": "egg-whole",
+            "grams": 40
+          },
+          {
+            "ingredientId": "bean-sprouts",
+            "grams": 40
+          },
+          {
+            "ingredientId": "chives",
+            "grams": 8
+          },
+          {
+            "ingredientId": "garlic",
+            "grams": 4
+          },
+          {
+            "ingredientId": "peanut-oil",
+            "grams": 22
+          },
+          {
+            "ingredientId": "dark-soy-sauce",
+            "grams": 10
+          },
+          {
+            "ingredientId": "light-soy-sauce",
+            "grams": 8
+          },
+          {
+            "ingredientId": "oyster-sauce",
+            "grams": 5
+          },
+          {
+            "ingredientId": "kecap-manis",
+            "grams": 5
+          },
+          {
+            "ingredientId": "sambal-oelek",
+            "grams": 5
+          }
+        ],
+        "servings": 1
+      },
+      "xoi-vietnamese": {
+        "ingredients": [
+          {
+            "ingredientId": "sticky-rice",
+            "grams": 340
+          },
+          {
+            "ingredientId": "lap-cheong",
+            "grams": 25
+          },
+          {
+            "ingredientId": "mung-beans",
+            "grams": 25
+          },
+          {
+            "ingredientId": "chicken-breast",
+            "grams": 20
+          },
+          {
+            "ingredientId": "shallot",
+            "grams": 8
+          },
+          {
+            "ingredientId": "canola-oil",
+            "grams": 9
+          },
+          {
+            "ingredientId": "scallion",
+            "grams": 5
+          },
+          {
+            "ingredientId": "soy-sauce",
+            "grams": 5
+          }
+        ],
+        "servings": 1,
+        "yield_grams": 265
+      }
+    }
+  }
+}

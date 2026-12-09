@@ -1,0 +1,388 @@
+/* Detail panel (right rail / bottom sheet): keto badges, "what the numbers
+ * are" label, share-of-energy bar, day-plan controls, swaps, recipe list and
+ * the Remix additions. Loaded after components.css, so rules here may
+ * override it. Colours come from tokens.css and follow the theme. */
+
+.detail-panel {
+  /* Not the animal / plant / dairy tokens: the colour-group bar right above
+   * the energy bar already uses those for something else. */
+  --detail-energy-fat: var(--color-axis-x);
+  --detail-energy-protein: var(--color-axis-z);
+  --detail-energy-carbs: var(--color-accent);
+  --detail-caution: var(--color-axis-x);
+}
+
+/* --- Header badges: keto tier (foods, categories) or diets (meals) --- */
+
+.detail-badge {
+  font-weight: var(--font-weight-medium);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-2);
+}
+.detail-badge.is-friendly {
+  border-color: color-mix(in srgb, var(--color-score-good) 60%, var(--color-border));
+  background: color-mix(in srgb, var(--color-score-good) 18%, transparent);
+}
+.detail-badge.is-limit {
+  border-color: color-mix(in srgb, var(--detail-caution) 60%, var(--color-border));
+  background: color-mix(in srgb, var(--detail-caution) 18%, transparent);
+}
+.detail-badge.is-avoid {
+  border-color: color-mix(in srgb, var(--color-danger) 60%, var(--color-border));
+  background: color-mix(in srgb, var(--color-danger) 14%, transparent);
+}
+
+/* --- Notices (saved / copied) and notes (restrictions, draft) --- */
+
+.detail-notice,
+.detail-note {
+  margin: 0 0 var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--font-size-sm);
+  line-height: 1.45;
+  border: 1px solid var(--color-border);
+  border-left-width: 4px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-2);
+}
+.detail-notice { border-left-color: var(--color-score-good); }
+.detail-note { border-left-color: var(--detail-caution); }
+
+.detail-flag { color: var(--color-danger); }
+
+/* --- Where a meal's numbers come from --- */
+
+.detail-basis {
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-left-width: 4px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-2);
+}
+.detail-basis[data-basis="estimate"],
+.detail-basis[data-basis="draft"] { border-left-color: var(--detail-caution); }
+.detail-basis[data-basis="recipe"] { border-left-color: var(--color-score-good); }
+.detail-basis-label {
+  margin: 0;
+  font-size: var(--font-size-sm);
+}
+.detail-basis-note {
+  margin: 4px 0 0;
+  font-size: var(--font-size-xs);
+  line-height: 1.45;
+}
+.detail-basis-link {
+  margin: var(--space-2) 0 0;
+  font-size: var(--font-size-sm);
+}
+.detail-recipe-link {
+  color: var(--color-accent);
+  font-weight: var(--font-weight-medium);
+}
+.detail-recipe-link:hover { color: var(--color-accent-hover); }
+.detail-recipe-link::after { content: " \2197"; }
+
+/* --- Nutrient table --- */
+
+.detail-nutrients tr.detail-nutrient-primary th {
+  color: var(--color-text);
+  font-weight: var(--font-weight-medium);
+}
+.detail-nutrients tr.detail-nutrient-primary td {
+  font-size: var(--font-size-md);
+}
+.detail-nutrients tr.detail-nutrient-primary strong {
+  font-weight: var(--font-weight-bold);
+}
+.detail-coverage {
+  display: block;
+  font-size: var(--font-size-xs);
+}
+
+/* Beside the sodium of a recipe that lists no added salt. */
+.detail-salt-note {
+  display: block;
+  font-size: var(--font-size-xs);
+  cursor: help;
+}
+
+/* --- Share of energy --- */
+
+.detail-energy {
+  margin-top: var(--space-4);
+}
+.detail-energy-title {
+  margin-bottom: var(--space-1);
+}
+.detail-energy-bar {
+  /* A hairline of the bar's own background between shares, so two
+   * neighbouring colours never read as one. The segment colours are the
+   * --detail-energy-* properties above, applied inline by the panel. */
+  gap: 1px;
+}
+.detail-energy-note {
+  margin: var(--space-2) 0 0;
+  font-size: var(--font-size-xs);
+  line-height: 1.4;
+}
+
+/* --- Carb budget line and "Add to today" --- */
+
+.detail-budget {
+  margin: var(--space-3) 0 0;
+  font-size: var(--font-size-sm);
+  line-height: 1.45;
+}
+
+.detail-day {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+.detail-day-label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+.detail-day-servings {
+  width: 5.5rem;
+  min-height: 44px;
+}
+.detail-day-servings[aria-invalid="true"] {
+  border-color: var(--color-danger);
+}
+.detail-day-add[disabled],
+.detail-copy-recipe[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.detail-day-status,
+.detail-day-total {
+  flex: 1 0 100%;
+  margin: 0;
+  font-size: var(--font-size-xs);
+  line-height: 1.4;
+}
+.detail-day-status.is-error {
+  color: var(--color-danger);
+}
+
+/* --- Lower-carb swaps --- */
+
+.detail-swap-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+.detail-swap,
+.detail-swap-meal {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: 36px;
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--font-size-sm);
+  text-align: left;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+.detail-swap:hover,
+.detail-swap-meal:hover {
+  background: var(--color-surface-2);
+  border-color: var(--color-accent);
+}
+.detail-swap-carbs {
+  flex: 0 0 auto;
+  font-size: var(--font-size-xs);
+  white-space: nowrap;
+}
+.detail-swap-kind {
+  font-size: var(--font-size-xs);
+}
+.detail-swap-heading {
+  margin: var(--space-2) 0 var(--space-1);
+  font-size: var(--font-size-xs);
+}
+
+/* --- Gram recipe: ingredient list and copy --- */
+
+.detail-recipe-yield {
+  margin: 0 0 var(--space-2);
+  font-size: var(--font-size-xs);
+}
+.detail-recipe-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: var(--font-size-sm);
+  font-variant-numeric: tabular-nums;
+}
+.detail-recipe-row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: 6px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+.detail-recipe-row:last-child {
+  border-bottom: 0;
+}
+.detail-recipe-grams {
+  flex: 0 0 auto;
+  color: var(--color-text-muted);
+}
+.detail-recipe-row.is-restricted .detail-recipe-name {
+  color: var(--color-danger);
+}
+.detail-recipe-actions {
+  margin-top: var(--space-3);
+}
+.detail-recipe-hint {
+  margin: var(--space-2) 0 0;
+  font-size: var(--font-size-xs);
+  line-height: 1.4;
+}
+
+/* --- Remix additions --- */
+
+.remix-chip.is-restricted {
+  border-color: var(--color-danger);
+  background: color-mix(in srgb, var(--color-danger) 10%, var(--color-surface));
+}
+.remix-chip.is-soft {
+  border-color: var(--detail-caution);
+}
+.remix-chip.is-soft .detail-flag,
+.detail-recipe-row.is-soft .detail-flag {
+  color: var(--detail-caution);
+}
+.remix-chips-empty {
+  display: block;
+  margin: 0 0 var(--space-2);
+  font-size: var(--font-size-xs);
+  line-height: 1.4;
+}
+.remix-chip-remove[disabled],
+.remix-chip-remove[disabled]:hover {
+  opacity: 0.35;
+  color: var(--color-text-muted);
+  background: transparent;
+  cursor: not-allowed;
+}
+.remix-restricted-note {
+  margin: 0 0 var(--space-2);
+  font-size: var(--font-size-xs);
+  line-height: 1.4;
+}
+.remix-draft-note {
+  font-size: var(--font-size-xs);
+}
+.remix-swaps {
+  margin-bottom: var(--space-2);
+}
+.remix-swap-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: var(--font-size-xs);
+  line-height: 1.6;
+}
+
+.remix-add-option {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  color: var(--color-text);
+}
+.remix-add-option.is-active {
+  background: var(--color-surface-2);
+}
+.remix-add-option.is-restricted {
+  cursor: not-allowed;
+}
+.remix-add-option.is-restricted:hover {
+  background: transparent;
+}
+.remix-add-option.is-restricted .remix-add-option-name {
+  color: var(--color-text-muted);
+  text-decoration: line-through;
+}
+.remix-add-option-hint {
+  font-size: var(--font-size-xs);
+}
+
+.remix-save-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 100%;
+}
+.remix-name-label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+.remix-save-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+/* --- Touch: every control here is at least 44 px in the direction a finger
+ *     can miss --- */
+
+@media (max-width: 1150px) {
+  .remix-chip {
+    padding: 0 0 0 12px;
+    font-size: var(--font-size-sm);
+  }
+  .remix-chip-remove {
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+  }
+  .remix-mode-toggle .seg-btn {
+    min-height: 44px;
+    padding: 2px 14px;
+    font-size: var(--font-size-xs);
+  }
+  .remix-add-input,
+  .remix-name-input {
+    min-height: 44px;
+  }
+  .remix-add-option {
+    min-height: 44px;
+    justify-content: center;
+    padding: 6px var(--space-3);
+  }
+  .detail-swap,
+  .detail-swap-meal {
+    min-height: 44px;
+  }
+  .detail-panel .btn-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 var(--space-1);
+    font-size: var(--font-size-sm);
+  }
+  .detail-recipe-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "id": "310-ingredient-tags",
+  "description": "Restriction tags on ingredients: lard is pork; gelatin gets its own tag; fish are no longer tagged meat, so Pescatarian keeps them; allergens the rows themselves name are tagged and three wrong tags removed; sauces made with mirin, sake or wine are tagged alcohol.",
+  "ingredients": {
+    "set": {
+      "xo-sauce": {
+        "notes": "Premium Cantonese sauce of dried scallops, dried shrimp, cured ham (Jinhua), chili and oil."
+      },
+      "demi-glace": {
+        "notes": "Reduced veal stock + espagnole (a flour-thickened brown sauce), finished with sherry; haute French."
+      },
+      "ponzu": {
+        "notes": "Citrus-soy Japanese sauce; the base is simmered with mirin and bonito flakes."
+      },
+      "teriyaki-sauce": {
+        "notes": "Sweet soy glaze made with mirin or sake; chicken / beef marinade."
+      },
+      "eel-sauce": {
+        "notes": "Thick sweet reduction of soy sauce, mirin and sake; sushi glaze."
+      },
+      "gochujang": {
+        "notes": "Korean fermented chili paste, usually made with barley malt. Sweet, savory, hot."
+      },
+      "naan": {
+        "notes": "Leavened Indian flatbread, usually enriched with yogurt and ghee."
+      },
+      "baklava": {
+        "notes": "Layered filo brushed with butter, nuts, syrup."
+      },
+      "marmite": {
+        "notes": "British extract of brewer's yeast; not gluten-free."
+      },
+      "vegemite": {
+        "notes": "Salty extract of brewer's yeast, which carries gluten; cousin of Marmite."
+      },
+      "saltine-crackers": {
+        "notes": "Refined wheat-flour cracker; salty."
+      }
+    },
+    "contains_add": {
+      "lard": [
+        "pork"
+      ],
+      "xo-sauce": [
+        "pork",
+        "meat",
+        "shellfish"
+      ],
+      "gelatin": [
+        "gelatin"
+      ],
+      "gelatin-unflavored": [
+        "gelatin"
+      ],
+      "gelatin-cherry": [
+        "gelatin"
+      ],
+      "gelatin-lime": [
+        "gelatin"
+      ],
+      "gummy-bear": [
+        "gelatin"
+      ],
+      "marshmallow": [
+        "gelatin",
+        "animal_byproduct"
+      ],
+      "teriyaki-sauce": [
+        "alcohol"
+      ],
+      "eel-sauce": [
+        "alcohol"
+      ],
+      "ponzu": [
+        "alcohol",
+        "fish",
+        "gluten",
+        "soy"
+      ],
+      "demi-glace": [
+        "alcohol",
+        "gluten"
+      ],
+      "fish-sauce": [
+        "fish"
+      ],
+      "worcestershire": [
+        "fish"
+      ],
+      "caesar-dressing": [
+        "fish"
+      ],
+      "dashi": [
+        "fish"
+      ],
+      "furikake": [
+        "fish"
+      ],
+      "nuoc-cham": [
+        "fish"
+      ],
+      "tarama": [
+        "fish",
+        "gluten"
+      ],
+      "shrimp-paste": [
+        "shellfish"
+      ],
+      "curry-paste-red": [
+        "shellfish"
+      ],
+      "nam-prik-pao": [
+        "shellfish"
+      ],
+      "oyster-sauce": [
+        "shellfish"
+      ],
+      "white-tortilla": [
+        "gluten"
+      ],
+      "saltine-crackers": [
+        "gluten"
+      ],
+      "baklava": [
+        "gluten",
+        "tree_nut",
+        "dairy"
+      ],
+      "vegemite": [
+        "gluten"
+      ],
+      "marmite": [
+        "gluten"
+      ],
+      "gochujang": [
+        "gluten"
+      ],
+      "ssamjang": [
+        "gluten",
+        "sesame"
+      ],
+      "hummus": [
+        "sesame"
+      ],
+      "baba-ganoush": [
+        "sesame"
+      ],
+      "walnut-oil": [
+        "tree_nut"
+      ],
+      "nougat": [
+        "tree_nut",
+        "eggs",
+        "honey"
+      ],
+      "chestnut-puree-sweetened": [
+        "tree_nut"
+      ],
+      "massaman-paste": [
+        "peanut"
+      ],
+      "croissant": [
+        "dairy"
+      ],
+      "brioche": [
+        "dairy",
+        "eggs"
+      ],
+      "pesto-basil": [
+        "dairy"
+      ],
+      "naan": [
+        "dairy"
+      ],
+      "cake-mix-angel-food": [
+        "eggs"
+      ],
+      "ikura": [
+        "soy"
+      ],
+      "honey-mustard": [
+        "honey"
+      ]
+    },
+    "contains_remove": {
+      "cod": [
+        "meat"
+      ],
+      "tilapia": [
+        "meat"
+      ],
+      "halibut": [
+        "meat"
+      ],
+      "sole": [
+        "meat"
+      ],
+      "haddock": [
+        "meat"
+      ],
+      "pollock": [
+        "meat"
+      ],
+      "salmon": [
+        "meat"
+      ],
+      "tuna": [
+        "meat"
+      ],
+      "mackerel": [
+        "meat"
+      ],
+      "sardines": [
+        "meat"
+      ],
+      "anchovies": [
+        "meat"
+      ],
+      "trout": [
+        "meat"
+      ],
+      "catfish": [
+        "meat"
+      ],
+      "sea-bass": [
+        "meat"
+      ],
+      "snapper": [
+        "meat"
+      ],
+      "grouper": [
+        "meat"
+      ],
+      "mahi-mahi": [
+        "meat"
+      ],
+      "swordfish": [
+        "meat"
+      ],
+      "monkfish": [
+        "meat"
+      ],
+      "flounder": [
+        "meat"
+      ],
+      "herring": [
+        "meat"
+      ],
+      "tuna-bluefin": [
+        "meat"
+      ],
+      "tuna-skipjack": [
+        "meat"
+      ],
+      "pike": [
+        "meat"
+      ],
+      "perch": [
+        "meat"
+      ],
+      "carp": [
+        "meat"
+      ],
+      "bass-striped": [
+        "meat"
+      ],
+      "canned-tuna-water": [
+        "meat"
+      ],
+      "canned-tuna-oil": [
+        "meat"
+      ],
+      "canned-sardines-oil": [
+        "meat"
+      ],
+      "canned-anchovies-oil": [
+        "meat"
+      ],
+      "smoked-salmon-lox": [
+        "meat"
+      ],
+      "smoked-mackerel": [
+        "meat"
+      ],
+      "smoked-trout": [
+        "meat"
+      ],
+      "salt-cod-bacalao": [
+        "meat"
+      ],
+      "caviar": [
+        "meat"
+      ],
+      "anchovy-paste": [
+        "meat"
+      ],
+      "yellowtail-hamachi": [
+        "meat"
+      ],
+      "ahi-tuna": [
+        "meat"
+      ],
+      "branzino": [
+        "meat"
+      ],
+      "arctic-char": [
+        "meat"
+      ],
+      "pomfret": [
+        "meat"
+      ],
+      "whitebait": [
+        "meat"
+      ],
+      "canned-salmon": [
+        "meat"
+      ],
+      "canned-mackerel": [
+        "meat"
+      ],
+      "pickled-herring": [
+        "meat"
+      ],
+      "marlin": [
+        "meat"
+      ],
+      "whitefish-lake": [
+        "meat"
+      ],
+      "tilefish": [
+        "meat"
+      ],
+      "baking-powder": [
+        "gluten"
+      ],
+      "beyond-meat-burger": [
+        "soy"
+      ],
+      "tarama": [
+        "eggs"
+      ]
+    }
+  }
+}

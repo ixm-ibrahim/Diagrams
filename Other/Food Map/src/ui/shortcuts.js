@@ -1,35 +1,54 @@
-/* Phase 11: global keyboard shortcuts + the ? help overlay.
+/* Global keyboard shortcuts and the ? help overlay.
  *
- *   R       reset camera to the default isometric (matches the ⟲ snap)
- *   T       toggle 3D / Table view
- *   1 2 3   snap to X / Y / Z axis (matches the X/Y/Z snap buttons)
- *   [       collapse the left rail
- *   ]       expand the left rail
- *   ?       open the help overlay (Esc or click backdrop closes)
+ *   R       reset the camera to the default angle (same as the ⟲ button)
+ *   T       switch between the 3D map and the table
+ *   1 2 3   look along the X / Y / Z axis (same as the X / Y / Z buttons)
+ *   [  ]    collapse / expand the left panel
+ *   ?       show or hide the help overlay (Esc or a click outside closes it)
  *
- * Esc is already handled inside individual components (axis picker,
- * detail panel, etc.) — we don't override it here to avoid stomping
- * those local close behaviors.
+ * Esc is otherwise left to the components that own it (axis picker, detail
+ * panel, menus): each closes itself, and taking the key here would break
+ * that.
  *
- * Shortcuts are suppressed while the user is typing in a text field
- * (input/textarea/contenteditable), so they don't fire on every "t"
- * in the ingredient search.
+ * A shortcut is a bare key, so it must never fire while that key press is
+ * meant for something else: text being typed, a select that jumps to an
+ * option by letter, a slider being moved, or a browser combination such as
+ * Ctrl+R.
  */
+
+const TYPING_TAGS = new Set(['INPUT', 'TEXTAREA', 'SELECT']);
+
+/* Custom controls that take typed keys the way the native ones above do. */
+const TYPING_ROLES =
+  '[role="textbox"], [role="searchbox"], [role="combobox"], [role="spinbutton"], [role="slider"]';
+
+/* True when a key pressed on `target` belongs to that control: a text field,
+ * a select, a slider, or anything editable. Every <input> counts, whatever
+ * its type; leaving a checkbox out would save one click and risk a camera
+ * jump while someone tabs through a form.
+ *
+ * Shared with the guided tour, which also listens for bare keys on the whole
+ * document. Checked by node type and tag name, not `instanceof`, so that it
+ * also holds for an element from another frame. */
+export function isTypingTarget(target) {
+  if (!target || target.nodeType !== 1) return false;
+  if (target.isContentEditable) return true;
+  if (TYPING_TAGS.has(target.tagName)) return true;
+  return typeof target.closest === 'function' && target.closest(TYPING_ROLES) !== null;
+}
 
 export function mountShortcuts({ state, onSnap }) {
   const overlay = buildHelpOverlay();
   document.body.appendChild(overlay.root);
 
-  function isTyping(target) {
-    if (!target) return false;
-    if (target.isContentEditable) return true;
-    const tag = target.tagName;
-    return tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
-  }
-
   document.addEventListener('keydown', (ev) => {
+    // Something earlier in the chain already used this key press.
+    if (ev.defaultPrevented) return;
     if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
-    if (isTyping(ev.target)) return;
+    // A key press that is part of composing a character (IME) is text.
+    if (ev.isComposing || isTypingTarget(ev.target)) return;
+    // A held key repeats; none of these actions is meant to run in a burst.
+    if (ev.repeat) return;
 
     switch (ev.key) {
       case 'r': case 'R':
@@ -57,6 +76,46 @@ export function mountShortcuts({ state, onSnap }) {
         return;
     }
   });
+
+  wireEmptyViewDialog();
+}
+
+/* The keyboard side of the "No items match" dialog (#empty-filter in
+ * index.html; main.js shows it when the filters hide everything and its OK
+ * hides it). An alert dialog takes the focus when it appears, so that it is
+ * read out and OK is one key away; Escape answers it as OK does; and the
+ * focus goes back to where it was, not to the top of the page. */
+function wireEmptyViewDialog() {
+  const dialog = document.getElementById('empty-filter');
+  const ok = dialog && dialog.querySelector('.empty-filter-ok');
+  if (!dialog || !ok || typeof MutationObserver !== 'function') return;
+  let cameFrom = null;
+
+  const sync = () => {
+    if (!dialog.hidden) {
+      if (dialog.contains(document.activeElement)) return;
+      cameFrom = document.activeElement;
+      try { ok.focus({ preventScroll: true }); } catch { /* not focusable */ }
+      return;
+    }
+    const back = cameFrom;
+    cameFrom = null;
+    const active = document.activeElement;
+    const focusLost = !active || active === document.body || dialog.contains(active);
+    if (focusLost && back && back !== document.body && back.isConnected) {
+      try { back.focus({ preventScroll: true }); } catch { /* no longer focusable */ }
+    }
+  };
+  new MutationObserver(sync).observe(dialog, { attributes: true, attributeFilter: ['hidden'] });
+
+  /* Capture phase, and the key stops here: it answers the dialog alone, not
+   * the selection or the phone drawer behind it. */
+  document.addEventListener('keydown', (ev) => {
+    if (ev.key !== 'Escape' || dialog.hidden || ev.defaultPrevented) return;
+    ev.preventDefault();
+    ev.stopPropagation();
+    ok.click();
+  }, true);
 }
 
 function buildHelpOverlay() {

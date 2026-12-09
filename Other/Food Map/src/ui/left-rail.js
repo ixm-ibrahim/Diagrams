@@ -111,7 +111,7 @@ export function mountLeftRail(root, { state }) {
   });
   syncCollapseAllVisibility();
 
-  const mobileMq = matchMedia('(max-width: 768px)');
+  const mobileMq = matchMedia('(max-width: 1150px)');
   const isMobile = () => mobileMq.matches;
 
   function setOpen(open) {
@@ -151,13 +151,18 @@ export function mountLeftRail(root, { state }) {
    * toggle (createRailSection) flips its data-collapsed on click; this
    * delegated listener runs afterward (bubbling) and, if the just-clicked
    * section is now OPEN, collapses its siblings. Desktop keeps independent
-   * sections. */
+   * sections.
+   * A long section closing above the tapped header pulls everything below
+   * it up, often past the top of the drawer, so the header and the start of
+   * its content would be lost from view. The drawer is scrolled by the
+   * same amount, which keeps the tapped header where the finger left it. */
   sections.addEventListener('click', (ev) => {
     if (!isMobile()) return;
     const toggle = ev.target.closest('.rail-section-toggle');
     if (!toggle || !sections.contains(toggle)) return;
     const opened = toggle.closest('.rail-section');
     if (!opened || opened.dataset.collapsed === 'true') return; // it just closed
+    const topBefore = toggle.getBoundingClientRect().top;
     for (const other of sections.querySelectorAll('.rail-section')) {
       if (other === opened || other.dataset.collapsed === 'true') continue;
       other.dataset.collapsed = 'true';
@@ -166,6 +171,9 @@ export function mountLeftRail(root, { state }) {
       if (t) t.setAttribute('aria-expanded', 'false');
       if (c) c.textContent = '▸';
     }
+    const shift = toggle.getBoundingClientRect().top - topBefore;
+    const scroller = scrollingAncestor(toggle);
+    if (shift !== 0 && scroller) scroller.scrollTop += shift;
   });
 
   // Esc dismisses the mobile drawer (overlay over canvas). On desktop
@@ -173,7 +181,7 @@ export function mountLeftRail(root, { state }) {
   // desktop stays available for the detail panel.
   document.addEventListener('keydown', (ev) => {
     if (ev.key === 'Escape' && state.get('leftRailOpen')
-        && matchMedia('(max-width: 768px)').matches) {
+        && matchMedia('(max-width: 1150px)').matches) {
       setOpen(false);
     }
   });
@@ -183,6 +191,15 @@ export function mountLeftRail(root, { state }) {
     addSection: (section) => sections.appendChild(section),
     collapseAll,
   };
+}
+
+/* The nearest ancestor that scrolls its content vertically (the drawer). */
+function scrollingAncestor(el) {
+  for (let node = el.parentElement; node; node = node.parentElement) {
+    const overflow = getComputedStyle(node).overflowY;
+    if ((overflow === 'auto' || overflow === 'scroll') && node.scrollHeight > node.clientHeight) return node;
+  }
+  return null;
 }
 
 /**
