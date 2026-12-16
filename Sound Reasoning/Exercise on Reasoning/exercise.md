@@ -22,7 +22,7 @@ Consider a simple deduction:
 
 It seems so sound: if statements 1 and 2 are true, then obviously statement 3 must be true as well. But why?
 
-Let's start by looking at the two premises. They are simple and straightforward: each assigns a property to some definition:
+Let's start by looking at the two premises. They are simple and straightforward, assigning a property to some definition (ie. a label that references something):
 
   1. "All squares have 4 sides" is really saying, "the 'square' definition has the property of {4 sides}".
   2. "This object is a square" is really saying, "the 'this object' definition has the property of {square}".
@@ -158,19 +158,19 @@ When introspecting on each sentence, we realize that... *something* seems to be 
   2. Directly seeing the object's shape
   3. Directly feeling hunger
 
-Notice how each one requires direct awareness of something (whether it is a sensory experience, feeling, or thought) - revealing that, before any statement can be established as "true", awareness of *something* has to come first. This kind of fundamental awareness is called "phenomenology" - the study of phenomena, or what occurs in awareness. And what's interesting is that nothing can occur *before* awareness, as we can see by trying to put something before it. Consider the following statements:
+Notice how each one requires direct awareness of something (whether it is a sensory experience, feeling, or thought) - revealing that, before any statement can be established as "true", awareness of *something* has to come first. This kind of fundamental awareness is called "phenomenology" - the study of phenomena, or what occurs in awareness. And what's interesting is that nothing comes *before* awareness, as we can see by trying to put something before it. Consider the following statements:
 
   1. This object was there before I saw it.
   2. The sun rose before I woke up.
   3. My eyes and brain process light before I see the object.
 
-But to establish each of these statements as "true" (or "false"), something seems to be required first:
+Each of these explains what occurs in reality before some awareness can even occur. But to establish each of these statements as "true" (or "false"), something needed to have happened first:
 
-  1. Directly seeing the object, having awareness of its existence
-  2. Directly seeing the daylight, having awareness of its existence
-  3. Directly seeing eyes and a brain (or understanding a description of how they work), having awareness of their existence
+  1. Directly seeing the object (ie. having awareness of its existence)
+  2. Directly seeing the daylight (ie. having awareness of its existence)
+  3. Directly seeing eyes and a brain, specifically understanding how they work (ie. having awareness of their existence)
 
-Notice how each one again requires direct awareness of something - revealing that understanding any statement as "true" or "false" first requires having awareness of what the statement means to begin with. This even includes trying to explain how awareness works ontologically (ie. in terms of what exists, or in reality): it can certainly explain the physics of how awareness occurs, but it still requires awareness of those physics beforehand. This means that direct awareness must be the start of any reasoning towards truth, where nothing can come "before" it in that pipeline. Let's call discrete instances of phenomenological awareness "observations", to use a more intuitive word.
+Notice how each one still requires direct awareness of something - revealing that understanding any statement as "true" or "false" first requires having awareness of what the statement means to begin with. This even includes trying to explain how awareness works ontologically (ie. in terms of what exists, or in reality): it can certainly explain the physics of how awareness occurs, but it still requires awareness of those physics beforehand to explain it (in other words: we still need awareness in order to discover how awareness works). This means that direct awareness must be the start of any reasoning towards truth, where nothing can come "before" it in that pipeline. To use a more intuitive word, let's call discrete instances of phenomenological awareness "observations".
 
 As such, if the foundation behind any truth is direct observations, then we can now identify the start of any reasoning towards truth:
 
@@ -194,7 +194,7 @@ Without being able to directly observe whether or not these statements are true,
   2. Understand what it means for the soup in this pot to be salty (without tasting the soup)
   3. Understand what it means for the apple in this bag to be green (without seeing inside the bag)
 
-Notice how each statement is already understood without being established as "true" or "false" - revealing that understanding is required before knowing a thing's truth-value. Let's verify this by considering the opposite case, where we hear true statements without understanding what they mean:
+Notice how each statement is already understood without being established as "true" or "false" - suggesting that understanding is required before knowing a thing's truth-value. Let's verify this by considering the opposite case, where we hear true statements without understanding what they mean:
 
   1. "The symmetry group of a square is the dihedral group of order 8."
   2. "The salt dissolved in a salty soup lowers the chemical potential of its water."
@@ -265,7 +265,7 @@ Also notice how making distinctions doesn't, by itself, establish understanding,
   2. With "theobj ectisn owhere": we can still distinguish each jumble of letters from the next
   3. With "The symmetry group of a square is the dihedral group of order 8" (or "order 6"): we can still distinguish the words in the sentence
 
-Putting all this together: observations are turned into distinctions (a distinction mechanism), and distinctions somehow get turned into understanding (a ??? mechanism, for now).Substituting this for the understanding mechanism, we now get:
+Putting all this together: observations are turned into distinctions (a distinction mechanism), and distinctions somehow get turned into understanding (a ??? mechanism, for now). Substituting this for the understanding mechanism, we now get:
 
                                         _________________[understanding mechanism]_________________
                                         |    {distinction-generating, understanding-generating}    |
@@ -278,89 +278,66 @@ With this in place, we now have two leads inside the understanding mechanism: ho
 
 ### 4.2. From observations to distinctions
 
-With the Sanskrit lines, we had observations without understanding - let's see if we can also have an observation without distinctions, by trying to observe the first of those lines without the distinctions that we still make in it:
+How then do observations become distinctions? Let's take the line "the object is nowhere" from the previous section, and remove what makes its parts different one step at a time:
 
-    asyāṃpeṭikāyāṃvastucaturasram
+  1. the object is nowhere    (a meaningful statement about "this object")
+  2. theobjectisnowhere       (the same statement without spaces)
+  3. vastukutrāpināsti        (the same sentence in Sanskrit)
+  4. ooooooooooooooooo        (every letter replaced by the same character)
+  5. ─────────────────        (the letters joined into a single stroke)
+  6.                          (the stroke printed in the color of the page)
 
-  1. Observe "a" and "ā" as the same shape (they remain different)
-  2. Observe any two letters next to each other as one letter (they remain apart)
-  3. Observe the line as no different from the page around it (it remains different)
+Here is what changes at each step:
 
-Notice how each distinction remains - revealing that what we want doesn't dictate whether these distinctions occur as we observe the line. Let's call what occurs regardless of what we want "involuntary".
+  1. We can fully understand the statement, distinguishing each concept in the statement from the other
+  2. We can no longer tell whether it says "now here" or "nowhere", but we can still distinguish the words from each other
+  3. We can no longer distinguish the words from one another, but we can still distinguish one letter from the next
+  4. We can no longer distinguish the letters by their shape, but we still distinguish each one from the next
+  5. We can no longer distinguish one letter from the next, but we still distinguish the line from the page
+  6. We can no longer distinguish the line from the page - and suddenly, there is no longer a line to observe
 
-Also notice how we didn't find an observation of the line without distinctions: if the line weren't different from the page around it, there would be no line to observe at all. This reveals that observing the line does, by itself, establish distinctions (whereas it didn't, by itself, establish understanding). Let's call distinctions that observing something establishes by itself "direct".
+Notice how, at each step, what we observe is exactly what we can still tell apart - and the moment we can't do that anymore, there ends up being nothing is left to observe (now, we can expand the scope of our obsrvations to notice that the line of spaces is surrounded by other characters and the whole page it's on, but that's going beyond the point of the example: the scope is just the space the line occupies). This reveals that observations never occur without distinctions: observing something doesn't, by itself, establish understanding it - but it does, by itself, directly cause distinctions to occur.
 
-As such, the distinction mechanism can't be split the way the truth mechanism and the understanding mechanism were: there is no other part of reasoning towards truth for us to find between an observation and its direct distinctions. An explanation of how our eyes and brain tell "a" apart from "ā" doesn't give us such a part either: it can certainly explain the physics of how that occurs, but it still requires telling apart the things that it describes (an eye from a brain, one nerve from the next) beforehand - and we told the two letters apart without that explanation. This exposes direct distinctions as the most fundamental part of reasoning towards truth: they don't come before an observation, but with it. Adding "involuntary" to the distinction mechanism and "direct" to its distinctions, we now get:
+This also means, for the first time in this exercise, that the mechanism between observations and distinctions can't be divided like the previous ones could. Before, we noticed that a mechanism is composed of multiple parts because the input can occur without the output, not just because the output can't occur without the input (indicating that the input is required for the output). But here, we are unable to make an observation without a distinction occurring. (One may point out that our eyes and brain are the "before" mechanism that allows observations to work in the first place, but as stated earlier in 2.3: this only explains what occurs in reality, and establishing it first requires observing and understanding "eyes" and "brains" - each with distinctions of their own.)
 
-                                         _______________________[understanding mechanism]________________________
-                                        |           {distinction-generating, understanding-generating}           |
-                                        |                                                                        |
-                                        |                                                                        |
-     observation ------------[distinction mechanism]--------------------> distinctions -------------------[??? mechanism]-------------------> understanding
-  {phenomenological}  {distinction-generating, involuntary}  {direct, independent of understanding}  {understanding-generating}  {meaningful, independent of truth-value}
+But if an observation never occurs without its distinctions, what then is the difference between the two? And once we do, what does that mechanism look like, if it's different than how all the previous ones work?
 
-With this in place, we're left with the second lead inside the understanding mechanism: how does the "???" mechanism work, converting distinctions into understanding? We'll investigate that in the following section.
+### 4.3. The fundamental mechanism
 
-### 4.3. From distinctions to understanding
+Let's start with observations, which have the property "phenomenological" - these occurrences are felt directly by us. "Direct" here says something about how they are caused: they just... happen. Oddly enough, *once* those observations... happen, then distinctions just happen too - but *every time*. This allows us to see the difference in how they are caused: observations may or may not happen, but once they do, then distinctions must come as a result. Thus: the difference is that observations are contingent (ie. may or may not happen), while distinctions are necessary (ie. always happen once an observation does). This enables us to now look at the mechanism between them: what causes something contingent to become something necessary? This sounds philosophical, all of a sudden - and we're suddenly now asking the most important philosophical question out there: what causes us to be aware of anything in the first place?
 
-How then does the "???" mechanism convert distinctions into understanding? We already know that making distinctions doesn't, by itself, establish understanding, since we still make them in statements that we don't understand. What then do the statements we understand have that these don't?
+Whatever it is, it has to be of a type that "causes" - which is one of two kinds: voluntary (it happens because we want it to, ie. caused internally) or involuntary (it happens whether or not we want it to, ie. caused externally). (Note that this isn't the same as inside or outside of our bodies: hunger is inside of us, yet it appears whether we want it to or not. And "voluntary" here doesn't mean that wanting or willing isn't involved at all: even if something we will happens, we still aren't the ones who willed the line between what we can and can't will - something external decided or caused that for us.) The voluntary kind is one we can test right now: let's take the same statement from earlier and try to remove the distinctions by wanting it to:
 
-Does a simulation then have to be of something that exists? Consider the following descriptions:
+    the object is nowhere
 
-  1. "A square that is the size of a city."
-  2. "A soup that is salty and blue."
-  3. "An apple that is green with blue stripes."
+  1. Observe its letters as all the same shape (like "OOOOOOOOOOOOOOOOOOOOO")
+  2. Observe its letters as joined into a single stroke (like "_____________________") 
+  3. Observe the line as no different from empty space of the page (like "                     ")
 
-Notice how we can still tell what we would observe with each one, without any such square, soup or apple existing - revealing that simulating something doesn't, by itself, establish that it exists. This is why we understood the statement about the box in the same way whether the box held a square or a triangle: the simulation is the same either way, and something else has to establish whether it matches what is actually there.
+Notice how none of these happen, no matter how much we want them to. And if distincations aren't caused voluntarily, then the only option left is that it is caused involuntarily: once an observation happens, what we want takes no part in which distinctions come with it.
 
-Can any distinctions then be simulated together? Let's test this with the following descriptions, wanting the two distinctions in each to become one observation:
+What about the observation itself? Here, what we want can at least take part: we can look away from the line, or open a box to see what's inside of it. But even then, wanting to open a sealed box doesn't open it - the involuntary connection between our muscles and will has to be there first. So, strangely, the most that we can say for all these questions is that they occur... involuntarily.
 
-  1. "A shape with exactly 3 sides and exactly 4 sides."
-  2. "A sip of soup that tastes only salty and only sweet."
-  3. "An apple that is green all over and red all over."
+And this might seem trivial - of course we can't observe things however we'd like! But recall where section 1 left us: deduction only preserves the truth of its premises, so its truth has to come from somewhere else - and without knowing where, the only option left was to just *assume* that they are true. But such a blind assumption is something that we choose: we could just as well have assumed otherwise (as we did with "squares have 3 sides"), with the same amount of certainty behind it. A distinction is the first thing in this exercise that isn't chosen: it isn't deduced from anything, and it isn't blindly assumed or chosen either. Now this doesn't make any distinction we notice automatically "true" - we haven't even gotten to understanding yet, in this pipeline - but it does mean that reasoning has to start somewhere that isn't up to us.
 
-Here, we can only:
+This also answers our previous question of how the distinction mechanism works, "converting observations into distinctions": it doesn't actually convert anything, since every observation we make *is* a distinction. What it does instead is what we just found: it converts an observation that may or may not happen into an observation that we have no say in. And since nothing comes before awareness (as we saw in 2.3), no mechanism can come before this one in the pipeline. And because there's nothing deeper than "involuntary" to break down, there is nothing more fundamental that can be found by dividing further. As a result, let's call this the "fundamental mechanism", and update our formula:
 
-  1. Tell what we would observe with "exactly 3 sides" and "exactly 4 sides" individually (without the two becoming one shape)
-  2. Tell what we would observe with "only salty" and "only sweet" individually (without the two becoming one sip)
-  3. Tell what we would observe with "green all over" and "red all over" individually (without the two becoming one apple)
+                                                     __________________________[understanding mechanism]___________________________
+                                                     |             {distinction-generating, understanding-generating}              |
+                                                     |                                                                             |
+                                                     |                                                                             |
+           observation -------------------[fundamental mechanism]------------------------------> distinctions ----------------------------[??? mechanism]--------------------> understanding
+  {phenomenological, contingent}   {distinction-generating, involuntary}   {necessary, involuntary, independent of understanding}   {understanding-generating}   {meaningful, independent of truth-value}
 
-Notice how the two distinctions in each description still don't become one observation, regardless of what we want - revealing that not all distinctions can be simulated together. Let's call distinctions that can be simulated together "coherent".
+Notice what this means for reasoning towards truth: it is fundamentally comes from observations that occur involuntarily - independent from what we want. This means that, at the core of this exercise: truth is not built on what we want to be true, but rather what we observe regardless of our wants.
 
-Together, these exercises reveal that, once distinctions are found in observations, the next step is simulating the coherent ones together - the outcome being understanding. Let's then call the "???" mechanism the "simulation mechanism". Adding this to the formula, with "coherent" as a constraint of what that mechanism simulates together, we now get:
+With this in place, we can now investigate the rest of the understanding mechanism: what is that "???" mechanism that converts distinctions into understanding?
 
-                                          _________________________[understanding mechanism]___________________________
-                                         |             {distinction-generating, understanding-generating}              |
-                                         |                                                                             |
-                                         |                                                                             |
-     observation ------------[distinction mechanism]--------------------> distinctions ---------------------[simulation mechanism]--------------------> understanding
-  {phenomenological}  {distinction-generating, involuntary}  {direct, independent of understanding}  {understanding-generating, coherent}  {meaningful, independent of truth-value}
-
-Note how we now have a clearer picture of what the understanding mechanism does: it doesn't just generate understanding, but distinctions as well, with distinctions and coherence being prerequisites for meaningfulness.
-
-With both halves of the understanding mechanism in place, we're left with the second lead inside the truth mechanism: how does the assessment mechanism work, assigning truth-values to understanding? Or, in terms of what we just found: if a simulation is the same whether or not what it simulates exists, what makes one simulation true of reality, and another only imagined? We'll investigate that in the following section.
+### 4.4. 
 
 
-<notes for later,add when appropriate:>
-Is this then only the case with words? Let's test this with an observation that has no words at all - a single line, in three cases:
+# thoughts for later
 
-    1. ____________________
-    2. ___________ ________
-    3. ___ _________ ______
-
-With each case, we can observe:
-
-  1. It appears to have no parts, besides the whole line itself being distinct from the space around it
-  2. A left longer segment, and a right shorter one
-  3. A short left part, a long middle part, and a medium right part
-
-<this section starts to lose me in terms of interest, like it feels like I'm talking about something foolish, like "duh" a reader could say> Notice how the properties of each line ("left", "right", "middle", "longer", "shorter", "two parts", "three parts") only become available with a break, while nothing can be told about its parts without one - confirming that understanding requires distinctions, with or without words. This applies to anything else we understand: "white" through what makes it different from other colors, "tasty" through what makes it different from other tastes, "2" through what makes one thing different from another. Even the unbroken line is only seen as a "line" through what makes it different from the page around it.
-
-<this section feels more appropriate for later> Note that distinctions aren't dictated by what we want (as in the earlier form of reasoning where "my liking of something dictates what I accept"): wanting the Sanskrit lines to split into words doesn't split them, and wanting the breaks in the line to go away doesn't remove them. Also note that distinctions are what every exercise so far has relied on - each one put cases side by side (true premises and false ones, a statement we understand and one we don't) and revealed something through what made one case different from the other.
-
-
-
-===============================================================
 
 # Old Project #
 
